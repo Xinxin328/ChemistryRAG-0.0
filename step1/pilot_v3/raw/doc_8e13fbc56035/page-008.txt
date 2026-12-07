@@ -1,0 +1,199 @@
+To adopt the PFP dataset, several architectural modiﬁcations were made in this
+study. The major modiﬁcations are shown below.
+First, the Morse-style two-body potential term is introduced in addition to the
+TeaNet architecture. The main purpose is to reproduce the short-range repulsion
+effect. When the distance between two atoms becomes much closer than the stable
+bond distance, the nuclear repulsion force becomes dominant, and the energy
+increases rapidly as the distance decreases. Usually, these types of structures are not
+observed during the dynamics simulations. In addition, the requirement of accurate
+energy estimations is not considered for these high-energy structures. However, if
+the NNP does not learn these structures, it is difﬁcult to reproduce the above
+nature when the structure accidentally contains a very close atom pair. It is possible
+to estimate extremely low energies for these structures. As an example of the
+application of PFP, such a scenario may be fatal when performing exploratory
+atomic system calculations, such as structure sampling using Monte Carlo methods
+or structure estimation using generative models. From the aspect of the training
+procedure, extremely large values make the training process difﬁcult. Therefore, we
+trained the parameters of the Morse-style two-body potential for all possible
+combinations of elements independently and added them to the energy term
+separately. This modiﬁcation is aimed to expand the practical convenience. Neither
+the dataset nor the applications presented in this study deal with such an
+energetically extreme region, and it is assumed that the introduction of the two-
+body potential has negligible effect.
+As described in the “Dataset systems and structures” section, the dataset
+contains multiple DFT conditions, such as different basis functions or exchange-
+correlation functionals. The data points are consistent at a high accuracy level
+under the same computational conditions but not between different computational
+conditions. This difference cannot be eliminated by zero-point shifts or linear
+multiplications of the energy. Unifying these sub-datasets directly is considered to
+provide unintended virtual energy gaps. To address this problem, the DFT
+condition is set as an additional input label during the training. Label information
+is also needed during inference. This is referred to as the calculation mode of PFP.
+Therefore, the calculation mode has two aspects. One is to enable the training of
+multiple datasets that have different conditions simultaneously, and the other is to
+provide a feature to select those conditions for users.
+The output of the TeaNet architecture is modiﬁed to output atomic charges in
+addition to the total energy. Charges are considered auxiliary values. Unlike the
+Table 2 Comparison of DFT calculated datasets that can be used to train the neural network potential.
+Dataset
+Systems
+Structures
+# of
+Molecule
+Bulk
+Cluster
+Slab
+Adsorption
+Disorder
+Opt.
+Vib.
+MD
+TS
+Elements
+Data
+Materials Project18
+✓
+✓
+✓
+Unlimited
+> 1 × 105
+OQMD53
+✓
+✓
+Unlimited
+8 × 105
+NOMAD54
+✓
+✓
+Unlimited
+> 5 × 107
+Jarvis-DFT55
+✓
+✓
+Unlimited
+> 4 × 105
+AFLOW56
+✓
+✓
+✓
+Unlimited
+> 3 × 106(*1)
+QM912,13
+✓
+✓
+5
+1 × 105
+PubChemQC57
+✓
+✓
+30
+> 3 × 106(*2)
+MD1758
+✓
+✓
+4
+9 × 106
+SN2 reactions59
+✓
+✓
+✓
+✓
+6
+4 × 105
+ANI-114
+✓
+✓
+✓
+✓
+5
+2 × 107
+ANI-2x15
+✓
+✓
+✓
+✓
+7
+9 × 106
+COMP6v215
+✓
+✓
+✓
+✓
+7
+2 × 105
+tensor-mol 0.1
+water51
+✓
+✓
+2
+4 × 105
+tensor-mol
+0.1 spider51
+✓
+✓
+4
+3 × 106
+TeaNet60
+✓
+✓
+✓
+18
+3 × 105
+OC2019,20
+✓
+✓
+✓
+✓
+56(*3)
+1 × 108
+PFP molecular
+dataset (ours)
+✓
+✓
+✓
+✓
+9
+6 × 106
+PFP crystal
+dataset (ours)
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+45
+3 × 106
+(*1): The number is checked on May 24, 2021. (*2): The number is taken from 57, and is updated weekly. (*3): The number was checked using only the training dataset of version 1.
+Fig. 6 The 45 elements supported by PFP are colored in the periodic table. Pseudopotentials used in the DFT calculations for the PFP crystal dataset are
+also shown in the periodic table. These are supplied with the VASP package, version 5.4.4, and chosen by the Materials Project18.
+Table 3 List of U−J parameters. Values except for Cu are
+used in the Materials Project18, and the value for Cu is
+determined by Weng et al. 77.
+Elements
+V
+Cr
+Mn
+Fe
+Co
+Ni
+Cu
+Mo
+W
+U–J (eV)
+3.25
+3.7
+3.9
+5.3
+3.32
+6.2
+4.0
+4.38
+6.2
+ARTICLE
+NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-022-30687-9
+8
+NATURE COMMUNICATIONS |  (2022) 13:2991 | https://doi.org/10.1038/s41467-022-30687-9 | www.nature.com/naturecommunications

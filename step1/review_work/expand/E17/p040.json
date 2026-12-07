@@ -1,0 +1,280 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 40,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p040.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 40,
+  "layout": "single_column",
+  "visual_anchor": "b000—b026 均为 x=72（b008 缩进至 89.6）至 540 的通栏正文行，y 从 74.6 单调递增到 710.0；b007 为段末短行（宽至 206.8），b027 bbox=(300.1,740.5,311.9,752.5) 页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为 Conclusions 节正文续行，共 27 个正文段行；无标题、图表或公式块。",
+   "b009 的上标引文号 76 粘在“DFT+U.”后。",
+   "b012 含“Fe[CNH]6 / 2+”，化学式的 6 与 2+ 上/下标被压平并拆行。",
+   "多个行末断词：counter-（b003）、calcula-（b005）、hexa-（b010）、co-（b012）、Hub-（b015）、rec-（b017）、magni-（b024）。",
+   "b027 为页底孤立数字 40。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b000“Hubbard parameters are derived from first principles. For this purpose, we have employed an”页顶首行，文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b001“adapted version of the LR-cDFT approach, enabling perturbative calculations with orbital”中方法名 LR-cDFT 逐字存在。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b002“resolution. This approach intrinsically incorporates intra-shell screening, which often causes”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b003“……significantly smaller than their shell-averaged counter-”行末连字符接 b004“parts”，为断词。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b004“parts. Provided a proper selection of the target manifold, the orbital resolution therefore”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b005“……that avoids overcorrections, as comparative calcula-”行末连字符接 b006“tions”，为断词。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b006“tions of six Fe(II) molecular hexacomplexes as well as of the charge-transfer insulators pyrite”中 Fe(II)、数量 six 逐字存在。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b007“and pyrolusite underscore.”为段末短行（bbox 宽至 206.8），文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b008 首行缩进（x 起 89.6）“For instance, the orbital-resolved approach effectively addresses the bias in adiabatic spin”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "b009“……observed in shell-averaged DFT+U.76 Particularly noteworthy is”中上标引文 76 粘在句点后，bbox 高 16.3 点符合上标行高。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b010“……of Fe(II) hexa-”行末连字符接 b011“complexes”，为断词。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "b011“complexes, achieved through selective corrections of the highly localized t2g orbitals. Explicit”中 t2g 下标压平，文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b012“fractional charge calculations on Fe[CNH]6 / 2+ suggest that these improvements are not co-”中化学式的 6 与 2+ 被拆行压平（bbox 高 17.9 点），行末 co- 接 b013“incidental”。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b013“incidental: the orbital-resolved approach reliably counteracts the spurious global curvature”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b014“of DFT with (semi-)local functionals with respect to the fractional addition or removal of”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b015“……reducing the FCE by an order of magnitude. In contrast, shell-averaged Hub-”行末连字符接 b016“bard U”，为断词。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b016“bard U corrections exhibit a mixed performance: while they effectively diminish the FCE”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b017“in the HS states, their efficacy wanes when addressing the LS states. Here, instead of rec-”行末连字符接 b018“tifying”，为断词。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b018“tifying the FCE, the convex error characteristic of (semi-)local DFT is converted into a”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b019“comparably pronounced concave error. The results also suggest that a sole correction of the”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "b020“localized t2g orbitals performs slightly better than a joint correction of t2g and the rather”中两处 t2g 下标压平，bbox 高 13.7 点。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "b021“hybridized eg manifold, even when using orbital-resolved U parameters. The superiority of”中 eg 下标压平，文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b022“the orbital-resolved formulation over the shell-averaged approximation also extends to the”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "b023“charge-transfer insulators FeS2 and β-MnO2. The correct non-magnetic ground state of the”中 FeS2、β-MnO2 的下标压平，化学式字符齐全。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b024“……The magni-”行末连字符接 b025“tude”，为断词。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b025“tude of the large experimental band gap of the latter can only be achieved by applying a”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "b026“pinpointed Hubbard correction to the frontier O-pz orbitals, whereas standard Hubbard U”中 O-pz 下标压平，页末正文行 bbox 到 y=710。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p040:b027",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b027 内容仅“40”，bbox=(300.1,740.5,311.9,752.5) 页底居中，为孤立印出页码。"
+  }
+ ]
+}

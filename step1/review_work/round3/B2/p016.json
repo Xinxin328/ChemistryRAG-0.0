@@ -1,0 +1,304 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 16,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p016.png",
+  "printed_page": 16,
+  "layout": "single_column",
+  "visual_anchor": "Bold 'DISCUSSION' heading in lower third of page, about y=1053 px; page number 16 centred at bottom",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Single-column arXiv preprint text; each printed line is one segment, so sentences span several segments",
+   "End of Results section (local uncertainty, limits of descriptive power) and start of DISCUSSION; no formulas or tables",
+   "Printed page number 16 at bottom not captured as a segment"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p016-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p016-02.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p016:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 1 matches image: 'with thousands of atoms are unaffordable. To circumvent this problem, regions of high'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 2 matches image including 'large simulation cell' and 'DFT'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 3 matches image ('smaller subset of atoms with a relevant structure')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 4 matches image; 'MGP BFF' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 5 matches image; figure reference 'Fig.3c' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 6 matches 300 dpi crop; number '2048 atoms' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 7 matches image ('missing in the training set for that particular model')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 8 matches image ('high-uncertainty region')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 9 matches image ('add a training data point to the MGP')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 10 matches image ('open challenge in complex materials')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 11 matches image ('local uncertainty for each force prediction')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Short paragraph-final line matches image ('paradigm of BFFs')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Indented paragraph start matches image ('descriptive power of our current BFF')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches image; italic n in 'n-body kernel' is plain 'n', unambiguous; 'low-' continues on next line as compound."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('dimensional functions of crystal coordinates')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image; '2- and 3-body interactions' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image; 'interpolation problems in 3 dimensions' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('expense of computational efficiency')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('splines on uniform grids'); 'Many-' continues as compound on next line."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('body descriptors can be taken into account')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('necessary to have a descriptor')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image; 'SOAP' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches 300 dpi crop; citation 'Refs. [32, 33]' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('relies on a high-dimensional descriptor')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Paragraph-final line matches image ('viable solution')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b025",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bold section heading 'DISCUSSION' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Line matches image; ends with split word 'regres-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('many-body kernels')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('original Bayesian model as functions of atomic configurations')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p016:b029",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Line matches image; ends with split word 'ob-' continuing on p17."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+  "software": "GPAW",
+  "version": "wiki",
+  "base_url": "https://wiki.fysik.dtu.dk/gpaw/documentation/",
+  "source": "GPAW documentation wiki; pages split at h2/h3",
+  "licence": "GPL-3.0 for GPAW; documentation pages state no separate licence",
+  "terms_url": "https://wiki.fysik.dtu.dk/gpaw/",
+  "pages": [
+    {
+      "page_id": "010_basic_usage",
+      "url": "https://wiki.fysik.dtu.dk/gpaw/documentation/basic_usage.html",
+      "split": "headings",
+      "note": "calculator setup, grid spacing, k-points",
+      "keyword": "GPAW basic usage",
+      "section_path": [
+        "GPAW",
+        "basic usage"
+      ]
+    },
+    {
+      "page_id": "020_convergence",
+      "url": "https://wiki.fysik.dtu.dk/gpaw/documentation/convergence.html",
+      "split": "headings",
+      "note": "convergence of grid spacing, k-points, smearing",
+      "keyword": "GPAW convergence",
+      "section_path": [
+        "GPAW",
+        "convergence"
+      ]
+    },
+    {
+      "page_id": "030_core",
+      "url": "https://wiki.fysik.dtu.dk/gpaw/documentation/core.html",
+      "split": "headings",
+      "note": "all calculator parameters"
+    },
+    {
+      "page_id": "040_advanced",
+      "url": "https://wiki.fysik.dtu.dk/gpaw/documentation/advanced.html",
+      "split": "headings",
+      "note": "advanced calculator options"
+    },
+    {
+      "page_id": "050_cmdline",
+      "url": "https://wiki.fysik.dtu.dk/gpaw/documentation/cmdline.html",
+      "split": "headings",
+      "note": "command line options"
+    },
+    {
+      "page_id": "060_setups",
+      "url": "https://wiki.fysik.dtu.dk/gpaw/setups/setups.html",
+      "split": "headings",
+      "note": "PAW setups and basis"
+    }
+  ]
+}

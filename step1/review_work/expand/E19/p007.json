@@ -1,0 +1,271 @@
+{
+ "page": {
+  "doc_id": "doc_b7cf3959b951",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_b7cf3959b951-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000–b006 与 b018 在左栏 x=42.5–292.0，b007–b017 在右栏 x=303.3–552.8；公式片段 b008 bbox=(374.5,76.6,447.0,97.8)、b009=(449.1,74.2,461.9,83.2)、b010=(454.7,80.8,481.1,100.4) 夹在右栏 b007 与 b011 之间，宽度远小于正文行。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "ro 先左栏 b000→b006，再右栏 b007→b017，最后左栏底部 b018，与两栏自上而下的排布一致。",
+   "b008/b009/b010 是同一行公式的三个碎片（含 '¼'、'þ' 等字形替换），按公式一律 hold；b009 只剩单字符 'X'，疑为求和/运算符残片。",
+   "b003 的晶格角参数写作 'a = b = g = 90°'，与前面的晶格常数 'a = b = c = 21.67 Å' 符号同名，文本层无法确认角度符号。",
+   "b004 的布里渊区采样句写作 'limited to the G point'，该符号在文本层为拉丁字母，无法确认是否为被替换的希腊符号。",
+   "b018 试剂式写作 'AlCl3$6H2O'（水合物连接符为 '$'），配体名位次标记为 '3,30,5,50-'。",
+   "全页 fi/fl/ft 连字丢失：'rst'、'specically'、'lter'、'tting'、'les'；另有 'cut-offenergy'、'radius cutoffwas' 缺空格。",
+   "页面上未印出页码，printed_page 为 null。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "MLP loss function (dimensionless)",
+    "segments": [
+     "doc_b7cf3959b951:p007:b008",
+     "doc_b7cf3959b951:p007:b009",
+     "doc_b7cf3959b951:p007:b010"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "三块拼成一条行内公式：b009 为单字符 'X'（求和/运算符残片），b008 为 'L ¼ Pe / N jDEj2 þ Pf / 3N'，b010 为 'i / jDfij2'；含 ¼(=)、þ(=+) 字形替换，文本层无法完整转写。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "glyph_substitution",
+    "segments": [
+     "doc_b7cf3959b951:p007:b003",
+     "doc_b7cf3959b951:p007:b004"
+    ],
+    "finding": "晶格角参数呈现为 'a = b = g = 90°'、布里渊区采样点写作 'G point'，希腊字母类科学符号在文本层被替换为拉丁字母，需单独核对。"
+   },
+   {
+    "kind": "sign_or_symbol_lost",
+    "segments": [
+     "doc_b7cf3959b951:p007:b018"
+    ],
+    "finding": "试剂式呈现为 'AlCl3$6H2O'，水合物连接符以 '$' 出现；配体名位次标记呈现为 '3,30,5,50-'，位次符号不可辨。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Zenodo",
+    "segment_id": "doc_b7cf3959b951:p007:b004"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "'This rst MLP related to H2@MOF-OMS'、'path integral AIMD'、引用 41,64,65 逐字可读；fi 连字丢失（'rst'、'specically'），承接第 6 页末句。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "一级标题 'Computational methods'，bbox 行高 14 pt、单独成行，位于左栏 y=226.2。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b002",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "二级标题 'DFT calculations'，位于左栏 b001 之下，字串完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b003",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "晶格常数 'a = b = c = 21.67 Å' 与负载 '0.31%wt to 5.25 wt%' 可读，但角参数写作 'a = b = g = 90°'：三个符号与晶格常数同名且第三个为 'g'，文本层无法确认角符号是否被替换成拉丁字母，原样入索引会带出无法核对的胞参数。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b004",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "方法名与数值可读：'Vienna Ab initio simulation package (VASP)'、'PAW'、'PBE'、'DFT-D3'、'480 eV'、'10−5 eV and 0.01 eV Å−1'、'10 K to 100 K'、'0.5 fs'、'500 data points'、'77 K'、'Table S1†'；但 'The Brillouin zone was limited to the G point' 的符号在文本层为拉丁字母 G，无法确认是否为被替换的希腊符号，且 'cut-offenergy' 缺空格。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b005",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "二级标题 'MLP calculations'，位于左栏 y=667.2，字串完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "'The DeepMD-kit package was employed to train MLPs' 逐字可读，fi 连字丢失（'congurations'），块在页末 'parameters' 处截断并续页。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "'in both the lter and tting NNs to minimize the dimension-less loss function:' 逐字可读，行末连字符保留，fi 连字丢失；该行引导下方公式。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式主体片段，文本层为 'L ¼ Pe / N jDEj2 þ Pf / 3N'，含 ¼(=)、þ(=+) 字形替换与 j/| 混淆，分式与上下标无法在文本层还原。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立单字符 'X'（bbox 仅 12.8×9.0 pt），位于公式区，疑为求和或运算符残片，无法在文本层转写。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式尾部片段 'i / jDfij2'，求和下标与绝对值/平方符号为 j、i 等替换字形，无法转写。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "超参数逐字保留：'7.9 Å'、'3.1 Å (rcut_smth)'、'[70, 80, 80, 80, 90, 80]'、'{25, 50, 100}'、'{240, 240, 240}'、'0.95 and 5000'、'0.02 and 1000'、'0.001'；开头 'jDEj2 and jDfij2' 是公式符号的字形替换，该句论断由 'root mean square errors (RMSEs)' 文字承担。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b012",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "二级标题 'MLP-MD simulations'，位于右栏 y=385.9，字串完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'DeepMD-kit interface to the LAMMPS code.72'、'NVT thermostat ensemble'、'timestep of 0.5 fs'、'ns-level' 逐字可读，数值与软件名未丢字符。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b014",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "二级标题 'MLP-GCMC simulations'，位于右栏 y=475.2，字串完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "蒙特卡洛移动比例逐字保留：'insertion (30%), deletion (30%), translation (20%), and rotation (20%)'、'at 77 K'、'LAMMPS program.72'；fi 连字丢失（'congurations'）。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b016",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "一级标题 'Experimental methods'，bbox 行高 14 pt、单独成行，位于右栏 y=635.2。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b017",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "二级标题 'MOF synthesis and characterization'，位于右栏 b016 之下，字串完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p007:b018",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "sign_or_symbol_lost"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "投料量 '13 mg, 0.054 mmol'、'10 mg, 0.028 mmol'、'DMF (2 mL)'、'CH3CN (2 mL)'、'acetic acid (1 mL)' 可读，但试剂式写作 'AlCl3$6H2O'（水合物连接符为 '$'），配体名写作 '3,30,5,50-azobenzenetetracarboxylic acid'（位次标记为数字 0），化学式与位次符号在文本层无法确认。"
+  }
+ ]
+}

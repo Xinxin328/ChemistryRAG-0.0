@@ -1,0 +1,174 @@
+where αij 2 R are (per-degree) attention coefﬁcients. Features and EV
+are updated with the aggregated messages to
+f ½t + 1
+i
+= f ½t
+i +
+X
+j2N ðiÞ
+mij,
+ð6Þ
+for the features and
+x½t + 1
+iLM = x½t
+iLM +
+X
+j2N ðiÞ
+mijLM,
+ð7Þ
+respectively. Due to this separation, the overall message calculation
+scales as Oðl2
+max + FÞ, as it replaces the multiplication of feature
+dimension and lmax that appears in other equivariant architectures by
+an addition (Table 1). As shown in53, a separation between invariant and
+equivariant representations can also achieved by adding an invariant
+latent space that is updated using iterated tensor products on an
+equivariant, edge based feature space. In contrast, our approach is
+centered around atom-wise representations and the a priori separation
+of both interaction spaces allows to fully avoid the usage of tensor
+products. Both design choices beneﬁt computational efﬁciency.
+2.
+Instead of performing full SO(3) convolutions, we move the
+learning of complex interaction patterns into an attention func-
+tion
+αij = α f i, f j, rij, lmax
+l = 0xij,l!0
+
+
+,
+ð8Þ
+where lmax
+l = 0xij,l!0 is the invariant output of the SO(3) convolution over
+the EV signals located on atom i and j (“Methods” section IV B). Thus,
+Eq. (8) non-linearly incorporates information about the relative
+orientation of atomic neighborhoods. Since the Clebsch-Gordan
+coefﬁcients are diagonal matrices along the l = 0 axis (Fig. 2),
+calculating the invariant projections requires to take per-degree traces
+of length (2l + 1) and can be computed efﬁciently in Oðl2
+maxÞ. Within
+SO3KRATES atomic representations are reﬁned iteratively as
+½f ½t + 1
+i
+, x½t + 1
+i
+ = ECTBLOCK ff½t
+j , x½t
+j ,~rijg
+j2N ðiÞ
+h
+i
+,
+ð9Þ
+where each Euclidean transformer block (ECTBLOCK) consists of a self-
+attention block and an interaction block. The self-attention block,
+implements the Euclidean self-attention mechanism described in the
+previous section. The interaction block gives additional freedom for
+parametrization by exchanging information between features and EV
+located at the same atom. After T MP steps, per-atom energies Ei are
+calculated from the ﬁnal features f ½T
+i
+using a two-layered neural
+network and are summed to the total potential energy (Eq. (1)).
+Atomic forces are obtained using automatic differentiation, which
+ensures energy conservation8.
+We remark that the outlined equivariant architecture does not
+preclude the modeling of vectorial and tensorial properties, such as
+atomic
+quadrupoles
+or
+octopoles,
+up
+to
+the
+set
+maximum
+degree lmax. For example, molecular dipoles can be learned by
+combining invariant partial charge predictions with atomic dipoles
+extracted from the EVs of degree l = 124,37.
+A detailed outline of the architectural components and the pro-
+posed Euclidean self-attention framework is given in the “Methods”
+section and in Fig. 3.
+Overcoming accuracy-stability-speed trade-offs
+We now demonstrate in the following numerical experiment, that
+SO3KRATES can overcome the trade-offs between MD stability, accuracy
+and computational efﬁciency (Fig. 4).
+A recent study compared the stability of different state-of-the-
+art MLFFs in short MD simulations and found that only the SO(3)
+convolution-based architecture NEQUIP36 gave reliable results32.
+However, the excellent stability of such models comes at a sub-
+stantial computational cost associated with this operation (Fig. 4a,
+top panel). This necessitates a trade-off between the stability and the
+computational efﬁciency of the MLFF, which SO3KRATES can now
+overcome (Fig. 4b). Our model allows the prediction of up to one
+order of magnitude more frames per second (FPS) (Fig. 4c), enabling
+step times at sub-millisecond speed, without sacriﬁcing reliability or
+accuracy in MD simulations (Fig. 4 (b)). We remark however, that test
+accuracy and stability do not necessarily correlate (compare e.g.,
+GEMNET and SPHERENET in Fig. 4a) but only simultanously accurate and
+stable models are of practical interest. We ﬁnd, that SO3KRATES yields
+accurate force predictions, thus overcoming this trade-off effectively
+(Fig. 4b). As for stability and speed, the investigated models in ref. 32
+show an accuracy-speed trade-off (Fig. 4a, lower panel) in line with
+the ﬁndings reported in ref. 54.
+Any empirical runtime measurement depends on speciﬁc hard-
+ware and software conditions. The run times reported in32 have been
+measured for MLFF models implemented in PYTORCH+ASE. To ensure
+comparability with SO3KRATES (implemented in JAX), we re-implement
+two representative models along the trade-off lines (Fig. 4a) under
+SO3KRATES-identical settings. Since the study mentioned above reports
+that the fastest model (FORCENET) yields wrong observables in their
+benchmark, we instead chose the second fastest contender (SCHNET)
+for our re-implementation. As the most stable and accurate model we
+chose NEQUIP for re-implementation. This selection of architectures is
+also representative for invariant (SCHNET) and equivariant SO(3)-con-
+volution-based models (NEQUIP), constituting the upper and lower
+bounds in terms of computational complexity (Table 1). All models are
+re-implemented in JAX55 using the E3X library56. MD step times are
+measured with the same MD code written in JAX-MD57 on the same
+physical device (Nvidia V100 GPU). The models follow the default
+MD17 hyperparameters as outlined in the original publications12,36. This
+ensures equal footing for our runtime comparisons that follow. Inter-
+estingly, the transition from PYTORCH+ASE (Fig. 4b) purple dashed line)
+to JAX+JAX-MD (Fig. 4b) purple solid line) allows for a speed-up between
+28 for NEQUIP and 15 for SCHNET. This illustrates the importance of
+identical settings and the potential of the JAX ecosystem. Notably, the
+step times are measured without the time required for IO operations,
+since they are highly dependent on the local HPC infrastructure. Thus,
+wall times we report for full simulations have a constant offset w. r. t.
+the reported step times.
+For small organic molecules with up to 21 atoms SO3KRATES achieves
+an averaged speed-up by a factor of 5 compared to the NEQUIP archi-
+tecture whereas step times are slightly larger (by a factor of 1.4) than for
+the invariant SCHNET model. The speed-up over SO(3) convolutions
+increases in the total number of atoms (Fig. 4c), which is in line with the
+smaller pre-factor in the theoretical scaling analysis (Table 1) such that
+for the double walled nanotube (370 atoms), the speed-up compared to
+NEQUIP has grown to a factor of 30. Compared to invariant convolutions,
+we ﬁnd our approach to yield a slightly slower prediction speed which is
+in line with theoretical considerations.
+Table 1 | Computational complexity
+Architecture
+Scaling
+lmax
+SCHNET9
+Oðn × hN i × 1 × FÞ
+0
+PAINN37
+Oðn × hN i × 4 × FÞ
+1
+SPOOKYNET24
+Oðn × hN i × ðlmax + 1Þ2 × FÞ
+2
+NEQUIP36
+Oðn × hN i × ðlmax + 1Þ6 × FÞ
+3
+SO3KRATES
+Oðn × hN i × ððlmax + 1Þ2 + FÞÞ
+3
+Scaling for differentmessage passing architectures, wheren is the number of atoms, hN i the average
+number of neighbors, lmax the maximal degree and F the feature dimension. SCHNET and PAINN have
+ﬁxed maximal degree of lmax = 0 and lmax = 1 whereas they are free parameter in other models.
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+4

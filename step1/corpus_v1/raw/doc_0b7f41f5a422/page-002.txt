@@ -1,0 +1,136 @@
+interactions between protein and water beads by ~ 10%7. This was also
+shown to be the case for three multidomain proteins, hnRNPA1, his-
+SUMO-hnRNPA1, and TIA1; however, due to the small sample size and
+the similarity between these three proteins, it remains an open ques-
+tion whether the approach generalizes to other multidomain proteins.
+Our previous work was concerned with the properties of proteins
+in aqueous solution in the absence of other classes of biomolecules.
+Intuitively, increasing the strength of protein-water interactions
+should affect the afﬁnity between proteins and other biomolecules. As
+a prototypical example, one would expect that increasing protein-
+water interactions would decrease the afﬁnity of proteins for lipid
+membranes, since the interaction is tuned by the relative afﬁnity of
+proteins for water versus the membrane environment. The extent
+to
+which
+our
+previously
+described
+force
+ﬁeld
+modiﬁcation
+affects protein-membrane interactions, however, remains unclear.
+There is increasing evidence that IDPs and intrinsically disordered
+regions
+(IDRs)
+play
+important
+physiological
+roles
+at
+lipid
+membranes19–23, and so it is important to better understand how force
+ﬁeld changes that improve the description of IDPs in solution affect
+their interactions with membranes. In this context, it is important to
+note that unmodiﬁed Martini 3 has been quite successful at reprodu-
+cing the speciﬁc membrane interactions for peripheral membrane
+proteins, as we have previously shown24,25.
+For previous versions of Martini, problems with overestimated
+protein-protein interactions have been corrected either by increasing
+the strength of interactions between protein and water beads10,11,13,17 or
+by decreasing the strength of interactions between protein beads8,9,14.
+We hypothesize that for proteins in solution, the two force ﬁeld cor-
+rections likely have similar effects, simply rebalancing the relative
+energies associated with hydration versus self-interaction. However, in
+the case of mixed systems, for example with proteins, water, and
+membranes, we might expect clearer differences between these
+approaches. For example, decreasing the strength of protein-protein
+interactions may better retain the afﬁnity between proteins and other
+molecules as originally parameterized, while increased protein-water
+interactions may lower this afﬁnity (Fig. 1). It remains an open question
+whether speciﬁcity in protein-membrane interactions is retained when
+protein-water interactions are increased, and whether rescaling
+protein-protein interactions provides equivalent or improved agree-
+ment with experimental observations, both in comparison with
+unmodiﬁed Martini 3 and Martini 3 with rescaled protein-water inter-
+actions. We note that Martini 3 has already been shown to provide
+good agreement with free energies of dimerization for transmembrane
+proteins6, so the major focus of this work is to rebalance the interac-
+tions of proteins in solution to improve the agreement with
+experiments.
+Here, we expand upon our previous work to address these ques-
+tions. First, we have expanded the set of multidomain proteins to
+include 15 proteins for which SAXS data have previously been collected
+(Fig. 2). Using this ﬁve-times larger set of proteins, we show that, as was
+the case for IDPs, increasing the strength of protein-water interactions
+by 10% improves the agreement with SAXS data. We further show that
+decreasing the strength of non-bonded interactions between protein
+beads by 12% leads to a comparable improvement in agreement with
+SAXS and PRE data for IDPs and multidomain proteins in solution,
+while better preserving the speciﬁcity of protein-membrane interac-
+tions for peripheral membrane proteins. In contrast, we ﬁnd that
+rescaling protein-protein interactions decreases the propensity of
+transmembrane helices to dimerize, whereas this propensity is mostly
+unchanged when rescaling protein-water interactions.
+Results
+Analysis of an expanded set of multidomain proteins
+Previously, we tested Martini 3 using a set of three multidomain pro-
+teins, TIA1, hnRNPA1, and hisSUMO-hnRNPA1, for which SAXS data
+have been measured17,26. Given the similarity of the three proteins (all
+three are RNA-binding proteins, and two of them differ only by a his-
+SUMO-tag), we wished to expand the set of proteins with mixed
+regions of order and disorder to include a wider range of sizes and
+domain architectures. We searched the literature for such proteins
+with reported SAXS data and identiﬁed 12 proteins that we added to
+our set (Fig. 2): the tri-helix bundle of the m-domain and the C2 domain
+of myosin-binding protein C (MyBP-CMTHB-C2)27; the C5, C6, and C7
+domains of myosin-binding protein C (MyBP-CC5-C6-C7)28; linear di-, tri-,
+and tetraubiquitin (Ubq2, Ubq3, Ubq4)29; the two ﬂuorescent proteins
+mTurquoise2 and mNeonGreen connected by a linker region with the
+insertion of 0, 8, 16, 24, 32, or 48 GS repeats (mTurq-GSX-mNeon)30;
+and Galectin-3 (Gal-3)31. Apart from Gal-3, these proteins all contain at
+least two distinct folded domains, connected by linkers of different
+lengths and composition; three proteins (Gal-3, hnRNPA1, and his-
+SUMO-hnRNPA1) also contain an IDR attached to a folded domain.
+Collectively, we will refer to this set as multidomain proteins, though
+we note that Gal-3 only contains a single folded domain.
+We have previously shown that Martini 3 produces conforma-
+tionalensembles that are more compact than found experimentally for
+a set of 12 IDPs and for the three multidomain proteins TIA1, hnRNPA1,
+and hisSUMO-hnRNPA1, and that rescaling ϵ in the Lennard-Jones
+potential between all protein and water beads by a factor λPW = 1.10
+resulted in more expanded ensembles that substantially improved the
+agreement with SAXS data7. Using our much larger set of multidomain
+proteins, we examined whether Martini 3 generally produces too
+compact conformational ensembles of multidomain proteins, and
+whether our modiﬁed force ﬁeld with rescaled protein-water interac-
+tions would generalize to the expanded set of proteins. We ran Martini
+3 simulations of the 12 new multidomain proteins with unmodiﬁed
+Martini 3 and with λPW = 1.10 and calculated SAXS intensities from
+Membrane
+Solution
+Protein-water interactions
+Membrane
+Solution
+Protein-protein interactions
+Membrane
+Solution
+Unmodiﬁed Martini 3
+Multidomain proteins and IDPs too compact
+Poor agreement with SAXS and PREs
+Proteins bind speciﬁcally to membrane
+Multidomain proteins and IDPs expand
+Improved agreement with SAXS and PREs
+Lowered afﬁnity for membranes
+Multidomain proteins and IDPs expand
+Improved agreement with SAXS and PREs
+Retained afﬁnity for membranes
+Fig. 1 | Expected effects of proposed force ﬁeld modiﬁcations. Schematic over-
+view showing the expected effects of rescaling protein-water and protein-protein
+interactions in Martini 3. Overestimated compactness of soluble IDPs and
+multidomain proteins and speciﬁc membrane interactions for peripheral mem-
+brane proteins have previously been reported7,24.
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Nature Communications|   (2024) 15:6645 
+2

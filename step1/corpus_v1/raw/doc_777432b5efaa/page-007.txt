@@ -1,0 +1,144 @@
+see “Methods” section) taken from Ref. 34. Next, we trained a correc-
+tion (ΔNNP) to the atomic energies of the NNP baseline model by using
+a simple linear regression for the ΔNNP model (see Method section). It
+was found that150 training structures were sufﬁcient to reach (test set)
+RMSEs of 1.3 meV atom−1 and 69 meV Å−1 for energy and forces,
+respectively (see Supplementary Fig. 10). Figure 3b show the results of
+the NNP level NEB calculations along with the corresponding DFT
+energies. Figure 3a depicts the structures for the reaction path and
+Table 2 also compares the relative energies of the proton jump in CHA
+(O2–O3). The deviation between the reference ωB97X-D3(BJ) and the
+(baseline plus) ΔNNP model is very small (less than 3 kJ/mol), i.e.,
+within chemical accuracy (less than 1 kcal/mol).
+Next, we focused on more challenging cases, in which we tested
+the performance of the ΔNNP model in two out-of-domain (OOD)
+scenarios - ﬁrst, the same type of reaction (proton jump) in an OOD
+framework (FAU) and second, an OOD reaction in an OOD framework
+(Al-O(H) bond dissociation in FAU). In particular, we chose FAU with a
+single Al site (Si/Al = 47) as a test case. Figure3d–g and Tables 2–3 show
+the results of the NNP level NEB calculations for these OOD tests along
+with the corresponding DFT energies. For the proton jump in FAU the
+ΔNNP accuracy of the relative energies mildly deteriorates (about
+Table 2 | Relative energies ΔE [kJ mol−1] of the proton jump in
+CHA and FAU at the (Δ)NNP and DFT level
+CHA
+FAU
+SCAN
++D3(BJ)
+ωB97X-
+D3(BJ)
+SCAN
++D3(BJ)
+ωB97X-D3(BJ)
+NNP
+DFT
+ΔNNP
+DFT
+NNP
+DFT
+ΔNNP
+DFT
+TS
+87
+86
+74
+73
+84
+87
+71
+76
+FS
+10
+7
+16
+14
+8
+8
+7
+2
+Energy [kJ mol-1]
+0
+20
+40
+60
+80
+100
+NNP SCAN+D3(BJ)
+SCAN+D3(BJ)
+NNP ωB97X-D3(BJ)
+ωB97X-D3(BJ)
+IS
+TS
+FS
+I
+TS2
+FS
+TS1
+IS
+g
+f
+0
+20
+40
+60
+80
+100
+120
+140
+Free energy [kJ mol-1]
+ML collective variables
+NNP SCAN+D3(BJ)
+FS
+TS
+IS
+FS
+TS
+IS
+i
+h
+TS
+IS
+FS
+I
+TS2
+FS
+TS1
+IS
+e
+d FAU (OOD)
+0
+20
+40
+60
+80
+100
+NNP SCAN+D3(BJ)
+SCAN+D3(BJ)
+NNP ωB97X-D3(BJ)
+ωB97X-D3(BJ)
+ΔNNP ωB97X-D3(BJ)
+Energy [kJ mol-1]
+TS
+IS
+FS
+IS
+TS
+FS
+a CHA (ID)
+b
+ΔNNP ωB97X-D3(BJ)
+c
+Free energy [kJ mol-1]
+Fig. 3 | Reaction path modeling using Δ-learning and ML collective variables.
+Reaction path modeling for an (Δ)NNP in-domain (ID) case: a proton jump in CHA
+(a–c); and two out-of-domain (OOD) cases: a proton jump (d, f, h) and an Al–O(H)
+bond dissociation (e, g, i) in FAU. a, d, e Atomic structures along the reaction path
+(Si: yellow, Al: gray, O: red, H: white). b, f, g Static (Δ)NNP simulations and
+corresponding DFT energies for the NNP baseline level (SCAN+D3(BJ)) and the
+ΔNNP level (ωB97X-D3(BJ)). c, e, f Estimated free energy proﬁles using a standard
+collective variable CVd (see “Methods” section) for CHA and using ML collective
+variables for FAU.
+Article
+https://doi.org/10.1038/s41467-024-48609-2
+Nature Communications|   (2024) 15:4215 
+7

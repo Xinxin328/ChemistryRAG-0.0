@@ -1,0 +1,79 @@
+conditions based on PRE data33. We then calculated the fraction of time
+that the proteins were bound in the simulations (Fig. 5a). Again
+λPP = 0.88 gave comparable results to our previously published simu-
+lations with λPW = 1.10. The results show that unmodiﬁed Martini 3
+overestimates the self-association of IDPs, and that both rescaling
+approaches result in lowered self-association and therefore better
+agreement with experiments. However, none of the force ﬁelds give
+rise to a clear distinction between the FUS LCD and the three IDPs
+which should not self-associate, suggesting that Martini 3 does not
+properly capture speciﬁcity in IDP-IDP interactions.
+To investigate further how well speciﬁc interactions between
+copies of the FUS LCD were captured, we calculated intermolecular
+PRE data from our simulations for direct comparison with the experi-
+mental PRE data33 (Fig. 5b-c). Simulations with λPP = 0.88 and λPW = 1.10
+produce similar PREs when calculated with the spin-labels at residue 16
+and residue 142, but we observed some discrepancy between the two
+force ﬁelds for PREs calculated with the spin-label at residue 86. These
+differences could be due to a true difference between the force ﬁelds,
+but may also be due to lack of convergence on the protein-protein
+contacts, as the bound state is not very populated in the simulations.
+Both λPP = 0.88 and λPW = 1.10 show slight improvement over unmo-
+diﬁed Martini 3 based on the χ2
+r to the experimental PRE data, but none
+of the force ﬁelds fully capture the variation in interactions across the
+sequence. For example, interactions with the N-terminal region seem
+to be underestimated with the rescaled force ﬁelds based on the PRE
+data with the spin-label at residue 16, while the interactions with the
+central region seem to be overestimated with the unmodiﬁed force
+ﬁeld based on the PRE data with the spin-label at residue 86. The
+interpretation of the results is complicated by the fact that the rota-
+tional correlation time, τc, providing the best ﬁt to the experimental
+data is lower for the unmodiﬁed force ﬁeld (1 ns), than for λPW = 1.10
+(8 ns) and λPP = 0.88 (9 ns), suggesting that the ﬁt of τc is absorbing
+some of the true difference between the force ﬁelds. Overall, the
+comparison with intermolecular PRE data for the FUS LCD is consistent
+with an improvement in the overall strength of IDP-IDP interactions,
+but a remaining lack of interaction speciﬁcity with the rescaled force
+ﬁelds. The results also show that rescaling protein-protein interactions
+gives as good or better agreement with the intermolecular PRE data
+when compared with our previous approach of rescaling protein-water
+interactions.
+Rescaling protein-water interactions for backbone beads only
+While the overall agreement with SAXS experiments was improved for
+almost all proteins when rescaling protein-protein or protein-water
+interactions, some proteins were still too expanded or compact with
+respect to the experimental Rg, suggesting that some sequence-
+speciﬁc effects on compaction were not fully captured. We reasoned
+that sequence-speciﬁc effects on the ensemble properties would
+possibly be better captured if we rescaled only the interactions
+between the protein backbone and water; this approach could lead to
+the desired expansion of the proteins while retaining the interactions
+of the amino acid side chains as originally parameterized. We therefore
+Fig. 3 | Agreement between simulations and SAXS data for multidomain pro-
+teins. Mean radii of gyration (Rg) calculated from simulations plotted against Rg
+determined from Guinier ﬁts to SAXS data for (a) simulations with unmodiﬁed
+Martini 3, (b) simulations with protein-water interactions in Martini 3 rescaled by
+λPW = 1.10, and (c) simulations with protein-protein interactions in Martini 3
+rescaled by λPP = 0.88. Error bars on the experimental Rg-values were determined
+using Atsas AUTORG and represent a ﬁtting error from the Guinier ﬁt plus a stan-
+dard deviation over possible selections of the Guinier region. The diagonal is shown
+as a dashed line and a linear ﬁt with intercept 0 weighted by experimental errors is
+shown as a solid line. Pearson correlation coefﬁcients (rP) with standard error of the
+mean from bootstrapping with 9999 resamples are shown on the plots. d Reduced
+χ2 to experimental SAXS intensities given by SAXS intensities calculated from
+unmodiﬁed Martini 3 simulations (blue) and Martini 3 simulations with protein-
+water interactions rescaled by λPW = 1.10 (orange) or protein-protein interactions
+rescaled by λPP = 0.88 (green). Mean and standard error of the mean over all 15
+proteins are shown on the plot. Note the logarithmic scale for χ2
+r . e Representative
+conformation of TIA1 with an Rg corresponding to the average Rg in (blue) simu-
+lations with unmodiﬁed Martini 3, (orange) simulations with protein-water inter-
+actions in Martini 3 rescaled by λPW = 1.10, and (green) simulations with protein-
+protein interactions in Martini 3 rescaled by λPP = 0.88. Simulations of hnRNPA1,
+hisSUMO-hnRNPA1 and TIA1 with λPW = 1.10 were taken from Thomasen et al.7.
+Source data are provided as a Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Nature Communications|   (2024) 15:6645 
+4

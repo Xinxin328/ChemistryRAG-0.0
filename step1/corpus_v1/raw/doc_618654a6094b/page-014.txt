@@ -1,0 +1,131 @@
+so viewing multiple embeddings obtained with diﬀerent
+perplexity values is quite common.106
+In MRSE, we circumvent the issue of selecting the Gaussian
+bandwidths or the perplexity value by employing a multiscale
+representation of feature space. Instead of a single Gaussian
+kernel, we use a Gaussian mixture where each term has its
+bandwidths optimized for a diﬀerent perplexity value. We
+perform this procedure in an automated way by employing a
+range of perplexity values representing several length scales. This
+mixture representation allows describing both the local and
+global characteristics of the underlying data topography. The
+multiscale nature of MRSE makes the method particularly
+suitable for tackling complex systems, where the free energy
+landscape consists of several metastable states of diﬀerent sizes
+and shapes. However, as we have seen in Section 4.3, also model
+systems may exhibit such complex behavior.
+Employing nonlinear dimensionality reduction methods is
+particularly problematic when considering training data
+obtained from enhanced sampling simulations. In this case,
+the feature samples are drawn from a biased probability
+distribution, and each feature sample carries a statistical weight
+that we need to take into account. In MRSE, we take the weights
+into account when selecting the representative feature samples
+(i.e., landmarks) for the training. For this, we introduce a weight-
+tempered selection scheme that allows us to obtain landmarks
+that strike a balance between equilibrium distribution and
+capturing important metastable states lying higher in free
+energy. This weight-tempered random sampling method
+depends on a tempering parameter α that allows us to tune
+between obtaining equilibrium and biased distribution of
+landmarks. This parameter is case-dependent and similar in
+spirit to the bias factor γ in WT-MetaD. Generally, α should be
+selected so that every crucial metastable state is densely
+populated. However, α should not be too large, as it may result
+in including feature samples from unimportant higher-lying free
+energy regions.
+The weight-tempered random sampling algorithm is inspired
+by and bears a close resemblance to the WT-FPS landmark
+selection algorithm, introduced by Ceriotti et al.73 For small
+values of the tempering parameter α, both methods give similar
+results, as discussed in Section 4.2. The main diﬀerence between
+the algorithms lies in the limit α →∞. In weight-tempered
+random sampling, we obtain a landmark distribution that is the
+same as the biased distribution from the enhanced sampling
+simulation. On the other hand, WT-FPS results in landmarks
+that are sampled uniformly distributed from the simulation data
+set. Due to usage of FPS107 in the initial stage, WT-FPS is
+computationally more expensive. Thus, as we are interested in a
+landmark selection obtained using smaller values of α and do not
+want uniformly distributed landmarks, we prefer weight-
+tempered random sampling.
+The landmarks obtained with weight-tempered random
+sampling still carry statistical weights that can vary considerably.
+Thus, we also incorporate the weights into the training by
+employing a reweighted feature pairwise probability distribu-
+tion. To test the eﬀect of this reweighting, we constructed MRSE
+embeddings without including the weights in the training. Then,
+we only take the weights into account during the landmark
+selection. For alanine dipeptide, the reweighted MRSE
+embeddings are more consistent and slightly better than the
+not-reweighted ones. For the more challenging alanine
+tetrapeptide case, both the reweighted and not-reweighted
+embeddings capture all the metastable states. However, we can
+observe that the reweighted embedding has a better visual
+separation of states. Thus, we can conclude from these two
+systems that employing a reweighted feature pairwise proba-
+bility distribution is beneﬁcial or even essential, especially when
+considering more complex systems. Nevertheless, this is an issue
+that we need to consider further in future work.
+Finally, we have implemented the MRSE method and weight-
+tempered random sampling in the open-source PLUMED library
+for enhanced sampling and free energy computation.9,60 Having
+MRSE integrated into PLUMED is of signiﬁcant advantage. We can
+use MRSE with the most popular MD codes and learn CVs in
+postprocessing and on the ﬂy during a molecular simulation.
+Furthermore, we can employ the learned CVs with the various
+CV-based enhanced sampling methods implemented in PLUMED.
+We will make our code publicly available under an open-source
+license by contributing it as a module called LowLearner to the
+oﬃcial PLUMED repository in the future. In the meantime, we
+release an initial implementation of LowLearner with our data.
+The archive of our data is openly available at Zenodo81 (DOI:
+10.5281/zenodo.4756093).
+PLUMED input ﬁles and scripts
+required to replicate the results are available from the PLUMED
+NEST60 under plumID:21.023 at https://www.plumed-nest.
+org/eggs/21/023/.
+■ASSOCIATED CONTENT
+*
+sı Supporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acs.jpca.1c02869.
+Entropy of the reweighted feature pairwise probability
+distribution; KL divergence loss for a full set of training
+data; description of WT-FPS; eﬀective landmark CV
+distribution for weight-tempered random sampling;
+details about the clustering used in Figure 7; bandwidth
+values for KDE; loss function learning curves; additional
+embeddings for the Müller-Brown potential; feature
+preprocessing in alanine dipeptide system; alanine
+dipeptide embeddings for diﬀerent values of α in
+weight-tempered random sampling; alanine dipeptide
+embeddings for α = 2 in WT-FPS; alanine dipeptide
+embeddings for diﬀerent random seed values; and
+convergence of alanine tetrapeptide simulations (PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+Jakub Rydzewski −Institute of Physics, Faculty of Physics,
+Astronomy and Informatics, Nicolaus Copernicus University,
+87-100 Torun, Poland;
+orcid.org/0000-0003-4325-4177;
+Email: jr@ﬁzyka.umk.pl
+Omar Valsson −Max Planck Institute for Polymer Research,
+Mainz D-55128, Germany;
+orcid.org/0000-0001-7971-
+4767; Email: valsson@mpip-mainz.mpg.de
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acs.jpca.1c02869
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+We want to thank Ming Chen (UC Berkeley) and Gareth
+Tribello (Queen’s University Belfast) for valuable discussions
+and Robinson Cortes-Huerto, Oleksandra Kukharenko, and
+Joseph F. Rudzinski (Max Planck Institute for Polymer
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6299

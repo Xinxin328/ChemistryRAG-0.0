@@ -1,0 +1,115 @@
+{
+ "page": {
+  "doc_id": "doc_8e13fbc56035",
+  "pdf_page": 4,
+  "image": "step1/pilot_v3/review_images/doc_8e13fbc56035-p004.png",
+  "printed_page": 4,
+  "layout": "two_column",
+  "visual_anchor": "Table 1 in a boxed panel with beige title band top-left; Fig. 2 two stacked bar charts in left column: (a) red/blue volumetric error with one negative blue bar for ZIF-90, (b) red/blue/gray binding energies; two-line display Eq. (1) top right",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Table 1 (b041 caption, b042-b044 cells, b045 footnote) is not registered in tables.jsonl (file is empty for this document); b042/b043 are unflagged body_candidate.",
+   "Eq. (1) is split across b002/b003; the text layer uses ¼ (=), þ (+), ´ (×), ð/Þ (parentheses) and ASCII control chars 0x01-0x05 for the leading minus and the large parentheses.",
+   "b004 inline definitions of the E(...) terms carry control chars 0x04/0x05; held under the control-char rule.",
+   "Fig. 2 internal text (34 segments: ticks, legends, axis titles, panel letters, MOF names) is labelled body_candidate; all are figure_text. Ticks '-2'/'-4' keep a hyphen-minus.",
+   "Reading order: Table 1, Fig. 2 internals, Fig. 2 caption, left-column text, then right column. Tick order inside Fig. 2 is scrambled but irrelevant (excluded)."
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 1",
+    "segments": ["doc_8e13fbc56035:p004:b042", "doc_8e13fbc56035:p004:b043", "doc_8e13fbc56035:p004:b044"],
+    "complete": true,
+    "structure_ok": true,
+    "values_match_image": true,
+    "note": "3 methods x 3 directions; header 'Activation energy (eV)' plus [111]/[101]/[100]; body rows are a clean label + 3-value sequence in b044; en-dash cells for PFP (MD) [101]/[100] match the image. Caption b041 and footnote b045 are judged as captions."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Eq.1",
+    "segments": ["doc_8e13fbc56035:p004:b002", "doc_8e13fbc56035:p004:b003"],
+    "defects": ["formula_not_transcribed", "math_glyph_unresolved", "minus_sign_lost"],
+    "note": "Mean water binding energy ΔE. The leading minus after '=' is control char 0x02 in b002; large parentheses are control chars 0x01/0x03/0x04/0x05; label '(1)' appears as 'ð1Þ' inside b003."
+   }
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p004-01.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p004-02.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p004-03.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p004-04.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p004-05.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p004-06.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p004-07.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "table_not_detected",
+    "segments": ["doc_8e13fbc56035:p004:b041", "doc_8e13fbc56035:p004:b042", "doc_8e13fbc56035:p004:b043", "doc_8e13fbc56035:p004:b044", "doc_8e13fbc56035:p004:b045"],
+    "finding": "Table 1 (activation energies, 3 rows x 3 directions) is absent from tables.jsonl; header segments b042/b043 have no table flag and role body_candidate."
+   },
+   {
+    "kind": "formula_text_loss",
+    "segments": ["doc_8e13fbc56035:p004:b002", "doc_8e13fbc56035:p004:b003"],
+    "finding": "Display Eq. (1) is split over two body_candidate segments. The leading minus of '−E(MOF + N_H2O × H2O)' is an unreadable control char 0x02; '=', '+', '×' and parentheses are substituted by ¼, þ, ´, ð/Þ; the equation number is embedded as 'ð1Þ'."
+   },
+   {
+    "kind": "role_error",
+    "segments": ["doc_8e13fbc56035:p004:b006", "doc_8e13fbc56035:p004:b007", "doc_8e13fbc56035:p004:b008", "doc_8e13fbc56035:p004:b009", "doc_8e13fbc56035:p004:b010", "doc_8e13fbc56035:p004:b011", "doc_8e13fbc56035:p004:b012", "doc_8e13fbc56035:p004:b013", "doc_8e13fbc56035:p004:b014", "doc_8e13fbc56035:p004:b015", "doc_8e13fbc56035:p004:b016", "doc_8e13fbc56035:p004:b017", "doc_8e13fbc56035:p004:b018", "doc_8e13fbc56035:p004:b019", "doc_8e13fbc56035:p004:b020", "doc_8e13fbc56035:p004:b021", "doc_8e13fbc56035:p004:b022", "doc_8e13fbc56035:p004:b023", "doc_8e13fbc56035:p004:b024", "doc_8e13fbc56035:p004:b025", "doc_8e13fbc56035:p004:b026", "doc_8e13fbc56035:p004:b027", "doc_8e13fbc56035:p004:b028", "doc_8e13fbc56035:p004:b029", "doc_8e13fbc56035:p004:b030", "doc_8e13fbc56035:p004:b031", "doc_8e13fbc56035:p004:b032", "doc_8e13fbc56035:p004:b033", "doc_8e13fbc56035:p004:b034", "doc_8e13fbc56035:p004:b035", "doc_8e13fbc56035:p004:b036", "doc_8e13fbc56035:p004:b037", "doc_8e13fbc56035:p004:b038", "doc_8e13fbc56035:p004:b039"],
+    "finding": "Fig. 2 internal text (ticks, legends, axis titles, panel letters, MOF category labels) is labelled body_candidate; it is figure text."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "Supplementary Note 16 (details of MC moves)", "segment_id": "doc_8e13fbc56035:p004:b005"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_8e13fbc56035:p004:b041", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Table 1 caption matches crop: 'Activation energies for lithium diffusion through LiFeSO4F at the dilution limit (i.e., through FeSO4F)'; subscript 4 flattened."},
+  {"segment_id": "doc_8e13fbc56035:p004:b042", "decision": "approved", "content_kind": "table_content", "defects": [], "caveats": [], "table_ref": "Table 1", "basis": "Table 1 header row 'Method' / 'Activation energy (eV)' matches crop; unit eV in the header verified."},
+  {"segment_id": "doc_8e13fbc56035:p004:b043", "decision": "approved", "content_kind": "table_content", "defects": [], "caveats": [], "table_ref": "Table 1", "basis": "Table 1 sub-header with the three direction columns [111], [101], [100] matches crop, in order."},
+  {"segment_id": "doc_8e13fbc56035:p004:b044", "decision": "approved", "content_kind": "table_content", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": "Table 1", "basis": "Three body rows as a clean label + 3-value sequence; all nine cells match the 300-dpi crop: DFT 0.208/0.700/0.976, PFP (NEB) 0.214/0.677/1.015, PFP (MD) 0.202/–/–. 'DFT30' has citation 30 glued on."},
+  {"segment_id": "doc_8e13fbc56035:p004:b045", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "Table 1 footnote matches crop: DFT values 'without Hubbard U corrections32', 'Muller et al.', 'activation energies30'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b038", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Panel letter '(a)' of Fig. 2."},
+  {"segment_id": "doc_8e13fbc56035:p004:b026", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a y-axis tick '8'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b036", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a legend entry 'PFP'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b035", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a rotated y-axis title 'Relative volumetric error (%)'; the text layer has control char 0x02 in place of the 'ti' ligature ('Rela<0x02>ve'). Figure text, so excluded."},
+  {"segment_id": "doc_8e13fbc56035:p004:b025", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a y-axis tick '6'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b037", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a legend entry 'PFP+D3'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b024", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a y-axis tick '4'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b023", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a y-axis tick '2'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b022", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a y-axis tick '0'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b021", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a y-axis tick '-2'; the minus is visible on the crop and kept as an ASCII hyphen."},
+  {"segment_id": "doc_8e13fbc56035:p004:b020", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a y-axis tick '-4'; minus kept as an ASCII hyphen."},
+  {"segment_id": "doc_8e13fbc56035:p004:b032", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a rotated x-axis category label 'MOF-74-Co'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b033", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a rotated x-axis category label 'MOF-74-Ni'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b027", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a rotated x-axis category label 'MOF-5'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b028", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a rotated x-axis category label 'Cu-BTC'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b029", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a rotated x-axis category label 'ZIF-90'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b030", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a rotated x-axis category label 'MIL-53-Al'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b031", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a rotated x-axis category label 'MOF-74-Mg'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b034", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2a rotated x-axis category label 'MOF-74-Zn'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b039", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Panel letter '(b)' of Fig. 2."},
+  {"segment_id": "doc_8e13fbc56035:p004:b016", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b y-axis tick '1.0'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b019", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b legend 'PFP / PFP+D3 / Ref'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b015", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b y-axis tick '0.9'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b014", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b y-axis tick '0.8'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b018", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b rotated y-axis title 'Binding energy (eV)'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b013", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b y-axis tick '0.7'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b012", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b y-axis tick '0.6'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b011", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b y-axis tick '0.5'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b010", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b y-axis tick '0.4'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b009", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b y-axis tick '0.3'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b008", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b y-axis tick '0.2'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b007", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b y-axis tick '0.1'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b006", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b y-axis tick '0.0'."},
+  {"segment_id": "doc_8e13fbc56035:p004:b017", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 2b x-axis category labels Cu-BTC, MOF-74-Mg, -Co, -Ni, -Zn."},
+  {"segment_id": "doc_8e13fbc56035:p004:b040", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Fig. 2 caption matches crop: panel a relative cell-volume error, panel b 'Mean binding energies of H2O molecules' with PFP, PFP+D3 and reference values from DFT."},
+  {"segment_id": "doc_8e13fbc56035:p004:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "superscript_citation_merged", "line_end_hyphen_retained"], "table_ref": null, "basis": "Left-column paragraph matches crop: 'DOBDC = 2,5-dioxido-1,4-benzenedicarboxylate)37', 'annealing at 200 °C', '(Cu3(BTC)2, where BTC = benzene-1,3,5-tricarboxylate)39'. It ends with hyphenated 'Cu-', continued in b001."},
+  {"segment_id": "doc_8e13fbc56035:p004:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Right-column top lines match crop ('BTC contains a copper-oxide node linked by BTC' ... 'The mean binding energy of a water molecule is given by'). This is the lead-in to Eq. (1) and contains no math."},
+  {"segment_id": "doc_8e13fbc56035:p004:b002", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved", "minus_sign_lost"], "caveats": [], "table_ref": null, "basis": "First line of display Eq. (1). The image shows a leading minus after '=' ('ΔE = −E(MOF + N_H2O × H2O)/N_H2O'). The text has '¼' for =, control char 0x02 at the minus, 'þ' for +, '´' for ×, and control chars 0x01/0x03 for the big parentheses."},
+  {"segment_id": "doc_8e13fbc56035:p004:b003", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Second line of Eq. (1), '+E(MOF)/N_H2O + E(H2O),' with equation number (1). The text 'þE MOF / ð / Þ=NH2O þ E H2O' has control chars 0x04/0x05 for the large parentheses and 'ð1Þ' for the label."},
+  {"segment_id": "doc_8e13fbc56035:p004:b004", "decision": "hold", "content_kind": "body_text", "defects": ["math_glyph_unresolved"], "caveats": ["sub_superscript_flattened", "line_end_hyphen_retained"], "table_ref": null, "basis": "Prose after Eq. (1) otherwise matches crop ('18 for all cases', 'more than 10%', 'PFP+D3', vdw-DF, PBE). But the inline definitions E(MOF + N_H2O × H2O), E(MOF) and E(H2O) use ð/Þ/þ/´ substitutes, and control chars 0x04/0x05 stand in for the E(H2O) parentheses, so it cannot be approved under the control-char rule."},
+  {"segment_id": "doc_8e13fbc56035:p004:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "superscript_citation_merged", "ligature_or_spacing"], "table_ref": null, "basis": "Cu–Au section matches crop: '4 × 4 × 4 unit cells', '300–400 K for CuAu3, 800–900 K for CuAu, and 600–700 K for Cu3Au', 'alcohol40–42', 'Supplementary Note 16'. Justified spacing splits 'wide / composition / range'."}
+ ]
+}

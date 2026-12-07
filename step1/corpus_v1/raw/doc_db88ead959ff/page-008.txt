@@ -1,0 +1,178 @@
+requires the knowledge of EPI on very ﬁne electron and phonon meshes to reach
+the convergence. This becomes a viable option only recently owing to the devel-
+opment of Wannier function-based interpolation scheme for EPI23. We have used
+the EPW package38 to interpolate electron–phonon coupling matrices, based on
+the electronic information obtained as explained above, as well as the phonon
+information calculated on a 6 × 6 × 6 q-mesh (including phonon dispersion and
+perturbed potential - ∂qλV in the coupling matrix). The quantities needed for
+transport calculations—electron energies, phonon frequencies, and
+electron–phonon couplings—are then mapped to much ﬁner meshes through the
+real-space Wannier functions. We have checked that the mapped quantities agree
+well with the directly calculated values from DFT (Supplementary Fig. 11). The ﬁne
+meshes we used for the transport property calculations are given in Supplementary
+Table 2. This method readily leads to EPI on ﬁne meshes without incurring much
+computational burden, thereby largely accelerating the calculation. The electron
+scattering rates are calculated by summing over all possible scattering channels
+based on a tetrahedral integration method39.
+Given the electron relaxation times, the electron transport properties can be
+derived from the Boltzmann transport equation31:
+σ ¼
+e2
+3ΩNk
+X
+kn
+v2
+knτkn  ∂fkn
+∂E
+
+
+ð6Þ
+S ¼
+e
+3σΩNkT
+X
+kn
+ðEkn  μÞv2
+knτkn  ∂fkn
+∂E
+
+
+ð7Þ
+where e is the electronic charge, Ω is the unit cell volume, Nk is the number of
+points for the electron mesh, vkn is the group velocity of electron, and μ is the
+Fermi level. With these, the power factor σS2 is readily calculated. A prototypical
+temperature dependence of the electron mobility is given in Supplementary Fig. 13,
+where we show that it is not convincing enough to conclude whether the electron
+scattering is acoustic phonon or optical phonon dominated by just examining the
+temperature dependence. For a more realistic estimation of the transport properties
+(e.g., mobility and power factor), we have added the effects due to polar
+interaction40,41 and the carrier screening based on analytic models (Supplementary
+Note 2). The electron-impurity scattering is also considered using the Brooks-
+Herring model42 (Supplementary Note 1), which considers the long-range
+Coulomb ﬁeld induced by the ionized impurity, but neglects the short range
+interactions due to distortions around the impurity. We also note that the impurity
+scattering can also cause the optimal power factor to show a peak with respect to
+the temperature increase (Supplementary Fig. 14), which is often observed in
+experiments.
+For thermal conductivity calculations, we ﬁrst calculate phonon relaxation
+times based on the three-phonon scattering processes, which are characterized by
+the anharmonic force constants (we restrict to third-order force constants in our
+study). The harmonic and third-order force constants are ﬁtted together based on
+ﬁrst principles calculations that yield forces acting on different atoms for different
+sets of displacements in a supercell (2 × 2 × 2 conventional unit cells, 96 atoms).
+The harmonic force constants provide the phonon dispersion while the third-order
+force constants are used to calculate the phonon relaxation times τqλ. Given these,
+the thermal conductivity is obtained as
+κph ¼
+1
+3ΩNq
+X
+qλ
+v2
+qλτqλhωqλ
+∂nqλ
+∂T
+ð8Þ
+where ħ is the reduced Planck constant and vqλ is the phonon group velocity. For
+thermal conductivity we have neglected the alloying or impurity scattering effects,
+because they generally depend on the composition and vary from case to case.
+Nonetheless, inclusion of these effects lowers the thermal conductivity, which will
+make the thermoelectric efﬁciency even higher. We have compared our results with
+past ﬁrst principles simulations43 and the thermal conductivity values are
+comparable (Supplementary Table 3). More calculation details can be found in
+Supplementary Note 1.
+Material fabrication and characterization. We prepared the n-type ZrCo0.9-
+Ni0.1Bi and p-type ZrCoBi0.8Sn0.2 samples using ball-milling method. Pure ele-
+ments (Zr 99.2%, Co 99.8%, Bi 99.999%, Sn 99.8%, and Ni 99.7%, Alfa Aesar) were
+loaded in a stainless steel jar according to the stoichiometry and ball milled (SPEX
+8000 M Mixer/Mill) for 20 h. The ball milled powder were then compressed to disk
+shape by a direct current hot pressing process at about 900 °C for 5 min under 50
+MPa.
+Phase identiﬁcation of the samples (Supplementary Fig. 8) were carried out by
+X-ray diffraction (XRD) on a PANalytical multipurpose diffractometer with an
+X’Celerator detector (PANalytical X’Pert Pro). The electrical conductivity and
+Seebeck coefﬁcient were measured using a commercial (ZEM-3, ULVAC) system
+under a helium atmosphere at varying temperatures (Supplementary Fig. 9). The
+power factors are then calculated based on these measured data, with the maximal
+values for the n-type and p-type samples reaching ~30 µW cm−1 K−2 and ~40 µW
+cm−1 K−2, respectively.
+Data availability. The data that support the ﬁndings of this study are available
+from the corresponding authors on reasonable request.
+Received: 8 September 2017 Accepted: 16 March 2018
+References
+1.
+Rode, D. L. Electron transport in InSb, InAs, and InP. Phys. Rev. B 3,
+3287–3299 (1971).
+2.
+Geim, A. K. & Novoselov, K. S. The rise of graphene. Nat. Mater. 6, 183–191
+(2007).
+3.
+Borisenko, S. et al. Experimental realization of a three-dimensional Dirac
+semimetal. Phys. Rev. Lett. 113, 027603 (2014).
+4.
+Liu, Z. K. et al. A stable three-dimensional topological Dirac semimetal
+Cd3As2. Nat. Mater. 13, 677–681 (2014).
+5.
+Neupane, M. et al. Observation of a three-dimensional topological Dirac
+semimetal phase in high-mobility Cd3As2. Nat. Commun. 5, 3786 (2014).
+6.
+Ziman. J. M. Electrons and Phonons: The Theory of Transport Phenomena in
+Solids (Clarendon Press, Oxford, 1960).
+7.
+Bardeen, J., Cooper, L. & Schrieffer, J. Theory of superconductivity. Phys. Rev.
+108, 1175–1204 (1957).
+8.
+Coropceanu, V. et al. Charge transport in organic semiconductors. Chem. Rev.
+107, 926–952 (2007).
+9.
+Snyder, G. J. & Toberer, E. S. Complex thermoelectric materials. Nat. Mater. 7,
+105–114 (2008).
+10. Bell, L. E. Cooling, heating, generating power, and recovering waste heat with
+thermoelectric systems. Science 321, 1457–1461 (2008).
+11. Hochbaum, A. I. et al. Enhanced thermoelectric performance of rough silicon
+nanowires. Nature 451, 163–167 (2008).
+12. Poudel, B. et al. High-thermoelectric performance of nanostructured bismuth
+antimony telluride bulk alloys. Science 320, 634–638 (2008).
+13. Biswas, K. et al. High-performance bulk thermoelectrics with all-scale
+hierarchical architectures. Nature 489, 414–418 (2012).
+14. Heremans, J. P. et al. Enhancement of thermoelectric efﬁciency in PbTe by
+distortion of the electronic density of states. Science 321, 554–557 (2008).
+15. Pei, Y. et al. Convergence of electronic bands for high performance bulk
+thermoelectrics. Nature 473, 66–69 (2011).
+16. Tang, Y. et al. Convergence of multi-valley bands as the electronic origin of
+high thermoelectric performance in CoSb3 skutterudites. Nat. Mater. 14,
+1223–1228 (2015).
+17. Shi, H., Parker, D., Du, M. -H. & Singh, D. J. Connecting thermoelectric
+performance and topological-insulator behavior: Bi2Te3 and Bi2Te2Se from
+ﬁrst principles. Phys. Rev. Appl. 3, 014004 (2015).
+18. Sun, P. et al. Large Seebeck effect by charge-mobility engineering. Nat.
+Commun. 6, 7475 (2015).
+19. Zeier, W. G. et al. Engineering half-Heusler thermoelectric materials using
+Zintl chemistry. Nat. Rev. Mater. 1, 16032 (2016).
+20. He, R. et al. Achieving high power factor and output power density in p-type
+half-Heuslers Nb1-xTixFeSb. Proc. Natl Acad. Sci. 113, 13576–13581 (2016).
+21. Gautier, R. et al. Prediction and accelerated laboratory discovery of previously
+unknown 18-electron ABX compounds. Nat. Chem. 7, 308–316 (2015).
+22. Yang, J. et al. Evaluation of half-Heusler compounds as thermoelectric
+materials based on the calculated electrical transport properties. Adv. Funct.
+Mater. 18, 2880–2888 (2008).
+23. Giustino, F. Electron-phonon interactions from ﬁrst principles. Rev. Mod.
+Phys. 89, 015003 (2017).
+24. Cardona, M. & Christensen, N. E. Acoustic deformation potentials and
+heterostructure band offsets in semiconductors. Phys. Rev. B 35, 6182–6194
+(1987).
+25. Xie, H. et al. The intrinsic disorder related alloy scattering in ZrNiSn half-
+Heusler thermoelectric materials. Sci. Rep. 4, 6888 (2014).
+26. Bardeen, J. & Shockley, W. Deformation potentials and mobilities in non-
+polar crystals. Phys. Rev. 80, 72–80 (1950).
+27. Miessler, G. L. & Tarr, D. A. Inorganic Chemistry (Pearson Prentice Hall, New
+Jersey, 2004).
+28. Hoffmann, R. Solids and Surfaces: A Chemist’s View of Bonding in Extended
+Structures (VCH Publishers, New York, 1988).
+29. Pulikkotil, J. J. et al. Doping and temperature dependence of thermoelectric
+properties in Mg2(Si,Sn). Phys. Rev. B 86, 155204 (2012).
+ARTICLE
+NATURE COMMUNICATIONS | DOI: 10.1038/s41467-018-03866-w
+8
+NATURE COMMUNICATIONS|  (2018) 9:1721 
+| DOI: 10.1038/s41467-018-03866-w| www.nature.com/naturecommunications

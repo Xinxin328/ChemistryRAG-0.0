@@ -1,0 +1,114 @@
+depending on the initial conﬁguration. These states are associated
+with different distortions of the lattice vectors (that are not
+symmetry invariants) and one can observe occasional transitions
+between them.
+Thus
+we
+can infer from
+Fig.
+1 that
+the
+phenomenology of the ferroelectric-paraelectric transition agrees
+well with the eight-site model. Under this model, the breakdown
+of ferroelectricity is characterized by thermal ﬂuctuations across
+cubic off-centered sites that restore, on average, the centrosym-
+metry of the Ti-displacements.
+Furthermore, we see that the action of a large isotropic
+pressure of 30 GPa in the cubic state fully restores the isotropy of
+the
+polarization
+densities
+(see
+Supplementary
+Fig.
+4)
+and
+generates a paraelectric BaTiO3 phase down to 0 K. This is
+consistent with the experimentally observed loss of ferroelec-
+tricity in BaTiO3 at high pressures87, as well as with the ﬂattening
+of the calculated PES 15,16, the disappearance of all unstable
+phonon modes of cubic BaTiO3, and the isotropic Ti-displacement
+distribution observed in Car-Parrinello MD simulations of cubic
+BaTiO3 under pressure20. This evidence strengthens the hypoth-
+esis that the ﬂuctuations of the unit-cell polarization between
+preferential orientations act as a microscopic precursor of the
+macroscopic ferroelectricity of the material.
+Moreover, the emergence of a ferroelectric state is facilitated by
+the presence of spatial and directional correlations across the
+structures, which have been proposed to explain X-ray diffraction
+results10,88 and directly observed in ref. 89, with further evidence
+from ﬁrst-principles calculations14,90,91.
+Figure 2 shows the extent and directionality of the spatial
+correlations (speciﬁcally, component-wise Pearson correlation
+coefﬁcients; see Supplementary Note 5 for the exact expres-
+sion) of the unit-cell dipoles correlated against a central
+reference cell in the cubic phase at 250 K. The correlations are
+not only large and slowly decaying—they extend well up to the
+edges of the 5 × 5 × 5 supercell—but they are highly direc-
+tional, with the slow decay taking place along the direction of
+the unit-cell dipole.
+It has long been assumed that these correlations arise from a
+combination of an Ising-like nearest-neighbor interaction with a
+long-range dipole–dipole interaction, as typiﬁed e.g., in the
+model Hamiltonian of ref. 22. Indeed, the authors of that study
+observed that the Coulomb interaction was critical for reprodu-
+cing the ferroelectric ground state in their model—when it was
+turned off, the ground state became antiferroelectric. However,
+our simulations show long-range correlations and a ferroelectric
+ground state even though the energy model itself is explicitly
+short-ranged—that is, the energy of an atom i is only sensitive to
+changes within a short-ranged, local environment of 5.5 Åof the
+atom (see Methods, subsection “Training the ML model for
+BaTiO3”)—making the correlations observed in our simulations
+an emergent phenomenon, not relying on the existence of any
+explicit long-ranged interaction. This range is sufﬁcient to
+capture short-range correlations between two neighboring Ti
+atoms, whose average distance in a typical MD run ﬂuctuates
+about ≈4.0 Å. Furthermore, we observe these correlations even
+in the disordered, cubic phase, in contrast e.g., to ref. 91, where
+the strongest correlations were observed only in the ordered
+phase (albeit in a different material, and where the phase
+transition was triggered not by temperature but by including
+quantum nuclear effects).
+Thus, our understanding of the nature of ferroelectricity in
+BaTiO3 must take into account these emergent, long-range
+correlations. We will see, for instance, how they give rise to
+spontaneous ferroelectric states—even in the absence of lattice
+distortions—in the following subsection. On the other hand,
+these correlations also hamper the statistical and simulation-cell
+size convergence of various quantities computed from statistical
+averages of the total dipole moment, as will be discussed in the
+subsection “Dielectric response of BaTiO3”.
+The microscopic mechanism of the ferroelectric transition
+A fundamental question that arises in relation to the structural
+transitions observed in perovskite ferroelectrics concerns the
+driving mechanism of the transitions. We have seen in the previous
+subsection that the presence of the ferroelectric behavior is
+accompanied by the onset of a macroscopic polarization, mostly
+driven by ordered displacements of the transition metal atoms and
+cell deformation. This indicates that reducing the temperature
+makes it energetically favorable to develop polarized states, even at
+the expense of an internal strain introduced by the subsequent cell
+deformation.
+One might, however, question whether it is the Ti off-centering
+or the cell deformation that drives this sequence of transitions or
+whether these distinct mechanisms are equally present and
+competing. To this end, ambient-pressure simulations of a
+4 × 4 × 4 cell over a wide range of temperatures (between 20
+and 250 K) were carried out in a restricted cubic geometry. The
+geometric constraint inhibits the structural distortions, making it
+Fig. 2
+Spatial correlations of the unit-cell dipoles computed on a
+5 × 5 × 5 supercell simulated at 250 K. a Slice at constant Z of the
+correlation of the X-component of the dipole of the unit-cell
+centered on one Ti-atom (circled in red) with the X-component of
+the dipole of every other Ti-centered cell. b 3D view of the dipole
+correlations for the lower half of the same 5 × 5 × 5 supercell; the full
+3 × 3 correlation tensor of each dipole with the central Ti-atom (red
+sphere) is shown as an ellipsoid, where the elongation along the
+Cartesian axes shows the presence of highly directional, needle-like
+correlations91.
+L. Gigli et al.
+4
+npj Computational Materials (2022)  209 
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences

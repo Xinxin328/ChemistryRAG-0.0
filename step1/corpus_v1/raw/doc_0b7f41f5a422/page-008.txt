@@ -1,0 +1,99 @@
+The λPP = 0.88 force ﬁeld provides the same Pearson correlations
+between experimental and simulation Rg as unmodiﬁed Martini 3,
+initially suggesting that there is no improvement in capturing relative
+protein-speciﬁc differences in Rg (Figs. 3-4). To test this for a series of
+similar proteins with systematic differences in sequence and structure,
+we ﬁrst selected the mTurq-GSX-mNeon proteins, for which the Rg
+should increase systematically with linker length. We calculated the
+Pearson correlation between simulation and experimental Rg-values
+for these proteins with the different force ﬁelds (Fig. 7a), and found
+that the simulations with unmodiﬁed Martini 3 only provide a small
+separation of the Rg-values as a function of linker length, and therefore
+give a Pearson correlation coefﬁcient with a high degree of uncertainty
+based on bootstrapping (rPearson = 0.6 ± 0.6), whilethe simulations with
+rescaled interactions allow for a clearer separation of Rg as a function
+of linker length (rPearson = 0.9 ± 0.1 for both λPW = 1.10 and λPP= 0.88).
+This result suggests that rescaling protein-water or protein-protein
+interactions allows for a higher sensitivity of ensemble properties to
+subtle changes in protein sequence and structure, such as differences
+in interdomain linker length.
+To further investigate the ability of Martini 3 with rescaled
+protein-protein interactions to capture more subtle sequence effects
+in IDPs, we performed simulations of six variants of the LCD of
+hnRNPA1, which have varied composition of charged and aromatic
+residues while retaining the length of the wild-type sequence54, using
+unmodiﬁed Martini 3 and Martini 3 with λPP = 0.88. We also performed
+simulations with λPP = 0.92, as this provided the optimal agreement
+with SAXS data for wild-type hnRNPA1 LCD. We compared the Rg cal-
+culated from the simulations with Rg values measured by SAXS for the
+six variants and wild-type. As expected based on the results presented
+above, we found that unmodiﬁed Martini 3 substantially under-
+estimates the Rg of all variants (Fig. 7b). While modifying protein-
+protein interactions by λPP = 0.88 gives the best results on average
+across all proteins we studied, it leads to a slight overestimation of the
+Rg for the wild-type and variants of the LCD from hnRNPA1 (Fig. 7b). If
+we instead select λPP = 0.92 as the value of λPP that gives the best result
+for the wild-type hnRNPA1 LCD (among the values that we examined)
+we—per construction—ﬁnd a more accurate level of expansion across
+the variants. Equally important, we found that unmodiﬁed Martini 3
+does not accurately capture the variation in Rg associated with the
+sequence
+variation
+(rPearson = –0.1 ± 0.5),
+while
+simulations
+with
+λPP = 0.92 and λPP = 0.88 result in a more accurate estimate of the effect
+of the sequence variation on the Rg values (rPearson = 0.7 ± 0.3 and
+rPearson = 0.9 ± 0.2 respectively). This result suggests that decreasing
+the strength of protein-protein interactions in Martini 3 improves the
+sensitivity of IDP ensemble properties to sequence variation.
+Comparison with high-resolution ensembles
+Next, we aimed to test the effect of our proposed force ﬁeld mod-
+iﬁcation by comparing our Martini 3 simulations with ensembles pro-
+duced
+by
+higher
+resolution
+models.
+First,
+we
+compared
+our
+simulations of α-synuclein with extensive atomistic MD simulations
+produced with state-of-the-art force ﬁelds. We used an ensemble
+similarity metric based on dimensionality reduction of the pairwise
+RMSD between ensemble conformers56,57 to quantitatively compare
+our unmodiﬁed and λPP = 0.88 Martini 3 simulations with atomistic
+simulations performed with the Amber03ws and Amber99SB-disp
+force ﬁelds58. We note that both Amber03ws and Amber99SB-disp
+produce ensembles of α-synuclein which are slightly too compact
+when compared with Rg from SAXS59, while the ensemble from our
+Martini 3 simulation with λPP = 0.88 is more expanded, in excellent
+agreement with SAXS. In spite of this discrepancy, the ensemble
+comparison shows that rescaling protein-protein interactions in Mar-
+tini 3 by λPP = 0.88 increases the similarity to the atomistic simulations
+with both Amber03ws and Amber99SB-disp (Table 1). Interestingly,
+the λPP = 0.88 Martini 3 simulation is more similar to both atomistic
+simulations than the atomistic simulations are to each other,
+Fig. 7 | Radii of gyration of mTurq-mNeon and hnRNPA1LCD variants. a Mean
+radii of gyration (Rg) calculated from simulations with unmodiﬁed Martini 3 (blue),
+Martini 3 with protein-water interactions rescaled by λPW = 1.10 (orange), and
+Martini 3 with protein-protein interactions rescaled by λPP = 0.88 (green) are plot-
+ted against Rg determined by SAXS for mTurquoise2 and mNeonGreen connected
+by a linker region with the insertion of 0, 8, 16, 24, 32, or 48 GS repeats30. Error bars
+on the experimental Rg-values were determined using Atsas AUTORG and represent
+a ﬁtting error from the Guinier ﬁt plus a standard deviation over possible selections
+of the Guinier region. b Rg calculated from simulations with unmodiﬁed Martini 3
+(blue) and Martini 3 with protein-protein interactions rescaled by λPP = 0.92 (pink)
+or λPP = 0.88 (green) are plotted against Rg determined by SAXS for wild-type
+hnRNPA1LCD and six sequence variants with varied composition of charged and
+aromatic residues54. Error bars on the experimental Rg-values represent the ﬁtting
+error of the molecular form factor model54,55. We show a zoom-in for each of the
+force ﬁelds along with the given Pearson correlation coefﬁcient with standard error
+of the mean from bootstrapping with 9999 resamples. Source data are provided as
+a Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Nature Communications|   (2024) 15:6645 
+8

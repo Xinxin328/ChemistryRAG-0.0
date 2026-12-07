@@ -1,0 +1,213 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" />
+  <meta name="readthedocs-addons-api-version" content="1"><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Convergence Issues &mdash; GPAW</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../_static/gpaw.css?v=36166303" />
+
+  
+    <link rel="shortcut icon" href="../_static/gpaw_favicon.ico"/>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=2688544c"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/js/theme.js"></script>
+    <script src="../_static/js/versions.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Restart files" href="restart_files.html" />
+    <link rel="prev" title="Band parallelization" href="parallel_runs/band_parallelization/band_parallelization.html" /> 
+<script async type="text/javascript" src="/_/static/javascript/readthedocs-addons.js"></script><meta name="readthedocs-project-slug" content="gpaw" /><meta name="readthedocs-version-slug" content="latest" /><meta name="readthedocs-resolver-filename" content="/documentation/convergence.html" /><meta name="readthedocs-http-status" content="200" /></head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            GPAW
+          </a>
+              <div class="switch-menus">
+                <div class="version-switch"></div>
+                <div class="language-switch"></div>
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../algorithms.html">Features and algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../install.html">Installation</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="documentation.html">Documentation</a><ul class="current">
+<li class="toctree-l2 current"><a class="reference internal" href="basic_usage.html">Basic usage</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="basic.html">Introduction</a></li>
+<li class="toctree-l3"><a class="reference internal" href="parallel_runs/parallel_runs.html">Parallel runs</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">Convergence Issues</a></li>
+<li class="toctree-l3"><a class="reference internal" href="restart_files.html">Restart files</a></li>
+<li class="toctree-l3"><a class="reference internal" href="newgpaw.html">“New GPAW”</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="advanced.html">Advanced topics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="theory.html">Theory</a></li>
+<li class="toctree-l2"><a class="reference internal" href="core.html">Introduction to GPAW internals</a></li>
+<li class="toctree-l2"><a class="reference internal" href="log-file.html">Reading GPAW’s log-file</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cmdline.html">Command line interface</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpu.html">GPU</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpu.html#module-gpaw.gpu">The gpaw.gpu module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpu.html#module-gpaw.gpu.cpupy">Fake cupy library</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpu.html#cupy-enabled-container-objects">CuPy enabled container objects</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpu.html#building-gpaw-with-magma-support">Building GPAW with MAGMA support</a></li>
+<li class="toctree-l2"><a class="reference internal" href="utilities/utilities.html">Utilities</a></li>
+<li class="toctree-l2"><a class="reference internal" href="utilities/utilities.html#module-gpaw.elf">Electron localization function (ELF)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reports_presentations_and_theses.html">Reports, presentations, and theses using gpaw</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorialsexercises/tutorialsexercises.html">Tutorials and exercises</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../setups/setups.html">Atomic PAW Setups</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../releasenotes.html">Release notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../gallery/gallery.html">Gallery</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ecosystem.html">GPAW ecosystem</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../contact.html">Contact</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../faq.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../devel/devel.html">Development</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../benchmarks/benchmarks.html">Perfomance index benchmarks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../summerschools/summerschools.html">Summer schools</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../workshops/workshops.html">Workshops</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../bugs.html">Bugs!</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../roadmap.html">Roadmap</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">GPAW</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div class=gpawtop>
+<a href=../genindex.html>index</a>
+| <a href=../py-modindex.html>modules</a>
+| <a href=https://gitlab.com/gpaw/gpaw>gitlab</a>
+
+| <a href="https://gitlab.com/gpaw/gpaw/blob/master/doc/documentation/convergence.rst">page source</a>
+
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="convergence-issues">
+<span id="convergence"></span><h1>Convergence Issues<a class="headerlink" href="#convergence-issues" title="Link to this heading"></a></h1>
+<p><em>Try to use default parameters for the calculator. Simple and often useful.</em></p>
+<p>Here you find a list of suggestions that should be considered when
+encountering convergence problems:</p>
+<ol class="arabic">
+<li><p>Make sure the geometry and spin-state is physically sound.</p>
+<p>Remember that ASE uses Ångström and not Bohr or nm.
+For spin polarized systems, make sure you have sensible initial magnetic
+moments. Don’t do spin-paired calculations for molecules with an odd
+number of electrons. Before performing calculations of isolated atoms
+see <a class="reference internal" href="../tutorialsexercises/basics/gettingstarted/gettingstarted.html#atomization-energy"><span class="std std-ref">Getting started with GPAW</span></a>.</p>
+</li>
+<li><p>Try tuning the mixer settings, while the defaults are designed
+to work great in many cases, tuning the mixer can improve convergence for
+certain systems.</p>
+<p>Example:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">mixer</span><span class="o">=</span><span class="p">{</span><span class="s1">'beta'</span><span class="p">:</span> <span class="mf">0.04</span><span class="p">,</span>  <span class="c1"># Reducing or increasing beta</span>
+       <span class="s1">'backend'</span><span class="p">:</span> <span class="s1">'msr1'</span><span class="p">,</span>  <span class="c1"># Try other mixing algorithms</span>
+       <span class="s1">'method'</span><span class="p">:</span> <span class="s1">'difference'</span><span class="p">,</span>  <span class="c1"># Changing the spin-driver</span>
+       <span class="s1">'nmaxold'</span><span class="p">:</span> <span class="mi">8</span><span class="p">,</span>  <span class="c1"># Reducing or increasing the history</span>
+       <span class="s1">'weight'</span><span class="p">:</span> <span class="mi">100</span><span class="p">,</span>  <span class="c1"># Changing the damping term}</span>
+</pre></div>
+</div>
+<p>Note that the above example show the possible changes to try, however, a
+combination of the above and default parameters is likely to be the
+optimimal choice for your system.</p>
+</li>
+<li><p>Solve the eigenvalue problem more accurately at each scf-step (PW- and
+FD-mode specific). This can be easily achieved by allowing the eigensolver
+more iterations per step <code class="docutils literal notranslate"><span class="pre">eigensolver={'niter':</span> <span class="pre">5}</span></code>.</p></li>
+<li><p>Use a smoother distribution function for the occupation numbers.</p>
+<p>Remember that for systems without periodic boundary conditions
+(molecules) the <a class="extlink-xkcd reference external" href="https://xkcd.com/2780">Fermi temperature</a> is set to zero by default.
+You might want to specify a finite Fermi temperature as described
+<a class="reference internal" href="basic.html#manual-occ"><span class="std std-ref">here</span></a> and check the convergence of
+the results with respect to the temperature!</p>
+</li>
+<li><p>Try adding more empty states.</p>
+<p>If you are specifying the <a class="reference internal" href="basic.html#manual-nbands"><span class="std std-ref">number of bands</span></a>
+manually, try to increase the number of empty states. You might also
+let GPAW choose the default number, which is in general large enough.</p>
+</li>
+<li><p>Use enough k-points.</p>
+<p>Try something like <code class="docutils literal notranslate"><span class="pre">kpts={'density':</span> <span class="pre">3.5}</span></code>
+(see <a class="reference internal" href="basic.html#manual-kpts"><span class="std std-ref">Brillouin-zone sampling</span></a>).</p>
+</li>
+<li><p>Don’t let your structure optimization algorithm take too large steps.</p></li>
+<li><p>Better initial guess for the wave functions.</p>
+<p>The initial guess for the wave functions is always calculated
+using the LCAO scheme, with a default single-zeta basis, i.e. one
+orbital for each valence electron.
+It is possible to use <code class="docutils literal notranslate"><span class="pre">basis='szp(dzp)'</span></code> to extract
+the single-zeta polarization basis set from the double-zeta
+polarization basis sets that are distributed together with
+the latest PAW datasets. You can also try to make a better initial guess
+by enlarging the <a class="reference internal" href="basic.html#manual-basis"><span class="std std-ref">Atomic basis set</span></a>. Note that you first need to generate
+the basis file, as described in <a class="reference internal" href="lcao/lcao.html#lcao"><span class="std std-ref">LCAO mode</span></a>.</p>
+<p>Warning: this may in some cases worsen the convergence, and improves
+it usually only when the number of empty states is significantly increased.</p>
+</li>
+</ol>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="parallel_runs/band_parallelization/band_parallelization.html" class="btn btn-neutral float-left" title="Band parallelization" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="restart_files.html" class="btn btn-neutral float-right" title="Restart files" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, GPAW developers.
+      <span class="lastupdated">Last updated on Wed, 02 Dec 2026 08:23:18.
+      </span></p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

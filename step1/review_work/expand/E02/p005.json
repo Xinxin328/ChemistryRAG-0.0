@@ -1,0 +1,70 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 5,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p005.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "Fig. 4 图注占 y 324.4—451.1 的横贯带：b002 左半（x 39.7—294.8）、b003 右半（x 306.1—561.3）；正文 b000 占左栏 x 39.7—294.9、y 477.4—742.7，b001 占右栏 x 306.1—561.4、y 477.0—742.7。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 4 图注被分栏拆成 b002（左栏，止于 \"...Martini 3 simulations with protein-water\"）与 b003（右栏，续 \"interactions rescaled by λPW = 1.10...\"）。",
+   "b000 自上一页续排，句首 \"performed simulations of our set of IDPs and multidomain proteins...\"。",
+   "b001 末句 \"...a very modest effect on small\" 悬置，续到下一页。",
+   "b001 内 \"thatchanges\" 缺空格，属 spacing 问题。",
+   "b003 末尾的 \"Source data are provided as a Source Data file.\" 是数据可用性语句，并在图注块内。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Source Data file",
+    "segment_id": "doc_0b7f41f5a422:p005:b003"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p005:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Fig. 4 图注左半逐字完整：\"Fig. 4 | Agreement between simulations and SAXS or PRE data for IDPs.\"；参数可读：\"λPW = 1.10\"、\"λPP = 0.88\"、\"Atsas AUTORG\"、\"9999 resamples\"、\"Pearson correlation coefficients (rP)\"；\"boot- / strapping\"、\"experi- / mental\" 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "左栏正文完整；参数与图号逐字可读：\"λPW-BB = 1.22\"、\"ϵ\"、\"λPW = 1.10\"、\"λPP = 0.88\"、\"Supplementary Fig. 6–7\"（en dash 保留）、\"Supplementary Fig. 2-3\"；中间 \"water / interactions / or / protein-protein\" 一词一行属 spacing 问题；行末连字符 \"agree- / ment\"、\"simula- / tions\" 保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p005:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "Fig. 4 图注右半（面板 d—f 说明）完整，止于 \"Source data are provided as a Source Data file.\"；数值可读：\"λPW = 1.10\"、\"λPP = 0.88\"、\"all 12 proteins\"、\"TauK25\"、\"χ2r\"；\"simula- / tions\"、\"pro- / vided\" 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p005:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing", "sub_superscript_flattened", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏正文完整，含小标题 \"Amino acid side chain analogues\"；热力学量与相关系数逐字可读：\"ΔGCHEX-W\"、\"rPearson = 0.92 ± 0.04\"、\"rPearson = 0.94 ± 0.03\"（± 保留）、\"λPP = 0.88\"、\"λPW = 1.10\"、\"Supplementary Fig. 8-9)5,40\"；末行 \"thatchanges\" 缺空格；行末连字符 \"simu- / lations\"、\"cyclo- / hexane\" 保留。"
+  }
+ ]
+}

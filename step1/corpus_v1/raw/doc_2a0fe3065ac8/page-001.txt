@@ -1,0 +1,62 @@
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+A Euclidean transformer for fast and stable
+machine learned force ﬁelds
+J. Thorben Frank1,2, Oliver T. Unke3, Klaus-Robert Müller
+1,2,3,4,5
+&
+Stefan Chmiela
+1,2
+Recent years have seen vast progress in the development of machine learned
+force ﬁelds (MLFFs) based on ab-initio reference calculations. Despite achieving
+low test errors, the reliability of MLFFs in molecular dynamics (MD) simulations
+is facing growing scrutiny due to concerns about instability over extended
+simulation timescales. Our ﬁndings suggest a potential connection between
+robustness to cumulative inaccuracies and the use of equivariant representa-
+tions in MLFFs, but the computational cost associated with these representa-
+tions can limit this advantage in practice. To address this, we propose a
+transformer architecture called SO3KRATES that combines sparse equivariant
+representations (Euclidean variables) with a self-attention mechanism that
+separates invariant and equivariant information, eliminating the need for
+expensive tensor products. SO3KRATES achieves a unique combination of accu-
+racy, stability, and speed that enables insightful analysis of quantum properties
+of matter on extended time and system size scales. To showcase this capability,
+we generate stable MD trajectories for ﬂexible peptides and supra-molecular
+structures with hundreds of atoms. Furthermore, we investigate the PES
+topology for medium-sized chainlike molecules (e.g., small peptides) by
+exploring thousands of minima. Remarkably, SO3KRATES demonstrates the
+ability to strike a balance between the conﬂicting demands of stability and the
+emergence of new minimum-energy conformations beyond the training data,
+which is crucial for realistic exploration tasks in the ﬁeld of biochemistry.
+Atomistic modeling relies on long-timescale molecular dynamics (MD)
+simulations to reveal how experimentally observed macroscopic
+properties of a system emerge from interactions on the microscopic
+scale1. The predictive accuracy of such simulations is determined by
+the accuracy of the interatomic forces that drive them. Traditionally,
+these forces are either obtained from exceedingly approximate
+mechanistic force ﬁelds (FF) or accurate, but computationally prohi-
+bitive ab initio electronic structure calculations. Recently, machine
+learning (ML) potentials have started to bridge this gap, by exploiting
+statistical dependencies of molecular systems with so far unprece-
+dented ﬂexibility2–27.
+The accuracy of MLFFs is traditionally determined by their test
+errors on a few established benchmark datasets8,28,29. Despite provid-
+ing an initial estimate of MLFF accuracy, recent research30–33 indicates
+that there is only a weak correlation between MLFF test errors and their
+performance in long-timescale MD simulations, which is considered
+the true measure of predictive usefulness. Faithful representations of
+dynamical and thermodynamic observables can only be derived from
+accurate MD trajectories. From an ML perspective this shortcoming
+can be attributed to poor extrapolation behavior, which becomes
+particularly severe for high-temperature conﬁgurations or con-
+formationally ﬂexible structures. In these cases, the geometries
+Received: 25 August 2023
+Accepted: 10 July 2024
+Check for updates
+1Machine Learning Group, TU Berlin, Berlin, Germany. 2BIFOLD, Berlin Institute for the Foundations of Learning and Data, Berlin, Germany. 3Google DeepMind,
+Berlin, Germany. 4Department of Artiﬁcial Intelligence, Korea University, Seoul, Korea. 5Max Planck Institut für Informatik, Saarbrücken, Germany.
+e-mail: klaus-robert.mueller@tu-berlin.de; stefan@chmiela.com
+Nature Communications|   (2024) 15:6539 
+1
+1234567890():,;
+1234567890():,;

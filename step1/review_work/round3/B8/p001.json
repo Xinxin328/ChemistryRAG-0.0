@@ -1,0 +1,89 @@
+{
+ "page": {
+  "doc_id": "doc_a3ea5a9695dd",
+  "pdf_page": 1,
+  "image": "step1/pilot_v3/review_images/doc_a3ea5a9695dd-p001.png",
+  "printed_page": 1,
+  "layout": "single_column",
+  "visual_anchor": "Nature Communications banner logo top left; orange DOI badge with orange 'OPEN' to its right; 'Check for updates' button top right; abstract in narrow single column; affiliations footnote above orange rule at bottom",
+  "reading_order_ok": true,
+  "page_findings": [
+    "Title page: article label, DOI/OPEN badge, title, authors, abstract, affiliation footnote.",
+    "Running footer 'NATURE COMMUNICATIONS | (2020)11:1059 | https://doi.org/10.1038/s41467-020-14828-6' and page number 1 are not segmented (no loss of content).",
+    "ORCID icons next to author names are not represented in text (graphic only)."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p001-01.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p001-02.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_a3ea5a9695dd:p001:b000",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Journal article-type label 'ARTICLE' above the DOI badge; no knowledge content."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p001:b004",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "DOI badge (https://doi.org/10.1038/s41467-020-14828-6) plus 'OPEN' access badge; matches image but is journal furniture, DOI repeated in footer."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Article title matches image word for word across both lines ('Metal-organic frameworks as kinetic modulators / for branched selectivity in hydroformylation')."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p001:b002",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Nine author names and affiliation superscripts 1,2,3,1,1,3,4,2,1 match 300-dpi crop (Gäumann umlaut kept); superscripts flattened ('Rohrbach1') and ORCID icons dropped."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p001:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Abstract complete, 13 lines; verified 'branched selectivity up to 90%', 'UMCM-1 and MOF-74 topologies'; line-end hyphens kept ('cata- / lytic', 'simu- / lations', 'pre- / venting')."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p001:b005",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Four affiliations match 300-dpi crop (5232 Villigen PSI, CH-1951 Sion, Rue de l'Industrie 17, College Road Cork); superscript numbers flattened; ends with corresponding email footnote."
+  }
+ ]
+}

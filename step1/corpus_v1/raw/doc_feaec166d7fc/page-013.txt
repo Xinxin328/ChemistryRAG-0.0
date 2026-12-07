@@ -1,0 +1,107 @@
+symmetry-adapted features hqjA; ρ2
+i
+; αi
+kαα0ðAi; A0
+i0Þ ¼
+X
+q
+hA; ρ2
+i
+; αjqihqjA0; ρ2
+i
+; α0i:
+(15)
+Training the ML model for BaTiO3
+As pointed out in the subsection “Potential energy surface”, constructing a
+GAP model requires deﬁning a representative set of environments to
+control the computational cost in evaluating energies and atomic forces of
+structures. The representative environments should be ideally as diverse as
+possible so as to provide a good extrapolation across all the phases of
+interest. Speciﬁcally, for our case study of BaTiO3, we use Farthest-Point
+Sampling (FPS) to select a total of 250 environments centered around
+barium and titanium atoms and 500 around oxygen atoms from the initial
+training dataset obtained via DFT optimizations (additional details are
+given below).
+A second crucial parameter is the radial cutoff in the neighbor density
+ρi(x), deﬁned in subsection “Symmetry-adapted features”. This deﬁnes the
+size of the atomic environment, centered around atom i. Choosing large
+cutoff radii means including more neighbors in the density expansion and
+allows, in general, a more accurate representation of the environment. This
+happens, however, at the expense of increasing the computational
+complexity. For the purpose of constructing a GAP for BaTiO3, we choose
+a radial cutoff of 5.5 Åaround each center which is larger than the average
+separation of the ﬁrst nearest Ti neighbors (≈4.0 Å). This cutoff allows us to
+capture the short-ranged Ti–Ti interactions that ultimately result in long-
+range emergent dipole correlations, a distinctive feature of polarized states
+in BaTiO3, as seen in Results, subsection “Structural transitions in BaTiO3”.
+The training dataset is constructed in an iterative fashion, which also
+means it can be systematically extended. Energies and forces are
+calculated using DFT as implemented in Quantum ESPRESSO127,128 with
+the PBEsol129 functional, and managed with AiiDA130–132; further details
+can be found in Supplementary Note 2. An initial training set of N0 = 518
+cubic structures (obtained from DFT optimizations with the PBEsol
+functional) is used to train a preliminary GAP. Molecular dynamics
+simulations with i-PI133 are then performed in all the R-O-T-C geometries
+and for a total simulation time of up to 500 ps. Among all uncorrelated
+structures thus generated with MD—the correlation being computed via
+the time-dependent autocorrelation function of the total energy—only the
+most diverse according to their SOAP descriptors are then selected via FPS
+and recomputed with DFT self-consistent calculations. These are then used
+to extend the training dataset and reﬁt the GAP, thus restarting the loop
+and obtaining an increasingly accurate description of the PES. The ﬁnal
+dataset built with this procedure has a total of 1458 structures, with an
+adequate sampling of all the phases of BaTiO3. Speciﬁcally, on top of the
+initial training set of 518 structures, we added 100 structures coming from
+the ﬁrst round of replica-exchange molecular dynamics (REMD) simulations
+in the NVT ensemble and additional 840 structures coming from a
+sampling of each of the R-O-T-C phases (210 per phase) in the second
+round of NpT REMD calculations.
+The learning curve of the GAP, trained on a total of 1200 training
+structures, is shown in Fig. 11a, with 258 randomly selected structures used
+as a validation set. The root mean square error (RMSE) decreases signiﬁcantly
+with an increasing number of training points and the ﬁnal accuracy of the
+potential in energy estimations is about 6 meV per formula unit (f.u.). This
+level of accuracy is sufﬁcient to capture several interesting features of the
+physics of BaTiO3, including the structural R-O-T-C phases, the presence of
+needle-like correlations even in the high-temperature paraelectric phase,
+and to enable predictions of the free-energy surface, that have the same
+degree of accuracy as the underlying DFT method (see Results, subsection
+“Thermodynamics of BaTiO3”).
+The polarization model, in contrast to the GAP, is trained only on the set of
+NT,pol = 840 structures sampled from the NpT REMD calculations described
+above, with 210 structures coming from each of the four phases. A total of
+200 randomly selected structures are withheld for testing; the largest model
+has therefore been trained with Nmax,pol = 640 structures. The learning curve
+of the polarization model, shown in Fig. 11b, shows good performance; the
+largest model (N = 640 structures) achieves an accuracy of 3% of the intrinsic
+variation of the total dipoles in the training set, corresponding to an RMSE of
+0.013 a0 per atom, or 0.07 a0 per unit-cell—which is still small compared to
+the scale of unit-cell polarizations shown, for example, in Fig. 1.
+Phonon dispersions
+A crucial test to evaluate the performance of the GAP is to compute
+phonon spectra and the corresponding density of states (DOS) and
+compare them with the DFT phonon spectra. In Fig. 12, we directly
+compare the outcome on a 4 × 4 × 4q-mesh, taking two representative
+structures as reference: the 5-atom cubic structure and the rhombohedral
+ground state, optimized via variable-cell DFT calculations. The calculations
+were carried out via the ﬁnite difference method using the atomic
+simulation environment134 (ASE) for the GAP calculations and phonopy135
+Fig. 11
+Learning curves of the ML models. a The GAP model for
+energies and atomic force components, trained on a total of 1200
+training structures with 258 randomly selected structures used as
+the validation set and b the SA-GPR polarization model, trained on a
+total of 640 structures with 200 validation structures.
+Fig. 12
+Phonon dispersion and density of states (DOS) of the
+stable (ω > 0) phonons for BaTiO3 calculated using ﬁnite differ-
+ences with a 4 × 4 × 4 q-mesh for. a The 5-atom rhombohedral
+ground state and b the 5-atom cubic structure (high-symmetry
+k-point labels from ref. 146). We compare the GAP predictions with
+the DFT calculations without long-range electrostatic contributions,
+i.e., without LO-TO splitting. The vertical dashed lines indicate the
+explicitly calculated q-points.
+L. Gigli et al.
+12
+npj Computational Materials (2022)  209 
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences

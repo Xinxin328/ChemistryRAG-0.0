@@ -1,0 +1,84 @@
+Multiscale Reweighted Stochastic Embedding: Deep Learning of
+Collective Variables for Enhanced Sampling
+Jakub Rydzewski* and Omar Valsson*
+Cite This: J. Phys. Chem. A 2021, 125, 6286−6302
+Read Online
+ACCESS
+Metrics & More
+Article Recommendations
+*
+sı
+Supporting Information
+ABSTRACT: Machine learning methods provide a general framework
+for automatically ﬁnding and representing the essential characteristics of
+simulation data. This task is particularly crucial in enhanced sampling
+simulations. There we seek a few generalized degrees of freedom,
+referred to as collective variables (CVs), to represent and drive the
+sampling of the free energy landscape. In theory, these CVs should
+separate diﬀerent metastable states and correspond to the slow degrees
+of freedom of the studied physical process. To this aim, we propose a
+new method that we call multiscale reweighted stochastic embedding
+(MRSE). Our work builds upon a parametric version of stochastic
+neighbor embedding. The technique automatically learns CVs that map
+a high-dimensional feature space to a low-dimensional latent space via a deep neural network. We introduce several new
+advancements to stochastic neighbor embedding methods that make MRSE especially suitable for enhanced sampling simulations:
+(1) weight-tempered random sampling as a landmark selection scheme to obtain training data sets that strike a balance between
+equilibrium representation and capturing important metastable states lying higher in free energy; (2) a multiscale representation of
+the high-dimensional feature space via a Gaussian mixture probability model; and (3) a reweighting procedure to account for
+training data from a biased probability distribution. We show that MRSE constructs low-dimensional CVs that can correctly
+characterize the diﬀerent metastable states in three model systems: the Müller-Brown potential, alanine dipeptide, and alanine
+tetrapeptide.
+1. INTRODUCTION
+Modeling the long-timescale behavior of complex dynamical
+systems is a fundamental task in the physical sciences. In
+principle, molecular dynamics (MD) simulations allow us to
+probe the spatiotemporal details of molecular processes, but the
+so-called sampling problem severely limits their usefulness in
+practice. This sampling problem comes from the fact that a
+typical free energy landscape consists of many metastable states
+separated by free energy barriers much higher than the thermal
+energy kBT. Therefore, on the timescale one can simulate,
+barrier crossings are rare events, and the system remains
+kinetically trapped in a single metastable state.
+One way to alleviate the sampling problem is to employ
+enhanced sampling methods.1,2 In particular, one class of such
+methods works by identifying a few critical slow degrees of
+freedom, commonly referred to as collective variables (CVs),
+and then enhancing their ﬂuctuations by introducing an external
+bias potential.2−4 The performance of CV-based enhanced
+sampling methods depends heavily on the quality of the CVs.
+Eﬀective CVs should discriminate between the relevant
+metastable states and include most of the slow degrees of
+freedom.5 Typically, the CVs are selected manually by using
+physical and chemical intuition. Within the enhanced sampling
+community, numerous generally applicable CVs1,6,7 have been
+developed and implemented in open-source codes.8−10
+However, despite immense progress in devising CVs, it may
+be far from trivial to ﬁnd a set of CVs that quantify all the
+essential characteristics of a molecular system.
+Machine learning (ML) techniques, in particular dimension-
+ality reduction or representation learning methods,11,12 provide
+a possible solution to this problem by automatically ﬁnding or
+constructing the CVs directly from the simulation data.13−16
+Such dimensionality reduction methods typically work in a high-
+dimensional feature space (e.g., distances, dihedral angles, or
+more intricate functions17−19) instead of directly using the
+microscopic coordinates, as this is much more eﬃcient.
+Dimensionality reduction may employ linear or nonlinear
+transformations, for example, diﬀusion map,20−23 stochastic
+neighbor embedding (SNE),24−26 sketch-map,27,28 and
+UMAP.29 In the recent years, there has been a growing interest
+in performing nonlinear dimensionality reduction with deep
+neural networks (NNs) to provide parametric embeddings.
+Received:
+March 30, 2021
+Revised:
+June 17, 2021
+Published: July 2, 2021
+Article
+pubs.acs.org/JPCA
+© 2021 The Authors. Published by
+American Chemical Society
+6286
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302

@@ -1,0 +1,139 @@
+of industrial application is already underway, with more data-efﬁcient
+rotationally equivariant NNP architectures being adopted.
+Methods
+Dataset generation
+Covering the chemical and conﬁguration space of BAS zeolites
+requires a structurally distinct set of zeolite frameworks with different
+water loadings and Si/Al ratios. In our previous publication38, we used
+SOAP-FPS39–41 to ﬁnd a subset of siliceous zeolites that optimally covers
+the structural diversity of existing and more than 300 k hypothetical
+zeolites. From this subset, ten zeolites were selected, three existing
+(CHA, SOD, MVY) and seven hypothetical zeolite frameworks (see
+Supplementary methods). These frameworks were used for the con-
+struction of 150 initial structures combining four water loadings (from
+0 to~1.1 g cm−3) with three Si/Al ratios between ~1–32 (in protonic form)
+and water-loaded purely siliceous zeolites (see Supplementary
+Table 1). We also added a two-dimensional silica bilayer (12 Å vacuum
+layer) used in ref. 38 with three different water loadings to the initial
+structure set. This bilayer resembles silicatene, a two-dimensional
+double-six-ring layer81, but contains four-, ﬁve-, six-, and ten-rings (see
+Supplementary Table 1). All 153 initial conﬁgurations were then opti-
+mized under zero pressure conditions.
+Next, the entire structure set was equilibrated for 10 ps at 1200,
+2400, and 3600 K using AIMD simulations to sample reactive events at
+higher energies. Sampling of the low-energy parts of the PES used 210
+unit cell deformations applied to all optimized structures (see Sup-
+plementary methods). Apart from microporous structures and two-
+dimensional BAS zeolites, we also added the same set of 210 lattice
+deformations for six dense BAS zeolite polymorphs, namely, four
+alumina polymorphs α-Al2O3 (corundum)82, θ-Al2O3
+83, γ-AlO(OH)
+(Boehmite)84, and α-Al(OH)3 (Gibbsite)85, as well as two aluminosilicate
+polymorphs,
+Si3Al2O12H3
+(H3O-Natrolite)86
+and
+Al2Si2O5(OH)4
+(Dickite)87. Additionally, we (SOAP-FPS) subsampled AIMD trajectories
+of zeolite CHA taken from previous publications15,45 to further extend
+the structure database. These trajectories are equilibrium MD runs of
+non-Löwenstein pairs (Al-O-Al) with various water loadings (0, 1, 15
+water molecules)45 and biased AIMD runs of Si-O(H) and Al-O(H) bond
+cleavage mechanisms15.
+For interpolation of the interactions in pure water, we performed
+AIMD simulations (10 ps) for bulk water with 64 water molecules at
+three densities (0.9, 1.0, 1.1 g cm−3) and at three temperatures (300,
+600, and 900 K). In addition, we used single water and water clusters in
+vacuo taken from the BEGDB database50 (38 isomers from (H2O)2 to
+(H2O)10, available under: begdb.org) and four isomers of (H2O)20
+88. All
+clusters were ﬁrst optimized (constant volume conditions) with a unit
+cell ensuring a distance between equivalent periodic images of at least
+1 nm. Then the aforementioned 210 lattice deformations were applied
+to all optimized clusters. Finally, the unit cells of two ice polymorphs
+(Ice II89 and Ice Ih
+90) were deformed in the same way for sampling of
+low-energy structures of crystalline water.
+All AIMD simulations and structure optimizations were performed
+at the computationally less demanding PBE + D3(BJ)35 level employing
+the dispersion correction of Grimme et al. (D3)36 along with Becke-
+Johnson (BJ)37 damping. The AIMD equilibration used the canonical
+(NVT) ensemble along with a 1 fs time step, the Nosé-Hoover
+thermostat91,92, and with hydrogen being replaced by tritium. Struc-
+turally diverse conﬁgurations were extracted from the MD trajectories
+using SOAP-FPS (see Supplementary methods). These decorrelated
+MD structures were used, together with the generated set of lattice
+deformations, for single-point (SP) calculations at the (metaGGA)
+SCAN-D3(BJ) level46. The resulting SCAN+D3(BJ) reference dataset
+contained 248,439 structures.
+An ensemble of six SchNet51 NNPs was trained on the ﬁnal SCAN
++D3(BJ) database. The six independent training runs used different,
+randomly split parts of the DFT dataset with approximately 80% of the
+data points as training set and 10% as validation and test set, respec-
+tively. We used the same SchNet hyperparameters (6 Å cutoff, 6
+interaction blocks, 128 feature vector elements, 60 Gaussians for dis-
+tance expansion) and the mean squared error of energies and forces as
+loss function with trade-off 0.01 (high weight on force errors) as in our
+previous publication38. Minimization of the loss function used mini-
+batch gradient descent along with the ADAM optimizer93 and four
+structures per batch. If the loss function for the validation set did not
+decrease in three subsequent epochs, the learning rate was lowered
+(from 10−4 to 3 ⋅10−6) by factor 0.75.
+Generalization tests and reaction path searches
+Testing of the NNP accuracy, robustness, and generality used a series
+of MD and NEB calculations of systems that were not included in the
+training database. To test the NNP performance atclose-to-equilibrium
+(low temperature) conditions, we performed four MD runs (1 ns,
+300 K) for zeolite FAU (primitive unit cell, 48 T-sites) at different
+chemical compositions. Three of the MD runs used a single Al atom
+(and BAS) per unit cell (Si/Al = 47) and three water loadings (1, 4, 48
+water molecules). The fourth run was performed with 24 Al per unit
+cell (Si/Al = 1) and 48 water molecules. From every MD trajectory, 500
+conﬁgurations were selected for subsequent SCAN+D3(BJ) and ReaxFF
+SP calculations. As an “inverse" test case to three-dimensional zeolites,
+we chose silicic acid Si(OH)4 and aluminum hydroxide Al(OH)3 sol-
+vated in bulk water (96 water molecules). Both systems were equili-
+brated at hydrothermal conditions 500 K for 1 ns. Subsequently, two
+hundred conﬁgurations were selected from both MD runs for accuracy
+evaluation.
+To check the NNP performance and robustness for the sampling
+of reactive events, we ﬁrst constructed a model of the external MFI-
+water interface. The starting point was an orthorhombic (96 T-site,
+taken from the IZA database) MFI unit cell with one silanol nest at T-site
+T9 for exploratory, high-temperature MD runs to sample reactive
+events at the internal and external MFI-water interface. Next, an
+MFI(010) surface model was created by adding a 12 Å vacuum layer and
+cleaving the Si–O bonds between the T-sites T7, T9, T10, and T12
+(lattice plane with the lowest number of bridging O) yielding eight
+silanol groups on both surfaces. The resulting surface model is similar
+to previously used model systems94,95 of synthesized MFI nanosheets65.
+After the addition of 165 water molecules, the model was equilibrated
+for 2 ns at 1600 K. One hundred structures were selected from the
+trajectory that include the surface defect creation shown in Fig. 2 for
+SP calculations. As an extreme case to test the NNP robustness at very
+high temperatures, we simulated the liquid state-of a BAS-water model
+system at 3000 K. The initial conﬁguration was a model of GIS (32
+T-site unit cells) with Si/Al = 1 and 24 water molecules which was
+equilibrated for 2 ns. Finally, two hundred structures were extracted
+from the MD run for the NNP and ReaxFF error evaluation.
+For the FAU(Si/Al = 1) + 48H2O system, we also performed an
+AIMD simulation directly at the SCAN+D3(BJ) level, in which we used
+the forces from the reference level of theory to propagate the struc-
+ture in the MD simulation and then calculated the single-point NNP
+energies and forces for the selected snapshots from the AIMD trajec-
+tory. As the initial structure, we took an optimized structure from the
+FAU(Si/Al = 1) + 48H2O test case simulations (see above) since the
+“pinned hydroxonium" species (see “Results” section) were observed
+to form during the NNP trajectory (see Supplementary Fig. 6). The NNP
+optimized initial structure was equilibrated for 10 ps at 300 K.
+All MD simulations used a time step of 0.5 fs with hydrogen being
+replaced by deuterium, employing the Nosé-Hoover thermostat with a
+relaxation time of 40 fs91,92. The ﬁnal generalization test set collected
+from all trajectories contains 2700 conﬁgurations for SP calculations at
+the SCAN+D3(BJ) and ReaxFF58 level allowing the energy and force
+error evaluation shown in Table 1 and Fig. 1c (and Supplementary
+Table 3).
+Article
+https://doi.org/10.1038/s41467-024-48609-2
+Nature Communications|   (2024) 15:4215 
+9

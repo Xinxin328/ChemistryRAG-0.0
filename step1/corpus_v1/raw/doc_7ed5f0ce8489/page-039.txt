@@ -1,0 +1,30 @@
+ert precise control over electron localization on molecular orbitals, which could be achieved
+through individual Hubbard V IJ
+ij
+parameters. Moreover, such highly tailored but still fully
+first-principles corrections should allow to eliminate potential conflicts arising from the si-
+multaneous treatment of orbitals by both U and V terms. With regard to the compounds
+discussed in the present work, the orbital-resolved U corrections of the localized tg/t2g or-
+bitals could be augmented by V terms specific to the interaction of eg with neighboring
+ligand orbitals. Note that orbital-resolved inter-site V parameters are readily obtained as a
+by-product of the calculation of U parameters within the generalized LR-cDFT approach.
+However, practical calculations with this fully-resolved approach would require the a priori
+assignment of two-center occupation numbers to specific MOs, which involves additional
+preparatory effort.
+Desirable will be the conception and implementation of appropriate
+automation workflows in supporting tools such as AiiDA.142,143 Alternatively, a simplified
+approach could involve using the Hubbard V correction in its current (averaged) form while
+retaining the orbital-dependence of U. This would serve as a pragmatic ad-hoc solution to
+the issues of U at the expense of consistency.
+Another avenue for extension pertains to Hund’s J corrections, whose combination with
+the orbital-resolved U should be straightforward. Such ‘unlike-spin’ terms play a pivotal role
+in addressing the fractional spin error that occurs in systems characterized by significant
+magnetic coupling.50,62,75,84,132,144,145
+6
+Conclusions
+In this study, we have introduced an orbital-resolved generalization of the DFT+U functional
+originally formulated by Dudarev et al.. Our implementation is agnostic about the specific
+nature of the Hubbard projectors employed and maintains full invariance against basis vec-
+tor rotations. As a result, calculations involving forces and stresses require no adjustments
+stemming from this expansion. The true potential of the scheme emerges when the required
+39

@@ -1,0 +1,152 @@
+Φ obtained with diﬀerent methods (Figure S12 in Supporting
+Information), and keeping in mind that the 300 K replica from
+the PT simulation only describes well the lower-lying metastable
+states, we ﬁnd that all simulations are in good agreement.
+Therefore, we conclude that the WT-MetaD and PT simulations
+are converged.
+To show the results from the three-dimensional CV space on a
+two-dimensional surface, we consider a conditional FES where
+the landscape is given as a function of Φ1 and Φ2 conditioned on
+values of Φ3 being in one of the two distinct minima shown in
+Figure 13c. We label these minima as A and B. We deﬁne the
+conditional FES as
+∫
+β
+Φ Φ |Φ ∈
+= −
+Φ
+β
+Φ
+−
+F
+S
+(
+,
+)
+1 log
+d
+e
+S
+F
+1
+2
+3
+3
+(
+)
+(21)
+where F(Φ) is the FES obtained from the WT-MetaD
+simulation (aligned such that its minimum is at zero), S is
+either the A or B minima, and we integrate over the regions
+indicated by the gray areas in Figure 13c. We show the two
+conditional FESs in Figure 13a. Through a visual inspection of
+Figure 13, we can identify ten diﬀerent metastable states,
+denoted as s1 to s10. Three of the states, s5, s7, and s8, are sampled
+properly in the 300 K replica of the PT simulation, and thus, we
+consider them as the equilibrium metastable states. The rest of
+the metastable states are located higher in free energy and only
+sampled accurately in the WT-MetaD simulation. The number
+of the metastable states observed in Figure 13a is in agreement
+with a recent study of Giberti et al.53
+We can judge the quality of the MRSE embeddings based on
+whether they can correctly capture the metastable states in only
+two dimensions. As input features for the MRSE embeddings,
+we use sines and cosines of backbone dihedral angles Φ and Ψ
+(12 features in total), instead of heavy atom distances as we do in
+the previous section for alanine dipeptide. We use weight-
+tempered random sampling with α = 2 to select landmarks for
+the training of the WT-MetaD embeddings.
+We show the PT and WT-MetaD embeddings in Figure 14.
+We can see that the PT embedding in Figure 14a is able to
+accurately describe the equilibrium metastable states (i.e., s5, s7,
+and s8). However, as expected, the PT embedding cannot
+describe all ten metastable states, as the 300 K replica in the PT
+simulation rarely samples the higher-lying states.
+In contrast, we can see that the WT-MetaD embeddings in
+Figure 14b,c capture accurately all ten metastable states. By
+visual inspection of the simulation data, we can assign state labels
+for the embeddings in Figure 14, corresponding to the states
+labeled in Figure 13a. One interesting aspect of the MRSE
+embeddings in Figure 14 is that they similarly map the
+equilibrium states, even if we obtain the embeddings from
+diﬀerent simulation data sets (PT and WT-MetaD). This
+similarity underlines the consistency of our approach. The fact
+that both the reweighted and not-reweighted WT-MetaD
+embeddings capture all ten states suggests we could use both
+embeddings as CVs for biasing.
+However, we can observe that the reweighted embedding has
+a better visual separation of the states. For example, we can see
+this for the separation between s9 and s10. Furthermore, we can
+see that the reweighted embedding separates the states from the
+A and B regions better than the not-reweighted embedding. In
+the reweighted embedding, states s1 to s4 are close to each other
+and separated from states s5−s10 as indicated by line drawn in
+Figure 14c. Therefore, we can conclude that the reweighted WT-
+MetaD embedding is of better quality and better represents
+distances between metastable states for this system. These
+results show that we need to employ a reweighted feature
+pairwise probability distribution for more complex systems.
+5. DISCUSSION AND CONCLUSIONS
+We present MRSE, a general framework that uniﬁes enhanced
+sampling and ML for constructing CVs. MRSE builds on top of
+ideas from SNE methods.24−26,39 We introduce several
+advancements to SNE methods that make MRSE suitable for
+constructing CVs from biased data obtained from enhanced
+sampling simulations.
+We show that this method can construct CVs automatically by
+learning mapping from a high-dimensional feature space to a
+low-dimensional latent space via a deep NN. We can use the
+trained NN to project any given point in feature space to CV
+space without rerunning the training procedure. Furthermore,
+we can obtain the derivatives of the learned CVs with respect to
+the input features and bias the CVs within an enhanced sampling
+simulation. In future work, we will use this property by
+employing MRSE within an enhanced sampling scheme where
+the CVs are iteratively improved.33,34,37
+In this work, we focus entirely on the training of the
+embeddings, using training data sets obtained from both
+unbiased simulation and biased simulation employing diﬀerent
+biasing strengths (i.e., bias factors in WT-MetaD). As the
+“garbage in, garbage out” adage applies to ML (a model is only as
+good as training data), to eliminate the inﬂuence of incomplete
+sampling, we employ idealistic sampling conditions that are not
+always achievable in practice.40 In future work, we will need to
+consider how MRSE performs under less ideal sampling
+conditions. One possible option to address this issue is to
+generate multiple embeddings by running independent training
+attempts and score them using the maximum caliber principle, as
+suggested in ref 40.
+The choice of the input features depends on the physical
+system under study. In this work, we use conventional features,
+that is, microscopic coordinates, distances, and dihedral angles,
+as they are a natural choice for the model systems considered
+here. In general, the features can be complicated functions of the
+microscopic coordinates.19 For example, symmetry functions
+have been used as input features in studies of phase
+transformations in crystalline systems.17,18 Additionally, features
+may be correlated or simply redundant. See ref 103 for a general
+outline of feature selection in unsupervised learning. We will
+explore the usage of more intricate input features and modern
+feature selection methods104,105 for MRSE embeddings in future
+work.
+One of the issues with using kernel-based dimensionality
+reduction methods, such as diﬀusion maps23 or SNE methods,24
+is that the user needs to select the bandwidths (i.e., the scale
+parameters ε) when using the Gaussian kernels. In t-SNE,25,26
+the Gaussian bandwidths are optimized by ﬁtting to a parameter
+called perplexity. We can view the perplexity as the eﬀective
+number of neighbors in a manifold.25,26 However, this only
+redirects the issue as the user still needs to select the perplexity
+parameter.106 Larger perplexity values lead to a larger number of
+nearest neighbors and an embedding less sensitive to small
+topographic structures in the data. Conversely, lower perplexity
+values lead to fewer neighbors and ignore global information in
+favor of the local environment. However, what if several length
+scales characterize the data? In this case, it is impossible to
+represent the density of the data with a single set of bandwidths,
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6298

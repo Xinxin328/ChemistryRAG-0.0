@@ -1,0 +1,165 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 11,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p011.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000–b005 的 bbox 均为 x 39.7–294.9、ro 0–5，自上而下 y 48.9→743.5；右栏 b006–b010 的 bbox 为 x 306.1–561.4、ro 6–10，y 49.0→742.7。两栏顶块的 y 起点几乎相同（48.9 / 49.0），说明页眉区没有独立 segment；两栏分界约在 x≈300 pt。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页是 Methods 的连续续文：首块 b000 接 p010 b002 结尾的 “10 µL of”；末块 b010 断于 “5000 steps of steepest descent minimization”，续于 p012 b000。",
+   "词间距被拉散：b000 末尾 “and / TopSpin / 4.0.7 / software / (Bruker / BioSpin / AG, / Fällanden, / Switzerland)”、b001 的蛋白浓度列表、b002 的 “resolution, / respectively / using” 等被拆成逐词多行，字符未丢。",
+   "逐字印出的软件版本有 TopSpin 3.6pl7 与 TopSpin 4.0.7（均在 b000）。",
+   "b009 的 “H + + server80” 加号两侧带空格，文本层无法判断是否为排版空格；同段 “77.725 × 83.850 × 90.199 Å3” 的乘号与 Å 都在。",
+   "文本层有 “psuedo-2D”、“assigments”、“force filed” 等拼写异常，无法判断是原文还是识别结果，未计入缺陷。",
+   "本页没有印出页码，没有独立公式块，也没有表格；该文档的 tables.jsonl 为空。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [
+   {"software": "TopSpin", "version": "3.6pl7", "segment_id": "doc_315048085506:p011:b000", "quote": "TopSpin 3.6pl7"},
+   {"software": "TopSpin", "version": "4.0.7", "segment_id": "doc_315048085506:p011:b000", "quote": "TopSpin / 4.0.7"}
+  ],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p011:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "左栏首块（y 48.9–303.6），接续 p010 的 “10 µL of” 并以 “enzyme stock.” 起句；文本逐字含 “147.5 µg/mL”、“150 µg/mL”、“5 mM NaOAc pD 5.0”、“Bruker 800 MHz Avance III HD”、“298.1 K”、“32 K data points”、“200 ppm”、“30° flip angle”、“2.1 s”、“81 s”、“4.75 ppm”、“0.25144953052” 与 “TopSpin 3.6pl7”、“TopSpin 4.0.7”；“ZnCl2”、“13C1H HSQC” 的下标被压平，行尾 “z-/gradient”、“decou-/pling” 为换行连字符，末尾软件与厂商一行被拆成逐词多行（ligature_or_spacing）。"
+  },
+  {
+   "segment_id": "doc_315048085506:p011:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "左栏第二块（y 316.4–453.5），文本逐字给出 “PsAlg7A (14 mg ml−1)”、“PsAlg7A-Y223F (15 mg ml−1)”、“PsAlg7C (7.5 mg ml−1)”、“10 mM Tris-HCl, 150 mM NaCl pH 7”、“1–24 h”、“BioMAX56”、“ID30B57”、“MxCUBE358 and P1359”；蛋白浓度列表被拆成逐词多行，ml−1 的负号保留、指数压平，行尾 “con-/ditions”、“cryopro-/tection” 为换行连字符；末句断于 “P1359”，续 b002。"
+  },
+  {
+   "segment_id": "doc_315048085506:p011:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "左栏短块（y 455.2–474.9），文本为 “and P14 at PETRA III using MxCUBE260.” 起句，含 “0.82–2.00 Å resolution”（Å 与 en dash 均在）、“XDSapp61, Xia262”；词间距把 “resolution, / respectively / using” 拆成多行，引文号 60/61/62 粘在软件名后。"
+  },
+  {
+   "segment_id": "doc_315048085506:p011:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏短块（y 474.0–497.2），文本为 “autoPROC63 or EDNA64 (see Supplementary Table 2 for statistics) in space groups P1, P1211, P212121, or C121.”；空间群记号的下标被压平（P1211、P212121、C121），引文号 63/64 粘在软件名后。"
+  },
+  {
+   "segment_id": "doc_315048085506:p011:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "左栏正文（y 509.0–624.9），文本逐字含子标题 “Phasing and refinement of X-ray structures”、“PHASER65 from the Phenix package66”、“(PDB ID 2CWS)67”、“coverage around 65% and identity of around 28%”、“PHENIX.autobuild69”、“PHENIX.refine70”、“Coot71”、“Privateer72”；所有数值、PDB 号与软件名齐全，引文上标粘在词尾。"
+  },
+  {
+   "segment_id": "doc_315048085506:p011:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "左栏底部块（y 637.7–743.5），文本逐字含 “Crystallization, data collection at room temperature, and data processing for neutron structures”、“PsAlg7C (15 mg ml−1)”、“0.1 M Bis-Tris pH 5.5, 30% PEG3350 and 0.3 M NaCl”、“12 µl”、“200 µl”、“After 1- week”；行尾 “1-/week”、“Bis-/Tris” 为换行连字符，末句断于 “dissolved in D2O and”，续 b006。"
+  },
+  {
+   "segment_id": "doc_315048085506:p011:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏首块（y 49.0–282.2），接续 b005 的 “and” 以 “incubation for 24 h.” 起句；文本逐字含 “Hexa-mannuronic sodium salt (Carbosynth)”、“MaNDi instrument at the SNS73,74”、“2–4 Å”、“Δφ of 10°”、“average exposure of 24 h per frame”、“Δφ of 1.0°”、“7 s per frame”、“36 h per frame”、“30 s per frame”；Δ、φ、° 符号与数值齐全，行尾 “dif-/fraction” 等为换行连字符。"
+  },
+  {
+   "segment_id": "doc_315048085506:p011:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏第二块（y 283.8–346.4），接续 b006 结尾的 “Mantid package75”；文本逐字含 “three-dimensional profile fitting76”、“LAUENORM from the LAUEGEN suite77,78”、“CrysAlis PRO (Rigaku, Woodlands, Texas, USA)”、“AIMLESS in the CCP4 suite79”、“Supplementary Table 2”；软件名与引文号齐全。"
+  },
+  {
+   "segment_id": "doc_315048085506:p011:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏第三块（y 359.1–421.4），文本逐字含 “Phasing and refinement of neutron structures”、“PsAlg7C (PDB ID 8C3X)”、“Joint X-ray/neutron refinement”、“Phenix software suite66”、“Coot71”、“Supplementary Table 3”；PDB 号与引文号齐全。"
+  },
+  {
+   "segment_id": "doc_315048085506:p011:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "右栏长块（y 434.2–710.5），文本逐字含 “Molecular dynamics simulations”、“PDB ID 7NCZ”、“pH 5 and 200 mM NaCl”、“77.725 × 83.850 × 90.199 Å3”（两个乘号与 Å 均在）、“15 Å”、“14859 TIP3P81”、“Amber ff14SB force field82”、“GLYCAM06 force filed83”、“HF/6-31 G*”、“Gaussian0984”、“AmberTools2185”、“Amber2085”；Å3 上标压平，“H + + server80” 的加号两侧带空格（ligature_or_spacing），行尾 “repre-/sent”、“his-/tidine” 为换行连字符，引文号与软件名粘连。"
+  },
+  {
+   "segment_id": "doc_315048085506:p011:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏底部块（y 712.2–742.7），文本为 “with the CUDA version of the PMEMD module86. The solvated system was subjected to an energy minimization protocol, wherein the solvent was minimized first with 5000 steps of steepest descent minimization”，末句断于页底，续 p012 b000 的 “and 5000 steps of conjugate gradient”。"
+  }
+ ]
+}

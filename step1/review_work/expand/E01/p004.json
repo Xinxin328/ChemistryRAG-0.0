@@ -1,0 +1,128 @@
+{
+ "page": {
+  "doc_id": "doc_04a51f65cf76",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_04a51f65cf76-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column_with_figure_band_at_top",
+  "visual_anchor": "y=95—182 之间没有任何 segment，首个块 b004 起于 y=182.6；b004 (39.7—294.9, 高度 46.8) 与 b005 (306.1—561.3, 高度 36.8) 上边同为 y=182.6、分居左右栏，纵向都止于图注带内（229.4 / 219.4）；其下左栏为 b000 (39.7—294.9, y=252.5—442.8) 与 b001 (39.7—294.9, y=445.3—742.7)，右栏为 b002 (306.1—561.4, y=252.5—367.8) 与 b003 (306.1—561.4, y=379.1—742.7)；两栏 x 区间 39.7—294.9 与 306.1—561.4 不重叠。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "ro 0/1/2 为左栏自顶向下（图注 b004 → b000 → b001），ro 3/4/5 为右栏自顶向下（图注 b005 → b002 → b003），栏内 y 单调递增，属正常栏序读取；左栏 b000 以 \"poly-Q tract32\" 收尾、右栏无接续；b001 内部从 TDP-43/ataxin-3 结论转入人朊蛋白与 CbpD/H16/PC 段落。",
+   "Fig. 3 的图注被栏缝切成两半：左半 b004 止于 \"indicates that the disordered\"，右半 b005 以 \"regions are not well predicted.\" 起句并接 B、C 面板说明，止于 \"AlphaFold-Metainference (green).\"；两半须拼接使用。",
+   "版面 y=95—182 为无文本带（由图注位置与 bbox 空白推出的图区），图注提到的面板 A/B/C 在正文段里没有对应的 figure_text 段，本页 figure_text 计数为 0。",
+   "b000、b001、b003 段首分别带排入式标题（前者无标题词，只有正文；b003 段首为节标题 \"Discussion\"），\"Discussion\" 未单独切为 heading 段。",
+   "多处正文行被解析成逐词独立行（\"To / explore / further / the / possibility / of / using / AlphaFold-\"、\"prion / diseases34. / This / protein / comprises / a / highly / disordered\"、\"To / generate / structural ensembles, / AlphaFold-Metainference / translates\"），属异常字距，词序未乱。",
+   "\"when applied our filtering criteria\" 在同一页两处（b000、b001）逐字重复出现，属原文措辞而非一次性丢词。",
+   "本页 DKL 数值 0.582、0.018、0.653、0.020、0.1、0.053 与 pLDDT 阈值 \"> 90\"、\"< 50\" 在文本中逐字出现；无表格候选、无独立公式段、无控制字符。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "block_split",
+    "segments": [
+     "doc_04a51f65cf76:p004:b004",
+     "doc_04a51f65cf76:p004:b005"
+    ],
+    "finding": "一条 Fig. 3 图注按栏被切成两段：b004 止于 \"indicates that the disordered\"，b005 从 \"regions are not well predicted.\" 续到 \"AlphaFold-Metainference (green).\"，须拼接后才是完整图注。"
+   },
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_04a51f65cf76:p004:b003"
+    ],
+    "finding": "节标题 \"Discussion\" 被并入正文段首（b003），未作为 heading 单独切出。"
+   }
+  ],
+  "software_versions": [
+   {
+    "software": "CALVADOS",
+    "version": "2",
+    "segment_id": "doc_04a51f65cf76:p004:b002",
+    "quote": "generated using CAL- VADOS-2, where only the folded domains were restrained (RMSD-C2)"
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_04a51f65cf76:p004:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "图注左半自 \"Fig. 3 | Structural ensemble of TDP-43 predicted using AlphaFold-Metainference.\" 起，逐字含面板 A 的说明与 \"predicted local distance difference test (pLDDT) score\"、引文号粘写的 \"AlphaFold46\"，块内文字与 bbox (39.7—294.9, y=182.6—229.4) 的左栏覆盖相符；止于 \"indicates that the disordered\" 是栏缝切分，续文在 b005。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "逐字含 \"AlphaFold Protein Structure Database44\"、\"(pLDDT > 90)\"、\"(pLDDT < 50)\"、\"with a high DKL value (0.582)\"、\"a DKL value of 0.018\"、\"(Fig. 3C and Fig. 6D)\"、\"(residues 1–182)\"、\"poly-Q tract32\"，阈值不等号与全部数值齐全；\"To / explore / further / the / possibility / of / using / AlphaFold-\" 一行逐词分行属异常字距，\"when applied our filtering criteria\" 与 b001 重复出现，属原文措辞。bbox (39.7—294.9, y=252.5—442.8) 为左栏上部块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "ligature_or_spacing",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "承接 b000 的 \"(Fig. 4)\"，逐字含 \"with DKL value of 0.653\"、\"a DKL value of 0.020\"、\"a DKL value of 0.1\"、\"a DKL value of 0.053\"、\"Creutzfeldt–Jakob disease\"、\"diseases34\"、\"α-helices\"、\"β-strands\"、\"Fig. 6A–C\"、\"CbpD, H16, and PC\"；\"prion / diseases34. / This / protein / comprises ...\" 行逐词分行属异常字距，希腊字母 α/β 未丢失。bbox (39.7—294.9, y=445.3—742.7) 为左栏底部块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p004:b005",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "图注右半以 \"regions are not well predicted.\" 承接 b004 的残句，之后逐字给出面板说明 \"B Structural ensemble of TDP-43 predicted by AlphaFold-Metainference.\" 与 \"C Comparison between the pairwise distance distributions obtained by SAXS (black) with those predicted by AlphaFold single structure (purple) and by AlphaFold-Metainference (green).\"，并以句点收尾，块内文本自足；bbox (306.1—561.3, y=182.6—219.4) 与 b004 同带并列右栏。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p004:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "逐字含方法名 \"CAL-VADOS-2\"（行末连字符切开，版本号 2 在文本中）、变体名 \"RMSD-C2\"、\"four (ataxin-3, CbpD, H16, and PC) of the six proteins analyzed\"、\"remaining two (TDP-43 and human prion protein)\"、\"(Supplementary Fig. 6)\"、\"(Fig. 6D)\"；蛋白质数量与名称齐全。bbox (306.1—561.4, y=252.5—367.8) 为右栏上部块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p004:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "ligature_or_spacing",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段首节标题 \"Discussion\" 之后为正文，逐字含 \"(Figs. 1 and 2 and Supplementary Fig. 1)\"、\"(Figs. 3–6)\"、\"native states45–49\"、\"simulations24,28,30\"、\"molecular dynamics simulations50\" 等引文号粘写形式；\"To / generate / structural ensembles, / AlphaFold-Metainference / translates\" 行逐词分行属异常字距。bbox (306.1—561.4, y=379.1—742.7) 为右栏底部块，段末以 \"although at the price of longer\" 收尾，续次页。"
+  }
+ ]
+}

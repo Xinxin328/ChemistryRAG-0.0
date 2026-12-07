@@ -1,0 +1,69 @@
+SUPPLEMENTARY FIGURES
+Supplementary Figure 1: Bulk Polymorphism
+L
+X
+0
+2
+4
+6
+8
+Frequency (THz)
+a
+-Sn
+DFPT
+MGPf
+label
+X
+N
+0
+2
+4
+6
+Frequency (THz)
+c
+d
+-Sn
+DFPT
+MGPf
+label
+L
+X
+0
+2
+4
+6
+8
+Frequency (THz)
+b
+-Sn
+DFPT
+MGPe
+label
+X
+N
+0
+2
+4
+6
+Frequency (THz)
+-Sn
+DFPT
+MGPe
+label
+FIG. 1: a. The phonon dispersions of α-Sn and β-Sn predicted by MGPf−label. b. The
+phonon dispersions predicted by MGPe−label. c. The resulting conﬁgurations of
+monolayer-bulk (left) and monolayer-liquid (right) transitions from MGPf−label. d. The
+resulting conﬁgurations of monolayer-bulk (left) and monolayer-liquid (right) transitions
+from MGPe−label.
+We compute the phonon dispersions from MGPf−label and MGPe−label presented in Sup-
+plementary Table 3. The results compared with the density functional perturbation theory
+(DFPT) are shown in Fig.1(a)(b). The monolayer-bulk and monolayer-liquid transitions of
+stanene obtained with the initial BFF are qualitatively similar to those from both updated
+force ﬁelds with bulk phase training data included, as shown in Fig.1(c)(d), with ordered
+bulk and liquid phases emerging at the end of transitions. We note that the model without
+bulk phase training data has low force errors of 0.064 and 0.063 eV · ˚A
+−1for α-Sn and β-Sn,
+while MGPf−label and MGPe−label that include bulk phase training data further improves
+the BFF accuracy for these bulk phases, as expected. MGPf−label presents a good match of
+phonon spectrum while the predicted bulk modulus is not satisfactory. Adding global en-
+7

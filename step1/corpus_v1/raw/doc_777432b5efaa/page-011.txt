@@ -1,0 +1,166 @@
+and NNP level simulations used the Python packages SchNetPack107
+(version 1.0) and the atomic simulation environment (ASE)108. All initial
+structures were constructed using the Materials Studio suite along
+with its Solvate module to add water molecules to the unit cell109.
+Unless stated otherwise, the initial zeolite structure models for all
+simulation were taken from the IZA database96,97 and then optimized in
+their siliceous form under constant (zero) pressure conditions. The
+subsequent dataset generation and test simulations used constant
+volume conditions.
+Data availability
+The trained Neural Network Potentials (NNP and ΔNNP model), scripts,
+and all energy and force data used in this work at the (Δ)NNP, ReaxFF,
+and DFT (SCAN+D3(BJ) and ωB97X-D3(BJ)) level as well as the DFT
+(SCAN+D3(BJ)) training data are publicly available in a Zenodo repo-
+sitory under CC-BY-NC-SA 4.0 license: https://doi.org/10.5281/zenodo.
+10361794.
+Code availability
+The python package enabling automatic generation of the collective
+variables using variational autoencoders (see also ref. 34) including
+examples with data is available at https://doi.org/10.5281/zenodo.
+10938030 and the modiﬁed PLUMED library enabling use of these ML-
+based collective variables with PLUMED can be found at 10.5281/
+zenodo.10938033.
+References
+1.
+Mintova, S., Jaber, M. & Valtchev, V. Nanosized microporous
+crystals: emerging applications. Chem. Soc. Rev. 44, 7207–7233
+(2015).
+2.
+Li, Y., Li, L. & Yu, J. Applications of zeolites in sustainable chem-
+istry. Chem 3, 928–949 (2017).
+3.
+Vogt, E. T. C. & Weckhuysen, B. M. Fluid catalytic cracking: recent
+developments on the grand old lady of zeolite catalysis. Chem.
+Soc. Rev. 44, 7342–7370 (2015).
+4.
+Ennaert, T. et al. Potential and challenges of zeolite chemistry in
+the catalytic conversion of biomass. Chem. Soc. Rev. 45,
+584–611 (2016).
+5.
+Speybroeck, V. V. et al. Advances in theory and their application
+within the ﬁeld of zeolite chemistry. Chem. Soc. Rev. 44,
+7044–7111 (2015).
+6.
+Shamzhy, M., Opanasenko, M., Concepción, P. & Martínez, A. New
+trends in tailoring active sites in zeolite-based catalysts. Chem.
+Soc. Rev. 48, 1095–1149 (2019).
+7.
+Pfriem, N. et al. Role of the ionic environment in enhancing the
+activity of reacting molecules in zeolite pores. Science 372,
+952–957 (2021).
+8.
+Bates, J. S., Bukowski, B. C., Greeley, J. & Gounder, R. Structure
+and solvation of conﬁned water and water–ethanol clusters within
+microporous Brønsted acids and their effects on ethanol dehy-
+dration catalysis. Chem. Sci. 11, 7102–7122 (2020).
+9.
+Heard, C. J. et al. Zeolite (In)Stability under Aqueous or Steaming
+Conditions. Adv. Mater. 32, 2003264 (2020).
+10.
+Fasano, M. et al. Interplay between hydrophilicity and surface
+barriers on water transport in zeolite membranes. Nat. Commun.
+7, 12762 (2016).
+11.
+Cundy, C. S. & Cox, P. A. The hydrothermal synthesis of zeolites:
+precursors, intermediates and reaction mechanism. Micropor.
+Mesopor. Mat. 82, 1–78 (2005).
+12.
+Bukowski, B. C., Bates, J. S., Gounder, R. & Greeley, J. Defect-
+mediated ordering of condensed water structures in microporous
+zeolites. Angew. Chem. Int. Ed. 58, 16422–16426 (2019).
+13.
+Silaghi, M.-C. et al. Regioselectivity of Al–O bond hydrolysis dur-
+ing zeolites dealumination uniﬁed by brønsted–evans–polanyi
+relationship. ACS Catal. 5, 11–15 (2015).
+14.
+Silaghi, M.-C., Chizallet, C., Sauer, J. & Raybaud, P. Dealumination
+mechanisms of zeolites and extra-framework aluminum conﬁne-
+ment. J. Catal. 339, 242–255 (2016).
+15.
+Heard, C. J. et al. Fast room temperature lability of aluminosilicate
+zeolites. Nat. Commun. 10, 1–7 (2019).
+16.
+Nielsen, M. et al. Collective action of water molecules in zeolite
+dealumination. Catal. Sci. Technol. 9, 3721–3725 (2019).
+17.
+Grifoni, E. et al. Conﬁnement effects and acid strength in zeolites.
+Nat. Commun. 12, 2630 (2021).
+18.
+Jin, M. et al. The role of water loading and germanium content in
+germanosilicate hydrolysis. J. Phys. Chem. C 125, 23744–23757
+(2021).
+19.
+Senftle, T. P. et al. The ReaxFF reactive force-ﬁeld: development,
+applications and future directions. npj Comput. Mater. 2,
+1–14 (2016).
+20.
+Vandermause, J., Xie, Y., Lim, J. S., Owen, C. J. & Kozinsky, B.
+Active learning of reactive Bayesian force ﬁelds applied to het-
+erogeneous catalysis dynamics of H/Pt. Nat. Commun. 13,
+5183 (2022).
+21.
+Shchygol, G., Yakovlev, A., Trnka, T., van Duin, A. C. T. & Ver-
+straelen, T. ReaxFF parameter optimization with Monte-Carlo and
+evolutionary algorithms: guidelines and insights. J. Chem. Theory
+Comput. 15, 6799–6812 (2019).
+22.
+Unke, O. T. et al. Machine learning force ﬁelds. Chem. Rev. 121,
+10142–10186 (2021).
+23.
+Keith, J. A. et al. Combining machine learning and computational
+chemistry for predictive insights into chemical systems. Chem.
+Rev. 121, 9816–9872 (2021).
+24.
+Ma, S. & Liu, Z.-P. Machine learning potential era of zeolite simu-
+lation. Chem. Sci. 13, 5055–5068 (2022).
+25.
+Takamoto, S. et al. Towards universal neural network potential for
+material discovery applicable to arbitrary combination of 45 ele-
+ments. Nat. Commun. 13, 2991 (2022).
+26.
+Tran, R. et al. The open catalyst 2022 (OC22) dataset and chal-
+lenges for oxide electrocatalysts. ACS Catal. 13, 3066–3084
+(2023).
+27.
+Deng, B. et al. CHGNet as a pretrained universal neural network
+potential for charge-informed atomistic modelling. Nat. Mach.
+Intell. 5, 1031–1041 (2023).
+28.
+Zhang, D. et al. DPA-2: Towards a universal large atomic model for
+molecular and material simulation. Preprint at https://doi.org/10.
+48550/arXiv.2312.15492 (2023).
+29.
+Batatia, I. et al. A foundation model for atomistic materials
+chemistry. Preprint at https://doi.org/10.48550/arXiv.2401.
+00096 (2024).
+30.
+Jinnouchi, R., Lahnsteiner, J., Karsai, F., Kresse, G. & Bokdam, M.
+Phase transitions of hybrid perovskites simulated by machine-
+learning force ﬁelds trained on the ﬂy with Bayesian inference.
+Phys. Rev. Lett. 122, 225701 (2019).
+31.
+Vandermause, J. et al. On-the-ﬂy active learning of interpretable
+Bayesian force ﬁelds for atomistic rare events. npj Comput. Mater.
+6, 1–11 (2020).
+32.
+Zheng, M. & Bukowski, B. C. Probing the role of acid site dis-
+tribution on water structure in aluminosilicate zeolites: Insights
+from molecular dynamics. J. Phys. Chem. C 18, 7549–7559 (2024)
+33.
+Ramakrishnan, R., Dral, P. O., Rupp, M. & von Lilienfeld, O. A. Big
+data meets quantum chemistry approximations: the Δ-machine
+learning approach. J. Chem. Theory Comput. 11, 2087–2096
+(2015).
+34.
+Šípka, M., Erlebach, A. & Grajciar, L. Constructing collective vari-
+ables using invariant learned representations. J. Chem. Theory
+Comput. 19, 887–901 (2023).
+35.
+Perdew, J. P., Burke, K. & Ernzerhof, M. Generalized gradient
+approximation made simple. Phys. Rev. Lett. 77, 3865–3868
+(1996).
+Article
+https://doi.org/10.1038/s41467-024-48609-2
+Nature Communications|   (2024) 15:4215 
+11

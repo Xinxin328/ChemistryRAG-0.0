@@ -1,0 +1,22 @@
+Figure 1: The experimental crystal structure of pyrite (FeS2). Fe (brown) is octrahedrally
+coordinated by S (yellow), which also forms characteristic S–S dimers. The octahedra are
+slightly distorted and display angles different from 90◦.
+fallen short, typically measuring values around 0.2 V.120 This discrepancy is among several
+reasons motivating an accurate quantum-mechanical description of pyrite’s ground state.
+In early DFT studies, the LDA functional demonstrated exceptional accuracy in predict-
+ing the equilibrium volume, band gap, and relative energy levels of the S-3p bands compared
+to the valence band maximum (VBM).119,121 PBE111 and AM05122 provide a qualitatively
+similar picture but underestimate the band gap by about 0.5 eV and 0.75 eV, respectively.120
+At first glance, the dominant eg contributions in the conduction band (Figure 2) indicate
+Mott-Hubbard insulation. However, a more detailed analysis of the electronic band struc-
+ture (Figure 3) reveals that the conduction band minimum (CBM), located at the Γ point,
+is composed of a d-p σ* hybrid orbital with dominant S-3pz contributions. This observation
+holds the key to understanding why numerous electronic structure methods, including more
+advanced approaches, face challenges in improving the prediction of the band gap beyond
+the capabilities of PBE. For instance, when employing G0W0, the small PBE band gap di-
+minishes further.124 In contrast, hybrid functionals such as PBE0,125 HSE06,126 DSH,127 and
+M06128 overestimate its value by more than 1 eV.129 Previous PBE+U studies focused on
+correcting the Fe-d shell using shell-averaged Hubbard parameters. For example, Sun et al.
+5The point group symmetry of Fe in pyrite is Th rather than Oh; thus, the triply degenerate irreducible
+representation is correctly named tg instead of t2g.123
+19

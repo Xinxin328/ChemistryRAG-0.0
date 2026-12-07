@@ -1,0 +1,74 @@
+peptide group rotation strongly coupled to other torsions of the loop
+for opening and closing kinetics applies not only to other members of
+the PTP family but also extends to other types of enzymes including E.
+coli Dihydrofolate Reductase. This demonstrates the general applic-
+ability of our picture, offering new avenues for engineering ﬂexible
+loop dynamics in proteins.
+Results
+MD simulations of the open/closed state and identiﬁcation of
+order parameters
+We ran 10 independent 100 ns long MD simulations for both open and
+closed states of the PTP1B apo form to analyze the order parameters
+that distinguish the two states. Running relatively shorter simulations
+from uncorrelated structures is, in general, a good strategy to sample
+correctly the conﬁgurational space of a given state34. We monitored all
+the ψ and ϕ torsion angles of the WPD-loop backbone as well as two
+distances that correspond to the salt-bridges formed in the open
+(Asp181Cγ-Arg112Cζ) and closed (Asp181Cγ-Arg221Cζ) states, see Fig. 1.
+The values of these distances in the X-ray open/closed conformations
+are 4.3/11.5 and 7.8/4.0 Å, respectively28.
+Figure 2 displays the probability distributions of the distances and
+torsion angles for simulations in the closed and open states. The
+analysis of the distances reveals that large transient displacements of
+the loop are possible, especially for the open state, and that the
+probability distributions of these distances for the two states overlap.
+Therefore, it is not possible to distinguish between these two con-
+formational states using only these distances or a function of them (see
+Supplementary Fig. 1). In contrast, two torsion angles ψ181 and ϕ182
+clearly differentiate between both states because their distributions
+are clearly separated, as shown in Fig. 2 and Supplementary Fig. 1. The
+difference between the two conformational states in terms of these
+torsions can be explained by the fact that the WPD-loop contains a β-
+turn deﬁned by four residues, Pro180-Asp181-Phe182-Gly183. When the
+loop is closed, this β-turn adopts a standard type II conformation35,
+stabilized by a hydrogen bond between the carbonyl group of Pro180
+and the NH group of Gly183 (the N-O distance is 2.68 Å in the X-ray
+structure of the closed form, see Supplementary Fig. 2). In the open
+form, the peptide group between Asp181-Phe182 is rotated, as seen in
+Fig. 2b, c, with the amide and carbonyl groups pointing in opposite
+directions to those in the closed state and the Gly183N-Pro180O dis-
+tance is now substantially larger, 5.22 Å in the X-ray structure. In a
+recent study, Shaw and coworkers also identiﬁed this motif as the key
+conformational switch in the closed-to-open transformation32.
+The previous analysis reveals that both closed and open states are
+stable, well separated and that the open-closed transition of the WPD-
+loop involves two distinct types of motions: (i) the displacement of the
+loop, which is reﬂected in the varying distances between Asp181 and
+the two anchoring arginines, and (ii) the conformational change of the
+backbone, particularly the peptide bond between residues Asp181-
+Phe182. Figure 2 and Supplementary Fig. 1 illustrate the different nat-
+ure of these motions, with broad ﬂuctuations observed in terms of
+distances, while the torsional angles ψ181 and ϕ182 clearly differentiate
+the two states, indicating that changes in these dihedral angles are
+related to a free energy barrier between the open and closed forms.
+Before addressing the selection of an appropriate reaction coordinate
+to obtain the free energy proﬁle corresponding to the loop con-
+formational change, it is interesting to understand the reasons for the
+conformational change of the Asp181-Phe182 peptide bond. As men-
+tioned earlier, the loop closes to attain a catalytically active con-
+formation where the Asp181 residue forms a salt-bridge interaction
+with Arg221. The formation of this interaction necessitates the rotation
+of the Asp181-Phe182 peptide bond to prevent repulsion between the
+Fig. 2 | Characterization of the open and closed states of the WPD-loop.
+a Probability distributions of the backbone dihedral angles (ϕ and ψ) corre-
+sponding to the WPD-loop obtained from 10 × 100 ns MD simulations of the open
+(red) and closed (blue) states along with the distances between the Cγ atom of
+Asp181 and the Cζ atoms of Arg221 (d1) and Arg112 (d2).The two dihedral angles that
+clearly distinguish the open and closed states are ψ181, ϕ182 (highlighted in pale
+yellow). b Conformation of the Asp181-Phe182 peptide bond in the closed con-
+formation. c Conformation of the Asp181-Phe182 peptide bond in the open
+conformation.
+Article
+https://doi.org/10.1038/s41467-024-46723-9
+Nature Communications|   (2024) 15:2490 
+3

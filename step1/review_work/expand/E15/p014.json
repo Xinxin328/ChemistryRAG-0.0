@@ -1,0 +1,58 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 14,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p014.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 14,
+  "layout": "single_column",
+  "visual_anchor": "正文块 b000—b008、b011、b013、b015—b022 的 bbox 多为 x=72.0—540.0 整宽，ro 由 0 单调增至 22；b005 与 b020 左端为 89.6，是段首缩进；公式块 b009/b010（x≈271—540）、b012（x≈221—540）、b014（x≈251—540）窄且靠右；b023 为版心底部居中窄块 (300.1—311.9, y=740.5—752.5)，即印出页码。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "全页单栏正文；b023 文本为印出页码“14”，按 page_artifact 排除。",
+   "多个行末连字符跨块保留：b001 尾“peri-”、b002 尾“Hub-”、b003 尾“monochro-”，分别由 b002/b003/b004 续完。",
+   "引文号与词粘连：b001“ground state8”、b003“DFPT51,103”（superscript_citation_merged）。",
+   "公式 (12) 拆为 b009+b010，(13) 为 b012，(14) 为 b014；b014 含控制字符 <0x00>/<0x01>。",
+   "b016/b018 中“̸=”为 U+0338 组合斜线加“=”，属字符分解而非控制字符，语义可辨。"
+  ],
+  "tables": [],
+  "formulas": [
+   {"label": "(12)", "segments": ["doc_7ed5f0ce8489:p014:b009", "doc_7ed5f0ce8489:p014:b010"], "defects": ["formula_not_transcribed"], "note": "ΛI_i = Σσ λIσ_i 的定义式跨两块拆开，求和符号 X 与多重下标未转写。"},
+   {"label": "(13)", "segments": ["doc_7ed5f0ce8489:p014:b012"], "defects": ["formula_not_transcribed"], "note": "轨道分辨响应矩阵 (χ)IJ_ij、(χ0)IJ_ij 的分式以斜杠碎片呈现，上/下标未转写。"},
+   {"label": "(14)", "segments": ["doc_7ed5f0ce8489:p014:b014"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "含控制字符 <0x00>/<0x01>，矩阵逆与嵌套下标无法转写。"}
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {"kind": "formula_split_across_segments", "segments": ["doc_7ed5f0ce8489:p014:b009", "doc_7ed5f0ce8489:p014:b010"], "finding": "公式 (12) 被切成 b009（止于“X”）与 b010（“σ / λIσ / i ., (12)”），单看任一块都不成公式。"}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_7ed5f0ce8489:p014:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“the response functions are obtained by either applying multiple small (positive”句首完整，与 b001 的“and negative)”构成括号对；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"], "table_ref": null, "basis": "“a converged ground state8 (with peri-”中引文号 8 粘在“state”后，行末“peri-”与 b002 的“odic”续成 periodic；括号“(with”完整且未跨块断裂。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“odic systems requiring a supercell approach…perturbed Hub-”由“peri-+odic”接续，行末“Hub-”与 b003 的“bard”续成 Hubbard；文本完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"], "table_ref": null, "basis": "“DFPT51,103 using the response to monochro-”中引文号 51,103 与“DFPT”粘连；行末“monochro-”与 b004“matic”续成 monochromatic。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“matic perturbations in a primitive cell.”收束前段的“monochro-+matic”，bbox 右端 271.4 表明是段末短行；文本完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“Orbital-resolved Hubbard U parameters can be evaluated using the formalism of Eqs. (10)”完整，左端 x=89.6 为段首缩进；无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“and (11) by adapting the definition of the total occupation of the Hubbard manifold. In”与 b005 的 Eqs. (10) 连成“Eqs. (10) and (11)”；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“every magnetic quantum orbital i of the nl subshell can acquire an”中 nl 为 n,l 的扁平写法但含义明确；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b008", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“individual Hubbard parameter. The occupation of such a manifold is given by”为引出公式 (12) 的完整句，bbox 止于 472.8 符合段末；无符号丢失。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b009", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "公式 (12) 前半“ΛI / i = / X”在求和号处截断，与 b010 同处 y≈307—334 的窄块，上下标与求和未转写，判 hold/formula。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b010", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "“σ / λIσ / i . / (12)”是公式 (12) 的后半及编号，λ 的嵌套下标以斜杠碎片呈现，无法转写。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b011", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“With this, the elements of the response matrices (Eq. (10)) can be redefined as”完整引导句，Eq. (10) 引用于上页已出现；bbox 止于 477.1 为段末。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b012", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "公式 (13)“(χ)IJ / ij = ∆ΛI / i / ∆αJ / j , …(χ0)IJ / ij = … , (13)”整块为分式碎片，嵌套上/下标未转写，flags=fragmented_formula_table_or_figure。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b013", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“while the expression for the orbital-resolved on-site Hubbard U parameters becomes”完整引导句，bbox 止于 503.0；无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b014", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "公式 (14) 文本“U I / ij = / <0x00> / χ−1 / 0 / −χ−1<0x01>II / ij . / (14)”含控制字符 <0x00>、<0x01>，flags=unmapped_glyph_or_control，无法转写。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b015", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“The generalized formalism of Eq. (14) not only accommodates orbital-resolved on-site U”完整，Eq. (14) 编号与前一公式块一致；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b016", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["ligature_or_spacing"], "table_ref": null, "basis": "“inter-site parameters (U IJ / ij with I ̸= J, or,”中“̸=”是 U+0338 组合斜线叠在“=”上（≠ 的分解写法），非控制字符且语义明确；上下标扁平记法可辨。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b017", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“following the nomenclature of DFT+U +V , V IJ / ij ), as well as on-site inter-orbital parameters”中 DFT+U+V 与 V_{IJ/ij} 的上下标扁平但不丢符号；正文完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b018", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["ligature_or_spacing"], "table_ref": null, "basis": "“(U II / ij for i ̸= j). Nevertheless, the primary emphasis of this study lies in investigating the”中 ≠ 用 U+0338+“=”表示，映射明确；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b019", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“on-site intra-manifold parameters U II / ii ≡U I / i .”含可读的 ≡ 与扁平上/下标，句意完整；bbox 止于 298.5 为段末。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b020", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“a d shell of an atom exhibiting local Oh”中 Oh 为 O_h（八面体点群）的扁平写法，含义明确；左端 x=89.6 为段首缩进。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b021", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“symmetry. / Also, we assume that this atom be the only Hubbard atom in the system,”包含句界但语义完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b022", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“thereby enabling us to neglect inter-site responses and to drop the superscript I. Then, one”逐字完整，与上句“only Hubbard atom”逻辑衔接；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p014:b023", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "文本仅为“14”，bbox (300.1,740.5)—(311.9,752.5) 为版心底部的居中窄块，即印出页码。"}
+ ]
+}

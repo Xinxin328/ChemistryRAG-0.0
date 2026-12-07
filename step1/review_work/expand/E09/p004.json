@@ -1,0 +1,75 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b002 (bbox 39.7—294.9, y 508.1—565.0) 与 b003 (bbox 306.1—561.4, y 508.2—555.0) 位于同一横带的左、右两栏，同为图 3 图注；y<508 无文本 segment，对应该页上半幅的图 3；正文 b000 在左栏 y 584.0—742.7，b001 在右栏 y 584.4—742.7；ro 序 b002(0)→b000(1)→b003(2)→b001(3)。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页无印刷页码。",
+   "图 3 图注被分栏拆开：b002 止于 '…used for soaking likely'，续文 'because they are accommodated…' 在右栏 b003 开头。",
+   "b003 内 '1.6 Åfor C' 两处出现 Å 与 'for' 之间缺空格，'fc-fo' 大小写混排；内容仍可读。",
+   "b001 内 'moredifferent' 一词缺空格（原文两词被并写）。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p004:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "图 3 图注逐字含 'Fig. 3 | PsAlg7A and C active site architecture'、'PsAlg7A-Y223F (light purple) soaked with HexaM'、'PsAlg7C-Y220F (cyan)'、'(NR and R indicate the non-reducing end and reducing end, respectively)'，面板字母 a–d 齐全，止于 '…likely'，续文在 b003。"
+  },
+  {
+   "segment_id": "doc_315048085506:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'soak M oligosaccharides with a degree of polymerization (DP) 4–6'、'in crystallo cleavage of the sugars (1.46–1.87 Å resolution, Supplementary Tables 1 and 2)'、'the −1 and +1 subsites'；Å 字形、U+2212 负号与 en dash 均在，数字无误。"
+  },
+  {
+   "segment_id": "doc_315048085506:p004:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "图注续段逐字含 'e Electrostatic plot of PsAlg7A at pH 5 and f electrostatic plot of PsAlg7C at pH 8'、'2Fo-Fc (blue mesh) contoured to 1.0σ'、'fc-fo (green and red) contoured to +3.0 and −3.0σ'；σ 与 U+2212 负号齐全，唯一排版差异是 '1.6 Åfor C' 缺空格。"
+  },
+  {
+   "segment_id": "doc_315048085506:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'span subsites −3 to +3'、'accommodated in two or moredifferent ways'、'determined at 1.09–1.24 Å resolution'、'M oligosaccharides (DP 2–6)'、'PsAlg7C-H124N and PsAlg7C-Y220F'、'space groups C121 and P1211, and P1'；负号、Å 与数字齐全，仅 'moredifferent' 缺空格。"
+  }
+ ]
+}

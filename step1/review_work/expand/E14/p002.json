@@ -1,0 +1,292 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 2,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p002.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 2,
+  "layout": "single_column",
+  "visual_anchor": "b000–b003 摘要行 bbox x=101.3–510.8 居中；b004 节标题 bbox=(72.0,192.1,207.7,209.3) 左对齐、高度 17.2 pt 大于正文字高；b005 起正文 bbox x=72.0–540.1 通栏；b026 页码底部居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "摘要末句（b000–b003）之后紧接第 1 节 'Introduction'，正文通栏单列。",
+   "多处上标引文号以行内形式输出（如 'theory (DFT).1,2'、'insulators4–6'、'functional:10,11'），已在 caveats 登记。",
+   "b005/b006/b007/b014 行末连字符保留；b013 中 'DFT+U' 与引文号 9 之间多一空格。",
+   "底部孤立数字 '2' 为印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "摘要续句 'beyond its current boundaries. The present orbital-resolved scheme aims to provide'，bbox=(101.3,75.4,510.8,86.3) 与上页摘要同列同宽（约 409 pt），承接 p001:b022。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'a computationally undemanding yet accurate tool for electronic structure calculations' 逐字完整，单词间空格正常。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'of charge-transfer insulators, transition-metal (TM) complexes and other compounds'，TM 缩写与 charge-transfer 连字符逐字存在。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "摘要末句 'displaying significant orbital hybridization.' 在 bbox 306.1 处收尾，为段末短行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b004",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为两行 '1' 与 'Introduction'（dump 以 ' / ' 表示换行），bbox=(72.0,192.1,207.7,209.3) 左对齐、字号高于正文，为第 1 节标题。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "首段 'Hubbard corrections are among the most widely used improvements to approximate Kohn-'，行末连字符保留，下一段接 'Sham'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'Sham (KS) density-functional theory (DFT).1,2 The combination of DFT with the Hub-'，引文号 1,2 粘在 '(DFT).' 后；行末连字符保留，下一段接 'bard'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'bard model,3 referred to as DFT+U, was inspired by this widely studied model of elec-'，引文号 3 随 'model,' 之后输出；行末连字符保留，下一段接 'tron'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'tron correlations and introduced to improve the description provided by local or semi-local'，'semi-local' 连字符在段内保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'exchange-correlation (xc) functionals, such as the local-density approximation (LDA) and'，xc/LDA 缩写逐字无误。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'the generalized-gradient approximation (GGA), for the case of Mott-Hubbard insulators4–6'，引文号 4–6 粘在 'insulators' 后，连字符范围符号 – 保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'or more broadly strongly correlated electrons.'，短行收段，与 b010 相连成句。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'It was recognized early on7,8 that a simplified, rotationally invariant formulation of'，引文号 7,8 粘在 'on' 后，'rotationally invariant' 逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'DFT+U 9 provided a natural connection to the requirement of piecewise linearity of the'，U 与引文号 9 之间多出一个空格（上标压平），DFT+U 记号本身完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'exact energy functional:10,11 the Hubbard correction of Dudarev effectively removes the non-'，引文号 10,11 紧接冒号；行末连字符保留，下一段接 'linear'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'linear (almost quadratic) behavior of the total energy with respect to the occupation of the'，'non-linear' 跨段拼合后完整，括号内词逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Hubbard manifold, and replaces it with a linear term. In this light, the strength of the'，逐字完整，无符号缺失。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'U parameter can be determined fully from first principles, and obtained from the second'，'U parameter' 与 'first principles' 逐字可读。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'derivative of the energy (once the non-interacting terms are removed) with respect to the'，括号内容与 'non-interacting' 连字符完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'occupations,7,8 so that the quadratic curvature is removed by DFT+U. This connection'，引文号 7,8 随 'occupations,' 输出。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'is heuristic, and relies on the (very reasonable) assumption that the localized electrons in' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'the d or f manifold are only weakly interacting with the rest of the electron bath, so that'，单独字母 d/f（轨道记号）保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'this manifold also follows the condition of piecewise linearity (PWL) that is in principle'，PWL 缩写与括号完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'valid only for the total energy functional.10 The overstabilization of fractional occupations'，引文号 10 粘在 'functional.' 后；'overstabilization' 拼写完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'in standard (semi)-local functionals is driven by the incomplete cancellation from the xc'，'(semi)-local' 括号与连字符保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'functional to the Hartree term (cancellation that is exact instead in Hartree-Fock), leading'，Hartree-Fock 连字符完整，句读符号齐全。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p002:b026",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立数字 '2'，bbox=(303.1,740.5,308.9,752.5) 底部居中，为页码。"
+  }
+ ]
+}

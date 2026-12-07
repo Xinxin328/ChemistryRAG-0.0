@@ -1,0 +1,62 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 16,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p016.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b003 页眉 bbox 60.5—557.5、ro=0；b000（y 67.2—503.0）与 b001（y 504.0—763.3）的 x 均为 60.5—300.5，ro=1、2；b002 的 bbox 为 x 324.5—564.5、y 68.2—763.3，ro=3，纵贯右栏。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为参考文献续编：左栏上 (45)—(60)、左栏下 (61)—(68)、右栏 (69)—(93)，编号连续无缺号。",
+   "第 (60) 条 PLUMED Consortium 条目末尾带 URL https://www.plumed-nest.org/consortium.html；第 (81) 条为 Zenodo 数据集条目（10.5281/zenodo.4756093），均属参考文献条目，不另记 resource pointer。",
+   "本页无表格、无公式段；doc 的 tables.jsonl 只有 p001 一条记录。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_618654a6094b:p016:b003",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "期刊页眉 'The Journal of Physical Chemistry A / pubs.acs.org/JPCA / Article'，bbox 60.5—557.5、y=47.9—57.9，非知识内容。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p016:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "左栏上部参考文献，条目编号 (45)—(60) 连续（Lesage 2016 → PLUMED Consortium 2019），每条书目要素齐全，文本无控制字符。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p016:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "author_text_quirk"],
+   "table_ref": null,
+   "basis": "左栏下部参考文献，条目编号 (61)—(68) 续接 (60)，文本无控制字符；第 (68) 条刊名 'twice Student tt-SNE' 为原文重复字，属 author quirk。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p016:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "右栏整列参考文献，条目编号 (69)—(93) 自 Crecchi 2020 到 Glorot 2010 连续编排，与左栏 (68) 接续无缺号；第 (76) 条 DOI 行 '1-4939-9608- / 7̇19' 含异常附加符，按原样保留。"
+  }
+ ]
+}

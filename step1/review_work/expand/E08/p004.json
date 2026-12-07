@@ -1,0 +1,107 @@
+{
+ "page": {
+  "doc_id": "doc_2cfa1cc47f52",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_2cfa1cc47f52-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "No segment starts above y 427: the top of the page (y 45-427) has no extracted text at all, consistent with a full-width figure. The figure caption is split by column: b003 in the left column (x 39.7-294.9, y 427.4-524.0, ro=0) and b004 in the right column (x 306.1-561.4, y 427.3-514.1, ro=2), at the same vertical band. Below them the left column runs b000 (y 541.3-742.7) and the right column runs b001 (y 538.3-624.9) then b002 (y 637.6-742.7).",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Fig. 1 sits at the top of the page; no axis labels, panel letters or legend words were segmented, so there is no figure_text to exclude and the figure content is simply absent from the text layer.",
+   "The caption spans both columns: b003 breaks at '...where the total' and b004 resumes 'force, unperturbed force contribution...'. Their ro values are 0 and 2, because b000 (left-column body) is inserted between the two halves at ro=1; the caption order should be b003 then b004 before the body.",
+   "b000 ends '...τ = 5.9 ps−1 (R2 = 0.99) for PNNP' and b001 starts 'compared to τ = 6.6 ps−1 (R2 = 0.99) for AIMD', so the body flows left column into right column; both time constants are printed with the unit ps−1 in the text layer.",
+   "Degree signs are glued to the following words ('90∘corresponding', '60∘and 61∘', '〈Θ〉overlap'), and one sentence lacks a space after its full stop ('(C).The field strength').",
+   "b004 contains the caption sentence 'Source data are provided in the Source Data files.' recorded as a data resource pointer.",
+   "No page number or running footer was segmented; printed_page is null."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "reading_order",
+    "segments": [
+     "doc_2cfa1cc47f52:p004:b003",
+     "doc_2cfa1cc47f52:p004:b004"
+    ],
+    "finding": "The two-column figure caption is interrupted by a body segment in the ro sequence (b003 ro=0, b000 ro=1, b004 ro=2); the caption halves should be adjacent in reading order."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Source Data files",
+    "segment_id": "doc_2cfa1cc47f52:p004:b004"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2cfa1cc47f52:p004:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing",
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "Caption text starts with the label 'Fig. 1 | Error metrics of the trained Perturbed Neural Network Potential (PNNP)' and ends '...shown in panel (D), where the total', handing over to b004; the field value '0.0129 V Å−1' keeps its minus sign and 'field- induced' retains a line-end hyphen with both halves present. The missing space in '(C).The field strength' is a spacing artifact only."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Left-column section 'Orientational relaxation dynamics' plus prose; the values '40 ps', '0.0257 V Å−1', '1 fs', 'τ = 5.9 ps−1 (R2 = 0.99)' appear verbatim with minus signs and the degree glyph, and the paragraph ends '...for PNNP' continuing into b001. 'equili- / brated' and 'config- / urations' keep line-end hyphens; only spacing quirks ('90∘corresponding') and the flattened subscript in R2 are caveated."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p004:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing",
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "Right-column half of the Fig. 1 caption, resuming exactly where b003 stops ('...where the total' / 'force, unperturbed force contribution and field-induced force contribution are'); it names panels (E) and (F), 'Supplementary Note 4', '〈Pz〉' and equation (5), and closes with 'Source data are provided in the Source Data files.' It is a caption fragment separated from its label by the ro sequence."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Right-column continuation 'compared to τ = 6.6 ps−1 (R2 = 0.99) for AIMD...' of the left-column paragraph in b000; the time constant, the final angles '60∘and 61∘' and the reference to 'Fig. 2' are all readable, with only glued spacing after the degree signs and the flattened R2 subscript."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p004:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Section heading 'Electric field sweep' followed by the paragraph opening 'In the following we vary the strength of the field in time...'; the field values '0 to 0.0154 V Å−1 (in increments of 0.0026 V Å−1)' keep their minus signs, 'tem- / poral' retains its line-end hyphen, and the subscript in 'Mz(t)' is flattened but unambiguous. The text stops at the page foot mid-sentence and continues on p005."
+  }
+ ]
+}

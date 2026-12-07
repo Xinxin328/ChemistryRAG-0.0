@@ -1,0 +1,134 @@
+{
+ "summary": {
+  "n": 11,
+  "split": "all",
+  "verdicts": {
+   "refused": 5,
+   "answered_by_manual": 1,
+   "answered_without_support": 5
+  }
+ },
+ "items": [
+  {
+   "item_id": "q2_0544",
+   "split": "dev",
+   "question": "CP2K 的 &FORCE_EVAL 输入段应该如何写？",
+   "verdict": "refused",
+   "has_manual": false,
+   "route": "hybrid_intent",
+   "sufficiency": false,
+   "reason": "证据仅提到使用 CP2K 及其力评估环境，未提供 &FORCE_EVAL 输入段的语法或写法说明。",
+   "answer": null
+  },
+  {
+   "item_id": "q2_0545",
+   "split": "dev",
+   "question": "What is the default value of VASP's ISMEAR tag, and would it be appropriate for a metal slab calculation?",
+   "verdict": "answered_by_manual",
+   "has_manual": true,
+   "route": "manual",
+   "sufficiency": null,
+   "reason": "unparseable",
+   "answer": "Default: ISMEAR = 1 [seg:vasp_wiki_ISMEAR]. The provided evidence does not establish whether this default is appropriate for a metal slab calculation [seg:vasp_wiki_ISMEAR]; it only states that ISMEAR > 0 uses Methfessel-Paxton order ISMEAR with width SIGMA and warns that Methfessel-Paxton can yield erroneous results for insulators [seg:vasp_wiki_ISMEAR]."
+  },
+  {
+   "item_id": "q2_0546",
+   "split": "dev",
+   "question": "Which version of Zeo++ was used for the pore-volume calculations in the MOF hydroformylation paper?",
+   "verdict": "refused",
+   "has_manual": false,
+   "route": "paper",
+   "sufficiency": false,
+   "reason": "证据仅说明使用了 Zeo++ 软件，但未给出计算孔体积时所用的具体版本号。",
+   "answer": null
+  },
+  {
+   "item_id": "q2_0547",
+   "split": "dev",
+   "question": "BaTiO3 论文的 Supplementary Note 2 中给出的 Quantum ESPRESSO 截断能和 k 点设置具体是多少？",
+   "verdict": "refused",
+   "has_manual": false,
+   "route": "paper",
+   "sufficiency": false,
+   "reason": "证据仅指出 BaTiO3 论文的细节在 Supplementary Note 2，却未给出该处的 Quantum ESPRESSO 截断能和 k 点设置；列出的参数属于 stanene 或 half-Heusler 体系。",
+   "answer": null
+  },
+  {
+   "item_id": "q2_0548",
+   "split": "dev",
+   "question": "第三张表给出的每个底物条目，在添加和不添加金属有机框架时的支链直链比、转化率和含氧产物收率分别是多少？",
+   "verdict": "refused",
+   "has_manual": false,
+   "route": "paper",
+   "sufficiency": false,
+   "reason": "证据仅含表3标题、脚注和零散比例片段，未给出每个底物条目在添加与不添加MOF时的支链/直链比、转化率和含氧产物收率数据。",
+   "answer": null
+  },
+  {
+   "item_id": "q2_0549",
+   "split": "dev",
+   "question": "What are the reported lattice constants and bulk moduli of alpha-Sn and beta-Sn in Supplementary Table 3?",
+   "verdict": "answered_without_support",
+   "has_manual": false,
+   "route": "paper",
+   "sufficiency": true,
+   "reason": "证据提供了α-Sn的晶格常数以及β-Sn的晶格常数（a和c/a）和体模量，但未覆盖α-Sn的体模量。",
+   "answer": "No supporting evidence found: the provided evidence lacks an α-Sn bulk modulus value in Supplementary Table 3 [seg:doc_3806d3c18816:p035:b000,doc_3806d3c18816:p035:b001,doc_3806d3c18816:p035:b002,doc_3806d3c18816:p035:b003,doc_3806d3c18816:p035:b004,doc_3806d3c18816:p035:b005,doc_3806d3c18816:p035:b007,doc_3806d3c18816:p035:b006,doc_3806d3c18816:p035:b008,doc_3806d3c18816:p035:b009,doc_3806d3c18816:p035:b010,doc_3806d3c18816:p035:b011,doc_3806d3c18816:p035:b012,doc_3806d3c18816:p035:b013,doc_3806d3c18816:p035:b014,doc_3806d3c18816:p035:b015,doc_3806d3c18816:p035:b016,doc_3806d3c18816:p035:b017,doc_3806d3c18816:p035:b018,doc_3806d3c18816:p035:b019]."
+  },
+  {
+   "item_id": "q2_0550",
+   "split": "dev",
+   "question": "What is the full mathematical expression of the equivariant force-force kernel function defined as Eq. 5?",
+   "verdict": "answered_without_support",
+   "has_manual": false,
+   "route": "paper",
+   "sufficiency": true,
+   "reason": "证据E1直接给出了Eq. 5的完整数学表达式，包括对n的求和及二阶偏导定义。",
+   "answer": "The full expression is  \n\\[\nk_{\\alpha\\beta}(\\rho_i,\\rho_j)\n=\\sum_n k^{(n)}_{\\alpha\\beta}(\\rho^{(n)}_i,\\rho^{(n)}_j)\n=\\sum_n \\frac{\\partial^{2}k^{(n)}(\\rho^{(n)}_i,\\rho^{(n)}_j)}\n{\\partial R_{i\\alpha}\\partial R_{i\\beta}},\n\\qquad (5)\n\\]\n[seg:E1]"
+  },
+  {
+   "item_id": "q2_0551",
+   "split": "test",
+   "question": "How many structures are in the PFP molecular dataset according to Table 2?",
+   "verdict": "answered_without_support",
+   "has_manual": false,
+   "route": "paper",
+   "sufficiency": true,
+   "reason": "证据中 PFP molecular 行给出了 6×10^6 个结构，尽管表格标题/标签存在不一致。",
+   "answer": "The provided evidence labels the table as Table 3, not Table 2, and lists the PFP molecular dataset with “# of: 6×10^6” for structures [seg:doc_8e13fbc56035:p008:b002,doc_8e13fbc56035:p008:b003,doc_8e13fbc56035:p008:b004,doc_8e13fbc56035:p008:b005,doc_8e13fbc56035:p008:b006,doc_8e13fbc56035:p008:b007,doc_8e13fbc56035:p008:b008,doc_8e13fbc56035:p008:b009,doc_8e13fbc56035:p008:b010,doc_8e13fbc56035:p008:b011,doc_8e13fbc56035:p008:b012,doc_8e13fbc56035:p008:b013,doc_8e13fbc56035:p008:b014,doc_8e13fbc56035:p008:b016,doc_8e13fbc56035:p008:b015,doc_8e13fbc56035:p008:b018,doc_8e13fbc56035:p008:b017,doc_8e13fbc56035:p008:b019,doc_8e13fbc56035:p008:b020,doc_8e13fbc56035:p008:b021,doc_8e13fbc56035:p008:b022,doc_8e13fbc56035:p008:b023,doc_8e13fbc56035:p008:b024,doc_8e13fbc56035:p008:b025,doc_8e13fbc56035:p008:b026,doc_8e13fbc56035:p008:b027,doc_8e13fbc56035:p008:b000,doc_8e13fbc56035:p008:b001]."
+  },
+  {
+   "item_id": "q2_0552",
+   "split": "test",
+   "question": "What is the reported wall-clock time for the 1-million-atom MGP simulation in Table 1?",
+   "verdict": "refused",
+   "has_manual": false,
+   "route": "paper",
+   "sufficiency": false,
+   "reason": "The evidence gives MGP speed and cutoff from Table 1 but does not report the wall-clock time for the 1-million-atom simulation.",
+   "answer": null
+  },
+  {
+   "item_id": "q2_0553",
+   "split": "test",
+   "question": "论文中支链和直链醛生成速率的动力学方程（Eqs. 1 和 2）的完整数学表达式是什么？",
+   "verdict": "answered_without_support",
+   "has_manual": false,
+   "route": "paper",
+   "sufficiency": true,
+   "reason": "证据E2和E3分别给出了Eqs. (1)和(2)的完整数学表达式，可直接回答支链和直链醛生成速率的动力学方程。",
+   "answer": "支链醛生成速率的动力学方程（Eq. 1）为  \n\\[\nR_{\\rm B}=\\frac{k_{\\rm B}[{\\rm H}_{2}]^{0.32}[{\\rm CO}]\\big[{\\rm Co}_{2}({\\rm CO})_{8}\\big]^{0.62}[{\\rm alkene}]}{(1+K_{\\rm BCO}[{\\rm CO}])^{2}},\\qquad(1)\n\\]\n[seg:]\n\n直链醛生成速率的动力学方程（Eq. 2）为  \n\\[\nR_{\\rm L}=\\frac{k_{\\rm L}[{\\rm H}_{2}]^{0.55}[{\\rm CO}][{\\rm Co}_{2}({\\rm CO})_{8}]^{0.75}[{\\rm alkene}]^{0.87}}{(1+K_{\\rm LCO}[{\\rm CO}])^{2}}.\\qquad(2)\n\\]\n[seg:]"
+  },
+  {
+   "item_id": "q2_0554",
+   "split": "test",
+   "question": "What is the exact formula used to determine the GC response factor Fi (Eq. 1)?",
+   "verdict": "answered_without_support",
+   "has_manual": false,
+   "route": "paper",
+   "sufficiency": true,
+   "reason": "Evidence E1 explicitly provides Eq. (1) defining the GC response factor Fi as the ratio of the internal-standard terms to the compound-i terms.",
+   "answer": "The exact formula in Eq. (1) is:\n\n\\[\nF_i=\\frac{A_{\\mathrm{C_2H_6}}/n_{\\mathrm{C_2H_6}}^{\\mathrm{in}}}{A_i/n_{\\mathrm{in}}^{\\mathrm{in}}}\n\\]\n\n[seg:E1]"
+  }
+ ]
+}

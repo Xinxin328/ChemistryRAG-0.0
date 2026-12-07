@@ -1,0 +1,373 @@
+{
+ "page": {
+  "doc_id": "doc_2a0fe3065ac8",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_2a0fe3065ac8-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "Table 1 及其表注 b015-b021 全部落在左栏 (x 39.7-294.8, y 48.4-170.0)，ro=0-6；左栏正文自 b000 (y 198.9) 向下至 b012 (y 605.9-742.7)；右栏 b013 (x 306.1-561.3, y 49.0-110.8, ro=20) 与 b014 (y 123.6-742.7, ro=21) 依序占满右栏。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "双栏版式：先左栏（Table 1 + 正文）后右栏，ro 序列与栏位一致。",
+   "Table 1 位于左栏顶部；tables.jsonl 无本表条目（文件为空），无法核对行列结构。",
+   "公式 (6)-(9) 位于左栏中段，碎片含控制字符，未转写。",
+   "b014 中两处 '(Fig. 4b) purple dashed line)'、'(Fig. 4b) purple solid line)' 括号不配对，属标点异常，数值 28/15/370/21 未受影响。"
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 1",
+    "segments": [
+     "doc_2a0fe3065ac8:p004:b016",
+     "doc_2a0fe3065ac8:p004:b017",
+     "doc_2a0fe3065ac8:p004:b018",
+     "doc_2a0fe3065ac8:p004:b019",
+     "doc_2a0fe3065ac8:p004:b020"
+    ],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 为空，无行列结构可对齐；b016 把表头 'Architecture / Scaling / lmax' 与 SCHNET 首行合并成一段，列归属与行序无法复原，整表 hold。"
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Eq. (6)",
+    "segments": [
+     "doc_2a0fe3065ac8:p004:b001",
+     "doc_2a0fe3065ac8:p004:b002"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "f_i^{[t+1]} = f_i^{[t]} + Σ_{j∈N(i)} m_ij；含控制字符 <0x02>。"
+   },
+   {
+    "label": "Eq. (7)",
+    "segments": [
+     "doc_2a0fe3065ac8:p004:b004",
+     "doc_2a0fe3065ac8:p004:b005"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "x_i^{[t+1],LM} = x_i^{[t],LM} + Σ m^LM_ij；含控制字符 <0x02>。"
+   },
+   {
+    "label": "Eq. (8)",
+    "segments": [
+     "doc_2a0fe3065ac8:p004:b007"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "α_ij = α(f_i, f_j, r_ij, Σ_l x_ij,l)；含控制字符 <0x02>/<0x03>。"
+   },
+   {
+    "label": "Eq. (9)",
+    "segments": [
+     "doc_2a0fe3065ac8:p004:b010",
+     "doc_2a0fe3065ac8:p004:b009",
+     "doc_2a0fe3065ac8:p004:b011"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "(f_i^{[t+1]}, x_i^{[t+1]}) = ECTBLOCK({f_j^{[t]}, x_j^{[t]}, r_ij})；含控制字符，碎片分行。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "table_missing_or_broken",
+    "segments": [
+     "doc_2a0fe3065ac8:p004:b015",
+     "doc_2a0fe3065ac8:p004:b016",
+     "doc_2a0fe3065ac8:p004:b017",
+     "doc_2a0fe3065ac8:p004:b018",
+     "doc_2a0fe3065ac8:p004:b019",
+     "doc_2a0fe3065ac8:p004:b020",
+     "doc_2a0fe3065ac8:p004:b021"
+    ],
+    "finding": "Table 1 未被 tables.jsonl 收录，表头与首行在 b016 内合并，5 行 x 3 列结构在文本层不可复原，建议单独立案。"
+   },
+   {
+    "kind": "role_misclassified",
+    "segments": [
+     "doc_2a0fe3065ac8:p004:b016",
+     "doc_2a0fe3065ac8:p004:b017",
+     "doc_2a0fe3065ac8:p004:b018",
+     "doc_2a0fe3065ac8:p004:b019",
+     "doc_2a0fe3065ac8:p004:b020"
+    ],
+    "finding": "Table 1 的数据行 content_role 均标为 body_candidate，实际是 table_content。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b015",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 'Table 1 | Computational complexity'，为表题行，逐字完整；bbox (39.7-189.0, y 48.4-57.3) 位于左栏表格顶部。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b016",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "文本把表头 'Architecture / Scaling / lmax' 与首行 'SCHNET9 / Oðn × hN i × 1 × FÞ / 0' 挤在同一段，tables.jsonl 无条目可对照，列归属与行切分无法复原。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b017",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "文本 'PAINN37 / Oðn × hN i × 4 × FÞ / 1' 单行含三个字段，但 tables.jsonl 为空，无行列结构可核，且 ⟨N⟩ 以 'hN i' 形式出现。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b018",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "文本 'SPOOKYNET24 / Oðn × hN i × ðlmax + 1Þ2 × FÞ / 2'，指数 2 被扁平化，且无 tables.jsonl 行列结构佐证列归属。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b019",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "文本 'NEQUIP36 / Oðn × hN i × ðlmax + 1Þ6 × FÞ / 3'，指数与括号均为扁平字符，且表格行列结构缺失。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b020",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "文本 'SO3KRATES / Oðn × hN i × ððlmax + 1Þ2 + FÞÞ / 3'，末列为 3，但无 tables.jsonl 可确认该值属于 lmax 列。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b021",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "表注 'Scaling for different message passing architectures, where n is the number of atoms, hN i the average number of neighbors, lmax the maximal degree...'；'differentmessage'、'wheren' 缺空格，'lmax = 0'、'lmax = 1' 数值逐字齐备。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b000",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "sign_or_symbol_lost",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "句中 'αij 2 R' 的集合隶属符号 ∈ 被替换成数字 2，符号与数字不可区分；句子本身为 'where αij ... are (per-degree) attention coefficients.'。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (6) 左半 'f ½t + 1<0x02> i = f ½t<0x02> i + X'，含控制字符 <0x02>，上标与求和号被拆行，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 'j2N ðiÞ / mij, / ð6Þ' 为公式 (6) 的求和下标与编号碎片，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "过渡句 'for the features and' 完整，引出公式 (7)；bbox (39.7-112.9, y 263.2-271.5) 为左栏单行。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (7) 左半 'x½t + 1<0x02> iLM = x½t<0x02> iLM + X'，含控制字符 <0x02>，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 'j2N ðiÞ / mijLM, / ð7Þ' 为公式 (7) 的求和下标与编号碎片，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段落 'respectively. Due to this separation ... moves the learning of complex interaction patterns into an attention func- tion'；'Oðl2 / max + FÞ'、'(Table 1)'、'53' 与编号列表 '2.' 均在文本中，保留 'func- tion' 行尾连字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (8) 'αij = α f i, f j, rij, <0x03>lmax l = 0xij,l!0 <0x02> <0x03> , ð8Þ'，含控制字符 <0x02>/<0x03>，求和与上标不可复原。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b008",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "段落 'where <0x03>lmax l = 0xij,l!0 is the invariant output of the SO(3) convolution...' 含两个控制字符；其后 'Oðl2 maxÞ'、'l = 0 轴'、'(2l + 1)' 等行内数学被扁平，转写不可靠。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "bbox (183.1-232.9, y 577.6-585.9) 内只有拆开的 'h / i' 两字符，位于公式 (9) 左上方，属公式部件（疑为带帽符号/索引），不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (9) '½f ½t + 1<0x02> i , x½t + 1<0x02> i <0x02> = ECTBLOCK ... j2N ðiÞ'，含多处控制字符 <0x02>，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 ', / ð9Þ' 为公式 (9) 的结尾逗号与编号，属公式片段。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b012",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段落 'where each Euclidean transformer block (ECTBLOCK) consists of...' 中 'f ½T<0x02> i' 含控制字符 <0x02>，上标 T 的数学字体不可读；其余 'Eq. (1)'、'8'、'T MP steps' 逐字在文本中。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏上段 'degree lmax. For example, molecular dipoles can be learned ... given in the “Methods” section and in Fig. 3.'；'degree l = 124,37'、'Fig. 3' 齐备，保留 'pro- posed' 行尾连字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p004:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "右栏整栏正文 'Overcoming accuracy-stability-speed trade-offs ... in line with theoretical considerations.'；逐字含 'PYTORCH+ASE'、'JAX'、'E3X library56'、'JAX-MD57'、'Nvidia V100 GPU'、'21 atoms'、'370 atoms'、'factor of 30'；两处 '(Fig. 4b) purple ... line)' 括号不配对属标点异常。"
+  }
+ ]
+}

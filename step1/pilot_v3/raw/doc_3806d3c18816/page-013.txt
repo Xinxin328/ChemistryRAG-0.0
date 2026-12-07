@@ -1,0 +1,31 @@
+100 ps
+200 ps
+0.3 ns
+0.8 ns
+2 ns
+1.6 ns
+400 ps
+600 ps
+a
+b
+FIG. 4.
+Large-scale molecular dynamics simulation of the inter-dimensional transformation of
+stanene. a. The monolayer - bulk transition at ∼200K. Using common neighbor analysis, the
+orange atoms are identiﬁed as bcc sites, and atoms of other colors are identiﬁed as other sites. b.
+Frames from ∼500K NPT simulation with 10,000 atoms (39.4nm × 22.7nm) at 100, 200, 400 and
+600 ps, showing the melting process of the monolayer.
+conﬁgurations where atoms climb over other atoms of 2D stanene. In the third stage, the
+disordered stacked conﬁgurations shrink into spherical liquid droplets connected by a neck
+(400 ps). Subsequently the droplets merge to form a large sphere, minimizing the surface
+energy (600 ps). In Supplementary Figure 3, we include more discussions and animations of
+the transition processes.
+Performance
+In this section, we discuss the computational cost of the MGP model in application to
+large scale MD simulations, and its advantages and limitations. Timing results are shown in
+Fig.5a, comparing diﬀerent models including DFT, full GP (without mapping; implemented
+in Python), MGP (with mapped force and uncertainty; Python), MGP-F (MGP with force
+prediction only; Python), MGP (force only; implemented in LAMMPS) and BOP (LAMMPS
+force ﬁeld). For DFT, we tested prediction time for system sizes of 32 atoms and 200 atoms,
+where computational cost grows as the cube of the system size. The other algorithms’ cost
+scales linearly with system size, since they rely on local environments with ﬁnite cutoﬀ
+13

@@ -1,0 +1,2126 @@
+{
+  "step": "3B",
+  "kind": "baseline",
+  "split": "dev",
+  "run_at": "2026-11-13T08:31:00.293161+00:00",
+  "oracle_doc": false,
+  "oracle_doc_note": "",
+  "n_questions": 6,
+  "modes": [
+    "bm25",
+    "vector",
+    "hybrid"
+  ],
+  "frozen_on": "2026-11-13",
+  "index_ceiling": 1.0,
+  "ranks_consistent": true,
+  "doc_titles": {
+    "doc_f5e538c35463": "Low-nuclearity CuZn ensembles on ZnZrOx catalyze methanol synthesis from CO2",
+    "doc_a3ea5a9695dd": "Metal-organic frameworks as kinetic modulators for branched selectivity in hydroformylation",
+    "doc_3806d3c18816": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doc_8e13fbc56035": "Towards universal neural network potential for material discovery applicable to arbitrary combination of 45 elements",
+    "doc_feaec166d7fc": "Thermodynamics and dielectric response of BaTiO3 by data-driven modeling"
+  },
+  "storage": {
+    "chunks.jsonl": "1315 KB",
+    "bm25_index.json": "325 KB",
+    "vectors.npy": "1340 KB",
+    "paragraphs.jsonl": "376 KB"
+  },
+  "hashes": {
+    "step2/kb_v1/chunks.jsonl": "548bd274724a1a3ca6b42eab9a2984b7025fbdfbdacedf782dc1f8954836738b",
+    "step2/kb_v1/bm25_index.json": "2f354ebdbf85b561fad35a85d89660322c606172d028aebe2d96ff8e0a044144",
+    "step2/kb_v1/vectors.npy": "6be5449c78bd63e426bff164e002b68f4a764cd74467b9300c876f2a19336a71",
+    "step3/questions.jsonl": "b3f9bb8be86c46b5d390a398b94367d94ad5a2d3657b641aedc1fa25fbf1d078",
+    "scripts/step2/step2_config.json": "38734dc8602259f7f9c888ebde073016d9faa0f3277482162abcdff3bc128c35",
+    "scripts/step3/evaluate_retrieval.py": "7b900678c9f3d6ec141d9b140ae98e9f83adaeddecb2a90930bd6deb7f4de85d"
+  },
+  "corpus_snapshot": {
+    "chunks": 335,
+    "parents": 284,
+    "config_version": "step2-1.0",
+    "chunk_version": "step2-chunk-1.0",
+    "embedding": {
+      "model_id": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+    },
+    "retrieval": {
+      "bm25_candidates": 20,
+      "vector_candidates": 20,
+      "fusion": "rrf",
+      "rrf_k": 60,
+      "final_k": 5,
+      "dedupe_overlap_ratio": 0.5
+    },
+    "bm25": {
+      "k1": 0.9,
+      "b": 0.4,
+      "tokenizer_version": "step2-bm25-tok-1.0"
+    }
+  },
+  "determinism": "no stochastic component: BM25 and RRF are deterministic (ties broken by chunk_id), FAISS IndexFlatIP is exact; no seed required",
+  "scoring_convention": {
+    "evidence_unit": "step1 segment_id (chunk-id independent)",
+    "covered": "retrieved chunk location overlaps an annotated evidence segment",
+    "hit@k": "top-k covers at least one annotated evidence segment",
+    "recall@k": "covered evidence segments / annotated evidence segments (union, no double count)",
+    "group_recall@k": "evidence groups with at least one covered segment / evidence groups",
+    "complete@k": "all annotated evidence segments covered",
+    "mrr@k": "1/rank of first evidence-covering result, cutoff k, 0 if none",
+    "display_cutoff": 5,
+    "scoring_pool": 20,
+    "partial": "index-backed evidence only; held/excluded parts are corpus gaps",
+    "no_answer": "not scored as hit/miss; candidates recorded, manual judgment pending"
+  },
+  "per_question": {
+    "bm25": [
+      {
+        "question_id": "s3_dev_021",
+        "question_family": "cjk_f5_dft_methods",
+        "question": "论文第十二页给出的平面波截断能、倒空间网格密度、真空层厚度和偶极修正分别是多少？",
+        "mode": "bm25",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "paper_setting",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_f5e538c35463"
+        ],
+        "evidence_pages": [
+          12
+        ],
+        "n_evidence_segments": 1,
+        "n_evidence_groups": 1,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [],
+        "top1_rrf_score": 0.0,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": null,
+        "question_tokens": {
+          "n_bm25_tokens": 71,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": null,
+        "fused_candidate_rank": null,
+        "ranks": {
+          "bm25": null
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "not_recalled",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "no_results"
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.1,
+          "total_ms": 0.1
+        },
+        "hit@1": false,
+        "recall@1": 0.0,
+        "group_recall@1": 0.0,
+        "complete@1": false,
+        "parent_hit@1": false,
+        "parent_recall@1": 0.0,
+        "mrr@1": 0.0,
+        "hit@3": false,
+        "recall@3": 0.0,
+        "group_recall@3": 0.0,
+        "complete@3": false,
+        "parent_hit@3": false,
+        "parent_recall@3": 0.0,
+        "mrr@3": 0.0,
+        "hit@5": false,
+        "recall@5": 0.0,
+        "group_recall@5": 0.0,
+        "complete@5": false,
+        "parent_hit@5": false,
+        "parent_recall@5": 0.0,
+        "mrr@5": 0.0,
+        "hit@10": false,
+        "recall@10": 0.0,
+        "group_recall@10": 0.0,
+        "complete@10": false,
+        "parent_hit@10": false,
+        "parent_recall@10": 0.0,
+        "mrr@10": 0.0,
+        "hit@20": false,
+        "recall@20": 0.0,
+        "group_recall@20": 0.0,
+        "complete@20": false,
+        "parent_hit@20": false,
+        "parent_recall@20": 0.0,
+        "mrr@20": 0.0,
+        "mrr_candidates": 0.0,
+        "mrr_pool": 0.0
+      },
+      {
+        "question_id": "s3_dev_022",
+        "question_family": "cjk_a3_reaction_protocol",
+        "question": "标准氢甲酰化反应所用的催化剂、合成气配比和压力、加热温度与反应时间分别是多少？",
+        "mode": "bm25",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "parameter_configuration",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_a3ea5a9695dd"
+        ],
+        "evidence_pages": [
+          6
+        ],
+        "n_evidence_segments": 1,
+        "n_evidence_groups": 1,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [],
+        "top1_rrf_score": 0.0,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": null,
+        "question_tokens": {
+          "n_bm25_tokens": 69,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": null,
+        "fused_candidate_rank": null,
+        "ranks": {
+          "bm25": null
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "not_recalled",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "no_results"
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.1,
+          "total_ms": 0.1
+        },
+        "hit@1": false,
+        "recall@1": 0.0,
+        "group_recall@1": 0.0,
+        "complete@1": false,
+        "parent_hit@1": false,
+        "parent_recall@1": 0.0,
+        "mrr@1": 0.0,
+        "hit@3": false,
+        "recall@3": 0.0,
+        "group_recall@3": 0.0,
+        "complete@3": false,
+        "parent_hit@3": false,
+        "parent_recall@3": 0.0,
+        "mrr@3": 0.0,
+        "hit@5": false,
+        "recall@5": 0.0,
+        "group_recall@5": 0.0,
+        "complete@5": false,
+        "parent_hit@5": false,
+        "parent_recall@5": 0.0,
+        "mrr@5": 0.0,
+        "hit@10": false,
+        "recall@10": 0.0,
+        "group_recall@10": 0.0,
+        "complete@10": false,
+        "parent_hit@10": false,
+        "parent_recall@10": 0.0,
+        "mrr@10": 0.0,
+        "hit@20": false,
+        "recall@20": 0.0,
+        "group_recall@20": 0.0,
+        "complete@20": false,
+        "parent_hit@20": false,
+        "parent_recall@20": 0.0,
+        "mrr@20": 0.0,
+        "mrr_candidates": 0.0,
+        "mrr_pool": 0.0
+      },
+      {
+        "question_id": "s3_dev_023",
+        "question_family": "cjk_8e_dataset_conditions",
+        "question": "为什么必须把分子数据集与晶体数据集的密度泛函条件分开标注，而不能简单合并训练？",
+        "mode": "bm25",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "technical_explanation",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_8e13fbc56035"
+        ],
+        "evidence_pages": [
+          7
+        ],
+        "n_evidence_segments": 2,
+        "n_evidence_groups": 2,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [],
+        "top1_rrf_score": 0.0,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": null,
+        "question_tokens": {
+          "n_bm25_tokens": 72,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": null,
+        "fused_candidate_rank": null,
+        "ranks": {
+          "bm25": null
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "not_recalled",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "no_results"
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.1,
+          "total_ms": 0.1
+        },
+        "hit@1": false,
+        "recall@1": 0.0,
+        "group_recall@1": 0.0,
+        "complete@1": false,
+        "parent_hit@1": false,
+        "parent_recall@1": 0.0,
+        "mrr@1": 0.0,
+        "hit@3": false,
+        "recall@3": 0.0,
+        "group_recall@3": 0.0,
+        "complete@3": false,
+        "parent_hit@3": false,
+        "parent_recall@3": 0.0,
+        "mrr@3": 0.0,
+        "hit@5": false,
+        "recall@5": 0.0,
+        "group_recall@5": 0.0,
+        "complete@5": false,
+        "parent_hit@5": false,
+        "parent_recall@5": 0.0,
+        "mrr@5": 0.0,
+        "hit@10": false,
+        "recall@10": 0.0,
+        "group_recall@10": 0.0,
+        "complete@10": false,
+        "parent_hit@10": false,
+        "parent_recall@10": 0.0,
+        "mrr@10": 0.0,
+        "hit@20": false,
+        "recall@20": 0.0,
+        "group_recall@20": 0.0,
+        "complete@20": false,
+        "parent_hit@20": false,
+        "parent_recall@20": 0.0,
+        "mrr@20": 0.0,
+        "mrr_candidates": 0.0,
+        "mrr_pool": 0.0
+      },
+      {
+        "question_id": "s3_dev_024",
+        "question_family": "cjk_f5_promoter_effect",
+        "question": "在二氧化碳加氢制甲醇中，哪种金属助剂对甲醇时空收率的提升幅度最大，大约是多少？",
+        "mode": "bm25",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "result_interpretation",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_f5e538c35463"
+        ],
+        "evidence_pages": [
+          2
+        ],
+        "n_evidence_segments": 2,
+        "n_evidence_groups": 2,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [],
+        "top1_rrf_score": 0.0,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": null,
+        "question_tokens": {
+          "n_bm25_tokens": 69,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": null,
+        "fused_candidate_rank": null,
+        "ranks": {
+          "bm25": null
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "not_recalled",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "no_results"
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.1,
+          "total_ms": 0.1
+        },
+        "hit@1": false,
+        "recall@1": 0.0,
+        "group_recall@1": 0.0,
+        "complete@1": false,
+        "parent_hit@1": false,
+        "parent_recall@1": 0.0,
+        "mrr@1": 0.0,
+        "hit@3": false,
+        "recall@3": 0.0,
+        "group_recall@3": 0.0,
+        "complete@3": false,
+        "parent_hit@3": false,
+        "parent_recall@3": 0.0,
+        "mrr@3": 0.0,
+        "hit@5": false,
+        "recall@5": 0.0,
+        "group_recall@5": 0.0,
+        "complete@5": false,
+        "parent_hit@5": false,
+        "parent_recall@5": 0.0,
+        "mrr@5": 0.0,
+        "hit@10": false,
+        "recall@10": 0.0,
+        "group_recall@10": 0.0,
+        "complete@10": false,
+        "parent_hit@10": false,
+        "parent_recall@10": 0.0,
+        "mrr@10": 0.0,
+        "hit@20": false,
+        "recall@20": 0.0,
+        "group_recall@20": 0.0,
+        "complete@20": false,
+        "parent_hit@20": false,
+        "parent_recall@20": 0.0,
+        "mrr@20": 0.0,
+        "mrr_candidates": 0.0,
+        "mrr_pool": 0.0
+      },
+      {
+        "question_id": "s3_dev_025",
+        "question_family": "cjk_f5_data_availability",
+        "question": "数据可用性和代码可用性声明分别把主要图表数据、计算输入输出和光谱处理程序存放在哪里？",
+        "mode": "bm25",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "data_provenance",
+        "scenario": "data_provenance",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_f5e538c35463"
+        ],
+        "evidence_pages": [
+          12,
+          13
+        ],
+        "n_evidence_segments": 3,
+        "n_evidence_groups": 2,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [],
+        "top1_rrf_score": 0.0,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": null,
+        "question_tokens": {
+          "n_bm25_tokens": 78,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": null,
+        "fused_candidate_rank": null,
+        "ranks": {
+          "bm25": null
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "not_recalled",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "no_results"
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.1,
+          "total_ms": 0.1
+        },
+        "hit@1": false,
+        "recall@1": 0.0,
+        "group_recall@1": 0.0,
+        "complete@1": false,
+        "parent_hit@1": false,
+        "parent_recall@1": 0.0,
+        "mrr@1": 0.0,
+        "hit@3": false,
+        "recall@3": 0.0,
+        "group_recall@3": 0.0,
+        "complete@3": false,
+        "parent_hit@3": false,
+        "parent_recall@3": 0.0,
+        "mrr@3": 0.0,
+        "hit@5": false,
+        "recall@5": 0.0,
+        "group_recall@5": 0.0,
+        "complete@5": false,
+        "parent_hit@5": false,
+        "parent_recall@5": 0.0,
+        "mrr@5": 0.0,
+        "hit@10": false,
+        "recall@10": 0.0,
+        "group_recall@10": 0.0,
+        "complete@10": false,
+        "parent_hit@10": false,
+        "parent_recall@10": 0.0,
+        "mrr@10": 0.0,
+        "hit@20": false,
+        "recall@20": 0.0,
+        "group_recall@20": 0.0,
+        "complete@20": false,
+        "parent_hit@20": false,
+        "parent_recall@20": 0.0,
+        "mrr@20": 0.0,
+        "mrr_candidates": 0.0,
+        "mrr_pool": 0.0
+      },
+      {
+        "question_id": "s3_dev_026",
+        "question_family": "cjk_a3_table2_occupancy",
+        "question": "第二张表列出的三种金属有机框架所对应的烯烃相对密度，以及氢气与一氧化碳的占据率分别是多少？",
+        "mode": "bm25",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "table_value",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_a3ea5a9695dd"
+        ],
+        "evidence_pages": [
+          5
+        ],
+        "n_evidence_segments": 3,
+        "n_evidence_groups": 3,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [],
+        "top1_rrf_score": 0.0,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": null,
+        "question_tokens": {
+          "n_bm25_tokens": 84,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": null,
+        "fused_candidate_rank": null,
+        "ranks": {
+          "bm25": null
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "not_recalled",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "no_results"
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.1,
+          "total_ms": 0.1
+        },
+        "hit@1": false,
+        "recall@1": 0.0,
+        "group_recall@1": 0.0,
+        "complete@1": false,
+        "parent_hit@1": false,
+        "parent_recall@1": 0.0,
+        "mrr@1": 0.0,
+        "hit@3": false,
+        "recall@3": 0.0,
+        "group_recall@3": 0.0,
+        "complete@3": false,
+        "parent_hit@3": false,
+        "parent_recall@3": 0.0,
+        "mrr@3": 0.0,
+        "hit@5": false,
+        "recall@5": 0.0,
+        "group_recall@5": 0.0,
+        "complete@5": false,
+        "parent_hit@5": false,
+        "parent_recall@5": 0.0,
+        "mrr@5": 0.0,
+        "hit@10": false,
+        "recall@10": 0.0,
+        "group_recall@10": 0.0,
+        "complete@10": false,
+        "parent_hit@10": false,
+        "parent_recall@10": 0.0,
+        "mrr@10": 0.0,
+        "hit@20": false,
+        "recall@20": 0.0,
+        "group_recall@20": 0.0,
+        "complete@20": false,
+        "parent_hit@20": false,
+        "parent_recall@20": 0.0,
+        "mrr@20": 0.0,
+        "mrr_candidates": 0.0,
+        "mrr_pool": 0.0
+      }
+    ],
+    "vector": [
+      {
+        "question_id": "s3_dev_021",
+        "question_family": "cjk_f5_dft_methods",
+        "question": "论文第十二页给出的平面波截断能、倒空间网格密度、真空层厚度和偶极修正分别是多少？",
+        "mode": "vector",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "paper_setting",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_f5e538c35463"
+        ],
+        "evidence_pages": [
+          12
+        ],
+        "n_evidence_segments": 1,
+        "n_evidence_groups": 1,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [
+          "doc_3806d3c18816:c0076",
+          "doc_f5e538c35463:c0073",
+          "doc_feaec166d7fc:c0009",
+          "doc_feaec166d7fc:c0068",
+          "doc_3806d3c18816:c0080",
+          "doc_3806d3c18816:c0075",
+          "doc_feaec166d7fc:c0063",
+          "doc_3806d3c18816:c0081",
+          "doc_feaec166d7fc:c0075",
+          "doc_3806d3c18816:c0019",
+          "doc_8e13fbc56035:c0024",
+          "doc_3806d3c18816:c0071",
+          "doc_3806d3c18816:c0037",
+          "doc_3806d3c18816:c0077",
+          "doc_3806d3c18816:c0084",
+          "doc_3806d3c18816:c0057",
+          "doc_3806d3c18816:c0038",
+          "doc_feaec166d7fc:c0039",
+          "doc_3806d3c18816:c0058",
+          "doc_3806d3c18816:c0074"
+        ],
+        "top1_rrf_score": 0.01639,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": 0.5207,
+        "question_tokens": {
+          "n_bm25_tokens": 71,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": 2,
+        "fused_candidate_rank": 2,
+        "ranks": {
+          "vector": 2
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_f5e538c35463:c0073",
+          "pdf_pages": [
+            12
+          ],
+          "printed_pages": [
+            "12"
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": true,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": true
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "vector_ms": 45.7,
+          "total_ms": 45.9
+        },
+        "hit@1": false,
+        "recall@1": 0.0,
+        "group_recall@1": 0.0,
+        "complete@1": false,
+        "parent_hit@1": false,
+        "parent_recall@1": 0.0,
+        "mrr@1": 0.0,
+        "hit@3": true,
+        "recall@3": 1.0,
+        "group_recall@3": 1.0,
+        "complete@3": true,
+        "parent_hit@3": true,
+        "parent_recall@3": 1.0,
+        "mrr@3": 0.5,
+        "hit@5": true,
+        "recall@5": 1.0,
+        "group_recall@5": 1.0,
+        "complete@5": true,
+        "parent_hit@5": true,
+        "parent_recall@5": 1.0,
+        "mrr@5": 0.5,
+        "hit@10": true,
+        "recall@10": 1.0,
+        "group_recall@10": 1.0,
+        "complete@10": true,
+        "parent_hit@10": true,
+        "parent_recall@10": 1.0,
+        "mrr@10": 0.5,
+        "hit@20": true,
+        "recall@20": 1.0,
+        "group_recall@20": 1.0,
+        "complete@20": true,
+        "parent_hit@20": true,
+        "parent_recall@20": 1.0,
+        "mrr@20": 0.5,
+        "mrr_candidates": 0.5,
+        "mrr_pool": 0.5
+      },
+      {
+        "question_id": "s3_dev_022",
+        "question_family": "cjk_a3_reaction_protocol",
+        "question": "标准氢甲酰化反应所用的催化剂、合成气配比和压力、加热温度与反应时间分别是多少？",
+        "mode": "vector",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "parameter_configuration",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_a3ea5a9695dd"
+        ],
+        "evidence_pages": [
+          6
+        ],
+        "n_evidence_segments": 1,
+        "n_evidence_groups": 1,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [
+          "doc_a3ea5a9695dd:c0032",
+          "doc_f5e538c35463:c0066",
+          "doc_f5e538c35463:c0067",
+          "doc_f5e538c35463:c0060",
+          "doc_f5e538c35463:c0061",
+          "doc_a3ea5a9695dd:c0006",
+          "doc_a3ea5a9695dd:c0031",
+          "doc_a3ea5a9695dd:c0021",
+          "doc_a3ea5a9695dd:c0005",
+          "doc_f5e538c35463:c0065",
+          "doc_a3ea5a9695dd:c0030",
+          "doc_f5e538c35463:c0046",
+          "doc_a3ea5a9695dd:c0023",
+          "doc_a3ea5a9695dd:c0034",
+          "doc_a3ea5a9695dd:c0027",
+          "doc_f5e538c35463:c0050",
+          "doc_f5e538c35463:c0059",
+          "doc_f5e538c35463:c0068",
+          "doc_f5e538c35463:c0047",
+          "doc_f5e538c35463:c0048"
+        ],
+        "top1_rrf_score": 0.01639,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": 0.6287,
+        "question_tokens": {
+          "n_bm25_tokens": 69,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": 1,
+        "fused_candidate_rank": 1,
+        "ranks": {
+          "vector": 1
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_a3ea5a9695dd:c0032",
+          "pdf_pages": [
+            6
+          ],
+          "printed_pages": [
+            "6"
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": true,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": true
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "vector_ms": 45.6,
+          "total_ms": 151.1
+        },
+        "hit@1": true,
+        "recall@1": 1.0,
+        "group_recall@1": 1.0,
+        "complete@1": true,
+        "parent_hit@1": true,
+        "parent_recall@1": 1.0,
+        "mrr@1": 1.0,
+        "hit@3": true,
+        "recall@3": 1.0,
+        "group_recall@3": 1.0,
+        "complete@3": true,
+        "parent_hit@3": true,
+        "parent_recall@3": 1.0,
+        "mrr@3": 1.0,
+        "hit@5": true,
+        "recall@5": 1.0,
+        "group_recall@5": 1.0,
+        "complete@5": true,
+        "parent_hit@5": true,
+        "parent_recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit@10": true,
+        "recall@10": 1.0,
+        "group_recall@10": 1.0,
+        "complete@10": true,
+        "parent_hit@10": true,
+        "parent_recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit@20": true,
+        "recall@20": 1.0,
+        "group_recall@20": 1.0,
+        "complete@20": true,
+        "parent_hit@20": true,
+        "parent_recall@20": 1.0,
+        "mrr@20": 1.0,
+        "mrr_candidates": 1.0,
+        "mrr_pool": 1.0
+      },
+      {
+        "question_id": "s3_dev_023",
+        "question_family": "cjk_8e_dataset_conditions",
+        "question": "为什么必须把分子数据集与晶体数据集的密度泛函条件分开标注，而不能简单合并训练？",
+        "mode": "vector",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "technical_explanation",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_8e13fbc56035"
+        ],
+        "evidence_pages": [
+          7
+        ],
+        "n_evidence_segments": 2,
+        "n_evidence_groups": 2,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [
+          "doc_8e13fbc56035:c0023",
+          "doc_8e13fbc56035:c0032",
+          "doc_8e13fbc56035:c0010",
+          "doc_feaec166d7fc:c0069",
+          "doc_3806d3c18816:c0087",
+          "doc_3806d3c18816:c0083",
+          "doc_3806d3c18816:c0084",
+          "doc_feaec166d7fc:c0068",
+          "doc_3806d3c18816:c0085",
+          "doc_8e13fbc56035:c0028",
+          "doc_feaec166d7fc:c0008",
+          "doc_8e13fbc56035:c0014",
+          "doc_3806d3c18816:c0039",
+          "doc_3806d3c18816:c0037",
+          "doc_8e13fbc56035:c0026",
+          "doc_3806d3c18816:c0069",
+          "doc_3806d3c18816:c0003",
+          "doc_3806d3c18816:c0019",
+          "doc_3806d3c18816:c0079",
+          "doc_8e13fbc56035:c0008"
+        ],
+        "top1_rrf_score": 0.01639,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": 0.6562,
+        "question_tokens": {
+          "n_bm25_tokens": 72,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": 1,
+        "fused_candidate_rank": 1,
+        "ranks": {
+          "vector": 1
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_8e13fbc56035:c0023",
+          "pdf_pages": [
+            7
+          ],
+          "printed_pages": [
+            "7"
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": true,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": true
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "vector_ms": 45.7,
+          "total_ms": 46.2
+        },
+        "hit@1": true,
+        "recall@1": 0.5,
+        "group_recall@1": 0.5,
+        "complete@1": false,
+        "parent_hit@1": true,
+        "parent_recall@1": 0.5,
+        "mrr@1": 1.0,
+        "hit@3": true,
+        "recall@3": 0.5,
+        "group_recall@3": 0.5,
+        "complete@3": false,
+        "parent_hit@3": true,
+        "parent_recall@3": 0.5,
+        "mrr@3": 1.0,
+        "hit@5": true,
+        "recall@5": 0.5,
+        "group_recall@5": 0.5,
+        "complete@5": false,
+        "parent_hit@5": true,
+        "parent_recall@5": 0.5,
+        "mrr@5": 1.0,
+        "hit@10": true,
+        "recall@10": 0.5,
+        "group_recall@10": 0.5,
+        "complete@10": false,
+        "parent_hit@10": true,
+        "parent_recall@10": 0.5,
+        "mrr@10": 1.0,
+        "hit@20": true,
+        "recall@20": 0.5,
+        "group_recall@20": 0.5,
+        "complete@20": false,
+        "parent_hit@20": true,
+        "parent_recall@20": 0.5,
+        "mrr@20": 1.0,
+        "mrr_candidates": 1.0,
+        "mrr_pool": 1.0
+      },
+      {
+        "question_id": "s3_dev_024",
+        "question_family": "cjk_f5_promoter_effect",
+        "question": "在二氧化碳加氢制甲醇中，哪种金属助剂对甲醇时空收率的提升幅度最大，大约是多少？",
+        "mode": "vector",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "result_interpretation",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_f5e538c35463"
+        ],
+        "evidence_pages": [
+          2
+        ],
+        "n_evidence_segments": 2,
+        "n_evidence_groups": 2,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [
+          "doc_f5e538c35463:c0001",
+          "doc_f5e538c35463:c0012",
+          "doc_f5e538c35463:c0008",
+          "doc_f5e538c35463:c0006",
+          "doc_f5e538c35463:c0003",
+          "doc_f5e538c35463:c0021",
+          "doc_f5e538c35463:c0060",
+          "doc_f5e538c35463:c0041",
+          "doc_f5e538c35463:c0049",
+          "doc_f5e538c35463:c0015",
+          "doc_f5e538c35463:c0050",
+          "doc_f5e538c35463:c0042",
+          "doc_f5e538c35463:c0051",
+          "doc_f5e538c35463:c0053",
+          "doc_f5e538c35463:c0052",
+          "doc_f5e538c35463:c0070",
+          "doc_f5e538c35463:c0047",
+          "doc_f5e538c35463:c0075",
+          "doc_f5e538c35463:c0017",
+          "doc_f5e538c35463:c0002"
+        ],
+        "top1_rrf_score": 0.01639,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": 0.6567,
+        "question_tokens": {
+          "n_bm25_tokens": 69,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": 3,
+        "fused_candidate_rank": 3,
+        "ranks": {
+          "vector": 3
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_f5e538c35463:c0008",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            "2"
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": true,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": true
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "vector_ms": 44.3,
+          "total_ms": 44.7
+        },
+        "hit@1": false,
+        "recall@1": 0.0,
+        "group_recall@1": 0.0,
+        "complete@1": false,
+        "parent_hit@1": false,
+        "parent_recall@1": 0.0,
+        "mrr@1": 0.0,
+        "hit@3": true,
+        "recall@3": 0.5,
+        "group_recall@3": 0.5,
+        "complete@3": false,
+        "parent_hit@3": true,
+        "parent_recall@3": 0.5,
+        "mrr@3": 0.3333,
+        "hit@5": true,
+        "recall@5": 0.5,
+        "group_recall@5": 0.5,
+        "complete@5": false,
+        "parent_hit@5": true,
+        "parent_recall@5": 0.5,
+        "mrr@5": 0.3333,
+        "hit@10": true,
+        "recall@10": 0.5,
+        "group_recall@10": 0.5,
+        "complete@10": false,
+        "parent_hit@10": true,
+        "parent_recall@10": 0.5,
+        "mrr@10": 0.3333,
+        "hit@20": true,
+        "recall@20": 0.5,
+        "group_recall@20": 0.5,
+        "complete@20": false,
+        "parent_hit@20": true,
+        "parent_recall@20": 0.5,
+        "mrr@20": 0.3333,
+        "mrr_candidates": 0.3333,
+        "mrr_pool": 0.3333
+      },
+      {
+        "question_id": "s3_dev_025",
+        "question_family": "cjk_f5_data_availability",
+        "question": "数据可用性和代码可用性声明分别把主要图表数据、计算输入输出和光谱处理程序存放在哪里？",
+        "mode": "vector",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "data_provenance",
+        "scenario": "data_provenance",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_f5e538c35463"
+        ],
+        "evidence_pages": [
+          12,
+          13
+        ],
+        "n_evidence_segments": 3,
+        "n_evidence_groups": 2,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [
+          "doc_feaec166d7fc:c0082",
+          "doc_3806d3c18816:c0069",
+          "doc_f5e538c35463:c0078",
+          "doc_8e13fbc56035:c0036",
+          "doc_3806d3c18816:c0071",
+          "doc_feaec166d7fc:c0081",
+          "doc_3806d3c18816:c0081",
+          "doc_3806d3c18816:c0070",
+          "doc_f5e538c35463:c0076",
+          "doc_feaec166d7fc:c0072",
+          "doc_8e13fbc56035:c0029",
+          "doc_3806d3c18816:c0037",
+          "doc_8e13fbc56035:c0010",
+          "doc_a3ea5a9695dd:c0036",
+          "doc_8e13fbc56035:c0032",
+          "doc_8e13fbc56035:c0028",
+          "doc_8e13fbc56035:c0024",
+          "doc_3806d3c18816:c0035",
+          "doc_3806d3c18816:c0084",
+          "doc_8e13fbc56035:c0004"
+        ],
+        "top1_rrf_score": 0.01639,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": 0.5745,
+        "question_tokens": {
+          "n_bm25_tokens": 78,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": 3,
+        "fused_candidate_rank": 3,
+        "ranks": {
+          "vector": 3
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_f5e538c35463:c0078",
+          "pdf_pages": [
+            13
+          ],
+          "printed_pages": [
+            "13"
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": true,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": true
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "vector_ms": 45.1,
+          "total_ms": 45.3
+        },
+        "hit@1": false,
+        "recall@1": 0.0,
+        "group_recall@1": 0.0,
+        "complete@1": false,
+        "parent_hit@1": false,
+        "parent_recall@1": 0.0,
+        "mrr@1": 0.0,
+        "hit@3": true,
+        "recall@3": 0.3333,
+        "group_recall@3": 0.5,
+        "complete@3": false,
+        "parent_hit@3": true,
+        "parent_recall@3": 0.3333,
+        "mrr@3": 0.3333,
+        "hit@5": true,
+        "recall@5": 0.3333,
+        "group_recall@5": 0.5,
+        "complete@5": false,
+        "parent_hit@5": true,
+        "parent_recall@5": 0.3333,
+        "mrr@5": 0.3333,
+        "hit@10": true,
+        "recall@10": 0.6667,
+        "group_recall@10": 1.0,
+        "complete@10": false,
+        "parent_hit@10": true,
+        "parent_recall@10": 0.6667,
+        "mrr@10": 0.3333,
+        "hit@20": true,
+        "recall@20": 0.6667,
+        "group_recall@20": 1.0,
+        "complete@20": false,
+        "parent_hit@20": true,
+        "parent_recall@20": 0.6667,
+        "mrr@20": 0.3333,
+        "mrr_candidates": 0.3333,
+        "mrr_pool": 0.3333
+      },
+      {
+        "question_id": "s3_dev_026",
+        "question_family": "cjk_a3_table2_occupancy",
+        "question": "第二张表列出的三种金属有机框架所对应的烯烃相对密度，以及氢气与一氧化碳的占据率分别是多少？",
+        "mode": "vector",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "table_value",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_a3ea5a9695dd"
+        ],
+        "evidence_pages": [
+          5
+        ],
+        "n_evidence_segments": 3,
+        "n_evidence_groups": 3,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [
+          "doc_a3ea5a9695dd:c0020",
+          "doc_a3ea5a9695dd:c0036",
+          "doc_a3ea5a9695dd:c0023",
+          "doc_a3ea5a9695dd:c0021",
+          "doc_a3ea5a9695dd:c0018",
+          "doc_a3ea5a9695dd:c0008",
+          "doc_a3ea5a9695dd:c0035",
+          "doc_a3ea5a9695dd:c0034",
+          "doc_a3ea5a9695dd:c0000",
+          "doc_a3ea5a9695dd:c0027",
+          "doc_a3ea5a9695dd:c0011",
+          "doc_a3ea5a9695dd:c0007",
+          "doc_a3ea5a9695dd:c0013",
+          "doc_a3ea5a9695dd:c0009",
+          "doc_a3ea5a9695dd:c0014",
+          "doc_a3ea5a9695dd:c0028",
+          "doc_a3ea5a9695dd:c0010",
+          "doc_a3ea5a9695dd:c0002",
+          "doc_a3ea5a9695dd:c0033",
+          "doc_a3ea5a9695dd:c0003"
+        ],
+        "top1_rrf_score": 0.01639,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": 0.6961,
+        "question_tokens": {
+          "n_bm25_tokens": 84,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": 1,
+        "fused_candidate_rank": 1,
+        "ranks": {
+          "vector": 1
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_a3ea5a9695dd:c0020",
+          "pdf_pages": [
+            5
+          ],
+          "printed_pages": [
+            "5"
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": true,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": true
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "vector_ms": 45.2,
+          "total_ms": 45.9
+        },
+        "hit@1": true,
+        "recall@1": 1.0,
+        "group_recall@1": 1.0,
+        "complete@1": true,
+        "parent_hit@1": true,
+        "parent_recall@1": 1.0,
+        "mrr@1": 1.0,
+        "hit@3": true,
+        "recall@3": 1.0,
+        "group_recall@3": 1.0,
+        "complete@3": true,
+        "parent_hit@3": true,
+        "parent_recall@3": 1.0,
+        "mrr@3": 1.0,
+        "hit@5": true,
+        "recall@5": 1.0,
+        "group_recall@5": 1.0,
+        "complete@5": true,
+        "parent_hit@5": true,
+        "parent_recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit@10": true,
+        "recall@10": 1.0,
+        "group_recall@10": 1.0,
+        "complete@10": true,
+        "parent_hit@10": true,
+        "parent_recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit@20": true,
+        "recall@20": 1.0,
+        "group_recall@20": 1.0,
+        "complete@20": true,
+        "parent_hit@20": true,
+        "parent_recall@20": 1.0,
+        "mrr@20": 1.0,
+        "mrr_candidates": 1.0,
+        "mrr_pool": 1.0
+      }
+    ],
+    "hybrid": [
+      {
+        "question_id": "s3_dev_021",
+        "question_family": "cjk_f5_dft_methods",
+        "question": "论文第十二页给出的平面波截断能、倒空间网格密度、真空层厚度和偶极修正分别是多少？",
+        "mode": "hybrid",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "paper_setting",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_f5e538c35463"
+        ],
+        "evidence_pages": [
+          12
+        ],
+        "n_evidence_segments": 1,
+        "n_evidence_groups": 1,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [
+          "doc_3806d3c18816:c0076",
+          "doc_f5e538c35463:c0073",
+          "doc_feaec166d7fc:c0009",
+          "doc_feaec166d7fc:c0068",
+          "doc_3806d3c18816:c0080",
+          "doc_3806d3c18816:c0075",
+          "doc_feaec166d7fc:c0063",
+          "doc_3806d3c18816:c0081",
+          "doc_feaec166d7fc:c0075",
+          "doc_3806d3c18816:c0019",
+          "doc_8e13fbc56035:c0024",
+          "doc_3806d3c18816:c0071",
+          "doc_3806d3c18816:c0037",
+          "doc_3806d3c18816:c0077",
+          "doc_3806d3c18816:c0084",
+          "doc_3806d3c18816:c0057",
+          "doc_3806d3c18816:c0038",
+          "doc_feaec166d7fc:c0039",
+          "doc_3806d3c18816:c0058",
+          "doc_3806d3c18816:c0074"
+        ],
+        "top1_rrf_score": 0.01639,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": 0.5207,
+        "question_tokens": {
+          "n_bm25_tokens": 71,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": 2,
+        "fused_candidate_rank": 2,
+        "ranks": {
+          "bm25": null,
+          "vector": 2
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_f5e538c35463:c0073",
+          "pdf_pages": [
+            12
+          ],
+          "printed_pages": [
+            "12"
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": true,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": true
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.1,
+          "vector_ms": 47.2,
+          "total_ms": 47.5
+        },
+        "hit@1": false,
+        "recall@1": 0.0,
+        "group_recall@1": 0.0,
+        "complete@1": false,
+        "parent_hit@1": false,
+        "parent_recall@1": 0.0,
+        "mrr@1": 0.0,
+        "hit@3": true,
+        "recall@3": 1.0,
+        "group_recall@3": 1.0,
+        "complete@3": true,
+        "parent_hit@3": true,
+        "parent_recall@3": 1.0,
+        "mrr@3": 0.5,
+        "hit@5": true,
+        "recall@5": 1.0,
+        "group_recall@5": 1.0,
+        "complete@5": true,
+        "parent_hit@5": true,
+        "parent_recall@5": 1.0,
+        "mrr@5": 0.5,
+        "hit@10": true,
+        "recall@10": 1.0,
+        "group_recall@10": 1.0,
+        "complete@10": true,
+        "parent_hit@10": true,
+        "parent_recall@10": 1.0,
+        "mrr@10": 0.5,
+        "hit@20": true,
+        "recall@20": 1.0,
+        "group_recall@20": 1.0,
+        "complete@20": true,
+        "parent_hit@20": true,
+        "parent_recall@20": 1.0,
+        "mrr@20": 0.5,
+        "mrr_candidates": 0.5,
+        "mrr_pool": 0.5
+      },
+      {
+        "question_id": "s3_dev_022",
+        "question_family": "cjk_a3_reaction_protocol",
+        "question": "标准氢甲酰化反应所用的催化剂、合成气配比和压力、加热温度与反应时间分别是多少？",
+        "mode": "hybrid",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "parameter_configuration",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_a3ea5a9695dd"
+        ],
+        "evidence_pages": [
+          6
+        ],
+        "n_evidence_segments": 1,
+        "n_evidence_groups": 1,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [
+          "doc_a3ea5a9695dd:c0032",
+          "doc_f5e538c35463:c0066",
+          "doc_f5e538c35463:c0067",
+          "doc_f5e538c35463:c0060",
+          "doc_f5e538c35463:c0061",
+          "doc_a3ea5a9695dd:c0006",
+          "doc_a3ea5a9695dd:c0031",
+          "doc_a3ea5a9695dd:c0021",
+          "doc_a3ea5a9695dd:c0005",
+          "doc_f5e538c35463:c0065",
+          "doc_a3ea5a9695dd:c0030",
+          "doc_f5e538c35463:c0046",
+          "doc_a3ea5a9695dd:c0023",
+          "doc_a3ea5a9695dd:c0034",
+          "doc_a3ea5a9695dd:c0027",
+          "doc_f5e538c35463:c0050",
+          "doc_f5e538c35463:c0059",
+          "doc_f5e538c35463:c0068",
+          "doc_f5e538c35463:c0047",
+          "doc_f5e538c35463:c0048"
+        ],
+        "top1_rrf_score": 0.01639,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": 0.6287,
+        "question_tokens": {
+          "n_bm25_tokens": 69,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": 1,
+        "fused_candidate_rank": 1,
+        "ranks": {
+          "bm25": null,
+          "vector": 1
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_a3ea5a9695dd:c0032",
+          "pdf_pages": [
+            6
+          ],
+          "printed_pages": [
+            "6"
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": true,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": true
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.1,
+          "vector_ms": 44.5,
+          "total_ms": 45.0
+        },
+        "hit@1": true,
+        "recall@1": 1.0,
+        "group_recall@1": 1.0,
+        "complete@1": true,
+        "parent_hit@1": true,
+        "parent_recall@1": 1.0,
+        "mrr@1": 1.0,
+        "hit@3": true,
+        "recall@3": 1.0,
+        "group_recall@3": 1.0,
+        "complete@3": true,
+        "parent_hit@3": true,
+        "parent_recall@3": 1.0,
+        "mrr@3": 1.0,
+        "hit@5": true,
+        "recall@5": 1.0,
+        "group_recall@5": 1.0,
+        "complete@5": true,
+        "parent_hit@5": true,
+        "parent_recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit@10": true,
+        "recall@10": 1.0,
+        "group_recall@10": 1.0,
+        "complete@10": true,
+        "parent_hit@10": true,
+        "parent_recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit@20": true,
+        "recall@20": 1.0,
+        "group_recall@20": 1.0,
+        "complete@20": true,
+        "parent_hit@20": true,
+        "parent_recall@20": 1.0,
+        "mrr@20": 1.0,
+        "mrr_candidates": 1.0,
+        "mrr_pool": 1.0
+      },
+      {
+        "question_id": "s3_dev_023",
+        "question_family": "cjk_8e_dataset_conditions",
+        "question": "为什么必须把分子数据集与晶体数据集的密度泛函条件分开标注，而不能简单合并训练？",
+        "mode": "hybrid",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "technical_explanation",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_8e13fbc56035"
+        ],
+        "evidence_pages": [
+          7
+        ],
+        "n_evidence_segments": 2,
+        "n_evidence_groups": 2,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [
+          "doc_8e13fbc56035:c0023",
+          "doc_8e13fbc56035:c0032",
+          "doc_8e13fbc56035:c0010",
+          "doc_feaec166d7fc:c0069",
+          "doc_3806d3c18816:c0087",
+          "doc_3806d3c18816:c0083",
+          "doc_3806d3c18816:c0084",
+          "doc_feaec166d7fc:c0068",
+          "doc_3806d3c18816:c0085",
+          "doc_8e13fbc56035:c0028",
+          "doc_feaec166d7fc:c0008",
+          "doc_8e13fbc56035:c0014",
+          "doc_3806d3c18816:c0039",
+          "doc_3806d3c18816:c0037",
+          "doc_8e13fbc56035:c0026",
+          "doc_3806d3c18816:c0069",
+          "doc_3806d3c18816:c0003",
+          "doc_3806d3c18816:c0019",
+          "doc_3806d3c18816:c0079",
+          "doc_8e13fbc56035:c0008"
+        ],
+        "top1_rrf_score": 0.01639,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": 0.6562,
+        "question_tokens": {
+          "n_bm25_tokens": 72,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": 1,
+        "fused_candidate_rank": 1,
+        "ranks": {
+          "bm25": null,
+          "vector": 1
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_8e13fbc56035:c0023",
+          "pdf_pages": [
+            7
+          ],
+          "printed_pages": [
+            "7"
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": true,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": true
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.1,
+          "vector_ms": 45.0,
+          "total_ms": 45.7
+        },
+        "hit@1": true,
+        "recall@1": 0.5,
+        "group_recall@1": 0.5,
+        "complete@1": false,
+        "parent_hit@1": true,
+        "parent_recall@1": 0.5,
+        "mrr@1": 1.0,
+        "hit@3": true,
+        "recall@3": 0.5,
+        "group_recall@3": 0.5,
+        "complete@3": false,
+        "parent_hit@3": true,
+        "parent_recall@3": 0.5,
+        "mrr@3": 1.0,
+        "hit@5": true,
+        "recall@5": 0.5,
+        "group_recall@5": 0.5,
+        "complete@5": false,
+        "parent_hit@5": true,
+        "parent_recall@5": 0.5,
+        "mrr@5": 1.0,
+        "hit@10": true,
+        "recall@10": 0.5,
+        "group_recall@10": 0.5,
+        "complete@10": false,
+        "parent_hit@10": true,
+        "parent_recall@10": 0.5,
+        "mrr@10": 1.0,
+        "hit@20": true,
+        "recall@20": 0.5,
+        "group_recall@20": 0.5,
+        "complete@20": false,
+        "parent_hit@20": true,
+        "parent_recall@20": 0.5,
+        "mrr@20": 1.0,
+        "mrr_candidates": 1.0,
+        "mrr_pool": 1.0
+      },
+      {
+        "question_id": "s3_dev_024",
+        "question_family": "cjk_f5_promoter_effect",
+        "question": "在二氧化碳加氢制甲醇中，哪种金属助剂对甲醇时空收率的提升幅度最大，大约是多少？",
+        "mode": "hybrid",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "result_interpretation",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_f5e538c35463"
+        ],
+        "evidence_pages": [
+          2
+        ],
+        "n_evidence_segments": 2,
+        "n_evidence_groups": 2,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [
+          "doc_f5e538c35463:c0001",
+          "doc_f5e538c35463:c0012",
+          "doc_f5e538c35463:c0008",
+          "doc_f5e538c35463:c0006",
+          "doc_f5e538c35463:c0003",
+          "doc_f5e538c35463:c0021",
+          "doc_f5e538c35463:c0060",
+          "doc_f5e538c35463:c0041",
+          "doc_f5e538c35463:c0049",
+          "doc_f5e538c35463:c0015",
+          "doc_f5e538c35463:c0050",
+          "doc_f5e538c35463:c0042",
+          "doc_f5e538c35463:c0051",
+          "doc_f5e538c35463:c0053",
+          "doc_f5e538c35463:c0052",
+          "doc_f5e538c35463:c0070",
+          "doc_f5e538c35463:c0047",
+          "doc_f5e538c35463:c0075",
+          "doc_f5e538c35463:c0017",
+          "doc_f5e538c35463:c0002"
+        ],
+        "top1_rrf_score": 0.01639,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": 0.6567,
+        "question_tokens": {
+          "n_bm25_tokens": 69,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": 3,
+        "fused_candidate_rank": 3,
+        "ranks": {
+          "bm25": null,
+          "vector": 3
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_f5e538c35463:c0008",
+          "pdf_pages": [
+            2
+          ],
+          "printed_pages": [
+            "2"
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": true,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": true
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.1,
+          "vector_ms": 45.1,
+          "total_ms": 45.6
+        },
+        "hit@1": false,
+        "recall@1": 0.0,
+        "group_recall@1": 0.0,
+        "complete@1": false,
+        "parent_hit@1": false,
+        "parent_recall@1": 0.0,
+        "mrr@1": 0.0,
+        "hit@3": true,
+        "recall@3": 0.5,
+        "group_recall@3": 0.5,
+        "complete@3": false,
+        "parent_hit@3": true,
+        "parent_recall@3": 0.5,
+        "mrr@3": 0.3333,
+        "hit@5": true,
+        "recall@5": 0.5,
+        "group_recall@5": 0.5,
+        "complete@5": false,
+        "parent_hit@5": true,
+        "parent_recall@5": 0.5,
+        "mrr@5": 0.3333,
+        "hit@10": true,
+        "recall@10": 0.5,
+        "group_recall@10": 0.5,
+        "complete@10": false,
+        "parent_hit@10": true,
+        "parent_recall@10": 0.5,
+        "mrr@10": 0.3333,
+        "hit@20": true,
+        "recall@20": 0.5,
+        "group_recall@20": 0.5,
+        "complete@20": false,
+        "parent_hit@20": true,
+        "parent_recall@20": 0.5,
+        "mrr@20": 0.3333,
+        "mrr_candidates": 0.3333,
+        "mrr_pool": 0.3333
+      },
+      {
+        "question_id": "s3_dev_025",
+        "question_family": "cjk_f5_data_availability",
+        "question": "数据可用性和代码可用性声明分别把主要图表数据、计算输入输出和光谱处理程序存放在哪里？",
+        "mode": "hybrid",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "data_provenance",
+        "scenario": "data_provenance",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_f5e538c35463"
+        ],
+        "evidence_pages": [
+          12,
+          13
+        ],
+        "n_evidence_segments": 3,
+        "n_evidence_groups": 2,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [
+          "doc_feaec166d7fc:c0082",
+          "doc_3806d3c18816:c0069",
+          "doc_f5e538c35463:c0078",
+          "doc_8e13fbc56035:c0036",
+          "doc_3806d3c18816:c0071",
+          "doc_feaec166d7fc:c0081",
+          "doc_3806d3c18816:c0081",
+          "doc_3806d3c18816:c0070",
+          "doc_f5e538c35463:c0076",
+          "doc_feaec166d7fc:c0072",
+          "doc_8e13fbc56035:c0029",
+          "doc_3806d3c18816:c0037",
+          "doc_8e13fbc56035:c0010",
+          "doc_a3ea5a9695dd:c0036",
+          "doc_8e13fbc56035:c0032",
+          "doc_8e13fbc56035:c0028",
+          "doc_8e13fbc56035:c0024",
+          "doc_3806d3c18816:c0035",
+          "doc_3806d3c18816:c0084",
+          "doc_8e13fbc56035:c0004"
+        ],
+        "top1_rrf_score": 0.01639,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": 0.5745,
+        "question_tokens": {
+          "n_bm25_tokens": 78,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": 3,
+        "fused_candidate_rank": 3,
+        "ranks": {
+          "bm25": null,
+          "vector": 3
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_f5e538c35463:c0078",
+          "pdf_pages": [
+            13
+          ],
+          "printed_pages": [
+            "13"
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": true,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": true
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.1,
+          "vector_ms": 44.8,
+          "total_ms": 45.1
+        },
+        "hit@1": false,
+        "recall@1": 0.0,
+        "group_recall@1": 0.0,
+        "complete@1": false,
+        "parent_hit@1": false,
+        "parent_recall@1": 0.0,
+        "mrr@1": 0.0,
+        "hit@3": true,
+        "recall@3": 0.3333,
+        "group_recall@3": 0.5,
+        "complete@3": false,
+        "parent_hit@3": true,
+        "parent_recall@3": 0.3333,
+        "mrr@3": 0.3333,
+        "hit@5": true,
+        "recall@5": 0.3333,
+        "group_recall@5": 0.5,
+        "complete@5": false,
+        "parent_hit@5": true,
+        "parent_recall@5": 0.3333,
+        "mrr@5": 0.3333,
+        "hit@10": true,
+        "recall@10": 0.6667,
+        "group_recall@10": 1.0,
+        "complete@10": false,
+        "parent_hit@10": true,
+        "parent_recall@10": 0.6667,
+        "mrr@10": 0.3333,
+        "hit@20": true,
+        "recall@20": 0.6667,
+        "group_recall@20": 1.0,
+        "complete@20": false,
+        "parent_hit@20": true,
+        "parent_recall@20": 0.6667,
+        "mrr@20": 0.3333,
+        "mrr_candidates": 0.3333,
+        "mrr_pool": 0.3333
+      },
+      {
+        "question_id": "s3_dev_026",
+        "question_family": "cjk_a3_table2_occupancy",
+        "question": "第二张表列出的三种金属有机框架所对应的烯烃相对密度，以及氢气与一氧化碳的占据率分别是多少？",
+        "mode": "hybrid",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "table_value",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "monolingual_cjk"
+        ],
+        "doc_ids": [
+          "doc_a3ea5a9695dd"
+        ],
+        "evidence_pages": [
+          5
+        ],
+        "n_evidence_segments": 3,
+        "n_evidence_groups": 3,
+        "ranks_consistent_with_retriever": true,
+        "top20_chunk_ids": [
+          "doc_a3ea5a9695dd:c0020",
+          "doc_a3ea5a9695dd:c0036",
+          "doc_a3ea5a9695dd:c0023",
+          "doc_a3ea5a9695dd:c0021",
+          "doc_a3ea5a9695dd:c0018",
+          "doc_a3ea5a9695dd:c0008",
+          "doc_a3ea5a9695dd:c0035",
+          "doc_a3ea5a9695dd:c0034",
+          "doc_a3ea5a9695dd:c0000",
+          "doc_a3ea5a9695dd:c0027",
+          "doc_a3ea5a9695dd:c0011",
+          "doc_a3ea5a9695dd:c0007",
+          "doc_a3ea5a9695dd:c0013",
+          "doc_a3ea5a9695dd:c0009",
+          "doc_a3ea5a9695dd:c0014",
+          "doc_a3ea5a9695dd:c0028",
+          "doc_a3ea5a9695dd:c0010",
+          "doc_a3ea5a9695dd:c0002",
+          "doc_a3ea5a9695dd:c0033",
+          "doc_a3ea5a9695dd:c0003"
+        ],
+        "top1_rrf_score": 0.01639,
+        "top1_bm25_score": null,
+        "top1_vector_cosine": 0.6961,
+        "question_tokens": {
+          "n_bm25_tokens": 84,
+          "n_latin_terms": 0,
+          "pure_cjk": true
+        },
+        "first_hit_rank": 1,
+        "fused_candidate_rank": 1,
+        "ranks": {
+          "bm25": null,
+          "vector": 1
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_a3ea5a9695dd:c0020",
+          "pdf_pages": [
+            5
+          ],
+          "printed_pages": [
+            "5"
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": true,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": true
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.1,
+          "vector_ms": 45.2,
+          "total_ms": 45.9
+        },
+        "hit@1": true,
+        "recall@1": 1.0,
+        "group_recall@1": 1.0,
+        "complete@1": true,
+        "parent_hit@1": true,
+        "parent_recall@1": 1.0,
+        "mrr@1": 1.0,
+        "hit@3": true,
+        "recall@3": 1.0,
+        "group_recall@3": 1.0,
+        "complete@3": true,
+        "parent_hit@3": true,
+        "parent_recall@3": 1.0,
+        "mrr@3": 1.0,
+        "hit@5": true,
+        "recall@5": 1.0,
+        "group_recall@5": 1.0,
+        "complete@5": true,
+        "parent_hit@5": true,
+        "parent_recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit@10": true,
+        "recall@10": 1.0,
+        "group_recall@10": 1.0,
+        "complete@10": true,
+        "parent_hit@10": true,
+        "parent_recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit@20": true,
+        "recall@20": 1.0,
+        "group_recall@20": 1.0,
+        "complete@20": true,
+        "parent_hit@20": true,
+        "parent_recall@20": 1.0,
+        "mrr@20": 1.0,
+        "mrr_candidates": 1.0,
+        "mrr_pool": 1.0
+      }
+    ]
+  }
+}

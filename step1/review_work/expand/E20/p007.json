@@ -1,0 +1,63 @@
+{
+ "page": {
+  "doc_id": "doc_d23e7f8ece71",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_d23e7f8ece71-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "single_column",
+  "visual_anchor": "b001、b002、b000 的 bbox 均为 x=51.5—555.5，横跨整个版心宽度：b001 y=360.2—380.6，b002 y=680.9—721.5，b000 y=733.3—755.2；页眉 b003 之下 y=49.4—360.2 与 y=380.6—680.9 无 segment。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b003 为页眉 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，ro=0，bbox y=39.4—49.4。",
+   "页面主体是图 4（y=49.4—360.2 无 segment）与图 5（y=380.6—680.9 无 segment），b001/b002 分别是这两幅图的图注，均横跨整版心宽度。",
+   "b000 为页面底部的正文行，在 'the isotropic chemical shift of all' 处截断，下一页续接；正文在此处没有分栏，页面按单栏排布。",
+   "b000 提到 'Figure 6, Supplementary Figure S7, and Table 2'，本页无对应表格段。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_d23e7f8ece71:p007:b003",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，是期刊页眉，bbox y=39.4—49.4 位于版心之上。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p007:b001",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "图注逐字含 'Figure 4. Chemical shift RMSE for different types of (A) 1H, (B) 13C, (C) 31P, (D) 15N, (E) 17O, (F) 33S, and (G) 35Cl'，七个面板与七个同位素标签齐全，质量数上标压平但元素与编号无歧义；'The number of environments (or structures) in the test set' 句完整。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p007:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "图注逐字含 'Figure 5. (A) Comparison between predicted and experimental 1H shifts for 13 molecular solids'、'for candidate structures of (B) cocaine, (C) AZD8329 form 4, and (D) AZD5718'、'expected RMSE between ShiftML2 predictions and experimental shifts (0.47 ppm)'，面板字母、化合物名与 0.47 ppm 数值齐全。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p007:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "正文逐字含 'Figure 6, Supplementary Figure S7, and Table 2 compare the resulting predictions for the nuclei beyond 1H to GIPAW DFT shieldings'、'although we refer to a particular nucleus (e.g., 15N)'，图表编号与同位素标签完整；末行 'isotropic chemical shift of all' 在页底截断，下一页续接。"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "page": {
+  "doc_id": "doc_2a0fe3065ac8",
+  "pdf_page": 16,
+  "image": "step1/corpus_v1/review_images/doc_2a0fe3065ac8-p016.png",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000—b004 的 bbox 右界 ≤294.8、ro=0—4，自上而下 y=49.1—410.5；右栏 b005—b011 的 bbox 左界为 306.1、ro=5—11，y=47.1—399.8。b004 之后左栏在 y=410.5 以下无 segment，右栏 b011 '© The Author(s) 2024' 仅宽 77.9 pt、高 8 pt，是页尾的单行版权行。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页是文末附属信息：b000 为参考文献 95—96 的收尾，b001 起为致谢、作者贡献、资助、利益冲突、Additional information、同行评审说明、转载许可与 Open Access 许可。",
+   "b005 的 'Supplementary information' 与 b010 的 Open Access 声明是出版方样板，均按 back_matter 排除；许可声明逐字登记在 license_statements。",
+   "本页无表格、无公式、无正文。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [
+   {
+    "segment_id": "doc_2a0fe3065ac8:p016:b010",
+    "text": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/."
+   }
+  ],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "https://doi.org/10.1038/s41467-024-50620-6", "segment_id": "doc_2a0fe3065ac8:p016:b005"}
+  ],
+  "review_mode": "text_layer_only"
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2a0fe3065ac8:p016:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 '95. Liu, Y. et al. Spherical message passing for 3d molecular graphs ...' 与 '96. Lu, L. et al. Learning nonlinear operators via DeepONet ... Nat. Mach. Intell. 3, 218–229 (2021).'，接上页第 94 条，是参考文献收尾。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p016:b001",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本以 'Acknowledgements' 开头，内容为 BMBF 资助号（01IS18037A、01IS14013A-E、01GQ1115、01GQ0850、01IS18025A）、IITP 项目号（2019-0-00079、2022-0-00984）与致谢人名，属致谢/资助样板。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p016:b002",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本以 'Author contributions' 开头（'J.T.F. conceptualized the SO3KRATES model ...'），属作者贡献声明。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p016:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Funding / Open Access funding enabled and organized by Projekt DEAL.'，是资助声明。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p016:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Competing interests / The authors declare no competing interests.'，是利益冲突声明。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p016:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Additional information / Supplementary information The online version contains supplementary material available at https://doi.org/10.1038/s41467-024-50620-6.'，是出版方的补充材料说明样板；其 DOI 已登记为 supplement 指针。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p016:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Correspondence and requests for materials should be addressed to Klaus-Robert Müller or Stefan Chmiela.'，是通讯作者信息样板。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p016:b007",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Peer review information Nature Communications thanks the anonymous, reviewer(s) for their contribution to the peer review of this work. A peer review file is available.'，是期刊同行评审说明。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p016:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Reprints and permissions information is available at http://www.nature.com/reprints'，是转载与许可说明。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p016:b009",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.'，是出版方免责声明。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p016:b010",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本以 'Open Access This article is licensed under a Creative Commons Attribution 4.0 International License' 开头，并给出 'http://creativecommons.org/licenses/by/4.0/'，是许可样板；许可声明已逐字登记。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p016:b011",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本只有 '© The Author(s) 2024'，是版权行，bbox 仅 77.9×8.0 pt。"
+  }
+ ]
+}

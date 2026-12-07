@@ -1,0 +1,57 @@
+{
+ "page": {
+  "doc_id": "doc_e4345168e5cb",
+  "pdf_page": 11,
+  "image": "step1/corpus_v1/review_images/doc_e4345168e5cb-p011.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 bbox x=39.7—294.9、y=47.1—121.5，仅在左栏顶部；其下 b001（x=39.7—295.0, y=132.7—742.5）与右栏 b002（x=306.1—561.4, y=49.1—742.5）为两栏参考文献列表，ro 依次 1、2。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 是 Code availability 声明，含两个 Zenodo DOI 与一个 GitHub 仓库地址，按手册例外作 body_text 并登记代码指针。",
+   "b001 为文献 1—20，b002 为文献 21—43，条目编号连续、跨栏衔接正常。",
+   "b000 中 'https://doi.org/10.5281/ zenodo.10670397' 的 URL 在行末被断开，属换行断词，不改文本。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "code", "pointer": "https://doi.org/10.5281/zenodo.10670371", "segment_id": "doc_e4345168e5cb:p011:b000"},
+   {"kind": "code", "pointer": "https://github.com/kzinovjev/string-amber", "segment_id": "doc_e4345168e5cb:p011:b000"},
+   {"kind": "code", "pointer": "https://doi.org/10.5281/zenodo.10670397", "segment_id": "doc_e4345168e5cb:p011:b000"}
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_e4345168e5cb:p011:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "代码可用性声明逐字含 'Zenodo database under accession code https://doi.org/10.5281/zenodo.10670371'、'GitHub https://github.com/kzinovjev/string-amber'、'https://doi.org/10.5281/zenodo.10670397'，URL 与仓库名完整（后一 URL 在行末断开为两行），无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p011:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "段首为 'References' 标题，其后是编号 1—20 的文献条目，逐字含 'Curr. Opin. Chem. Biol. 14, 636–643 (2010)'、'J. Am. Chem. Soc. 141, 3320–3331 (2019)' 等卷页年；按手册整段排除为 references。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p011:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏文献条目，编号 21—43 连续，逐字含 'Science 349, 1504–1510 (2015)'、'J. Chem. Phys. 73, 2715–2732 (1980)'，末条编号 43 与全页条目数衔接；按手册整段排除为 references。"
+  }
+ ]
+}

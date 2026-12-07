@@ -1,0 +1,74 @@
+{
+ "software": "GPAW",
+ "version": "wiki",
+ "base_url": "https://wiki.fysik.dtu.dk/gpaw/documentation/",
+ "fetched_at": "2026-12-04T08:38:02+00:00",
+ "pages": [
+  {
+   "page_id": "010_basic_usage",
+   "url": "https://wiki.fysik.dtu.dk/gpaw/documentation/basic_usage.html",
+   "note": "calculator setup, grid spacing, k-points",
+   "status": 200,
+   "final_url": "https://gpaw.readthedocs.io/documentation/basic_usage.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 9160,
+   "sha256": "369744b686b148f103815b356e3be1db820006639774df62124d82dc25a3c7af",
+   "title": "Basic usage &mdash; GPAW"
+  },
+  {
+   "page_id": "020_convergence",
+   "url": "https://wiki.fysik.dtu.dk/gpaw/documentation/convergence.html",
+   "note": "convergence of grid spacing, k-points, smearing",
+   "status": 200,
+   "final_url": "https://gpaw.readthedocs.io/documentation/convergence.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 13529,
+   "sha256": "41a77dbe675cc1f4263a3c5e679ab0233db673f0ef0a7590a3ac24e73e0d49c4",
+   "title": "Convergence Issues &mdash; GPAW"
+  },
+  {
+   "page_id": "030_core",
+   "url": "https://wiki.fysik.dtu.dk/gpaw/documentation/core.html",
+   "note": "all calculator parameters",
+   "status": 200,
+   "final_url": "https://gpaw.readthedocs.io/documentation/core.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 573045,
+   "sha256": "231e840b095fb43eaf14d489336f7d960256ff93c7d391ffa39b734be8229ad1",
+   "title": "Introduction to GPAW internals &mdash; GPAW"
+  },
+  {
+   "page_id": "040_advanced",
+   "url": "https://wiki.fysik.dtu.dk/gpaw/documentation/advanced.html",
+   "note": "advanced calculator options",
+   "status": 200,
+   "final_url": "https://gpaw.readthedocs.io/documentation/advanced.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 25857,
+   "sha256": "60d9a619bc4d2dbde6c73258c310990486da124d5ef738f40dbb8b061a11a674",
+   "title": "Advanced topics &mdash; GPAW"
+  },
+  {
+   "page_id": "050_cmdline",
+   "url": "https://wiki.fysik.dtu.dk/gpaw/documentation/cmdline.html",
+   "note": "command line options",
+   "status": 200,
+   "final_url": "https://gpaw.readthedocs.io/documentation/cmdline.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 14168,
+   "sha256": "0fcb01c8cec8402af88a0c14c5336f25a8c288cbea53c3fd4beb4c0907e72436",
+   "title": "Command line interface &mdash; GPAW"
+  },
+  {
+   "page_id": "060_setups",
+   "url": "https://wiki.fysik.dtu.dk/gpaw/setups/setups.html",
+   "note": "PAW setups and basis",
+   "status": 200,
+   "final_url": "https://gpaw.readthedocs.io/setups/setups.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 53056,
+   "sha256": "63d26708ff58e45a8ec048d97f59b8d64324b5d3092e846d92482f5232b4c81a",
+   "title": "Atomic PAW Setups &mdash; GPAW"
+  }
+ ]
+}

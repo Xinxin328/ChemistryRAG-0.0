@@ -1,0 +1,37 @@
+{
+ "page": {
+  "doc_id": "doc_8e13fbc56035",
+  "pdf_page": 10,
+  "image": "step1/pilot_v3/review_images/doc_8e13fbc56035-p010.png",
+  "printed_page": 10,
+  "layout": "two_column",
+  "visual_anchor": "Left column is references 34-61 only; right column has references 62-77, then bold headings 'Author contributions', 'Competing interests', 'Additional information' with run-in bold labels (Supplementary information, Correspondence, Peer review information, Reprints, Publisher's note)",
+  "reading_order_ok": true,
+  "page_findings": [
+   "References 34-77 (b000, b001) excluded. Ref. 63 prints 'Gaussian16 Revision C.01' and ref. 52 gives the HME21 figshare DOI; both are in excluded reference text, so they are not recorded as software_versions or resource pointers for this page.",
+   "All right-column blocks after the references are publisher/author back matter and are excluded. The Competing interests statement says Matlantis (SaaS by Preferred Computational Chemistry) is based on this research."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p010-01.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "Supplementary information at https://doi.org/10.1038/s41467-022-30687-9", "segment_id": "doc_8e13fbc56035:p010:b004"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_8e13fbc56035:p010:b000", "decision": "excluded", "content_kind": "references", "defects": [], "caveats": [], "table_ref": null, "basis": "Left column: bibliography entries 34-61 (Fletcher ... Chai & Head-Gordon)."},
+  {"segment_id": "doc_8e13fbc56035:p010:b001", "decision": "excluded", "content_kind": "references", "defects": [], "caveats": [], "table_ref": null, "basis": "Right column: bibliography entries 62-77 (Ditchfield ... Wang, Maxisch & Ceder)."},
+  {"segment_id": "doc_8e13fbc56035:p010:b002", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "'Author contributions' heading and statement (S.T. developed the PFP model ...)."},
+  {"segment_id": "doc_8e13fbc56035:p010:b003", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "'Competing interests' statement: employees of Preferred Networks and ENEOS; Matlantis SaaS."},
+  {"segment_id": "doc_8e13fbc56035:p010:b004", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "'Additional information' heading with the publisher's Supplementary information line (online version DOI). Publisher boilerplate, not a Data/Code availability statement."},
+  {"segment_id": "doc_8e13fbc56035:p010:b005", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Correspondence line (So Takamoto or Takeshi Ibuka)."},
+  {"segment_id": "doc_8e13fbc56035:p010:b006", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Peer review information (thanks Tian Xie and anonymous reviewers)."},
+  {"segment_id": "doc_8e13fbc56035:p010:b007", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Reprints and permission boilerplate with nature.com/reprints URL."},
+  {"segment_id": "doc_8e13fbc56035:p010:b008", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Publisher's note on jurisdictional neutrality."}
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 17,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p017.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "single_column",
+  "visual_anchor": "b002 页眉 bbox 60.5—557.5、ro=0；b000（y 68.2—427.2）与 b001（y 428.2—515.0）的 x 均为 60.5—300.5，ro=1、2，右侧 x>300.5 区域没有任何 segment bbox，页面下半部亦无块。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "参考文献止于 (107)，编号 (94)—(107) 与上页 (93) 接续无缺号。",
+   "b001 把最后一条参考文献 (107) 与出版方补记 '■NOTE ADDED AFTER ASAP PUBLICATION' 合并在同一段。",
+   "补记原文称：该文 2021-07-02 发表，因 production error，Methods 与 Results 章节的部分公式渲染错误，2021-07-07 重新发布了更正版——这解释了本 PDF 中公式段被打散、符号错乱的现象，公式类 hold 结论与此一致。",
+   "本页无表格、无独立公式段；doc 的 tables.jsonl 只有 p001 一条记录。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "merged_reference_with_publisher_note",
+    "segments": ["doc_618654a6094b:p017:b001"],
+    "finding": "b001 把参考文献 (107) 与 '■NOTE ADDED AFTER ASAP PUBLICATION' 的出版方补记并为一段，二者应分开。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_618654a6094b:p017:b002",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "期刊页眉 'The Journal of Physical Chemistry A / pubs.acs.org/JPCA / Article'，bbox 60.5—557.5、y=47.9—57.9，非知识内容。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p017:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "参考文献列表，条目编号 (94)—(106) 连续（Kingma 2015 → Wattenberg 2016），每条书目要素齐全，文本无控制字符。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p017:b001",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本先为参考文献 (107)（Hochbaum 1985，10, 180−184），随后直接是 '■NOTE ADDED AFTER ASAP PUBLICATION / This paper was published on July 2, 2021 ... The corrected version was reposted on July 7, 2021.' 的出版方补记；两条均非索引所需知识内容。"
+  }
+ ]
+}

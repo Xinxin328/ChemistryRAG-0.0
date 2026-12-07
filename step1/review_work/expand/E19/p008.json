@@ -1,0 +1,146 @@
+{
+ "page": {
+  "doc_id": "doc_b7cf3959b951",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_b7cf3959b951-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000–b010 在左栏 x=42.5–292.0，b011 单独占右栏 x=303.3–552.8 且从 y=49.5 起排到 y=704.1；参考文献由左栏底部 b010 (y 587–728) 跨到右栏顶部 b011。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "左栏依次为合成方法结尾、Data availability（b001 标题 + b002 声明）、Author contributions、Conflicts of interest、Acknowledgements；右栏整列为参考文献 7–25。",
+   "Data availability 一节按知识内容保留为 body_text，其中 Zenodo DOI 已登记为数据资源指针。",
+   "参考文献列表起于左栏底部 b009/b010（1–6），续于右栏 b011（7–25），跨栏衔接顺序正确。",
+   "fi/fl/ft 连字丢失：'polytetrauoroethylene'、'a er'（after）、'nal'（final）、'conicts'、'nancial'、'les'（files）。",
+   "页面上未印出页码，printed_page 为 null。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "https://doi.org/10.5281/zenodo.10686480",
+    "segment_id": "doc_b7cf3959b951:p008:b002"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_b7cf3959b951:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "合成条件逐字保留：'pre-heated oven at 150 °C for duration of 3 days'、'DMF (10 mL)'、'acetonitrile (10 mL)'、'65 °C oven'、'240 °C activation for 12 h'、'up to 1 bar'、'liquid nitrogen at 77 K'、'3-Flex surface characterization analyzer (Micromeritics)'；fl/ft/fi 连字丢失（'polytetrauoroethylene'、'a er'）。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p008:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "标题 'Data availability'，bbox 行高 13.9 pt、单独成行；数据可用性属知识内容，按正文类保留。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p008:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "数据可用性声明逐字可读：'Additional data can be found in the ESI.†'、'https://doi.org/10.5281/zenodo.10686480'（URL 在行末拆成两段）、'the DFT calculation input les'、'the nal trained MLP le'、'MLP-GCMC simulation scripts'；fi 连字丢失。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p008:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "标题 'Author contributions'，属作者贡献声明小节，按出版性内容剔除。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p008:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "作者贡献正文 'M. E. and G. M. designed the research ... M. E. and G. M. supervised the research.'，非索引知识内容。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p008:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "标题 'Conflicts of interest'，属利益冲突声明小节。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p008:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "声明正文 'There are no conicts to declare.'（fi 连字丢失），属利益冲突声明。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p008:b007",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "标题 'Acknowledgements'，属致谢小节。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p008:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "致谢正文 'The computational work was performed using HPC resources from GENCI-CINES (Grant A0140907613) ... KAUST-ARAMCO grant (RGC/3/4530-01) ...'，属资助致谢。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p008:b009",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "参考文献列表标题 'References'，bbox (42.5,563.5,114.1,577.4) 紧接条目 1 之上。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p008:b010",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "参考文献条目 1–6，首条 '1 H. Li, M. Eddaoudi, M. O'Keeffe and O. M. Yaghi, Nature, 1999, 402, 276–279.'，逐条可读，属参考文献。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p008:b011",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "参考文献条目 7–25，首条 '7 H.-F. Wang, L. Chen, H. Pang, S. Kaskel and Q. Xu, Chem. Soc. Rev., 2020, 49, 1414–1448.'，续至 '25 R. Mercado ... J. Phys. Chem. C, 2016, 120, 12590–12604.'，属参考文献。"
+  }
+ ]
+}

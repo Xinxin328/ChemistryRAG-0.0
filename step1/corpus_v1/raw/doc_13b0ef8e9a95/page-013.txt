@@ -1,0 +1,35 @@
+13
+FIG. 6. Conﬁgurations of sodium sampled during the multithermal-multibaric-multiumbrella simulation. (a) The points are
+colored accordingly to the value of the bias v(U, V, s).
+(b) The points are shown in the energy-volume space and colored
+accordingly to the value of the crystallinity CV s. As reference we also show in grey the region sampled during an unbiased
+simulation in the bcc phase.
+FIG. 7.
+Phase equilibrium of liquid and solid (bcc) sodium using a combination of thermodynamic and order parameter
+expansions. (a) Free energy diﬀerence between the phases, ∆Fliq→bcc, at diﬀerent thermodynamic conditions. The coexistence
+line is shown as a grey dashed line. (b) Free energy surfaces as a function of the crystallinity CV, for three representative
+thermodynamic conditions. Error bars are smaller than the line width.
+VIII.
+CONCLUSION
+In this paper we presented a general framework that
+provides a uniﬁed approach to enhanced sampling. To
+implement our method we leveraged the iterative scheme
+of OPES, an enhanced sampling method based on the
+construction of a bias potential along a set of col-
+lective variables,
+that was originally introduced for
+metadynamics-like sampling.
+We showed how this ap-
+proach can be used to sample the same expanded ensem-
+bles typically sampled by a diﬀerent family of enhanced
+sampling methods.
+We also introduced the concept of expansion CVs,
+∆uλ(x), that can be used to fully characterize a non-
+weighted expanded target distribution p{λ}(x), Eq. (3),
+together with the free energy diﬀerences to be iteratively
+estimated, Eq. (5), and the target bias, Eq. (8).
+We then presented various examples of the application
+of the method to sample the most common expanded en-
+sembles. These ensembles are summarized in Tab. I. In
+particular we have shown how OPES can be used to en-
+hance at the same time temperature-related ﬂuctuations

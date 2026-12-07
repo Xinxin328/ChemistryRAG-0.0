@@ -1,0 +1,434 @@
+{
+ "page": {
+  "doc_id": "doc_a3ea5a9695dd",
+  "pdf_page": 2,
+  "image": "step1/pilot_v3/review_images/doc_a3ea5a9695dd-p002.png",
+  "printed_page": 2,
+  "layout": "two_column_with_figure",
+  "visual_anchor": "Large orange drop-cap 'T' opening the left column; Fig. 1 reaction scheme (a: 1-hexene + CO + H2 -> branched 1, 2 and linear aldehydes; b: catalytic cycle Co2(CO)8 -> HCo(CO)4 -> HCo(CO)3 with steps A-G) in the lower left column; bold 'Results and discussion' heading mid right column",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Drop cap 'T' parsed as separate segment b000; b001 therefore starts 'he fine chemical industry' (first word broken).",
+   "Fig. 1 scheme parsed into 35 tiny figure-text fragments (b005-b039) with scrambled order; all excluded as figure_text.",
+   "Section heading 'Results and discussion' and run-in subheading are merged at the start of body block b003 (text faithful).",
+   "Running header (ARTICLE / NATURE COMMUNICATIONS | doi) and footer with page number 2 are not segmented."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p002-01.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p002-02.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p002-03.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p002-04.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p002-05.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p002-06.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p002-07.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "drop_cap_split",
+    "segments": [
+     "doc_a3ea5a9695dd:p002:b000",
+     "doc_a3ea5a9695dd:p002:b001"
+    ],
+    "finding": "Orange drop-cap 'T' is a separate segment (b000); body block b001 begins 'he fine chemical industry'. Merging b000 into the start of b001 would make b001 approvable (rest of the paragraph verified clean at 300 dpi)."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b000",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Orange drop-cap 'T' of the opening word 'The'; split from its paragraph b001, meaningless as a standalone segment."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b001",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Paragraph text otherwise matches 300-dpi crops (refs 1, 2-5, 6-12, 13, 14,15, 1,16, 17-19, 20, 21; 'oxo synthesis (Fig. 1)'), but the first word reads 'he' because drop-cap 'T' sits in b000."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b030",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle (panel letter 'a'); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b034",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('CHO' label of product 1); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b038",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('CHO + [Co2(CO)8]' over reaction arrow); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b032",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('R + CO + H2 ... R CHO' panel a reactants/linear product); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b035",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('+' between products); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b033",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('R' substituent label); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b037",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('R1' substituent label); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b039",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle (compound numbers '1' and '2'); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b036",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('Linear (L) / Branched (B)' labels); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b031",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle (panel letter 'b'); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('Co2(CO)8' top of cycle); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b027",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('CHO' product label); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('+H2 / -H2' step A arrows); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle (step letter 'A'); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b026",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('R' label); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('HCo(CO)4'); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b028",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('+' between aldehydes); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle (step letter 'B'); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b025",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('R / OHC' linear aldehyde label); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('Co(CO)3 / Co(CO)3' acyl complexes); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('HCo(CO)3'); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b024",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('O R O + F' acyl fragments and step F); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b029",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('H2 / G' step G label); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('C / R' step C and olefin label); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('R' label); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('Co(CO)4 / Co(CO)4' alkyl complexes); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('HCo(CO)3' pi-complex); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('R / +'); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('R' label); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('R' label); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle (step letter 'D'); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle (step letter 'E'); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('Co(CO)3 / Co(CO)3' alkyl complexes); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('R / R / +'); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment of Fig. 1 reaction scheme/catalytic cycle ('CO' at step E); figure text, not indexed."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b040",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 1 caption matches 300-dpi crop: 'For 1-hexene R = C4H9, R1 = C3H7' (subscripts flattened), panels a and b described."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Right-column paragraph matches crop: '2-methylhexanale from 1-hexene up to 75%23,24' and 'up to 86% for 2-methylbutanale from 1-butene25'; justified line split into single words."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Starts with merged headings, text faithful; verified 100 °C, 30 bar, B/L 49:51, 19 bar, 15% conversion/66% selectivity, 0.47/1.19/2.38 molCo%, 61%, >99%, >99%, 1:1."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p002:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Verified Co2(CO)8 (0.23 molCo%), 60%, 76% and 76% selectivity, MixUMCM-1-NH2 (28%), MOF/Co molar ratio 0.8, 75:25 B/L, 3:1, 36% against crop."
+  }
+ ]
+}

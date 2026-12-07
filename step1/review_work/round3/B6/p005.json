@@ -1,0 +1,34 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 5,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p005.png",
+  "printed_page": 4,
+  "layout": "two_column_with_column_figure",
+  "visual_anchor": "Fig. 2 in right column top: (a) 5x5 dot grid 'Cell dipole XX-correlation' with yellow/orange row and red-circled centre dot plus colour bar 0.0-1.0; (b) 3D ellipsoid plot with large red sphere",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 2 internal text (axis labels, colour-bar ticks) is not present as segments.",
+   "b001 begins with the subsection heading 'The microscopic mechanism of the ferroelectric transition' merged into the paragraph."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p005-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p005-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p005-03.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p005-04.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p005-05.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p005:b004", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "Lone printed page number '4' top-left."},
+  {"segment_id": "doc_feaec166d7fc:p005:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing"], "table_ref": null, "basis": "Full left column matches crops: '30 GPa', 'down to 0 K', '250 K', '5 × 5 × 5 supercell', '5.5 Å' (Å kept, space dropped), '≈4.0 Å' with approx sign retained, 'refs 10,88 / 14,90,91'."},
+  {"segment_id": "doc_feaec166d7fc:p005:b002", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "Fig. 2 caption matches crop: '5 × 5 × 5 supercell simulated at 250 K', '3 × 3 correlation tensor', ends 'needle-like correlations91'."},
+  {"segment_id": "doc_feaec166d7fc:p005:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Subheading plus paragraph match crop: '4 × 4 × 4 cell', 'between 20 and 250 K', 'restricted cubic geometry'; ends '...making it'."}
+ ]
+}

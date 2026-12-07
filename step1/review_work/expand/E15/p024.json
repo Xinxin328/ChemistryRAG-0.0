@@ -1,0 +1,56 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 24,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p024.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 24,
+  "layout": "single_column",
+  "visual_anchor": "b000—b016、b018—b025 为 x=72.0—540.0 的整宽正文条块（b012 左端 89.6 为段首缩进），b011 止于 258.8、b016 止于 170.8 为段末短行；b017 为 y=497.8—509.7、止于 x=463.2 的标题行，上下留有较大空隙；b026 为版心底居中窄块 (300.1—311.9, y=740.5—752.5)，即印出页码。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b017 是 4.1.3 小节标题“Absence of intra-shell screening in shell-averaged LR-cDFT”。",
+   "正文在 b025“…are reported for the”处以未完成句结束，续到下一页。",
+   "b020/b022 给出 DFPT 计算 U = 7.37 eV 与自洽收敛 U = 6.47 eV；b024 给出 2 µB/cell。",
+   "b026 文本“24”为印出页码，按 page_artifact 排除。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {"kind": "role_misclassified_heading", "segments": ["doc_7ed5f0ce8489:p024:b017"], "finding": "4.1.3 小节标题被 corpus 标为 body_candidate，应按 heading 记录。"}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_7ed5f0ce8489:p024:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“of a projection of the KS wave functions onto atom-centered OAO. The accuracy of on-”承接上页；行末“on-”与 b001“site”续词，KS/OAO 缩写完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“site occupations provided by atomic-like projectors relies on the similarity between a given”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“orbital’s shape in the system under inspection and that in a free atom, since the general”完整，撇号保留；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“shape and extension of projector AOs is typically determined in free atom calculations.”完整句；bbox 止于 540.0。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“However, one-center projections using atomic orbitals struggle to account for strong orbital”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“hybridization, where electrons localize ‘off-site’ between the bonded atoms. In the case of”单引号完整，句意连贯。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“FeS2, the tg manifold is only marginally bonding, while the formally unoccupied eg orbitals”中 FeS2、tg、eg 为下标压平写法，含义明确。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“form σ MOs with neighboring S-3pz orbitals. Consequently, it is misleading to interpret the”中 σ 与 S-3pz 完整（3pz 下标扁平）；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b008", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“eigenvalues corresponding to dx2−y2 and dz2 as indicative of actual on-site orbital occupancies”中 dx2−y2 的负号与 dz2 均保留，上下标压平；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b009", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“in the context of Hubbard U corrections. Moreover, their numerical values significantly hinge”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b010", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“on computational factors like the chosen pseudopotentials and the specific charge state for”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b011", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“which they were parameterized.56,121”中两个引文号粘在句点后，句末完整；bbox 止于 258.8 为段末短行。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b012", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“Within the setup of this study, the U correction effectively penalizes the hybridization”左端 89.6 为段首缩进；文本完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b013", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["author_text_quirk"], "table_ref": null, "basis": "“between Fe and S; however, the use of different Hubbard projector functions cause the”中“functions cause”是原文主谓单复数怪处（author_text_quirk），非识别错误。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b014", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“opposite effect, for example, if NAO projectors yield eg eigenvalues larger than 0.5. In this”中阈值 0.5 与 NAO、eg 完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b015", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“case, the Hubbard correction would draw electrons into the eg manifold rather than expelling”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b016", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“them (see Eq. (3)).”为段末短句，括号与 Eq. (3) 引用完整；bbox 止于 170.8。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b017", "decision": "approved", "content_kind": "heading", "defects": [], "caveats": [], "table_ref": null, "basis": "“4.1.3 / Absence of intra-shell screening in shell-averaged LR-cDFT”为小节标题，编号与 LR-cDFT 术语完整，行宽止于 463.2 且上下有较大空隙。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b018", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“Having investigated how the shell-averaged U parameter affects equilibrium observables, our”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b019", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“focus now shifts to understanding the implications when this parameter is determined from”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b020", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“first principles. Applying DFPT to the PBE ground state of FeS2 yields a U value of 7.37 eV.”中 U = 7.37 eV 数值单位逐字完整，FeS2 下标压平。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b021", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“After undergoing four iterations within the self-consistency loop detailed in Section 2.3, U”中“four iterations”与 Section 2.3 完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b022", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“converges to 6.47 eV. Unfortunately, neither of these parameters can reasonably reproduce”中收敛值 6.47 eV 逐字完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b023", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“the experimental characteristics of pyrite. In fact, both values result in the stabilization”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b024", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“of a spurious ferromagnetic ground state (2 µB/cell) in unrestricted open-shell calculations.”中 2 µB/cell 数值单位逐字完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b025", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“For comparison, all of the following U parameters and observables are reported for the”为跨页句，句意完整续下页；bbox 止于 540.0。"},
+  {"segment_id": "doc_7ed5f0ce8489:p024:b026", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "文本仅为“24”，bbox (300.1,740.5)—(311.9,752.5) 为版心底居中窄块，即印出页码。"}
+ ]
+}

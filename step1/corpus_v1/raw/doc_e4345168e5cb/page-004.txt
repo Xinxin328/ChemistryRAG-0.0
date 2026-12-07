@@ -1,0 +1,63 @@
+carbonyl group and the carboxyl oxygen atoms of Asp181. This
+repulsion is eliminated when the peptide bond is rotated, and the
+carbonyl group is positioned towards the inner part of the loop, far
+from the carboxylate group (see Fig. 1). Thus, based on MD simula-
+tions, it has been observed that the open-closed transitions of the
+WPD-loop involve not only a displacement but also a signiﬁcant con-
+formational rearrangement.
+Reaction coordinate and free energy proﬁle for the open/closed
+transition
+From our previous analysis, it is clear that the ψ181 and ϕ182 torsional
+angles are key ingredients of a dividing surface separating the open
+and closed states and thus of a putative reaction coordinate. Although
+the salt-bridge distances between Asp181 and Arg112/Arg221 are not
+sufﬁcient to distinguish between the two states, they can still be
+important to verify that the transition leads to the correct structures,
+particularly in the case of the open state where a wide range of
+structures exists6. Thus, we explored the free energy landscape for the
+open/closed transition using four collective variables (CVs): ψ181, ϕ182,
+Asp181Cγ-Arg221Cζ (d1) and Asp181Cγ-Arg112Cζ (d2). We employed the
+Adaptive String Method (ASM)36 as explained in the “Methods” section.
+This method determines the Minimum Free Energy Path (MFEP) for the
+transition along these four CVs and then builds a single path-CV
+(denoted as s) to obtain a one-dimensional free energy proﬁle using
+Umbrella Sampling (see “Methods” section).
+Figure 3 shows the results of applying the ASM to study the open/
+closed transition of the WPD-loop in PTP1B. Figure 3a shows the
+Potential of Mean Force (PMF) along the path-CV (G(s)). To demon-
+strate that this method correctly drives the protein from the closed-
+loop to the open-loop conformation, Fig. 3b shows the average RMSD
+of the loop backbone atoms between structures sampled along the
+path and the reference X-ray structures of the closed and open states.
+A movie of the conformational change along the path is provided as
+Supplementary Movie 1. The G(s) proﬁle displays two rugged free
+energy minima that correspond to the closed (left) and open (right)
+conformations with a sharp free energy barrier of ~12 kcal·mol−1
+between them. The barrier at s‡ separates the closed (s < s‡) and open
+(s > s‡) conﬁgurations. The equilibrium constant between the open and
+closed forms is determined by the free energy difference between the
+two states. We emphasize that the latter is not the free energy differ-
+ence between the most stable geometries in each form but includes a
+contribution due to the number of conﬁgurations accessible in each
+form. While G(s) in Fig. 3a is determined by the probability of each
+speciﬁc value of the coordinate s, the relative free energies of the open
+and closed states are determined by the sums of the probabilities over
+the range of s values corresponding to the deﬁnition of each state.
+Fig. 3 | Free energy landscape for the WPD-loop closed-to-open conformational
+change in PTP1B. a Free energy proﬁle for the closed (left) to open (right) tran-
+sition along the s path-CV. The shaded region corresponds to the statistical
+uncertainty; b Average RMSD measured for the backbone atoms of the WPD-loop
+for snapshots obtained from the Umbrella Sampling simulations along the path-CV
+with respect to the X-ray structures (PDB 6B90) corresponding to the closed (blue)
+and open (red) states. The shaded region corresponds to the statistical uncertainty
+(95% conﬁdence interval); c Projection of the MFEP along the antisymmetric
+combinations of the two distances and two dihedral angles used as CVs. The yellow
+dot indicates the position of the Transition State; d Evolution of the individual CVs
+(distances on the right vertical axis and dihedrals on the left vertical axis) along the
+MFEP. The CVs used in the ASM calculations are: ψ181, ϕ182 torsional angles and the
+distances Asp181Cγ-Arg221Cζ (d1) and Asp181Cγ-Arg112Cζ (d2). Vertical lines indi-
+cate the stages of the process discussed in the text.
+Article
+https://doi.org/10.1038/s41467-024-46723-9
+Nature Communications|   (2024) 15:2490 
+4

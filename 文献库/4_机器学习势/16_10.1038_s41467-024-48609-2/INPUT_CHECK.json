@@ -1,0 +1,366 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/ml_potential/10.1038_s41467-024-48609-2",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "dataset": 504,
+  "output": 221,
+  "paper_input": 840,
+  "other": 5066,
+  "script": 736,
+  "code": 155,
+  "doc": 246,
+  "figure_data": 190
+ },
+ "files_checked": 2081,
+ "software_repos": [
+  "data/10.5281_zenodo.10938030/martinsipka/aucol-v1.0.0.zip!/martinsipka-aucol-8d58dfe",
+  "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/astyle",
+  "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/patches/gromacs-2019.6.diff/src/gromacs",
+  "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/patches/gromacs-2020.6.diff/src/gromacs",
+  "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/patches/gromacs-2021.4.diff/src/gromacs"
+ ],
+ "problems": [
+  "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/user-doc/tutorials/old_tutorials/cineca/SCRIPTS/do_fes.py: Python syntax error line 58",
+  "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/user-doc/tutorials/old_tutorials/cineca/SCRIPTS/wham.py: Python syntax error line 77",
+  "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/user-doc/tutorials/old_tutorials/munster/SCRIPTS/do_fes.py: Python syntax error line 58",
+  "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/user-doc/tutorials/old_tutorials/munster/SCRIPTS/wham.py: Python syntax error line 77",
+  "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/user-doc/tutorials/others/ves-lugano2017-kinetics/TRAJECTORIES-1700K/cdf-analysis.py: Python syntax error line 40",
+  "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/user-doc/tutorials/others/ves-lugano2017-kinetics/TRAJECTORIES-1700K/get-all-fpt.py: Python syntax error line 35",
+  "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/user-doc/tutorials/others/ves-lugano2017-kinetics/time-reweighting.py: Python syntax error line 40",
+  "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/user-doc/tutorials/others/ves-lugano2017-ves1/Example2/Restart/in.restart.nacl: LAMMPS input references missing file(s): ['restart']"
+ ],
+ "inputs_sample": [
+  {
+   "path": "data/10.5281_zenodo.10361794/aimd_simulation.zip!/aimd_simulation/INCAR",
+   "kind": "paper_input",
+   "size": 1108,
+   "info": [
+    "SYSTEM",
+    "ISTART",
+    "NWRITE",
+    "PREC",
+    "ENCUT",
+    "ISPIN",
+    "LREAL",
+    "ISIF",
+    "ISYM",
+    "LCHARG"
+   ]
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/biased_dynamics.zip!/biased_dynamics/dft/INCAR",
+   "kind": "paper_input",
+   "size": 825,
+   "info": [
+    "ENCUT",
+    "SIGMA",
+    "EDIFF",
+    "SYMPREC",
+    "ALGO",
+    "NELMDL",
+    "METAGGA",
+    "PREC",
+    "ISIF",
+    "ISMEAR"
+   ]
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/biased_dynamics.zip!/biased_dynamics/nnp/plumed_mtd1.dat",
+   "kind": "paper_input",
+   "size": 381
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/biased_dynamics.zip!/biased_dynamics/nnp/plumed_mtd2.dat",
+   "kind": "paper_input",
+   "size": 380
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/Makefile.conf.in",
+   "kind": "paper_input",
+   "size": 1238
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/macports/Portfile.in",
+   "kind": "paper_input",
+   "size": 4737
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/macports/PortfilePython.in",
+   "kind": "paper_input",
+   "size": 2011
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/adjmat/rt-dfg-wcsurf/plumed.dat",
+   "kind": "paper_input",
+   "size": 1236
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/adjmat/rt-dfg1/plumed.dat",
+   "kind": "paper_input",
+   "size": 439
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/adjmat/rt-dfg2/plumed.dat",
+   "kind": "paper_input",
+   "size": 943
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/adjmat/rt-dfg3/plumed.dat",
+   "kind": "paper_input",
+   "size": 341
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/adjmat/rt-hbond/plumed.dat",
+   "kind": "paper_input",
+   "size": 772
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/adjmat/rt-sprint/plumed.dat",
+   "kind": "paper_input",
+   "size": 556
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/adjmat/rt-sums/plumed.dat",
+   "kind": "paper_input",
+   "size": 1792
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/adjmat/rt-topolog-deriv/plumed.dat",
+   "kind": "paper_input",
+   "size": 505
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/adjmat/rt-topology-derivatives/plumed.dat",
+   "kind": "paper_input",
+   "size": 505
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/adjmat/rt-topology/plumed.dat",
+   "kind": "paper_input",
+   "size": 1481
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/analysis/rt-average/plumed.dat",
+   "kind": "paper_input",
+   "size": 185
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/analysis/rt-calc-dissims/plumed.dat",
+   "kind": "paper_input",
+   "size": 823
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/analysis/rt-calc-dissims2/plumed.dat",
+   "kind": "paper_input",
+   "size": 312
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/analysis/rt-commit-1/plumed.dat",
+   "kind": "paper_input",
+   "size": 256
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/analysis/rt-commit-2/plumed.dat",
+   "kind": "paper_input",
+   "size": 260
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/analysis/rt-cube/plumed.dat",
+   "kind": "paper_input",
+   "size": 986
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/analysis/rt-fes-periodic/plumed.dat",
+   "kind": "paper_input",
+   "size": 721
+  },
+  {
+   "path": "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip!/martinsipka-plumed2-609e600/regtest/analysis/rt-fftw/plumed.dat",
+   "kind": "paper_input",
+   "size": 376
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.5281_zenodo.10361794/SiAlOH.db",
+   "kind": "dataset",
+   "size": 1758744576
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/aimd_simulation.zip!/aimd_simulation/aimd.traj",
+   "kind": "output",
+   "size": 153514961
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/aimd_simulation.zip!/aimd_simulation/aimd_nnp_recalc.traj",
+   "kind": "output",
+   "size": 116159193
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/aimd_simulation.zip!/aimd_simulation/XDATCAR",
+   "kind": "output",
+   "size": 115720169
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/biased_dynamics.zip!/biased_dynamics/dft/mtd.traj",
+   "kind": "output",
+   "size": 647579885
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/biased_dynamics.zip!/biased_dynamics/nnp/colvar_mtd1.out",
+   "kind": "output",
+   "size": 591089
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/biased_dynamics.zip!/biased_dynamics/nnp/colvar_mtd2.out",
+   "kind": "output",
+   "size": 193390
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/biased_dynamics.zip!/biased_dynamics/nnp/mtd1.traj",
+   "kind": "output",
+   "size": 19277510
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/biased_dynamics.zip!/biased_dynamics/nnp/mtd2.traj",
+   "kind": "output",
+   "size": 13053510
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/database_input.zip!/database_input/cha.cif",
+   "kind": "dataset",
+   "size": 1646
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/database_input.zip!/database_input/hyp1.cif",
+   "kind": "dataset",
+   "size": 5787
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/database_input.zip!/database_input/hyp2.cif",
+   "kind": "dataset",
+   "size": 6371
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/database_input.zip!/database_input/hyp3.cif",
+   "kind": "dataset",
+   "size": 6563
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/database_input.zip!/database_input/hyp4.cif",
+   "kind": "dataset",
+   "size": 5212
+  },
+  {
+   "path": "data/10.5281_zenodo.10361794/database_input.zip!/database_input/hyp5.cif",
+   "kind": "dataset",
+   "size": 6533
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.5281_zenodo.10361794/SiAlOH.db",
+   1758744576
+  ],
+  [
+   "data/10.5281_zenodo.10361794/aimd_simulation.zip",
+   299415903
+  ],
+  [
+   "data/10.5281_zenodo.10361794/biased_dynamics.zip",
+   202138114
+  ],
+  [
+   "data/10.5281_zenodo.10361794/database_input.zip",
+   15012
+  ],
+  [
+   "data/10.5281_zenodo.10361794/delta_nnp.zip",
+   3510569
+  ],
+  [
+   "data/10.5281_zenodo.10361794/error_stats.zip",
+   103343008
+  ],
+  [
+   "data/10.5281_zenodo.10361794/md_simulations.zip",
+   4246924561
+  ],
+  [
+   "data/10.5281_zenodo.10361794/neb_calculations.zip",
+   688150
+  ],
+  [
+   "data/10.5281_zenodo.10361794/nnps.zip",
+   10432528
+  ],
+  [
+   "data/10.5281_zenodo.10361794/silica_database.zip",
+   12761725
+  ],
+  [
+   "data/10.5281_zenodo.10938030/martinsipka/aucol-v1.0.0.zip",
+   23513
+  ],
+  [
+   "data/10.5281_zenodo.10938033/martinsipka/plumed2-modified_aucolcv.zip",
+   110896477
+  ],
+  [
+   "data/10.5281_zenodo.8139368/SiAlOH.db",
+   1758744576
+  ],
+  [
+   "data/10.5281_zenodo.8139368/aimd_simulation.zip",
+   299415903
+  ],
+  [
+   "data/10.5281_zenodo.8139368/biased_dynamics.zip",
+   202138114
+  ],
+  [
+   "data/10.5281_zenodo.8139368/database_input.zip",
+   15012
+  ],
+  [
+   "data/10.5281_zenodo.8139368/delta_nnp.zip",
+   3510569
+  ],
+  [
+   "data/10.5281_zenodo.8139368/error_stats.zip",
+   103343008
+  ],
+  [
+   "data/10.5281_zenodo.8139368/md_simulations.zip",
+   4246924561
+  ],
+  [
+   "data/10.5281_zenodo.8139368/neb_calculations.zip",
+   688150
+  ],
+  [
+   "data/10.5281_zenodo.8139368/nnps.zip",
+   10432528
+  ],
+  [
+   "data/10.5281_zenodo.8139368/silica_database.zip",
+   12761725
+  ],
+  [
+   "meta.json",
+   2295
+  ],
+  [
+   "paper.pdf",
+   1720607
+  ],
+  [
+   "si/41467_2024_48609_MOESM1_ESM.pdf",
+   2056073
+  ],
+  [
+   "si/41467_2024_48609_MOESM2_ESM.pdf",
+   1446581
+  ]
+ ]
+}

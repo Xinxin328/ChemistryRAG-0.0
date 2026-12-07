@@ -1,0 +1,22 @@
+Figure 12. Results for alanine dipeptide in vacuum at 300 K. The joint probability density functions for the pairwise distances in the high-dimensional
+feature space and the low-dimensional latent space for the embeddings shown in Figure 10. We show the results for the (a) PT and (b) WT-MetaD
+embeddings (evaluated on the PT simulation data). These histograms show the similarities between distances in the feature and latent spaces. For an
+embedding that preserves distances accurately, the density would lie on the identity line y = x (shown as a black line). We normalize the distances to lie
+in the range 0 to 1.
+Figure 13. Results for alanine tetrapeptide in vacuum at 300 K. (a) Conditional FESs (eq 21), obtained from the WT-MetaD simulation, shown as a
+function of Φ1 and Φ2 for two minima of Φ3 labeled as A and B. We denote the ten metastable states as s1 to s10. (b) Alanine tetrapeptide system with
+the backbone dihedral angles Φ ≡(Φ1, Φ2, Φ3) and Ψ ≡(Ψ1, Ψ2, Ψ3) that we use as the input features for the MRSE embeddings. (c) Free energy
+proﬁle F(Φ3), obtained from the WT-MetaD simulation, with the two minima A and B. The gray-shaded area indicates the areas integrated over in eq
+21. The FESs are obtained using KDE as described in Section 3.4.
+Figure 14. Results for alanine tetrapeptide in vacuum at 300 K. FESs for the MRSE embeddings trained on the unbiased and biased simulation data. (a)
+PT embedding trained and evaluated on the PT simulation data. (b,c) WT-MetaD embeddings trained and evaluated on the WT-MetaD simulation
+data. The WT-MetaD embeddings are obtained without (b) and with (c) incorporating weights into the training via a reweighted feature pairwise
+probability distribution (see eq 9). The FESs are obtained using KDE as described in Section 3.4. The state labels in the FESs correspond to the
+labeling used in Figure 13a. The embeddings are rescaled so that the equilibrium states are of similar size. The units for the MRSE embeddings are
+arbitrary and thus not shown.
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6297

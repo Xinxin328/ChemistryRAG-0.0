@@ -1,0 +1,224 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/ml_potential/10.1038_s41467-024-52491-3",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "other": 82,
+  "doc": 19,
+  "script": 42,
+  "dataset": 21,
+  "code": 2820,
+  "figure_data": 4,
+  "paper_input": 1,
+  "output": 10
+ },
+ "files_checked": 64,
+ "software_repos": [
+  "data/10.5281_zenodo.13627849/kjaj98/cp2k-apt-pnnp-paper-v1.0.0.zip!/kjaj98-cp2k-apt-pnnp-paper-736d9d0",
+  "data/10.5281_zenodo.13627849/kjaj98/cp2k-apt-pnnp-paper-v1.0.0.zip!/kjaj98-cp2k-apt-pnnp-paper-736d9d0/start/python",
+  "data/github/kjaj98__cp2k-apt-pnnp-paper.zip!/cp2k-apt-pnnp-paper-HEAD",
+  "data/github/kjaj98__cp2k-apt-pnnp-paper.zip!/cp2k-apt-pnnp-paper-HEAD/start/python"
+ ],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/github/pschienbein__AtomicPolarTensor.zip!/AtomicPolarTensor-HEAD/examples/e-field_test/run_files/start.inp",
+   "kind": "paper_input",
+   "size": 2571,
+   "info": {
+    "code": "CP2K"
+   }
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.5281_zenodo.13323587/pschienbein/AtomicPolarTensor-v1.0.0.zip!/pschienbein-AtomicPolarTensor-33f70a3/examples/liquid-water/05/test.xyz",
+   "kind": "dataset",
+   "size": 443278,
+   "info": {
+    "atoms_first": 384,
+    "energy": false,
+    "forces": false,
+    "frames": "10 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.13323587/pschienbein/AtomicPolarTensor-v1.0.0.zip!/pschienbein-AtomicPolarTensor-33f70a3/examples/liquid-water/05/train.xyz",
+   "kind": "dataset",
+   "size": 360029,
+   "info": {
+    "atoms_first": 384,
+    "energy": false,
+    "forces": false,
+    "frames": "5 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.13323587/pschienbein/AtomicPolarTensor-v1.0.0.zip!/pschienbein-AtomicPolarTensor-33f70a3/examples/liquid-water/10/test.xyz",
+   "kind": "dataset",
+   "size": 443278,
+   "info": {
+    "atoms_first": 384,
+    "energy": false,
+    "forces": false,
+    "frames": "10 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.13323587/pschienbein/AtomicPolarTensor-v1.0.0.zip!/pschienbein-AtomicPolarTensor-33f70a3/examples/liquid-water/10/train.xyz",
+   "kind": "dataset",
+   "size": 720121,
+   "info": {
+    "atoms_first": 384,
+    "energy": false,
+    "forces": false,
+    "frames": "10 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.13323587/pschienbein/AtomicPolarTensor-v1.0.0.zip!/pschienbein-AtomicPolarTensor-33f70a3/examples/liquid-water/20/test.xyz",
+   "kind": "dataset",
+   "size": 443278,
+   "info": {
+    "atoms_first": 384,
+    "energy": false,
+    "forces": false,
+    "frames": "10 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.13323587/pschienbein/AtomicPolarTensor-v1.0.0.zip!/pschienbein-AtomicPolarTensor-33f70a3/examples/liquid-water/20/train.xyz",
+   "kind": "dataset",
+   "size": 886442,
+   "info": {
+    "atoms_first": 384,
+    "energy": false,
+    "forces": false,
+    "frames": "20 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.13323587/pschienbein/AtomicPolarTensor-v1.0.0.zip!/pschienbein-AtomicPolarTensor-33f70a3/examples/liquid-water/30/test.xyz",
+   "kind": "dataset",
+   "size": 443278,
+   "info": {
+    "atoms_first": 384,
+    "energy": false,
+    "forces": false,
+    "frames": "10 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.13323587/pschienbein/AtomicPolarTensor-v1.0.0.zip!/pschienbein-AtomicPolarTensor-33f70a3/examples/liquid-water/30/train.xyz",
+   "kind": "dataset",
+   "size": 1329690,
+   "info": {
+    "atoms_first": 384,
+    "energy": false,
+    "forces": false,
+    "frames": "30 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.13323587/pschienbein/AtomicPolarTensor-v1.0.0.zip!/pschienbein-AtomicPolarTensor-33f70a3/examples/simple-test/input.xyz",
+   "kind": "dataset",
+   "size": 327612,
+   "info": {
+    "atoms_first": 384,
+    "energy": false,
+    "forces": false,
+    "frames": "20 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/github/pschienbein__AtomicPolarTensor.zip!/AtomicPolarTensor-HEAD/examples/e-field_test/run_files/pos.xyz",
+   "kind": "dataset",
+   "size": 25030,
+   "info": {
+    "atoms_first": 384,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/github/pschienbein__AtomicPolarTensor.zip!/AtomicPolarTensor-HEAD/examples/e-field_test/test_res/apt_ipi_test-1.ener",
+   "kind": "output",
+   "size": 13362
+  },
+  {
+   "path": "data/github/pschienbein__AtomicPolarTensor.zip!/AtomicPolarTensor-HEAD/examples/e-field_test/test_res/apt_ipi_test-frc-1.xyz",
+   "kind": "dataset",
+   "size": 2528030,
+   "info": {
+    "atoms_first": 384,
+    "energy": false,
+    "forces": false,
+    "frames": "101 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/github/pschienbein__AtomicPolarTensor.zip!/AtomicPolarTensor-HEAD/examples/e-field_test/test_res/apt_ipi_test-mix-1.ener",
+   "kind": "output",
+   "size": 10201
+  },
+  {
+   "path": "data/github/pschienbein__AtomicPolarTensor.zip!/AtomicPolarTensor-HEAD/examples/e-field_test/test_res/apt_ipi_test-pos-1.xyz",
+   "kind": "output",
+   "size": 2528030
+  },
+  {
+   "path": "data/github/pschienbein__AtomicPolarTensor.zip!/AtomicPolarTensor-HEAD/examples/e-field_test/test_res/apt_ipi_test-r-1.out",
+   "kind": "output",
+   "size": 13695
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.5281_zenodo.13323587/pschienbein/AtomicPolarTensor-v1.0.0.zip",
+   5723772
+  ],
+  [
+   "data/10.5281_zenodo.13627849/kjaj98/cp2k-apt-pnnp-paper-v1.0.0.zip",
+   44683766
+  ],
+  [
+   "data/github/kjaj98__cp2k-apt-pnnp-paper.zip",
+   43831649
+  ],
+  [
+   "data/github/pschienbein__AtomicPolarTensor.zip",
+   37904194
+  ],
+  [
+   "meta.json",
+   2314
+  ],
+  [
+   "paper.pdf",
+   1179826
+  ],
+  [
+   "si/41467_2024_52491_MOESM1_ESM.pdf",
+   371323
+  ],
+  [
+   "si/41467_2024_52491_MOESM2_ESM.pdf",
+   498248
+  ],
+  [
+   "si/41467_2024_52491_MOESM3_ESM.pdf",
+   90752
+  ]
+ ]
+}

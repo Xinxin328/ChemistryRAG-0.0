@@ -1,0 +1,125 @@
+reported transition temperatures (CuAu3, 440–480 K; CuAu,
+670–700 K; Cu3Au, 660–670 K44) and demonstrate the applic-
+ability of PFP.
+Material discovery for a Fischer–Tropsch catalyst. Another
+example of the power of PFP is given in the context of a het-
+erogeneous catalysis. The Fischer–Tropsch (FT) reaction is a
+synthesis of hydrocarbons from hydrogen and carbon monoxide,
+involving a wide variety of elementary chemical reactions45,46.
+This reaction process is particularly important for the generation
+of fuel from renewable and sustainable energy sources. In this
+example, we focus our attention on the methanation reactions
+and CO dissociation processes on Co surfaces.
+The
+methanation
+reactions
+of
+synthesis
+gases
+are
+well
+documented in the literature47. In particular, 20 elementary
+reactions on the Co(0001) surface have been examined, and
+corresponding activation energies are compared with the values
+reported in the literature.
+Each simulation cell geometry consisted of 45 Co atoms with 5
+atomic layers. Only the bottom three layers were constrained, and
+the rest were allowed to relax. The vacuum size was set to 10 Å
+(1 Å= 10−10 m). The geometry is optimized until the maximum
+force of all atoms reaches below 0.05 eV/Å. The activation energy
+was determined by CI-NEB using 14 images for each process.
+Zero-point
+energy
+corrections
+were
+also
+included
+in
+the
+calculations.
+Figure 4 shows a comparison of the computed activation
+energies between PFP and the reported values47. The correlation
+coefﬁcient is 0.98, and the mean absolute error is 0.097 eV,
+indicating the high ﬁdelity of PFP for the prediction of activation
+energies in this class of chemical reactions.
+Backed with the high ﬁdelity of PFP, we explored possible
+promoter elements for the CO dissociation reaction on a Co
+surface. CO dissociation is a critical part of the overall reaction
+mechanism of the FT process. Although it was reported to be
+approximately 1 eV for the activation energy of pure Co surfaces,
+a reduction of the activation barrier is desired, and several efforts
+have been reported in the literature48. However, DFT calculations
+for such exploration demand a high computational cost, and PFP
+can accelerate such a screening process. Speciﬁcally, we explored
+the CO dissociation reaction pathways by CI-NEB on the
+Co(1121) step surface. In the promoter search process, a Co
+atom was randomly replaced with a promoter element, and the
+CI-NEB calculations were repeated over the surface. The CI-NEB
+was repeated 10 times on each surface, and a list of activation
+energies was obtained.
+Because they are often found in the literature as promoters of
+certain reactions, we chose the following 11 elements (Ag, Ce, K,
+Li, Mg, Mn, Na, Pt, Ru, V, and Zn) for our study. The results are
+summarized in Fig. 5a. Among the list, the most signiﬁcant
+reduction (~40%) was found with V, whereas the others showed a
+minor impact on the activation barrier. The lowest energy
+conﬁguration of CO adsorbed Co(1121) with V is shown in
+Fig. 5b. The CO molecule was found to lie across the Co and V
+bridge sites. In fact, some experimental studies have already
+reported a signiﬁcant reduction in the activation energy of Co by
+V, although we identiﬁed the element without any prior
+knowledge from the literature49,50. The agreement between our
+ﬁndings and the literature is consistent. It is encouraging to note
+that our approach can facilitate the use of PFP in complex
+systems such as a heterogeneous catalysis.
+Discussion
+We developed a universal NNP called PFP, which operates on
+systems with any combination of 45 elements.
+The results indicate that a single NNP model can describe a
+diverse set of phenomena with high quantitative accuracy and low
+computational cost. In addition, it was also shown that PFP can
+reproduce structures and energetic properties that were not
+envisioned during the design phase. The detailed correspondence
+between the results and the PFP dataset is shown in Supple-
+mentary Note 11. The reproduction of the simulations in the
+Results section using OC20 DimeNet++ model is shown in
+Supplementary Note 12. Our results suggest that the approach to
+constructing a uniﬁed NNP, instead of training an independent
+NNP for each target task, is promising. Further comparison of
+calculation time between PFP and DFT is included in Supple-
+mentary Note 6. Although DFT calculations or other electronic
+structure calculations from ﬁrst principles are still considered to
+-0.5
+0
+0.5
+1
+1.5
+2
+2.5
+-0.5
+0
+0.5
+1
+1.5
+2
+2.5
+]
+V
+e
+[
+P
+F
+P
+DFT [eV]
+Fig. 4 Comparison of the activation energies of methanation reactions of
+synthesis gas on Co(0001). The ordinate and abscissa represent the PFP
+prediction and reference DFT values, respectively. The zero-point energy
+corrections of the transition states are also included in the data.
+Fig. 5 CO molecule interactions on the Co(11--21) surface. a Normalized
+activation energies of CO dissociation. b CO adsorbed conﬁguration of a
+Co(1121) surface with V promoters. The representative atoms are Co
+(pink), O (red), C (small gray), and V (big gray).
+ARTICLE
+NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-022-30687-9
+6
+NATURE COMMUNICATIONS |  (2022) 13:2991 | https://doi.org/10.1038/s41467-022-30687-9 | www.nature.com/naturecommunications

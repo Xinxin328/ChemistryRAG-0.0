@@ -1,0 +1,107 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 10,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p010.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "两栏版式：左栏块 b004(ro=0)、b000(ro=1) 的 bbox 均为 x=39.7-294.9；右栏块 b005(ro=2)、b001(ro=3)、b002(ro=4)、b003(ro=5) 的 bbox 均为 x=306.1-561.4。右栏内 ro 顺序与 y 单调一致（151.0→251.6→293.4→659.1）。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 8 图注被栏切分为两段：左栏 b004（以 'Fig. 8 |' 开头，止于 'rescaled by'）与右栏顶 b005（自 'λPW = 1.10' 续起），两段拼接后语句衔接完整。",
+   "b005 的 content_role 为 body_candidate，但文本是图注续文而非正文。",
+   "b002 内含 Methods 与 IDP simulations 两个小节标题，均合并在正文块内，未单列 heading。",
+   "b000 末句 'Since CG simulations also play an important role in integrative' 在 b001 开头 'structural biology1, we also expect...' 续上，两段被 b005 分隔。",
+   "b003 在 'the linker regions between the original and extended' 处结束，句子续至下一页。",
+   "软件版本按逐字印出记为 'Gromacs 2020.369'；对照 p013 的 'Gromacs 2021.5' 与 p016 编号 69 的 Gromacs 引文，尾数 69 疑为引文上标粘连，需回原文确认。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misassigned",
+    "segments": ["doc_0b7f41f5a422:p010:b005"],
+    "finding": "b005 为 Fig. 8 图注的右栏续文（含 λPW = 1.10、λPP = 0.88、ΔG 等图注参数），content_role 却标为 body_candidate，应记为图注。"
+   }
+  ],
+  "software_versions": [
+   {
+    "software": "Gromacs",
+    "version": "2020.369",
+    "segment_id": "doc_0b7f41f5a422:p010:b002",
+    "quote": "using Gromacs 2020.369"
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "code",
+    "pointer": "https://github.com/fpesceKU/BLOCKING",
+    "segment_id": "doc_0b7f41f5a422:p010:b002"
+   },
+   {
+    "kind": "data",
+    "pointer": "Source Data file",
+    "segment_id": "doc_0b7f41f5a422:p010:b005"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p010:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "图注首段含 'Fig. 8 | Transmembrane protein self-association'，并保留 'transmem-' 'unmo-' 两处行末连字符；bbox 位于左栏 x=39.7-294.9、y=151.1-217.8，末词 'rescaled by' 由右栏 b005 续接，拼接后图注语义完整。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p010:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "正文讨论段，逐字含 'λPP = 0.88'（两处）、'by 12%'、'Martini 3'；引文号与词粘连（'concentration66' 'interactions67' 'proteins6' 'field68'），'in a waythat appears' 与 'decreased / protein-water / interactions' 为空格异常，'sensi- tivity' 'reba- lancing' 行末连字符保留，均未丢字或数字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p010:b005",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["author_text_quirk"],
+   "table_ref": null,
+   "basis": "图注续文，逐字含 'λPW = 1.10 (orange)' 'λPP = 0.88 (green)' 'r = 3.4 nm' 'ΔG' '2 μs blocks' 'Source Data file'，符号与单位齐全；'The errors represents' 为原文语法。bbox x=306.1-561.3、y=151.0-207.9，位于右栏顶端。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p010:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "接 b000 末句的收尾段落，文本为 'structural biology1, we also expect that these developments will enable an even tighter link between simulations and experiments to study large and complex biomolecular assemblies.'，仅引文号 1 与词粘连，无缺字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p010:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "ligature_or_spacing", "author_text_quirk"],
+   "table_ref": null,
+   "basis": "Methods / IDP simulations 正文，逐字含 '12 IDPs' 'Supplementary Table 4' 'five IDPs' 'Gromacs 2020.369' 'Martini 3' 'Martinize2' '95th percentile' '10 ns' '2 fs' '40 μs' '20 fs' '1 bar' '1.1 nm' 'dielectric constant of 15' '1 ns' '200 steps'，数值与单位齐全；引文号粘连（'script70' 'thermostat71' 'barostat72' 'analysis73' 'al.44'），URL 'https://github.com/fpesceKU/BLOCKING' 被换行拆开，'Parinello-Rahman' 按解析文本出现两次（拼写存疑，未改动）。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p010:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Multidomain protein structures 小节，逐字含 '15 multidomain proteins' 'Supplementary Table 6' 'MyBP-CMTHB-C2'（下标压平）'PDB: 5K6P' 'Ubq2, Ubq3, and Ubq4' 'PDB: 2W9N'，引文号粘连（'(PDB: 5K6P)27' '2W9N75'）；段末 'the original and extended' 为分页正常截断，续至下一页。"
+  }
+ ]
+}

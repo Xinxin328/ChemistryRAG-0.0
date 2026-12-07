@@ -1,0 +1,82 @@
+the bond. Then the force kernel has decomposition
+¯k(n)
+iα =
+X
+p∈ρi
+˜k(n)
+iα (p) =
+X
+p
+X
+s
+µ(n)
+s (p)ˆrs
+p,α ,
+(13)
+where
+h
+˜k(n)
+iα (p)
+i
+jβ := ∂2˜k(n)(p, q)
+∂Ri
+α∂Rj
+β
+(14)
+and
+h
+µ(n)
+s (p)
+i
+jβ :=
+X
+q∈ρj
+X
+t
+∂2˜k(n)(p, q)
+∂rs
+p∂rt
+q
+ˆrt
+q,β
+(15)
+are vectors in R3NT space. In the ﬁrst equality of Eq.13 we used the decomposition of Eq.
+6, and in the second equality we ﬁrst convert the derivative from atomic coordinates to the
+relative distances of the n-atom subset, then take advantage of the fact that the kernel only
+depends on relative distances between atoms, i.e. rs
+p = ∥rs
+p∥.
+Therefore, forces may be written as
+F (n)
+iα =
+X
+p∈ρi
+X
+s
+f (n)
+s
+(p)ˆrs
+p,α .
+(16)
+where
+f (n)
+s
+(p) := µ(n)
+s
+⊤(p)η
+(17)
+and η is deﬁne in Eq.10.
+As noted in Ref. [34], we can achieve a better scaling by a computationally eﬃcient
+parametric method, i.e. an approximate way for constructing such functions f. In fact, a
+parametric function can quickly yield the value without evaluating kernel distances from all
+the GP training points, making the cost independent of the size of the training set, thus
+remove a computational bottleneck of the full GP implementation.
+In order to achieve an eﬀective parametrization of these weight functions, we use a cubic
+spline interpolation on a uniform grid of points, which beneﬁts from having an analytic form
+and a continuous second derivative. By increasing the number of points in the uniform grid,
+the MGP BFF prediction can be made arbitrarily close to the original functions.
+The construction of the mapped force ﬁeld includes the following steps:
+Step 1: Deﬁne a uniform grid of points {xk ∈[a, b](n
+2)} in the space of distances given by
+the vectors rp. The lower bound a ≥0 is chosen to be smaller than the minimal interatomic
+21

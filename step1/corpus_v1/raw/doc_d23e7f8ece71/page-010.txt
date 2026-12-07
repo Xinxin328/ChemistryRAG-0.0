@@ -1,0 +1,141 @@
+prediction with a simple molecular correction. Phys. Chem. Chem.
+Phys. 2019, 21, 14992−15000.
+(17) Dracinsky, M.; Moller, H. M.; Exner, T. E. Conformational
+Sampling by Ab Initio Molecular Dynamics Simulations Improves
+NMR Chemical Shift Predictions. J. Chem. Theory Comput. 2013, 9,
+3806−3815.
+(18) Hartman, J. D.; Kudla, R. A.; Day, G. M.; Mueller, L. J.; Beran,
+G. J. Benchmark fragment-based (1)H, (13)C, (15)N and (17)O
+chemical shift predictions in molecular crystals. Phys. Chem. Chem.
+Phys. 2016, 18, 21686−21709.
+(19) Engel, E. A.; Kapil, V.; Ceriotti, M. Importance of Nuclear
+Quantum Effects for NMR Crystallography. J. Phys. Chem. Lett. 2021,
+12, 7701−7707.
+(20) Hartman, J. D.; Day, G. M.; Beran, G. J. Enhanced NMR
+Discrimination of Pharmaceutically Relevant Molecular Crystal Forms
+through Fragment-Based Ab Initio Chemical Shift Predictions. Cryst.
+Growth Des. 2016, 16, 6479−6493.
+(21) Beran, G. J. O. Calculating Nuclear Magnetic Resonance
+Chemical Shifts from Density Functional Theory: A Primer. eMagRes
+2019, 8, 215−226.
+(22) Dracinsky, M.; Vicha, J.; Bartova, K.; Hodgkinson, P. Towards
+Accurate Predictions of Proton NMR Spectroscopic Parameters in
+Molecular Solids. ChemPhysChem 2020, 21, 2075−2083.
+(23) Yates, J. R.; Pickard, C. J.; Mauri, F. Calculation of NMR
+chemical shifts for extended systems using ultrasoft pseudopotentials.
+Phys. Rev. B 2007, 76, No. 024401.
+(24) Harris, R. K.; Hodgkinson, P.; Pickard, C. J.; Yates, J. R.; Zorin,
+V. Chemical shift computations on a crystallographic basis: some
+reflections and comments. Magn. Reson. Chem. 2007, 45, S174−S186.
+(25) Pickard, C. J.; Mauri, F. All-electron magnetic response with
+pseudopotentials: NMR chemical shifts. Phys. Rev. B 2001, 63,
+No. 245101.
+(26) Baias, M.; Widdifield, C. M.; Dumez, J. N.; Thompson, H. P.;
+Cooper, T. G.; Salager, E.; Bassil, S.; Stein, R. S.; Lesage, A.; Day, G.
+M.; Emsley, L. Powder crystallography of pharmaceutical materials by
+combined crystal structure prediction and solid-state 1H NMR
+spectroscopy. Phys. Chem. Chem. Phys. 2013, 15, 8069−8080.
+(27) Gupta, A.; Chakraborty, S.; Ramakrishnan, R. Revving up C-13
+NMR shielding predictions across chemical space: benchmarks for
+atoms-in-molecules kernel machine learning with new data for 134
+kilo molecules. Mach. Learn.: Sci. Technol. 2021, 2, No. 035010.
+(28) Gerrard, W.; Bratholm, L. A.; Packer, M. J.; Mulholland, A. J.;
+Glowacki, D. R.; Butts, C. P. IMPRESSION - prediction of NMR
+parameters for 3-dimensional chemical structures using machine
+learning with near quantum chemical accuracy. Chem. Sci. 2020, 11,
+508−515.
+(29) Rupp, M.; Ramakrishnan, R.; von Lilienfeld, O. A. Machine
+Learning for Quantum Mechanical Properties of Atoms in Molecules.
+J. Phys. Chem. Lett. 2015, 6, 3309−3313.
+(30) Yang, Z.; Chakraborty, M.; White, A. D. Predicting chemical
+shifts with graph neural networks. Chem. Sci. 2021, 12, 10802−10809.
+(31) Guan, Y.; Shree Sowndarya, S. V.; Gallegos, L. C.; St John, P.
+C.; Paton, R. S. Real-time prediction of (1)H and (13)C chemical
+shifts with DFT accuracy using a 3D graph neural network. Chem. Sci.
+2021, 12, 12012−12026.
+(32) Liu, S.; Li, J.; Bennett, K. C.; Ganoe, B.; Stauch, T.; Head-
+Gordon, M.; Hexemer, A.; Ushizima, D.; Head-Gordon, T. Multi-
+resolution 3D-DenseNet for Chemical Shift Prediction in NMR
+Crystallography. J. Phys. Chem. Lett. 2019, 10, 4558−4565.
+(33) Cobas, C. NMR signal processing, prediction, and structure
+verification with machine learning techniques. Magn. Reson. Chem.
+2020, 58, 512−519.
+(34) Meiler, J. PROSHIFT: protein chemical shift prediction using
+artificial neural networks. J. Biomol. NMR 2003, 26, 25−37.
+(35) Unzueta, P. A.; Greenwell, C. S.; Beran, G. J. O. Predicting
+Density Functional Theory-Quality Nuclear Magnetic Resonance
+Chemical Shifts via Delta-Machine Learning. J. Chem. Theory Comput.
+2021, 17, 826−840.
+(36) Paruzzo, F. M.; Hofstetter, A.; Musil, F.; De, S.; Ceriotti, M.;
+Emsley, L. Chemical shifts in molecular solids by machine learning.
+Nat. Commun. 2018, 9, 4501.
+(37) Groom, C. R.; Bruno, I. J.; Lightfoot, M. P.; Ward, S. C. The
+Cambridge Structural Database. Acta Crystallogr., B 2016, 72, 171−
+179.
+(38) Balodis, M.; Cordova, M.; Hofstetter, A.; Day, G. M.; Emsley,
+L. De Novo Crystal Structure Determination from Machine Learned
+Chemical Shifts. J. Am. Chem. Soc. 2022, 144, 7215−7223.
+(39) Cordova, M.; Balodis, M.; Simoes de Almeida, B.; Ceriotti, M.;
+Emsley, L. Bayesian probabilistic assignment of chemical shifts in
+organic solids. Sci. Adv. 2021, 7, No. eabk2341.
+(40) Gaus, M.; Cui, Q.; Elstner, M. DFTB3: Extension of the self-
+consistent-charge density-functional tight-binding method (SCC-
+DFTB). J. Chem. Theory Comput. 2012, 7, 931−948.
+(41) Elstner, M.; Porezag, D.; Jungnickel, G.; Elsner, J.; Haugk, M.;
+Frauenheim, T.; Suhai, S.; Seifert, G. Self-consistent-charge density-
+functional tight-binding method for simulations of complex materials
+properties. Phys. Rev. B 1998, 58, 7260−7268.
+(42) Eldar, Y.; Lindenbaum, M.; Porat, M.; Zeevi, Y. Y. The farthest
+point strategy for progressive image sampling. IEEE Trans. Image
+Process. 1997, 6, 1305−1315.
+(43) Bartók, A. P.; Kondor, R.; Csányi, G. On representing chemical
+environments. Phys. Rev. B 2013, 87, No. 184115.
+(44) Giannozzi, P.; Andreussi, O.; Brumme, T.; Bunau, O.;
+Buongiorno Nardelli, M.; Calandra, M.; Car, R.; Cavazzoni, C.;
+Ceresoli, D.; Cococcioni, M.; et al. Advanced capabilities for materials
+modelling with Quantum ESPRESSO. J. Phys.: Condens. Matter 2017,
+29, 465901.
+(45) Giannozzi, P.; Baroni, S.; Bonini, N.; Calandra, M.; Car, R.;
+Cavazzoni, C.; Ceresoli, D.; Chiarotti, G. L.; Cococcioni, M.; Dabo,
+I.; et al. QUANTUM ESPRESSO: a modular and open-source
+software project for quantum simulations of materials. J. Phys.:
+Condens. Matter 2009, 21, No. 395502.
+(46) Perdew, J. P.; Burke, K.; Ernzerhof, M. Generalized Gradient
+Approximation Made Simple. Phys. Rev. Lett. 1996, 77, 3865−3868.
+(47) Grimme, S. Semiempirical GGA-type density functional
+constructed with a long-range dispersion correction. J. Comput.
+Chem. 2006, 27, 1787−1799.
+(48) Barone, V.; Casarin, M.; Forrer, D.; Pavone, M.; Sambi, M.;
+Vittadini, A. Role and effective treatment of dispersive forces in
+materials: Polyethylene and graphite crystals as test cases. J. Comput.
+Chem. 2009, 30, 934−939.
+(49) Dal Corso, A. Pseudopotentials periodic table: From H to Pu.
+Comput. Mater. Sci. 2014, 95, 337−350.
+(50) Kresse, G.; Joubert, D. From ultrasoft pseudopotentials to the
+projector augmented-wave method. Phys. Rev. B 1999, 59, 1758−
+1775.
+(51) Kapil, V.; Rossi, M.; Marsalek, O.; Petraglia, R.; Litman, Y.;
+Spura, T.; Cheng, B. Q.; Cuzzocrea, A.; Meissner, R. H.; Wilkins, D.
+M.; et al. i-PI 2.0: A universal force engine for advanced molecular
+simulations. Comput. Phys. Commun. 2019, 236, 214−223.
+(52) Ceriotti, M.; More, J.; Manolopoulos, D. E. i-PI: A Python
+interface for ab initio path integral molecular dynamics simulations.
+Comput. Phys. Commun. 2014, 185, 1019−1026.
+(53) Ceriotti, M.; Bussi, G.; Parrinello, M. Colored-Noise Thermo-
+stats a la Carte. J. Chem. Theory Comput. 2010, 6, 1170−1180.
+(54) Ceriotti, M.; Bussi, G.; Parrinello, M. Langevin equation with
+colored noise for constant-temperature molecular dynamics simu-
+lations. Phys. Rev. Lett. 2009, 102, No. 020601.
+(55) Monkhorst, H. J.; Pack, J. D. Special Points for Brillouin-Zone
+Integrations. Phys. Rev. B 1976, 13, 5188−5192.
+(56) Murphy, K. P. Machine learning: a probabilistic perspective; MIT
+Press, 2012.
+(57) Musil, F.; Willatt, M. J.; Langovoy, M. A.; Ceriotti, M. Fast and
+Accurate Uncertainty Estimation in Chemical Machine Learning. J.
+Chem. Theory Comput. 2019, 15, 906−915.
+The Journal of Physical Chemistry C
+pubs.acs.org/JPCC
+Article
+https://doi.org/10.1021/acs.jpcc.2c03854
+J. Phys. Chem. C 2022, 126, 16710−16720
+16719

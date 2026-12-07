@@ -1,0 +1,83 @@
+Table 3: PBE+U manifolds and their calculated on-site parameters in eV. For t2g the same
+parameter was applied to LS and HS complexes. The complexes are sorted in ascending
+order according to the ligand’s field strength.
+Complex
+manifold I
+manifold II
+U LS
+t2g
+U LS
+U HS
+eg
+U LS
+U HS
+[Fe(H2O)6]2+
+eg
+—
+—
+4.28
+2.69
+5.71
+4.13
+[Fe(NH3)6]2+
+eg
+—
+—
+3.64
+3.07
+6.14
+4.43
+[Fe(NCH)6]2+
+t2g
+t2g+eg
+7.05
+2.12
+1.87
+6.76
+5.53
+[Fe(PH3)6]2+
+t2g
+t2g+eg
+4.13
+2.29
+2.12
+6.88
+4.78
+[Fe(CO)6]2+
+t2g
+t2g+eg
+4.63
+1.92
+1.89
+7.16
+5.43
+[Fe(CNH)6]2+
+t2g
+t2g+eg
+4.64
+2.13
+1.72
+7.43
+5.79
+ferences. For this purpose, we compute ∆EH−L for all six octahedrally coordinated Fe(II)-
+hexacomplexes studied in Ref. 76 and benchmark the results against coupled-cluster cor-
+rected CASPT2 (CASPT2/CC)131 values, which are also taken from Ref. 76. We compare
+the performance of two distinct Hubbard manifolds. In manifold I, Hubbard corrections
+are applied either only to eg states ([Fe(H2O)6]2+ and [Fe(NH3)6]2+) or to only t2g states
+([Fe(NCH)6]2+, [Fe(PH3)6]2+, [Fe(CO)6]2+, [Fe(CNH)6]2+). While it would be desirable to
+obtain t2g-specific Hubbard parameters for the former two compounds, this proves elusive
+due to the fact that the t2g orbitals are fully occupied in the numerical sense (λ ≥0.997)
+and thus respond non-linearly to perturbations.104 For the same reason, no U HS
+t2g parameters
+could be computed for the HS complexes either. Therefore, all Hubbard corrections to t2g
+states utilize the U LS
+t2g value. In manifold II, both t2g and eg orbitals are corrected simul-
+taneously. When comparing the present work with Ref. 76, it is important to note that
+we use OAO projector functions and self-consistent procedures for geometry relaxations and
+determination of Hubbard terms. A comprehensive list of all complexes, the Hubbard man-
+ifolds considered and the corresponding orbital-resolved and shell-averaged U parameters is
+provided in Table 3.
+The resulting adiabatic spin energy differences are visualized in Figure 6.
+Addition-
+ally, Table 4 lists the mean absolute error (MAE) of the different corrections against the
+30

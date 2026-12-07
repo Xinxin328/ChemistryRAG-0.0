@@ -1,0 +1,32 @@
+{
+ "release": "package\\release",
+ "top_files": [
+  "README.md",
+  "plan.md",
+  "plan.md",
+  "PROCESS.md"
+ ],
+ "top_dirs": [
+  "scripts",
+  "step1",
+  "step2",
+  "step3",
+  "step4",
+  "qa2",
+  "kg",
+  "文献库",
+  "docs"
+ ],
+ "excluded_dirs": [
+  ".git",
+  "__pycache__",
+  "logs"
+ ],
+ "excluded_files": [
+  ".env.db.local",
+  ".env.local",
+  ".env.oxr.local",
+  ".pgpass.local"
+ ],
+ "models": "weights excluded; see models/README.md"
+}

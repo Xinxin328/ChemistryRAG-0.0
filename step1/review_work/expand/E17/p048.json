@@ -1,0 +1,249 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 48,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p048.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 48,
+  "layout": "single_column",
+  "visual_anchor": "b000—b022 均为参考文献行：编号行 x 起 77.9，回行 x 起 104.5，右止 540；y 自 74.6 递增至 692.2；b023 bbox=(300.1,740.5,311.9,752.5) 页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为参考文献条目 (50)—(58)；第 (58) 条在本页末尾未结束。",
+   "b011 的“beta - MnO2”中 β 被写作“beta”并带独立连字符与空格，MnO2 下标压平。",
+   "b017 的“FeO+”与 b022 的“Koopmans :”在冒号前有余留空格。",
+   "b023 页底数字 48 是页码，却被标为 references_candidate。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_7ed5f0ce8489:p048:b023"],
+    "finding": "页底孤立页码 48 被判为 references_candidate，应为 page_artifact。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b000“(50) Linscott, E. B.; Cole, D. J.; Payne, M. C.; O’Regan, D. D. Role of spin in the calcula-”为第 50 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b001“tion of Hubbard U and Hund’s J parameters from first principles. Phys. Rev. B 2018,”为第 50 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b002“98, 235157.”为第 50 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b003",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b003“(51) Timrov, I.; Marzari, N.; Cococcioni, M. Hubbard parameters from density-functional”为第 51 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b004",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b004“perturbation theory. Phys. Rev. B 2018, 98, 085127.”为第 51 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b005",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b005“(52) Timrov, I.; Marzari, N.; Cococcioni, M. Self-consistent Hubbard parameters from”为第 52 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b006",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b006“density-functional perturbation theory in the ultrasoft and projector-augmented wave”为第 52 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b007",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b007“formulations. Phys. Rev. B 2021, 103, 045141.”为第 52 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b008",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b008“(53) Leiria Campo Jr, V.; Cococcioni, M. Extended DFT + U + V method with on-site”为第 53 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b009",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b009“and inter-site electronic interactions. J. Phys. Condens. Matter 2010, 22, 055602.”为第 53 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b010",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b010“(54) Mahajan, R.; Timrov, I.; Marzari, N.; Kashyap, A. Importance of intersite Hubbard”为第 54 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b011",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b011“interactions in beta - MnO2 : A first-principles DFT+U+V study. Phys. Rev. Mater.”为第 54 条续行，beta 与独立连字符替代 β。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b012",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b012“2021, 5, 104402.”为第 54 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b013",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b013“(55) O’Regan, D. D.; Hine, N. D. M.; Payne, M. C.; Mostofi, A. A. Projector self-consistent”为第 55 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b014",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b014“DFT + U using nonorthogonal generalized Wannier functions. Phys. Rev. B 2010,”为第 55 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b015",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b015“82, 081102.”为第 55 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b016",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b016“(56) Kulik, H. J.; Marzari, N. A self-consistent Hubbard U density-functional theory ap-”为第 56 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b017",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b017“proach to the addition-elimination reactions of hydrocarbons on bare FeO+. J. Chem.”为第 56 条续行，FeO+ 的电荷号完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b018",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b018“Phys. 2008, 129, 134314.”为第 56 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b019",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b019“(57) Kraisler, E.; Kronik, L. Piecewise Linearity of Approximate Density Functionals Re-”为第 57 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b020",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b020“visited: Implications for Frontier Orbital Energies. Phys. Rev. Lett. 2013, 110, 126403.”为第 57 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b021",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b021“(58) Linscott, E. B.; Colonna, N.; De Gennaro, R.; Nguyen, N. L.; Borghi, G.; Ferretti, A.;”为第 58 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b022",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b022“Dabo, I.; Marzari, N. Koopmans : An Open-Source Package for Accurately and Effi-”为第 58 条续行，条目在本页未结束。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p048:b023",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b023 内容仅“48”，bbox=(300.1,740.5,311.9,752.5) 页底居中，是孤立印出页码。"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+decomposition with twice the dimension of the corresponding mean function, dramatically
+increasing the computational cost of their evaluation with spline interpolation. Thus, to
+date there is no method that combines high accuracy, modest training data requirement
+and fast prediction of both forces and their principled Bayesian uncertainty. In this work,
+we introduce a dimensionality reduction technique for the uncertainty mapping, such that
+the interpolation can be done on the same dimensionality as the force mapping, enabling
+development and application of eﬃcient Bayesian force ﬁeld (BFF) models for complex
+materials.
+The mathematical formalism of the uncertainty mapping is presented in the
+Methods section.
+In this article, we present an accurate mapping of both force (mean) and uncertainty
+(variance) implemented as the Mapped Gaussian Process (MGP) method. As a result, the
+MGP method beneﬁts from the capability of quantifying uncertainty, while at the same
+time retaining cost independent of training size. The original BAL with GP can then be
+accelerated by the fast evaluation of forces and uncertainties of MGP. The training can also
+be extended to larger system sizes and longer time scales that are challenging for the full
+GP. To illustrate the performance for large-scale dynamics simulations, we incorporate the
+MGP force ﬁeld with mean-only mapping in the parallel MD simulation code LAMMPS [39],
+and apply it to the investigation of phase transformation dynamics. The MGP force ﬁeld is
+shown to be eﬃcient for large-scale (million atom) simulations, achieving speeds comparable
+to classical analytical force ﬁelds, several orders of magnitude faster than available NN or
+full GP approaches.
+As a test application, we focus on stanene, a 2D material that has recently gathered
+attention as a quantum spin Hall insulator [40]. Moreover, the only published force ﬁeld
+for stanene is, to the best of our knowledge, the bond-order potential by Cherukara et
+al.[41], which is ﬁtted to capture stanene’s low-temperature crystalline characteristics but,
+as common to many empirical interatomic potentials, suﬀers in accuracy near the melting
+temperature. In particular, we show that MGP is capable of rapidly learning to describe a
+wide range of temperatures, below and around the melting temperature, and that we can
+eﬃciently monitor the uncertainty on forces at each time step of the molecular dynamics, and
+use this capability to iteratively increase the accuracy of the force ﬁeld by hierarchical active
+training. Using parallel simulations of large-scale structures, we characterize the unusual
+phase transition, where the 2D monolayer transforms to bcc bulk Sn at the temperature of
+4

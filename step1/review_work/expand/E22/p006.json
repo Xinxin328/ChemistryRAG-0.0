@@ -1,0 +1,128 @@
+{
+ "page": {
+  "doc_id": "doc_e4345168e5cb",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_e4345168e5cb-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000 bbox x=39.7—294.9、y=49.1—367.8；表 1 位于左栏中部，表注 b004（y=386.0—424.9）之下是四个较窄的表行段 b005—b008，bbox x 从 42.5 到 292.0、y 依次 434.6、457.6、469.7、481.9；图 4 图注分置 b002（左栏底部 y=700.0—736.9）与 b003（右栏底部 y=700.0—726.9）。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页含表 1（PTP1B 与 YopH 的速率常数与平衡常数）；该文档 tables.jsonl 为空文件，没有任何表格行列结构可核对，表注与四个表体段虽文本齐全，整表仍只能 hold。",
+   "表头行 'kopening / kclosing / Keq' 与数据行 'PTP1B / Exp.' 被并入同一 segment b005，行内列归属仅靠顺序推断。",
+   "b001 含三个控制字符 <0x03>，分别出现在 'free energy barrier <0x03> 1/2 ω2'、'sz）' 前的比较符与 '409cm<0x03>1' 的负指数处，符号不可读。",
+   "表注 b004 把 YopH 印为 'YoPH'，正文他处作 'YopH'。"
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 1",
+    "segments": [
+      "doc_e4345168e5cb:p006:b005",
+      "doc_e4345168e5cb:p006:b006",
+      "doc_e4345168e5cb:p006:b007",
+      "doc_e4345168e5cb:p006:b008"
+    ],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 为本文档空文件，无表 1 的行列记录；表头与首个数据行合并在 b005，列归属需靠文本顺序推断，无法确认结构，整表 hold。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "missing_table_structure",
+    "segments": ["doc_e4345168e5cb:p006:b005", "doc_e4345168e5cb:p006:b006", "doc_e4345168e5cb:p006:b007", "doc_e4345168e5cb:p006:b008"],
+    "finding": "表 1 的单元格已被切成 4 个文本段并带 fragmented_formula_table_or_figure 标记，但 tables.jsonl 无任何结构记录，需重建表格结构后才能批准。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_e4345168e5cb:p006:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "正文逐字含 '1.1 kcal·mol−1'、'κ = 0.17'、'κKr = 0.05'、'13 out of 60 trajectories'、'Supplementary Table 6'、'Supplementary Fig. 5'，数值与符号完整，无控制字符；'under-'/'going' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p006:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "表注逐字为 'Experimental and calculated values for the rate constants (in s−1) and equilibrium constant corresponding to the opening/closing process of the WPD-loop in PTP1B and YoPH'，单位 's−1' 的负号以 U+2212 保留；'YoPH' 与正文 'YopH' 大小写不一致，已在 page_findings 登记，不改文本。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p006:b005",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "该段同时含表头 'kopening / kclosing / Keq' 与首行 'PTP1B / Exp. / 890 / 22 / 40'，表头与数据行未分开；tables.jsonl 中本页无任何行列记录，无法核对列归属，整表 hold。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p006:b006",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "该段为 'Calc. / 470 / 470 / 1.0' 一行数值，缺乏列标题段的独立对应，tables.jsonl 无结构可对齐，随整表 hold。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p006:b007",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "该段为 'YoPH / Exp. / 42000 / 1240 / 34' 一行，数值本身逐字可读，但无 tables.jsonl 行列记录可确认结构，随整表 hold。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p006:b008",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "该段为 'Calc. / 79000 / 610 / 130' 一行，仅凭文本无法确定各值对应的列，tables.jsonl 无结构，随整表 hold。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p006:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["reading_order_page_level", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "图 4 图注前半段逐字含 'Contributions to the friction acting on the conformational change of the WPD-loop in PTP1B'、'calculated at the TS'，句末 'intramolecular' 后续文在 b003；'coor-'/'dinate' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p006:b001",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": ["math_glyph_unresolved"],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "该段含三个控制字符 <0x03>：'free energy barrier <0x03> 1/2 ω2'、'ðs <0x03> szÞ'、'ωeq = 409cm<0x03>1'，数学符号不可读，按规则不能批准；其余文本逐字有 'friction at t = 0 equals 960cm−1'、'200–700 cm−1'、'Asp181-Phe182'，但整段受控制字符阻断。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p006:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["reading_order_page_level", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "图 4 图注后半段逐字含 'protein forces, which is responsible for almost all the friction'、'backbone torsions (ϕ and ψ)'，与 b002 拼接为完整图注，无控制字符。"
+  }
+ ]
+}

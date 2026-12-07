@@ -1,0 +1,37 @@
+Table 4: Mean absolute error (MAE) of ∆EH−L for various Hubbard correction manifolds
+against the CASPT2/CC reference value from Ref. 76.
+PBE76
++U
++Ut2g or +Ueg
++Ut2g+Ueg
+MAE (eV)
+1.07
+1.94
+0.27
+0.57
+strong-field complexes (manifold I) eliminates the primary cause of spuriously large Hubbard
+energies. Again, the exclusion of eg orbitals can be justified with the inadequate represen-
+tation of their strongly hybridized character by atomic orbital projectors.
+Second, even
+when the eg orbitals are included (manifold II), independently computed Ueg parameters
+are significantly smaller than Ut2g or shell-averaged U parameters owing to the explicit in-
+corporation of intra-shell screening. For instance, in [Fe(CO)6]2+ U LS
+eg = 1.92 eV compared
+to U LS = 7.16 eV. Hence, the orbital-resolved approach effectively diminishes the impact of
+non-ideal Hubbard projectors.
+4.2.2
+Piece-wise linearity of the total energy
+As mentioned earlier, the use of on-site Hubbard U corrections in (semi-)local DFT is moti-
+vated by the mitigation of SIE, which have been linked to the spurious global deviation from
+PWL of the total energy with respect to fractional addition or removal of electronic charge q
+to the entire system.12,15,132 However, a study by Zhao et al. indicates that (shell-averaged)
+U corrections to TM d shells might be unfit for this purpose for a wide range of TM/ligand
+combinations when the Hubbard U parameters are derived from LR-cDFT.15
+Thus, to directly benchmark the performance of orbital-resolved DFT+U, we explicitly
+determine the global curvature following the approach presented in Ref. 15. For our anal-
+ysis, we chose the strongest ligand complex [Fe(CNH)6]q+ and perform several fixed-charge
+calculations where the total charge is varied between q = 2 and q = 3 in increments of
+0.1e−. A useful metric to assess a functional’s deviation from PWL is given by Edev, which
+is computed by subtracting the DFT total energy of a fractional charge calculation from
+the linear interpolation between the energies of the integer-charge endpoints Etot(q = 2) and
+32

@@ -1,0 +1,168 @@
+association, ΔG, using the Martini 3 force ﬁeld6 either unmodiﬁed or
+with the well-depth, ϵ, in the Lennard-Jones potential between all
+protein and water beads rescaled by a factor λPW = 1.10 or ϵ in the
+Lennard-Jones potential between all protein beads rescaled by a factor
+λPP = 0.88. Simulations were performed with Gromacs 2021.5. PDB
+2K1L97 was used as the starting structure for EphA1. We used Charmm-
+GUI95 to embed the EphA1 dimer in a bilayer of 400 DLPC lipids and
+0.5 M NaCl corresponding to the conditions in the reference
+experiment62, as in Javanainen et al.9. The system was equilibrated
+using the standard six-step protocol in Charmm-GUI. For ErbB1, the
+starting structure of the system, based on PDB 2M0B98, was taken
+from Souza et al.6. The system has 400 DLPC lipids and 0.15 M NaCl
+corresponding to the conditions in the reference experiment61. The
+system was equilibrated for 50 ns in the NPT ensemble with position
+restraints of 1000 kJ/(mol nm2) on both chains of the dimer.
+For both systems, pulling simulations were run for 100 ns at a
+rate of 0.05 nm/ns. The 2D COM distance between the protein
+subunits, rCOM, was used as the reaction coordinate. Frames ranging
+from 0.6 nm – 3.4 nm with a spacing of 0.2 nm were extracted from the
+pulling simulation trajectories as umbrella sampling windows, to be
+consistent with previous work6. A spring constant of 400 kJ/(mol nm2)
+was applied as the umbrella potential in production runs. The tem-
+perature was maintained at 303 K separately for peptides, lipids, and
+solvents and semi-isotropic pressure coupling was applied at 1 bar. The
+production run was performed for 10 μs in each window using a time-
+step of 20 fs and the Gromacs WHAM tool99 was used to obtain the
+PMF. A correction term was added to the PMF obtained using WHAM
+to account for the entropic contribution before plotting the proﬁles.
+PMF = PMFWHAM + RT ln rð Þ
+ð6Þ
+The error in PMF plots represents the standard deviation of 4 proﬁles
+calculated from 2 μs blocks, where the ﬁrst 2 μs were discarded. All
+PMFs plateaued before rCOM = 3.4 nm and were aligned to zero at this
+value. ΔG values were estimated from the minimum of zero aligned
+PMFs for comparison with experimental values.
+SAXS calculations
+We extracted 20,000 evenly distributed frames from each back-
+mapped trajectory to calculate SAXS proﬁles using Pepsi-SAXS100. To
+avoid overﬁtting the parameters for the contrast of the hydration layer
+(δρ) and the displaced solvent (r0) by ﬁtting them individually for each
+structure, we used the ﬁxed values for these parameters determined
+in Pesce and Lindorff-Larsen101. We globally ﬁtted the scale and con-
+stant background with least-squares regression weighted by the
+experimental errors using Scikit-learn102. To assess the agreement
+between the experimental SAXS proﬁles and those calculated from
+simulations, we calculated the χ2
+r between the ensemble-averaged
+calculated SAXS intensities (Icalc) and the experimental SAXS intensity
+(Iexp):
+χ2
+r = 1
+m
+X
+m
+q
+Icalc
+q
+ Iexp
+q
+σexp
+q
+ 
+!2
+ð7Þ
+where σexp is the error of the experimental SAXS intensity and m is the
+number of measured SAXS intensities. We used the Bayesian Indirect
+Fourier Transform algorithm (BIFT) to rescale the errors of the
+experimental SAXS intensities, in order to obtain a more consistent
+error estimate across the different proteins103,104.
+PRE calulcations
+We used the DEER-PREdict software105 to calculate intrachain PREs from
+the back-mapped trajectories of α-synuclein, FUSLCD,hnRNPA2LCD, OPN
+and hTau40 (Supplementary Table 5), and interchain PREs from the
+back-mapped trajectories of two copies of FUSLCD. DEER-PREDICT uses
+a rotamer library approach to model the MTSL spin-label106 and a
+model-free formalism to calculate the spectral density107. We assumed
+an effective correlation time of the spin label, τt, of 100 ps, a molecular
+correlation time, τc, of 4 ns108, a transverse relaxation rate for the dia-
+magnetic protein of 10 s−1 and a total INEPT time of the HSQC mea-
+surement of 10 ms109. For the simulations of two copies of FUSLCD, τc was
+not ﬁxed to 4 ns. We instead scanned values of τc from 1 – 20 ns in steps
+of 1 ns and selected the τc that minimized the χ2
+r to the experimental PRE
+data for each force ﬁeld. The optimal values were 1 ns, 8 ns, and 9 ns for
+unmodiﬁed Martini 3, λPW = 1.10, and λPP = 0.88 respectively. The
+agreement between calculated and experimental PREs was assessed by
+calculating the χ2
+r over all spin-label positions,
+χ2
+r =
+1
+NlabelsNres
+X
+Nlabels
+j
+X
+Nres
+i
+Y exp
+ij
+ Y calc
+ij
+σexp
+ij
+ 
+!2
+ð8Þ
+where Nlabels and Nres are the number of spin-labels and residues, Y exp
+ij
+and Y calc
+ij
+are the experimental and calculated PRE rates for label j and
+residue i, and σexp
+ij
+is the experimental error of the PRE rate for label j
+and residue i. For the simulations of two copies of the FUSLCD, the χ2
+r
+was calculated as an average over the 10 replica simulations.
+Radii of gyration
+We calculated the Rg from CG simulation trajectories using Gromacs
+gyrate69 and calculated the error of the average Rg using block-error
+analysis73 (https://github.com/fpesceKU/BLOCKING). Experimental Rg-
+values and corresponding error bars were calculated from SAXS pro-
+ﬁles by Guinier analysis using ATSAS AUTORG with default settings110,
+except in the case of the hnRNPA1LCD variants, for which we used the
+Rg-values reported in Bremer et al.54, which were determined from
+SAXS data using an empirical molecular form factor approach. Pearson
+correlation coefﬁcients were calculated using the pearsonr function in
+SciPy stats and standard errors were determined with bootstrapping
+using the bootstrap function in SciPy stats with 9999 resamples90.
+Principal component analysis
+We used PCA based on the pairwise distances between backbone
+beads
+to
+compare
+our
+unmodiﬁed,
+λPW = 1.10,
+λPP = 0.88,
+and
+λPW-BB = 1.22 Martini 3 simulations of IDPs and multidomain proteins.
+PCA was performed with PyEMMA111. For each protein, all four
+ensembles were pooled for PCA in order to project into the same two
+principal components. For all IDPs except PRNNT and CoRNID, and for
+the multidomain proteins Gal-3, MyBP-CMTHB-C2, Ubq2, and Ubq3, the
+pairwise distances between all backbone beads were used as features
+for PCA. For the remaining proteins, the pairwise distances between
+every 5th backbone bead were used as features for PCA. To quantify
+the similarity between the ensembles, we calculated the Jensen-
+Shannon divergence between the probability distribution of the prin-
+cipal components produced with each pair of force ﬁelds using the
+jensenshannon function in SciPy90. We calculated the Jensen-Shannon
+divergence between all pairwise combinations of force ﬁelds for each
+protein, and then averaged these values across the set of proteins to
+quantify the overall similarity. For a given protein, we used the same
+set of bins to calculate the probability histogram of the principle
+components for all force ﬁeld pairings.
+Comparison with atomistic ensembles
+We compared our unmodiﬁed Martini 3 and λPP = 0.88 Martini 3 simu-
+lations of α-synuclein with a 20 μs simulation with the Amber03ws force
+ﬁeld and a 73 μs simulation with the Amber99SB-disp force ﬁeld
+from Robustelli et al.58. Because of problems caused by interactions
+between periodic images of the protein in the originally published
+Amber99SB-disp simulation, we used the corrected version of the
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Nature Communications|   (2024) 15:6645 
+13

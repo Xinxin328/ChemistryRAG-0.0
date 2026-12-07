@@ -1,0 +1,261 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 41,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p041.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 41,
+  "layout": "single_column",
+  "visual_anchor": "b000—b024 均为 x=72（b001/b012 缩进至 89.6）至 540 的通栏正文行，y 从 74.6 单调递增到 660.4；b000、b011、b024 为跨栏不足的段末短行；b025 bbox=(300.1,740.5,311.9,752.5) 页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为 Conclusions 节正文末段，无标题、图表或公式块。",
+   "行末断词：b001 的“predom-”、b008 的“be-”。",
+   "b024 是本页正文最后一行，之后版面空白至页脚。",
+   "b025 为页底孤立数字 41。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b000“corrections to the d shell of Mn fail to open a significant band gap.”为前页段落的收尾短行（bbox 宽至 415.5），文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b001 首行缩进“As these examples illustrate, the success of the orbital-resolved formulation predom-”行末连字符接 b002“inantly”。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b002“inantly originates from the exclusion of hybridized orbitals from the Hubbard manifold.”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b003“From a theoretical perspective, the necessity to exclude hybridized orbitals is rooted in the”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b004“very definition of U as an on-site term. However, practically implementing this definition”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b005“poses challenges, particularly given that many DFT+U investigations rely on atomic-like”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b006“orbitals as Hubbard projectors. This approach can lead to occupancy eigenvalues far from”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b007“0 or 1, especially in compounds featuring covalent bonds. These fractional values, however,”中数值 0 与 1 逐字存在。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b008“……as they arise from a one-center projector be-”行末连字符接 b009“ing applied”，为断词。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b009“ing applied to a two-center phenomenon, namely a molecular orbital. In such scenarios, the”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b010“orbital-resolved approach provides an ad-hoc solution that allows to circumvent the potential”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b011“conflict of on-site corrections with the intricacies of covalently bonded systems.”段末短行（bbox 宽至 477.2），文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b012 首行缩进“In a broader context, it is crucial to emphasize that the refined approach presented in this”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b013“work constitutes just one among various potent (Hubbard) corrections available to DFT. As”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b014“such, its effectiveness and ability to achieve consistent enhancements relies on a thoughtful”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b015“and technically well-executed application. In practical terms, this is achieved by adopting a”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b016“more nuanced strategy for the determination of Hubbard manifolds, tailored to the specific”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b017“Hubbard projectors employed. Such a strategy should consider localized ligand orbitals for”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b018“Hubbard corrections in situations where these act as frontier states. In addition, it might be”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b019“desirable to address the FCE in hybrid (i.e., molecular) orbitals. For this purpose, the use”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b020“of Wannier functions as Hubbard projectors or the adoption of an extended orbital-resolved”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b021“DFT+U+V approach should be contemplated. A pivotal aspect of our future investigations”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b022“will focus on developing a protocol to automate the choice of Hubbard manifolds based on”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b023“measurable criteria. This step aims to streamline and standardize the approach’s application,”中撇号完整，文本无缺失。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b024“ensuring its systematic and effective use across diverse systems and scenarios.”为正文末行（bbox 宽至 469.9），句末句点齐全。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p041:b025",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b025 内容仅“41”，bbox=(300.1,740.5,311.9,752.5) 页底居中，为孤立印出页码。"
+  }
+ ]
+}

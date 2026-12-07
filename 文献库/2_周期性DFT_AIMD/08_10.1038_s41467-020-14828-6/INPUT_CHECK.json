@@ -1,0 +1,282 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/periodic_dft_aimd/10.1038_s41467-020-14828-6",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "figure_data": 1,
+  "doc": 21,
+  "other": 27,
+  "script": 18,
+  "dataset": 25,
+  "output": 34,
+  "paper_input": 17
+ },
+ "files_checked": 60,
+ "software_repos": [],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/MOF-74_Zn/M-Co/mof74.inp",
+   "kind": "paper_input",
+   "size": 4973,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/MOF-74_Zn/binding2/mof74.inp",
+   "kind": "paper_input",
+   "size": 4973,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/MOF-74_Zn/M-H/mof74.inp",
+   "kind": "paper_input",
+   "size": 4973,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/MOF-74_Zn/M-ads/mof74.inp",
+   "kind": "paper_input",
+   "size": 4973,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1/Zn-ads/umcm1.inp",
+   "kind": "paper_input",
+   "size": 5031,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1/Zn-HCoCO4/umcm1.inp",
+   "kind": "paper_input",
+   "size": 5033,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1/Zn/umcm1.inp",
+   "kind": "paper_input",
+   "size": 5034,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1-NH2/Zn-H/umcm1_nh2.inp",
+   "kind": "paper_input",
+   "size": 4991,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1-NH2/Zn/umcm1_nh2.inp",
+   "kind": "paper_input",
+   "size": 4991,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1-NH2/Zn-ads/umcm1_nh2.inp",
+   "kind": "paper_input",
+   "size": 4991,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1-NH2/NH2_ads/umcm1_nh2.inp",
+   "kind": "paper_input",
+   "size": 4991,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1-NH2/NH2/umcm1_nh2.inp",
+   "kind": "paper_input",
+   "size": 4991,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1-PPh2/PH2/umcm1_ph2.inp",
+   "kind": "paper_input",
+   "size": 4989,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1-PPh2/Zn-H/umcm1_ph2.inp",
+   "kind": "paper_input",
+   "size": 4989,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1-PPh2/Zn-ads/umcm1_ph2.inp",
+   "kind": "paper_input",
+   "size": 4989,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1-PPh2/PH2-ads/umcm1_ph2.inp",
+   "kind": "paper_input",
+   "size": 4989,
+   "info": {
+    "code": "CP2K"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/UMCM-1-PPh2/Zn/umcm1_ph2.inp",
+   "kind": "paper_input",
+   "size": 4989,
+   "info": {
+    "code": "CP2K"
+   }
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/structures_PBEsol_REPEAT/Co-MOF-74_charged.cif",
+   "kind": "dataset",
+   "size": 20512
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/structures_PBEsol_REPEAT/Mg-MOF-74_charged.cif",
+   "kind": "dataset",
+   "size": 20512
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/structures_PBEsol_REPEAT/MOF-5_charged.cif",
+   "kind": "dataset",
+   "size": 6995
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/structures_PBEsol_REPEAT/Ni-MOF-74_charged.cif",
+   "kind": "dataset",
+   "size": 20512
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/structures_PBEsol_REPEAT/UMCM-1_charged.cif",
+   "kind": "dataset",
+   "size": 32044
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/structures_PBEsol_REPEAT/UMCM-NH2_charged.cif",
+   "kind": "dataset",
+   "size": 32788
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/structures_PBEsol_REPEAT/UMCM-PPh2_charged.cif",
+   "kind": "dataset",
+   "size": 40228
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/structures_PBEsol_REPEAT/Zn-MOF-74_charged.cif",
+   "kind": "dataset",
+   "size": 20512
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/MOF-74_Zn/M-Co/mof74.xyz",
+   "kind": "dataset",
+   "size": 5690,
+   "info": {
+    "atoms_first": 116,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/MOF-74_Zn/M-Co/mof74-pos-1.xyz",
+   "kind": "output",
+   "size": 1403965
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/MOF-74_Zn/M-Co/mof74.out",
+   "kind": "output",
+   "size": 6957818
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/MOF-74_Zn/binding2/mof74.xyz",
+   "kind": "dataset",
+   "size": 5689,
+   "info": {
+    "atoms_first": 116,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/MOF-74_Zn/binding2/mof74-pos-1.xyz",
+   "kind": "output",
+   "size": 1601279
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/MOF-74_Zn/binding2/mof74.out",
+   "kind": "output",
+   "size": 7930714
+  },
+  {
+   "path": "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip!/hydroformylation_archive_v1/DFT_binding_energies/MOF-74_Zn/M-H/mof74.xyz",
+   "kind": "dataset",
+   "size": 5788,
+   "info": {
+    "atoms_first": 118,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.24435_materialscloud_h8-cf/README.txt",
+   566
+  ],
+  [
+   "data/10.24435_materialscloud_h8-cf/files_description.md",
+   248
+  ],
+  [
+   "data/10.24435_materialscloud_h8-cf/hydroformylation_archive_v1.zip",
+   36539634
+  ],
+  [
+   "meta.json",
+   1749
+  ],
+  [
+   "paper.pdf",
+   1253074
+  ],
+  [
+   "si/41467_2020_14828_MOESM1_ESM.pdf",
+   2561295
+  ],
+  [
+   "si/41467_2020_14828_MOESM2_ESM.pdf",
+   1572701
+  ]
+ ]
+}

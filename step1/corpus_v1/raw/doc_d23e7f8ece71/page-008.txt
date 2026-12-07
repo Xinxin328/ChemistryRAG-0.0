@@ -1,0 +1,143 @@
+NMR-active isotopes of a particular element can be predicted
+with the same accuracy, by adapting the offset (and slope)
+used to convert computed shieldings into chemical shifts. We
+obtain strong correlations (R2 > 0.95) for 13C, 15N, 17O, 19F,
+and 35Cl. This indicates that ShiftML2 can accurately predict
+chemical shifts for these elements, although the absolute error
+is higher than that for 1H because of the larger chemical shift
+ranges for these nuclei (see Table 2). The lower number of
+training environments for 31P, 23Na, 43Ca, 25Mg, and 39K was
+found to lead to lower correlation with DFT-computed shifts.
+While we still provide models for these nuclei, we acknowledge
+that more accurate models based on more extensive training
+data would be required to obtain more accurate predictions for
+these elements. We reiterate that the main purpose of
+including these elements in the training data was to allow
+prediction of 1H, 13C, or 15N chemical shifts for structures
+containing such elements. Detailed ShiftML2 prediction
+accuracies for different types of 13C, 15N, 17O, 31P, 33S, and
+35Cl nuclei are shown in Figure 4B−G. As for 1H, we observe a
+loss of accuracy for sp-hybridized 13C and 15N. The other
+nuclei (19F, 23Na, 43Ca, 25Mg, and 39K) each displayed a unique
+atomic type across the test set.
+■CONCLUSIONS
+We have presented a machine learning model of chemical
+shifts that improves on our previously published model16 in
+two key ways. First, the chemical diversity covered by the
+model has been extended from 5 to 12 elements, meaning that
+shifts for a much larger space of compounds can now be
+accessed. Second, finite temperature structures have been
+included in the training data, allowing reliable chemical shift
+predictions for distorted structures.
+Compared to GIPAW DFT, we obtain R2 correlation
+coefficients above 0.95 for 1H, 13C, 15N, 17O, 19F, and 35Cl
+shifts, and a chemical shift RMSE below 0.5 ppm for 1H. The
+model is able to massively accelerate the computation of shifts
+in molecular solids while retaining DFT-level accuracy with
+respect to experimental shifts for
+1H (0.47 ppm RMSE).
+Importantly, the cases of cocaine, form 4 of AZD8329, and
+AZD5718 demonstrate that ShiftML2 permits fast and reliable
+NMR crystal structure determination for complex organic
+molecular crystals.
+The capacity to calculate shifts for distorted structures is
+important for two reasons. First, it allows reliable shifts to be
+calculated for structures that are not geometry-optimized using
+DFT, such as structures optimized using (semi-)empirical
+approaches such as DFTB and for structures from MD
+simulations. Second, it means that shifts calculated for
+structures generated in a simulated annealing structure
+determination protocol38 will be accurate even when the trial
+structure is not in an energy minimum, potentially providing a
+much more efficient driving force toward the correct
+structures, and this will be the subject of future studies. The
+model presented here scales linearly with respect to the
+number of local atomic environments in a structure of interest,
+making shifts for large ensembles of large structures accessible.
+Figure 6. Comparison of DFT-computed and predicted (A)13C, (B) 15N, (C) 19F, and (D) 35Cl chemical shifts in the test set. Black lines show
+perfect correlation.
+Table 2. Training and Test Size, Chemical Shift RMSE,
+MAE, and R2 Coefficient for ShiftML2 Models Trained on
+Nuclei beyond 1H
+nucleus
+training set
+size
+test set
+size
+RMSE
+[ppm]
+MAE
+[ppm]
+R2
+13C
+65,498
+60,406
+4.53
+3.12
+0.99
+15N
+65,506
+6514
+15.02
+9.99
+0.98
+17O
+65,488
+11,330
+23.18
+16.21
+0.98
+19F
+23,958
+865
+9.70
+6.85
+0.97
+33S
+18,509
+1470
+57.53
+35.12
+0.87
+31P
+5337
+235
+32.61
+17.64
+0.70
+35Cl
+15,780
+757
+23.58
+17.02
+0.97
+23Na
+728
+14
+5.77
+4.58
+0.57
+43Ca
+386
+8
+13.01
+10.77
+0.99
+25Mg
+186
+10
+12.27
+8.21
+0.94
+39K
+632
+9
+9.33
+7.07
+0.39
+The Journal of Physical Chemistry C
+pubs.acs.org/JPCC
+Article
+https://doi.org/10.1021/acs.jpcc.2c03854
+J. Phys. Chem. C 2022, 126, 16710−16720
+16717

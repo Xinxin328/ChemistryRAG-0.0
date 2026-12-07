@@ -1,0 +1,28 @@
+to a strong (one-electron) self-interaction component. This is particularly severe for local-
+ized electrons, that over-delocalize and over-hybridize with their ligands. So, the DFT+U
+correction should be seen as a self-interaction correction, providing an approximate screened
+Fock-like contribution; this was stated early on, highlighting how even for molecular systems
+containing only one site (i.e., one TM atom) the electronic-structure description provided
+by DFT+U is greatly improved, both qualitatively and quantitatively.12 In other words,
+while the original Hubbard model was concerned with the correlation effects that appear
+on a lattice, where each site can only contain 0, 1 or 2 electrons, the functional form that
+the model inspires, once applied to the continuum of the electron gas of approximate DFT,
+does not any more account for correlations between sites, but counteracts the tendency of
+strongly localized electrons to hybridize with their ligands, driven by incomplete cancellation
+in the Hartree term of the one-electron self-interaction. This can be easily argued not only
+by applying DFT+U to molecules,12 but also by the simple observation that changing the
+value of U changes the charge transfer to/from the ligands,13 but does not transfer charge
+to the Hubbard manifolds on the other sites, highlighting the completely different physics of
+the Hubbard Hamiltonian on a lattice, and the Hubbard U correction in the continuum of
+Kohn-Sham electrons. Incidentally, strongly correlated materials have almost invariably very
+localized d or f electrons, so do benefit from DFT+U – but not because the latter improves
+the treatment of correlations, but just because it decreases the self-interaction errors (SIE).
+It is important to iterate that PWL is a property that a system must obey on the global
+scale, i.e., with respect to the changes in the total number of electrons.14 DFT+U, on the
+other hand, seeks to eliminate the curvature locally by restoring the piece-wise linear behav-
+ior in a subspace known as the Hubbard manifold.8,15 The relation between self-interaction
+and piecewise linearity in many-electron systems is somewhat confusing; in fact, Koopmans
+functionals16,17 impose (very accurately) piecewise linearity on each orbital in a given sys-
+tem, but do not correct self-interaction; the integer Koopmans functional (KI) provides the
+same exact total energy of the base functional (LDA or GGA), but a completely different
+3

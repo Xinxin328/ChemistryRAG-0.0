@@ -1,0 +1,330 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 9,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p009.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 9,
+  "layout": "single_column",
+  "visual_anchor": "b000–b024 正文段 bbox x=72.0–540.0 通栏；公式 (2) 由 b002（x 222.9–281.1）与 b003（x 266.4–540.0）同行拼接；公式 (3) 由 b011（x 194.0–242.1）、b012（x 231.3–277.5）、b013、b014（x 279.7–312.1）、b015（x 298.4–540.0）拼成，ro 与 x 顺序相反；b025 页码底部居中。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "整页为 2.1 小节正文，含三个行间公式 (2)、(3)、(4)。",
+   "公式 (2)：b002（左）+ b003（右），ro 顺序右先左后；公式 (3)：b011–b015 五个片段，ro 由右向左排列；公式 (4)：b022 单段。全部按公式 hold。",
+   "b014 含控制字符 <0x12>、b015 含 <0x13>，符号不可读；公式 (3) 无法完整重建。",
+   "b006/b020/b023 等行内含平排的上下标符号（如 'f σ / k,ν'），判 inline_math_garbled。",
+   "底部孤立数字 '9' 为印出页码。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (2)",
+    "segments": [
+     "doc_7ed5f0ce8489:p009:b002",
+     "doc_7ed5f0ce8489:p009:b003"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "占据矩阵元定义式，拆为左右两段并混入求和指标；bra-ket 与算符不可转写。"
+   },
+   {
+    "label": "Eq. (3)",
+    "segments": [
+     "doc_7ed5f0ce8489:p009:b011",
+     "doc_7ed5f0ce8489:p009:b012",
+     "doc_7ed5f0ce8489:p009:b013",
+     "doc_7ed5f0ce8489:p009:b014",
+     "doc_7ed5f0ce8489:p009:b015"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Hubbard 势修正式，五个片段且含控制字符 <0x12>/<0x13>，符号不可读。"
+   },
+   {
+    "label": "Eq. (4)",
+    "segments": [
+     "doc_7ed5f0ce8489:p009:b022"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "本征值方程，上下标排布压平为斜杠形式，无法转写。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "页首续句 'applied. For a given spin σ, its elements are computed by projecting the valence KS wave'，希腊字母 σ 与 KS 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'functions onto the Hubbard manifold of an atom I:'，冒号引出公式 (2)，句义完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (2) 的右半部分 'k,ν f σ / k,ν⟨ψσ / k,ν| ˆP I / m′m|ψσ / k,ν⟩, (2)'，含求和指标、bra-ket 与算符，属公式，不转写；flags=fragmented_formula_table_or_figure。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (2) 的左半部分 'nIσ / mm′ = X'（X 为被拆出的求和号），bbox=(222.9,139.5,281.1,156.3) 与 b003 同一行，属公式片段，不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'where m and m′ are the magnetic quantum numbers of the Hubbard manifold, ν represents'，角标符号 m、m′、ν 逐字可读。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'the band labels of the KS wave functions, k indicates points in the first Brillouin zone,' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'and f σ / k,ν are occupations of the KS wave functions ψσ / k,ν. If atomic-like orbitals (φI / m) are'，行内符号 f^σ_{k,ν}、ψ^σ_{k,ν}、φ^I_m 被以斜杠平排（'f σ / k,ν'），上下标结构丢失但符号齐全，该句论断（占据数与轨道定义）不依赖排版。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "'used as projector functions (vide infra), one may define ˆP I / m′m = |φI / m′⟩⟨φI / m|. Note, however,'，行内定义式中 P̂ 的 ˆ 与 ⟨⟩ 括号均保留，仅上下标以斜杠平排；句义完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'that if plane-wave basis sets are used, the expression of ˆP also depends on the type of the'，算符符号 ˆP 保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'pseudopotential.52 Applying Hubbard U corrections also modifies the KS potential of the'，引文号 52 粘在句点后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'target orbitals according to'，公式 (3) 的引出句，bbox 止于 211.9 为短行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (3) 的右半部分 '2 / −nIσ / mm′ / <0x13> / |φI / m⟩⟨φI / m′|, (3)'，含控制字符 <0x13>（不可读符号）；减号为 U+2212 可辨但符号整体不能转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b014",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 '<0x12>δmm′'，开头为控制字符 <0x12>，对应何种数学符号不可读；属公式 (3) 的一部分。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (3) 的左半部分 'ˆV σ / U = X'（V̂ 与求和号被拆出），属公式片段，不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'I / U I X'，为公式 (3) 求和号上下方与前置因子，bbox=(231.3,373.0,277.5,400.8) 跨两行，属公式的一部分。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'mm′'（bbox=(260.0,392.2,277.2,401.0)），为 b012 求和号的指标，属公式的一部分。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'where δmm′ is the Kronecker delta. It is evident from Eq. (3) that Hubbard U corrections'，δ 与 m′ 符号保留，'Eq. (3)' 编号逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'exert a stabilizing influence on fully occupied orbitals, reducing their KS potential by up to' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'U/2, while producing the opposite effect on empty orbitals.'，数值 U/2 与句点逐字；bbox 止于 376.3 为段末短行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Provided a correct normalization of the Hubbard projector functions, the eigenvalues of'，首行缩进（bbox 起点 89.6）。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "'nIσ / mm′ express the occupation of the 2l+1 orbitals with numbers between 0 (fully empty) and'，行内符号 'nIσ / mm′' 与 '2l+1' 的上下标以斜杠平排，字母与数字齐全。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'1 (fully occupied). They are obtained by solving the eigenvalue problem8'，引文号 8 粘在 'problem' 后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b022",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (4) 本征值方程 'nIσvIσ / i / = λIσ / i vIσ / i , (4)'，各项上下标与逗号排版被压平，属公式，不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "'where λIσ / i / and vIσ / i / are the eigenvalues and eigenvectors, respectively, and i is a dummy index'，行内符号 λ、v 的上下标以斜杠平排（flags=fragmented_formula_table_or_figure 亦指向此），解释性句子本身完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'running from 1 to 2l + 1. This allows us to re-write the EU contribution of Eq. (1) more'，公式引用 'Eq. (1)' 与 '2l + 1' 逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p009:b025",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立数字 '9'，bbox=(303.1,740.5,308.9,752.5) 底部居中，为页码。"
+  }
+ ]
+}

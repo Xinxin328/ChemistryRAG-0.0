@@ -1,0 +1,558 @@
+{
+ "page": {
+  "doc_id": "doc_db88ead959ff",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_db88ead959ff-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "y≈51-250 的图区内 51 个小 bbox 横跨 53.1-544.4（含 b009/b036/b045 三个竖排旋转轴题，宽 8.5/15.4/15.4pt、高 78-116pt），分属 Fig. 4 的 a、b、c 三块；b054 图注 bbox 43.6-551.7 横跨整版 y=258.6-329.3；其下 b000 (43.6-291.7, 341.7-476.7) 与 b001 (43.6-291.7, 489.1-739.7) 在左栏、b002 (303.6-551.7, 338.2-738.2) 在右栏",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页 y=51-250 为 Fig. 4（a 功率因子对比散点图、b 归一化电导率、c 归一化热导率）：ro=0 至 ro=50 共 51 个 segment 全是图内文字（面板字母、刻度、轴题、图例 'n-type, past literature' 等、样品名、'–20% ~ +20%' 偏差带标注），均按 figure_text 处理。",
+   "b042/b052/b043/b041/b040/b039/b038/b037/b053/b050/b049/b051/b048/b047/b046 共 15 段被 corpus 标为 table_candidate 并挂到 p006:t00，但该'表'只有 2 列，单元格内容是刻度数字与图例词，实为图 b、c 的坐标轴与图例。",
+   "b000 中 '~106 µW cm−1 K−2' 的 106 与同段 'higher than 100'、'larger than 50' 以及 b002 '>100 µW cm−1 K−2' 的量级一致，按普通数字读，未见压平的 10 次幂。",
+   "b000、b001、b002 均续接、跨页：b000 承接上一页 'Figure 3c shows the power'，b002 末句在页末截断。",
+   "图注 b054 末句 'contribute negligibly to the thermal conductivity' 无句点。"
+  ],
+  "tables": [
+   {
+    "table_ref": "doc_db88ead959ff:p006:t00",
+    "segments": [],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "候选 2 列，左列为 '1 0.8 0.6 0.4 0.2 0 ...' 的刻度串、右列为 'b n-type, ZrNiSn ...' 的图例词；无表头无数据行，属 Fig. 4b/c 坐标轴误判，无 table_content 可用。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": [
+     "doc_db88ead959ff:p006:b003",
+     "doc_db88ead959ff:p006:b009",
+     "doc_db88ead959ff:p006:b043",
+     "doc_db88ead959ff:p006:b044"
+    ],
+    "finding": "Page 6 ro=0—50 的 51 个 segment 是 Fig. 4 图内文字，全被标为 body_candidate；其中 15 个（b037—b043、b046—b053）被标为 table_candidate 挂到误判的 p006:t00。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_db88ead959ff:p006:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '120'；bbox 宽 11.7pt、高 7.0pt，位于 y=51.7-58.7 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 的图例词 'a / n-type, past literature'；bbox 宽 84.6pt、高 13.8pt，位于 y=56.0-69.8 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b025",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'NbFeSb'；bbox 宽 22.0pt、高 6.0pt，位于 y=67.7-73.7 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 的图例词 'p-type, past literature'；bbox 宽 56.4pt、高 6.0pt，位于 y=74.6-80.6 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '100'；bbox 宽 11.7pt、高 7.0pt，位于 y=80.5-87.5 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4b/c 的竖排轴题 'Measured power factor (μW cm–1K–2)'；bbox 宽 8.4pt、高 115.9pt，位于 y=83.4-199.3 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b033",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 的偏差带标注 '–20% ~ +20%'；bbox 宽 37.7pt、高 6.0pt，位于 y=85.2-91.2 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 的图例词 'n-type, this work'；bbox 宽 43.7pt、高 6.0pt，位于 y=85.4-91.4 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b035",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 的图例词 'p-type, this work'；bbox 宽 43.7pt、高 6.0pt，位于 y=96.1-102.1 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 对角线旁的 'Agreement' 标注；bbox 宽 29.3pt、高 6.0pt，位于 y=106.9-112.9 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '80'；bbox 宽 7.8pt、高 7.0pt，位于 y=109.3-116.3 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b034",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 的偏差带标注 '–50% ~ –20%'；bbox 宽 37.5pt、高 6.0pt，位于 y=133.5-139.5 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '60'；bbox 宽 7.8pt、高 7.0pt，位于 y=138.1-145.1 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b024",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'ZrNiPb'；bbox 宽 18.7pt、高 6.0pt，位于 y=143.7-149.7 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'ZrNiSn'；bbox 宽 18.7pt、高 6.0pt，位于 y=146.7-152.7 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b032",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'ZrCoBi'；bbox 宽 18.7pt、高 6.0pt，位于 y=158.3-164.3 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'HfNiSn'；bbox 宽 19.0pt、高 6.0pt，位于 y=163.1-169.1 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '40'；bbox 宽 7.8pt、高 7.0pt，位于 y=166.9-173.9 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'NbCoSn'；bbox 宽 22.7pt、高 6.0pt，位于 y=166.9-172.9 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'TiNiSn'；bbox 宽 18.0pt、高 6.0pt，位于 y=167.3-173.3 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b028",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'HfCoSb'；bbox 宽 21.0pt、高 6.0pt，位于 y=169.4-175.4 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'ZrCoSb'；bbox 宽 20.7pt、高 6.0pt，位于 y=175.8-181.8 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b027",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'ZrCoSb'；bbox 宽 20.7pt、高 6.0pt，位于 y=178.4-184.4 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b031",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'ZrCoBi'；bbox 宽 18.7pt、高 6.0pt，位于 y=188.4-194.4 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '20'；bbox 宽 7.8pt、高 7.0pt，位于 y=195.7-202.7 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b026",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'TiCoSb'；bbox 宽 20.0pt、高 6.0pt，位于 y=196.7-202.7 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b030",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'YNiBi'；bbox 宽 15.0pt、高 6.0pt，位于 y=203.6-209.6 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'ZrCoBi'；bbox 宽 18.7pt、高 6.0pt，位于 y=206.0-212.0 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b029",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'ScNiSb'；bbox 宽 20.0pt、高 6.0pt，位于 y=213.0-219.0 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a 散点旁的化合物标签 'ScNiSb'；bbox 宽 20.0pt、高 6.0pt，位于 y=215.9-221.9 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '0'；bbox 宽 3.9pt、高 7.0pt，位于 y=224.5-231.5 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 内的文字 '0 / 50 / 100 / 150'；bbox 宽 217.3pt、高 7.0pt，位于 y=230.6-237.6 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 的坐标轴题 'Predicted power factor (μW cm–1K–2)'；bbox 宽 114.3pt、高 8.4pt，位于 y=240.7-249.2 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b042",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '1'；bbox 宽 3.9pt、高 7.0pt，位于 y=51.4-58.4 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b052",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 的面板字母 'b'；bbox 宽 6.1pt、高 10.0pt，位于 y=57.4-67.4 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b043",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4b/c 的系列图例（'n-type, ZrNiSn' … 'p-type, ScNiSb' 共 10 项）；bbox 宽 42.0pt、高 73.6pt，位于 y=61.3-134.9 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b036",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4b/c 的竖排轴题 'Normalized / electrical conductivity'；bbox 宽 15.4pt、高 66.1pt，位于 y=65.0-131.1 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b041",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '0.8'；bbox 宽 9.7pt、高 7.0pt，位于 y=68.8-75.8 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b040",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '0.6'；bbox 宽 9.7pt、高 7.0pt，位于 y=86.2-93.2 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b039",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '0.4'；bbox 宽 9.7pt、高 7.0pt，位于 y=103.6-110.6 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b038",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '0.2'；bbox 宽 9.7pt、高 7.0pt，位于 y=121.0-128.0 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b037",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '0'；bbox 宽 3.9pt、高 7.0pt，位于 y=138.4-145.4 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b053",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 的面板字母 'c'；bbox 宽 5.6pt、高 10.0pt，位于 y=142.7-152.7 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b045",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4b/c 的竖排轴题 'Normalized / thermal conductivity'；bbox 宽 15.4pt、高 61.9pt，位于 y=154.2-216.0 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b050",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '0.8'；bbox 宽 9.7pt、高 7.0pt，位于 y=155.9-162.9 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b049",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '0.6'；bbox 宽 9.7pt、高 7.0pt，位于 y=173.3-180.3 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b051",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 内的文字 'ZrNiSn / ZrCoSb / NbFeSb / ScNiBi / ScNiSb'；bbox 宽 22.0pt、高 35.9pt，位于 y=185.8-221.7 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b048",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '0.4'；bbox 宽 9.7pt、高 7.0pt，位于 y=190.7-197.7 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b047",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '0.2'；bbox 宽 9.7pt、高 7.0pt，位于 y=208.1-215.1 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b046",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 坐标轴上的刻度数字 '0'；bbox 宽 3.9pt、高 7.0pt，位于 y=225.5-232.5 的图区内（图注 b054 之上）；corpus 标为 table_candidate 并挂到 p006:t00，但该候选无表头无数据，实为图内刻度/图例。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b044",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 的坐标轴题 'Mean free path (nm) / 100 / 101 / 102 / 103 / 104'；bbox 宽 208.4pt、高 18.7pt，位于 y=231.8-250.5 的图区内（图注 b054 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b054",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "图注逐句完整：'Fig. 4 Evaluation of thermoelectric performance.' 起，含 'Supplementary Note 1'、'Supplementary Tables 5 and 6'、'The shaded area (<30 nm)'；末句无句点属页面原有排版；bbox 43.6-551.7 横跨整版。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "承接上一页 'Figure 3c shows the power' 续为 'factor at optimal carrier concentrations...'；数值 'higher than 100 µW cm−1 K−2'、'larger than 50 µW cm−1 K−2'、'~106 µW cm−1 K−2 at room temperature20' 与同页 b002 的 '>100 µW cm−1 K−2' 量级一致，单位逐字可读；bbox 43.6-291.7、y=341.7-476.7 位于左栏。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "自小标题 'Discussion' 起，含 'Figure 4a compares the measured power factors'、'8 µW cm−1 K−2 for n-type2'、'50~60 µW cm−1 K−2'、'Supplementary Fig. 9/12' 等可逐字核对；引文号 20/25/32 并入词尾；bbox 43.6-291.7、y=489.1-739.7 位于左栏下部。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p006:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "右栏整段连续可读，含 '>100 µW cm−1 K−2 for a variety of materials'、'MFP's below 30 nm'、'up to a few microns'、'calculation at 1000 K'、'Supplementary Table 7'；'half-Heulser' 为页面原有拼写；bbox 303.6-551.7、y=338.2-738.2。"
+  }
+ ]
+}

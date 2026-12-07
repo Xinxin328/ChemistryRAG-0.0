@@ -1,0 +1,32 @@
+INTRODUCTION
+Density functional theory (DFT) is one of the most successful methods for simulating
+condensed matter thanks to a reasonable accuracy for a wide range of systems. Ab-initio
+molecular dynamics (AIMD) oﬀers a way to simulate the atomic motion using forces com-
+puted at the DFT level. Unfortunately, computational requirements limit the time-scale and
+size of AIMD simulations to a few hundred atoms for a few hundred picoseconds of time,
+precluding investigation of phase transitions and heterogeneous reactions. Such large-scale
+molecular dynamics (MD) simulation must resort to empirically derived analytical inter-
+atomic force ﬁelds with ﬁxed functional form [1–4], trading accuracy and transferability for
+larger length and time scales. Classical analytical force ﬁelds often do not match the accu-
+racy of ab-initio results, limiting simulations to describing results qualitatively at best or, at
+worst, deviating from the correct behavior. In order to broaden the reach of computational
+simulations, it would be desirable to compute forces with ab-initio accuracy at the same cost
+of classical interatomic force ﬁelds.
+In recent years, machine learning (ML) algorithms emerged as powerful tools in regression
+and classiﬁcation problems. This interest has inspired several works to develop ML algo-
+rithms for interatomic force ﬁelds, for example neural-networks (NN) [5–12], MTP [13–15],
+FLARE [16, 17], GAP [18–21], SNAP [22], SchNet [23–25], DeePMD [26–28], among others.
+All these machine learning potentials can make predictions at near ab-initio accuracy, while
+greatly reducing the computational cost compared to DFT.
+However, most machine learning models have no predictive distributions which provide
+uncertainty for energy/force predictions. Without uncertainty, the training data is gener-
+ally selected from ab-initio calculations via a manual or random scheme. Determining the
+reliability of the force ﬁelds then becomes diﬃcult, which could result in untrustworthy
+conﬁgurations in the molecular dynamics simulations. Therefore, uncertainty quantiﬁcation
+is a highly desirable capability [29, 30]. Neural network potentials, e.g. ANI [11, 31] uses
+ensemble disagreement as an uncertainty measure. This statistical approach is, however,
+not guaranteed to yield reliable calibrated uncertainty. In addition, NN approaches usually
+require tens of thousands of data for training, and are a few orders of magnitude slower
+than analytical force ﬁelds. Bayesian models are promising for uncertainty quantiﬁcation
+in atomistic simulations since they have an internal principled uncertainty quantiﬁcation
+2

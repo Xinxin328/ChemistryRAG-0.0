@@ -1,0 +1,118 @@
+{
+ "page": {
+  "doc_id": "doc_f893717d17f7",
+  "pdf_page": 5,
+  "image": "step1/corpus_v1/review_images/doc_f893717d17f7-p005.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b004（x=39.7—294.9、y=324.1—371.0）与 b005（x=306.1—561.3、y=324.1—361.0）同起于 y=324.1 并排于两栏顶端；左栏 b000（y=402.5—507.1）与 b001（y=506.1—742.7）上下相接，右栏 b002（y=401.6—528.5）与 b003（y=530.9—742.7）上下相接；ro 顺序 b004=0、b000=1、b005=2 把图注后半插在左栏正文之后。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Fig. 4 图注跨栏切成 b004（'Fig. 4 | Recognition of GLPG0974…' 至 'enlarged views of the'）与 b005（'ligand pocket focused on GLPG0974 (f, g). h …' 至 'between TUG-1375 and inactive FFA2.'）。",
+   "b005 被 parser 标为 body_candidate，实际是图注续段，ro 却排在左栏正文之后。",
+   "b000 段末 '…anion-π interaction with E682.63' 由 b001 的 '(Fig. 4e–g).' 续接；b002 末 'GLPG0974 binding16' 由 b003 的 'and that…' 续接；b003 末 'Moreover, these' 续于下一页。",
+   "b002 中 'This carboxyl group isassumed to form' 存在缺空格粘连。",
+   "页面未印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudgment",
+    "segments": [
+     "doc_f893717d17f7:p005:b005"
+    ],
+    "finding": "b005 是 Fig. 4 图注的后半段（起句 'ligand pocket focused on GLPG0974 (f, g)…'），被标为 body_candidate 并按正文排入 ro=2，应并入 b004 的 caption。"
+   },
+   {
+    "kind": "caption_split",
+    "segments": [
+     "doc_f893717d17f7:p005:b004",
+     "doc_f893717d17f7:p005:b005"
+    ],
+    "finding": "一条图注跨两栏被分成两个 segment，各自单独入索引都不完整。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f893717d17f7:p005:b004",
+   "decision": "hold",
+   "content_kind": "caption",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 自 'Fig. 4 | Recognition of GLPG0974…' 起，止于 'e–g Overall structure of FFA2 bound to GLPG0974 (e), and enlarged views of the'，句子缺尾，其后半 'ligand pocket focused on GLPG0974 (f, g)…' 在 b005 内。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "左栏两段文本完整：'the binding site of TUG-1375 is mainly formed by TMs 3-5'、'TMs 2, 3, and 7' 与残基表 'L612.56, L622.57, V813.24, C823.25, T853.28, S863.29, F893.32, T163ECL2, C164ECL2, E166ECL2, Y2386.51, R2557.35, and V2597.39' 逐字；'allos- teric site 1' 保留行末连字符。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p005:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "左栏续段完整，承接 'E682.63' 后以 '(Fig. 4e–g)' 起；'species selectivity of GLPG097427'、'binding ability of GLPG0974 to human FFA227' 的文献上标粘连，'K-to-R substitution'、'position 652.60'、'human FFA3' 的表述逐字。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p005:b005",
+   "decision": "hold",
+   "content_kind": "caption",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 以 'ligand pocket focused on GLPG0974 (f, g).' 开头，缺前半句主语（承接 b004 的 'enlarged views of the'）；后半 'h Superimposed image … steric clash site between TUG-1375 and inactive FFA2.' 属同一图注。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p005:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "右栏段文本连贯：'a carboxyl group at one end8,26' 的上标粘连，'R2557.35' 与 'the mutation to R2557.35 only modestly affects the GLPG0974 binding16' 逐字；'This carboxyl group isassumed' 为解析缺空格，'Supplemen- tary Fig. 5l' 保留行末连字符。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p005:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "右栏末段完整，'GLPG0974-based fluor- escent tracer28' 上标 28 粘连，'Y903.33' 反复出现且编号一致，'TUG- / 1375' 因断词拆分；段末 'Moreover, these' 在页底 y=742.7 截断。"
+  }
+ ]
+}

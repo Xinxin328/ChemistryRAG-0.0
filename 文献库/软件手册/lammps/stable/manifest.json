@@ -1,0 +1,22 @@
+{
+  "software": "LAMMPS",
+  "version": "stable",
+  "base_url": "https://docs.lammps.org/",
+  "source": "LAMMPS documentation, stable branch (docs.lammps.org); one keyword per page",
+  "licence": "GPL-2.0 (documentation ships with the LAMMPS source)",
+  "terms_url": "https://www.lammps.org/",
+  "pages": [
+    {"page_id": "010_units", "url": "https://docs.lammps.org/units.html", "split": "page", "keyword": "units", "section_path": ["LAMMPS", "units"], "note": "unit style: real/metal/lj"},
+    {"page_id": "020_pair_style", "url": "https://docs.lammps.org/pair_style.html", "split": "page", "keyword": "pair_style", "section_path": ["LAMMPS", "pair_style"], "note": "force-field styles and cutoffs"},
+    {"page_id": "030_fix_nh", "url": "https://docs.lammps.org/fix_nh.html", "split": "page", "keyword": "fix_nh", "section_path": ["LAMMPS", "fix_nh"], "note": "Nose-Hoover thermostat/barostat"},
+    {"page_id": "040_fix_langevin", "url": "https://docs.lammps.org/fix_langevin.html", "split": "page", "keyword": "fix_langevin", "section_path": ["LAMMPS", "fix_langevin"], "note": "Langevin thermostat"},
+    {"page_id": "050_fix_nve", "url": "https://docs.lammps.org/fix_nve.html", "split": "page", "keyword": "fix_nve", "section_path": ["LAMMPS", "fix_nve"], "note": "NVE integration"},
+    {"page_id": "060_timestep", "url": "https://docs.lammps.org/timestep.html", "split": "page", "keyword": "timestep", "section_path": ["LAMMPS", "timestep"], "note": "MD time step"},
+    {"page_id": "070_velocity", "url": "https://docs.lammps.org/velocity.html", "split": "page", "keyword": "velocity", "section_path": ["LAMMPS", "velocity"], "note": "initial velocities and temperature"},
+    {"page_id": "080_run", "url": "https://docs.lammps.org/run.html", "split": "page", "keyword": "run", "section_path": ["LAMMPS", "run"], "note": "run command, pre/post processing"},
+    {"page_id": "090_minimize", "url": "https://docs.lammps.org/minimize.html", "split": "page", "keyword": "minimize", "section_path": ["LAMMPS", "minimize"], "note": "energy minimization"},
+    {"page_id": "100_neighbor", "url": "https://docs.lammps.org/neighbor.html", "split": "page", "keyword": "neighbor", "section_path": ["LAMMPS", "neighbor"], "note": "neighbor list skin"},
+    {"page_id": "110_kspace_style", "url": "https://docs.lammps.org/kspace_style.html", "split": "page", "keyword": "kspace_style", "section_path": ["LAMMPS", "kspace_style"], "note": "PPPM/Ewald and accuracy"},
+    {"page_id": "120_thermo_style", "url": "https://docs.lammps.org/thermo_style.html", "split": "page", "keyword": "thermo_style", "section_path": ["LAMMPS", "thermo_style"], "note": "thermodynamic output columns"}
+  ]
+}

@@ -1,0 +1,124 @@
+6
+The goal is to sample all the conﬁgurations relevant
+for canonical simulations in a given range of tempera-
+tures. In a canonical simulation the reduced potential
+is u(x) = βU(x), where U(x) is the potential energy,
+β = 1/(kBT) is the inverse thermodynamic tempera-
+ture and kB is Boltzmann constant.
+It is possible to
+deﬁne a multicanonical linearly expanded ensemble, by
+putting ∆u(x) = u0(x) = β0U(x) and λ = (β −β0)/β0,
+where β0 is the inverse temperature set by the thermo-
+stat of the simulation, and β spans the target range,
+βmin < β < βmax.
+The expansion CVs that deﬁne such target are
+∆uλ(x) = λβ0U(x) = (β −β0)U(x) ,
+(15)
+and by using them in the OPES iterative equations,
+Eqs. (10) and (11), we obtain our multicanonical sim-
+ulation.
+Given the physical signiﬁcance of the inverse
+temperature β, it is more natural to directly consider β as
+parameter instead of the dimensionless λ. We thus write
+∆uβ and ∆F = ∆F(β), where we have set ∆F(β0) = 0.
+Similarly, it is natural to consider the potential energy
+U(x) as collective variable, and thus write the bias as
+v(U) = −log
+
+
+1
+N{β}
+X
+β
+e−(β−β0)U+∆F (β)
+
+.
+(16)
+It is important to notice that we did not require the
+bias to be a function of a single CV, but rather we ﬁnd
+it to be the case when we set as target the temperature-
+expanded ensemble. This is in fact a general property of
+linearly expanded ensembles. When expanding according
+to a given λ, the resulting bias will be a function only of
+the thermodynamic conjugate variable ∆u. To deﬁne the
+bias v = v(∆u) we then need to estimate the free energy
+along λ, ∆F(λ).
+Other multicanonical methods aim instead at sampling
+a ﬂat energy distribution[22, 23, 39]. In order to do so,
+they need to estimate the free energy as a function of
+U (or equivalently the density of states along U), while
+in our method, as in other tempering approaches[43], we
+instead need to estimate the free energy as a function of
+temperature, ∆F(β).
+Example: Alanine Dipeptide
+As an example of multicanonical sampling we con-
+sider alanine dipeptide in a vacuum, at temperature
+T0 = 300 K. This is a typical toy model for testing
+enhanced sampling methods, since at room temperature
+it presents two metastable states with an extremely low
+transition probability. A possible way of enhancing the
+sampling is to bias the φ and ψ dihedral angles, using as
+target a ﬂat uniform distribution or the well-tempered
+distribution[3].
+Here instead we bias the potential en-
+ergy U, and use as a target the multicanonical ensemble
+over a temperature range from 300 K up to 1000 K.
+Simulations are performed with the molecular dynam-
+ics software GROMACS[55], patched with the enhanced
+sampling library PLUMED[56] (see SM for computa-
+tional details). The only input needed for OPES, beside
+the temperature range we are interested in sampling, is
+the stride with which updating the bias, that is taken to
+be 500 simulation steps (1 ps).
+Fig. 1a shows on the φ, ψ plane the conﬁgurations sam-
+pled during the 100 ns multicanonical run. It is interest-
+ing to notice that the potential energy U would be con-
+sidered a bad CV in enhanced sampling methods such as
+metadynamics, since it cannot distinguish between the
+two basins, that have roughly the same energy. However,
+when using the multicanonical ensemble as target, by bi-
+asing U we can enhance the probability of visiting the
+transition state (roughly the region where φ = 0), and
+thus observe multiple transitions between the basins and
+converge the free energy diﬀerence between them, ∆FAB
+(Fig. 1b).
+We can use the angle φ to deﬁne this free
+energy diﬀerence between the two basins:
+∆FAB = −log
+ ⟨χφ∈[0,π]⟩
+⟨χφ∈[−π,0]⟩
+
+,
+(17)
+where χ is a characteristic function, equal to 1 if the
+variable is in the proper range and 0 otherwise.
+In the supplemental material we show a comparison
+between this multicanonical run and a well-tempered run
+biasing the two dihedral angles. As expected the latter is
+much more eﬃcient (roughly 10 times) in converging the
+free energy diﬀerence at a single temperature, due to the
+fact that it focuses on the relevant degrees of freedom.
+B.
+Multithermal-Multibaric Ensemble
+Within our scheme, combining diﬀerent linearly ex-
+panded ensembles is straightforward. One simply has a
+two dimensional parameter λ = {λ1, λ2}, and considers
+uλ(x) = u0 + λ1∆u1(x) + λ2∆u2(x). This can be useful
+for example to sample multiple temperatures and multi-
+ple pressures in a single multithermal-multibaric simula-
+tion.
+In this case we consider NPT simulations with a ref-
+erence reduced potential u0(x) = β0U(x) + β0p0V (x),
+where p is the pressure and V (x) the volume. Similarly
+to what done before, it is more natural to use as λ pa-
+rameters directly the temperature β and the pressure p,
+and write the expansion CVs ∆uλ(x) as
+∆uβ,p(x) = (β −β0)U(x) + (βp −β0p0)V (x) .
+(18)
+The target distribution is deﬁned by a set of N{β} tem-
+peratures β
+∈[βmin, βmax] and N{p} pressures p ∈
+[pmin, pmax], for a total of N{β,p} = N{β} × N{p} diﬀer-
+ent ∆F(β, p) to be estimated. We will also express the
+bias, Eq. (8), as a function of the potential energy and
+the volume v = v(U, V ), which come as a natural CVs

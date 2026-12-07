@@ -1,0 +1,123 @@
+{
+ "page": {
+  "doc_id": "doc_fc5c14ec43a2",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_fc5c14ec43a2-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "single_column_cover_sheet",
+  "visual_anchor": "Title/byline/citation/summary blocks b000-b004 stack in the upper band y120.0-307.3 with x64.8-551.3; the band y310-645 carries no segment; the legal boilerplate b006-b008 fills y646.2-718.7 across x64.8-551.3; b009 is the 10.7 pt-wide rotated strip at x563.7-574.4 on the right edge.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "This is the publisher cover/summary sheet for the article: title, byline, citation line, a one-paragraph editor summary, online-view and permissions links, and AAAS legal boilerplate; the large middle band y310-645 has no segment.",
+   "The citation line b002 reads 'Science 372 (6544), .' with no page number between the comma and the period, although b004 points to 'this issue p. 852'.",
+   "The byline b001 writes the two Czech names with '#' in place of the háček ('Ond#ej Krej#í'); the same names appear with U+02C7 on p001 b001.",
+   "No figure, table or formula segments on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "text_missing",
+    "segments": ["doc_fc5c14ec43a2:p006:b002"],
+    "finding": "Citation line 'Science 372 (6544), .  DOI: 10.1126/science.abg4509' has no page number after the comma in the text layer; b004's 'Science, abg4509, this issue p. 852' indicates the article's page number is not carried in this block."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_fc5c14ec43a2:p006:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Title line bbox (79.2,120.0)-(371.4,135.2): 'Biphenylene network: A nonbenzenoid carbon allotrope'; identical wording to the article title in p001 b000."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p006:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": ["glyph_map:#=ˇ (caron; same names print U+02C7 on p001)"],
+   "table_ref": null,
+   "basis": "Byline bbox (79.2,136.7)-(494.1,157.3): the ten authors without superscripts, 'Qitang Fan, Linghao Yan, Matthias W. Tripp, Ond#ej Krej#í, Stavrina Dimosthenous, ...'. The '#' stands where p001 b001 prints U+02C7 in the same two names ('Ondˇrej Krejˇcí'), so it is a caron substitution and no letter or digit is lost."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p006:b002",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Citation line bbox (79.2,184.7)-(270.0,195.8): 'Science 372 (6544), .  DOI: 10.1126/science.abg4509'. The page number between the comma and the period is absent from the text layer, so the block is bibliographic front matter and is not approved as content."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p006:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Summary block bbox (93.6,223.2)-(506.7,291.7), lead-in 'Biphenylene carbon sheets'. Verbatim: 'Fan et al. synthesized an ultraflat biphenylene carbon sheet consisting of sp2-hybridized carbon atoms forming four-, six-, and eight-membered rings on a gold surface', 'two-step interpolymer dehydrofluorination polymerization', 'four- and eight-membered rings through carbon–carbon bond formation', 'this carbon allotrope is metallic'. The second sentence reads 'as flat sheers' and is kept as printed; 'sp2' is a flattened superscript."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p006:b009",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Rotated strip bbox (563.7,235.3)-(574.4,520.6), quality flag rotated_text; text is the 'Downloaded from https://www.science.org at Xiamen University on September 24, 2026' watermark."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p006:b004",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bibliographic pointer bbox (93.6,296.3)-(219.9,307.3): 'Science, abg4509, this issue p. 852'; issue pointer under the summary, not article content."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p006:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Block bbox (79.2,349.2)-(271.3,391.8): 'View the article online', 'https://www.science.org/doi/10.1126/science.abg4509', 'Permissions', 'https://www.science.org/help/reprints-and-permissions'; publisher navigation and permissions boilerplate."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p006:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line bbox (64.8,646.2)-(245.3,657.2): 'Use of this article is subject to the Terms of service'; publisher legal boilerplate."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p006:b007",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Block bbox (64.8,669.3)-(529.4,689.9): 'Science (ISSN 1095-9203) is published by the American Association for the Advancement of Science. 1200 New York Avenue NW, Washington, DC 20005. The title Science is a registered trademark of AAAS.'; publisher masthead boilerplate."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p006:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Block bbox (64.8,698.1)-(551.3,718.7): 'Copyright © 2021 The Authors, some rights reserved; exclusive licensee American Association for the Advancement of Science. No claim to original U.S. Government Works'; copyright/legal boilerplate, no reuse license terms."
+  }
+ ]
+}

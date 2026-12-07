@@ -1,0 +1,23 @@
+Bayesian Force Fields from Active Learning for Simulation of
+Inter-Dimensional Transformation of Stanene
+Yu Xie,1, ∗Jonathan Vandermause,1 Lixin Sun,1 Andrea Cepellotti,1 and Boris Kozinsky1, 2, †
+1John A. Paulson School of Engineering and Applied Sciences,
+Harvard University, Cambridge, MA 02138, USA
+2Robert Bosch LLC, Research and Technology Center,
+Cambridge, Massachusetts 02142, USA
+Abstract
+We present a way to dramatically accelerate Gaussian process models for interatomic force
+ﬁelds based on many-body kernels by mapping both forces and uncertainties onto functions of low-
+dimensional features. This allows for automated active learning of models combining near-quantum
+accuracy, built-in uncertainty, and constant cost of evaluation that is comparable to classical ana-
+lytical models, capable of simulating millions of atoms. Using this approach, we perform large scale
+molecular dynamics simulations of the stability of the stanene monolayer. We discover an unusual
+phase transformation mechanism of 2D stanene, where ripples lead to nucleation of bilayer defects,
+densiﬁcation into a disordered multilayer structure, followed by formation of bulk liquid at high
+temperature or nucleation and growth of the 3D bcc crystal at low temperature. The presented
+method opens possibilities for rapid development of fast accurate uncertainty-aware models for
+simulating long-time large-scale dynamics of complex materials.
+∗xiey@g.harvard.edu
+† bkoz@seas.harvard.edu
+1
+arXiv:2008.11796v2  [physics.comp-ph]  18 Feb 2021

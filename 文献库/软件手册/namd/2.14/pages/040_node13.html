@@ -1,0 +1,331 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+
+<!--Converted with LaTeX2HTML 2002-2-1 (1.71)
+original version by:  Nikos Drakos, CBLU, University of Leeds
+* revised and updated by:  Marcus Hennecke, Ross Moore, Herb Swan
+* with significant contributions from:
+  Jens Lippmann, Marek Rouchal, Martin Wilck and others -->
+<HTML>
+<HEAD>
+<TITLE>AMBER file and force field support (NAMD 2.14 User's Guide)</TITLE>
+<META NAME="description" CONTENT="AMBER file and force field support (NAMD 2.14 User's Guide)">
+<META NAME="keywords" CONTENT="ug">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+
+<META NAME="Generator" CONTENT="LaTeX2HTML v2002-2-1">
+<META HTTP-EQUIV="Content-Style-Type" CONTENT="text/css">
+
+<LINK REL="STYLESHEET" HREF="ug.css">
+
+<LINK REL="next" HREF="node14.html">
+<LINK REL="previous" HREF="node12.html">
+<LINK REL="up" HREF="node10.html">
+<LINK REL="next" HREF="node14.html">
+</HEAD>
+
+<BODY BGCOLOR="WHITE">
+<!--Navigation Panel-->
+<A NAME="tex2html735"
+  HREF="node14.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html729"
+  HREF="node10.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html723"
+  HREF="node12.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html731"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html733"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html736"
+  HREF="node14.html">GROMACS file support</A>
+<B> Up:</B> <A NAME="tex2html730"
+  HREF="node10.html">Input and Output Files</A>
+<B> Previous:</B> <A NAME="tex2html724"
+  HREF="node12.html">NAMD configuration parameters</A>
+ &nbsp; <B>  <A NAME="tex2html732"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html734"
+  HREF="node121.html">Index</A></B> 
+<BR>
+<BR>
+<!--End of Navigation Panel-->
+
+<H2><A NAME="SECTION00063000000000000000">
+AMBER file and force field support</A>
+</H2>
+
+<P>
+AMBER format PARM file and coordinate file can be read by NAMD,
+which allows one to use AMBER force field to carry out all types
+of simulations that NAMD has supported. NAMD can read PARM files
+in either the format used in AMBER 6 or the new format
+defined in AMBER 7. The output of
+the simulation (restart file, DCD file, etc.) will still be in
+traditional format that has been used in NAMD.
+
+<P>
+
+<UL>
+<LI><B><TT>amber </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ use AMBER format force field? <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2099"></A> 
+<BR><B>Acceptable Values: </B> yes or no 
+<BR><B>Default Value: </B> no 
+<BR><B>Description: </B> 
+If <TT>amber</TT> is set to on, then <TT>parmfile</TT> must be defined,
+and <TT>structure</TT> and <TT>parameters</TT> should not be defined.
+
+
+<P>
+</LI>
+<LI><B><TT>parmfile </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ AMBER format PARM file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2112"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Description: </B> 
+This file contains complete topology and parameter information of
+the system.
+
+
+<P>
+</LI>
+<LI><B><TT>ambercoor </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ AMBER format coordinate file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2119"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Description: </B> 
+This file contains the coordinates of all the atoms. Note that
+<TT>coordinates</TT> can also be used for PDB format coordinate
+file. When <TT>amber</TT> is set to on, either <TT>ambercoor</TT>
+or <TT>coordinates</TT> must be defined, but not both.
+
+
+<P>
+</LI>
+<LI><B><TT>readexclusions </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ Read exclusions from PARM file? <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2130"></A> 
+<BR><B>Acceptable Values: </B> yes or no 
+<BR><B>Default Value: </B> yes 
+<BR><B>Description: </B> 
+PARM file explicitly gives complete exclusion (including 1-4
+exclusions) information. When <TT>readexclusions</TT> is set to on,
+NAMD will read all exclusions from PARM file and will not add any
+more; alternatively, if <TT>readexclusions</TT> is set to
+off, NAMD will ignore the exclusions in PARM file and will
+automatically generate them according to the
+exclusion policy specified by <TT>exclude</TT>.
+
+
+<P>
+</LI>
+<LI><B><TT>scnb </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ VDW 1-4 scaling factor <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2142"></A> 
+<BR><B>Acceptable Values: </B> decimal <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img21.png"
+ ALT="$ \geq$">
+ 1.0 
+<BR><B>Default Value: </B> 2.0 
+<BR><B>Description: </B> 
+Same meaning as SCNB in AMBER. Note that in NAMD, 1-4 vdw
+interactions are DIVIDED by <TT>scnb</TT>, whereas 1-4 electrostatic
+interactions are MULTIPLIED by <TT>1-4scaling</TT>. So
+<TT>1-4scaling</TT> should be set to the inverse of SCEE value used
+in AMBER.
+
+
+<P>
+</LI>
+</UL>
+
+<P>
+Caveat:
+
+<P>
+1. Polarizable parameters in AMBER are not supported.
+
+<P>
+2. NAMD does not support the 10-12 potential terms in
+some old AMBER versions. When non-zero 10-12 parameter is
+encountered in PARM file, NAMD will terminate.
+
+<P>
+3. NAMD has several exclusion policy options, defined
+by <TT>exclude</TT>. The way AMBER dealing with exclusions
+corresponds to the ``scaled1-4'' in NAMD. So for simulations using
+AMBER force field, one would specify ``exclude scaled1-4'' in the
+configuration file, and set <TT>1-4scaling</TT> to the inverse value
+of SCEE as would be used in AMBER.
+
+<P>
+4. NAMD does not read periodic box lengths in PARM or
+coordinate file. They must be explicitly specified in NAMD
+configuration file.
+
+<P>
+5. By default, NAMD applies switching functions to
+the non-bond interactions within the cutoff distance,
+which helps to improve energy conservation, while AMBER does not
+use switching functions so it simply
+truncates the interactions at cutoff. However, if ``authentic''
+AMBER cutoff simulations are desired, the switching functions
+could be turned off by specifying ``switching off'' in NAMD
+configuration file.
+
+<P>
+6. NAMD and AMBER may have different default values for
+some parameters (e.g., the tolerance of SHAKE). One should check
+other sections of this manual for accurate descriptions
+of the NAMD options.
+<BR>
+
+<P>
+Following are two examples of the NAMD configuration file to read
+AMBER force field and carry out simulation. They may help users
+to select proper NAMD options for AMBER force field. For the
+convenience of AMBER users, the AMBER&nbsp;6 sander input files are
+given in the left for comparison, which would accomplish similar
+tasks in AMBER.
+<BR>
+
+<P>
+Example&nbsp;1: Non-periodic boundary system, cutoff simulation
+
+<P>
+<PRE>
+---AMBER----      ---NAMD---
+
+ TITLE
+ &amp;cntrl
+  ntb=0, igb=2,   # non-periodic, use cutoff for non-bond
+  nstlim=1000,    numsteps       1000  # Num of total steps
+  ntpr=50,        outputEnergies 50  # Energy output frequency
+  ntwr=50,        restartfreq    50  # Restart file frequency
+  ntwx=100,       DCDfreq        100  # Trajectory file frequency
+  dt=0.001,       timestep       1  # in unit of fs (This is default)
+  tempi=0.,       temperature    0  # Initial temp for velocity assignment
+  cut=10.,        cutoff         10
+                  switching      off  # Turn off the switching functions
+  scee=1.2,       exclude        scaled1-4
+                  1-4scaling     0.833333  # =1/1.2, default is 1.0
+  scnb=2.0        scnb           2  # This is default
+ &amp;end
+                  amber          on  # Specify this is AMBER force field
+                  parmfile       prmtop  # Input PARM file
+                  ambercoor      inpcrd  # Input coordinate file
+                  outputname     md  # Prefix of output files
+</PRE>
+
+<P>
+Example&nbsp;2: Periodic boundary system, PME, NVE ensemble,
+using SHAKE algorithm
+
+<P>
+<PRE>
+---AMBER----      ---NAMD---
+
+ TITLE
+ &amp;cntrl
+  ntc=2, ntf=2,   # SHAKE to the bond between each hydrogen and it mother atom
+                  rigidBonds     all
+  tol=0.0005,     rigidTolerance 0.0005  # Default is  0.00001
+  nstlim=500,     numsteps       500  # Num of total steps
+  ntpr=50,        outputEnergies 50  # Energy output frequency
+  ntwr=100,       restartfreq    100  # Restart file frequency
+  ntwx=100,       DCDfreq        100  # Trajectory file frequency
+  dt=0.001,       timestep       1  # in unit of fs (This is default)
+  tempi=300.,     temperature    300  # Initial temp for velocity assignment
+  cut=9.,         cutoff         9
+                  switching      off  # Turn off the switching functions
+ &amp;end
+ &amp;ewald           PME            on  # Use PME for electrostatic calculation
+                  # Orthogonal periodic box size
+  a=62.23,        cellBasisVector1   62.23  0  0
+  b=62.23,        cellBasisVector2   0  62.23  0
+  c=62.23,        cellBasisVector3   0  0  62.23
+  nfft1=64,       PMEGridSizeX   64
+  nfft2=64,       PMEGridSizeY   64
+  nfft3=64,       PMEGridSizeZ   64
+  ischrgd=1,      # NAMD doesn't force neutralization of charge
+ &amp;end
+                  amber          on  # Specify this is AMBER force field
+                  parmfile       FILENAME  # Input PARM file
+                  ambercoor      FILENAME  # Input coordinate file
+                  outputname     PREFIX  # Prefix of output files
+                  exclude        scaled1-4
+                  1-4scaling     0.833333  # =1/1.2, default is 1.0
+</PRE>
+
+<P>
+<HR>
+<!--Navigation Panel-->
+<A NAME="tex2html735"
+  HREF="node14.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html729"
+  HREF="node10.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html723"
+  HREF="node12.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html731"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html733"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html736"
+  HREF="node14.html">GROMACS file support</A>
+<B> Up:</B> <A NAME="tex2html730"
+  HREF="node10.html">Input and Output Files</A>
+<B> Previous:</B> <A NAME="tex2html724"
+  HREF="node12.html">NAMD configuration parameters</A>
+ &nbsp; <B>  <A NAME="tex2html732"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html734"
+  HREF="node121.html">Index</A></B> 
+<!--End of Navigation Panel-->
+<ADDRESS>
+http://www.ks.uiuc.edu/Research/namd/
+</ADDRESS>
+</BODY>
+</HTML>

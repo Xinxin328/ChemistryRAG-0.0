@@ -1,0 +1,39 @@
+PBEsol
+Mn1-t2g
+Mn1-eg
+Mn2-t2g
+Mn2-eg
+O-s+p
+UMn
+t2g
+-8
+-6
+-4
+-2
+0
+2
+4
+E
+EVBM (eV)
+UMn
+t2g + UO
+pz
+PDOS (arb. units)
+Figure 9: Stacked spin-resolved PDOS of the A1-AFM collinear ordering of β-MnO2 com-
+puted with PBEsol and two types of orbital-resolved U corrections. Metallic behavior is
+observed when using PBEsol and PBEsol+U Mn
+t2g , whereas an insulating character is obtained
+with PBEsol+U Mn
+t2g + U O
+pz. On each panel, the upper and lower subpannels correspond to the
+spin-up and spin-down channels, respectively.
+Mn-O underbinding. For the same reason, applying corrections to the Mn-eg states is neither
+required nor useful.
+In conclusion, the orbital-resolved approach pinpoints deviations from PWL in the lo-
+calized O-pz orbitals as the potential root-cause of the absence of a band gap in β-MnO2
+when using DFT with semi-local functionals. This outcome underscores the frequently over-
+looked significance of ligand orbitals in electronic localization and establishes a foundation
+for future investigations. Again, achieving more comprehensive descriptions of this intricate
+charge-transfer insulator could entail incorporating the orbital-resolved U approach alongside
+inter-site V and unlike-spin Hund’s J terms.
+37

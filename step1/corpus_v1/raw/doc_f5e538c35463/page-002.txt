@@ -1,0 +1,130 @@
+the conversion of CO2 to methanol10–16. While coprecipitated ZnZrOx
+catalysts are known to beneﬁt from the addition of small quantities of
+hydrogenation metals, examples are limited to a few metals (M = Pd, Pt,
+and Cu), with palladium recognized as the most effective6–9. However,
+applying this strategy to ﬂame-made ZnZrOx systems to improve their
+prospects for industrial implementation is challenging due to limited
+knowledge and transferability of promotional effects from con-
+ventionally synthesized catalysts. The effects of a given metal not only
+depend on its identity but also on its speciation, which is inﬂuenced by
+various factors, including the synthesis approach, promoter content,
+catalyst reconstruction under operating conditions, and structure of
+oxides used6–10,12–14,17,18. Despite substantial progress in understanding
+promotional effects on other oxide catalysts, like indium oxide-based
+systems10–12,16, integrated studies of ZnZrOx catalysts are lacking.
+Therefore, the exploration of the promotion of ﬂame-made ZnZrOx
+catalysts to elucidate the active-ensemble structures and associated
+performance of the resulting systems, including promoter speciation,
+impact on oxygen vacancy formation, and dynamics under reaction
+conditions are essential. In particular, operando investigations are key
+for establishing robust structure-performance relationships to guide
+the design of practical M-ZnZrOx catalysts19–21.
+In this study, we systematically investigate the promotion of
+ﬂame-made ZnZrOx catalysts by relevant hydrogenation metals
+(0.5 mol% Re, Co, Au, Ni, Rh, Ag, Ir, Ru, Pt, Pd, and Cu) for CO2
+hydrogenation to methanol. Standardized catalyst synthesis and eva-
+luation as well as in-depth characterization reveal copper as the most
+effective promoter for ZnZrOx, as it leads to the largest performance
+improvement. In addition, Cu-promoted ZnZrOx catalysts comprise an
+earth abundant and cost-effective alternative to conventional palla-
+dium promotion and are compositionally distinct from traditional Cu-
+ZnO-ZrO2 systems, which generally contain 20–40 mol% of Cu and are
+signiﬁcantly less selective to methanol1. Detailed microscopy, kinetic,
+stability, operando spectroscopy analyses, and theoretical simulations
+are applied to gather understanding of copper promotion. Speciﬁcally,
+we investigate the speciation under reaction conditions and its effect
+on oxygen vacancy formation, the architecture of active ensembles,
+and reactivity. Our study provides valuable insights into ZnZrOx pro-
+motion by different metals, and offers unprecedented atomic-level
+rationalization of the working state of Cu-ZnZrOx catalysts for CO2
+hydrogenation to methanol.
+Results and discussion
+Impact of promoters on performance and catalyst architecture
+Metal-promoted ZnZrOx catalysts were synthesized by ﬂame spray
+pyrolysis (FSP, Supplementary Table 1), which was previously
+demonstrated to produce ZnZrOx materials with better catalytic per-
+formance than coprecipitated analogues for CO2 hydrogenation to
+methanol4. Accordingly, the optimal zinc content (5 mol%) reported
+was selected for this study, whereas a nominal amount of 0.5 mol% was
+chosen for all metal promoters (Re, Co, Au, Ni, Rh, Ag, Ir, Ru, Pt, Pd, and
+Cu), to produce catalysts with similar composition and thus enable a
+direct comparison of their promotional effects on ZnZrOx. Both
+experimental compositions closely matched nominal values, as
+determined by inductively coupled plasma optical emission spectro-
+scopy (ICP-OES, Supplementary Table 2). Performance evaluation at
+relevant CO2 hydrogenation to methanol conditions (T = 573 K, P = 5
+MPa, GHSV = 24,000 cm3 h−1 gcat
+−1, and H2/CO2 = 4) showed that, for
+most M-ZnZrOx systems, methanol space-time yield (STY) remains
+virtually unchanged (Re- and Co-ZnZrOx), slightly increased (ca.
+10–20%, Au-, Ni-, Rh-, Ag-, and Ir-ZnZrOx), or moderately improved (ca.
+40–60%, Ru- and Pt-ZnZrOx) in comparison to unpromoted ZnZrOx
+(STY = 0.25 gMeOH h−1 gcat
+−1, Fig. 1). This trend in methanol productivity
+can be traced back to the speciﬁc trade-off between CO2 conversion
+(XCO2) and methanol selectivity (SMeOH) displayed by these catalysts,
+with Ru- and Pt-ZnZrOx attaining higher XCO2 (ca. 6%) without experi-
+encing signiﬁcant loss in SMeOH (Supplementary Fig. 1). Remarkably, Cu
+exerts the highest improvement in the methanol STY (ca. 120%, STY =
+0.55 gMeOH h−1 gcat
+−1, Fig. 1), which surpasses that induced by Pd, the
+current state-of-the-art promoter for ZnZrOx
+6,9. The striking methanol
+productivity of Cu-ZnZrOx is linked to its ability to sustain an out-
+standing SMeOH (ca. 90%) at high XCO2 levels (ca. 9% Supplementary
+Fig. 1), a similar behavior also observed for Pd-ZnZrOx. Interestingly,
+unpromoted and M-ZnZrOx catalysts show very similar speciﬁc surface
+area (SBET) in fresh form (ca. 100 m2 gcat
+−1, Supplementary Table 3 and
+Supplementary Fig. 2) which remains virtually unaltered after 20 h
+equilibration on stream. This indicates that these systems are parti-
+cularly stable under reaction conditions and their performance dif-
+ference does not stem from differences in SBET. In addition, this
+highlights the advantages of using FSP, as it allows the reproducible
+synthesis of catalysts of varying compositions that can be used and
+compared without any pre-treatment (washing or calcination) and
+having to change the manufacturing procedure.
+In-depth characterization was conducted to shed light on the
+architecture of M-ZnZrOx catalysts. Analysis by X-ray diffraction (XRD,
+Supplementary Fig. 3) revealed no reﬂections characteristic of pure
+metal phases or zinc oxide (ZnO) in the used catalysts, indicating that
+the promoters and zinc remain well dispersed or form amorphous
+phases. Concerning the ZrO2 carrier, tetragonal (t) ZrO2 is the pre-
+dominant crystalline phase present in all fresh materials, which par-
+tially transforms into the monoclinic (m) structure upon reaction. This
+transformation is likely triggered by water formed under CO2 hydro-
+genation conditions4,10. The partial transformation of t-ZrO2 into m-
+ZrO2 is a well-documented phenomenon for zirconia-containing
+materials prepared by FSP4,10. In contrast, ZnZrOx systems reported
+ZnZrOx
+Re
+Co
+Au
+Ni
+Rh
+Ag
+Ir
+Ru
+Pt
+Pd
+Cu
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+STY / gMeOH h1 gcat
+1
+Fig. 1 | Comparative performance of metal-promoted ZnZrOx catalysts.
+Methanol space-time yield, STY during CO2 hydrogenation M-ZnZrOx (0.5 mol% of
+metal, M) catalysts prepared by FSP. The horizontal dashed line indicates the
+methanol STY of the unpromoted ZnZrOx catalyst. Averaged values measured over
+20 h on stream are presented with their corresponding error bars. Reaction con-
+ditions: T = 573 K, P = 5 MPa, H2/CO2 = 4, and GHSV = 24,000 cm3 h−1 gcat
+−1.
+Article
+https://doi.org/10.1038/s41467-024-47447-6
+Nature Communications|   (2024) 15:3101 
+2

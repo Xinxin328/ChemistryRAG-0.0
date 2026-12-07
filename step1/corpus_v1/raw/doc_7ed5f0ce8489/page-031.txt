@@ -1,0 +1,44 @@
+H2O
+NH3
+NCH
+PH3
+CO
+CNH
+Ligand
+-2
+-1
+0
+1
+2
+3
+4
+5
+EH
+L (eV)
+CASPT2/CC [60]
+PBE [60]
+PBE+U [60]
+PBE+U (this study)
+PBE+Ut2g or PBE + Ueg
+PBE+Ut2g + Ueg
+Figure 6: Adiabatic spin energies calculated for six Fe(II)-hexacomplexes using different
+DFT corrections and CASPT2/CC as the reference method. Data for PBE, PBE+U, and
+CASPT2/CC was taken from the SI of Ref. 76.
+CASPT2/CC131 reference values. In line with the findings of Mariano et al., shell-averaged
+PBE+U drastically overstabilizes HS configurations and fails to reproduce the trend of in-
+creasing ∆EH−L. Conversely, uncorrected PBE displays its known bias towards LS con-
+figurations. The introduction of orbital-resolved U corrections substantially enhances the
+predictive accuracy across all complexes analyzed, outperforming both PBE and the shell-
+averaged PBE+U by a large margin. Correcting either t2g or eg (manifold I) closely aligns
+adiabatic spin energy differences with the CASPT2/CC values, resulting in the lowest MAE
+of 0.27 eV. The simultaneous correction of t2g and eg (manifold II) yields a slightly higher
+MAE of 0.57 eV, with larger deviation particularly for [Fe(PH3)6]2+ and [Fe(CNH)6]2+, but
+a better agreement for [Fe(NCH)6]2+. In general, Ueg corrections are smaller and less sig-
+nificant for the overall quantitative agreement than Ut2g corrections, since the t2g orbitals
+host more – and more localized – electrons. The good overall agreement (qualitative and
+quantitative) of orbital-resolved PBE+U with the CASPT2/CC data is surprising since the
+latter is a multiconfigurational approach, while the former can only improve the accuracy of
+a single reference state.
+The good performance of the orbital-resolved U compared to the shell-averaged approach
+stems from two main factors. First, excluding the eg orbitals from the Hubbard manifold of
+31

@@ -1,0 +1,28 @@
+beyond its current boundaries. The present orbital-resolved scheme aims to provide
+a computationally undemanding yet accurate tool for electronic structure calculations
+of charge-transfer insulators, transition-metal (TM) complexes and other compounds
+displaying significant orbital hybridization.
+1
+Introduction
+Hubbard corrections are among the most widely used improvements to approximate Kohn-
+Sham (KS) density-functional theory (DFT).1,2 The combination of DFT with the Hub-
+bard model,3 referred to as DFT+U, was inspired by this widely studied model of elec-
+tron correlations and introduced to improve the description provided by local or semi-local
+exchange-correlation (xc) functionals, such as the local-density approximation (LDA) and
+the generalized-gradient approximation (GGA), for the case of Mott-Hubbard insulators4–6
+or more broadly strongly correlated electrons.
+It was recognized early on7,8 that a simplified, rotationally invariant formulation of
+DFT+U 9 provided a natural connection to the requirement of piecewise linearity of the
+exact energy functional:10,11 the Hubbard correction of Dudarev effectively removes the non-
+linear (almost quadratic) behavior of the total energy with respect to the occupation of the
+Hubbard manifold, and replaces it with a linear term. In this light, the strength of the
+U parameter can be determined fully from first principles, and obtained from the second
+derivative of the energy (once the non-interacting terms are removed) with respect to the
+occupations,7,8 so that the quadratic curvature is removed by DFT+U. This connection
+is heuristic, and relies on the (very reasonable) assumption that the localized electrons in
+the d or f manifold are only weakly interacting with the rest of the electron bath, so that
+this manifold also follows the condition of piecewise linearity (PWL) that is in principle
+valid only for the total energy functional.10 The overstabilization of fractional occupations
+in standard (semi)-local functionals is driven by the incomplete cancellation from the xc
+functional to the Hartree term (cancellation that is exact instead in Hartree-Fock), leading
+2

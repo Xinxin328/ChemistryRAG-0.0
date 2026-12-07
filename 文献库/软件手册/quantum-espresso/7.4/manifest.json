@@ -1,0 +1,11 @@
+{
+  "software": "Quantum ESPRESSO",
+  "version": "7.4",
+  "base_url": "https://www.quantum-espresso.org/Doc/",
+  "source": "Quantum ESPRESSO input description (INPUT_PW.html); each variable is cut at its anchor pair",
+  "licence": "GPL-2.0",
+  "terms_url": "https://www.quantum-espresso.org/",
+  "pages": [
+    {"page_id": "010_input_pw", "url": "https://www.quantum-espresso.org/Doc/INPUT_PW.html", "split": "anchors", "note": "pw.x variables: ecutwfc, ecutrho, occupations, smearing, conv_thr, mixing_beta, k-points"}
+  ]
+}

@@ -1,0 +1,76 @@
+space. In the bottom row, we show the eﬀective FES of selected
+landmarks projected on the Ψ dihedral angle.
+For α = 1, equivalent to weighted random sampling,76 we can
+see that we get a worse representation of the C7ax state as
+compared to the other states. We can understand this issue by
+considering the weights of conﬁgurations in the C7ax that are
+considerably smaller than the weights from the other states. As
+shown in Section S10 in Supporting Information, using the α = 1
+landmark results in an MRSE embedding close to the
+equilibrium PT embedding (shown in Figure 10a below) but
+has a worse separation of the metastable states as compared to
+other embeddings.
+On the other hand, if we use α = 2, we obtain a much more
+balanced landmark selection that is relatively close to the
+equilibrium distribution but has a suﬃcient representation of the
+C7ax state. Using larger values of α renders a selection closer to
+the sampling from the underlying biased simulation, with more
+features higher in free energy. We observe that using α = 2 gives
+the best MRSE embedding. In contrast, higher values of α result
+in worse embeddings characterized by an inadequate mapping of
+the C7ax state, as can be seen in Section S12 in Supporting
+Information. Therefore, in the following, we use a value of α = 2
+for the tempering parameter in the landmark selection. This
+value corresponds to an eﬀective landmark CV distribution
+broadening of α̃ ≈1.67 (see eqs 19 and 20).
+These landmark selection results underline the importance of
+having a balanced selection of landmarks that is close to the
+equilibrium distribution and gives a proper representation of all
+metastable states but excludes points from unimportant higher-
+lying free energy regions. The exact value of α that achieves such
+optimal selection will depend on the underlying free energy
+landscape.
+In Section S11 in Supporting Information, we show results
+obtained using WT-FPS for the landmark selection (see Section
+S3 in Supporting Information for a description of WT-FPS). We
+can observe that the WT-MetaD embeddings obtained using
+WT-FPS with α = 2 are similar to the WT-MetaD embeddings
+shown, as in Figure 10 below. Thus, for small values of the
+tempering parameter, both methods give similar results.
+Having established how to perform the landmark selection,
+we now consider the results for MRSE embeddings obtained on
+unbiased and biased simulation data at 300 K. The unbiased
+simulation data comes from a PT simulation that accurately
+captures the equilibrium distribution within each replica.77
+Therefore, for the 300 K replica used for the analysis and
+training, we obtain the equilibrium populations of the diﬀerent
+metastable states while not capturing the higher-lying and
+transition-state regions. In principle, we could also include
+simulation data from the higher-lying replica into the training by
+considering statistical weights to account for the temperature
+diﬀerence, but this would defeat the purpose of using the PT to
+generate unbiased simulation data that does not require
+reweighting. We refer to the embedding trained on the PT
+simulation data as the PT embedding. The biased simulation
+data comes from WT-MetaD simulations where we bias the (Φ,
+Ψ) angles. We refer to these embeddings as the WT-MetaD
+embeddings.
+In the WT-MetaD simulations, we use bias factors from 2 to
+10 to generate training data sets representing a biased
+Figure 7. Results for alanine dipeptide in vacuum at 300 K. The eﬀect of
+the tempering parameter α in the weight-tempered random sampling
+landmark selection scheme for a WT-MetaD simulation (γ = 5) biasing
+(Φ, Ψ). Marginal landmark distributions for two examples of features
+(i.e., heavy atom distances) from the feature set that are (a) correlated
+and (b) uncorrelated with the biased CVs. The units are nm.
+Figure 8. Results for alanine dipeptide in vacuum at 300 K. Weight-tempered random sampling as a landmark selection scheme for a WT-MetaD
+simulation (γ = 5) biasing (Φ, Ψ). (a) In the ﬁrst two panels, we show the reference FES in the (Φ, Ψ) space and the points sampled during the
+simulations. In the subsequent panels, we present the 4000 landmarks selected for diﬀerent values of the α parameter. (b) In the bottom row, we show
+the results projected on Φ, where the reference FES is shown in light blue. The projections (black) are calculated as a negative logarithm of the
+histogram of the selected landmarks.
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6294

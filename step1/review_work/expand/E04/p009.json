@@ -1,0 +1,444 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 9,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p009.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "single_column_figure_top_left_then_two_column",
+  "visual_anchor": "左栏顶部 fig 区无任何 segment（y<278.9），首个 segment 是左栏宽的图注 b001，bbox x=54.0-299.2、y=278.9-329.7；左栏正文 b002-b011 自 y=361.9 续到页底 y≈727。右栏 b012 起始于 y=54.3、x=317.0，一路排到 b028 的 y=723.7，右栏自页顶即开始。公式 (21) 碎片 b004-b008 占 x=71.1-299.1、y=555.1-586.3；公式 (24) 碎片 b022-b027 占 x=335.0-562.1、y=663.1-694.3。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "页面无印刷页码；左栏上部是图（无文本 segment）加图注 FIG. 3（b001），右栏自页顶即排正文。",
+   "b002 开头 'water, relative to a reference Lennard-Jones system' 承接 p008 b019 页底 'free energy of TIP4P'。",
+   "b009 末尾断在行内平均式处：'From this simulation the integrand' 后接 'D / ∂uλ(x)'，'D' 是未解析的角括号字形；该式跨 b009-b011，b011 以公式尾 'uλ' 开头，b012 只剩 'reweighting, Eq. (12),' 一个从句。",
+   "b014 止于 'wk(λ) ='，其定义式的指数部分落在 b015 开头 'e−λβ∆Uk+v(k)/k−1.'。",
+   "b020 末尾的 'P' 是求和号，与 b021 开头的 'λ Pλ(x)' 属同一式，块在此处被截断。",
+   "公式 (21)(24) 的求和号被解码成 'X'，公式 (22) 的求和号写成 'P'（b013 的 'Pn / k'）。",
+   "b002 把 Lennard-Jones 印成 'Lenard-Jones'（原文如此）；'UT IP 4P' 是 U_TIP4P 下标压平后夹入空格。",
+   "b028 止于 'and the free energy differences'，句子未完结，续页不在本批次。",
+   "本页无表格。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (21)",
+    "segments": [
+     "doc_13b0ef8e9a95:p009:b004",
+     "doc_13b0ef8e9a95:p009:b005",
+     "doc_13b0ef8e9a95:p009:b006",
+     "doc_13b0ef8e9a95:p009:b007",
+     "doc_13b0ef8e9a95:p009:b008"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "v(∆U) 的偏置式，求和号解码为 'X'（b006），拆五段。"
+   },
+   {
+    "label": "Eq. (22)",
+    "segments": [
+     "doc_13b0ef8e9a95:p009:b013"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "⟨∆U⟩λ 的重加权平均式，求和号写成 'P'，带 fragmented_formula_table_or_figure 旗标。"
+   },
+   {
+    "label": "Eq. (23)",
+    "segments": [
+     "doc_13b0ef8e9a95:p009:b018",
+     "doc_13b0ef8e9a95:p009:b019"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "多伞形 expansion CV '∆uλ(x) = (s(x) −sλ)2 / 2σ2'，分两段，上标 2 压平。"
+   },
+   {
+    "label": "Eq. (24)",
+    "segments": [
+     "doc_13b0ef8e9a95:p009:b022",
+     "doc_13b0ef8e9a95:p009:b023",
+     "doc_13b0ef8e9a95:p009:b024",
+     "doc_13b0ef8e9a95:p009:b025",
+     "doc_13b0ef8e9a95:p009:b026",
+     "doc_13b0ef8e9a95:p009:b027"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "v(s) 的偏置式，求和号解码为 'X'（b024），拆六段。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p009:b016"
+    ],
+    "finding": "大节标题 'VI. BEYOND LINEARITY: MULTIUMBRELLA ENSEMBLE' 被解析为 body_candidate，应为 heading。"
+   },
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p009:b004",
+     "doc_13b0ef8e9a95:p009:b005",
+     "doc_13b0ef8e9a95:p009:b006",
+     "doc_13b0ef8e9a95:p009:b007",
+     "doc_13b0ef8e9a95:p009:b008",
+     "doc_13b0ef8e9a95:p009:b010",
+     "doc_13b0ef8e9a95:p009:b013",
+     "doc_13b0ef8e9a95:p009:b018",
+     "doc_13b0ef8e9a95:p009:b019",
+     "doc_13b0ef8e9a95:p009:b022",
+     "doc_13b0ef8e9a95:p009:b023",
+     "doc_13b0ef8e9a95:p009:b024",
+     "doc_13b0ef8e9a95:p009:b025",
+     "doc_13b0ef8e9a95:p009:b026",
+     "doc_13b0ef8e9a95:p009:b027"
+    ],
+    "finding": "公式 (21)(22)(23)(24) 的 15 个片段均被解析为 body_candidate，应为 formula。"
+   },
+   {
+    "kind": "symbol_glyph_loss",
+    "segments": [
+     "doc_13b0ef8e9a95:p009:b009",
+     "doc_13b0ef8e9a95:p009:b010",
+     "doc_13b0ef8e9a95:p009:b011"
+    ],
+    "finding": "行内平均式的角括号 ⟨、⟩ 被解码成 'D'、'E'，求和号被解码成 'X'/'P'，符号不可恢复。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b001",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注逐字含 'FIG. 3.'、'The fraction folded of chignolin estimated from the multithermal-multibaric simulation'、'1 bar (highlighted with a gray box)'、'Lindorff-Larsen et al.[61]'；bbox x=54.0-299.2 为左栏宽、y=278.9-329.7，ro=0。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "左栏段落逐字含 'reference Lennard-Jones system'、'TIP4P potential energy (UT IP 4P )'、'Lenard-Jones potential (ULJ)'、'good reference[65]'、'LAMMPS[66] molecular dynamics software, patched with PLUMED'、'NVT canonical simulation at 443 K'、'N = 384 molecules'、'u0(x) = βUT IP 4P (x)'、'u1(x) = βULJ(x)'；'Lenard-Jones' 为原文拼写，行末连字符（electro-、po-）保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'Being β a constant'、'collective variable ∆U(x) ≡ULJ(x) −UT IP 4P (x)'、'according to Eq. (8)'；减号 U+2212 在文本中，行末连字符（ac-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (21) 左段 'v(∆U) = −log'（bbox x=71.1-135.7、y=564.9-574.9），减号 U+2212 在文本中，公式分式被拆开，不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (21) 的分式 '1 / N{λ}'（bbox x=137.5-167.4、y=555.1-582.9），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (21) 的求和号被解码成单字母 'X'（bbox x=170.8-185.2、y=562.7-572.6），字形不可解析。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (21) 的求和体 'λ / e−λβ∆U+∆F (λ) / !'（bbox x=175.6-258.2、y=555.1-586.3），ro=3 却先于左段 b004（ro=6），属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (21) 的收尾 '. / (21)'（bbox x=261.5-299.1、y=565.0-574.9），属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b009",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "段落逐字含 'short 20 ps unbiased run'、'automatic procedure (Sec. V) 30 equispaced points'、'interval 0 < λ < 1'、'Fig. 4a'、'initial transient of about 3 ns'，但末尾断在行内公式 'D / ∂uλ(x)'（'D' 为未解析角括号），句子被切断。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "行内平均式的残段 '∂λ / E'（bbox x=114.6-139.1、y=705.8-722.5），'E' 是未解析的右角括号字形，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b011",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "段以公式尾 'uλ' 开头（承接 b010 的 'E'），后接 '= β⟨∆U⟩λ can be calculated via'；句子在 'via' 后未完结，余下 'reweighting, Eq. (12),' 落在 b012，属截断。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b012",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅 'reweighting, Eq. (12),'（bbox x=317.0-411.6、y=54.3-64.2），是 b011 句子的尾从句，独立成块后无主语、无谓语，属截断片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (22) '⟨∆U⟩λ = / Pn / k ∆Uk wk(λ) / Pn / k wk(λ) / , / (22)'（bbox x=381.7-562.1、y=71.5-100.9），求和号写成 'P'，带 fragmented_formula_table_or_figure 旗标。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b014",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "段落逐字含 'where ∆Uk = ULJ(xk) −UT IP 4P (xk) and wk(λ) ='，末尾停在等号，定义式的指数部分落在 b015 开头，属截断。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'e−λβ∆Uk+v(k) / k−1.'、'shown in Fig. 4b'、'Using these results and Eq. (19)'、'free energy difference ∆FT IP 4P →LJ = FLJ −FT IP 4P = 7.00(1) (NkBT units)'、'in agreement with the result reported in Ref. 33'；关键数值 7.00(1) 逐字完整，开头为承接 b014 的行内权重式（不承载论断），行末连字符（re-）保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b016",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "标题文本为 'VI. / BEYOND LINEARITY: / MULTIUMBRELLA ENSEMBLE'（解析在第 III 行前断行），bbox x=360.0-519.1、y=202.7-222.2 处于右栏，ro=15。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏长段逐字含 'multiumbrella ensemble'、'Multiple windows umbrella sampling[32]'、'free energy surface (FES) reconstruction'、's = s(x)'、'Post-processing via WHAM[34]'、'described in Sec IV B'、'uλ(x) = u0(x) + ∆uλ(x), with expansion CVs'；行末连字符（col-、sλ-、equi-）保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b018",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (23) 上段 '∆uλ(x) = (s(x) −sλ)2'（bbox x=386.6-486.4、y=508.8-527.7），上标 2 压平，公式被拆开，不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b019",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (23) 下段 '2σ2 / . / (23)'（bbox x=452.7-562.1、y=516.9-533.7），与 b018 重叠，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b020",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "段落逐字含 'The associated probability distribution is Pλ(x) ∝ P0(x)Gσ(s(x), sλ)'、'a Gaussian of width σ centered in sλ'，但末尾断在 'p{λ}(x) = / 1 / N{λ} / P' 的求和号 'P' 上，块被截断。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'λ Pλ(x) is clearly not linear in λ'、'extra parameter σ'、'case of uniform umbrellas'、'expansion CVs, Eq. (23)'、's = s(x)'；开头 'λ Pλ(x)' 是承接 b020 的求和体（不单独承载论断），行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b022",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (24) 左段 'v(s) = −log'（bbox x=335.0-388.0、y=672.9-683.0），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b023",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (24) 的分式 '1 / N{λ}'（bbox x=389.8-419.8、y=663.1-691.0），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b024",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (24) 的求和号被解码成单字母 'X'（bbox x=423.1-437.5、y=670.7-680.7），字形不可解析。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b025",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (24) 的指数体 'λ / e− / (s−sλ)2'（bbox x=428.0-476.8、y=666.2-694.3），分式被拆开，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b026",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (24) 的分母与自由能项 '2σ2 / +∆F (sλ) / !'（bbox x=458.5-520.3、y=663.1-680.8），属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b027",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (24) 的收尾 '. / (24)'（bbox x=523.6-562.1、y=673.0-683.0），属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p009:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "右栏末段逐字含 'Contrary to the linear case, in this multiumbrella case both the bias v(s) and the free energy differences'；句子在页底未完，续页不在本批次，无控制字符。"
+  }
+ ]
+}

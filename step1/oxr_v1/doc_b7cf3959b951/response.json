@@ -1,0 +1,3144 @@
+{
+ "code": 0,
+ "message": "查询成功",
+ "data": {
+  "record_id": 674961,
+  "task_id": "a0a8dd0f2abc48f7afeaa125bdd2168f",
+  "status": "SUCCESS",
+  "file_name": "paper.pdf",
+  "metadata": {
+   "page_num": 9,
+   "file_type": ".pdf"
+  },
+  "result": {
+   "file_name": "paper.pdf",
+   "outputs": {
+    "json": {
+     "pages": [
+      {
+       "page_num": 0,
+       "blocks": [
+        {
+         "idx": 1,
+         "type": "header",
+         "bbox": [
+          83,
+          66,
+          268,
+          151
+         ],
+         "content": "Chemical Science",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 2,
+         "type": "header",
+         "bbox": [
+          852,
+          50,
+          1158,
+          138
+         ],
+         "content": "ROYAL SOCIETY OF CHEMISTRY",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 3,
+         "type": "header",
+         "bbox": [
+          102,
+          195,
+          342,
+          233
+         ],
+         "content": "EDGE ARTICLE",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 4,
+         "type": "text",
+         "bbox": [
+          132,
+          289,
+          290,
+          314
+         ],
+         "content": "Check for updates",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 5,
+         "type": "text",
+         "bbox": [
+          86,
+          341,
+          329,
+          361
+         ],
+         "content": "Cite this: Chem. Sci., 2024, 15, 5294",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 6,
+         "type": "text",
+         "bbox": [
+          84,
+          368,
+          340,
+          435
+         ],
+         "content": "All publication charges for this article have been paid for by the Royal Society of Chemistry",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 7,
+         "type": "text",
+         "bbox": [
+          357,
+          410,
+          1157,
+          461
+         ],
+         "content": "Shanping Liu,¹ᵃ Romain Dupuis,²ᵇ Dong Fan,³ᵃ Salma Benzaria,⁴ Mickaele Bonneau,⁵ Prashant Bhatt,⁶ Mohamed Eddaoudi⁷ and Guillaume Maurin⁸ *a",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 8,
+         "type": "title",
+         "bbox": [
+          356,
+          278,
+          1088,
+          389
+         ],
+         "content": "Machine learning potential for modelling $H _ {2}$ adsorption/diffusion in MOFs with open metal sites$^{\\dagger}$",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 12,
+         "type": "text",
+         "bbox": [
+          84,
+          1021,
+          292,
+          1060
+         ],
+         "content": "Received 20th October 2023\nAccepted 5th March 2024",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 13,
+         "type": "text",
+         "bbox": [
+          86,
+          1072,
+          271,
+          1094
+         ],
+         "content": "DOI: 10.1039/d3sc05612k",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 14,
+         "type": "text",
+         "bbox": [
+          85,
+          1106,
+          244,
+          1126
+         ],
+         "content": "rsc.li/chemical-science",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 15,
+         "type": "title",
+         "bbox": [
+          87,
+          1172,
+          259,
+          1200
+         ],
+         "content": "Introduction",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 16,
+         "type": "text",
+         "bbox": [
+          86,
+          1220,
+          611,
+          1267
+         ],
+         "content": "Metal–organic frameworks (MOFs) constructed from metal ions/metal clusters connected to organic linkers have been",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 17,
+         "type": "footnote",
+         "bbox": [
+          80,
+          1298,
+          618,
+          1524
+         ],
+         "content": "",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 18,
+         "type": "text",
+         "bbox": [
+          86,
+          1302,
+          613,
+          1365
+         ],
+         "content": "\"UMR 5253, CNRS, ENSCM, Institute Charles Gerhardt Montpellier, University of Montpellier, Montpellier 34293, France. E-mail: guillaume.maurin1@umontpellier.fr\"\n$^{b}$LMGC, Univ. Montpellier, CNRS, Montpellier, France",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 19,
+         "type": "text",
+         "bbox": [
+          85,
+          1369,
+          612,
+          1450
+         ],
+         "content": "Division of Physical Science and Engineering, Advanced Membrane and Porous Materials Center, King Abdullah, University of Science and Technology (KAUST), Thuwal 23955-6900, Kingdom of Saudi Arabia. E-mail: mohamed.eddaoudi@kaust.edu.sa",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 20,
+         "type": "text",
+         "bbox": [
+          84,
+          1454,
+          611,
+          1494
+         ],
+         "content": "† Electronic supplementary information (ESI) available. See DOI: https://doi.org/10.1039/d3sc05612k",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 21,
+         "type": "text",
+         "bbox": [
+          357,
+          483,
+          1157,
+          1126
+         ],
+         "content": "Metal–organic frameworks (MOFs) incorporating open metal sites (OMS) have been identified as promising sorbents for many societally relevant-adsorption applications including $CO _ {2}$ capture, natural gas purification and $H _ {2}$ storage. This has been ascribed to strong specific interactions between OMS and the guest molecules that enable the MOF to achieve an effective capture even under low gas pressure conditions. In particular, the presence of OMS in MOFs was demonstrated to substantially boost the $H _ {2}$ binding energy for achieving high adsorbed hydrogen densities and large usable hydrogen capacities. So far, there is a critical bottleneck to computationally attain a full understanding of the thermodynamics and dynamics of $H _ {2}$ in this sub-class of MOFs since the generic classical force fields (FFs) are known to fail to accurately describe the interactions between OMS and any guest molecules, in particular $H _ {2}$. This clearly hampers the computational-assisted identification of MOFs containing OMS for a target adsorption-related application since the standard high-throughput screening approach based on these generic FFs is not applicable. Therefore, there is a need to derive novel FFs to achieve accurate and effective evaluation of MOFs for $H _ {2}$ adsorption. On this path, as a proof-of-concept, the soc-MOF-1d containing OMS, previously envisaged as a potential platform for $H _ {2}$ adsorption, was selected as a benchmark material and a machine learning potential (MLP) was derived for the Al-soc-MOF-1d from a dataset initially generated by ab initio molecular dynamics (AIMD) simulations. This MLP was further implemented in MD simulations to explore the $H _ {2}$ binding modes as well as the temperature dependence distribution of $H _ {2}$ in the MOF pores from 10 K to 80 K. MLP-Grand Canonical Monte Carlo (GCMC) simulations were then performed to predict the $H _ {2}$ sorption isotherm of Al-soc-MOF-1d at 77 K that was further confirmed using sorption data we collected on this sample. As a further step, MLP-based molecular dynamics (MD) simulations were conducted to anticipate the kinetics of $H _ {2}$ in this MOF. This work delivers the first MLP able to describe accurately the interactions between the challenging $H _ {2}$ guest molecule and MOFs containing OMS. This innovative strategy applied to one of the most complex molecules owing to its highly polarizable nature, paves the way towards a more systematic accurate and efficient in silico assessment of MOFs containing OMS for $H _ {2}$ adsorption and beyond to the low-pressure capture of diverse molecules.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 22,
+         "type": "text",
+         "bbox": [
+          85,
+          1498,
+          413,
+          1518
+         ],
+         "content": "$^{\\dagger}$ These authors contributed equally to this work.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 23,
+         "type": "text",
+         "bbox": [
+          630,
+          1169,
+          1156,
+          1514
+         ],
+         "content": "widely studied and continue to gain momentum as a class of porous frameworks.$^{1-5}$ Their unique tunability in terms of chemical functionality, architecture and pore size/shape makes them potentially applicable in many fields, including gas capture/storage, separation in gas and liquid phases, catalysis, biomedicine and sensing among others.$^{6-8}$ One sub-class of MOFs contains open metal sites (OMS) also called coordinatively unsaturated sites (CUS) in the cluster nodes, to which guest molecules can readily bind.$^{9-11}$ The formation of this strong metal–molecule bond has been demonstrated to play a key role not only in initiating a myriad of catalytic reactions in the MOF pores but also in selectively adsorbing a desired molecule.$^{9}$ Typically, $\\mathrm{Mg(n) _ {2}(dobpdc)}$ with its pore wall decorated with Mg-OMS is one of the prototypical MOFs for the",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 24,
+         "type": "footer",
+         "bbox": [
+          86,
+          1564,
+          131,
+          1584
+         ],
+         "content": "5294",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 25,
+         "type": "footer",
+         "bbox": [
+          144,
+          1564,
+          388,
+          1586
+         ],
+         "content": "Chem. Sci., 2024, 15, 5294–5302",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 26,
+         "type": "footer",
+         "bbox": [
+          651,
+          1564,
+          1157,
+          1587
+         ],
+         "content": "© 2024 The Author(s). Published by the Royal Society of Chemistry",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 27,
+         "type": "sider",
+         "bbox": [
+          18,
+          404,
+          56,
+          1601
+         ],
+         "content": "",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        }
+       ],
+       "page_size": {
+        "h": 1625,
+        "w": 1241
+       },
+       "merge_content_from_pre_page": false
+      },
+      {
+       "page_num": 1,
+       "blocks": [
+        {
+         "idx": 1,
+         "type": "header",
+         "bbox": [
+          87,
+          49,
+          207,
+          69
+         ],
+         "content": "Edge Article",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 2,
+         "type": "header",
+         "bbox": [
+          987,
+          49,
+          1154,
+          69
+         ],
+         "content": "Chemical Science",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 3,
+         "type": "text",
+         "bbox": [
+          85,
+          102,
+          612,
+          669
+         ],
+         "content": "selective capture of $CO _ {2}$ over a range of other molecules ($N _ {2}$, $CH _ {4}$, $H _ {2}O\\ldots)$^{12} while MIL-100 (Cr iii) owing to its Cr-OMS was demonstrated to be highly selective for $N _ {2}$ over $CH _ {4}$ of great interest for natural gas purification.$^{13}$ MOFs incorporating OMS have also shown promise for the storage/delivery of hydrogen ($H _ {2}$),$^{14}$ a highly relevant energy vector, especially as a replacement for traditional fossil fuels. This topic is of high importance since net-zero hydrogen with a greenhouse gas (GHG) footprint of zero is expected to provide up to 24% of the total EU energy demand.$^{15}$ Typically, $H _ {2}$ storage currently involves the use of high pressure and/or cryogenic temperatures that implies high additional costs and safety issues.$^{16}$ The challenge in this field is to identify porous materials able to adsorb reversibly high $H _ {2}$ uptake and concurrently maximize deliverable $H _ {2}$ capacity. Since the first coordinatively saturated MOF tested for $H _ {2}$ adsorption,$^{17}$ i.e., MOF-5, the MOF community designed a series of porous materials incorporating OMS over the last two decades with the objective of substantially enhancing $H _ {2}$ binding energy/adsorption enthalpy for achieving high adsorbed hydrogen densities.$^{9,14}$ Typically, $V _ {2}Cl _ {2.8}(btdd)$ containing a high concentration of $V(II)$ sites demonstrated high usable hydrogen capacities that exceed that of compressed storage under the same operating conditions.$^{18}$",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 4,
+         "type": "text",
+         "bbox": [
+          85,
+          675,
+          612,
+          1518
+         ],
+         "content": "This list of examples highlights the key role played by OMS in many adsorption-related properties of MOFs and the need to gain an in-depth understanding of the OMS-guest molecule interactions towards the refinement of MOFs with improved performances.$^{9-11}$ Molecular simulation has proven to be a complementary tool to sophisticated characterization techniques to precisely characterize the interactions between guest molecules and MOFs containing OMS. To effectively simulate these rather complex host/guest systems, a reliable force field is required to accurately describe the potential energy surface (PES). Here, the challenge lies in a correct description of the weaker intermolecular forces between the guest molecules and the host framework, e.g., coulombic and van der Waals interactions as compared to the strong intramolecular forces within the host framework, e.g., metal ion-linker bonding. The quantum ab initio approach, such as the dispersion-corrected density functional theory (DFT) enables a precise determination of such interaction forces, however, its applicability is restricted to small systems containing less than hundreds of atoms due to its prohibitive computational cost.$^{19-21}$ Additionally, ab initio molecular dynamics (AIMD) simulations are also limited to pico-second time-scales.$^{22}$ These shortcomings make the ab initio approach very time-consuming to explore the guest adsorption in MOFs at long-time and large-length scales. It is indeed extremely challenging to model MOF properties at length and time scales comparable with experimental observations as discussed by Van Speybroeck et al.$^{23}$ However, classical force field (FF) Monte Carlo (MC) and Molecular Dynamics (MD) simulations offer a good compromise that has been widely employed to explore the adsorption and diffusion of guest molecules in MOFs at micro-second time scales and several nanometer length scales.$^{24-28}$ The large majority of these reported theoretical studies rely on the application of Lorentz Berthelot mixing rules between generic",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 5,
+         "type": "text",
+         "bbox": [
+          630,
+          102,
+          1158,
+          1342
+         ],
+         "content": "FFs, e.g., universal force field (UFF) and Dreiding among others for the MOF framework$^{29,30}$ and diverse FF models for the guests to describe the host/guest interactions. Although this simplified approach has been shown to describe quite well the interactions between small guest molecules and coordinatively saturated MOFs, it cannot anymore be applicable to MOFs containing OMS that induce high polarization in the adsorbed molecules.$^{31}$ This statement hampers the computational-assisted identification of MOFs containing OMS for a target application since the standard high-throughput screening approach based on these generic FFs is not applicable. Indeed such MOF-OMS/guest molecule interaction requires a specific FF parameterization that is far from being a trivial task.$^{32}$ Therefore, there is a critical need to move beyond classical approaches and derive FFs combining high efficiency and high accuracy, capable of describing the overall interactions that are in play in MOF-OMS/guest molecule systems. One promising approach to achieve this objective is the development of machine learning potentials (MLPs), which are trained on database preliminary generated by DFT calculations. Development of MLPs for describing PES in condensed matter was pioneered by Behler and Parrinello.$^{33}$ This was achieved by considering physically meaningful descriptors which represent very well the atomic structure. By directly fitting the relationships between the structure and energy, the MLP generally enables complex interactions to be reproduced more accurately than classical force fields and more efficiently (less expensive computational cost) than DFT. The MLP applied to MOFs is therefore expected to gain an unprecedented description of the MOF-OMS/guest molecule systems with high-accuracy accounting for the overall forces present in this complex system. So far, the development of MLPs for MOFs has been limited to only a very few cases.$^{34-39}$ Behler et al., first derived a high-dimensional neural network MLP to effectively describe the crystal structure of MOF-5.$^{34}$ Fan et al. equally developed a MLP to explore the mechanical properties of a novel 2D MOF.$^{40}$ Johnson et al. further combined MLP for the UiO-66 framework with classical FFs for rare gases to explore the host/guest interactions.$^{35}$ Very recently, Vandenhaute et al. built a neural network MLP with parallelized sampling and on-the-fly training to explore the phase transformation for different MOFs.$^{36}$ Zheng et al. implemented a novel MLP to explore the $CO _ {2}$ binding mode and diffusion in MOF-74 containing $\\mathrm{Mg(u)-OMS}$.$^{37}$ Similarly, Shaidu et al. developed a neural network MLP for the exploration of $CO _ {2}$ binding in amine-appended $\\mathrm{Mg _ {2}(dobpdc)}$.$^{38}$ Goeminne et al. also trained a MLP to accurately capture the adsorption behavior of $CO _ {2}$ in both ZIF-8 and Mg-MOF-74.$^{41}$ These preliminary studies highlight that the MLP offers a great opportunity to explore the most complex MOF host-guest interactions at large scale.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 6,
+         "type": "text",
+         "bbox": [
+          630,
+          1346,
+          1157,
+          1519
+         ],
+         "content": "Achieving an accurate description of the interactions between $H _ {2}$ and any host frameworks at the force field level is even more challenging since quantum-mechanical effects become significant for this smallest molecule particularly at cryogenic temperature and its polarizability in confined space plays also a key role.$^{42-44}$ Many force fields are available in the literature for describing $H _ {2}$, including the most sophisticated",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 7,
+         "type": "footer",
+         "bbox": [
+          85,
+          1564,
+          591,
+          1587
+         ],
+         "content": "© 2024 The Author(s). Published by the Royal Society of Chemistry",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 8,
+         "type": "footer",
+         "bbox": [
+          855,
+          1565,
+          1099,
+          1585
+         ],
+         "content": "Chem. Sci., 2024, 15, 5294–5302",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 9,
+         "type": "footer",
+         "bbox": [
+          1111,
+          1566,
+          1153,
+          1583
+         ],
+         "content": "5295",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        }
+       ],
+       "page_size": {
+        "h": 1625,
+        "w": 1241
+       },
+       "merge_content_from_pre_page": false
+      },
+      {
+       "page_num": 2,
+       "blocks": [
+        {
+         "idx": 1,
+         "type": "header",
+         "bbox": [
+          87,
+          49,
+          254,
+          69
+         ],
+         "content": "Chemical Science",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 2,
+         "type": "header",
+         "bbox": [
+          1034,
+          49,
+          1154,
+          69
+         ],
+         "content": "Edge Article",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 3,
+         "type": "text",
+         "bbox": [
+          86,
+          101,
+          612,
+          346
+         ],
+         "content": "ones that implement the Feynman–Hibbs variational approach to take into account the quantum effects.$^{45,46}$ However once combined with generic force fields to describe coordinatively saturated MOF frameworks, they frequently failed to reproduce the thermodynamics/dynamics of $H _ {2}$@MOF systems that motivated tedious force field re-parametrization based on experimental data for some specific systems.$^{47,48}$ The complexity becomes even higher when one deals with the interactions between $H _ {2}$ and MOF-OMS that have been solely treated so far at the pure quantum-level.$^{49-52}$",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 4,
+         "type": "text",
+         "bbox": [
+          86,
+          350,
+          612,
+          844
+         ],
+         "content": "Herein, we aim to develop a MLP using a deep neural network to accurately explore the adsorption and diffusion behaviors of $H _ {2}$ in a prototypical MOF containing OMS. As a proof-of-concept, the Al-soc-MOF-1d platform composed of a 6-connected metal trinuclear molecular building block and a 4-connected rectangular-planar organic ligand, $3,3',5,5'$-azo-benzenetetracarboxylate linker (shown in Fig. 1a) was selected. This MOF is seen as a benchmark material owing to the presence of open metal sites in the Al oxo-trimer nodes and the relatively moderate size of its unit cell (432 atoms and 10 178 Å$^{3}$ cell volume) while this MOF platform is also attractive from an application standpoint since its In- and Fe-versions were previously demonstrated effective for $H _ {2}$ adsorption.$^{53,54}$ Molecular dynamics simulations implementing MLPs initially trained from a series of configurations generated by AIMD simulations at different temperatures and different $H _ {2}$ loading enabled accurate capture of the binding modes of $H _ {2}$ towards the OMS and beyond to elucidate the $H _ {2}$ distribution in the overall porosity of the Al-soc-MOF-1d in a wide temperature range spanning from 10 K to 80 K.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 5,
+         "type": "text",
+         "bbox": [
+          85,
+          848,
+          612,
+          1071
+         ],
+         "content": "MLP-MD simulations further delivered a microscopic picture of the diffusion of $H _ {2}$ in Al-soc-MOF-1d. Finally, MLP-Grand Canonical Monte Carlo (GCMC) simulations further predicted the $H _ {2}$ adsorption isotherm at 77 K that was validated by a good agreement with the adsorption isotherm freshly collected on a well-activated Al-soc-MOF-1d sample. This computational work delivers the first MLP able to accurately describe the interactions between $H _ {2}$ and MOF-OMS, a key to gaining an in-depth understanding of the MOF-OMS/$H _ {2}$ interactions of",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 6,
+         "type": "text",
+         "bbox": [
+          629,
+          101,
+          1156,
+          148
+         ],
+         "content": "importance to further develop advanced MOF sorbents for efficient $H _ {2}$ storage.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 7,
+         "type": "title",
+         "bbox": [
+          630,
+          181,
+          937,
+          210
+         ],
+         "content": "Results and discussion",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 8,
+         "type": "title",
+         "bbox": [
+          630,
+          220,
+          893,
+          245
+         ],
+         "content": "Overall computational strategy",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 9,
+         "type": "text",
+         "bbox": [
+          630,
+          255,
+          1157,
+          949
+         ],
+         "content": "Fig. 1 illustrates the overall workflow we implemented to train and validate a MLP to accurately describe the host–guest interactions in the prototypical $H _ {2}@Al-soc-MOF-1d$ system. The first step (Fig. 1a) involved the construction of a reliable atomistic guest-loaded model. The unit cell considered for the cage-like Al-soc MOF,$^{14}$ contains metal Al oxo-trimer nodes with 1 metal bounded to the OH counter-ions herein typically considered as representative counter-ions and 2 OMS. This simulation cell was loaded with different $H _ {2}$ loadings ranging from 8 to 134 molecules per unit cell, i.e. from 0.31 wt% to 5.25 wt%, that cover the overall adsorption regime of the analogue In-soc-MOF previously assessed by adsorption measurements.$^{55-57}$ To achieve sufficient structural sampling for further MLP training, four initial $H _ {2}@Al-soc-MOF-1d$ configurations were generated for each explored guest loading using random insertion, followed by DFT structure optimization and AIMD simulations (see the Computational methods section for details). The construction of the MLP then involved three steps: generation of high-quality quantum training data, creation of effective descriptors by fingerprinting the local atomic environment, and establishment of a robust mapping between the descriptors and atomic energies and forces. The training set on the $H _ {2}@Al-soc-MOF-1d$ models was thus generated (Fig. 1b) by DFT optimization and AIMD simulations performed at different temperatures with a time step of 0.5 fs, accumulating 21k + data points to assemble a relatively large collection of configurations, energies, and forces (see the dataset in Computational method section).",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 10,
+         "type": "text",
+         "bbox": [
+          630,
+          953,
+          1156,
+          1076
+         ],
+         "content": "The DeepMD-kit program was employed to build the descriptors based on the produced training data.$^{[58,59]}$ Within DeepMD-kit, a continuous neural network was utilized to establish a robust mapping between the effective descriptors and atomic energies to generate the MLP (Fig. 1c).",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 11,
+         "type": "figure",
+         "bbox": [
+          177,
+          1125,
+          1065,
+          1423
+         ],
+         "content": "The image illustrates a five-step process for predicting H2 adsorption and diffusion in metal sites of porous materials using machine learning. It includes Host/guest Atomic Model, Data Generation, MLP Derivation, MLP Validation, and MLP Prediction stages.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": "https://sce-test.oss-cn-shanghai.aliyuncs.com/261127164431480_6821_70547d3c7ddb2ef820cd4cdba1cfcdba/imgs/image2-2.jpg"
+        },
+        {
+         "idx": 12,
+         "type": "figure_caption",
+         "bbox": [
+          84,
+          1434,
+          1158,
+          1518
+         ],
+         "content": "Fig. 1 Workflow devised for the derivation and validation of a machine learning potential for $H _ {2}@Al-soc-MOF-1d$ towards prediction. (a) Construction of the atomistic model for the host/guest system. (b) Generation of the training datasets using ab initio molecular dynamics simulations. (c) Training and validation of the MLP using a continuous neural network. (d) External validation of the trained MLP with its implementation in molecular dynamics simulations and (e) MLP-molecular dynamics and MLP-Monte Carlo predictions.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 13,
+         "type": "footer",
+         "bbox": [
+          87,
+          1565,
+          130,
+          1583
+         ],
+         "content": "5296",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 14,
+         "type": "footer",
+         "bbox": [
+          145,
+          1565,
+          387,
+          1585
+         ],
+         "content": "Chem. Sci., 2024, 15, 5294–5302",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 15,
+         "type": "footer",
+         "bbox": [
+          650,
+          1564,
+          1157,
+          1587
+         ],
+         "content": "© 2024 The Author(s). Published by the Royal Society of Chemistry",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        }
+       ],
+       "page_size": {
+        "h": 1625,
+        "w": 1241
+       },
+       "merge_content_from_pre_page": false
+      },
+      {
+       "page_num": 3,
+       "blocks": [
+        {
+         "idx": 1,
+         "type": "header",
+         "bbox": [
+          87,
+          49,
+          207,
+          69
+         ],
+         "content": "Edge Article",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 2,
+         "type": "header",
+         "bbox": [
+          987,
+          49,
+          1154,
+          69
+         ],
+         "content": "Chemical Science",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 3,
+         "type": "text",
+         "bbox": [
+          86,
+          102,
+          612,
+          421
+         ],
+         "content": "Concurrently, the accuracy of the fitted MLP was validated using the separate validation dataset (500 data points), assessing the performance and reliability of the MLP. The next step consisted of implementing the derived MLP in MD simulations to externally validate its reliability to describe the preferential location/distribution of $H _ {2}$ in the Al-soc-MOF-1d (Fig. 1d). Finally, the robustness of this MLP was challenged via its integration into a Monte Carlo (MC) scheme to predict the $H _ {2}$ adsorption isotherm of Al-soc-MOF-1d in the low-pressure region and up to 0.4 bar that was further compared to the corresponding newly collected experimental data. Complementary MLP-MD simulations further enabled $H _ {2}$ transport to be anticipated (Fig. 1e) in this MOF.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 4,
+         "type": "title",
+         "bbox": [
+          86,
+          461,
+          507,
+          484
+         ],
+         "content": "MLP derivation using a neural network algorithm",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 5,
+         "type": "text",
+         "bbox": [
+          86,
+          495,
+          612,
+          865
+         ],
+         "content": "Fig. 2a shows representative $H _ {2}$ loaded Al-soc-MOF-1d structures obtained by AIMD for the different considered gas uptakes. These structures are used in the subsequent dataset preparation. Fig. 2b shows the loss function over the training steps with an associated RMSE of energy lower than 0.10 meV per atom (Fig. 2c). To assess the accuracy of the so-trained MLP, 500 configurations were selected from the training dataset resulting in an associated RMSE of energy (force) of 0.08 meV per atom (0.02 eV $\\AA^{-1}$) (Fig. 2d and e). We further randomly chose 500 configurations from the validation dataset also leading to a very low RMSE of 0.04 meV per atom. Notably, all these RMSE values for energy closely approach the convergence energy criteria generally applied in quantum calculations.$^{60}$ As shown in Fig. 2d, e, S1 and S2,$^{\\dagger}$ the linear correlation between the MLP-predicted energies/forces and",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 6,
+         "type": "text",
+         "bbox": [
+          630,
+          101,
+          1156,
+          248
+         ],
+         "content": "AIMD-calculated values is excellent, with R-squared values exceeding 0.99 for both training and validation tests. Therefore, the MLP demonstrates its ability to accurately predict energies across the entire energy range of the training and validation dataset, achieving satisfactory accuracy when compared to quantum calculations.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 7,
+         "type": "title",
+         "bbox": [
+          630,
+          287,
+          1003,
+          310
+         ],
+         "content": "MLP validation throughout MD simulations",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 8,
+         "type": "text",
+         "bbox": [
+          630,
+          321,
+          1156,
+          865
+         ],
+         "content": "MD simulations implementing the derived MLP were further performed to explore the average distribution of $H _ {2}$ in the pores of Al-soc-MOF-1d. Fig. 3a reports the energy fluctuation of the $24H _ {2}@Al$-soc-MOF-1d system over a 3 ns-long NVT MLP-MD simulation conducted first at very low temperature (10 K). Illustrative snapshots (Fig. 3a, bottom) selected over the MLP-MD trajectory show that $H _ {2}$ molecules remain mostly located next to the MOF pore wall, privileging interactions with the inorganic nodes (Fig. 3b). Analysis of the radial distribution function (RDF) calculated for the Al-OMS/$H _ {2}$ pair revealed a preferential interaction between the guest molecule and the Al-OMS with an average separating distance of $\\sim2.7$ Å that aligns with that derived from the AIMD simulations conducted at the same temperature. Interestingly, this geometric adsorption feature is in excellent agreement with the conclusions drawn from the DFT-geometry optimized $H _ {2}$@Al-soc-MOF-1d structure at 0 K, associated with Al-OMS/$H _ {2}$ separating distance of $2.7\\ Å$ and $H _ {2}$ binding energy of -7.1 kJ mol$^{-1}$. Notably, the overall MLP-MD and AIMD-derived RDF profiles for the Al-OMS/$H _ {2}$ pair match well (Fig. 3b). Indeed apart from the reproduction of the first sharp and intense RDF peak, MLP-MD simulations enable the low intensity peaks to",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 9,
+         "type": "figure",
+         "bbox": [
+          160,
+          919,
+          1076,
+          1423
+         ],
+         "content": "The image shows a scientific figure with six panels (a-e) illustrating the training of a machine learning model for predicting molecular properties. Panel a depicts three molecular structures with increasing hydrogen loading. Panel b displays a loss curve during training. Panels c and d compare MLP energy and force predictions to DFT calculations, showing RMSE values and scatter plots. Panel e presents a correlation between MLP and DFT forces.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": "https://sce-test.oss-cn-shanghai.aliyuncs.com/261127164431480_6821_70547d3c7ddb2ef820cd4cdba1cfcdba/imgs/image3-2.jpg"
+        },
+        {
+         "idx": 10,
+         "type": "figure_caption",
+         "bbox": [
+          84,
+          1434,
+          1158,
+          1518
+         ],
+         "content": "Fig. 2 MLP derivation for $H _ {2}@Al-soc-MOF-1d$. (a) Illustration of the $H _ {2}@Al-soc-MOF-1d$ host–guest model systems with different $H _ {2}$ loading (from 8 to 134 molecules per unit cell) selected for the generation of the training/validation data points by AIMD simulations. (b) Variation of the loss function over the training loops. (c) Training RMSE of energy and force changes over the training loops. (d and e) Training test with randomly 500 selected configurations from the training datasets (detailed information can be found in the Computational methods section).",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 11,
+         "type": "footer",
+         "bbox": [
+          85,
+          1564,
+          591,
+          1587
+         ],
+         "content": "© 2024 The Author(s). Published by the Royal Society of Chemistry",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 12,
+         "type": "footer",
+         "bbox": [
+          855,
+          1564,
+          1100,
+          1585
+         ],
+         "content": "Chem. Sci., 2024, 15, 5294–5302",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 13,
+         "type": "footer",
+         "bbox": [
+          1111,
+          1565,
+          1153,
+          1583
+         ],
+         "content": "5297",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        }
+       ],
+       "page_size": {
+        "h": 1625,
+        "w": 1241
+       },
+       "merge_content_from_pre_page": false
+      },
+      {
+       "page_num": 4,
+       "blocks": [
+        {
+         "idx": 1,
+         "type": "header",
+         "bbox": [
+          87,
+          49,
+          255,
+          69
+         ],
+         "content": "Chemical Science",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 2,
+         "type": "header",
+         "bbox": [
+          1034,
+          50,
+          1154,
+          69
+         ],
+         "content": "Edge Article",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 3,
+         "type": "figure",
+         "bbox": [
+          186,
+          98,
+          1061,
+          710
+         ],
+         "content": "The image displays four graphs labeled a-d, showing total energy over time, radial distribution functions (g(r)), temperature-dependent g(r) curves, and a plot of ln(D^2) vs. 1000/T.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": "https://sce-test.oss-cn-shanghai.aliyuncs.com/261127164431480_6821_70547d3c7ddb2ef820cd4cdba1cfcdba/imgs/image4-2.jpg"
+        },
+        {
+         "idx": 4,
+         "type": "figure_caption",
+         "bbox": [
+          85,
+          720,
+          1158,
+          887
+         ],
+         "content": "Fig. 3 MLP-MD validation/prediction for $H _ {2}@Al-soc-MOF-1d$ (a) Energy fluctuation (up) and corresponding representative snapshots (bottom) of the MLP-MD for $24H _ {2}@Al-soc-MOF-1d$ at 10 K. $H _ {2}$ molecules are depicted in green spheres, the color code for the rest of the MOF atoms is the same as in Fig. 2. (b) Radial distribution functions (RDFs) calculated for the Al-OMS/$H _ {2}$ pair by MLP-MD (light-blue) and AlMD (red) both performed at 10 K. The dashed line, located at approximately 2.7 Å, corresponds to the equilibrium Al-$H _ {2}$ distance obtained in the DFT-geometry optimized structure (0 K). The inset delivers an illustration of these preferential interactions between $H _ {2}$ and the Al-OMS site. (c) RDFs calculated for the Al-OMS/$H _ {2}$ pair by MLP-MD simulations conducted at various temperatures (55, 66, 77, and 80 K, respectively). (d) Arrhenius plot of the self-diffusion for $H _ {2}$ simulated by MLP-MD simulations (see Fig. S5† for the associated MLP-MD simulated mean-squared displacements (MSD) plotted as a function of time).",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 5,
+         "type": "text",
+         "bbox": [
+          86,
+          942,
+          611,
+          1509
+         ],
+         "content": "be captured at 3.5 and 4.2 Å corresponding to the interactions between $H _ {2}$ and the two other Al atoms present in the same oxo-centered trimer as well as additional peaks within the 5 to 7 Å range assigned to the interactions between $H _ {2}$ and the Al atoms present in the neighboring oxo-centered trimers. The contribution in the range of 8.5–9.5 Å is associated with the distance between $H _ {2}$ and the most distant oxo-centered trimer in the periodic unit cell. This overall observation demonstrates unambiguously that the trained MLP successfully captures the quantum-derived structuring of $H _ {2}$ in the MOF pores as shown by an excellent reproduction of all RDF peak positions, widths and heights for the Al-OMS/$H _ {2}$ pair. Complementary MLP-MD simulations were performed to examine the transferability of MLP to a wider temperature range from 10 K to 80 K. Exami-nations of the energy evolution of the MD runs over the MD trajectories show that the integrity of the MOF framework is maintained and the Al-soc-MOF-1d and $H _ {2}$ interactions are well described within the overall temperature range (Fig. S3†). Analysis of the RDF plotted for the Al-OMS/$H _ {2}$ pair at different temperatures (Fig. 3c) shows that the intensity of the first main peak decreases as the temperature increases accompanied by a tiny shift towards longer separating distance. This observa-tion is in line with a faster mobility of $H _ {2}$ within the MOF pores.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 6,
+         "type": "text",
+         "bbox": [
+          630,
+          943,
+          1156,
+          1286
+         ],
+         "content": "as temperature increases. This highlights that at lower temperature $H _ {2}$ molecules are much more localized next to the Al-OMS, which are the primary adsorption sites of this MOF. At higher temperature $H _ {2}$ molecules become more mobile and tend to distribute at longer distance to the Al-OMS. This behavior is in line with a relatively moderate binding energy $(-7.1\\;\\mathrm{kJ}\\;\\mathrm{mol}^{-1})$ that prevents the maintenance of a strong coordination of $H _ {2}$ towards the OMS once the thermal vibration increases. Furthermore, static analysis of the adsorption positions of $H _ {2}$ molecules validates the reliability of our MLP in accurately describing the $H _ {2}$ adsorption properties at various temperatures. This confirms the MLP's ability to capture the temperature-dependent behavior of $H _ {2}$ within the MOF system.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 7,
+         "type": "text",
+         "bbox": [
+          630,
+          1290,
+          1157,
+          1513
+         ],
+         "content": "This structural analysis highlights that the derived MLP achieves an accurate description of the overall $H _ {2}@Al-soc-MOF-1d$ interactions in a wide temperature range since it enables the temperature-dependent location of the guest to be finely captured in this MOF. Beyond this observation, the derivation of such a robust MLP paves the way towards the exploration of such complex host/guest systems at a longer timer scale (ns vs. ps scale) and lower computational cost (>1000 times faster) compared to AIMD simulations (cf. Fig. S4†). This is of key",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 8,
+         "type": "footer",
+         "bbox": [
+          87,
+          1566,
+          130,
+          1583
+         ],
+         "content": "5298",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 9,
+         "type": "footer",
+         "bbox": [
+          146,
+          1565,
+          387,
+          1585
+         ],
+         "content": "Chem. Sci., 2024, 15, 5294–5302",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 10,
+         "type": "footer",
+         "bbox": [
+          651,
+          1564,
+          1157,
+          1587
+         ],
+         "content": "© 2024 The Author(s). Published by the Royal Society of Chemistry",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        }
+       ],
+       "page_size": {
+        "h": 1625,
+        "w": 1241
+       },
+       "merge_content_from_pre_page": false
+      },
+      {
+       "page_num": 5,
+       "blocks": [
+        {
+         "idx": 1,
+         "type": "header",
+         "bbox": [
+          86,
+          49,
+          208,
+          70
+         ],
+         "content": "Edge Article",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 2,
+         "type": "header",
+         "bbox": [
+          987,
+          49,
+          1154,
+          69
+         ],
+         "content": "Chemical Science",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 3,
+         "type": "figure",
+         "bbox": [
+          198,
+          102,
+          1047,
+          380
+         ],
+         "content": "The image shows a graph (a) with a line plot comparing H2 uptake percentages at different pressures using MLP-GCMC and experimental data. Two molecular structures (b) illustrate H2 binding probabilities at 0.05 bar and 0.4 bar, with increasing probability indicated by an arrow.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": "https://sce-test.oss-cn-shanghai.aliyuncs.com/261127164431480_6821_70547d3c7ddb2ef820cd4cdba1cfcdba/imgs/image5-2.jpg"
+        },
+        {
+         "idx": 4,
+         "type": "figure_caption",
+         "bbox": [
+          85,
+          391,
+          1157,
+          456
+         ],
+         "content": "Fig. 4 MLP-GCMC prediction. (a) Simulated $H _ {2}$ adsorption isotherms for Al-soc-MOF-1d (red symbols) vs. experimental volumetric measurements (blue symbols) at 77 K, ranging from 0.01 to 0.4 bar. (b) Simulated probability distribution of $H _ {2}$ at 0.05 (left) and 0.4 bar (right), respectively.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 5,
+         "type": "text",
+         "bbox": [
+          86,
+          510,
+          611,
+          579
+         ],
+         "content": "importance particularly for probing the guest diffusion in MOFs that operates at longer lengths and time scales than that accessible by AIMD simulations.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 6,
+         "type": "title",
+         "bbox": [
+          86,
+          615,
+          513,
+          638
+         ],
+         "content": "MLP molecular dynamics/Monte Carlo predictions",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 7,
+         "type": "text",
+         "bbox": [
+          86,
+          650,
+          612,
+          1267
+         ],
+         "content": "MLP-MD simulations were thus performed to explore the dynamics of $H _ {2}$ in Al-soc-MOF-1d at different temperatures. Fig. S5† shows that the resulting mean squared displacement (MSD) follows a linear time-dependence, signature of a Fickian diffusion regime. The self-diffusion coefficient $(D _ {\\mathrm{s}})$ for $H _ {2}$ was thus calculated for all temperatures using the Einstein-relation. Herein $D _ {s}$ of $H _ {2}$ at $77 ~ K$ is $1.5 \\times  10^{-9} ~ m^{2} ~ s^{-1}$ which is lower than the value previously reported for MOFs free of OMS sites, like MIL-53, MIL-47, and IRMOF, with $D _ {s}$ ranging from $5 \\times  10^{-9}$ to $5 \\times  10^{-8} ~ m^{2} ~ s^{-1}$ at 77 K as evaluated by both force field molecular dynamics simulations,$^{47,61,62}$ and quasi-elastic neutron scattering experiments.$^{47}$ Fig. 3d reports the Arrhenius plot for $D _ {s}$ associated with an activation energy of $3.3 ~ kJ ~ mol^{-1}$. This energetic value is higher than that simulated for the MOFs free of OMS sites i.e., MIL-53 ($1.25 ~ kJ ~ mol^{-1}$),$^{47}$ MIL-47 ($0.68 ~ kJ ~ mol^{-1}$),$^{47}$ IRMOF-1 ($2.55 ~ kJ ~ mol^{-1}$),$^{61}$ IRMOF-8 ($2.10 ~ kJ ~ mol^{-1}$),$^{61}$ and IRMOF-18 ($3.09 ~ kJ ~ mol^{-1}$)$^{61}$ Interestingly it falls within the same range of values reported previously for zeolite NaX ($4.0 ~ kJ ~ mol^{-1}$) by experiments where $H _ {2}$ can also interact with the extra-framework cation $Na^{+}$.$^{63}$ Both slower self-diffusion coefficient and higher activation energy predicted for Al-soc-MOF-1d compared to other MOFs mentioned above are in line with the specific interactions between $H _ {2}$ and Al-OMS that tend to retain more $H _ {2}$ localized around the inorganic node and indeed slow down its diffusivity.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 8,
+         "type": "text",
+         "bbox": [
+          85,
+          1272,
+          612,
+          1519
+         ],
+         "content": "Finally, the MLP was implemented in a Grand-Canonical Monte Carlo (GCMC) scheme to predict the adsorption isotherm of $H _ {2}$ in Al-soc-MOF-1d at 77 K. As stated above, this is a great challenge for the MOF community working in the field of adsorption to accurately predict the adsorption isotherm at very low pressure for a MOF containing OMS.$^{31}$ Herein the MLP-GCMC simulations were performed at 77 K for pressure ranging from 0.01 bar to 0.4 bar. The resulting MLP-GCMC simulated adsorption isotherm is reported in Fig. 4a. To gain more insights into the adsorption mechanism in play, we also",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 9,
+         "type": "text",
+         "bbox": [
+          630,
+          511,
+          1156,
+          1028
+         ],
+         "content": "analyzed the probability distribution of $H _ {2}$ at 0.05 bar and 0.4 bar, as shown in Fig. 4b. In these snapshots, the red and blue regions are associated with high and low probability to find $H _ {2}$ respectively. At very low pressure (0.05 bar), these plots confirm that $H _ {2}$ molecules preferentially adsorb in the vicinity of the Al-OMS. At higher pressure (0.4 bar), more $H _ {2}$ molecules are adsorbed, and these additional molecules occupy less energetically favorable adsorption sites in the pores especially in the center of the cages resulting in a more homogeneous adsorption pattern. To validate these GCMC simulations, the Al-socMOF-1d sample was synthesized and fully activated prior to collecting its $H _ {2}$ adsorption isotherm (see the ESI for details Fig. S6†). The very good agreement obtained between the MLP-GCMC calculated and the experimental $H _ {2}$ adsorption isotherms delivers a strong confirmation that the derived MLP accurately describes the interactions between $H _ {2}$ and Al-OMS that dominate the initial stage of adsorption. This conclusion is also supported by the simulated adsorption enthalpy at low coverage of $-7.5  kJ mol^{-1}$ which is in line with the experimental value reported previously for the In-soc-MOF ($-6.5  kJ mol^{-1}$)$^{56}$ as well as the DFT-derived binding energy ($-7.1  kJ mol^{-1}$).",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 10,
+         "type": "title",
+         "bbox": [
+          631,
+          1074,
+          800,
+          1102
+         ],
+         "content": "Conclusions",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 11,
+         "type": "text",
+         "bbox": [
+          630,
+          1123,
+          1156,
+          1517
+         ],
+         "content": "In summary, we derived a MLP first trained from a set of trajectories generated by ab initio molecular dynamics simulations to accurately describe the interaction between $H _ {2}$ and Al-soc-MOF-1d containing Al-OMS. A preliminary validation in terms of $H _ {2}$ binding mode and temperature dependent $H _ {2}$ distribution, was achieved by means of MLP-MD simulations performed at temperature ranging from 10 K to 80 K. MLP-MD and MLP-GCMC simulations were further conducted at 77 K to gain an unprecedented microscopic insight into the thermodynamics adsorption and dynamics of $H _ {2}$ in this MOF. This high-accuracy molecular simulation approach was validated by a good agreement between the predicted MLP-GCMC $H _ {2}$ adsorption isotherm and the corresponding experimental data collected on a well-activated Al-soc-MOF-1d sample. Decisively, such a derived MLP overcomes the limitations of generic force fields that inaccurately the interactions between small",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 12,
+         "type": "footer",
+         "bbox": [
+          85,
+          1564,
+          591,
+          1587
+         ],
+         "content": "© 2024 The Author(s). Published by the Royal Society of Chemistry",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 13,
+         "type": "footer",
+         "bbox": [
+          855,
+          1564,
+          1099,
+          1585
+         ],
+         "content": "Chem. Sci., 2024, 15, 5294–5302",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 14,
+         "type": "footer",
+         "bbox": [
+          1110,
+          1566,
+          1153,
+          1583
+         ],
+         "content": "5299",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        }
+       ],
+       "page_size": {
+        "h": 1625,
+        "w": 1241
+       },
+       "merge_content_from_pre_page": false
+      },
+      {
+       "page_num": 6,
+       "blocks": [
+        {
+         "idx": 1,
+         "type": "header",
+         "bbox": [
+          88,
+          50,
+          254,
+          68
+         ],
+         "content": "Chemical Science",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 2,
+         "type": "header",
+         "bbox": [
+          1034,
+          50,
+          1153,
+          69
+         ],
+         "content": "Edge Article",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 3,
+         "type": "text",
+         "bbox": [
+          86,
+          102,
+          611,
+          420
+         ],
+         "content": "molecules and MOFs with OMS that has hampered so far accurate prediction on MOFs with OMS for diverse adsorption-related applications. This first MLP related to $H _ {2}@MOF-OMS$ is of utmost importance since $H _ {2}$ is known to be highly polarizable, this phenomenon being accurately described by quantum mechanics. Beyond gaining an in-depth understanding of the MOF-OMS/$H _ {2}$ interactions to further develop advanced MOFs for efficient $H _ {2}$ storage, this computational strategy is expected to be more systematically applied for predicting the adsorption properties of many existing MOFs with OMS. More specifically for $H _ {2}$, the future direction might consider the development of MLPs from path integral AIMD to consider nuclear quantum effects of this complex molecule.$^{41,64,65}$",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 4,
+         "type": "title",
+         "bbox": [
+          86,
+          469,
+          419,
+          501
+         ],
+         "content": "Computational methods",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 5,
+         "type": "title",
+         "bbox": [
+          86,
+          511,
+          232,
+          531
+         ],
+         "content": "DFT calculations",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 6,
+         "type": "text",
+         "bbox": [
+          85,
+          544,
+          612,
+          1334
+         ],
+         "content": "A unit cell of Al-soc-MOF-1d with the lattice parameter $a = b = c = 21.67 \\, \\AA$ and $\\alpha = \\beta = \\gamma = 90^{\\circ}$ was loaded with different $H _ {2}$ adsorption loading ranging from 0.31%wt to 5.25 wt%. All the training and validation data-sets were generated by AIMD using the Vienna Ab initio simulation package (VASP) with projector augmented wave (PAW) pseudopotential.$^{66,67}$ The generalized gradient approximation (GGA) with Perdew-Burke-Ernzerhof (PBE) functionals was used to describe the exchange-correlation interaction of the electrons.$^{68}$ To account for the non-local, long-range electron corrections, Grimme empirical dispersion corrections (DFT-D3 method) were adopted in all DFT calculations.$^{69}$ This DFT-D method has been demonstrated to accurately describe the $H _ {2}$ adsorption in MOF-74 and its analogues $\\{M _ {2}(DHFUMA) [M = Mg, Fe, Co, Ni, Zn]\\}$ containing OMS.$^{50-52}$ The Kohn-Sham orbitals (wave functions) were expanded in a plane-wave basis set with a cut-off energy of 480 eV. The Brillouin zone was limited to the $\\Gamma$ point. For geometry optimization at 0 K, the overall $H _ {2}@Al-soc-MOF-1d$ systems were fully relaxed until both the energy and force reached the convergence criteria of $10^{-5}$ eV and 0.01 eV Å$^{-1}$, respectively. These geometry optimized configurations served as the initial stage for the AIMD simulations. All AIMD simulations were performed in the canonical ensemble (NVT) with the Nosé-Hoover thermostat to control the temperatures from 10 K to 100 K. A timestep of 0.5 fs was employed to integrate the equations of motion.$^{70}$ The datasets used for test and validation are both 500 data points. The validation dataset is randomly selected from the training data while the test dataset comes from new AIMD simulations performed at 77 K ($24H _ {2}$ per unit-cell). Detailed information and corresponding data can be found in Table S1† and a separate dataset link containing all relevant data on the Zenodo website.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 7,
+         "type": "title",
+         "bbox": [
+          87,
+          1389,
+          234,
+          1408
+         ],
+         "content": "MLP calculations",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 8,
+         "type": "text",
+         "bbox": [
+          85,
+          1421,
+          612,
+          1519
+         ],
+         "content": "The DeepMD-kit package was employed to train MLPs from the configurations generated by quantum calculations (including DFT-optimization and AIMD simulations at different temperatures). The training process involves optimizing the parameters",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 9,
+         "type": "text",
+         "bbox": [
+          629,
+          101,
+          1155,
+          147
+         ],
+         "content": "in both the filter and fitting NNs to minimize the dimensionless loss function:",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 10,
+         "type": "equation",
+         "bbox": [
+          775,
+          157,
+          1009,
+          208
+         ],
+         "content": "L=\\frac{P_{\\rm e}}{N}|\\Delta E|^{2}+\\frac{P_{\\rm f}}{3N}\\sum_{i}|\\Delta f _{i}|^{2}",
+         "format": "latex",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 11,
+         "type": "text",
+         "bbox": [
+          630,
+          225,
+          1157,
+          396
+         ],
+         "content": "where $\\left|\\Delta E\\right|^{2}$ and $\\left|\\Delta f _ {i}\\right|^{2}$ represent the root mean square errors (RMSEs) of the energy and force, respectively. These errors quantify the discrepancies between the predicted values and the reference values obtained from the DFT calculations. $P _ {e}$ and $P _ {f}$ act as perfectors during the training process, which are functions of the dynamic loss function and continuously adapt during the optimization of the NNs.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 12,
+         "type": "text",
+         "bbox": [
+          630,
+          400,
+          1157,
+          771
+         ],
+         "content": "In this work, the cutoff radius $(r _ {\\mathrm{cut}})$ for neighbor searching was set to 7.9 Å, and the smoothing starts at 3.1 Å $(r _ {\\mathrm{cut\\ _ smth}})$. These values were set according to the pore size of Al-soc-MOF-1d. The maximum number of neighbor atoms (sel) within the radius cutoff was set to [70, 80, 80, 80, 90, 80] for different types $[\\mathrm{Al}^{\\mathrm{''}},\\mathrm{O}^{\\mathrm{''}},\\mathrm{C}^{\\mathrm{''}},\\mathrm{H}^{\\mathrm{''}},\\mathrm{H} _ {2}^{\\mathrm{''}},\\mathrm{N}^{\\mathrm{''}}]$ respectively. The size of the filter NNs (neuron) and fitting NNs (fitting _ net: neuron) was chosen as $\\{25, 50, 100\\}$ and $\\{240, 240, 240\\}$, respectively. To control the training process, the decay _ rate and decay _ steps were set to 0.95 and 5000 respectively. The initial values of perfectors $P _ {-e}$ (start _ pref _ e) and $P _ {-f}$ (start _ pref _ f) in the loss function were set to 0.02 and 1000 respectively. The learning rate (start _ lr) starts at 0.001 and decreases exponentially over the training process. Further, the Adam stochastic gradient descent method was adopted for the training process.$^{58,71}$",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 13,
+         "type": "title",
+         "bbox": [
+          630,
+          801,
+          813,
+          823
+         ],
+         "content": "MLP-MD simulations",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 14,
+         "type": "text",
+         "bbox": [
+          629,
+          835,
+          1156,
+          956
+         ],
+         "content": "The trained-MLP was implemented into a MD scheme with the MLP executed using the DeepMD-kit interface to the LAMMPS code.$^{72}$ These MD simulations were carried out in the NVT thermostat ensemble using a timestep of 0.5 fs, and the duration of the MD simulations is at the ns-level.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 15,
+         "type": "title",
+         "bbox": [
+          630,
+          988,
+          837,
+          1009
+         ],
+         "content": "MLP-GCMC simulations",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 16,
+         "type": "text",
+         "bbox": [
+          630,
+          1021,
+          1157,
+          1291
+         ],
+         "content": "The trained-MLP was implemented in a MC scheme using an in-house developed MC code in conjunction with the LAMMPS program.$^{72}$ For the GCMC simulations performed at 77 K, a series of random moves for $H _ {2}$ including insertion (30%), deletion (30%), translation (20%), and rotation (20%) were considered. The acceptance or rejection of these moves was determined by calculating the Boltzmann probability of different configurations. Additionally, the potential energy functions for different positions and orientations of gas molecules were considered to determine the probability density of gas molecules at various adsorption sites.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 17,
+         "type": "title",
+         "bbox": [
+          630,
+          1322,
+          938,
+          1353
+         ],
+         "content": "Experimental methods",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 18,
+         "type": "title",
+         "bbox": [
+          629,
+          1361,
+          936,
+          1385
+         ],
+         "content": "MOF synthesis and characterization",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 19,
+         "type": "text",
+         "bbox": [
+          630,
+          1396,
+          1157,
+          1519
+         ],
+         "content": "A mixture of $AlCl _ {3}\\cdot 6H _ {2}O$ (13 mg, 0.054 mmol) and 3,30,5,50-azobenzenetetracarboxylic acid (10 mg, 0.028 mmol) was dissolved in N,N-dimethylformamide (DMF) (2 mL), acetonitrile $\\mathrm{(CH _ {3}CN)}$ (2 mL), and acetic acid (1 mL). The solution was carefully transferred into Pyrex vial with phenolic cap lined with",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 20,
+         "type": "footer",
+         "bbox": [
+          87,
+          1564,
+          390,
+          1586
+         ],
+         "content": "5300 | Chem. Sci., 2024, 15, 5294–5302",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 21,
+         "type": "footer",
+         "bbox": [
+          650,
+          1564,
+          1157,
+          1587
+         ],
+         "content": "© 2024 The Author(s). Published by the Royal Society of Chemistry",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        }
+       ],
+       "page_size": {
+        "h": 1625,
+        "w": 1241
+       },
+       "merge_content_from_pre_page": false
+      },
+      {
+       "page_num": 7,
+       "blocks": [
+        {
+         "idx": 1,
+         "type": "header",
+         "bbox": [
+          87,
+          50,
+          207,
+          69
+         ],
+         "content": "Edge Article",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 2,
+         "type": "header",
+         "bbox": [
+          986,
+          49,
+          1154,
+          69
+         ],
+         "content": "Chemical Science",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 3,
+         "type": "text",
+         "bbox": [
+          85,
+          101,
+          612,
+          396
+         ],
+         "content": "polytetrafluoroethylene (PTFE). The vial was then placed in a pre-heated oven at $150\\ °C$ for duration of 3 days, resulting in the formation of pure orange crystals. The as-synthesized crystals were washed 3 times with DMF (10 mL). Subsequently, the crystal solution was exchanged with acetonitrile (10 mL) for 6 days in a $65\\ °C$ oven. The final product, Al-soc-MOF-1d, was activated under vacuum after $240\\ °C$ activation for 12 h (Fig. S6†). Low pressure gas adsorption measurements for $H _ {2}$ were performed on a 3-Flex surface characterization analyzer (Micromeritics) at relative pressures up to 1 bar. The temperature bath for the $H _ {2}$ sorption was controlled using liquid nitrogen at 77 K.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 4,
+         "type": "title",
+         "bbox": [
+          87,
+          430,
+          301,
+          461
+         ],
+         "content": "Data availability",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 5,
+         "type": "text",
+         "bbox": [
+          85,
+          479,
+          612,
+          626
+         ],
+         "content": "Additional data can be found in the ESI.$^{\\dagger}$ The derived MLP potential and related data can be found at https://doi.org/10.5281/zenodo.10686480. This link includes the DFT calculation input files, all the AIMD simulation datasets, the MLP training input, the final trained MLP file, as well as the MLP-GCMC simulation scripts.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 6,
+         "type": "title",
+         "bbox": [
+          85,
+          659,
+          372,
+          689
+         ],
+         "content": "Author contributions",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 7,
+         "type": "text",
+         "bbox": [
+          85,
+          708,
+          612,
+          855
+         ],
+         "content": "M. E. and G. M. designed the research. S. L. carried out the DFT calculations, D. F. performed the MLP training and MLP-MD simulations. R. D. realized the MLP-GCMC simulations. S. B. synthesized the MOF sample, M. B. and P. B. performed the adsorption measurements. All authors participated in the writing of the manuscript. M. E. and G. M. supervised the research.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 8,
+         "type": "title",
+         "bbox": [
+          86,
+          887,
+          359,
+          918
+         ],
+         "content": "Conflicts of interest",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 9,
+         "type": "text",
+         "bbox": [
+          86,
+          937,
+          365,
+          960
+         ],
+         "content": "There are no conflicts to declare.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 10,
+         "type": "title",
+         "bbox": [
+          85,
+          994,
+          358,
+          1025
+         ],
+         "content": "Acknowledgements",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 11,
+         "type": "text",
+         "bbox": [
+          84,
+          1043,
+          612,
+          1140
+         ],
+         "content": "The computational work was performed using HPC resources from GENCI-CINES (Grant A0140907613) and financial support was from KAUST-ARAMCO grant (RGC/3/4530-01) and KAUST-grant (CNRS-ORA-2022-5170.2).",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 12,
+         "type": "title",
+         "bbox": [
+          87,
+          1174,
+          240,
+          1201
+         ],
+         "content": "References",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 13,
+         "type": "reference",
+         "bbox": [
+          85,
+          1216,
+          620,
+          1527
+         ],
+         "content": "",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 14,
+         "type": "text",
+         "bbox": [
+          93,
+          1220,
+          612,
+          1268
+         ],
+         "content": "1 H. Li, M. Eddaoudi, M. O'Keeffe and O. M. Yaghi, Nature, 1999, 402, 276–279.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 15,
+         "type": "text",
+         "bbox": [
+          93,
+          1271,
+          611,
+          1318
+         ],
+         "content": "2 O. M. Yaghi, M. O'Keeffe, N. W. Ockwig, H. K. Chae, M. Eddaoudi and J. Kim, Nature, 2003, 423, 705–714.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 16,
+         "type": "text",
+         "bbox": [
+          93,
+          1321,
+          612,
+          1367
+         ],
+         "content": "3 H. Furukawa, K. E. Cordova, M. O'Keeffe and O. M. Yaghi, Science, 2013, 341, 1230444.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 17,
+         "type": "text",
+         "bbox": [
+          93,
+          1370,
+          612,
+          1418
+         ],
+         "content": "4 M. Eddaoudi, J. Kim, N. Rosi, D. Vodak, J. Wachter, M. O'Keeffe and O. M. Yaghi, Science, 2002, 295, 469–472.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 18,
+         "type": "text",
+         "bbox": [
+          92,
+          1421,
+          612,
+          1467
+         ],
+         "content": "5 G. Maurin, C. Serre, A. Cooper and G. Férey, Chem. Soc. Rev., 2017, 46, 3104–3107.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 19,
+         "type": "text",
+         "bbox": [
+          92,
+          1471,
+          612,
+          1519
+         ],
+         "content": "6 M. Ding, R. W. Flaig, H.-L. Jiang and O. M. Yaghi, Chem. Soc. Rev., 2019, 48, 2783–2828.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 20,
+         "type": "reference",
+         "bbox": [
+          625,
+          93,
+          1169,
+          1479
+         ],
+         "content": "",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 21,
+         "type": "text",
+         "bbox": [
+          636,
+          100,
+          1155,
+          146
+         ],
+         "content": "7 H.-F. Wang, L. Chen, H. Pang, S. Kaskel and Q. Xu, Chem. Soc. Rev., 2020, 49, 1414–1448.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 22,
+         "type": "text",
+         "bbox": [
+          637,
+          150,
+          1155,
+          197
+         ],
+         "content": "8 P. Behera, S. Subudhi, S. P. Tripathy and K. Parida, Coord. Chem. Rev., 2022, 456, 214392.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 23,
+         "type": "text",
+         "bbox": [
+          636,
+          200,
+          1157,
+          247
+         ],
+         "content": "9 B. Chen, N. W. Ockwig, A. R. Millward, D. S. Contreras and O. M. Yaghi, Angew. Chem., Int. Ed., 2005, 117, 4823–4827.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 24,
+         "type": "text",
+         "bbox": [
+          631,
+          250,
+          1157,
+          320
+         ],
+         "content": "10 Ü. Kökçam-Demir, A. Goldman, L. Esrafili, M. Gharib, A. Morsali, O. Weingart and C. Janiak, Chem. Soc. Rev., 2020, 49, 2751–2798.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 25,
+         "type": "text",
+         "bbox": [
+          631,
+          324,
+          1156,
+          371
+         ],
+         "content": "11 J. Ha, M. Jung, J. Park, H. Oh and H. R. Moon, ACS Appl. Mater. Interfaces, 2022, 14, 30946–30951.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 26,
+         "type": "text",
+         "bbox": [
+          631,
+          374,
+          1157,
+          470
+         ],
+         "content": "12 R. L. Siegelman, T. M. McDonald, M. I. Gonzalez, J. D. Martell, P. J. Milner, J. A. Mason, A. H. Berger, A. S. Bhown and J. R. Long, J. Am. Chem. Soc., 2017, 139, 10526–10538.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 27,
+         "type": "text",
+         "bbox": [
+          631,
+          474,
+          1157,
+          594
+         ],
+         "content": "13 J. W. Yoon, H. Chang, S.-J. Lee, Y. K. Hwang, D.-Y. Hong, S.-K. Lee, J. S. Lee, S. Jang, T.-U. Yoon, K. Kwac, Y. Jung, R. S. Pillai, F. Faucher, A. Vimont, M. Daturi, G. Férey, C. Serre, G. Maurin, Y.-S. Bae and J.-S. Chang, Nat. Mater., 2017, 16, 526–531.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 28,
+         "type": "text",
+         "bbox": [
+          631,
+          598,
+          1157,
+          669
+         ],
+         "content": "14 Y. Liu, J. F. Eubank, A. J. Cairns, J. Eckert, V. C. Kravtsov, R. Luebke and M. Eddaoudi, Angew. Chem., Int. Ed., 2007, 119, 3342–3347.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 29,
+         "type": "text",
+         "bbox": [
+          632,
+          673,
+          1157,
+          794
+         ],
+         "content": "15 G. S. Seck, E. Hache, J. Sabathier, F. Guedes, G. A. Reigstad, J. Straus, O. Wolfgang, J. A. Ouassou, M. Askeland, I. Hjorth, H. Skjelbred, L. E. Andserson, S. Douguet, M. Villavicencio, J. Trüby, J. Brauer and C. Cabat, Renewable Sustainable Energy Rev., 2022, 167, 112779.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 30,
+         "type": "text",
+         "bbox": [
+          631,
+          798,
+          1157,
+          919
+         ],
+         "content": "16 H. Nazir, N. Muthuswamy, C. Louis, S. Jose, J. Prakash, M. E. Buan, C. Flox, S. Chavan, X. Shi, P. Kauranen, T. Kallio, G. Maia, K. Tammeveski, N. Lymperopoulos, E. Carcadea, E. Veziroglu, A. Iranzo and A. M. Kannan, Int. J. Hydrogen Energy, 2020, 45, 20693–20708.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 31,
+         "type": "text",
+         "bbox": [
+          630,
+          922,
+          1157,
+          970
+         ],
+         "content": "17 N. L. Rosi, J. Eckert, M. Eddaoudi, D. T. Vodak, J. Kim, M. O'Keeffe and O. M. Yaghi, Science, 2003, 300, 1127–1129.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 32,
+         "type": "text",
+         "bbox": [
+          631,
+          973,
+          1157,
+          1044
+         ],
+         "content": "18 D. E. Jaramillo, H. Z. H. Jiang, H. A. Evans, R. Chakraborty, H. Furukawa, C. M. Brown, M. Head-Gordon and J. R. Long, J. Am. Chem. Soc., 2021, 143, 6248–6256.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 33,
+         "type": "text",
+         "bbox": [
+          631,
+          1047,
+          1156,
+          1093
+         ],
+         "content": "19 A. Samanta, T. Furuta and J. Li, J. Chem. Phys., 2006, 125, 084714.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 34,
+         "type": "text",
+         "bbox": [
+          629,
+          1096,
+          1156,
+          1143
+         ],
+         "content": "20 M. Dixit, T. A. Maark and S. Pal, Int. J. Hydrogen Energy, 2011, 36, 10816–10827.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 35,
+         "type": "text",
+         "bbox": [
+          630,
+          1146,
+          1156,
+          1192
+         ],
+         "content": "21 M. Fischer, Microporous Mesoporous Mater., 2016, 219, 249–257.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 36,
+         "type": "text",
+         "bbox": [
+          630,
+          1196,
+          1157,
+          1269
+         ],
+         "content": "22 D. Antypov, A. Shkurenko, P. M. Bhatt, Y. Belmabkhout, K. Adil, A. Cadiau, M. Suyetin, M. Eddaoudi, M. J. Rosseinsky and M. S. Dyer, Nat. Commun., 2020, 11, 6099.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 37,
+         "type": "text",
+         "bbox": [
+          630,
+          1272,
+          1157,
+          1318
+         ],
+         "content": "23 V. Van Speybroeck, S. Vandenhaute, A. E. J. Hoffman and S. M. J. Rogge, Trends Chem., 2021, 3, 605–619.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 38,
+         "type": "text",
+         "bbox": [
+          630,
+          1321,
+          1156,
+          1367
+         ],
+         "content": "24 L.-C. Lin, K. Lee, L. Gagliardi, J. B. Neaton and B. Smit, J. Chem. Theory Comput., 2014, 10, 1477–1488.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 39,
+         "type": "text",
+         "bbox": [
+          631,
+          1371,
+          1159,
+          1469
+         ],
+         "content": "25 R. Mercado, B. Vlaisavljevich, L.-C. Lin, K. Lee, Y. Lee, J. A. Mason, D. J. Xiao, M. I. Gonzalez, M. T. Kapelewski, J. B. Neaton and B. Smit, J. Phys. Chem. C, 2016, 120, 12590–12604.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 40,
+         "type": "footer",
+         "bbox": [
+          84,
+          1564,
+          592,
+          1587
+         ],
+         "content": "© 2024 The Author(s). Published by the Royal Society of Chemistry",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 41,
+         "type": "footer",
+         "bbox": [
+          857,
+          1564,
+          1102,
+          1585
+         ],
+         "content": "Chem. Sci., 2024, 15, 5294–5302",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 42,
+         "type": "footer",
+         "bbox": [
+          1113,
+          1565,
+          1154,
+          1584
+         ],
+         "content": "5301",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        }
+       ],
+       "page_size": {
+        "h": 1625,
+        "w": 1241
+       },
+       "merge_content_from_pre_page": false
+      },
+      {
+       "page_num": 8,
+       "blocks": [
+        {
+         "idx": 1,
+         "type": "header",
+         "bbox": [
+          87,
+          49,
+          255,
+          69
+         ],
+         "content": "Chemical Science",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 2,
+         "type": "header",
+         "bbox": [
+          1033,
+          49,
+          1154,
+          70
+         ],
+         "content": "Edge Article",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 3,
+         "type": "reference",
+         "bbox": [
+          76,
+          94,
+          620,
+          1406
+         ],
+         "content": "",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 4,
+         "type": "text",
+         "bbox": [
+          85,
+          100,
+          613,
+          172
+         ],
+         "content": "26 J. Borycz, L.-C. Lin, E. D. Bloch, J. Kim, A. L. Dzubak, R. Maurice, D. Semrouni, K. Lee, B. Smit and L. Gagliardi, J. Phys. Chem. C, 2014, 118, 12230–12240.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 5,
+         "type": "text",
+         "bbox": [
+          85,
+          175,
+          612,
+          221
+         ],
+         "content": "27 A. Sirjoosingh, S. Alavi and T. K. Woo, J. Phys. Chem. C, 2010, 114, 2171–2178.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 6,
+         "type": "text",
+         "bbox": [
+          85,
+          225,
+          612,
+          295
+         ],
+         "content": "28 M. V. Parkes, H. Demir, S. L. Teich-McGoldrick, D. S. Sholl, J. A. Greathouse and M. D. Allendorf, Microporous Mesoporous Mater., 2014, 194, 190–199.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 7,
+         "type": "text",
+         "bbox": [
+          85,
+          299,
+          610,
+          346
+         ],
+         "content": "29 M. A. Addicoat, N. Vankova, I. F. Akter and T. Heine, J. Chem. Theory Comput., 2014, 10, 880–891.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 8,
+         "type": "text",
+         "bbox": [
+          85,
+          349,
+          610,
+          395
+         ],
+         "content": "30 S. L. Mayo, B. D. Olafson and W. A. Goddard III, J. Phys. Chem., 1990, 94, 8897–8909.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 9,
+         "type": "text",
+         "bbox": [
+          85,
+          399,
+          611,
+          471
+         ],
+         "content": "31 J. J. I. V. Perry, S. L. Teich-McGoldrick, S. T. Meek, J. A. Greathouse, M. Haranczyk and M. D. Allendorf, J. Phys. Chem. C, 2014, 118, 11685–11698.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 10,
+         "type": "text",
+         "bbox": [
+          85,
+          474,
+          611,
+          520
+         ],
+         "content": "32 L. Chen, L. Grajciar, P. Nachtigall and T. Düren, J. Phys. Chem. C, 2011, 115, 23074–23080.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 11,
+         "type": "text",
+         "bbox": [
+          85,
+          523,
+          611,
+          547
+         ],
+         "content": "33 J. Behler and M. Parrinello, Phys. Rev. Lett., 2007, 98, 146401.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 12,
+         "type": "text",
+         "bbox": [
+          84,
+          545,
+          608,
+          570
+         ],
+         "content": "34 M. Eckhoff and J. Behler, npj Comput. Mater., 2021, 7, 170.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 13,
+         "type": "text",
+         "bbox": [
+          85,
+          573,
+          612,
+          621
+         ],
+         "content": "35 S. K. Achar, J. J. Wardzala, L. Bernasconi, L. Zhang and J. K. Johnson, J. Chem. Theory Comput., 2022, 18, 3593–3606.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 14,
+         "type": "text",
+         "bbox": [
+          85,
+          624,
+          612,
+          694
+         ],
+         "content": "36 S. Vandenhaute, M. Cools-Ceuppens, S. DeKeyser, T. Verstraelen and V. Van Speybroeck, npj Comput. Mater., 2023, 9, 19.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 15,
+         "type": "text",
+         "bbox": [
+          85,
+          698,
+          612,
+          769
+         ],
+         "content": "37 B. Zheng, F. L. Oliveira, R. N. B. Ferreira, M. Steiner, H. Hamann, G. X. Gu and B. Luan, ACS Nano, 2023, 17, 5579–5587.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 16,
+         "type": "text",
+         "bbox": [
+          85,
+          772,
+          612,
+          819
+         ],
+         "content": "38 Y. Shaidu, A. Smith, E. Taw and B. J. Neaton, PRX Energy, 2023, 2, 023005.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 17,
+         "type": "text",
+         "bbox": [
+          85,
+          822,
+          612,
+          870
+         ],
+         "content": "39 P. Ying, T. Liang, K. Xu, J. Zhang, J. Xu, Z. Zhong and Z. Fan, ACS Appl. Mater. Interfaces, 2023, 15(30), 36412–36422.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 18,
+         "type": "text",
+         "bbox": [
+          86,
+          873,
+          612,
+          918
+         ],
+         "content": "40 D. Fan, A. Ozcan, P. Lyu and G. Maurin, Nanoscale, 2024, 16, 3438–3447.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 19,
+         "type": "text",
+         "bbox": [
+          85,
+          922,
+          612,
+          970
+         ],
+         "content": "41 R. Goeminne, L. Vanduyfhuys, V. Van Speybroeck and T. Verstraelen, J. Chem. Theory Comput., 2023, 19, 6313–6325.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 20,
+         "type": "text",
+         "bbox": [
+          85,
+          973,
+          612,
+          1043
+         ],
+         "content": "42 S. Mamone, J. Y.-C. Chen, R. Bhattacharyya, M. H. Levitt, R. G. Lawler, A. J. Horsewill, T. Rõöm, Z. Bačić and N. J. Turro, Coord. Chem. Rev., 2011, 255, 938–948.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 21,
+         "type": "text",
+         "bbox": [
+          86,
+          1046,
+          612,
+          1093
+         ],
+         "content": "43 T. F. Miller III and D. E. Manolopoulos, J. Chem. Phys., 2005, 122(18), 184503.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 22,
+         "type": "text",
+         "bbox": [
+          85,
+          1096,
+          611,
+          1143
+         ],
+         "content": "44 M. Khatua and P. K. Chattaraj, Phys. Chem. Chem. Phys., 2013, 15, 5588–5614.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 23,
+         "type": "text",
+         "bbox": [
+          85,
+          1146,
+          610,
+          1170
+         ],
+         "content": "45 J. Cao and G. A. Voth, J. Chem. Phys., 1994, 100, 5093–5105.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 24,
+         "type": "text",
+         "bbox": [
+          84,
+          1172,
+          610,
+          1218
+         ],
+         "content": "46 M. Wahiduzzaman, C. F. J. Walther and T. Heine, J. Chem. Phys., 2014, 141.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 25,
+         "type": "text",
+         "bbox": [
+          84,
+          1221,
+          612,
+          1292
+         ],
+         "content": "47 F. Salles, D. I. Kolokolov, H. Jobic, G. Maurin, P. L. Llewellyn, T. Devic, C. Serre and G. Ferey, J. Phys. Chem. C, 2009, 113, 7802–7812.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 26,
+         "type": "text",
+         "bbox": [
+          85,
+          1296,
+          612,
+          1342
+         ],
+         "content": "48 V. A. M. Gomes, J. A. Coelho, H. R. Peixoto and S. M. P. Lucena, Adsorption, 2015, 21, 25–35.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 27,
+         "type": "text",
+         "bbox": [
+          85,
+          1346,
+          611,
+          1395
+         ],
+         "content": "49 K. Lee, J. D. Howe, L.-C. Lin, B. Smit and J. B. Neaton, Chem. Mater., 2015, 27, 668–678.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 28,
+         "type": "reference",
+         "bbox": [
+          623,
+          94,
+          1170,
+          1430
+         ],
+         "content": "",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 29,
+         "type": "text",
+         "bbox": [
+          630,
+          100,
+          1156,
+          146
+         ],
+         "content": "50 H. Oh, I. Savchenko, A. Mavrandonakis, T. Heine and M. Hirscher, ACS Nano, 2014, 8, 761–770.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 30,
+         "type": "text",
+         "bbox": [
+          630,
+          150,
+          1157,
+          222
+         ],
+         "content": "51 M. Witman, S. Ling, A. Gladysiak, K. C. Stylianou, B. Smit, B. Slater and M. Haranczyk, J. Phys. Chem. C, 2017, 121, 1171–1181.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 31,
+         "type": "text",
+         "bbox": [
+          631,
+          225,
+          1157,
+          296
+         ],
+         "content": "52 T. Nguyen-Thuy, P. Le-Hoang, N. H. Vu, T. N.-M. Le, T. L. H. Doan, J.-L. Kuo, T. T. Nguyen, T. B. Phan and D. Nguyen-Manh, RSC Adv., 2020, 10, 43940–43949.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 32,
+         "type": "text",
+         "bbox": [
+          631,
+          300,
+          1157,
+          395
+         ],
+         "content": "53 D. Alezi, Y. Belmabkhout, M. Suyetin, P. M. Bhatt, L. J. Weseliński, V. Solovyeva, K. Adil, I. Spanopoulos, P. N. Trikalitis, A.-H. Emwas and M. Eddaoudi, J. Am. Chem. Soc., 2015, 137, 13308–13318.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 33,
+         "type": "text",
+         "bbox": [
+          630,
+          399,
+          1157,
+          471
+         ],
+         "content": "54 J. Möllmer, E. B. Celer, R. Luebke, A. J. Cairns, R. Staudt, M. Eddaoudi, M. J. M. Thommes and M. Materials, Microporous Mesoporous Mater., 2010, 129, 345–353.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 34,
+         "type": "text",
+         "bbox": [
+          631,
+          474,
+          1157,
+          544
+         ],
+         "content": "55 T. Pham, K. A. Forrest, A. Hogan, B. Tudor, K. McLaughlin, J. L. Belof, J. Eckert and B. Space, Cryst. Growth Des., 2015, 15, 1460–1471.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 35,
+         "type": "text",
+         "bbox": [
+          631,
+          548,
+          1157,
+          620
+         ],
+         "content": "56 A. J. Cairns, J. Eckert, L. Wojtas, M. Thommes, D. Wallacher, P. A. Georgiev, P. M. Forster, Y. Belmabkhout, J. Ollivier and M. Eddaoudi, Chem. Mater., 2016, 28, 7353–7361.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 36,
+         "type": "text",
+         "bbox": [
+          630,
+          623,
+          1156,
+          670
+         ],
+         "content": "57 B. Wang, X. Zhang, H. Huang, Z. Zhang, T. Yildirim, W. Zhou, S. Xiang and B. Chen, Nano Res., 2021, 14, 507–511.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 37,
+         "type": "text",
+         "bbox": [
+          631,
+          674,
+          1155,
+          720
+         ],
+         "content": "58 H. Wang, L. Zhang, J. Han and E. Weinan, Comput. Phys. Commun., 2018, 228, 178–184.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 38,
+         "type": "text",
+         "bbox": [
+          630,
+          723,
+          1155,
+          769
+         ],
+         "content": "59 L. Zhang, J. Han, H. Wang, R. Car and E. Weinan, Phys. Rev. Lett., 2018, 120, 143001.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 39,
+         "type": "text",
+         "bbox": [
+          631,
+          773,
+          1156,
+          843
+         ],
+         "content": "60 A. Jain, G. Hautier, C. J. Moore, S. P. Ong, C. C. Fischer, T. Mueller, K. A. Persson and G. Ceder, Comput. Mater. Sci., 2011, 50, 2295–2310.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 40,
+         "type": "text",
+         "bbox": [
+          630,
+          847,
+          1155,
+          893
+         ],
+         "content": "61 Q. Yang and C. Zhong, J. Phys. Chem. B, 2005, 109, 11862–11864.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 41,
+         "type": "text",
+         "bbox": [
+          630,
+          897,
+          1157,
+          944
+         ],
+         "content": "62 T. M. O. Popp, A. Z. Plantz, O. M. Yaghi and J. A. Reimer, ChemPhysChem, 2020, 21, 32–35.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 42,
+         "type": "text",
+         "bbox": [
+          630,
+          947,
+          1156,
+          970
+         ],
+         "content": "63 H. Jobic, J. Kärger and M. Bee, Phys. Rev. Lett., 1999, 82, 4260.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 43,
+         "type": "text",
+         "bbox": [
+          631,
+          973,
+          1157,
+          1043
+         ],
+         "content": "64 M. Bocus, R. Goeminne, A. Lamaire, M. Cools-Ceuppens, T. Verstraelen and V. Van Speybroeck, Nat. Commun., 2023, 14, 1008.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 44,
+         "type": "text",
+         "bbox": [
+          630,
+          1046,
+          1157,
+          1093
+         ],
+         "content": "65 Q. Wang, J. K. Johnson and J. Q. Broughton, J. Chem. Phys., 1997, 107, 5108–5117.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 45,
+         "type": "text",
+         "bbox": [
+          630,
+          1096,
+          1157,
+          1143
+         ],
+         "content": "66 G. Kresse and J. Furthmüller, Phys. Rev. B: Condens. Matter Mater. Phys., 1996, 54, 11169–11186.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 46,
+         "type": "text",
+         "bbox": [
+          630,
+          1146,
+          1156,
+          1192
+         ],
+         "content": "67 P. E. Blöchl, Phys. Rev. B: Condens. Matter Mater. Phys., 1994, 50, 17953–17979.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 47,
+         "type": "text",
+         "bbox": [
+          630,
+          1196,
+          1157,
+          1242
+         ],
+         "content": "68 J. P. Perdew, K. Burke and M. Ernzerhof, Phys. Rev. Lett., 1996, 77, 3865–3868.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 48,
+         "type": "text",
+         "bbox": [
+          630,
+          1246,
+          1157,
+          1293
+         ],
+         "content": "69 S. Grimme, S. Ehrlich and L. Goerigk, J. Comput. Chem., 2011, 32, 1456–1465.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 49,
+         "type": "text",
+         "bbox": [
+          630,
+          1296,
+          1158,
+          1342
+         ],
+         "content": "70 D. Toton, C. D. Lorenz, N. Rompotis, N. Martsinovich and L. Kantorovich, J. Phys.: Condens. Matter, 2010, 22, 074205.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 50,
+         "type": "text",
+         "bbox": [
+          629,
+          1346,
+          1157,
+          1392
+         ],
+         "content": "71 D. P. Kingma and J. Ba, arXiv, 2014, preprint, arXiv:1412.6980, DOI: 10.48550/arXiv.1412.6980.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 51,
+         "type": "text",
+         "bbox": [
+          629,
+          1395,
+          1049,
+          1421
+         ],
+         "content": "72 S. Plimpton, J. Comput. Phys., 1995, 117, 1–19.",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 52,
+         "type": "footer",
+         "bbox": [
+          87,
+          1565,
+          132,
+          1583
+         ],
+         "content": "5302",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 53,
+         "type": "footer",
+         "bbox": [
+          146,
+          1565,
+          388,
+          1585
+         ],
+         "content": "Chem. Sci., 2024, 15, 5294–5302",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        },
+        {
+         "idx": 54,
+         "type": "footer",
+         "bbox": [
+          650,
+          1564,
+          1158,
+          1587
+         ],
+         "content": "© 2024 The Author(s). Published by the Royal Society of Chemistry",
+         "format": "text",
+         "display": true,
+         "captions": [],
+         "img_url": ""
+        }
+       ],
+       "page_size": {
+        "h": 1625,
+        "w": 1241
+       },
+       "merge_content_from_pre_page": false
+      }
+     ]
+    },
+    "markdown": "\n\nCheck for updates\n\nCite this: Chem. Sci., 2024, 15, 5294\n\nAll publication charges for this article have been paid for by the Royal Society of Chemistry\n\nShanping Liu,¹ᵃ Romain Dupuis,²ᵇ Dong Fan,³ᵃ Salma Benzaria,⁴ Mickaele Bonneau,⁵ Prashant Bhatt,⁶ Mohamed Eddaoudi⁷ and Guillaume Maurin⁸ *a\n\n## Machine learning potential for modelling $H _ {2}$ adsorption/diffusion in MOFs with open metal sites$^{\\dagger}$\n\nReceived 20th October 2023\nAccepted 5th March 2024\n\nDOI: 10.1039/d3sc05612k\n\nrsc.li/chemical-science\n\n## Introduction\n\nMetal–organic frameworks (MOFs) constructed from metal ions/metal clusters connected to organic linkers have been\n\n\"UMR 5253, CNRS, ENSCM, Institute Charles Gerhardt Montpellier, University of Montpellier, Montpellier 34293, France. E-mail: guillaume.maurin1@umontpellier.fr\"\n$^{b}$LMGC, Univ. Montpellier, CNRS, Montpellier, France\n\nDivision of Physical Science and Engineering, Advanced Membrane and Porous Materials Center, King Abdullah, University of Science and Technology (KAUST), Thuwal 23955-6900, Kingdom of Saudi Arabia. E-mail: mohamed.eddaoudi@kaust.edu.sa\n\n† Electronic supplementary information (ESI) available. See DOI: https://doi.org/10.1039/d3sc05612k\n\nMetal–organic frameworks (MOFs) incorporating open metal sites (OMS) have been identified as promising sorbents for many societally relevant-adsorption applications including $CO _ {2}$ capture, natural gas purification and $H _ {2}$ storage. This has been ascribed to strong specific interactions between OMS and the guest molecules that enable the MOF to achieve an effective capture even under low gas pressure conditions. In particular, the presence of OMS in MOFs was demonstrated to substantially boost the $H _ {2}$ binding energy for achieving high adsorbed hydrogen densities and large usable hydrogen capacities. So far, there is a critical bottleneck to computationally attain a full understanding of the thermodynamics and dynamics of $H _ {2}$ in this sub-class of MOFs since the generic classical force fields (FFs) are known to fail to accurately describe the interactions between OMS and any guest molecules, in particular $H _ {2}$. This clearly hampers the computational-assisted identification of MOFs containing OMS for a target adsorption-related application since the standard high-throughput screening approach based on these generic FFs is not applicable. Therefore, there is a need to derive novel FFs to achieve accurate and effective evaluation of MOFs for $H _ {2}$ adsorption. On this path, as a proof-of-concept, the soc-MOF-1d containing OMS, previously envisaged as a potential platform for $H _ {2}$ adsorption, was selected as a benchmark material and a machine learning potential (MLP) was derived for the Al-soc-MOF-1d from a dataset initially generated by ab initio molecular dynamics (AIMD) simulations. This MLP was further implemented in MD simulations to explore the $H _ {2}$ binding modes as well as the temperature dependence distribution of $H _ {2}$ in the MOF pores from 10 K to 80 K. MLP-Grand Canonical Monte Carlo (GCMC) simulations were then performed to predict the $H _ {2}$ sorption isotherm of Al-soc-MOF-1d at 77 K that was further confirmed using sorption data we collected on this sample. As a further step, MLP-based molecular dynamics (MD) simulations were conducted to anticipate the kinetics of $H _ {2}$ in this MOF. This work delivers the first MLP able to describe accurately the interactions between the challenging $H _ {2}$ guest molecule and MOFs containing OMS. This innovative strategy applied to one of the most complex molecules owing to its highly polarizable nature, paves the way towards a more systematic accurate and efficient in silico assessment of MOFs containing OMS for $H _ {2}$ adsorption and beyond to the low-pressure capture of diverse molecules.\n\n$^{\\dagger}$ These authors contributed equally to this work.\n\nwidely studied and continue to gain momentum as a class of porous frameworks.$^{1-5}$ Their unique tunability in terms of chemical functionality, architecture and pore size/shape makes them potentially applicable in many fields, including gas capture/storage, separation in gas and liquid phases, catalysis, biomedicine and sensing among others.$^{6-8}$ One sub-class of MOFs contains open metal sites (OMS) also called coordinatively unsaturated sites (CUS) in the cluster nodes, to which guest molecules can readily bind.$^{9-11}$ The formation of this strong metal–molecule bond has been demonstrated to play a key role not only in initiating a myriad of catalytic reactions in the MOF pores but also in selectively adsorbing a desired molecule.$^{9}$ Typically, $\\mathrm{Mg(n) _ {2}(dobpdc)}$ with its pore wall decorated with Mg-OMS is one of the prototypical MOFs for the\n\nselective capture of $CO _ {2}$ over a range of other molecules ($N _ {2}$, $CH _ {4}$, $H _ {2}O\\ldots)$^{12} while MIL-100 (Cr iii) owing to its Cr-OMS was demonstrated to be highly selective for $N _ {2}$ over $CH _ {4}$ of great interest for natural gas purification.$^{13}$ MOFs incorporating OMS have also shown promise for the storage/delivery of hydrogen ($H _ {2}$),$^{14}$ a highly relevant energy vector, especially as a replacement for traditional fossil fuels. This topic is of high importance since net-zero hydrogen with a greenhouse gas (GHG) footprint of zero is expected to provide up to 24% of the total EU energy demand.$^{15}$ Typically, $H _ {2}$ storage currently involves the use of high pressure and/or cryogenic temperatures that implies high additional costs and safety issues.$^{16}$ The challenge in this field is to identify porous materials able to adsorb reversibly high $H _ {2}$ uptake and concurrently maximize deliverable $H _ {2}$ capacity. Since the first coordinatively saturated MOF tested for $H _ {2}$ adsorption,$^{17}$ i.e., MOF-5, the MOF community designed a series of porous materials incorporating OMS over the last two decades with the objective of substantially enhancing $H _ {2}$ binding energy/adsorption enthalpy for achieving high adsorbed hydrogen densities.$^{9,14}$ Typically, $V _ {2}Cl _ {2.8}(btdd)$ containing a high concentration of $V(II)$ sites demonstrated high usable hydrogen capacities that exceed that of compressed storage under the same operating conditions.$^{18}$\n\nThis list of examples highlights the key role played by OMS in many adsorption-related properties of MOFs and the need to gain an in-depth understanding of the OMS-guest molecule interactions towards the refinement of MOFs with improved performances.$^{9-11}$ Molecular simulation has proven to be a complementary tool to sophisticated characterization techniques to precisely characterize the interactions between guest molecules and MOFs containing OMS. To effectively simulate these rather complex host/guest systems, a reliable force field is required to accurately describe the potential energy surface (PES). Here, the challenge lies in a correct description of the weaker intermolecular forces between the guest molecules and the host framework, e.g., coulombic and van der Waals interactions as compared to the strong intramolecular forces within the host framework, e.g., metal ion-linker bonding. The quantum ab initio approach, such as the dispersion-corrected density functional theory (DFT) enables a precise determination of such interaction forces, however, its applicability is restricted to small systems containing less than hundreds of atoms due to its prohibitive computational cost.$^{19-21}$ Additionally, ab initio molecular dynamics (AIMD) simulations are also limited to pico-second time-scales.$^{22}$ These shortcomings make the ab initio approach very time-consuming to explore the guest adsorption in MOFs at long-time and large-length scales. It is indeed extremely challenging to model MOF properties at length and time scales comparable with experimental observations as discussed by Van Speybroeck et al.$^{23}$ However, classical force field (FF) Monte Carlo (MC) and Molecular Dynamics (MD) simulations offer a good compromise that has been widely employed to explore the adsorption and diffusion of guest molecules in MOFs at micro-second time scales and several nanometer length scales.$^{24-28}$ The large majority of these reported theoretical studies rely on the application of Lorentz Berthelot mixing rules between generic\n\nFFs, e.g., universal force field (UFF) and Dreiding among others for the MOF framework$^{29,30}$ and diverse FF models for the guests to describe the host/guest interactions. Although this simplified approach has been shown to describe quite well the interactions between small guest molecules and coordinatively saturated MOFs, it cannot anymore be applicable to MOFs containing OMS that induce high polarization in the adsorbed molecules.$^{31}$ This statement hampers the computational-assisted identification of MOFs containing OMS for a target application since the standard high-throughput screening approach based on these generic FFs is not applicable. Indeed such MOF-OMS/guest molecule interaction requires a specific FF parameterization that is far from being a trivial task.$^{32}$ Therefore, there is a critical need to move beyond classical approaches and derive FFs combining high efficiency and high accuracy, capable of describing the overall interactions that are in play in MOF-OMS/guest molecule systems. One promising approach to achieve this objective is the development of machine learning potentials (MLPs), which are trained on database preliminary generated by DFT calculations. Development of MLPs for describing PES in condensed matter was pioneered by Behler and Parrinello.$^{33}$ This was achieved by considering physically meaningful descriptors which represent very well the atomic structure. By directly fitting the relationships between the structure and energy, the MLP generally enables complex interactions to be reproduced more accurately than classical force fields and more efficiently (less expensive computational cost) than DFT. The MLP applied to MOFs is therefore expected to gain an unprecedented description of the MOF-OMS/guest molecule systems with high-accuracy accounting for the overall forces present in this complex system. So far, the development of MLPs for MOFs has been limited to only a very few cases.$^{34-39}$ Behler et al., first derived a high-dimensional neural network MLP to effectively describe the crystal structure of MOF-5.$^{34}$ Fan et al. equally developed a MLP to explore the mechanical properties of a novel 2D MOF.$^{40}$ Johnson et al. further combined MLP for the UiO-66 framework with classical FFs for rare gases to explore the host/guest interactions.$^{35}$ Very recently, Vandenhaute et al. built a neural network MLP with parallelized sampling and on-the-fly training to explore the phase transformation for different MOFs.$^{36}$ Zheng et al. implemented a novel MLP to explore the $CO _ {2}$ binding mode and diffusion in MOF-74 containing $\\mathrm{Mg(u)-OMS}$.$^{37}$ Similarly, Shaidu et al. developed a neural network MLP for the exploration of $CO _ {2}$ binding in amine-appended $\\mathrm{Mg _ {2}(dobpdc)}$.$^{38}$ Goeminne et al. also trained a MLP to accurately capture the adsorption behavior of $CO _ {2}$ in both ZIF-8 and Mg-MOF-74.$^{41}$ These preliminary studies highlight that the MLP offers a great opportunity to explore the most complex MOF host-guest interactions at large scale.\n\nAchieving an accurate description of the interactions between $H _ {2}$ and any host frameworks at the force field level is even more challenging since quantum-mechanical effects become significant for this smallest molecule particularly at cryogenic temperature and its polarizability in confined space plays also a key role.$^{42-44}$ Many force fields are available in the literature for describing $H _ {2}$, including the most sophisticated\n\nones that implement the Feynman–Hibbs variational approach to take into account the quantum effects.$^{45,46}$ However once combined with generic force fields to describe coordinatively saturated MOF frameworks, they frequently failed to reproduce the thermodynamics/dynamics of $H _ {2}$@MOF systems that motivated tedious force field re-parametrization based on experimental data for some specific systems.$^{47,48}$ The complexity becomes even higher when one deals with the interactions between $H _ {2}$ and MOF-OMS that have been solely treated so far at the pure quantum-level.$^{49-52}$\n\nHerein, we aim to develop a MLP using a deep neural network to accurately explore the adsorption and diffusion behaviors of $H _ {2}$ in a prototypical MOF containing OMS. As a proof-of-concept, the Al-soc-MOF-1d platform composed of a 6-connected metal trinuclear molecular building block and a 4-connected rectangular-planar organic ligand, $3,3',5,5'$-azo-benzenetetracarboxylate linker (shown in Fig. 1a) was selected. This MOF is seen as a benchmark material owing to the presence of open metal sites in the Al oxo-trimer nodes and the relatively moderate size of its unit cell (432 atoms and 10 178 Å$^{3}$ cell volume) while this MOF platform is also attractive from an application standpoint since its In- and Fe-versions were previously demonstrated effective for $H _ {2}$ adsorption.$^{53,54}$ Molecular dynamics simulations implementing MLPs initially trained from a series of configurations generated by AIMD simulations at different temperatures and different $H _ {2}$ loading enabled accurate capture of the binding modes of $H _ {2}$ towards the OMS and beyond to elucidate the $H _ {2}$ distribution in the overall porosity of the Al-soc-MOF-1d in a wide temperature range spanning from 10 K to 80 K.\n\nMLP-MD simulations further delivered a microscopic picture of the diffusion of $H _ {2}$ in Al-soc-MOF-1d. Finally, MLP-Grand Canonical Monte Carlo (GCMC) simulations further predicted the $H _ {2}$ adsorption isotherm at 77 K that was validated by a good agreement with the adsorption isotherm freshly collected on a well-activated Al-soc-MOF-1d sample. This computational work delivers the first MLP able to accurately describe the interactions between $H _ {2}$ and MOF-OMS, a key to gaining an in-depth understanding of the MOF-OMS/$H _ {2}$ interactions of\n\nimportance to further develop advanced MOF sorbents for efficient $H _ {2}$ storage.\n\n## Results and discussion\n\n## Overall computational strategy\n\nFig. 1 illustrates the overall workflow we implemented to train and validate a MLP to accurately describe the host–guest interactions in the prototypical $H _ {2}@Al-soc-MOF-1d$ system. The first step (Fig. 1a) involved the construction of a reliable atomistic guest-loaded model. The unit cell considered for the cage-like Al-soc MOF,$^{14}$ contains metal Al oxo-trimer nodes with 1 metal bounded to the OH counter-ions herein typically considered as representative counter-ions and 2 OMS. This simulation cell was loaded with different $H _ {2}$ loadings ranging from 8 to 134 molecules per unit cell, i.e. from 0.31 wt% to 5.25 wt%, that cover the overall adsorption regime of the analogue In-soc-MOF previously assessed by adsorption measurements.$^{55-57}$ To achieve sufficient structural sampling for further MLP training, four initial $H _ {2}@Al-soc-MOF-1d$ configurations were generated for each explored guest loading using random insertion, followed by DFT structure optimization and AIMD simulations (see the Computational methods section for details). The construction of the MLP then involved three steps: generation of high-quality quantum training data, creation of effective descriptors by fingerprinting the local atomic environment, and establishment of a robust mapping between the descriptors and atomic energies and forces. The training set on the $H _ {2}@Al-soc-MOF-1d$ models was thus generated (Fig. 1b) by DFT optimization and AIMD simulations performed at different temperatures with a time step of 0.5 fs, accumulating 21k + data points to assemble a relatively large collection of configurations, energies, and forces (see the dataset in Computational method section).\n\nThe DeepMD-kit program was employed to build the descriptors based on the produced training data.$^{[58,59]}$ Within DeepMD-kit, a continuous neural network was utilized to establish a robust mapping between the effective descriptors and atomic energies to generate the MLP (Fig. 1c).\n\n![The image illustrates a five-step process for predicting H2 adsorption and diffusion in metal sites of porous materials using machine learning. It includes Host/guest Atomic Model, Data Generation, MLP Derivation, MLP Validation, and MLP Prediction stages.](https://sce-test.oss-cn-shanghai.aliyuncs.com/261127164431480_6821_70547d3c7ddb2ef820cd4cdba1cfcdba/imgs/image2-2.jpg)\n\nFig. 1 Workflow devised for the derivation and validation of a machine learning potential for $H _ {2}@Al-soc-MOF-1d$ towards prediction. (a) Construction of the atomistic model for the host/guest system. (b) Generation of the training datasets using ab initio molecular dynamics simulations. (c) Training and validation of the MLP using a continuous neural network. (d) External validation of the trained MLP with its implementation in molecular dynamics simulations and (e) MLP-molecular dynamics and MLP-Monte Carlo predictions.\n\nConcurrently, the accuracy of the fitted MLP was validated using the separate validation dataset (500 data points), assessing the performance and reliability of the MLP. The next step consisted of implementing the derived MLP in MD simulations to externally validate its reliability to describe the preferential location/distribution of $H _ {2}$ in the Al-soc-MOF-1d (Fig. 1d). Finally, the robustness of this MLP was challenged via its integration into a Monte Carlo (MC) scheme to predict the $H _ {2}$ adsorption isotherm of Al-soc-MOF-1d in the low-pressure region and up to 0.4 bar that was further compared to the corresponding newly collected experimental data. Complementary MLP-MD simulations further enabled $H _ {2}$ transport to be anticipated (Fig. 1e) in this MOF.\n\n## MLP derivation using a neural network algorithm\n\nFig. 2a shows representative $H _ {2}$ loaded Al-soc-MOF-1d structures obtained by AIMD for the different considered gas uptakes. These structures are used in the subsequent dataset preparation. Fig. 2b shows the loss function over the training steps with an associated RMSE of energy lower than 0.10 meV per atom (Fig. 2c). To assess the accuracy of the so-trained MLP, 500 configurations were selected from the training dataset resulting in an associated RMSE of energy (force) of 0.08 meV per atom (0.02 eV $\\AA^{-1}$) (Fig. 2d and e). We further randomly chose 500 configurations from the validation dataset also leading to a very low RMSE of 0.04 meV per atom. Notably, all these RMSE values for energy closely approach the convergence energy criteria generally applied in quantum calculations.$^{60}$ As shown in Fig. 2d, e, S1 and S2,$^{\\dagger}$ the linear correlation between the MLP-predicted energies/forces and\n\nAIMD-calculated values is excellent, with R-squared values exceeding 0.99 for both training and validation tests. Therefore, the MLP demonstrates its ability to accurately predict energies across the entire energy range of the training and validation dataset, achieving satisfactory accuracy when compared to quantum calculations.\n\n## MLP validation throughout MD simulations\n\nMD simulations implementing the derived MLP were further performed to explore the average distribution of $H _ {2}$ in the pores of Al-soc-MOF-1d. Fig. 3a reports the energy fluctuation of the $24H _ {2}@Al$-soc-MOF-1d system over a 3 ns-long NVT MLP-MD simulation conducted first at very low temperature (10 K). Illustrative snapshots (Fig. 3a, bottom) selected over the MLP-MD trajectory show that $H _ {2}$ molecules remain mostly located next to the MOF pore wall, privileging interactions with the inorganic nodes (Fig. 3b). Analysis of the radial distribution function (RDF) calculated for the Al-OMS/$H _ {2}$ pair revealed a preferential interaction between the guest molecule and the Al-OMS with an average separating distance of $\\sim2.7$ Å that aligns with that derived from the AIMD simulations conducted at the same temperature. Interestingly, this geometric adsorption feature is in excellent agreement with the conclusions drawn from the DFT-geometry optimized $H _ {2}$@Al-soc-MOF-1d structure at 0 K, associated with Al-OMS/$H _ {2}$ separating distance of $2.7\\ Å$ and $H _ {2}$ binding energy of -7.1 kJ mol$^{-1}$. Notably, the overall MLP-MD and AIMD-derived RDF profiles for the Al-OMS/$H _ {2}$ pair match well (Fig. 3b). Indeed apart from the reproduction of the first sharp and intense RDF peak, MLP-MD simulations enable the low intensity peaks to\n\n![The image shows a scientific figure with six panels (a-e) illustrating the training of a machine learning model for predicting molecular properties. Panel a depicts three molecular structures with increasing hydrogen loading. Panel b displays a loss curve during training. Panels c and d compare MLP energy and force predictions to DFT calculations, showing RMSE values and scatter plots. Panel e presents a correlation between MLP and DFT forces.](https://sce-test.oss-cn-shanghai.aliyuncs.com/261127164431480_6821_70547d3c7ddb2ef820cd4cdba1cfcdba/imgs/image3-2.jpg)\n\nFig. 2 MLP derivation for $H _ {2}@Al-soc-MOF-1d$. (a) Illustration of the $H _ {2}@Al-soc-MOF-1d$ host–guest model systems with different $H _ {2}$ loading (from 8 to 134 molecules per unit cell) selected for the generation of the training/validation data points by AIMD simulations. (b) Variation of the loss function over the training loops. (c) Training RMSE of energy and force changes over the training loops. (d and e) Training test with randomly 500 selected configurations from the training datasets (detailed information can be found in the Computational methods section).\n\n![The image displays four graphs labeled a-d, showing total energy over time, radial distribution functions (g(r)), temperature-dependent g(r) curves, and a plot of ln(D^2) vs. 1000/T.](https://sce-test.oss-cn-shanghai.aliyuncs.com/261127164431480_6821_70547d3c7ddb2ef820cd4cdba1cfcdba/imgs/image4-2.jpg)\n\nFig. 3 MLP-MD validation/prediction for $H _ {2}@Al-soc-MOF-1d$ (a) Energy fluctuation (up) and corresponding representative snapshots (bottom) of the MLP-MD for $24H _ {2}@Al-soc-MOF-1d$ at 10 K. $H _ {2}$ molecules are depicted in green spheres, the color code for the rest of the MOF atoms is the same as in Fig. 2. (b) Radial distribution functions (RDFs) calculated for the Al-OMS/$H _ {2}$ pair by MLP-MD (light-blue) and AlMD (red) both performed at 10 K. The dashed line, located at approximately 2.7 Å, corresponds to the equilibrium Al-$H _ {2}$ distance obtained in the DFT-geometry optimized structure (0 K). The inset delivers an illustration of these preferential interactions between $H _ {2}$ and the Al-OMS site. (c) RDFs calculated for the Al-OMS/$H _ {2}$ pair by MLP-MD simulations conducted at various temperatures (55, 66, 77, and 80 K, respectively). (d) Arrhenius plot of the self-diffusion for $H _ {2}$ simulated by MLP-MD simulations (see Fig. S5† for the associated MLP-MD simulated mean-squared displacements (MSD) plotted as a function of time).\n\nbe captured at 3.5 and 4.2 Å corresponding to the interactions between $H _ {2}$ and the two other Al atoms present in the same oxo-centered trimer as well as additional peaks within the 5 to 7 Å range assigned to the interactions between $H _ {2}$ and the Al atoms present in the neighboring oxo-centered trimers. The contribution in the range of 8.5–9.5 Å is associated with the distance between $H _ {2}$ and the most distant oxo-centered trimer in the periodic unit cell. This overall observation demonstrates unambiguously that the trained MLP successfully captures the quantum-derived structuring of $H _ {2}$ in the MOF pores as shown by an excellent reproduction of all RDF peak positions, widths and heights for the Al-OMS/$H _ {2}$ pair. Complementary MLP-MD simulations were performed to examine the transferability of MLP to a wider temperature range from 10 K to 80 K. Exami-nations of the energy evolution of the MD runs over the MD trajectories show that the integrity of the MOF framework is maintained and the Al-soc-MOF-1d and $H _ {2}$ interactions are well described within the overall temperature range (Fig. S3†). Analysis of the RDF plotted for the Al-OMS/$H _ {2}$ pair at different temperatures (Fig. 3c) shows that the intensity of the first main peak decreases as the temperature increases accompanied by a tiny shift towards longer separating distance. This observa-tion is in line with a faster mobility of $H _ {2}$ within the MOF pores.\n\nas temperature increases. This highlights that at lower temperature $H _ {2}$ molecules are much more localized next to the Al-OMS, which are the primary adsorption sites of this MOF. At higher temperature $H _ {2}$ molecules become more mobile and tend to distribute at longer distance to the Al-OMS. This behavior is in line with a relatively moderate binding energy $(-7.1\\;\\mathrm{kJ}\\;\\mathrm{mol}^{-1})$ that prevents the maintenance of a strong coordination of $H _ {2}$ towards the OMS once the thermal vibration increases. Furthermore, static analysis of the adsorption positions of $H _ {2}$ molecules validates the reliability of our MLP in accurately describing the $H _ {2}$ adsorption properties at various temperatures. This confirms the MLP's ability to capture the temperature-dependent behavior of $H _ {2}$ within the MOF system.\n\nThis structural analysis highlights that the derived MLP achieves an accurate description of the overall $H _ {2}@Al-soc-MOF-1d$ interactions in a wide temperature range since it enables the temperature-dependent location of the guest to be finely captured in this MOF. Beyond this observation, the derivation of such a robust MLP paves the way towards the exploration of such complex host/guest systems at a longer timer scale (ns vs. ps scale) and lower computational cost (>1000 times faster) compared to AIMD simulations (cf. Fig. S4†). This is of key\n\n![The image shows a graph (a) with a line plot comparing H2 uptake percentages at different pressures using MLP-GCMC and experimental data. Two molecular structures (b) illustrate H2 binding probabilities at 0.05 bar and 0.4 bar, with increasing probability indicated by an arrow.](https://sce-test.oss-cn-shanghai.aliyuncs.com/261127164431480_6821_70547d3c7ddb2ef820cd4cdba1cfcdba/imgs/image5-2.jpg)\n\nFig. 4 MLP-GCMC prediction. (a) Simulated $H _ {2}$ adsorption isotherms for Al-soc-MOF-1d (red symbols) vs. experimental volumetric measurements (blue symbols) at 77 K, ranging from 0.01 to 0.4 bar. (b) Simulated probability distribution of $H _ {2}$ at 0.05 (left) and 0.4 bar (right), respectively.\n\nimportance particularly for probing the guest diffusion in MOFs that operates at longer lengths and time scales than that accessible by AIMD simulations.\n\n## MLP molecular dynamics/Monte Carlo predictions\n\nMLP-MD simulations were thus performed to explore the dynamics of $H _ {2}$ in Al-soc-MOF-1d at different temperatures. Fig. S5† shows that the resulting mean squared displacement (MSD) follows a linear time-dependence, signature of a Fickian diffusion regime. The self-diffusion coefficient $(D _ {\\mathrm{s}})$ for $H _ {2}$ was thus calculated for all temperatures using the Einstein-relation. Herein $D _ {s}$ of $H _ {2}$ at $77 ~ K$ is $1.5 \\times  10^{-9} ~ m^{2} ~ s^{-1}$ which is lower than the value previously reported for MOFs free of OMS sites, like MIL-53, MIL-47, and IRMOF, with $D _ {s}$ ranging from $5 \\times  10^{-9}$ to $5 \\times  10^{-8} ~ m^{2} ~ s^{-1}$ at 77 K as evaluated by both force field molecular dynamics simulations,$^{47,61,62}$ and quasi-elastic neutron scattering experiments.$^{47}$ Fig. 3d reports the Arrhenius plot for $D _ {s}$ associated with an activation energy of $3.3 ~ kJ ~ mol^{-1}$. This energetic value is higher than that simulated for the MOFs free of OMS sites i.e., MIL-53 ($1.25 ~ kJ ~ mol^{-1}$),$^{47}$ MIL-47 ($0.68 ~ kJ ~ mol^{-1}$),$^{47}$ IRMOF-1 ($2.55 ~ kJ ~ mol^{-1}$),$^{61}$ IRMOF-8 ($2.10 ~ kJ ~ mol^{-1}$),$^{61}$ and IRMOF-18 ($3.09 ~ kJ ~ mol^{-1}$)$^{61}$ Interestingly it falls within the same range of values reported previously for zeolite NaX ($4.0 ~ kJ ~ mol^{-1}$) by experiments where $H _ {2}$ can also interact with the extra-framework cation $Na^{+}$.$^{63}$ Both slower self-diffusion coefficient and higher activation energy predicted for Al-soc-MOF-1d compared to other MOFs mentioned above are in line with the specific interactions between $H _ {2}$ and Al-OMS that tend to retain more $H _ {2}$ localized around the inorganic node and indeed slow down its diffusivity.\n\nFinally, the MLP was implemented in a Grand-Canonical Monte Carlo (GCMC) scheme to predict the adsorption isotherm of $H _ {2}$ in Al-soc-MOF-1d at 77 K. As stated above, this is a great challenge for the MOF community working in the field of adsorption to accurately predict the adsorption isotherm at very low pressure for a MOF containing OMS.$^{31}$ Herein the MLP-GCMC simulations were performed at 77 K for pressure ranging from 0.01 bar to 0.4 bar. The resulting MLP-GCMC simulated adsorption isotherm is reported in Fig. 4a. To gain more insights into the adsorption mechanism in play, we also\n\nanalyzed the probability distribution of $H _ {2}$ at 0.05 bar and 0.4 bar, as shown in Fig. 4b. In these snapshots, the red and blue regions are associated with high and low probability to find $H _ {2}$ respectively. At very low pressure (0.05 bar), these plots confirm that $H _ {2}$ molecules preferentially adsorb in the vicinity of the Al-OMS. At higher pressure (0.4 bar), more $H _ {2}$ molecules are adsorbed, and these additional molecules occupy less energetically favorable adsorption sites in the pores especially in the center of the cages resulting in a more homogeneous adsorption pattern. To validate these GCMC simulations, the Al-socMOF-1d sample was synthesized and fully activated prior to collecting its $H _ {2}$ adsorption isotherm (see the ESI for details Fig. S6†). The very good agreement obtained between the MLP-GCMC calculated and the experimental $H _ {2}$ adsorption isotherms delivers a strong confirmation that the derived MLP accurately describes the interactions between $H _ {2}$ and Al-OMS that dominate the initial stage of adsorption. This conclusion is also supported by the simulated adsorption enthalpy at low coverage of $-7.5  kJ mol^{-1}$ which is in line with the experimental value reported previously for the In-soc-MOF ($-6.5  kJ mol^{-1}$)$^{56}$ as well as the DFT-derived binding energy ($-7.1  kJ mol^{-1}$).\n\n## Conclusions\n\nIn summary, we derived a MLP first trained from a set of trajectories generated by ab initio molecular dynamics simulations to accurately describe the interaction between $H _ {2}$ and Al-soc-MOF-1d containing Al-OMS. A preliminary validation in terms of $H _ {2}$ binding mode and temperature dependent $H _ {2}$ distribution, was achieved by means of MLP-MD simulations performed at temperature ranging from 10 K to 80 K. MLP-MD and MLP-GCMC simulations were further conducted at 77 K to gain an unprecedented microscopic insight into the thermodynamics adsorption and dynamics of $H _ {2}$ in this MOF. This high-accuracy molecular simulation approach was validated by a good agreement between the predicted MLP-GCMC $H _ {2}$ adsorption isotherm and the corresponding experimental data collected on a well-activated Al-soc-MOF-1d sample. Decisively, such a derived MLP overcomes the limitations of generic force fields that inaccurately the interactions between small\n\nmolecules and MOFs with OMS that has hampered so far accurate prediction on MOFs with OMS for diverse adsorption-related applications. This first MLP related to $H _ {2}@MOF-OMS$ is of utmost importance since $H _ {2}$ is known to be highly polarizable, this phenomenon being accurately described by quantum mechanics. Beyond gaining an in-depth understanding of the MOF-OMS/$H _ {2}$ interactions to further develop advanced MOFs for efficient $H _ {2}$ storage, this computational strategy is expected to be more systematically applied for predicting the adsorption properties of many existing MOFs with OMS. More specifically for $H _ {2}$, the future direction might consider the development of MLPs from path integral AIMD to consider nuclear quantum effects of this complex molecule.$^{41,64,65}$\n\n## Computational methods\n\n## DFT calculations\n\nA unit cell of Al-soc-MOF-1d with the lattice parameter $a = b = c = 21.67 \\, \\AA$ and $\\alpha = \\beta = \\gamma = 90^{\\circ}$ was loaded with different $H _ {2}$ adsorption loading ranging from 0.31%wt to 5.25 wt%. All the training and validation data-sets were generated by AIMD using the Vienna Ab initio simulation package (VASP) with projector augmented wave (PAW) pseudopotential.$^{66,67}$ The generalized gradient approximation (GGA) with Perdew-Burke-Ernzerhof (PBE) functionals was used to describe the exchange-correlation interaction of the electrons.$^{68}$ To account for the non-local, long-range electron corrections, Grimme empirical dispersion corrections (DFT-D3 method) were adopted in all DFT calculations.$^{69}$ This DFT-D method has been demonstrated to accurately describe the $H _ {2}$ adsorption in MOF-74 and its analogues $\\{M _ {2}(DHFUMA) [M = Mg, Fe, Co, Ni, Zn]\\}$ containing OMS.$^{50-52}$ The Kohn-Sham orbitals (wave functions) were expanded in a plane-wave basis set with a cut-off energy of 480 eV. The Brillouin zone was limited to the $\\Gamma$ point. For geometry optimization at 0 K, the overall $H _ {2}@Al-soc-MOF-1d$ systems were fully relaxed until both the energy and force reached the convergence criteria of $10^{-5}$ eV and 0.01 eV Å$^{-1}$, respectively. These geometry optimized configurations served as the initial stage for the AIMD simulations. All AIMD simulations were performed in the canonical ensemble (NVT) with the Nosé-Hoover thermostat to control the temperatures from 10 K to 100 K. A timestep of 0.5 fs was employed to integrate the equations of motion.$^{70}$ The datasets used for test and validation are both 500 data points. The validation dataset is randomly selected from the training data while the test dataset comes from new AIMD simulations performed at 77 K ($24H _ {2}$ per unit-cell). Detailed information and corresponding data can be found in Table S1† and a separate dataset link containing all relevant data on the Zenodo website.\n\n## MLP calculations\n\nThe DeepMD-kit package was employed to train MLPs from the configurations generated by quantum calculations (including DFT-optimization and AIMD simulations at different temperatures). The training process involves optimizing the parameters\n\nin both the filter and fitting NNs to minimize the dimensionless loss function:\n\n$$\nL=\\frac{P_{\\rm e}}{N}|\\Delta E|^{2}+\\frac{P_{\\rm f}}{3N}\\sum_{i}|\\Delta f _{i}|^{2}\n$$\n\nwhere $\\left|\\Delta E\\right|^{2}$ and $\\left|\\Delta f _ {i}\\right|^{2}$ represent the root mean square errors (RMSEs) of the energy and force, respectively. These errors quantify the discrepancies between the predicted values and the reference values obtained from the DFT calculations. $P _ {e}$ and $P _ {f}$ act as perfectors during the training process, which are functions of the dynamic loss function and continuously adapt during the optimization of the NNs.\n\nIn this work, the cutoff radius $(r _ {\\mathrm{cut}})$ for neighbor searching was set to 7.9 Å, and the smoothing starts at 3.1 Å $(r _ {\\mathrm{cut\\ _ smth}})$. These values were set according to the pore size of Al-soc-MOF-1d. The maximum number of neighbor atoms (sel) within the radius cutoff was set to [70, 80, 80, 80, 90, 80] for different types $[\\mathrm{Al}^{\\mathrm{''}},\\mathrm{O}^{\\mathrm{''}},\\mathrm{C}^{\\mathrm{''}},\\mathrm{H}^{\\mathrm{''}},\\mathrm{H} _ {2}^{\\mathrm{''}},\\mathrm{N}^{\\mathrm{''}}]$ respectively. The size of the filter NNs (neuron) and fitting NNs (fitting _ net: neuron) was chosen as $\\{25, 50, 100\\}$ and $\\{240, 240, 240\\}$, respectively. To control the training process, the decay _ rate and decay _ steps were set to 0.95 and 5000 respectively. The initial values of perfectors $P _ {-e}$ (start _ pref _ e) and $P _ {-f}$ (start _ pref _ f) in the loss function were set to 0.02 and 1000 respectively. The learning rate (start _ lr) starts at 0.001 and decreases exponentially over the training process. Further, the Adam stochastic gradient descent method was adopted for the training process.$^{58,71}$\n\n## MLP-MD simulations\n\nThe trained-MLP was implemented into a MD scheme with the MLP executed using the DeepMD-kit interface to the LAMMPS code.$^{72}$ These MD simulations were carried out in the NVT thermostat ensemble using a timestep of 0.5 fs, and the duration of the MD simulations is at the ns-level.\n\n## MLP-GCMC simulations\n\nThe trained-MLP was implemented in a MC scheme using an in-house developed MC code in conjunction with the LAMMPS program.$^{72}$ For the GCMC simulations performed at 77 K, a series of random moves for $H _ {2}$ including insertion (30%), deletion (30%), translation (20%), and rotation (20%) were considered. The acceptance or rejection of these moves was determined by calculating the Boltzmann probability of different configurations. Additionally, the potential energy functions for different positions and orientations of gas molecules were considered to determine the probability density of gas molecules at various adsorption sites.\n\n## Experimental methods\n\n## MOF synthesis and characterization\n\nA mixture of $AlCl _ {3}\\cdot 6H _ {2}O$ (13 mg, 0.054 mmol) and 3,30,5,50-azobenzenetetracarboxylic acid (10 mg, 0.028 mmol) was dissolved in N,N-dimethylformamide (DMF) (2 mL), acetonitrile $\\mathrm{(CH _ {3}CN)}$ (2 mL), and acetic acid (1 mL). The solution was carefully transferred into Pyrex vial with phenolic cap lined with\n\npolytetrafluoroethylene (PTFE). The vial was then placed in a pre-heated oven at $150\\ °C$ for duration of 3 days, resulting in the formation of pure orange crystals. The as-synthesized crystals were washed 3 times with DMF (10 mL). Subsequently, the crystal solution was exchanged with acetonitrile (10 mL) for 6 days in a $65\\ °C$ oven. The final product, Al-soc-MOF-1d, was activated under vacuum after $240\\ °C$ activation for 12 h (Fig. S6†). Low pressure gas adsorption measurements for $H _ {2}$ were performed on a 3-Flex surface characterization analyzer (Micromeritics) at relative pressures up to 1 bar. The temperature bath for the $H _ {2}$ sorption was controlled using liquid nitrogen at 77 K.\n\n## Data availability\n\nAdditional data can be found in the ESI.$^{\\dagger}$ The derived MLP potential and related data can be found at https://doi.org/10.5281/zenodo.10686480. This link includes the DFT calculation input files, all the AIMD simulation datasets, the MLP training input, the final trained MLP file, as well as the MLP-GCMC simulation scripts.\n\n## Author contributions\n\nM. E. and G. M. designed the research. S. L. carried out the DFT calculations, D. F. performed the MLP training and MLP-MD simulations. R. D. realized the MLP-GCMC simulations. S. B. synthesized the MOF sample, M. B. and P. B. performed the adsorption measurements. All authors participated in the writing of the manuscript. M. E. and G. M. supervised the research.\n\n## Conflicts of interest\n\nThere are no conflicts to declare.\n\n## Acknowledgements\n\nThe computational work was performed using HPC resources from GENCI-CINES (Grant A0140907613) and financial support was from KAUST-ARAMCO grant (RGC/3/4530-01) and KAUST-grant (CNRS-ORA-2022-5170.2).\n\n## References\n\n\n\n1 H. Li, M. Eddaoudi, M. O'Keeffe and O. M. Yaghi, Nature, 1999, 402, 276–279.\n\n2 O. M. Yaghi, M. O'Keeffe, N. W. Ockwig, H. K. Chae, M. Eddaoudi and J. Kim, Nature, 2003, 423, 705–714.\n\n3 H. Furukawa, K. E. Cordova, M. O'Keeffe and O. M. Yaghi, Science, 2013, 341, 1230444.\n\n4 M. Eddaoudi, J. Kim, N. Rosi, D. Vodak, J. Wachter, M. O'Keeffe and O. M. Yaghi, Science, 2002, 295, 469–472.\n\n5 G. Maurin, C. Serre, A. Cooper and G. Férey, Chem. Soc. Rev., 2017, 46, 3104–3107.\n\n6 M. Ding, R. W. Flaig, H.-L. Jiang and O. M. Yaghi, Chem. Soc. Rev., 2019, 48, 2783–2828.\n\n\n\n7 H.-F. Wang, L. Chen, H. Pang, S. Kaskel and Q. Xu, Chem. Soc. Rev., 2020, 49, 1414–1448.\n\n8 P. Behera, S. Subudhi, S. P. Tripathy and K. Parida, Coord. Chem. Rev., 2022, 456, 214392.\n\n9 B. Chen, N. W. Ockwig, A. R. Millward, D. S. Contreras and O. M. Yaghi, Angew. Chem., Int. Ed., 2005, 117, 4823–4827.\n\n10 Ü. Kökçam-Demir, A. Goldman, L. Esrafili, M. Gharib, A. Morsali, O. Weingart and C. Janiak, Chem. Soc. Rev., 2020, 49, 2751–2798.\n\n11 J. Ha, M. Jung, J. Park, H. Oh and H. R. Moon, ACS Appl. Mater. Interfaces, 2022, 14, 30946–30951.\n\n12 R. L. Siegelman, T. M. McDonald, M. I. Gonzalez, J. D. Martell, P. J. Milner, J. A. Mason, A. H. Berger, A. S. Bhown and J. R. Long, J. Am. Chem. Soc., 2017, 139, 10526–10538.\n\n13 J. W. Yoon, H. Chang, S.-J. Lee, Y. K. Hwang, D.-Y. Hong, S.-K. Lee, J. S. Lee, S. Jang, T.-U. Yoon, K. Kwac, Y. Jung, R. S. Pillai, F. Faucher, A. Vimont, M. Daturi, G. Férey, C. Serre, G. Maurin, Y.-S. Bae and J.-S. Chang, Nat. Mater., 2017, 16, 526–531.\n\n14 Y. Liu, J. F. Eubank, A. J. Cairns, J. Eckert, V. C. Kravtsov, R. Luebke and M. Eddaoudi, Angew. Chem., Int. Ed., 2007, 119, 3342–3347.\n\n15 G. S. Seck, E. Hache, J. Sabathier, F. Guedes, G. A. Reigstad, J. Straus, O. Wolfgang, J. A. Ouassou, M. Askeland, I. Hjorth, H. Skjelbred, L. E. Andserson, S. Douguet, M. Villavicencio, J. Trüby, J. Brauer and C. Cabat, Renewable Sustainable Energy Rev., 2022, 167, 112779.\n\n16 H. Nazir, N. Muthuswamy, C. Louis, S. Jose, J. Prakash, M. E. Buan, C. Flox, S. Chavan, X. Shi, P. Kauranen, T. Kallio, G. Maia, K. Tammeveski, N. Lymperopoulos, E. Carcadea, E. Veziroglu, A. Iranzo and A. M. Kannan, Int. J. Hydrogen Energy, 2020, 45, 20693–20708.\n\n17 N. L. Rosi, J. Eckert, M. Eddaoudi, D. T. Vodak, J. Kim, M. O'Keeffe and O. M. Yaghi, Science, 2003, 300, 1127–1129.\n\n18 D. E. Jaramillo, H. Z. H. Jiang, H. A. Evans, R. Chakraborty, H. Furukawa, C. M. Brown, M. Head-Gordon and J. R. Long, J. Am. Chem. Soc., 2021, 143, 6248–6256.\n\n19 A. Samanta, T. Furuta and J. Li, J. Chem. Phys., 2006, 125, 084714.\n\n20 M. Dixit, T. A. Maark and S. Pal, Int. J. Hydrogen Energy, 2011, 36, 10816–10827.\n\n21 M. Fischer, Microporous Mesoporous Mater., 2016, 219, 249–257.\n\n22 D. Antypov, A. Shkurenko, P. M. Bhatt, Y. Belmabkhout, K. Adil, A. Cadiau, M. Suyetin, M. Eddaoudi, M. J. Rosseinsky and M. S. Dyer, Nat. Commun., 2020, 11, 6099.\n\n23 V. Van Speybroeck, S. Vandenhaute, A. E. J. Hoffman and S. M. J. Rogge, Trends Chem., 2021, 3, 605–619.\n\n24 L.-C. Lin, K. Lee, L. Gagliardi, J. B. Neaton and B. Smit, J. Chem. Theory Comput., 2014, 10, 1477–1488.\n\n25 R. Mercado, B. Vlaisavljevich, L.-C. Lin, K. Lee, Y. Lee, J. A. Mason, D. J. Xiao, M. I. Gonzalez, M. T. Kapelewski, J. B. Neaton and B. Smit, J. Phys. Chem. C, 2016, 120, 12590–12604.\n\n26 J. Borycz, L.-C. Lin, E. D. Bloch, J. Kim, A. L. Dzubak, R. Maurice, D. Semrouni, K. Lee, B. Smit and L. Gagliardi, J. Phys. Chem. C, 2014, 118, 12230–12240.\n\n27 A. Sirjoosingh, S. Alavi and T. K. Woo, J. Phys. Chem. C, 2010, 114, 2171–2178.\n\n28 M. V. Parkes, H. Demir, S. L. Teich-McGoldrick, D. S. Sholl, J. A. Greathouse and M. D. Allendorf, Microporous Mesoporous Mater., 2014, 194, 190–199.\n\n29 M. A. Addicoat, N. Vankova, I. F. Akter and T. Heine, J. Chem. Theory Comput., 2014, 10, 880–891.\n\n30 S. L. Mayo, B. D. Olafson and W. A. Goddard III, J. Phys. Chem., 1990, 94, 8897–8909.\n\n31 J. J. I. V. Perry, S. L. Teich-McGoldrick, S. T. Meek, J. A. Greathouse, M. Haranczyk and M. D. Allendorf, J. Phys. Chem. C, 2014, 118, 11685–11698.\n\n32 L. Chen, L. Grajciar, P. Nachtigall and T. Düren, J. Phys. Chem. C, 2011, 115, 23074–23080.\n\n33 J. Behler and M. Parrinello, Phys. Rev. Lett., 2007, 98, 146401.\n\n34 M. Eckhoff and J. Behler, npj Comput. Mater., 2021, 7, 170.\n\n35 S. K. Achar, J. J. Wardzala, L. Bernasconi, L. Zhang and J. K. Johnson, J. Chem. Theory Comput., 2022, 18, 3593–3606.\n\n36 S. Vandenhaute, M. Cools-Ceuppens, S. DeKeyser, T. Verstraelen and V. Van Speybroeck, npj Comput. Mater., 2023, 9, 19.\n\n37 B. Zheng, F. L. Oliveira, R. N. B. Ferreira, M. Steiner, H. Hamann, G. X. Gu and B. Luan, ACS Nano, 2023, 17, 5579–5587.\n\n38 Y. Shaidu, A. Smith, E. Taw and B. J. Neaton, PRX Energy, 2023, 2, 023005.\n\n39 P. Ying, T. Liang, K. Xu, J. Zhang, J. Xu, Z. Zhong and Z. Fan, ACS Appl. Mater. Interfaces, 2023, 15(30), 36412–36422.\n\n40 D. Fan, A. Ozcan, P. Lyu and G. Maurin, Nanoscale, 2024, 16, 3438–3447.\n\n41 R. Goeminne, L. Vanduyfhuys, V. Van Speybroeck and T. Verstraelen, J. Chem. Theory Comput., 2023, 19, 6313–6325.\n\n42 S. Mamone, J. Y.-C. Chen, R. Bhattacharyya, M. H. Levitt, R. G. Lawler, A. J. Horsewill, T. Rõöm, Z. Bačić and N. J. Turro, Coord. Chem. Rev., 2011, 255, 938–948.\n\n43 T. F. Miller III and D. E. Manolopoulos, J. Chem. Phys., 2005, 122(18), 184503.\n\n44 M. Khatua and P. K. Chattaraj, Phys. Chem. Chem. Phys., 2013, 15, 5588–5614.\n\n45 J. Cao and G. A. Voth, J. Chem. Phys., 1994, 100, 5093–5105.\n\n46 M. Wahiduzzaman, C. F. J. Walther and T. Heine, J. Chem. Phys., 2014, 141.\n\n47 F. Salles, D. I. Kolokolov, H. Jobic, G. Maurin, P. L. Llewellyn, T. Devic, C. Serre and G. Ferey, J. Phys. Chem. C, 2009, 113, 7802–7812.\n\n48 V. A. M. Gomes, J. A. Coelho, H. R. Peixoto and S. M. P. Lucena, Adsorption, 2015, 21, 25–35.\n\n49 K. Lee, J. D. Howe, L.-C. Lin, B. Smit and J. B. Neaton, Chem. Mater., 2015, 27, 668–678.\n\n\n\n50 H. Oh, I. Savchenko, A. Mavrandonakis, T. Heine and M. Hirscher, ACS Nano, 2014, 8, 761–770.\n\n51 M. Witman, S. Ling, A. Gladysiak, K. C. Stylianou, B. Smit, B. Slater and M. Haranczyk, J. Phys. Chem. C, 2017, 121, 1171–1181.\n\n52 T. Nguyen-Thuy, P. Le-Hoang, N. H. Vu, T. N.-M. Le, T. L. H. Doan, J.-L. Kuo, T. T. Nguyen, T. B. Phan and D. Nguyen-Manh, RSC Adv., 2020, 10, 43940–43949.\n\n53 D. Alezi, Y. Belmabkhout, M. Suyetin, P. M. Bhatt, L. J. Weseliński, V. Solovyeva, K. Adil, I. Spanopoulos, P. N. Trikalitis, A.-H. Emwas and M. Eddaoudi, J. Am. Chem. Soc., 2015, 137, 13308–13318.\n\n54 J. Möllmer, E. B. Celer, R. Luebke, A. J. Cairns, R. Staudt, M. Eddaoudi, M. J. M. Thommes and M. Materials, Microporous Mesoporous Mater., 2010, 129, 345–353.\n\n55 T. Pham, K. A. Forrest, A. Hogan, B. Tudor, K. McLaughlin, J. L. Belof, J. Eckert and B. Space, Cryst. Growth Des., 2015, 15, 1460–1471.\n\n56 A. J. Cairns, J. Eckert, L. Wojtas, M. Thommes, D. Wallacher, P. A. Georgiev, P. M. Forster, Y. Belmabkhout, J. Ollivier and M. Eddaoudi, Chem. Mater., 2016, 28, 7353–7361.\n\n57 B. Wang, X. Zhang, H. Huang, Z. Zhang, T. Yildirim, W. Zhou, S. Xiang and B. Chen, Nano Res., 2021, 14, 507–511.\n\n58 H. Wang, L. Zhang, J. Han and E. Weinan, Comput. Phys. Commun., 2018, 228, 178–184.\n\n59 L. Zhang, J. Han, H. Wang, R. Car and E. Weinan, Phys. Rev. Lett., 2018, 120, 143001.\n\n60 A. Jain, G. Hautier, C. J. Moore, S. P. Ong, C. C. Fischer, T. Mueller, K. A. Persson and G. Ceder, Comput. Mater. Sci., 2011, 50, 2295–2310.\n\n61 Q. Yang and C. Zhong, J. Phys. Chem. B, 2005, 109, 11862–11864.\n\n62 T. M. O. Popp, A. Z. Plantz, O. M. Yaghi and J. A. Reimer, ChemPhysChem, 2020, 21, 32–35.\n\n63 H. Jobic, J. Kärger and M. Bee, Phys. Rev. Lett., 1999, 82, 4260.\n\n64 M. Bocus, R. Goeminne, A. Lamaire, M. Cools-Ceuppens, T. Verstraelen and V. Van Speybroeck, Nat. Commun., 2023, 14, 1008.\n\n65 Q. Wang, J. K. Johnson and J. Q. Broughton, J. Chem. Phys., 1997, 107, 5108–5117.\n\n66 G. Kresse and J. Furthmüller, Phys. Rev. B: Condens. Matter Mater. Phys., 1996, 54, 11169–11186.\n\n67 P. E. Blöchl, Phys. Rev. B: Condens. Matter Mater. Phys., 1994, 50, 17953–17979.\n\n68 J. P. Perdew, K. Burke and M. Ernzerhof, Phys. Rev. Lett., 1996, 77, 3865–3868.\n\n69 S. Grimme, S. Ehrlich and L. Goerigk, J. Comput. Chem., 2011, 32, 1456–1465.\n\n70 D. Toton, C. D. Lorenz, N. Rompotis, N. Martsinovich and L. Kantorovich, J. Phys.: Condens. Matter, 2010, 22, 074205.\n\n71 D. P. Kingma and J. Ba, arXiv, 2014, preprint, arXiv:1412.6980, DOI: 10.48550/arXiv.1412.6980.\n\n72 S. Plimpton, J. Comput. Phys., 1995, 117, 1–19."
+   }
+  }
+ }
+}

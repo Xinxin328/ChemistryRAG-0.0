@@ -1,0 +1,37 @@
+nonmagnetic ground state that was enforced by fixing the total magnetization to 0.0 µB.
+-0.04
+-0.02
+0.00
+0.02
+0.04
+( 0)a
+( 0)a, unpert.
+a     b
+tg to tg
+eg to eg
+eg to tg
+tg to eg
+d   to d
+-0.05
+0.00
+0.05
+b (eV)
+-0.010
+-0.005
+0.000
+0.005
+0.010
+a
+a, unpert.
+Figure 5: Unscreened/non-interacting (top) and screened/interacting (bottom) responses of
+the occupations λ of manifolds “a” to perturbations α applied to manifolds “b” in FeS2,
+obtained through the orbital-resolved LR-cDFT approach. The starting point is the fully
+relaxed PBE ground state.
+The reason for this significant overestimation of the shell-averaged Hubbard U param-
+eter can be understood from Figure 5, which shows the response of orbital occupancies to
+perturbations for both the entire 3d-shell and for its irreducible representations tg and eg.
+This information cannot be extracted from shell-averaged LR-cDFT, but can be recovered
+by adopting the orbital-resolved approach. The substantial opposing responses of eg occu-
+pations to perturbations of tg and vice versa (depicted by dashed lines in the bottom panel)
+suggest the presence of a robust intra-shell tg ↔eg screening channel. Inserting the values
+25

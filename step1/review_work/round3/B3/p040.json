@@ -1,0 +1,168 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 40,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p040.png",
+  "printed_page": 10,
+  "layout": "single_column",
+  "visual_anchor": "Two short prose paragraphs filling only the top ~35% of the page ('x-axis of Fig.2b ...' and 'From the convergence plot Fig.2 ...'), with 'meV · Å^-1' superscript in line 7; rest blank; printed '10'.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Continuation of Supplementary Figure 2 discussion (convergence); SI prose, not references.",
+   "Key claim '32×32×32 grid and only ~10% full rank reach MAE below 1 meV·Å−1' verified at 300 dpi; exponent minus present in text (on separate line).",
+   "No control characters on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p040-01.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p040:b000",
+     "doc_3806d3c18816:p040:b001",
+     "doc_3806d3c18816:p040:b002",
+     "doc_3806d3c18816:p040:b003",
+     "doc_3806d3c18816:p040:b004",
+     "doc_3806d3c18816:p040:b005",
+     "doc_3806d3c18816:p040:b006",
+     "doc_3806d3c18816:p040:b007",
+     "doc_3806d3c18816:p040:b008",
+     "doc_3806d3c18816:p040:b009",
+     "doc_3806d3c18816:p040:b010"
+    ],
+    "finding": "SI convergence discussion prose labelled references_candidate."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p040:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'x-axis of Fig.2b. Smaller mean absolute error (MAE) between MGP uncertainties and GP' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p040:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'... darker color in Fig.2b, while for small grid numbers 2 × 2 × 2' matches; × retained."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p040:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'and 4 × 4 × 4 the full rank is small, thus there are no testing data from higher ranks, as' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p040:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'shown in the slash line area.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p040:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'From the convergence plot Fig.2, we observe that the mapping with a relatively small' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p040:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'grid number of 32×32×32 and only ∼10% full rank can reach a mean absolute error below'; ×, ∼ and 10% retained."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p040:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'the level of 1 meV · Å−1.'; text keeps '−1' (on separate line); 1 meV verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p040:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'interpolation mesh becomes finer. In addition, given a grid number the accuracy saturates' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p040:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'after the rank exceeds a value much smaller than the full rank, which implies the information' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p040:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'in the kernel matrix can be extracted with a low-rank approximation, therefore, justifies our' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p040:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'mapping approach of the uncertainty prediction.' matches."
+  }
+ ]
+}

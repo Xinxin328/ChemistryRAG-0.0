@@ -1,0 +1,138 @@
+the metastable states. Thus, we can conclude that incorporating
+the weights into the training via a reweighted feature pairwise
+probability distribution (see eq 9) improves the visual quality of
+the embeddings for this system.
+To further check the quality of the embeddings, we calculate
+the free energy diﬀerence between metastable states as
+∫
+∫
+Δ
+= −β
+β
+β
+−
+−
+(
+)
+F
+s
+s
+log
+d e
+/
+d e
+A B
+A
+F
+B
+F
+s
+s
+,
+1
+( )
+( ) , where the integra-
+tion domains are the regions in CV space corresponding to the
+states A and B, respectively. This equation is only valid if the CVs
+correctly discriminate between the diﬀerent metastable states.
+For the MRSE embeddings, we can thus identify the integration
+regions for the diﬀerent metastable states in the FES and
+calculate the free energy diﬀerences. Reference values can be
+obtained by integrating the F(Φ,Ψ) FES from the PT
+simulation. A deviation from a reference value would indicate
+that an embedding does not correctly map the density of the
+metastable states. In Figure 11, we show the free energy
+diﬀerences for all the MRSE embeddings. All free energy
+diﬀerences obtained with the MRSE embeddings agree with the
+reference values within a 0.1 kBT diﬀerence for both reweighted
+and not-reweighted WT-MetaD embeddings. For bias factors
+larger than 3, we can observe that the reweighted embeddings
+perform distinctly better than the not-reweighted ones.
+As a ﬁnal test of the MRSE embeddings for this system, we
+follow the approach used by Tribello and Gasparotto.75,76 We
+calculate the pairwise distances between points in the high-
+dimensional feature space and the corresponding pairwise
+distances between points in the low-dimensional latent (i.e.,
+CV) space given by the embeddings. We then calculate the joint
+probability density function of the distances using histogram-
+ming. The joint probability density should be concentrated on
+the identity line if an embedding preserves distances accurately.
+However, this only is valid for the MRSE embeddings
+constructed without incorporating the weights into the training,
+since for this case, there are no additional constraints besides
+geometry.
+As we can see in Figure 12, the joint density is concentrated
+close to the identity line for most cases. For the reweighted WT-
+MetaD embeddings (panel b), the density for the distances in
+the middle range slightly deviates from the identity line in
+contrast to the not-reweighted embeddings. This deviation is
+due to additional constraints on the latent space. In the
+reweighted cases, apart from the Euclidean distances, we also
+include the statistical weights into the construction of the feature
+pairwise probability distribution. Consequently, having land-
+marks with low weights in the feature space decreases the
+probability of being neighbors to these landmarks in the latent
+space. Therefore, the deviation from the identity line must be
+higher for the reweighted embeddings.
+Summarizing the results in this section, we can observe that
+MRSE can construct embeddings, both from unbiased and
+biased simulation data, that correctly describe the local and
+global characteristics of the free energy landscape of alanine
+dipeptide. For the biased WT-MetaD simulation data, we have
+investigated the eﬀect of not including the weights in the training
+of the MRSE embeddings. Then, only the landmark selection
+takes the weights into account. The not-reweighted embeddings
+are similar or slightly worse than the reweighted ones. We can
+explain the slight diﬀerence between the reweighted and not-
+reweighted embeddings by that the weight-tempered random
+sampling does the primary reweighting. Nevertheless, we can
+conclude that incorporating the weights into the training is
+beneﬁcial for alanine dipeptide test case.
+4.3. Alanine Tetrapeptide. As the last example, we
+consider alanine tetrapeptide, a commonly used test system
+for enhanced sampling methods.51,53,97−101 Alanine tetrapeptide
+is a considerably more challenging test case than alanine
+dipeptide. Its free energy landscape consists of many metastable
+states, most of which are high in free energy and thus diﬃcult to
+capture in an unbiased simulation. We anticipate that we can
+only obtain an embedding that accurately separates all of the
+metastable states by using training data from an enhanced
+sampling simulation, which better captures higher-lying
+metastable states. Thus, the system is a good test case to
+evaluate the performance of the MRSE method and the
+reweighting procedure.
+As it is often customary,51,53,97,98 we consider the backbone
+dihedral angles Φ ≡(Φ1, Φ2, Φ3) and Ψ ≡(Ψ1, Ψ2, Ψ3) that
+characterize the conﬁgurational landscape of alanine tetrapep-
+tide. We show the dihedral angles in Figure 13b. For this
+particular setup in vacuum, it is suﬃcient to use Φ to describe
+the free energy landscape and separate the metastable states, as
+Ψ are fast CVs in comparison to Φ.51,97 To generate biased
+simulation data, we perform WT-MetaD simulation using the Φ
+angles as CVs and a bias factor γ = 5. Moreover, we perform a PT
+simulation and employ the 300 K replica to obtain unbiased
+simulation data. As before, the embeddings obtained by training
+on these simulation data sets are denoted as WT-MetaD and PT
+embeddings, respectively. As before, we also consider a WT-
+MetaD embedding, denoted as not-reweighted, where we do not
+include the weights into the construction of the feature pairwise
+probability distribution.
+To verify the quality of the sampling and the accuracy of the
+FESs, we compare the results obtained from the WT-MetaD and
+PT simulations to results from bias-exchange metadynamics
+simulations102 using Φ and Ψ as CVs (see Section S13 in
+Supporting Information). Comparing the free energy proﬁles for
+Figure 11. Results for alanine dipeptide in vacuum at 300 K. Free
+energy diﬀerences between metastable states for the FESs of the
+embeddings, as shown in Figure 10. We show the reference values from
+the F(Φ,Ψ) FES obtained from the PT simulation at 300 K as
+horizontal gray lines. The results for the reweighted embeddings are
+shown as red crosses, while the results for the not-reweighted
+embeddings are shown as blue dots. The results for the PT embedding
+are shown as green plus symbols.
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6296

@@ -1,0 +1,669 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 5,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p005.png",
+  "printed_page": "5",
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 4 occupies top ~55% of page as three tall stacked-spectra panels: a Cu K-edge XANES (8940-9100 eV), b Zn K-edge XANES (9640-9720 eV) with 303-573 K colour ramp at bottom, c FT-EXAFS |chi(R)| vs R/Å with Zn K-edge (top) and Cu K-edge (bottom) halves; caption split across columns below.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "66 segments; 62 are Fig. 4 figure text (panel letters, curve labels, ticks, axis titles). Real content: caption b064 + b065, body b000 + b001.",
+   "pilot_v3 table candidates t00 (Fig. 4b XANES panel) and t01 (Fig. 4c EXAFS panel) are not tables; their member segments are figure labels.",
+   "Prose negative energies are kept as en dash U+2013 ('ΔE = –0.04 eV', 'm-ZrO2(–111)', 'ECu5Zn8 = –0.26 eV', 'ECuZn = –0.17 eV'); the sign is preserved, only the glyph differs from U+2212. Approved with glyph_map caveat.",
+   "Fig. 4c y-axis labels in b002 contain unmapped control chars for chi and the superscript minus ('|\u0003(R)| / Å\u00024', '...Å\u00023'): image shows |χ(R)| / Å−4 and Å−3; minus signs lost in figure text (excluded).",
+   "Fig. 4 caption split: b064 left (caption_candidate), b065 right (body_candidate)."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p005-01.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p005-02.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p005-03.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p005-04.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p005-05.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p005-06.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p005-07.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "false_table_candidate",
+    "segments": [
+     "doc_f5e538c35463:p005:b061",
+     "doc_f5e538c35463:p005:b024",
+     "doc_f5e538c35463:p005:b031",
+     "doc_f5e538c35463:p005:b036"
+    ],
+    "finding": "Table candidates doc_f5e538c35463:p005:t00 and t01 are Fig. 4b XANES and Fig. 4c EXAFS spectra panels; all their segments (b007,b008,b017-b034,b036,b037,b039,b044-b049,b057-b063, b035) are figure labels, not table cells."
+   },
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_f5e538c35463:p005:b065"
+    ],
+    "finding": "b065 ('and (4) 300 min on stream. (c) Fourier-transformed EXAFS spectra ... are shown as reference.') is the right-column continuation of the Fig. 4 caption, labelled body_candidate; should be caption joined with b064."
+   },
+   {
+    "kind": "sign_loss_in_figure_text",
+    "segments": [
+     "doc_f5e538c35463:p005:b002"
+    ],
+    "finding": "Fig. 4c y-axis labels: printed '|χ(R)| / Å−3' and 'Å−4'; parse has control characters for χ and the minus ('Å\u00023', 'Å\u00024'). Excluded as figure text."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p005:b038",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 panel letters a, b, c."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Cu K-edge'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b050",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '30 min'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b055",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'CO2+H2'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b061",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'CO2+H2' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '300 min'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b054",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '(4)'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b060",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '(4)' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'CO2+H2, 30 min'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'He, 553 K'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b024",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Zn K-edge / Zn K-edge' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b047",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Zn-O' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '30 min' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b031",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'CO2+H2, 300 min' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b046",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Zn-O' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '300 min' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b032",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Fresh' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b045",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Zn-Zn' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b049",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'He, 553 K' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b044",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Zn-Zn / Zn foil' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b030",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Zn-O' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'CO2+H2, 30 min' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b042",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4b rotated y-axis label 'Normalized intensity / arb. units'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b040",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a rotated y-axis label 'Normalized intensity / arb. units'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b053",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '(3)'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b059",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '(3)' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b056",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'He'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'He, 553 K / Fresh'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b062",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'He' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Cu-ZrOx'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Cu foil'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b063",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '(2)' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b052",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '(2)'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b057",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'He' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'He'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Fresh'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '573 K'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '303 K'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b058",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '(1)' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b051",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '(1)'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4c rotated y-axis labels, image '|χ(R)| / Å−4' and 'Å−3'; text '|<0x03>(R)| / Å<0x02>4' - χ and exponent minus stored as control chars (unreadable). Figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b025",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'ZnO' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b034",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Cu K-edge' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Fresh' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b026",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Cu-Cu(Zn)' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'He, 553 K' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b033",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'CO2+H2, 300 min' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b027",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Cu-O' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b048",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Zn foil' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'ZnO' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b037",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Fresh' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b028",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Cu-Cu' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Fresh' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b036",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Cu-ZrOx' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b039",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'fit' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b029",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Cu-Cu' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '573 K' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label '303 K' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b035",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4 curve/legend label 'Cu foil' (pilot_v3 table_candidate; Fig. 4 panel, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b043",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4b x ticks 9640-9720 and axis title 'E / eV'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b041",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4a x ticks 8940-9100 and axis title 'E / eV'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b064",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 4 caption first part matches 300-dpi crop: 'mcat = 0.013 g, heating rate = 5 K min−1, T = 573 K, P = 1.5 MPa', 'FT = 15 cm3 min−1', 'H2/CO2 = 4, dwell time = 300 min'; minus signs in exponents present. Continues in b065."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing",
+    "glyph_map:–=−"
+   ],
+   "table_ref": null,
+   "basis": "Left column matches crops: '10 times higher', 'more than 200 structures', 'ΔE = –0.04 eV' and 'm-ZrO2(–111)' with sign kept as en dash (image shows minus); missing space in 'cussion).ZnZrOx'; citation 4 glued after ')'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 4c x ticks 0-4 and axis title 'R / Å'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b065",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 4 caption continuation matches crop: '(c) Fourier-transformed EXAFS spectra', 'activated Cu- ZrOx (mcat = 0.013 g, FT = 15 cm3 min−1, T = 573 K, P = 1.5 MPa, H2/CO2 = 4'; mislabelled body_candidate."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p005:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "glyph_map:–=−"
+   ],
+   "table_ref": null,
+   "basis": "Right column matches crop: 'ΔE = 1.86 eV', 'ΔE = 2.63 eV', 'ΔE = 2.08 eV', 'Cu@Zn4ZrOx', 'ECu5Zn8 = –0.26 eV', 'ECuZn = –0.17 eV' (minus kept as en dash), '1023 and 2988 K'."
+  }
+ ]
+}

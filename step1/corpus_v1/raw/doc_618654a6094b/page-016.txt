@@ -1,0 +1,142 @@
+(45) Lesage, A.; Lelièvre, T.; Stoltz, G.; Hénin, J. Smoothed biasing
+forces yield unbiased free energies with the extended-system adaptive
+biasing force method. J. Phys. Chem. B 2016, 121, 3676−3685.
+(46) Maragakis, P.; van der Vaart, A.; Karplus, M. Gaussian-mixture
+umbrella sampling. J. Phys. Chem. B 2009, 113, 4664−4673.
+(47) Laio, A.; Parrinello, M. Escaping free-energy minima. Proc. Natl.
+Acad. Sci. U.S.A. 2002, 99, 12562−12566.
+(48) Barducci, A.; Bussi, G.; Parrinello, M. Well-tempered
+metadynamics: A smoothly converging and tunable free-energy
+method. Phys. Rev. Lett. 2008, 100, 020603.
+(49) Valsson, O.; Parrinello, M. Variational approach to enhanced
+sampling and free energy calculations. Phys. Rev. Lett. 2014, 113,
+090601.
+(50) Valsson, O.; Parrinello, M. Handbook of materials modeling:
+Methods: Theory and modeling; Andreoni, W., Yip, S., Eds.; Springer
+International Publishing: Cham, 2020, pp 621−634.
+(51) Invernizzi, M.; Parrinello, M. Rethinking metadynamics: From
+bias potentials to probability distributions. J. Phys. Chem. Lett. 2020, 11,
+2731−2736.
+(52) Invernizzi, M.; Piaggi, P. M.; Parrinello, M. Unified approach to
+enhanced sampling. Phys. Rev. X 2020, 10, 041034.
+(53) Giberti, F.; Tribello, G. A.; Ceriotti, M. Global free energy
+landscapes as a smoothly joined collection of local maps. J. Chem.
+Theory Comput. 2021, 17 (6), 3292−3308.
+(54) Dama, J. F.; Parrinello, M.; Voth, G. A. Well-tempered
+metadynamics converges asymptotically. Phys. Rev. Lett. 2014, 112,
+240602.
+(55) Tiwary, P.; Parrinello, M. A time-independent free energy
+estimator for metadynamics. J. Phys. Chem. B 2015, 119, 736−742.
+(56) Bonomi, M.; Barducci, A.; Parrinello, M. Reconstructing the
+equilibrium Boltzmann distribution from well-tempered metadynam-
+ics. J. Comput. Chem. 2009, 30, 1615−1621.
+(57) Branduardi, D.; Bussi, G.; Parrinello, M. Metadynamics with
+adaptive Gaussians. J. Chem. Theory Comput. 2012, 8, 2247−2254.
+(58) Giberti, F.; Cheng, B.; Tribello, G. A.; Ceriotti, M. Iterative
+unbiasing of quasi-equilibrium sampling. J. Chem. Theory Comput.
+2019, 16, 100−107.
+(59) Schäfer, T. M.; Settanni, G. Data reweighting in metadynamics
+simulations. J. Chem. Theory Comput. 2020, 16, 2042−2052.
+(60) PLUMED Consortium. Promoting transparency and reprodu-
+cibility in enhanced molecular simulations. Nat. Methods 2019, 16,
+670−673. https://www.plumed-nest.org/consortium.html
+(61) Rydzewski, J.; Nowak, W. Machine learning based dimensionality
+reduction facilitates ligand diffusion paths assessment: A case of
+cytochrome P450cam. J. Chem. Theory Comput. 2016, 12, 2110−2120.
+(62) Zhou, H.; Wang, F.; Tao, P. t-distributed stochastic neighbor
+embedding method with the least information loss for macromolecular
+simulations. J. Chem. Theory Comput. 2018, 14, 5499−5510.
+(63) Spiwok, V.; Kříž, P. Time-lagged t-distributed stochastic
+neighbor embedding (t-SNE) of molecular simulation trajectories.
+Front. Mol. Biosci. 2020, 7, 132.
+(64) Fleetwood, O.; Carlsson, J.; Delemotte, L. Identification of
+ligand-specific G-protein coupled receptor states and prediction of
+downstream efficacy via data-driven modeling. eLife 2021, 10,
+No. e60715.
+(65) Globerson, A.; Chechik, G.; Pereira, F.; Tishby, N. Euclidean
+embedding of co-occurrence data. J. Mach. Learn. Res. 2007, 8, 2265−
+2295.
+(66) Cover, T. M.; Thomas, J. A. Elements of information theory, 2nd
+ed.; John Wiley & Sons, 2006.
+(67) Lee, J. A.; Peluﬀo-Ordóñez, D. H.; Verleysen, M. Multiscale
+stochastic neighbor embedding: Towards parameter-free dimension-
+ality reduction. European Symposium on Artiﬁcial Neural Networks,
+2014.
+(68) De Bodt, C.; Mulders, D.; Verleysen, M.; Lee, J. A.. Perplexity-
+free t-SNE and twice Student tt-SNE. European Symposium on Artiﬁcial
+Neural Networks, 2018.
+(69) Crecchi, F.; de Bodt, C.; Verleysen, M.; Lee, J. A.; Bacciu, D.
+Perplexity-free parametric t-SNE. 2020, arXiv:2010.01359. arXiv
+preprint.
+(70) Sammon, J. W. A Nonlinear Mapping for Data Structure Analysis.
+IEEE Trans. Comput. 1969, C-18, 401−409.
+(71) Marimont, R. B.; Shapiro, M. B. Nearest neighbour searches and
+the curse of dimensionality. IMA J. Appl. Math. 1979, 24, 59−70.
+(72) Kullback, S.; Leibler, R. A. On information and sufficiency. Ann.
+Math. Stat. 1951, 22, 79−86.
+(73) Ceriotti, M.; Tribello, G. A.; Parrinello, M. Demonstrating the
+transferability and the descriptive power of sketch-map. J. Chem. Theory
+Comput. 2013, 9, 1521−1532.
+(74) Long, A. W.; Ferguson, A. L. Landmark diffusion maps (L-
+dMaps): Accelerated manifold learning out-of-sample extension. Appl.
+Comput. Harmon. Anal. 2019, 47, 190−211.
+(75) Tribello, G. A.; Gasparotto, P. Using dimensionality reduction to
+analyze protein trajectories. Front. Mol. Biosci. 2019, 6, 46.
+(76) Tribello, G. A.; Gasparotto, P. Biomolecular Simulations: Methods
+and protocols; Springer, 2019, p 453. DOI: 10.1007/978-1-4939-9608-
+7̇19.
+(77) Swendsen, R. H.; Wang, J.-S. Replica Monte Carlo simulation of
+spin-glasses. Phys. Rev. Lett. 1986, 57, 2607.
+(78) Koblents, E.; Míguez, J. A population Monte Carlo scheme with
+transformed weights and its application to stochastic kinetic models.
+Stat. Comput. 2015, 25, 407−425.
+(79) Bortz, A. B.; Kalos, M. H.; Lebowitz, J. L. A new algorithm for
+Monte Carlo simulation of Ising spin systems. J. Comput. Phys. 1975, 17,
+10−18.
+(80) Gil-Ley, A.; Bussi, G. Enhanced conformational sampling using
+replica exchange with collective-variable tempering. J. Chem. Theory
+Comput. 2015, 11, 1077−1085.
+(81) Rydzewski, J.; Valsson, O. Multiscale Reweighted Stochastic
+Embedding (MRSE): Deep Learning of Collective Variables for Enhanced
+Sampling, Version 1.0.0 [Data set]. 2021; 10.5281/zenodo.4756093.
+(82) Paszke, A.; Gross, S.; Massa, F.; Lerer, A.; Bradbury, J.; Chanan,
+G.; Killeen, T.; Lin, Z.; Gimelshein, N.; Antiga, L.; et al. PyTorch: An
+imperative style, high-performance deep learning library. Neural Inf.
+Process. Syst. 2019, 32, 8024−8035.
+(83) Paszke, A.; Gross, S.; Chintala, S.; Chanan, G.; Yang, E.; DeVito,
+Z.; Lin, Z.; Desmaison, A.; Antiga, L.; Lerer, A. Automatic
+differentiation in PyTorch. Neural Inf. Process. Syst. 2017, 31, 1−4.
+(84) Müller, K.; Brown, L. D. Location of saddle points and minimum
+energy paths by a constrained simplex optimization procedure. Theor.
+Chim. Acta 1979, 53, 75−93.
+(85) Bussi, G.; Parrinello, M. Accurate sampling using Langevin
+dynamics. Phys. Rev. E 2007, 75, 056707.
+(86) Abraham, M. J.; Murtola, T.; Schulz, R.; Páll, S.; Smith, J. C.;
+Hess, B.; Lindahl, E. GROMACS: High performance molecular
+simulations through multi-level parallelism from laptops to super-
+computers. SoftwareX 2015, 1-2, 19−25.
+(87) Hornak, V.; Abel, R.; Okur, A.; Strockbine, B.; Roitberg, A.;
+Simmerling, C. Comparison of multiple Amber force fields and
+development of improved protein backbone parameters. Proteins 2006,
+65, 712−725.
+(88) Bussi, G.; Donadio, D.; Parrinello, M. Canonical sampling
+through velocity rescaling. J. Chem. Phys. 2007, 126, 014101.
+(89) Hess, B. P-LINCS: A parallel linear constraint solver for
+molecular simulation. J. Chem. Theory Comput. 2008, 4, 116−122.
+(90) Hinton, G. E.; Salakhutdinow, R. R. Reducing the dimensionality
+of data with neural networks. Science 2006, 313, 504−507.
+(91) Maas, A. L.; Hannun, A. Y.; Ng, A. Y. Rectifier nonlinearities
+improve neural network acoustic models. J. Mach. Learn. Res. 2013, 30,
+3.
+(92) Srivastava, N.; Hinton, G.; Krizhevsky, A.; Sutskever, I.;
+Salakhutdinov, R. Dropout A simple way to prevent neural networks
+from overfitting. J. Mach. Learn. Res. 2014, 15, 1929−1958.
+(93) Glorot, X.; Bengio, Y. Understanding the difficulty of training
+deep feedforward neural networks. J. Mach. Learn. Res. 2010, 9, 249−
+256.
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6301

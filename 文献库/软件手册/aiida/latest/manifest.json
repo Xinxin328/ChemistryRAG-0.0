@@ -1,0 +1,14 @@
+{
+  "software": "AiiDA",
+  "version": "latest",
+  "base_url": "https://aiida.readthedocs.io/projects/aiida-core/en/latest/",
+  "source": "AiiDA core documentation (latest); pages split at h2/h3",
+  "licence": "MIT for AiiDA; documentation pages state no separate licence",
+  "terms_url": "https://www.aiida.net/",
+  "pages": [
+    {"page_id": "010_run_codes", "url": "https://aiida.readthedocs.io/projects/aiida-core/en/latest/howto/run_codes.html", "split": "headings", "note": "running codes, CalcJob"},
+    {"page_id": "020_query", "url": "https://aiida.readthedocs.io/projects/aiida-core/en/latest/howto/query.html", "split": "headings", "note": "QueryBuilder and provenance"},
+    {"page_id": "030_run_workflows", "url": "https://aiida.readthedocs.io/projects/aiida-core/en/latest/howto/run_workflows.html", "split": "headings", "note": "workflows and workchains"},
+    {"page_id": "040_data", "url": "https://aiida.readthedocs.io/projects/aiida-core/en/latest/howto/data.html", "split": "headings", "note": "data nodes and storage"}
+  ]
+}

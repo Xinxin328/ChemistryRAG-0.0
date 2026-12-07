@@ -1,0 +1,122 @@
+of the Si–O(H) bond, creating a silanol defect in an axial position to the
+previously formed surface silanol, i.e., the same product and
+mechanism observed previously to take place inside the cage systems
+of various zeolites (CHA15, UTL18). Our exploratory MD simulation
+revealed a feasible reaction mechanism for silanol defect creation at
+the external zeolite surface involving the autoprotolysis of water,
+which would be challenging to ﬁnd with biased dynamics simulations
+with human-designed CVs. These ﬁndings are also in line with previous
+experimental studies on the hydrolysis of MFI zeolites in hot liquid
+water that suggest that zeolite degradation predominantly starts at the
+external surface, in which water autoprotolysis and silanol groups play
+a crucial role69,70. To conﬁrm that the defect creation process observed
+at the NNP level is reliable, we performed SCAN+D3(BJ) SP calculations
+using 100 snapshots comprising the reaction steps depicted in
+Fig. 2b–e. The NNPs proved very accurate for this test case with an
+energy RMSE of 1.4 meV atom−1 (see Table 1).
+The second particularly challenging generalization test was a GIS
+zeolite model (Si/Al = 1) loaded with waters (24 molecules), which was
+molten at 3000 K for 2 ns to sample multiple highly activated reactive
+events taking place simultaneously (see also Supplementary Fig. 8). We
+obtained a stable MD trajectory of the liquid BAS zeolite state with
+thousands of bond-breaking events (including Si–O and Al–O bond
+hydrolysis, aluminol, and silanol formation, increase of Al coordination
+up to six, water splitting/re-formation, water autoprotolysis, (de)pro-
+tonation of the silanols/aluminols and formation of aluminum oxide-
+like islands in the framework) over the entire simulation time, without
+detecting extrapolation using the trained ensemble of NNPs. However,
+this test case shows higher energy RMSE by around a factor of two
+when compared to the other test cases (see Table 1). Similar trends of
+increased energy errors have also been observed for other MLPs
+applied to high-temperature MD runs of the liquid state of strongly
+(covalently) bound materials (see e.g., Refs. 38,42). Even though the
+NNP accuracy mildly deteriorates at these extremely high tempera-
+tures, they proved robust in these simulations of a large variety of
+highly activated reactive events.
+Next, we tested the accuracy of trained NNPs on speciﬁc ele-
+mental reactions in water-loaded BAS zeolites with well-known tran-
+sition states: a proton jump with and without water48,71,72, and water-
+assisted bond-breaking mechanisms of the Si–O and Al–O(H)
+bonds14,66,73 (see Supplementary Fig. 9 and Supplementary Table 5 as
+well as Fig. 3). All NEB calculations were performed for FAU; an
+industrially relevant zeolite topology that was not part of the training
+dataset. For quantiﬁcation of the NNP error, we used SCAN+D3(BJ) SP
+calculations on all generated NEB images. On average, the relative NNP
+energies only slightly deviate from their DFT reference with an RMSE of
+about 6 kJ mol−1. Such small errors for activation barriers can be con-
+sidered to lie within DFT accuracy which is on average about
+20–30 kJ mol−1 with respect to coupled cluster calculations in the case
+of (meta)GGA functionals74.
+Lastly, we calculated, using metadynamics simulations75, the free
+energy proﬁle of a proton jump process (between O2 and O3 oxygens)
+in the water-free CHA model (see Fig. 3a). The NNP is able to reproduce
+the reference SCAN-D3(BJ) DFT free energy proﬁle very well, with only
+minor deviations (within 10 kJ/mol for both free energy barriers and
+reaction energies). Note, that such minor deviations are expected to lie
+well within the errors that are due to the sub-optimal set-up of the free
+energy method parameters (see Supplementary Fig. 12 or a related
+recent work76). These tests strongly suggest that the herein-developed
+NNP indeed reconstructs broad parts of the DFT-based PES well and is
+thus able to sample similar conﬁgurational/phase space as the DFT
+reference.
+We also note that many of the reactions probed above involve
+hydrogen. Hence the nuclear quantum effects (NQEs) will affect the
+dynamics and barriers. A recent work from Bocus et al.48 attempted to
+quantify these effects for proton jump in H-CHA zeolite reporting the
+lowering of the proton jumpbarriers by a rather smallamount (5–10 kJ/
+mol) depending on the temperature and we expect similar minor
+effects in our simulations. However, quantifying the extent of NQEs is
+out of the scope of the current contribution.
+In conclusion, the tests presented in this section indicate that the
+trained NNPs are robust and general interpolators for simulations
+across broad parts of the chemicaland conﬁguration space spanned by
+the water-loaded BAS zeolites and that they are able to retain the
+reference-level (SCAN+D3(BJ)) DFT quality not only for close-to-
+equilibrium simulations but also for highly activated reactive events.
+Extensions of the NNP model
+Obtaining a general NNP model that describes water-loaded BAS
+zeolitic systems with metaGGA DFT quality with several orders of
+magnitude speedup is clearly beneﬁcial. However, with such a robust
+baseline NNP model available, it is possible to construct extensions
+that can improve either the accuracy of the description or the efﬁ-
+ciency of sampling of the reactive events of interest.
+Improving the baseline model accuracy using Δ-learning. To
+improve the accuracy of the benchmark level, one can employ the well-
+known Δ-learning concept33. In this way, one may train a correction
+model on top of the baseline model, using a computationally more
+demanding but more accurate level of theory for a small subset of data
+points that typically covers only the speciﬁc process/reaction of
+interest (e.g., a proton jump in a speciﬁc zeolite framework)48. Δ-
+learning is typically computationally much more efﬁcient than training
+of an NNP directly using only data from a high-level method. The
+reason is that the correction- (Δ-) surface is expected to be much
+smoother than the full potential energy surface. For the higher-level
+reference, we chose the range-separated hybrid DFT functional ωB97X
+complemented with the empirical dispersion correction D3(BJ): a
+functional that shows considerably better performance for water
+cluster binding energies and reaction barriers74,77,78 than our baseline
+reference SCAN+D3(BJ) functional.
+First, we considered a common application domain/target of the
+Δ-learning approach, in which one trains and deploys the correction
+(ΔNNP) model on the same reaction/process (the in-domain case)79,
+i.e., the proton jump in CHA. Initially, we generated a small ωB97X-
+D3(BJ) database containing 500 structures taken from the biased (NNP
+level) MD runs of an H-jump in water-free CHA (between O2 and O3,
+a
+c
+e
+b
+a
+d
+b
+Fig. 2 | Surface defect creation in an 2D-MFI nanosheet. a Snapshot of 2D-MFI
+from an exploratory 1 ns MD run at 1600 K to sample reactive events (Si: yellow, O:
+red, H: white). b–e Reaction steps of silanol defect creation at the 2D-MFI-water
+interface: b water adsorption on a surface Si and water autoprotolysis; c proton
+transfer from the adsorbed water to the hydroxide ion; d migration of the hydro-
+xonium ion and adsorption on a framework oxygen; e Si--O bond hydrolysis,
+creating a silanol defect in axial position to the formed surface silanol.
+Article
+https://doi.org/10.1038/s41467-024-48609-2
+Nature Communications|   (2024) 15:4215 
+6

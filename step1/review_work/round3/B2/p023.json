@@ -1,0 +1,376 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 23,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p023.png",
+  "printed_page": 23,
+  "layout": "single_column",
+  "visual_anchor": "Bold 'Step 1' to 'Step 4' paragraph labels in lower half; single numbered Eq.(20) near top and Eq.(21) low-rank approximation M ≈ M-bar = U-bar Λ-bar (V-bar)^T",
+  "reading_order_ok": true,
+  "page_findings": [
+   "PCA-based mapped variance construction; dense inline math with matrix dimensions written as blackboard-bold R with exponents (R^{G×3N_T}, R^{3N_T×3N_T}, R^{m×m}); in text these exponents are flattened (e.g. 'RG×3NT'), so dimension statements are held (exponent_lost)",
+   "Display Eqs.(20),(21) held as formula; Eq.(21) approx sign is present as '≈'",
+   "Inline definitions in Steps 1-4 (psi, M, SVD, phi) held; descriptive sentences that merely mention a symbol are approved with inline_math_garbled"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq.20",
+    "segments": [
+     "doc_3806d3c18816:p023:b005"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "Variance weight via psi vectors; minus present, scripts split onto separate lines."
+   },
+   {
+    "label": "Eq.21",
+    "segments": [
+     "doc_3806d3c18816:p023:b023"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "Low-rank SVD approximation; bars rendered as standalone '¯'."
+   }
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p023-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p023-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p023-03.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "exponent_lost_inline",
+    "segments": [
+     "doc_3806d3c18816:p023:b003",
+     "doc_3806d3c18816:p023:b016",
+     "doc_3806d3c18816:p023:b018",
+     "doc_3806d3c18816:p023:b019",
+     "doc_3806d3c18816:p023:b024"
+    ],
+    "finding": "Matrix/vector space dimensions printed as exponents of blackboard R (e.g. R^{3N_T×3N_T}) are flattened to 'R3NT×3NT' in text."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p023:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('scales linearly with the training set size')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('depends only on the rank of our')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('independent of the training data set size')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b003",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "exponent_lost"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Defines psi_s^(n)(p) := L^-1 mu_s^(n)(p) in R^{3N_T}; scripts split onto separate lines and the space exponent flattened to 'R3NT'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop 'Cholesky decomposition of Σ, i.e. Σ = LL⊤, so that Eq. 19 can be written as'; transpose kept."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.(20) with number."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; psi_s^(n)(p) and v_{s,t}^{(n,n')}(p,q) have scripts on separate lines but are recoverable; claim 'half the dimensionality' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop ('each component of ψ(n) has domain of lower dimensionality')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; '3NT spline functions to interpolate the 3NT components'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('grows with the training set size')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'mapping of ψ(n) s' with script split; ends 'compo-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; '(PCA), a common dimensionality reduction method'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop 'mapped variance field includes the following steps:'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b013",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "exponent_lost"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Grid {x_k in [a,b]^(n choose 2), k = ...}: binomial exponent emitted as '(n' newline '2)'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop '1, . . . , G} as introduced in the section above. At each grid point xk, we evaluate the vectors'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b015",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Flagged fragment; matrix definition M_s^(n) := (psi(x_1), ..., psi(x_G))^T with every symbol's scripts on separate lines; ends mid-expression at '∈'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b016",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "exponent_lost"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone 'RG×3NT.' is R^{G×3N_T}; exponent flattened and detached from b015."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'singular value decomposition (SVD) on M(n) s , such that' with script split, recoverable."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b018",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "exponent_lost"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Flagged fragment; SVD identity M = U Λ V^T with dimensions R^{G×3N_T}, R^{3N_T×3N_T} flattened and scripts split."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b019",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "exponent_lost"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Λ(n) s ∈R3NT×3NT is diagonal': dimension exponent flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'picking the m largest eigenvalues of Λ(n) s and'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'eigenvectors from U(n) s and V(n) s (here we assume that eigenvalues are'; flagged but text complete."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop 'ordered). Then, we readily obtain a low-rank approximation as'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b023",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.(21) with number."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b024",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "exponent_lost"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Dimension statements R^{m×m}, R^{G×m}, R^{3N_T×m} flattened to 'Rm×m', 'RG×m', 'R3NT×m'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b025",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "exponent_lost"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Step 4 defines phi_s^(n) := (V-bar)^T psi in R^m; scripts split and 'Rm' exponent flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b026",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Inline identity phi_{s,i}^(n)(x_k) = U-bar_{s,ij} Λ-bar_{s,j} with scripts on separate lines; not readable."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'spline interpolation ˆφ can now be used for ap-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p023:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop 'proximating the φ(n) s vector as well.'."
+  }
+ ]
+}

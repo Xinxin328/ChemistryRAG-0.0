@@ -1,0 +1,255 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 8,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p008.png",
+  "printed_page": 8,
+  "layout": "single_column_with_figure",
+  "visual_anchor": "Fig. 2 mid-page: panel a orange stanene honeycomb (top and side view, labels a and d), panel b log-scale MSD (Å^2) vs Simulation Time (ps) with 50K/300K/500K/800K coloured bands and red DFT-call dots",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Only the panel letters 'a / b' of Fig. 2 are segmented (b012); axis labels and legend of panel b have no segments.",
+   "Fig. 2 caption split across b013 (caption_candidate) and b014-b018 (body_candidate).",
+   "Printed page number '8' has no segment."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p008-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p008-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p008-03.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "content_role",
+    "segments": [
+     "doc_3806d3c18816:p008:b014",
+     "doc_3806d3c18816:p008:b015",
+     "doc_3806d3c18816:p008:b016",
+     "doc_3806d3c18816:p008:b017",
+     "doc_3806d3c18816:p008:b018"
+    ],
+    "finding": "Continuation lines of the Fig. 2 caption labelled body_candidate; they belong to caption b013."
+   },
+   {
+    "kind": "content_role",
+    "segments": [
+     "doc_3806d3c18816:p008:b012"
+    ],
+    "finding": "Panel letters 'a / b' of Fig. 2 labelled body_candidate; should be figure text."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'20 ps long MD simulation at a temperature of 50K' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'300K, 500K and 800K by velocity rescaling' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'evolve for 20, 30 and 30 ps respectively' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'relevant configurations. During the simulation, DFT was called...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'any single force component exceeded the current optimized noise parameter...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'the N = 1 atomic environment' with equals sign verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'added to the training set. Fig.2b shows the mean square displacement (MSD)...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'during the on-the-fly BAL training...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'at the beginning of the MD simulation...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'data set to make force predictions...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'is increased, as the trajectory explores new configurations...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Clearly, the variance increases rapidly when temperature is increased.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Panel letters 'a' and 'b' of Fig. 2."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b013",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Caption 'FIG. 2. Bayesian active learning of stanene. a. Pristine stanene, top view and front view. b.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b014",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 caption continuation (body_candidate in pilot_v3); 'Atomic mean square displacement (MSD) of the on-the-fly training trajectory...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b015",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 caption continuation (body_candidate in pilot_v3); 'the MSD of the 32 atoms' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b016",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 caption continuation (body_candidate in pilot_v3); 'red dots represent events when DFT calculations are called' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b017",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 caption continuation (body_candidate in pilot_v3); 'data acquisition decision threshold' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b018",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 caption continuation (body_candidate in pilot_v3); 'the training set.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'decomposes at 800K' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'start moving around the simulation cell...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'such disordered configurations. However...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p008:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '...melting process of stanene: for this, we need a larger' matches; continues on next page."
+  }
+ ]
+}

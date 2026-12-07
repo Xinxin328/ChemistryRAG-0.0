@@ -1,0 +1,163 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 10,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p010.png",
+  "printed_page": 9,
+  "layout": "two_column_with_figure_top_left",
+  "visual_anchor": "Fig. 8 plot (chi(omega) vs Frequency, log x-axis 10^0-10^2, legend Re/Im chi and fit) top of left column; Eq.(7) display left column; DISCUSSION heading lower right column",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Running header 'L. Gigli et al.' and footer 'Published in partnership ... npj Computational Materials (2022) 209' have no segments.",
+   "b000 begins mid-sentence (continuation from PDF 9).",
+   "Eq.(7) (b001): the denominator minus sign is stored as control char <0x02> (unreadable in text) and the fraction is flattened with glyph substitution; held as formula.",
+   "b004 merges the 'DISCUSSION' section heading into the body paragraph.",
+   "Fig. 8 axis text has no segments."
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq.7",
+    "segments": [
+     "doc_feaec166d7fc:p010:b001"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "minus_sign_lost",
+     "math_glyph_unresolved"
+    ],
+    "note": "chi(omega) = A omega0^2 / (omega0^2 - omega^2 + i gamma omega) in the image; text layer 'χðωÞ ¼ / Aω2 / 0 / ω2 / 0 <0x02> ω2 þ iγω / (7)' with the minus as control char <0x02> and fraction flattened."
+   }
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p010-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p010-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p010-03.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p010-04.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "unflagged_inline_formula",
+    "segments": [
+     "doc_feaec166d7fc:p010:b000"
+    ],
+    "finding": "Inline n = sqrt(eps_r) rendered as 'n ¼ / ffiffiffiffiϵr / p' (radical drawn as glyph run); segment has no quality flag."
+   },
+   {
+    "kind": "formula_control_char_minus",
+    "segments": [
+     "doc_feaec166d7fc:p010:b001"
+    ],
+    "finding": "Eq.(7) denominator minus sign stored as control char <0x02>, unreadable in the text layer."
+   },
+   {
+    "kind": "heading_merged_into_body",
+    "segments": [
+     "doc_feaec166d7fc:p010:b004"
+    ],
+    "finding": "Section heading 'DISCUSSION' is the first token of the body segment rather than a separate heading segment."
+   },
+   {
+    "kind": "page_number_role",
+    "segments": [
+     "doc_feaec166d7fc:p010:b007"
+    ],
+    "finding": "Lone printed page number '9' labelled body_candidate."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_feaec166d7fc:p010:b005",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 8 caption compared with 300 dpi crop: '250 K', '6 × 6 × 6 supercell', 'ref. 25', two harmonic oscillators all match; BaTiO3 subscript flattened."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p010:b000",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Crop shows inline 'n = sqrt(eps_r)'; text layer gives 'n ¼ / ffiffiffiffiϵr / p', the square root is not recoverable from the text, so the definition stated in the sentence is garbled. Rest (refs 110,111, single damped oscillator) matches."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p010:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "minus_sign_lost",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.(7) fraction; text layer flattens the fraction, uses ð Þ ¼ þ glyphs and stores the minus between omega0^2 and omega^2 (visible in crop) as control char <0x02>."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p010:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Verified at 300 dpi: 'ω0 ≈100 cm−1', 'ω1 = 86 cm−1', 'γ1/ω1 = 3.0', 'ω2 = 187 cm−1', 'γ2/ω2 = 1.1', '250 K', refs 25/28/112 all present; justified-text word splitting and 'Com- paring' hyphen retained."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p010:b007",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone printed page number '9' at top right under the npj logo."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p010:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Crop confirms '340 cm−1', 'about 7 cm−1 under −2 GPa' (minus present in text), Figs. 7/9/10 and refs 25,111 / 103,110,113 / 68 match; BaTiO3103,110,113 is citation glued to formula."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p010:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "DISCUSSION heading plus first paragraphs match image, including 'R-O-T-C phase ordering', 'model22,114', 'two- component, polarization-derived CV'; 'allow to investigate of' is printed as such; heading merged into segment (noted in page findings)."
+  }
+ ]
+}

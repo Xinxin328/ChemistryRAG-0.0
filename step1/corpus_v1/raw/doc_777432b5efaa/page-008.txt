@@ -1,0 +1,150 @@
+5 kJ mol−1 error) compared to the CHA case, however, it stillprovides an
+improved description compared to the baseline NNP model with the
+baseline reference-level metaGGA DFT. For the most challenging OOD
+case of the Al–O(H)–Si bond scission in FAU (see Method section for
+details), the error of the ΔNNP model with respect to the reference
+ωB97X-D3(BJ) in the relative energies ΔΔE further mildly increases (up
+to 8 kJ mol−1) (see Table 3). Unfortunately, for this particular OOD case,
+such an error in relative positioning of the stationary states is already
+close to the differences between baseline- (SCAN+D3(BJ)) and the high-
+level (ωB97X-D3(BJ)) DFT predictions (within 7 kJ/mol), making the
+ΔNNP model predictions, in this particular case, as good (or as bad) as
+the those of the baseline NNP model. However, we note that the fact
+that the ΔNNP model, in conjunction with the baseline NNP does not
+worsen the description over the baseline NNP for such a challenging
+OOD case is a surprising result.
+A more in-depth analysis of the ΔNNP errors for these OOD cases
+is provided in the Supplementary Information (see Supplementary
+Table 6), including an extended dataset containing also the single-
+point data taken from biased dynamics runs depicted in Fig. 3h, i
+(Supplementary Fig. 11 and Supplementary Table 7). In summary,
+ΔNNP simulations can model chemical reactions similar to those cov-
+ered by the training data, even in an OOD zeolite framework, but has
+only limited generalization capability to systems with different che-
+mical composition (see Supplementary discussion). Nevertheless, the
+fairly good extrapolation robustness of our (very simple) ΔNNP model
+for similar reaction pathways indicates both that the general NNP
+baseline model is rather robust across the BAS zeolite PES (with water)
+and that the correction surface is rather simple (low-dimensional) as,
+e.g., shown recently for the DFT-to-MP2 correction surface of alkane
+adsorption in protonic zeolites80.
+Accelerating rare event sampling using baseline model repre-
+sentations. In the previous section, we tested the Δ-learned model for
+accurate (hybrid DFT) modeling using static calculations of known
+reaction mechanisms. However, prior investigations have shown the
+unforeseen and highly collective nature of water-involved reaction
+mechanisms as well as the sizable role of temperature effects15,16,18.
+Both imply the need for a tool with the ability to effectively discover
+and sample transition pathways. For effective sampling of the acti-
+vated reactive events, which are therefore rare on the timescales
+accessible even for the NNP-accelerated simulations, one typically
+adopts a biasing along a low-dimensional representation of the reac-
+tive process, i.e., along the reaction coordinates or collective variables
+(CVs). However, good CVs can be difﬁcult to construct in case of
+unknown, possibly complex, reaction pathways.
+Our recent work34 shows how the end-to-end learned atomic
+representations of our baseline NNP model can be used to auto-
+matically generate robust machine-learned CVs (ML-CVs). In this
+approach, the structures of the reactant, product, and perhaps also
+tentative transition states are ﬁrst represented using the atomic
+representations of the herein-trained baseline NNP model. Next, these
+representations are used as an input for the dimensionality reduction
+model (variational autoencoder), which generates a low-dimensional
+(typically one- or two-dimensional) latent space from which the model
+attempts to reconstruct the input representation vectors as precisely
+as possible. As a result, the latent low-dimensional space effectively
+distinguishes products from reactants, i.e., it represents the reactive
+coordinate or collective variable.
+We showed previously that learned ML-CVs coupled with the
+baseline NNP enable efﬁcient sampling of the free energy surface for a
+proton jump and Si-O bond hydrolysis in CHA zeolite34. Here, we test
+this procedure using the aforementioned proton jump and Al-O2(H)
+bond dissociation mechanism in FAU with Si/Al = 47 which is outside of
+the NNP training domain, in contrast to CHA (see “Methods” section).
+Figure 3h, i show the estimated free energy proﬁles calculated with ML-
+CVs using well-tempered metadynamics75 simulations (see Methods
+section). The free energy barrier (approx. 110 ± 10 kJ mol−1 at 300 K) of
+the proton jump in FAU is somewhat higher compared to the static
+calculations (84 kJ mol−1, see Table 2). This is in line with previous
+calculations48,72 which showed increasing reaction barriers with tem-
+perature (up to 20 kJ mol−1 from 0 K to room temperature). In case of
+the Al-O(H) bond dissociation the activation free energy is about
+80 kJ mol−1, similar to the barrier found by the NEB simulations (see
+Table 3). Hence, with the baseline NNP model, one can not only
+accelerate the evaluation of energies (and forces) necessary for sam-
+pling the water-loaded BAS zeolite systems but also use it to auto-
+matically generate ML-CVs accelerating the sampling of a particular
+reactive process.
+In this work, we developed a neural network potential (NNP) to
+cover the entire class of proton-exchanged aluminosilicate (BAS)
+zeolites, which are one of the cornerstones of existing petrochemical
+processes3, as well as one of the main candidates for emerging
+applications in sustainable chemistry2. The breadth of chemical and
+conﬁgurational space spanned by the training database as well as a
+consistently good performance of the NNPs in a battery of general-
+ization and transferability tests suggests that our NNP is able to pro-
+vide a general approximation of the potential energy surface of the
+BAS zeolites, including reactive interactions with water, capturing
+both close-to-equilibrium structures and high-energy bond-breaking
+scenarios. These tests ranged from zeolite surfaces varying in water
+and aluminum content to zeolite fragments solvated in bulk-like
+water and a high-temperature melt of the aluminosilicate zeolite GIS.
+The very good performance of the NNP points to the high transfer-
+ability of the NNPs, which are able to maintain consistent accuracy
+close to the (meta)GGA DFT level, outperforming standard analytical
+reactive force ﬁelds for water-loaded BAS zeolites58 by at least one
+order of magnitude. Moreover, in some of these tests, we observed
+hitherto unseen chemical processes and species, which conﬁrms the
+capability of the NNP for exploration and discovery of reactive
+pathways, in addition to the acceleration of conﬁguration space
+sampling.
+Furthermore, we exempliﬁed on a small set of use cases, how the
+herein-developed NNP can be used as a basis for further extensions/
+improvements such as: (i) data-efﬁcient adoption of higher-level
+(range-separated hybrid DFT) description via Δ-learning33, and (ii)
+acceleration of reactive event sampling using automatic construction
+of collective variables, via end-to-end learned atomic representations34.
+Hence, we have highlighted how the baseline NNP model with its ML-
+based extensions may constitute a broader ML-based framework
+within which one can simulate BAS zeolite materials in a comprehen-
+sive, bias-free fashion with tunable accuracy.
+We expect that the NNP, especially when complemented with the
+extensions exempliﬁed above will represent a big step towards large-
+scale simulations of BAS zeolites tackling long-lasting challenges in the
+ﬁeld, ranging from understanding the mechanistic underpinnings of
+zeolite hydrothermal (in)stability to the determination of the character
+of active species and defects under operating conditions. The appli-
+cation of these methods to long-time-scale diffusive processes and
+reaction networks in highly defective model systems that match those
+Table 3 | Relative energies ΔE [kJ mol−1] of the Al-O(H) bond
+dissociation in FAU at the (Δ)NNP and DFT level
+SCAN+D3(BJ)
+ωB97X-D3(BJ)
+NNP
+DFT
+ΔNNP
+DFT
+TS1
+77
+79
+93
+85
+I
+63
+63
+68
+60
+TS2
+66
+69
+74
+68
+FS
+47
+40
+48
+47
+Article
+https://doi.org/10.1038/s41467-024-48609-2
+Nature Communications|   (2024) 15:4215 
+8

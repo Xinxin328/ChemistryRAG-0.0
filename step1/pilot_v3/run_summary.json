@@ -1,0 +1,80 @@
+{
+  "pipeline_version": "step1-1.0",
+  "created_at": "2026-11-01T08:01:15.164689+00:00",
+  "python": "3.9.1",
+  "pymupdf": "1.26.5",
+  "source_root": "C:\\Users\\77\\Desktop\\Corpus Knowledge Base",
+  "selection_sha256": "4127ccf58db43a33b2d81e28672a72cc6e70ca6c964c23f413b8cfec3cb8ec02",
+  "script_sha256": "a48af8345f08a7dd63a55c26f703dd8ef5b34933c2d4e93c17001b06495ac94b",
+  "config": {
+    "version": "step1-1.0",
+    "pilots": {
+      "10.1038/s41467-024-47447-6": {
+        "review_pages": [
+          12
+        ],
+        "reason": "唯一原分子量子化学分组文献；检查VASP计算设置、公式及ioChem-BD平台区分"
+      },
+      "10.1038/s41467-020-14828-6": {
+        "review_pages": [
+          6
+        ],
+        "reason": "周期性DFT分组；同页含跨栏表格、双栏正文与分子模拟方法"
+      },
+      "10.1038/s41524-021-00510-y": {
+        "review_pages": [
+          31,
+          33
+        ],
+        "reason": "经典MD分组；检验内嵌补充材料、超参数表及DFT设置"
+      },
+      "10.1038/s41467-022-30687-9": {
+        "review_pages": [
+          7
+        ],
+        "reason": "机器学习势分组；分子与晶体数据分别使用不同计算条件"
+      },
+      "10.1038/s41524-022-00845-0": {
+        "review_pages": [
+          1,
+          15
+        ],
+        "reason": "跨尺度分组；封面与印刷页码错位、方法/公式混排"
+      }
+    },
+    "document_overrides": {
+      "10.1038/s41524-021-00510-y": {
+        "embedded_supplement_start_page": 31,
+        "status": "assistant_text_inspection_not_expert_approval",
+        "evidence": "PDF第31页为Supplementary Materials目录；第32页为SUPPLEMENTARY METHODS，第44页为SUPPLEMENTARY REFERENCES"
+      },
+      "10.1038/s41524-022-00845-0": {
+        "cover_pages": [
+          1
+        ],
+        "status": "assistant_text_inspection_not_expert_approval",
+        "evidence": "PDF第1页为White Rose Research Online仓储封面，论文正文从第2页开始"
+      }
+    }
+  },
+  "pilot_only": true,
+  "document_count": 5,
+  "parsed_count": 5,
+  "page_count": 96,
+  "segment_count": 2021,
+  "held_segment_count": 837,
+  "warning_counts": {
+    "ambiguous_line_end_hyphen": 122,
+    "heuristic_reading_order_not_human_verified": 46,
+    "unmapped_glyph_or_control": 98,
+    "rotated_text": 45,
+    "fragmented_formula_table_or_figure": 113,
+    "overlaps_unverified_table": 138,
+    "table_candidates_need_visual_review": 14
+  },
+  "duplicate_pdf_groups": 0,
+  "original_assets_unchanged": true,
+  "external_api_calls": 0,
+  "human_review_completed": false,
+  "step1_acceptance": "pending_review_and_missing_resources"
+}

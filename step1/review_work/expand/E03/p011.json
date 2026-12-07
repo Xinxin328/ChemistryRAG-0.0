@@ -1,0 +1,184 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 11,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p011.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "两栏：左栏 b000-b004 的 bbox x=39.7-294.9、ro=0-4；右栏 b005-b013 的 bbox x=306.1-561.4、ro=5-13。公式 (1) 的三块 b006(377.0-392.7)、b007(395.4-489.9)、b008(435.8-561.3) 在 y≈321-354 同一水平带内横向碎裂。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "公式 (1) 被拆成 b006 'ϕb =' + b007（含控制字符 <0x01> 与 'ffiffiffiffi' 开方碎片）+ b008 '4Cp / ð1Þ' 三段，横跨 y≈321-354，无法转写。",
+   "公式 (2) 段 b012 内含控制字符 <0x01> 与 ðÞ 字形替换，同样无法转写。",
+   "b003 末句 'using the Martini 3 force field6' 无句点，句子由 b004 'with the well-depth, ...' 接续，同栏相邻，未见内容缺口。",
+   "b005 的模拟步骤编号为 (i)(ii)(iv)，(ii) 与 (iv) 之间的 (iii) 在文本层与 raw 文本中均不存在，无法判断原文是否本就如此。",
+   "b013 在 'p(r) is the probability density of the COM' 处结束，续至下一页。",
+   "本页无表格，tables.jsonl 为空文件。",
+   "软件版本按逐字印出记为 'Gromacs 2020.369'；对照 p013 的 'Gromacs 2021.5' 与 p016 编号 69 的 Gromacs 引文，尾数 69 疑为引文上标粘连。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "(1)",
+    "segments": ["doc_0b7f41f5a422:p011:b006", "doc_0b7f41f5a422:p011:b007", "doc_0b7f41f5a422:p011:b008"],
+    "defects": ["math_glyph_unresolved", "text_extra_or_interleaved"],
+    "note": "bound-fraction 公式被拆成横向三块：左端 'ϕb ='、中间含 <0x01> 与开方字形串 'ffiffiffiffi…' 的根式、右侧 '4Cp / ð1Þ' 方程号；无法完整转写。"
+   },
+   {
+    "label": "(2)",
+    "segments": ["doc_0b7f41f5a422:p011:b012"],
+    "defects": ["math_glyph_unresolved"],
+    "note": "自缔合自由能公式，文本含控制字符 <0x01> 与 ðÞ 括号替换，且 'ln pðrÞ' 后的分母片段碎裂，无法转写。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "formula_not_flagged",
+    "segments": ["doc_0b7f41f5a422:p011:b006", "doc_0b7f41f5a422:p011:b007", "doc_0b7f41f5a422:p011:b008", "doc_0b7f41f5a422:p011:b012"],
+    "finding": "两段公式被标为 body_candidate，仅 b007/b012 带 unmapped_glyph_or_control 标记，b006/b008 无任何公式标记，应整体改标为公式段。"
+   }
+  ],
+  "software_versions": [
+   {
+    "software": "Gromacs",
+    "version": "2020.369",
+    "segment_id": "doc_0b7f41f5a422:p011:b001",
+    "quote": "Gromacs 2020.369"
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "code",
+    "pointer": "https://github.com/fpesceKU/BLOCKING",
+    "segment_id": "doc_0b7f41f5a422:p011:b002"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "接着 p010 的 Multidomain 小节，逐字含 'Modeller76,77' 'PDB: 2NMO' 'AF-P17931-F1' 'PDB: 1GXE' 'AF-Q14896-F1' 'PDB: 4AR7' 'PDB: 5LTR' 'RMSD of 0.2-0.3 Å'，Å 字形与数值范围完整；仅引文号粘连与 'con- structs' 等行末连字符。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing", "author_text_quirk"],
+   "table_ref": null,
+   "basis": "Multidomain protein simulations 正文，逐字含 'Martini 3' 'λPW' 'λPP' 'λPW-BB' '700 kJ mol-1 nm-2' '0.9 nm' '10 ns' '2 fs' '40 μs' '20 fs' '1 bar' '1.1 nm' 'dielectric constant of 15' '1 ns'，数值单位齐全；'interactions.A dielectric' 缺空格，'Parinello-Rahman' 按解析文本出现。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "b001 续段，逐字含 'block-error analysis73' 'version13' 'Backward algorithm74' '200 steps'，URL 'https://github.com/fpesceKU/BLOCKING' 在本段完整未断行，内容完整。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Simulations of protein self-association in solution 小节，逐字含 'ubiquitin and villin HP36' 'FUSLCD' 'α-synuclein' 'hTau40' 'p15PAF' 'described7' 'Martini 3 force field6'；段末无句点，由同栏 b004 直接接续，无缺字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "逐字含 'λPP = 0.88' 'PDB ID 1UBQ86' 'PDB ID 1VII87' 'FUSLCD' 'hTau40' 'p15PAF' 'cubic boxes'，符号与 PDB 编号齐全；'pro- tein' 为行末连字符。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing", "author_text_quirk"],
+   "table_ref": null,
+   "basis": "逐字含 'side lengths 14.92, 7.31, 40.5, 25.51, 48.02, and 34.15 nm' 与 'concentrations of 1000, 8500, 50, 200, 30, and 83.4 μM'、'Kd-values of 4.9 mM and 1.5 mM'、'residues 72–76'、'0.8 nm'、'10 replica simulations of 13 μs and 25 μs'，数值与单位逐项完整；'according to the corresponding experimental conditions' 为两端对齐造成的逐词空格；步骤编号 (i)(ii)(iv) 缺 (iii) 按原文记录。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "table_ref": null,
+   "basis": "仅含 'ϕb ='，是公式 (1) 的左端片段；公式段一律不转写，无法确认符号是否完整。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "table_ref": null,
+   "basis": "公式 (1) 根式主体，文本为 '4Cp + Kd <0x01> ffiffiffiffi… 8KdCp + Kd 2 q'，含控制字符 <0x01> 与开方字形串，符号不可读且不可转写；flags 亦标 unmapped_glyph_or_control、fragmented_formula_table_or_figure。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "table_ref": null,
+   "basis": "公式 (1) 右端 '4Cp / ð1Þ'，ð=( 的字形映射虽可辨，但作为方程号与分式片段不能独立入索引，按公式段 hold。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (1) 的符号说明：'where ϕb is the bound fraction, Cp is the concentration of protein in the simulation box ..., and Kd is the dissociation constant.'，符号 ϕb/Cp/Kd 与上下文一致，无缺字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Amino acid side chain analogue simulation parameters 小节，逐字含 'SC1' 'SC2 bead of type SQ3p' 'Arg-Asp' 'guanidine-acetate' 'experimental affinity42'；'invol- ving' 'analo- gue' 为行末连字符。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "逐字含 'Tyr-Phe, Arg-Asp, and Lys-Asp' 'λPW = 1.10' 'λPP = 0.88' 'side length of 5 nm' 'side length of 10 nm' '150 mM' '100 μs each at 300 K' 'ΔG0' 'Souza et al.89'，数值与符号齐全。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "table_ref": null,
+   "basis": "公式 (2)：'ΔGðrÞ = <0x01> RT ln pðrÞ / ð / Þ + 2RT ln rð Þ / ð2Þ'，含控制字符 <0x01>、ðÞ 括号替换及碎裂的分母片段，无法转写。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p011:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (2) 的符号说明：'where r is the COM distance between side chain analogues calculated with Gromacs distance, p(r) is the probability density of the COM'，无缺字；句末续至下一页。"
+  }
+ ]
+}

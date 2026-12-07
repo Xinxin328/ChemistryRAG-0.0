@@ -1,0 +1,83 @@
+{
+  "experiment": "3C-B (chunking)",
+  "corpus_docs": 20,
+  "split": "dev",
+  "fixed": {
+    "embedding": "Qwen/Qwen3-Embedding-0.6B",
+    "candidates": [
+      20,
+      20
+    ],
+    "rrf_k": 60
+  },
+  "settings": [
+    {
+      "variant": "250/40",
+      "target_tokens": 250,
+      "overlap_tokens": 40,
+      "kb": "step2/kb_expB_250_40",
+      "chunks": 1774,
+      "parents": 1176,
+      "split_parents": 380,
+      "n": 20,
+      "hit@1": 0.55,
+      "hit@5": 0.75,
+      "hit@20": 1.0,
+      "recall@5": 0.6958,
+      "recall@20": 0.8833,
+      "complete@5": 0.6,
+      "mrr@5": 0.6167
+    },
+    {
+      "variant": "300/40",
+      "target_tokens": 300,
+      "overlap_tokens": 40,
+      "kb": "step2/kb_expB_300_40",
+      "chunks": 1595,
+      "parents": 1176,
+      "split_parents": 306,
+      "n": 20,
+      "hit@1": 0.55,
+      "hit@5": 0.85,
+      "hit@20": 1.0,
+      "recall@5": 0.7375,
+      "recall@20": 0.875,
+      "complete@5": 0.6,
+      "mrr@5": 0.6467
+    },
+    {
+      "variant": "400/40 (base)",
+      "target_tokens": 400,
+      "overlap_tokens": 40,
+      "kb": "step2/kb_expB_400_40",
+      "chunks": 1394,
+      "parents": 1176,
+      "split_parents": 187,
+      "n": 20,
+      "hit@1": 0.55,
+      "hit@5": 0.85,
+      "hit@20": 1.0,
+      "recall@5": 0.7375,
+      "recall@20": 0.9,
+      "complete@5": 0.6,
+      "mrr@5": 0.645
+    },
+    {
+      "variant": "400/0",
+      "target_tokens": 400,
+      "overlap_tokens": 0,
+      "kb": "step2/kb_expB_400_0",
+      "chunks": 1392,
+      "parents": 1176,
+      "split_parents": 187,
+      "n": 20,
+      "hit@1": 0.6,
+      "hit@5": 0.85,
+      "hit@20": 1.0,
+      "recall@5": 0.7375,
+      "recall@20": 0.9,
+      "complete@5": 0.6,
+      "mrr@5": 0.6783
+    }
+  ]
+}

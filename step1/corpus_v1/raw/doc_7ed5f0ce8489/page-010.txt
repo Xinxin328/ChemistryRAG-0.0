@@ -1,0 +1,75 @@
+concisely in terms of these eigenvalues:
+EU =
+X
+I,σ
+U I
+2
+2l+1
+X
+i
+λIσ
+i (1 −λIσ
+i ) .
+(5)
+Within this diagonal representation, Eq. (5) can be readily generalized to become an orbital-
+resolved correction:
+EU =
+X
+I,σ
+2l+1
+X
+i
+U I
+i
+2 λIσ
+i (1 −λIσ
+i ) ,
+(6)
+Here, U I
+i is now an effective on-site Hubbard parameter specific to the ith orbital of the
+Hubbard manifold localized on atom I.
+Similar generalizations of the shell-averaged DFT+U functional were already postulated
+by Pickett et al. and used by Solovyev et al., although these early works adopted DFT+U
+energy functionals different from Dudarev et al.’s formulation.
+In practical calculations, not every orbital requires a distinct U I
+i , and it might suffice
+to distinguish between the irreducible representations that follow from local point group
+symmetry. For instance, considering the d shell of an octahedrally coordinated atom with
+local Oh point group symmetry, Eq. (6) can be written as
+EU =
+X
+I,σ
+U I
+t2g
+2
+X
+i∈{t2g}
+λIσ
+i (1 −λIσ
+i ) +
+X
+I,σ
+U I
+eg
+2
+X
+i∈{eg}
+λIσ
+i (1 −λIσ
+i ) ,
+(7)
+where U I
+t2g and U I
+eg are the Hubbard parameters for the t2g and eg orbitals, respectively, and
+i ∈{t2g} means that i runs over the orbital indices of the t2g subshell, while i ∈{eg} means
+that i runs over the orbital indices of the eg subshell. It is also possible to selectively exclude
+specific orbitals from receiving Hubbard corrections by setting U I
+i = 0.
+The calculation of the Hubbard potential (Eq. (3)) is also performed in the diagonal
+representation by rotating the atomic-like orbitals φI
+m from the global to the local coor-
+dinate system using the eigenvectors vIσ
+i . However, after computing the orbital-resolved
+contributions to the Hubbard potential ˆ
+VU, we perform a backrotation into the non-diagonal
+10

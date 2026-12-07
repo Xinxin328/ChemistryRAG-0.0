@@ -1,0 +1,77 @@
+sizes, as well as addressing the possible deﬁciencies in the underlying
+DFT model for both energies and polarizations. We expect that such
+improvements will allow us to reach a quantitative agreement with
+the experiments. Our results obtained with negative pressure
+calculations and the FEP show how this discrepancy can, in fact, be
+traced back in part to the sensitivity of the transition temperatures to
+cell volume combined with the deviation of the DFT cell volume from
+the experimental one. This effect suggests that a more in-depth
+investigation of the effects of pressure—which is well known to
+inﬂuence the onset of ferroelectricity—could provide further insights
+into the deviation from experiments. A closer agreement could also
+be obtained by combining, as recently proposed, different DFT
+schemes to describe simultaneously the energy, structure, and
+electronic density of perovskite oxides115.
+We also plan to make improvements to the model performance
+by means of the feature sparsiﬁcation technique, as detailed in
+ref. 70. The latter has proven to reduce the computational cost (in
+energies and force predictions) by a factor of 3 or 4 for realistic
+systems and, in combination with larger-scale parallelization
+techniques, will allow us to treat larger, more complex systems.
+Importantly, this ML framework automates the construction of a
+model of the PES and the polarization and can then be used to
+investigate ﬁnite-temperature properties in detail and with ﬁrst-
+principles accuracy. Since the ML-PES was made with no explicit
+assumption on the functional form of the underlying PES and no
+prior deﬁnition of the relevant degrees of freedom of the system,
+this strategy is generalizable to other materials to study, e.g., 2D
+ferroelectrics29 and solid solutions with variable stoichiometries,
+that are known to possess different and more complex ferro-
+electric states. For instance, BaxSr1−xTiyZr1−yO3 is known to display
+a rich phase diagram, depending on composition, and shows both
+ferroelectric and relaxor ferroelectric phases116. Furthermore, the
+framework developed is easily applicable to study the role of
+nuclear quantum effects, for instance, in incipient ferroelectrics
+such as SrTiO3 and KTaO3, where quantum ﬂuctuations appear to
+suppress the ferroelectric state91,117. Further extensions of this
+framework include the investigation of the role of a ﬁnite electric
+ﬁeld in the MD and its effect on polarization. This will allow us to
+simulate, for instance, hysteresis loops, which are key to measure
+the energy storage of ferroelectric devices.
+In conclusion, we have shown how a comprehensive, data-
+driven modeling framework for a perovskite ferroelectric material,
+based on DFT reference data, can capture the mechanisms of the
+ferroelectric transition, as well as make predictions of thermo-
+dynamic and functional properties with ﬁrst-principles accuracy.
+The work opens the door for a new avenue of fruitful research into
+the understanding and characterization of known ferroelectric
+materials, as well as the discovery and design of new candidate
+compounds with improved industrially relevant properties.
+METHODS
+In this section, we ﬁrst summarize the construction and properties of the
+symmetry-adapted features used to train the ML models; a more thorough
+discussion of this family of features and an introduction to the notation we
+Fig. 10
+Temperature and pressure dependence of the imaginary
+part of the dielectric response spectrum, all computed in the
+cubic phase on a 4 × 4 × 4 supercell. For each two pressures,
+spectra computed at different temperatures are displayed on the
+same graph, vertically offset from one another for clarity. The units
+of the y-axis are arbitrary, though all spectra on the same plot have
+the same scale. While the increase in temperature broadens
+the main peak and shifts it to higher frequencies, the negative
+pressure instead shifts the main peak to lower frequencies for a
+given temperature (i.e., closer to the experiment, as well as the
+theoretical calculations of ref. 25).
+Fig. 9
+Results of the MD simulations with an externally applied negative pressure p = −2 GPa. Panel a shows the chemical potential
+differences across the T-C transition, obtained via NST fully ﬂexible simulations and with an estimated Curie temperature of Tc = (264 ± 1) K, as
+opposed to (182.4 ± 0.7) K calculated at ambient pressure (see subsection “Thermodynamics of BaTiO3”). Panel b shows instead a comparison
+between the time evolution of the lattice constant in NpT simulations at 250 K with negative pressure and ambient pressure. These show how
+the effect of a negative pressure slightly increases the average unit-cell lattice parameter (by only 0.7%) due to the large bulk modulus of
+BaTiO3. This has, however, important consequences on the relative stability of T and C phases, with a shift of the Curie point of 82 K with
+respect to the ambient pressure estimate. Error bars have the same meaning as in Fig. 6.
+L. Gigli et al.
+10
+npj Computational Materials (2022)  209 
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences

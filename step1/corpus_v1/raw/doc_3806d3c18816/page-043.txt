@@ -1,0 +1,42 @@
+Supplementary Figure 4: Performance
+0
+50
+100
+150
+200
+250
+300
+Training Set Size (# of atoms)
+0
+250
+500
+750
+1000
+1250
+1500
+1750
+2000
+Speed-up of MGP over GP
+Speed-up of Prediction
+Force & Uncertainty
+Force only
+FIG. 4: Speed-up of MGP compared to GP grows linearly w.r.t. the training size.
+Prediction of both force and uncertainty reaches 2 orders of magnitude of acceleration
+when GP has 300 training data, while force-only prediction is 3 orders of magnitude faster.
+Since the original GP is a non-parametric method, it depends on the training data set
+completely, thus its prediction cost scales linearly with respect to the training data set
+size. After the force ﬁeld is trained and mapped, MGP is obtained as a parametric model,
+whose basis is a group of cubic spline functions, and can be directly employed independent
+of the original GP regression model as well as training data set, thus reaches constant
+scaling of computational cost at prediction. The major computational bottleneck in the
+prediction of the current scheme lies in two parts.
+One is the construction of the local
+atomic environment, which requires calculating interatomic distances and identifying all n-
+atom subsets. The other is the calculation of the ﬁrst term in the variance formulation, the
+self-kernel function kαα(ρ, ρ) which scales quadratically with the number of n-atom subsets
+in ρ, while the second term, the vectorized spline function ˆφ, scales linearly. We note the
+situation is diﬀerent in the original GP, where the construction of atomic environment and
+the evaluation of the self-kernel are negligible compared to the evaluation of the kernel
+vector. In this way the present mapping scheme for both forces and uncertainties eliminated
+the main computational bottleneck of the full GP model.
+13

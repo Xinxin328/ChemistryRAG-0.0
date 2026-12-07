@@ -1,0 +1,257 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 44,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p044.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 44,
+  "layout": "single_column",
+  "visual_anchor": "b000—b023 均为参考文献行：编号行 x 起 77.9，回行 x 起 104.5，右止 540；y 自 74.6 递增至 722.6；b024 bbox=(300.1,740.5,311.9,752.5) 页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为参考文献条目 (13)—(23)，条目之间留有 20 点以上行距。",
+   "b020 的“Bl¨ugel”中 ü 被编码为分离的 ¨ 字形；b022 的 La2CuO4 下标压平。",
+   "b024 页底数字 44 是页码，却被标为 references_candidate。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_7ed5f0ce8489:p044:b024"],
+    "finding": "页底孤立页码 44 被判为 references_candidate，应为 page_artifact。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b000“(13) Zhao, Q.; Kulik, H. J. Where Does the Density Localize in the Solid State? Divergent”为参考文献第 13 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b001“Behavior for Hybrids and DFT+U. J. Chem. Theory Comput. 2018, 14, 670–683.”为第 13 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b002“(14) Levy, M. Electron densities in search of Hamiltonians. Phys. Rev. A 1982, 26, 1200–”为第 14 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b003",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b003“1208.”为第 14 条页码收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b004",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b004“(15) Zhao, Q.; Ioannidis, E. I.; Kulik, H. J. Global and local curvature in density functional”为第 15 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b005",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b005“theory. J. Chem. Phys. 2016, 145, 054109.”为第 15 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b006",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b006“(16) Dabo, I.; Ferretti, A.; Poilvert, N.; Li, Y.; Marzari, N.; Cococcioni, M. Koopmans’”为第 16 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b007",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b007“Condition for Density-Functional Theory. Phys. Rev. B 2010, 82, 115121.”为第 16 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b008",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b008“(17) Borghi, G.; Ferretti, A.; Nguyen, N. L.; Dabo, I.; Marzari, N. Koopmans-Compliant”为第 17 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b009",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b009“Functionals and Their Performance against Reference Molecular Data. Phys. Rev. B”为第 17 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b010",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b010“2014, 90, 075135.”为第 17 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b011",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b011“(18) Wang, L.; Maxisch, T.; Ceder, G. Oxidation energies of transition metal oxides within”为第 18 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b012",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b012“the GGA+U framework. Phys. Rev. B 2006, 73, 195107.”为第 18 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b013",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b013“(19) Le Bacq, O.; Pasturel, A.; Bengone, O. Impact on electronic correlations on the struc-”为第 19 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b014",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b014“tural stability, magnetism, and voltage of LiCoPO4 battery. Phys. Rev. B 2004, 69,”为第 19 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b015",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b015“245107.”为第 19 条文章编号收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b016",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b016“(20) Aykol, M.; Wolverton, C. Local environment dependent GGA+U method for accurate”为第 20 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b017",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b017“thermochemistry of transition metal compounds. Phys. Rev. B 2014, 90, 115105.”为第 20 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b018",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b018“(21) Isaacs, E.; Marianetti, C. Compositional phase stability of strongly correlated electron”为第 21 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b019",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b019“materials within DFT+U. Phys. Rev. B 2017, 95, 045141.”为第 21 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b020",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b020“(22) Dederichs, P. H.; Bl¨ugel, S.; Zeller, R.; Akai, H. Ground States of Constrained Systems:”为第 22 条首行，ü 以分离 ¨ 字形出现。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b021",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b021“Application to Cerium Impurities. Phys. Rev. Lett. 1984, 53, 2512–2515.”为第 22 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b022",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b022“(23) McMahan, A.; Martin, R.; Satpathy, S. Calculated effective Hamiltonian for La2CuO4”为第 23 条首行，化学式 La2CuO4 下标压平。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b023",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b023“and solution in the impurity Anderson approximation. Phys. Rev. B 1988, 38, 6650.”为第 23 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p044:b024",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b024 内容仅“44”，bbox=(300.1,740.5,311.9,752.5) 页底居中，是孤立印出页码。"
+  }
+ ]
+}

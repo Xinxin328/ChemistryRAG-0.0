@@ -1,0 +1,85 @@
+{
+  "experiment": "3C-D",
+  "corpus": "step2/kb_v2",
+  "config": "scripts/step2/step2_config_v2.json",
+  "split": "dev",
+  "fixed": {
+    "chunking": "step2-chunk-1.0",
+    "embedding": "Qwen/Qwen3-Embedding-0.6B",
+    "rrf_k": 60
+  },
+  "settings": [
+    {
+      "bm25_candidates": 10,
+      "vector_candidates": 10,
+      "n": 20,
+      "hit@1": 0.55,
+      "hit@5": 0.9,
+      "hit@20": 1.0,
+      "recall@5": 0.7875,
+      "recall@20": 0.9,
+      "complete@5": 0.65,
+      "mrr@5": 0.6658
+    },
+    {
+      "bm25_candidates": 20,
+      "vector_candidates": 20,
+      "n": 20,
+      "hit@1": 0.55,
+      "hit@5": 0.85,
+      "hit@20": 1.0,
+      "recall@5": 0.7375,
+      "recall@20": 0.9,
+      "complete@5": 0.6,
+      "mrr@5": 0.645
+    },
+    {
+      "bm25_candidates": 40,
+      "vector_candidates": 40,
+      "n": 20,
+      "hit@1": 0.55,
+      "hit@5": 0.9,
+      "hit@20": 1.0,
+      "recall@5": 0.8,
+      "recall@20": 0.9,
+      "complete@5": 0.7,
+      "mrr@5": 0.6508
+    },
+    {
+      "bm25_candidates": 60,
+      "vector_candidates": 60,
+      "n": 20,
+      "hit@1": 0.55,
+      "hit@5": 0.9,
+      "hit@20": 1.0,
+      "recall@5": 0.8,
+      "recall@20": 0.9,
+      "complete@5": 0.7,
+      "mrr@5": 0.6533
+    },
+    {
+      "bm25_candidates": 40,
+      "vector_candidates": 20,
+      "n": 20,
+      "hit@1": 0.55,
+      "hit@5": 0.9,
+      "hit@20": 1.0,
+      "recall@5": 0.7875,
+      "recall@20": 0.9,
+      "complete@5": 0.65,
+      "mrr@5": 0.6575
+    },
+    {
+      "bm25_candidates": 20,
+      "vector_candidates": 40,
+      "n": 20,
+      "hit@1": 0.55,
+      "hit@5": 0.85,
+      "hit@20": 1.0,
+      "recall@5": 0.75,
+      "recall@20": 0.9,
+      "complete@5": 0.65,
+      "mrr@5": 0.6408
+    }
+  ]
+}

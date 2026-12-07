@@ -1,0 +1,297 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 29,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p029.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 29,
+  "layout": "single_column",
+  "visual_anchor": "b000 的 bbox=(72.0,74.6,540.1,86.6)、ro=0 为页首整栏正文行；b005 bbox 止于 x=301.0、b006 止于 x=308.2 且各自独占一行高度带，是节标题行；b009 bbox=(247.4,325.9,540.0,342.6) 左缘右缩进 175.4 pt、高 16.7 pt，是式 (20) 公式行；b010 起 bbox 回到 x=72.0-540.0 的单栏正文，b023 x0=89.6 为段落首行缩进；b025 位于页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "式 (20) 在 b009 一整块内，按 formula hold。",
+   "b014 把 d 电子组态写成 't6 / 2g/e0 / g ... t4 / 2g/e2 / g'，上标与下标交错，数字归属无法从文本层确定；该句论断正依赖这组占据数，故 hold。",
+   "b013、b022 的引文号 76 分别粘在 'complexes.' 与 'HS-Fe(II),' 后面。",
+   "b002 的 S-3pz、b003 的 sp3 为上下标拍平。",
+   "页底孤立页码 29（b025）。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (20)",
+    "segments": [
+     "doc_7ed5f0ce8489:p029:b009"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "∆EH−L = EHS/tot − ELS/tot 一行，上下标拍平，文本层不转写。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'empirical adjustments to the parameters. A viable option for further improvements involves'，承接上页句，句读完整；bbox=(72.0,74.6,540.1,86.6)、ro=0。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'supplementing the orbital-resolved U corrections with inter-site V terms, as discussed in'，'inter-site' 连字符完整；bbox 宽 468.0 pt、ro=1。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'Section 5'、'PWL condition'、'S-3pz orbital'，3pz 的下标 z 拍平为平排字符；bbox 高 13.8 pt、ro=2。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'CBM'、'strong sp3 hybridization of S'，sp3 的上标 3 拍平为平排数字；bbox 高 16.3 pt、ro=3。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为整句 'an adaption of the atomic-like projectors used in this study.'，bbox=(72.0,170.2,379.2,182.2) 行短符合段末，ro=4。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b005",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 '4.2 / Fe(II) molecular complexes'，编号 4.2 与标题文字齐全；bbox 高 14.3 pt、止于 x=301.0 的单行块，位于正文段末之后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b006",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 '4.2.1 / Adiabatic spin energy differences'，三级编号 4.2.1 完整；bbox 高 11.9 pt、止于 x=308.2，紧随上一标题。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'A crucial quantity for many TM compounds is the total energy difference between their HS'，'TM' 缩写保留；bbox 宽 468.0 pt、ro=7。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text='and LS states, denoted as:'，以冒号引出下方式子，bbox=(72.0,303.8,207.0,315.8) 行短。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 '∆EH−L = EHS / tot −ELS / tot . / (20)'，含编号 (20) 与拍平的 EHS/tot 下标；独立编号公式不转写。bbox=(247.4,325.9,540.0,342.6) 左缩进。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'Based on calculations of six Fe(II)-hexacomplexes, Mariano et al. showed that shell-averaged'，'six' 数值与人名 'Mariano et al.' 完整；bbox=(72.0,362.3,540.0,374.3)、ro=10。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'Hubbard U corrections to PBE and LDA introduce an unphysical bias against LS config-'，行末 'config-' 断词保留，下块接 'urations'；bbox 宽 468.1 pt、ro=11。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'urations, primarily due to substantial discrepancies in the Hubbard energies of LS and HS'，与 b011 拼合为 'configurations'；bbox 宽 468.0 pt、ro=12。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'complexes.76 This arises from the electron occupation patterns: LS-Fe(II) complexes exhibit'，引文号 76 粘在句号后；bbox 高 16.3 pt、ro=13。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b014",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "text_extra_or_interleaved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'a t6 / 2g/e0 / g electron configuration, while HS complexes a t4 / 2g/e2 / g configuration. In octahedral'，上标数字与下标 2g/g 交错成 't6/2g'、'e0/g'，从文本层无法确定哪个数字属于上标、哪个属于下标；本句论断正依赖这组占据数，故不批准。flags=fragmented_formula_table_or_figure。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'unoccupied eg orbitals display substantial σ overlap with neigh-'，希腊字母 σ 保留，行末 'neigh-' 断词；bbox 高 13.7 pt、ro=15。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'boring ligand orbitals. Consequently, in LS-Fe(II) all four eg spin-orbitals can adopt frac-'，与 b015 拼合为 'neighboring'，行末 'frac-' 断词；bbox 高 13.7 pt、ro=16。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'tional occupation eigenvalues, whereas in HS-Fe(II) this only applies to two spin-orbitals, as'，与 b016 拼合为 'fractional'，'two' 数值保留；bbox 宽 468.0 pt、ro=17。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'Hubbard energy functional (Eq. (1))'，括号成对、式号 (1) 完整；bbox 宽 468.1 pt、ro=18。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'corrections of up to U/2 eV for fractional occupations, but of 0 eV for idempotent'，数值 2、0 与单位 eV 齐全；bbox 宽 468.0 pt、ro=19。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'occupations, Hubbard energies of LS-Fe(II) tend to be larger than those of HS-Fe(II). Fur-'，行末 'Fur-' 断词保留，下块接 'thermore'；bbox 高 13.7 pt、ro=20。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'thermore, the LR-cDFT approach was shown to generate larger shell-averaged U parameters'，与 b020 拼合为 'Furthermore'；bbox 宽 468.0 pt、ro=21。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'for LS-Fe(II) compared to HS-Fe(II),76 thus enhancing this disparity.'，引文号 76 粘在逗号后；bbox=(72.0,644.9,426.0,661.2) 为段末行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'In the following, we investigate whether the orbital-resolved DFT+U approach can rec-'，bbox x0=89.6 为段落首行缩进，行末 'rec-' 断词；ro=23。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'tify the unphysical bias against LS states and deliver accurate adiabatic spin energy dif-'，与 b023 拼合为 'rectify'，行末 'dif-' 断词接下一页；bbox 高 11.9 pt。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p029:b025",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '29'，bbox=(300.1,740.5,311.9,752.5) 位于页底居中页脚位置，是孤立页码。"
+  }
+ ]
+}

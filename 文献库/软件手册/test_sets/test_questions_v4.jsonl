@@ -1,0 +1,6 @@
+{"qid": "namd-01", "software": "NAMD", "query": "NAMD 中 outputEnergies 的默认值是多少？", "expected_section": "namd-2.14:outputEnergies"}
+{"qid": "namd-02", "software": "NAMD", "query": "NAMD 的 restartfreq 参数控制什么？", "expected_section": "namd-2.14:restartfreq"}
+{"qid": "om-01", "software": "OpenMolcas", "query": "OpenMolcas 的 SCF 程序需要哪些输入文件？", "expected_section": "openmolcas-26.10:Input files"}
+{"qid": "om-02", "software": "OpenMolcas", "query": "OpenMolcas CASPT2 的 IPEA shift 默认值是多少？", "expected_section": "openmolcas-26.10:Keywords"}
+{"qid": "om-03", "software": "OpenMolcas", "query": "OpenMolcas Gateway 的输入怎么设置？", "expected_section": "openmolcas-26.10:Input:050_gateway"}
+{"qid": "gpaw-01", "software": "GPAW", "query": "GPAW 计算不收敛时可以从哪些方面调整？", "expected_section": "gpaw-wiki:GPAW convergence"}

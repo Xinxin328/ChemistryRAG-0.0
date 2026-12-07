@@ -1,0 +1,38 @@
+stanene system MGP BFF is two orders of magnitude faster than GP with O(102) training
+data points when both force and variance are predicted, and the speedup becomes more
+signiﬁcant as the GP collects more training data, as reported in Supplementary Figure 4.
+We also note that although the prediction of MGP gets rid of the linear scaling with training
+set size, the construction of the mappings does scale linearly with training set size, since it
+requires GP to make prediction on each grid point.
+System size (atoms)
+1, 000, 000
+CPU number
+256
+Thermostat
+NVT
+Temperature (K)
+100
+BOP cutoﬀ(˚A)
+6.0
+MGP cutoﬀ(˚A)
+7.2
+BOP speed (atom · timestep/processor/s) ∼2.3 × 106
+MGP speed (atom · timestep/processor/s) ∼5.0 × 105
+TABLE 1. Performance in LAMMPS
+The cost of the MGP force ﬁeld implemented in LAMMPS (force-only) is comparable to
+that of empirical interatomic BOP force ﬁeld, since both BOP and MGP models consider
+interatomic distances within the local environment of a central atom and thus have similar
+computational cost at the same cutoﬀradius. For accurate simulations, however, the MGP
+uses a larger cutoﬀradius (7.2˚A) than what is used by the BOP (6˚A), and thus a simulation
+with our MGP force ﬁeld for stanene is slower by a factor of 4 ∼7 approximately, see
+our test of 1 million atoms in Table 1. The computational cost of the MGP force ﬁeld in
+LAMMPS as a function of the system size is shown in Fig.5b. The prefactor of the linear
+dependence depends on the number of pairs and triplets within a local environment. The
+scaling factor for the 2D honeycomb lattice structure is lower than for the dense 3D liquid,
+because each atom in the 3D liquid has more neighbors than the honeycomb lattice within
+the same cutoﬀradius.
+The hierarchical active learning scheme adopted here is an eﬃcient path to systematically
+improve the force ﬁeld.
+However, it must be noted that the training is still limited by
+the system sizes that can be tackled with a DFT calculation. In fact, DFT calculations
+15

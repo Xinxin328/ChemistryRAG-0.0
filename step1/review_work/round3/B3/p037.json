@@ -1,0 +1,659 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 37,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p037.png",
+  "printed_page": 7,
+  "layout": "single_column_with_full_width_figure",
+  "visual_anchor": "Supplementary Figure 1: 2x2 phonon-dispersion grid (α-Sn, β-Sn; black DFPT solid vs red dotted MGP lines, Γ-L-X-Γ and Γ-X-N-Γ paths) on the left, two pairs of blue atomic-configuration snapshots (panels c, d) on the right; 5-line centred caption; printed '7'.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "SUPPLEMENTARY FIGURES section start; Supplementary Figure 1 (bulk polymorphism) with caption and prose; round-2 exclusion as references was wrong.",
+   "36 figure-text segments (panel letters a-d, axis ticks, 'Frequency (THz)', k-path labels, DFPT/MGP legends) interleave in ro 2-37; pilot_v3 also detected 4 spurious table candidates (p037:t00-t03) inside the plot legends.",
+   "Γ symbols in k-path labels were dropped by the parser ('L / X', 'X / N'); figure text, excluded.",
+   "Prose b049 keeps 'eV · Å −1' with the exponent on a separate line; values 0.064 and 0.063 verified."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p037-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p037-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p037-03.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p037:b000",
+     "doc_3806d3c18816:p037:b001",
+     "doc_3806d3c18816:p037:b038",
+     "doc_3806d3c18816:p037:b039",
+     "doc_3806d3c18816:p037:b040",
+     "doc_3806d3c18816:p037:b041",
+     "doc_3806d3c18816:p037:b042",
+     "doc_3806d3c18816:p037:b043",
+     "doc_3806d3c18816:p037:b044",
+     "doc_3806d3c18816:p037:b045",
+     "doc_3806d3c18816:p037:b046",
+     "doc_3806d3c18816:p037:b047",
+     "doc_3806d3c18816:p037:b048",
+     "doc_3806d3c18816:p037:b049",
+     "doc_3806d3c18816:p037:b050",
+     "doc_3806d3c18816:p037:b051",
+     "doc_3806d3c18816:p037:b052"
+    ],
+    "finding": "Supplementary Figure 1 headings, caption and SI prose labelled references_candidate."
+   },
+   {
+    "kind": "spurious_table",
+    "segments": [
+     "doc_3806d3c18816:p037:b010",
+     "doc_3806d3c18816:p037:b020",
+     "doc_3806d3c18816:p037:b029",
+     "doc_3806d3c18816:p037:b037"
+    ],
+    "finding": "Table candidates p037:t00-t03 are plot legends of Supplementary Figure 1, not tables."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p037:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Bold heading 'SUPPLEMENTARY FIGURES' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Bold subheading 'Supplementary Figure 1: Bulk Polymorphism' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('c'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('a / -Sn'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('-Sn'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('6'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('8'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('DFPT / MGPf / label'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('DFPT / MGPf / label'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('Frequency (THz)'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('Frequency (THz)'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('6'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('4'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('4'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('2'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('2'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('0'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('0'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('L / X'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('X / N'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b028",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('b / -Sn'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('d'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b036",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('-Sn'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b034",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('6'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b026",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('8'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b029",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('DFPT / MGPe / label'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b037",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('DFPT / MGPe / label'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b027",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('Frequency (THz)'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b035",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('Frequency (THz)'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b025",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('6'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b033",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('4'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b024",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('4'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b032",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('2'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('2'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('0'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b031",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('0'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('L / X'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b030",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 1 plot area ('X / N'): panel letter / axis tick / axis label / k-path / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b038",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Caption line 'FIG. 1: a. The phonon dispersions of α-Sn and β-Sn predicted by MGPf−label. b. The' matches crop; subscript flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b039",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Caption line 'phonon dispersions predicted by MGPe−label. c. The resulting configurations of' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b040",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Caption line 'monolayer-bulk (left) and monolayer-liquid (right) transitions from MGPf−label. d. The' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b041",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Caption line 'resulting configurations of monolayer-bulk (left) and monolayer-liquid (right) transitions' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b042",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Caption end 'from MGPe−label.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b043",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'We compute the phonon dispersions from MGPf−label and MGPe−label presented in Sup-' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b044",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'plementary Table 3. The results compared with the density functional perturbation theory' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b045",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'(DFPT) are shown in Fig.1(a)(b). The monolayer-bulk and monolayer-liquid transitions of' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b046",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'stanene obtained with the initial BFF are qualitatively similar to those from both updated' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b047",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'force fields with bulk phase training data included, as shown in Fig.1(c)(d), with ordered' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b048",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'bulk and liquid phases emerging at the end of transitions. We note that the model without' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b049",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'low force errors of 0.064 and 0.063 eV · Å−1 for α-Sn and β-Sn,'; values and −1 exponent retained (exponent on separate line, '−1for')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b050",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'while MGPf−label and MGPe−label that include bulk phase training data further improves' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b051",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'the BFF accuracy for these bulk phases, as expected. MGPf−label presents a good match of' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p037:b052",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'phonon spectrum while the predicted bulk modulus is not satisfactory. Adding global en-' matches; continues on p038."
+  }
+ ]
+}

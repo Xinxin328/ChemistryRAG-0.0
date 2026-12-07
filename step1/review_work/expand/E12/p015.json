@@ -1,0 +1,62 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 15,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p015.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b003 页眉 bbox 60.5—557.5、ro=0；b000（y 68.5—156.1）与 b001（y 153.8—763.3）的 x 均为 60.5—300.5，ro=1、2；b002 的 bbox 为 x 324.5—564.5、y 68.2—763.3，ro=3，纵贯右栏。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 是上一页致谢的结尾，末尾直接粘连参考文献标题 '■REFERENCES'，与 b001 的 (1) 条相接。",
+   "参考文献条目编号在左栏为 (1)—(20)、右栏为 (21)—(44)，连续无跳号。",
+   "本页无表格、无公式段；doc 的 tables.jsonl 只有 p001 一条记录。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_618654a6094b:p015:b003",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "期刊页眉 'The Journal of Physical Chemistry A / pubs.acs.org/JPCA / Article'，bbox 60.5—557.5、y=47.9—57.9，非知识内容。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p015:b000",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为致谢收尾 'J.R. gratefully acknowledges financial support from the Foundation for Polish Science (FNP). We acknowledge using the MPCDF ... DataShare.' 并以 '■REFERENCES' 标题结束；致谢与参考文献标题均不属索引知识内容。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p015:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "左栏参考文献列表，条目编号 (1)—(20) 连续（Abrams 2014 → Coifman 2005），每条含作者、刊名、年、卷、页码范围，文本完整无控制字符。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p015:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏参考文献列表，条目编号 (21)—(44) 自 Coifman 2006 起连续编排，与左栏 (20) 接续无缺号，文本完整无控制字符。"
+  }
+ ]
+}

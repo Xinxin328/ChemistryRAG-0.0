@@ -1,0 +1,28 @@
+{
+  "software": "Phonopy",
+  "version": "latest",
+  "base_url": "https://phonopy.github.io/phonopy/",
+  "source": "Phonopy documentation; pages split at h2/h3",
+  "licence": "BSD-3-Clause for Phonopy; documentation pages state no separate licence",
+  "terms_url": "https://phonopy.github.io/phonopy/",
+  "pages": [
+    {
+      "page_id": "010_command_options",
+      "url": "https://phonopy.github.io/phonopy/command-options.html",
+      "split": "li_code",
+      "note": "command line options: mesh, band, dos"
+    },
+    {
+      "page_id": "020_input_files",
+      "url": "https://phonopy.github.io/phonopy/input-files.html",
+      "split": "headings",
+      "note": "phonopy.yaml, FORCE_SETS, BORN"
+    },
+    {
+      "page_id": "030_thermal",
+      "url": "https://phonopy.github.io/phonopy/electronic-thermal-properties.html",
+      "split": "headings",
+      "note": "electronic thermal properties"
+    }
+  ]
+}

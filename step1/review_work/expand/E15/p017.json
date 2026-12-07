@@ -1,0 +1,63 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 17,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p017.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 17,
+  "layout": "single_column",
+  "visual_anchor": "b000—b024 为 x=72.0—540.0 的整宽正文条块（b019 左端 89.6 为段首缩进），b018 止于 288.4 为段末短行；脚注 b025—b027 位于 y=670—718、行距更密；b028 为版心底居中窄块 (300.1—311.9, y=740.5—752.5)，即印出页码。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 承接上页“are generated using”的句子（VESTA）。",
+   "b025—b027 是脚注 4，列出 UPF 赝势文件名；文件名中的下划线在文本层表现为空格（如“kjpaw psl.0.2.1.UPF”“radius 5.UPF”），行内换行以“/”分隔。",
+   "b012 的 Å 写作“˚A”（U+02DA 与 A 分离）。",
+   "b001/b002 的 10−4、10−3 指数压平，负号保留。",
+   "b028 文本“17”为印出页码，按 page_artifact 排除。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {"kind": "pseudopotential_filename_spacing", "segments": ["doc_7ed5f0ce8489:p017:b025", "doc_7ed5f0ce8489:p017:b026", "doc_7ed5f0ce8489:p017:b027"], "finding": "脚注 4 的 UPF 文件名中下划线丢失为空格（“psl.0.2.1.UPF”“radius 5.UPF”等），按印刷名复现文件不可靠，已在 caveats 登记。"}
+  ],
+  "software_versions": [
+   {"software": "SSSP Precision library", "version": "1.1.2", "segment_id": "doc_7ed5f0ce8489:p017:b006", "quote": "v. 1.1.2.115,116"}
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "SI of Ref. 76", "segment_id": "doc_7ed5f0ce8489:p017:b015"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_7ed5f0ce8489:p017:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "line_end_hyphen_retained"], "table_ref": null, "basis": "“VESTA.109 Unless stated otherwise, all systems are structurally optimized using the Broyden-”软件名 VESTA 逐字，引文号 109 粘在句点后，行末“Broyden-”与 b001“Fletcher”续成 Broyden-Fletcher-Goldfarb-Shanno。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "superscript_citation_merged"], "table_ref": null, "basis": "“Fletcher-Goldfarb-Shanno (BFGS) algorithm110 with convergence thresholds of 10−4 Ry,”中收敛阈“10−4 Ry”数值、单位与负号逐字保留（指数压平）；引文号 110 与“algorithm”粘连。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“10−3 Ry/Bohr, and 0.5 kbar for the total energy, forces, and pressure, respectively. / KS”三个阈值单位 Ry、Ry/Bohr、kbar 与 0.5 均完整；KS 续下句。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“wavefunctions (charge density) are expanded in plane waves up to a kinetic-energy cutoff”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "line_end_hyphen_retained"], "table_ref": null, "basis": "“of 90 Ry (1080 Ry) using PBE111 pseudopotentials for pyrite and the Fe(II) molecular com-”中截断能 90 Ry/1080 Ry 逐字完整，引文号 111 粘连，行末“com-”与 b005“plexes”续词。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "superscript_citation_merged"], "table_ref": null, "basis": "“plexes, and PBEsol pseudopotentials for β-MnO2 4 taken from the SSSP Precision library”中 β-MnO2 下标压平但 β 与数字完整，脚注号 4 以空格隔开；库名 SSSP Precision 逐字。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "line_end_hyphen_retained"], "table_ref": null, "basis": "“v. 1.1.2.115,116 … Gaussian smear-”逐字印出版本号 v. 1.1.2，引文号 115,116 粘在版本号后，行末“smear-”与 b007“ing”续词。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“with a broadening parameter of 0.02 Ry and employing the diag basis feature of the”中展宽参数 0.02 Ry 与关键字 diag 完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b008", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“projwfc.x code, which projects the wavefunctions onto the eigenstates of the occupation”中代码名 projwfc.x 逐字；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b009", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "line_end_hyphen_retained"], "table_ref": null, "basis": "“unrotated atomic orbital projectors.54 … clear dis-”引文号 54 粘在句点后，行末“dis-”与 b010“tinction”续词；文本其余完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b010", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "ligature_or_spacing"], "table_ref": null, "basis": "“tinction between tg/t2g and eg states…”中 tg/t2g、eg 为 t_g/t_2g、e_g 的扁平写法，含义可辨；句意完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b011", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“fixed +2 charge state in cubic boxes”中正号 +2 保留；Fe(II) 记法完整，整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b012", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["angstrom_glyph_split"], "table_ref": null, "basis": "“with an edge length of 15 ˚A and using only the Γ point”中 Å 写成 U+02DA 与 A 分离的“˚A”，15 与 Γ 完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b013", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“total magnetization … fixed to either 4.0 µB or 0.0 µB in”中数值 4.0、0.0 与单位 µB 逐字完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b014", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“high-spin (HS) and low-spin (LS) configurations, respectively. The start-”缩写 HS/LS 完整，行末“start-”与 b015“ing”续词。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b015", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“ing geometries of the Fe(II) molecular complexes are taken from the SI of Ref. 76, whereas”完整，Ref. 76 编号保留；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b016", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "author_text_quirk"], "table_ref": null, "basis": "“experimental structures are chosen as a starting points for FeS2 and β-MnO2. The Brillouin”中 FeS2/β-MnO2 下标压平；“a starting points”是原文语法怪处（author_text_quirk），不属于识别错误。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b017", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“zones of FeS2 and β-MnO2 are sampled with uniform Γ-centered Monkhorst-Pack meshes of”中 FeS2、β-MnO2、Γ、Monkhorst-Pack 均逐字完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b018", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“sizes 9 × 9 × 9 and 4 × 4 × 6, respectively.”中两组 k 点网格与乘号“×”逐字完整；bbox 止于 288.4 为段末短行。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b019", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["ligature_or_spacing", "superscript_citation_merged"], "table_ref": null, "basis": "“We use L¨owdin-orthogonalized atomic orbitals as Hubbard projectors (OAO)91,95 for all”中 Löwdin 的分音符与 o 分离成“L¨owdin”（正常字形分解），引文号 91,95 粘在右括号后。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b020", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“DFT+U calculations including those with orbital-resolved U parameters. / Shell-averaged”句界清楚，DFT+U 记法完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b021", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“Hubbard parameters are evaluated using the DFPT implementation51,52 of the HP code”中引文号 51,52 粘在“implementation”后；DFPT、HP 术语完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b022", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["ligature_or_spacing", "superscript_citation_merged"], "table_ref": null, "basis": "“(hp.x)67 included in Quantum ESPRESSO , employing q point meshes of size 2 × 2 × 2”中“Quantum ESPRESSO”与逗号之间多出空格，引文号 67 粘在右括号后；网格 2 × 2 × 2 完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b023", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“for FeS2 and β-MnO2, and 1 × 1 × 1 for the Fe(II) molecular complexes, respectively. We”中网格 1 × 1 × 1 与化学式完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b024", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“compute orbital-resolved U parameters according to the LR-cDFT approach described in”完整，承接页面底部转脚注；bbox 止于 660.4。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b025", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "ligature_or_spacing"], "table_ref": null, "basis": "脚注 4 首行“4We used Fe.pbe-spn-kjpaw psl.0.2.1.UPF,112 s pbe v1.4.uspp.F.UPF,113”：脚注号 4 与“We”粘连，文件名中的下划线被拆成空格，版本段 .0.2.1、v1.4 与引文号完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b026", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "ligature_or_spacing"], "table_ref": null, "basis": "脚注 4 续行“O.pbe-n-kjpaw psl.0.1.UPF,112 H.pbe-rrkjus psl.1.0.0.UPF,114 P.pbe-n-rrkjus psl.1.0.0.UPF,114”：元素符号与版本 1.0.0/0.1 完整，下划线呈空格，引文号 112/114 粘连。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b027", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "ligature_or_spacing"], "table_ref": null, "basis": "脚注 4 末行“C.pbe-n-kjpaw psl.1.0.0.UPF,114 / N.pbe-n-radius 5.UPF / (THEOS / pseudo) / and / mn pbesol v1.5.uspp.F.UPF113 and O.pbesol-n-kjpaw psl.0.1.UPF112 for β-MnO2.”以“/”表示换行，THEOS 与版本号完整，下划线呈空格；句意（C/N 用 PBE、Mn/O 用 PBEsol）可辨。"},
+  {"segment_id": "doc_7ed5f0ce8489:p017:b028", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "文本仅为“17”，bbox (300.1,740.5)—(311.9,752.5) 为版心底居中窄块，即印出页码。"}
+ ]
+}

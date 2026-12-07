@@ -1,0 +1,13 @@
+{
+ "software": "GROMACS",
+ "version": "2024.5",
+ "base_url": "https://manual.gromacs.org/2024.5/",
+ "source": "GROMACS 2024.5 manual; mdp options are split per option, algorithms pages are one section",
+ "licence": "LGPL-2.1 for the code; the manual pages state no separate licence",
+ "terms_url": "https://www.gromacs.org/",
+ "fetched_at": "2026-12-04T07:44:28+00:00",
+ "n_pages_requested": 5,
+ "n_pages_ok": 5,
+ "fetcher": "scripts/manuals/fetch_manuals.py",
+ "user_agent": "compchem-rag-manual-fetcher/0.1 (research corpus; contact: project maintainer)"
+}

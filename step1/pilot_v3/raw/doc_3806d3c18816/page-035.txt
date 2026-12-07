@@ -1,0 +1,54 @@
+Supplementary Table 3: Bulk Polymorphism
+Phase
+Property
+MGPf−label MGPe−label
+DFT
+Experiment
+Lattice constant a (˚A)
+6.44
+6.48
+6.48
+6.491a, 6.483b
+α-Sn
+Bulk modulus (GPa)
+79.46
+40.90
+41.86
+42.6c
+Force MAE (eV · ˚A−1)
+0.024
+0.043
+-
+-
+Lattice constant a (˚A)
+6.06
+5.80
+5.82
+5.820a, 5.831b
+β-Sn
+Lattice constant c/a
+0.541
+0.552
+0.546
+0.546b
+Bulk modulus (GPa)
+51.42
+57.36
+56.97
+57.0c, 54.9d
+Force MAE (eV · ˚A−1)
+0.034
+0.053
+-
+-
+TABLE 3: a. Ref.[9], b. Ref.[10], c. Ref.[11], d. Ref.[12]
+We also examine the ability of active learning and BFFs to capture the bulk polymorphism
+of Sn by collecting training data from α-Sn and β-Sn, and then computing the physical
+properties such as lattice constant, bulk modulus and phonon dispersion with the resulting
+force ﬁeld. We compare the performance of two models with diﬀerent training data. The
+ﬁrst model MGPf−label uses the training data of 872 force labels, and the second model
+MGPe−label also includes 10 frames of global energies for training. The lattice constant, bulk
+modulus and mean absolute error of force prediction obtained from diﬀerent methods are
+compared in Table 3. We also computed the phonon dispersion of α-Sn and β-Sn, and the
+results are shown in Supplementary Figure 1.
+5

@@ -1,0 +1,169 @@
+over Ti-centered environments. Physically, they will carry information about
+the orientation of P relative to the ’mean’ atomic distortion, which we call Q
+(see also Fig. 14).
+Firstly, in order to compute the CV efﬁciently for long MD runs, we need to
+deﬁne an easy-to-compute proxy for P, which we will denote as ~P. In practice,
+we ﬁnd that some of the neighbor density coefﬁcients 〈anlm∣A; ρi〉
+introduced in the subsection “Symmetry-adapted features” correlate strongly
+with P (see the correlation plots in Supplementary Fig. 7). We can then deﬁne
+~P by restricting ourselves to Ti-centered environments, as follows:
+~PαðAÞ ¼
+X
+i2A;Ti
+~Pα;iðAÞ ¼
+X
+i2A;Ti
+ha ¼ O n ¼ 6jρ1
+i
+; αi
+(16)
+where a = O represents the atomic species (the oxygen) onto which we
+project the Ti-centered density. Note that here we use the expression for the
+Cartesian equivariants deﬁned in subsection “Symmetry-adapted features” so
+that α = (x, y, z) and ~P transforms like a vector under rotations. It represents, in
+fact a sum of vectors ~Pi, each assigned to one Ti-center, as shown in Fig. 14.
+Similarly, we average the full neighbor density coefﬁcient hanjρ1
+i
+; αi over all
+Ti-centers to obtain a measure of the mean structural deformations:
+~Q
+an
+α ðAÞ ¼
+X
+i2A;Ti
+~Q
+an
+α;iðAÞ ¼
+X
+i2A;Ti
+hanjρ1
+i
+; αi:
+(17)
+Finally, we compute the scalar product of ~P and ~Q to construct a set of
+invariants:
+OanðAÞ ¼ ~PðAÞ  ~Q
+anðAÞ
+(18)
+and perform a principal component analysis (PCA) on the scalar descriptors
+Oan(A) to obtain two physically-motivated and symmetry-invariant order
+parameters. This step allows us to obtain the scalar components that mostly
+contribute to the observed variance of the Oan invariants across a dataset of
+structures. In particular, by performing a PCA analysis over the entirety of
+the MD trajectories as a function of all simulated temperatures, we ﬁnd that
+the ﬁrst two PCs, corresponding to s1 and s2 can neatly separate all four
+phases (see Results, subsection “Thermodynamics of BaTiO3”).
+At each temperature, we then perform a separate clustering using the
+probabilistic analysis of molecular motifs (PAMM)139 algorithm, that
+determines a Gaussian mixture model in which each cluster corresponds
+to a different phase. Using the posterior probabilities associated with the
+mixture model (named probabilistic motif identiﬁers in ref. 139), we can
+associate with each MD frame a smooth probability Pk(t), based on the
+corresponding values of the CVs (s1(t), s2(t)), that represents the probability
+that the corresponding structure at time t belongs to the cluster k = (R, O,
+T, C). These probabilities are then used to determine the relative stability of
+the different phases. The advantage of this technique, as compared to
+perhaps simpler methodologies, such as tracking the temperature
+evolution of the lattice parameters, is the fact that it is fully automatized,
+rotationally invariant, and makes direct use of the polarization vector—the
+key ingredient to physically describe the onset of ferroelectricity.
+ML-MD Computational details
+All the machine learning data that we have generated to investigate the
+physics of BaTiO3 combines the use of molecular dynamics simulations
+performed with i-PI140—the MD integrator—and librascal70,124—the engine
+to compute the total energy, atomic force components, and stress tensor of a
+BaTiO3 structure. In all cases, we choose the smallest simulation-cell size that
+provides converged results; this is to optimize the tradeoff between
+adequate sampling in time and adequate sampling in system size that is
+possible under a given computational budget.
+In particular, the results of subsection “Structural transitions in BaTiO3”
+correspond to NST fully ﬂexible simulations of a 5 × 5 × 5 cell, i.e., with an
+external constant stress tensor σ = diag(p, p, p) with p = 1 atm. The full
+ﬂexibility of the cell allows the system to relax the off-diagonal components
+of the MD computed stress tensor as the system undergoes the structural
+R-O-T-C phase transitions as a function of the temperature. In this case, we
+choose the simulation size so as to show well-separated structural
+minima as a function of the temperature while maintaining the simulations
+computationally inexpensive.
+The results of Results, subsection “The microscopic mechanism of the
+ferroelectric transition“ correspond instead to isotropic NpT simulations of a
+4 × 4 × 4 cell over a wide range of temperatures (between 20 and 250 K)
+with a restricted cubic geometry. This supercell size is sufﬁcient to identify
+the Ti off-centering as the physical mechanism governing the emergence of
+ferroelectricity.
+Fully ﬂexible MD runs of a BaTiO3 4 × 4 × 4 cell with a total simulation time
+up to 1.6 ns between 10 and 250 K are performed for quantitative estimation
+of the temperature-dependent free energies (see Results, subsection
+“Thermodynamics of BaTiO3”). In particular, unbiased MD is used to generate
+trajectories across the coexistence regions of the O-T and T-C transitions
+(between 40 and 250 K), while well-tempered metadynamics141 runs across
+the R-O transition are needed to enable collective jumps between R and O
+states within times that are affordable by classical MD runs. Additional details
+on the metadynamics runs are given in Supplementary Note 4. The relatively
+small supercell size, in this case, allows both efﬁcient sampling of the
+structural transitions and simulation times, on the order of nanoseconds, that
+are required to converge the chemical potential estimates.
+The spatial correlations shown in Results, subsection “Structural transitions
+in BaTiO3” are calculated on a 5 × 5 × 5 supercell trajectory of length 400 ps,
+while the static and frequency-dependent dielectric constant in Results,
+subsection
+“Dielectric
+response
+of
+BaTiO3”
+were
+calculated
+on
+a
+6 × 6 × 6 supercell trajectory of length 200 ps in order to ensure supercell-
+size convergence of the static value. The temperature dependence of the
+dielectric constant, being a more expensive calculation requiring multiple
+trajectories, instead used both a 4 × 4 × 4 and a 5 × 5 × 5 supercell, simulated
+for 250 ps each, to explicitly assess the rate of supercell-size convergence.
+All the NpT/NST simulations were carried out with an isotropic/
+anisotropic barostat, leaving the cell volume/vectors free to equilibrate
+at ﬁnite temperature. Thermalization of the cell degrees of freedom is
+achieved by means of a generalized Langevin equation (GLE) thermo-
+stat142, while thermalization of the atomic velocity distribution is realized
+via stochastic velocity rescaling (SVR)143. This combination of thermostats
+allows for an optimal equilibration of the system’s relevant degrees of
+freedom on a timescale of the order of picoseconds without signiﬁcantly
+interfering with the dynamical properties of the system, especially the
+polarization vectors. The characteristic times of the barostat, the SVR
+thermostat, and the MD timestep are 1 ps, 10 fs, and 2 fs, respectively.
+DATA AVAILABILITY
+All numerical data supporting the results of this paper and allowing to reproduce the
+results are openly available on the Materials Cloud Archive144.
+CODE AVAILABILITY
+In order to generate the data needed for this paper, we made use of the librascal124,
+i-PI133, and TenSOAP145 codes. These codes are all publicly available on Github.
+Some additional scripts necessary for data analysis and processing beyond that
+provided in these codes is provided along with the research data in the Materials
+Cloud Archive144.
+Received: 16 February 2022; Accepted: 6 July 2022;
+REFERENCES
+1. Jona, F. & Shriane, G. Ferroelectric Crystals (Dover, 1962).
+2. Merz, W. J. The electric and optical behavior of BaTiO3 single-domain crystals.
+Phys. Rev. 76, 1221–1225 (1949).
+3. Cochran, W. Crystal stability and the theory of ferroelectricity. Adv. Phys. 9,
+387–423 (1960).
+4. Bersuker, I. B. Pseudo-Jahn-Teller effect-a two-state paradigm in formation,
+deformation, and transformation of molecular systems and solids. Chem. Rev.
+113, 1351–1390 (2013).
+5. Bersuker, I. B. On the origin of ferroelectricity in perovskite-type crystals. Phys.
+Lett. 20, 589–590 (1966).
+6. Chaves, A. S., Barreto, F. C. S., Nogueira, R. A. & Zéks, B. Thermodynamics of an
+eight-site order-disorder model for ferroelectrics. Phys. Rev. B 13, 207–212 (1976).
+7. Yamada, Y., Shirane, G. & Linz, A. Study of critical ﬂuctuations in BaTiO3 by
+neutron scattering. Phys. Rev. 177, 848–857 (1969).
+8. Vogt, H., Sanjurjo, J. A. & Rossbroich, G. Soft-mode spectroscopy in cubic BaTiO3
+by hyper-Raman scattering. Phys. Rev. B 26, 5904–5910 (1982).
+9. Comès, R., Lambert, M. & Guinier, A. The chain structure of BaTiO3 and KNbO3.
+Solid State Commun. 6, 715–719 (1968).
+10. Comès, R., Lambert, M. & Guinier, A. Désordre linéaire dans les cristaux (cas du
+silicium, du quartz, et des pérovskites ferroélectriques). Acta Crystallogr. Sect. A
+26, 244–254 (1970).
+L. Gigli et al.
+14
+npj Computational Materials (2022)  209 
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences

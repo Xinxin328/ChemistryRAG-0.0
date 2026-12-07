@@ -1,0 +1,35 @@
+empirical adjustments to the parameters. A viable option for further improvements involves
+supplementing the orbital-resolved U corrections with inter-site V terms, as discussed in
+Section 5. Additionally, the PWL condition should also be enforced for the S-3pz orbital
+composing the CBM. Given the strong sp3 hybridization of S, this would, however, require
+an adaption of the atomic-like projectors used in this study.
+4.2
+Fe(II) molecular complexes
+4.2.1
+Adiabatic spin energy differences
+A crucial quantity for many TM compounds is the total energy difference between their HS
+and LS states, denoted as:
+∆EH−L = EHS
+tot −ELS
+tot .
+(20)
+Based on calculations of six Fe(II)-hexacomplexes, Mariano et al. showed that shell-averaged
+Hubbard U corrections to PBE and LDA introduce an unphysical bias against LS config-
+urations, primarily due to substantial discrepancies in the Hubbard energies of LS and HS
+complexes.76 This arises from the electron occupation patterns: LS-Fe(II) complexes exhibit
+a t6
+2g/e0
+g electron configuration, while HS complexes a t4
+2g/e2
+g configuration. In octahedral
+coordination environments, unoccupied eg orbitals display substantial σ overlap with neigh-
+boring ligand orbitals. Consequently, in LS-Fe(II) all four eg spin-orbitals can adopt frac-
+tional occupation eigenvalues, whereas in HS-Fe(II) this only applies to two spin-orbitals, as
+the other two are fully occupied. Considering that the Hubbard energy functional (Eq. (1))
+induces corrections of up to U/2 eV for fractional occupations, but of 0 eV for idempotent
+occupations, Hubbard energies of LS-Fe(II) tend to be larger than those of HS-Fe(II). Fur-
+thermore, the LR-cDFT approach was shown to generate larger shell-averaged U parameters
+for LS-Fe(II) compared to HS-Fe(II),76 thus enhancing this disparity.
+In the following, we investigate whether the orbital-resolved DFT+U approach can rec-
+tify the unphysical bias against LS states and deliver accurate adiabatic spin energy dif-
+29

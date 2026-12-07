@@ -1,0 +1,315 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 6,
+  "layout": "single_column",
+  "visual_anchor": "b000–b026 正文段 bbox 统一为 x=72.0–540.0 通栏；b007/b020 段首 bbox 起点 89.6 显示缩进；b019 段末短行 bbox 止于 158.9；b013/b023/b024/b026 bbox 高 13.7–18.1 pt 对应上下标；b027 页码底部居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为第 1 节正文续页，单栏通排；页末 b026 句在 'func-' 处断开，接下一页。",
+   "b024 中 '(M––Ti–Cu)' 出现连续双破折号，原本的符号（比较或赋值）在文本层丢失且无法确定，该段 hold。",
+   "eg / t2g / LaMO3 的上下标以平排输出，已在 caveats 登记。",
+   "底部孤立数字 '6' 为印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "sign_or_symbol_lost",
+    "segments": [
+     "doc_7ed5f0ce8489:p006:b024"
+    ],
+    "finding": "b024 的 '(M––Ti–Cu)' 括号内连续两个 en dash，疑为界于 M 与 Ti 之间的比较/赋值符号在文本层被替换或丢失；需回到原始文本对象确认正确符号，未在此臆测。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'hybridization plays an eminent role. This method augments DFT+U by an inter-site Hub-'，行末连字符保留，下一段接 'bard' 组成 'Hubbard'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'bard V term, and so acts on combinations of projectors located on different sites, enhancing' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'accuracy and transferability.41,54,64–73 Finally, many open-shell systems require unlike-spin'，引文号 41,54,64–73 粘在句点后，范围符号 – 保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'terms such as Hund’s J. In DFT+U+J, these terms introduce anisotropy in the Hubbard'，Hund’s 撇号与 U+J 记号逐字保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'correction with respect to the spin channels, while also reducing the effective value of the U' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'parameter.48,60,62,74,75 On the other hand, it is unlikely that multi-reference configurations,'，五组引文号行内化，'multi-reference' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'as common in open-shell systems, might be described well with any +U or U+J correction.'，+U、U+J 记号与加号逐字保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'What is striking about the aforementioned approaches is that the d shell Hubbard man-'，首行缩进（bbox 起点 89.6）；行末连字符保留，下一段接 'ifold'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'ifold is either extended by additional states (U on ligands or V on molecular orbitals) or'，括号内 'U on ligands or V on molecular orbitals' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'internally rebalanced (DFT+U+J). But what if the practice of including the entire d shell'，DFT+U+J 记号完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'is, in itself, problematic? Recent work by Mariano et al. suggests that this might indeed'，问号与 'et al.' 保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'occur in some cases. Their study revealed that applying U corrections to the d shells of' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Fe in strong-field Fe(II) hexacomplexes leads to a spurious suppression of LS states due to'，Fe(II) 氧化态括号与 LS 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'what appears to be an over-correction of hybridized eg orbitals.76,77 Furthermore, the use of'，eg 的 g 为下标、以平排输出；引文号 76,77 行内化；bbox 高度 18.1 pt 反映上下标。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'ab initio Hubbard U parameters derived from LR-cDFT led to a significant decrease in the'，LR-cDFT 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'overall accuracy of the spin-state energies when compared to empirical U values. These and'，'spin-state' 连字符完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'other observations suggest a critical analysis of the current practice of how (shell-averaged)'，'(shell-averaged)' 括号内逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'Hubbard U corrections are applied to DFT. After all, the correction of all magnetic quan-'，行末连字符保留，下一段接 'tum' 组成 'quantum'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'tum orbitals within a given shell using the same scalar U parameter is inherently a simplistic' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "单字句 'approximation.78'，引文号 78 粘在句点后，bbox=(72.0,527.6,158.9,540.8) 为段末短行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'Therefore, it is worthwhile to investigate whether departing from the shell-averaged ap-'，首行缩进（bbox 起点 89.6）；行末连字符保留，下一段接 'proximation'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'proximation can improve DFT+U calculations concerning energetic, structural, and mag-'，行末连字符保留，下一段接 'netic'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'netic properties. This possibility has been explored in a few works. For example, Solovyev' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'et al. showed that a selective application of U corrections to the t2g manifolds of LaMO3'，t2g（t_2g）与 LaMO3 的上下标以平排输出，化学式与轨道记号无字符丢失；bbox 高度 13.7 pt 对应下标。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b024",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "sign_or_symbol_lost",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'perovskites (M––Ti–Cu) significantly improves the agreement of band gaps and magnetic or-'：括号内出现连续两个 en dash '––'，在 '(M  ?  Ti–Cu)' 的位置应有一个比较/赋值类符号，文本层只剩破折号，符号已丢失且映射不明；句义依赖该符号，无法批准。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'derings with experiments compared to both uncorrected LDA and shell-averaged LDA+U.79'，引文号 79 粘在句点后，LDA+U 记号完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'The authors argue that eg electrons are reasonably described by the uncorrected LDA func-'，eg 下标平排；行末 'func-' 连字符保留，跨页接 'tionals'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p006:b027",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立数字 '6'，bbox=(303.1,740.5,308.9,752.5) 底部居中，为页码。"
+  }
+ ]
+}

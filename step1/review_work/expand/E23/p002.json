@@ -1,0 +1,84 @@
+{
+ "page": {
+  "doc_id": "doc_f893717d17f7",
+  "pdf_page": 2,
+  "image": "step1/corpus_v1/review_images/doc_f893717d17f7-p002.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 bbox x=39.7—294.9、y=49.1—539.2 构成左栏通栏；b001（x=306.1—561.4、y=47.1—453.5）与 b002（同 x、y=466.3—539.2）在右栏上下相邻，ro=1/2 连续；b003 的 bbox 横跨 39.7—553.6、置于 y=722.0—739.0 的页底，是唯一跨栏块。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "左栏 b000 是上一页末段的续写（起于 'saturation, oxidation status'），段落本身完整。",
+   "b001 把小节标题 'Results'、'Structure determination of FFA2 in the active and inactive states' 与两段正文并成一个 segment；b002 同样把小节标题 'Recognition of orthosteric agonists by FFA2' 与正文并块。",
+   "b002 在页底截断于 'forms a salt'，句子续于下一页。",
+   "页面未印出页码，页脚同样未进入 segment。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudgment",
+    "segments": [
+     "doc_f893717d17f7:p002:b001",
+     "doc_f893717d17f7:p002:b002"
+    ],
+    "finding": "两个 segment 都把小节标题（'Results'、'Structure determination…'、'Recognition of orthosteric agonists by FFA2'）与正文段落合并，单一 content_kind 无法同时表达 heading 与 body_text。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f893717d17f7:p002:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "左栏整段文本连贯：链长表述 'long-chain fatty acids (LCFAs)'、'more than 14 carbons'、'2–6 carbons' 与 'TUG-1375'、'4-CMTB'、'GLPG0974' 逐字出现；行末连字符（'devel- opment'、'orthos- teric'）、文献上标粘连（'TUG-13759'、'FFA28,10'）与 'β-cells' 的希腊字母均保留在 text 中。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏两段结构测定文本完整，分辨率 '3.19 Å'、'3.36 Å'，残基区间 'R281-S325'、'T152-E161'、'N151-R157'、'Q209-L211'、'residues 4-291' 与 'Titan Krios' 均逐字；'Gαi1β1γ2'、'scFv16'、'cytochrome b562 RIL (BRIL)' 保留原样，'previously18,19' 为上标粘连。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含小节标题与首段，化学组成 'carboxyl, thiazolidine, 2-chlor- ophenyl, benzoyl, and dimethylisoxazole groups' 与 'sub-micromolar affinity9' 的文献上标逐字；段末止于 'forms a salt'，与 bbox 下端 y=539.2 的截断位置对应。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p002:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注 'Fig. 1 | Overall structures of FFA2 in the active and inactive states. a, b Cryo-EM density map (a) and model (b) of the FFA2–Gi1 complex bound to TUG-1375 and 4-CMTB. c, d … FFA2-BRIL bound to GLPG0974.' 两个小句完整，配体名与 'Gi1' 下标形式逐字；bbox 横跨两栏置于页底。"
+  }
+ ]
+}

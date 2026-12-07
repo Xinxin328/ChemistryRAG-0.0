@@ -1,0 +1,381 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/ml_potential/10.1038_s41467-022-30687-9",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "other": 9,
+  "doc": 89,
+  "code": 56,
+  "script": 46,
+  "paper_input": 117,
+  "dataset": 78,
+  "figure_data": 3,
+  "output": 23
+ },
+ "files_checked": 241,
+ "software_repos": [
+  "data/github/pfnet-research__torch-dftd.zip!/torch-dftd-HEAD",
+  "si/41467_2022_30687_MOESM5_ESM.zip!/teanet_hme21"
+ ],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu/CuAu_4x4x4_00500K.POSCAR",
+   "kind": "paper_input",
+   "size": 22210,
+   "info": {
+    "atoms": 360
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu/CuAu_4x4x4_00900K.POSCAR",
+   "kind": "paper_input",
+   "size": 22210,
+   "info": {
+    "atoms": 360
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu/CuAu_4x4x4_00300K.POSCAR",
+   "kind": "paper_input",
+   "size": 22210,
+   "info": {
+    "atoms": 360
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu/CuAu_4x4x4_00800K.POSCAR",
+   "kind": "paper_input",
+   "size": 22210,
+   "info": {
+    "atoms": 360
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu/CuAu_4x4x4_00400K.POSCAR",
+   "kind": "paper_input",
+   "size": 22210,
+   "info": {
+    "atoms": 360
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu/CuAu_4x4x4_00700K.POSCAR",
+   "kind": "paper_input",
+   "size": 22210,
+   "info": {
+    "atoms": 360
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu/CuAu_4x4x4.POSCAR",
+   "kind": "paper_input",
+   "size": 22210,
+   "info": {
+    "atoms": 360
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu/CuAu_4x4x4_pfp_opt.POSCAR",
+   "kind": "paper_input",
+   "size": 22210,
+   "info": {
+    "atoms": 360
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu/CuAu_4x4x4_00600K.POSCAR",
+   "kind": "paper_input",
+   "size": 22210,
+   "info": {
+    "atoms": 360
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu/CuAu_4x4x4_01000K.POSCAR",
+   "kind": "paper_input",
+   "size": 22210,
+   "info": {
+    "atoms": 360
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/Cu3Au/Cu3Au_4x4x4_00300K.POSCAR",
+   "kind": "paper_input",
+   "size": 15866,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/Cu3Au/Cu3Au_4x4x4_opt.POSCAR",
+   "kind": "paper_input",
+   "size": 16748,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/Cu3Au/Cu3Au_4x4x4_pfp_opt.POSCAR",
+   "kind": "paper_input",
+   "size": 16748,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/Cu3Au/Cu3Au_4x4x4_00500K.POSCAR",
+   "kind": "paper_input",
+   "size": 15866,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/Cu3Au/Cu3Au_4x4x4.POSCAR",
+   "kind": "paper_input",
+   "size": 16748,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/Cu3Au/Cu3Au_4x4x4_00700K.POSCAR",
+   "kind": "paper_input",
+   "size": 15866,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/Cu3Au/Cu3Au_4x4x4_00400K.POSCAR",
+   "kind": "paper_input",
+   "size": 15866,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/Cu3Au/Cu3Au_4x4x4_pfp1001_opt.POSCAR",
+   "kind": "paper_input",
+   "size": 16748,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/Cu3Au/Cu3Au_4x4x4_00800K.POSCAR",
+   "kind": "paper_input",
+   "size": 15866,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/Cu3Au/Cu3Au_4x4x4_00900K.POSCAR",
+   "kind": "paper_input",
+   "size": 15866,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/Cu3Au/Cu3Au_4x4x4_00600K.POSCAR",
+   "kind": "paper_input",
+   "size": 15866,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/Cu3Au/Cu3Au_4x4x4_01000K.POSCAR",
+   "kind": "paper_input",
+   "size": 15866,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu3/CuAu3_4x4x4_00900K.POSCAR",
+   "kind": "paper_input",
+   "size": 15866,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu3/CuAu3_4x4x4_pfp_opt.POSCAR",
+   "kind": "paper_input",
+   "size": 15866,
+   "info": {
+    "atoms": 256
+   }
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/3_od_transition/OD-transition/CuAu3/CuAu3_4x4x4_00700K.POSCAR",
+   "kind": "paper_input",
+   "size": 15866,
+   "info": {
+    "atoms": 256
+   }
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file/structure_files/VOGTIV_668974_MOF74Mg.cif",
+   "kind": "dataset",
+   "size": 13172
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file/structure_files/SAHYIK_256965_MOF5.cif",
+   "kind": "dataset",
+   "size": 6949
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file/structure_files/WOJGEI_693596_ZIF-90.cif",
+   "kind": "dataset",
+   "size": 12162
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file/structure_files/LEJRIC_288478_MOF74Ni_hydrated.cif",
+   "kind": "dataset",
+   "size": 13888
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file/structure_files/FIQCEN_112954_HKSUT-1.cif",
+   "kind": "dataset",
+   "size": 13370
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file/structure_files/LECQEQ_288477_MOF74Ni_dehydrated.cif",
+   "kind": "dataset",
+   "size": 9240
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file/structure_files/VOGTIV_668974_MOF74Mg_hydrated_cleaned.cif",
+   "kind": "dataset",
+   "size": 13888
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file/structure_files/SABVUN_220476_MIL54Al-dehydrated.cif",
+   "kind": "dataset",
+   "size": 3318
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file/structure_files/NAVJAW_270292_MOF74Co_hydrated.cif",
+   "kind": "dataset",
+   "size": 12098
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file_gpu/structure_files/VOGTIV_668974_MOF74Mg.cif",
+   "kind": "dataset",
+   "size": 13172
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file_gpu/structure_files/SAHYIK_256965_MOF5.cif",
+   "kind": "dataset",
+   "size": 6949
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file_gpu/structure_files/WOJGEI_693596_ZIF-90.cif",
+   "kind": "dataset",
+   "size": 12162
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file_gpu/structure_files/LEJRIC_288478_MOF74Ni_hydrated.cif",
+   "kind": "dataset",
+   "size": 13888
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file_gpu/structure_files/FIQCEN_112954_HKSUT-1.cif",
+   "kind": "dataset",
+   "size": 13370
+  },
+  {
+   "path": "si/41467_2022_30687_MOESM4_ESM.zip!/scripts/2_mof/mof_sample_file_gpu/structure_files/LECQEQ_288477_MOF74Ni_dehydrated.cif",
+   "kind": "dataset",
+   "size": 9240
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.60732_5bc5a5cc/.gitattributes",
+   2461
+  ],
+  [
+   "data/10.60732_5bc5a5cc/README.md",
+   3322
+  ],
+  [
+   "data/10.60732_5bc5a5cc/co__co_0.parquet",
+   4299820
+  ],
+  [
+   "data/10.60732_5bc5a5cc/ds.parquet",
+   18918
+  ],
+  [
+   "data/10.60732_845cc1b5/.gitattributes",
+   2461
+  ],
+  [
+   "data/10.60732_845cc1b5/README.md",
+   3307
+  ],
+  [
+   "data/10.60732_845cc1b5/co__co_0.parquet",
+   30428884
+  ],
+  [
+   "data/10.60732_845cc1b5/ds.parquet",
+   18861
+  ],
+  [
+   "data/10.60732_bddeac8f/.gitattributes",
+   2461
+  ],
+  [
+   "data/10.60732_bddeac8f/README.md",
+   3298
+  ],
+  [
+   "data/10.60732_bddeac8f/co__co_0.parquet",
+   4305137
+  ],
+  [
+   "data/10.60732_bddeac8f/ds.parquet",
+   18826
+  ],
+  [
+   "data/github/pfnet-research__torch-dftd.zip",
+   702869
+  ],
+  [
+   "meta.json",
+   2371
+  ],
+  [
+   "paper.pdf",
+   1444069
+  ],
+  [
+   "si/41467_2022_30687_MOESM1_ESM.pdf",
+   3489091
+  ],
+  [
+   "si/41467_2022_30687_MOESM2_ESM.pdf",
+   4190173
+  ],
+  [
+   "si/41467_2022_30687_MOESM3_ESM.docx",
+   12612
+  ],
+  [
+   "si/41467_2022_30687_MOESM4_ESM.zip",
+   18527910
+  ],
+  [
+   "si/41467_2022_30687_MOESM5_ESM.zip",
+   10818049
+  ]
+ ]
+}

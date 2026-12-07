@@ -1,0 +1,82 @@
+{
+ "page": {
+  "doc_id": "doc_8e13fbc56035",
+  "pdf_page": 3,
+  "image": "step1/pilot_v3/review_images/doc_8e13fbc56035-p003.png",
+  "printed_page": 3,
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 1 full-width 3D render of gray octahedra/tetrahedra with red, purple and blue lithium-path spheres and a green initial-site sphere, b/c axis triad bottom left; caption below",
+  "reading_order_ok": true,
+  "page_findings": [
+   "No figure-internal text (axis triad letters b, c) was segmented.",
+   "Running header and footer with printed page '3' are not segmented."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p003-01.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p003-02.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p003-03.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p003-04.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "code", "pointer": "GPU-accelerated DFT-D3 implemented using PyTorch, 'made it open-source and freely available' (citation 36; no URL printed on this page)", "segment_id": "doc_8e13fbc56035:p003:b002"},
+   {"kind": "supplement", "pointer": "Supplementary Note 13 (MD settings, activation-energy method)", "segment_id": "doc_8e13fbc56035:p003:b000"},
+   {"kind": "supplement", "pointer": "Supplementary Note 14 (MOF calculation setup); Supplementary Note 15 (individual cell parameters)", "segment_id": "doc_8e13fbc56035:p003:b002"}
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_8e13fbc56035:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "Left column top three paragraphs match crop; verified '2 × 2 × 2 supercell', 'Li1/16FeSO4F' (subscript 1/16 flattened, unambiguous), '~5 min', temperatures 300-400 K and '100 ps'."
+  },
+  {
+   "segment_id": "doc_8e13fbc56035:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Bold run-in heading 'Molecular adsorption in metal-organic framework.' and paragraph match crop, ending mid-sentence at 'conventional classical' which continues in b002 at top of right column."
+  },
+  {
+   "segment_id": "doc_8e13fbc56035:p003:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "ligature_or_spacing",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "Right column matches crop; verified plus signs '+4.5% and +3.4%' and '+0.7%', 'CSD)33', 'DFT-D3 using PyTorch35'. 'Grimmes' spelling is printed on the page; justified line breaks split 'The / individual / cell'."
+  },
+  {
+   "segment_id": "doc_8e13fbc56035:p003:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 1 caption matches crop: '2 × 2 × 2 supercell of FeSO4F', sphere colour key, directions [111], [101], [100], 'VESTA visualization package31'."
+  }
+ ]
+}

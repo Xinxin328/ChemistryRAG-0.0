@@ -1,0 +1,146 @@
+investigated models where 5 Zn atoms aggregate in nearby sites
+(Zn5ZrOx) within the m-ZrO2 surface with 5 oxygen vacancies. We
+employed this structure to study the adsorption of a single Cu atom
+(Cu-Zn5ZrOx) ﬁnding that this is more favored than Cu/ZrO2 and Cu/
+Zn4ZrOx (Fig. 5). Including a second Cu atom is exothermic (Cu2-
+Zn5ZrOx) and results in a CuZn motif very similar to that found in brass,
+particularly the Cu5Zn8 (110) surface (Fig. 5). Moreover, larger Cu
+clusters (containing 3 or 4 atoms) are not favored (Supplementary
+Fig. 16) further underlying the role of nucleation and alloy properties in
+the ﬁnal compound. Furthermore, alternative models (over 150 struc-
+tures) were evaluated to explore the robustness of the Cu2-Zn5ZrOx
+ensemble. We assessed different degrees of reduction and the for-
+mation of analogous structures with different amount of Zn and Cu, as
+detailed in the Supplementary Information (see Supplementary
+Methods and Discussion, Supplementary Fig. 17-21, and Supplemen-
+tary Table 5). These results indicate that models with 2 copper (pos-
+sibly forming dimer species) and 5 zinc atoms are more likely
+thermodynamically and the most compatible with the experimental
+observations. Therefore, the Cu2-Zn5ZrOx structure was selected as the
+most representative model for evaluating the catalytic properties of
+Cu-ZnZrOx catalysts from a computational standpoint.
+Mechanistic insights into oxygen vacancy formation and
+dynamics
+To investigate the formation and dynamics of oxygen vacancies on Cu-
+ZnZrOx, in situ electron paramagnetic resonance spectroscopy (EPR)
+experiments were carried out on this catalyst and reference ZnZrOx
+and Cu-ZrOx materials (Fig. 6). Fresh ZnZrOx shows a weak and almost
+isotropic peak (g = 2.003) and an additional anisotropic signal
+(g║= 1.959, g┴= 1.977, Fig. 6a), which are attributed to unpaired elec-
+trons
+trapped
+in
+isolated
+oxygen
+vacancies
+(behaving
+para-
+magnetically, VO
+−-p) and
+Zr3+
+sites, respectively, as previously
+reported4. Upon thermal treatment in He, the intensity of both signals
+increased (Fig. 6a), indicating the formation of a relatively small
+amount of thermally-induced vacancies. In contrast, exposure to the
+reaction mixture (CO2 + H2) led to a decrease in the Zr3+ signal (Fig. 6a
+and Supplementary Fig. 22a). This is consistent with previous obser-
+vations indicating that Zr3+ is reoxidized to Zr4+ as electrons are
+transferred to vacancies (VO
+2−) formed by reaction with H2 (see Sup-
+plementary Discussion for detailed description)4. Still, Zr3+ does not
+effectively impact the catalytic ensemble properties, acting as a
+spectator species4,10. Upon switching to reaction mixture a newly
+broad signal was evidenced and attributed to unpaired electrons
+delocalized over several oxygen vacancies that interact (exchange-
+coupled vacancy polarons, VO
+−-f)4 (Fig. 6a and Supplementary Fig. 22a).
+Generally, this broad signal appears when the density of vacancies
+becomes particularly high, which is considered a key performance
+descriptor, as reported for Pd-In2O3-ZrO2 systems10. For Cu-ZrOx,
+however, only Cu2+ and VO
+−-p species are detected under ther-
+mal treatment in He, whereas Zr3+ and VO
+−-f signals are not observed
+(Fig. 6b and Supplementary Fig. 22b) even under CO2 + H2, suggesting
+that a low concentration of vacancies is present on Cu-ZrOx, which
+could in principle explain its inferior performance (Fig. 3a).
+The EPR spectrum of fresh Cu-ZnZrOx displays a typical Cu2+ sig-
+nal, with an axial g tensor and a well-resolved hyperﬁne splitting of the
+g║component (Fig. 6c). Interestingly, alike Cu-ZrOx, no Zr3+ signal was
+observed, indicating that Cu2+ sites are better electron scavengers.
+Thermal treatment in He led to a strong decrease of the Cu2+ and
+increase of VO
+–-p signals, while a new feature appeared around g = 2,
+partially overlapped with the Cu2+, and consistent with that of surface-
+adsorbed superoxide ions (Fig. 6c). However, contrary to ZnZrOx,
+electrons released during these processes are most likely trapped by (i)
+Cu2+ sites, generating EPR-silent Cu+ species, (ii) empty vacancies,
+giving rise to VO
+−-p, and (iii) oxygen released from the surface lattice,
+leading to the formation of the superoxide. This further corroborates
+its presence signiﬁcantly promotes vacancy formation. Exposure to
+the reaction mixture leads to the complete reduction of Cu2+ and to a
+signiﬁcant decrease of the VO
+−-p signal (Fig. 6c, d). Additionally, a
+signal assigned to VO
+−-f is detected but much broader than the one
+observed for ZnZrOx, indicating that a higher density of vacancies is
+E = 1.32
++Cu
++Cu
+E = 0.50
+E = 1.20
++5Zn
++nCu
++Cu
+E = 2.63
+E = 1.86
++Cu
+E = 0.04
++4Zn
+E = 2.08
++Cu
++Cu
+E = 2.23
++Cu
+E = 0.16
+m-ZrO2
+Cu@Zn4ZrOx
+Cu@ZrOx
+Cu/ZrO2
+Cu-ZrOx
+Cu(111)
+m-ZrO2(111)
+Zn5ZrOx
+Cu-Zn5ZrOx
+Cu2-Zn5ZrOx
+Cu5Zn8(110)
+ZnZrOx
+Cu/Zn4ZrOx
+Cu2/Zn5ZrOx
+Cu
+Zr
+Zn
+Zr
+Cu
+nZn incorporated + nOvac
+nCu incorporated + nOvac
+nCu deposited
+E in eV
+Fig. 5 | Theoretical description of copper and zinc sites on the Cu-ZnZrOx cat-
+alyst. Snapshots of DFT models with their associated relative potential energy, ΔE
+with respect to Cu and Zn bulk energies and m-ZrO2 surface, were employed to
+rationalize the tendency of Zn and Cu to incorporate into the ZrO2 surface sites and
+the deposition of Cu on Zn-doped and pure ZrO2 surfaces. The models employed to
+assess Cu-ZrOx, ZnZrOx, and Cu-ZnZrOx catalytic systems via DFT simulations are
+highlighted in light blue, gray, and purple, respectively. The dashed arrows
+represent the incorporation of n Zn or Cu atoms (blue and light pink, respectively)
+accompanied with the formation of n oxygen vacancies on the ZrO2 surface. Solid
+light pink lines denote the deposition of a Cu atom on ZrO2 and ZnZrOx surfaces.
+The common Zn5Cu2 pattern found in Cu2-Zn5ZrOx and Cu5Zn8(110) is depicted in
+black. Color code of DFT models: Zn (blue), Zr (green), Cu (light pink), O (red), and
+O vacancies (doted white circles).
+Article
+https://doi.org/10.1038/s41467-024-47447-6
+Nature Communications|   (2024) 15:3101 
+6

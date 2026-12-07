@@ -1,0 +1,125 @@
+2
+II.
+A UNIFIED APPROACH
+The most popular approaches to enhanced sampling
+follow mainly two strategies. A ﬁrst one was proposed in
+a pioneering work by Torrie and Valleau and referred to
+as umbrella sampling[5, 6]. This method starts by identi-
+fying one or few order parameters, or collective variables
+(CVs), s = s(x), that are function of the microscopic
+conﬁguration and encode some of the slow modes of the
+system.
+Then a bias potential that is function of the
+CVs is added to the energy of the system, so that the
+sampling of the slow modes encoded by the CVs is ac-
+celerated. Many have followed this approach, and nowa-
+days one of the most popular methods in this class is
+metadynamics[4].
+A diﬀerent perspective to enhanced sampling is that
+of parallel or simulated tempering[7, 8]. In this case the
+idea is to combine in the same generalized ensemble the
+conﬁgurations explored by the system at diﬀerent tem-
+peratures.
+This can improve the sampling because at
+higher temperatures the exploration of the phase space
+is often more eﬃcient, and the system is less likely to re-
+main stuck in metastable states. Over the years this ap-
+proach has been extended and implemented in a variety
+of diﬀerent methods, among which replica exchange[9] is
+probably the most widely employed.
+These two families of enhanced sampling methods of-
+ten have been seen as distinct and complementary. Al-
+though there are some papers in which the two perspec-
+tives are combined[10–13], typically they have been per-
+ceived as hybrid approaches[14, 15].
+Here we want to
+take a closer look at these two families and show that
+it is possible to provide a uniﬁed perspective to the en-
+hanced sampling problem.
+For a start we must specify that we are not interested
+in looking at the speciﬁc computational technique the
+various enhanced sampling methods use, since according
+to this criterion there would be many more than two
+families.
+There are methods that use a bias potential
+and others that use speciﬁc Monte Carlo moves[9], but
+also methods that introduce a ﬁctitious dynamics[16], or
+that focus on directly modifying the atomic forces[17], to
+name just a few. This kind of classiﬁcation is of course
+perfectly legitimate, but we ﬁnd it of limited relevance
+for our purposes.
+The distinction between the two families cannot be
+based on the fact that one uses system-speciﬁc CVs, while
+the other makes use of general thermodynamic proper-
+ties. For instance it is known that Hamiltonian replica
+exchange can be used to enhance the ﬂuctuations of any
+chosen CV[18], and on the other hand that it is possible
+with metadynamics to use the potential energy itself as
+CV and sample a multithermal ensemble[19].
+Thus we prefer to focus on the target distribution
+ptg(x) that the diﬀerent methods sample. In fact each
+enhanced sampling method explicitly or implicitly aims
+at sampling a speciﬁc probability distribution in the con-
+ﬁguration space that is not the physical one, but assigns
+a higher probability to some rare event. Designing such
+target distributions so that they are eﬀective is far from
+trivial, and we can relate the two families of methods to
+the type of target distribution they imply.
+A ﬁrst class of enhanced sampling methods deﬁnes the
+target distribution by setting a constraint on its marginal
+distribution along some chosen CVs, ptg(s) =
+R
+δ(s(x) −
+s) ptg(x) dx. The most common choice is to impose a uni-
+form marginal, ptg(s) = const. Among the methods that
+adopt this strategy are adaptive umbrella sampling[20]
+and metadynamics in its original formulation[4]. Also the
+Wang-Landau algorithm[21] and various multicanonical
+algorithms[22, 23] chose to sample a ﬂat marginal distri-
+bution, using the potential energy as CV. An interesting
+case is the one of well-tempered metadynamics[24] that
+aims at sampling an s distribution that is a smoothed ver-
+sion of the original one. Contrary to the uniform case and
+in general to the ﬁxed target case[25], the well-tempered
+target explicitly depends on the unbiased probability, and
+is thus not completely known beforehand. Other kinds
+of targets are also used in the 1/k ensemble[26] and in
+nested sampling[27].
+Another class of methods will be the main focus of this
+paper and it is the one that aims at sampling the so-called
+expanded ensembles[2].
+These targets are not deﬁned
+explicitly as a function of some CVs, but rather con-
+sist in the sum of overlapping probability distributions.
+A typical enhanced sampling technique that targets ex-
+panded distributions is for example replica exchange[9].
+Expanded ensembles can be obtained by combining the
+same system at diﬀerent temperatures, or more in general
+diﬀerent Hamiltonians[18, 28, 29]. They can be sampled
+also with single replica approaches, such as simulated
+tempering[8], and integrated tempering[30, 31]. Broadly
+speaking, one could consider as part of this expanded
+ensemble class also methods like multiple windows um-
+brella sampling[32], or thermodynamic integration[33],
+where multiple separated ensembles are simulated and
+then combined into one via some post-processing proce-
+dure such as WHAM[34].
+It is important to notice that by classifying enhanced
+sampling methods with respect to ptg(x) we are not im-
+plying that methods in the same class are equivalent.
+Diﬀerent methods in fact can use very diﬀerent strategies
+to reach their target, each having its own strengths and
+weaknesses.
+However, this target-distribution perspec-
+tive suggest that there is not a fundamental diﬀerence
+between the two traditional families, and that a uniﬁed
+approach is possible.
+From this point of view, a special place is occupied
+by variationally enhanced sampling (VES)[35] and on-
+the-ﬂy probability enhanced sampling (OPES)[3], since
+in these methods one has to explicitly choose a target
+distribution. This makes them particularly suited for de-
+veloping a uniﬁed approach, since they are in principle
+capable of sampling the targets of both of the two fam-
+ilies of enhanced sampling, and also combine them in
+new ways. In VES the usefulness of various target dis-

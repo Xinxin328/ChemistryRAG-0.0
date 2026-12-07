@@ -1,0 +1,147 @@
+ferroelectric material in order to explore its complex, temperature-
+dependent phase diagram as well as to predict its functional
+properties. This approach allows us to compute macroscopic
+observables—chemical potentials and dielectric susceptibilities,
+speciﬁcally—with an accuracy equivalent to that of the level of
+theory of the underlying DFT calculations, but at a much smaller
+computational cost. Moreover, it is applicable with only minor
+changes to any perovskite or even any other type of ferroelectric
+material, including 2D ferroelectrics29. Although we do not reach a
+quantitative agreement with the experimental R-O-T-C transition
+temperatures, we demonstrate that this limitation in accuracy
+stems from the DFT reference itself and not the approximation
+made in modeling the potential energy surface. Thus, we foresee
+clear, systematic pathways to improving the model potential,
+with only slight modiﬁcations of the ML methodology. Speciﬁcally,
+the generality of the framework and the relatively small size
+of the training dataset make it possible to improve the model
+accuracy by computing the reference structures with more
+advanced functionals such as Hubbard-corrected DFT30,31, meta-
+GGAs,32 and hybrids33.
+The key advance underlying this work is a uniﬁed ML framework
+combining an interatomic potential based on the SOAP-GAP
+method34 and a microscopic polarization model based on the
+symmetry-adapted
+Gaussian
+process
+regression
+(SA-GPR)
+method35. The use of ML for materials modeling has gained
+considerable momentum in the past decade34,36–56. Speciﬁcally,
+the prediction of ﬁnite-temperature properties of materials as the
+ones we focus on in this paper relies on the construction of ML
+potential energy surfaces based on a set of reference structures
+computed with ab initio methods53,57,58. Such potentials allow the
+simulation of molecules and complex solids with almost the same
+accuracy as the reference method used to generate the dataset. In
+this way, it is possible to investigate the meso- and macroscopic
+properties of materials at a considerably reduced computational
+effort compared to direct ab initio simulations. Notable successes
+of the machine learning potentials approach include the study of
+bulk and interfacial properties of metallic alloys from cryogenic
+temperatures up to the melting point45; ﬁnite-temperature
+modeling of binary systems with variable concentration, such as
+GaAs46; accurate calculations on the relative stability of competing
+phases of various compounds, such as sodium58, carbon59,
+water47, iron49, and silicon50; as well as MD studies of polycrystal-
+line phase-change materials57 and hybrid perovskites60.
+Two important developments have enabled the great success
+of machine learning in condensed matter and chemical physics.
+First, appropriate regression schemes—such as kernel methods,
+typiﬁed by Gaussian approximation potentials (GAP)34; neural
+networks (e.g., of the Behler–Parrinello type36 or more recent
+graph convolutional approaches43,61); or non-kernel-based linear
+ﬁtting schemes (with appropriate representations62–65)—have
+been designed and specialized for atomistic systems. The key to
+nearly all of these methods is the decomposition of a global
+(extensive) physical observable of the system into local contribu-
+tions, each written as a function of the neighborhood of individual
+atoms. Note that this decomposition carries with it an implicit
+assumption of the locality of the potential energy surface, thus
+neglecting the effect of long-range electrostatic and dispersion
+forces. Several extensions have previously been proposed to
+include such forces within existing ML frameworks66–69, but for
+the purpose of this work, we use an explicitly short-range model
+with an appropriately chosen cutoff.
+The second advancement is the construction of suitable,
+physically-motivated representations to predict the target proper-
+ties of interest42,70–73. In particular, the representation of an atomic
+conﬁguration should reﬂect all the physical symmetries of the
+target property. The framework built around the Smooth Overlap
+of Atomic Positions (SOAP) descriptor74 and its covariant counter-
+parts35,73, which we call the atom-centered density-correlation
+framework, is well suited to the task of integrated machine
+learning modeling of multiple properties since it allows us to treat
+these properties within the same uniﬁed mathematical framework.
+We provide further details on the mathematical framework, as well
+as the construction of the uniﬁed ML model, including the
+deﬁnition of a polarization-derived collective variable, in the
+Methods section. Looking forward, the ﬂexibility and extensibility
+of this framework will also allow us in future studies to include
+long-range interactions in a natural and general way, using a
+recent approach called LODE75,76. This will allow us to address
+some of the observed disagreements with DFT benchmarks in the
+prediction of the phonon spectra, which likely derive from the
+neglect
+of
+long-range
+forces
+(see
+the
+subsection
+“Phonon
+dispersions” for additional details).
+The modeling of multiple properties within a single ML
+framework is gaining importance as a way to extract richer
+information from simulations than the PES alone can provide.
+Such models combine the extensive, accurate, ﬁnite-temperature
+thermodynamic sampling afforded by an ML potential, as in a
+series of the previous works45,47,49,50,57,58,60,77,78, with the expres-
+siveness and utility of an ML property model. Particularly relevant
+are the studies using a potential energy surface combined with a
+dipole-moment model for studying the infrared spectra of isolated
+molecules79,80. To date, such combined models have not yet been
+applied to ferroelectric materials; one important difﬁculty for ML
+modeling is the multi-valued character of the polarization in the
+condensed phase (although see ref. 81 and ref. 82 for applications
+in liquid water, where this difﬁculty is much less severe). We
+describe a method of overcoming this difﬁculty in a systematic
+and generalizable way in the Methods section and in Supple-
+mentary Note 3. In the following study, we show how a combined
+modeling study can advance the ﬁeld of ferroelectrics by
+providing a rich array of experimentally relevant properties from
+one uniﬁed mathematical framework.
+RESULTS
+Summary
+In this section, we summarize the main results obtained via the
+integrated ML model described in the Methods section. In the
+subsection “Structural transition in BaTiO3”, we recover the
+well-known sequence of R-O-T-C phases and highlight the key
+role of the ML-predicted polarization vector in distinguishing
+each of the phases. In the subsection “The microscopic
+mechanism of the ferroelectric phase transition”, we ﬁnd that
+the Ti off-centering is the driving mechanism of ferroelectricity
+and not just a result of cell distorsions.
+In the subsection “Thermodynamics of BaTiO3”, we provide an
+explicit calculation of the phase transition temperatures. Finally, in
+the subsection “Dielectric response of BaTiO3”, we compute its
+temperature- and frequency-dependent dielectric properties and
+compare these with the experiment.
+Structural transitions in BaTiO3
+The detection of the ferroelectric transitions of BaTiO3 in MD
+simulations is challenging due to the small lattice distortions and
+free-energy differences that differentiate the phases. To overcome
+these challenges, one has to choose a sufﬁciently large cell so as
+to make the transitions clearly visible while allowing for a well-
+converged statistical sampling of conﬁgurations across each of the
+coexistence regions. As a qualitative indicator of the phase
+transitions, we track the MD time evolution of the cell parameters
+(a, b, c, α, β, γ) and the histograms of the ML-predicted unit-cell
+polarization components for each phase. The unit-cell polarization
+correlates strongly with the magnitude and direction of the
+Ti-displacement (see SI).
+L. Gigli et al.
+2
+npj Computational Materials (2022)  209 
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences
+1234567890():,;

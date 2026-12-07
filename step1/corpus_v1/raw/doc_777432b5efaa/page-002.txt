@@ -1,0 +1,111 @@
+dynamical simulations of narrow scope15–18. These investigations
+demonstrate the importance of capturing dynamics under operating
+conditions, being able to discover unexpected reaction mechanisms
+and defective species that hitherto eluded structural identiﬁcation, but
+are not sufﬁciently economical for a global exploration of structural
+and reactive space.
+A standard tool for accelerating the reactive sampling in zeolite-
+water systems, and thus reaching experimentally relevant timescale or
+realistic levels of model complexity is the class of reactive analytical
+potentials, for example, ReaxFF19. However, due to their ﬁxed func-
+tional form, these potentials have limited transferability to systems
+with different chemical composition20. Therefore, they frequently
+require re-parameterization for a speciﬁc system for ﬁne-tuning21. An
+emerging alternative to analytical force ﬁelds is represented by
+machine learning potentials (MLPs), which interpolate the potential
+energy surface (PES) at the level of an ab initio training set22–24.
+Two paradigms dominate the MLP ﬁeld currently: (i) training of
+universal MLP that cover large parts of the chemical space with dozens
+of elements, but with limited coverage of the conﬁguration space, e.g.,
+not considering all relevant chemical reactions with the associated
+transition states, e.g., OC22, CHGNet, and others25–29, and (ii) active-
+learning procedures to develop system-speciﬁc MLPs to accelerate
+simulations for a speciﬁc model or thermodynamic state point30–32,
+which capture the details of the PES, including transition states, but
+have little or no transferability to systems with different chemical
+composition. The universal MLPs, trained on very large datasets (few
+million data points), are constructed as highly transferable, but
+approximate models, meant for initial screening, typically with a need
+for further ﬁne-tuning before being used for production runs. Also,
+commonly, the universal MLPs are trained on datasets comprising only
+close-to-equilibrium structures25,27–29, hence caution is needed when
+applying them to activated events. On the other hand, the system-
+speciﬁc MLPs are able to achieve quantitative accuracy with respect to
+their reference level, even considering highly activated events, and
+being typically trained on only hundreds to low thousands of data
+points. However, their applicability is limited only to the speciﬁc sys-
+tem of interest. Hence, MLPs that are able to simultaneously cover the
+broad chemical and conﬁgurational space needed for a class of
+materials such as BAS zeolites, including the complexity of framework
+and water-framework-based highly activated reactive transitions, are
+currently missing.
+In this work, we developed reactive global neural network
+potentials (NNP) for an entire material class, namely, BAS zeolites. The
+breadth of chemical and conﬁgurational space spanned by the training
+Al2O3 content 
+[mol%]
+(Alumino)silicate
+zeolites
+0
+5
+10
+15
+20
+25
+MFI (2D)
++165 H2O
+FAU (Si/Al=1) 
++48 H2O 
+Si(OH)4
++96 H2O
+Al(OH)3
++96 H2O
+GIS(T=3000K) +24 H2O
+FAU (Si/Al=47) 
++48 H2O 
+• H2O (bulk)
+• H2O (cluster)
+• α-Al(OH)3
+• γ-AlO(OH)
+• Al2O3 (α and θ)
+Increasing
+Al2O3 content
+Increasing H2O content
+Al2O3
+SiO2
+FAU (Si/Al=47) 
++4 H2O 
+FAU (Si/Al=47) 
++1 H2O 
+Ab initio MD 
+PBE+D3(BJ)
+Subsampling 
+SOAP-FPS
+NNP training (SchNet)
+ML CV 
+construction 
+Δ-Learning 
+ωB97X-D3(BJ)
+Generalization tests
+(biased) MD, NEB
+Learned representations 
+a
+b
+c
+Database 
+SCAN+D3(BJ)
+Fig. 1 | Training and testing of general BAS zeolite NNPs. a Computational
+workﬂow for the creation of the SCAN+D3(BJ) database using subsets of ab initio
+molecular dynamics (MD) trajectories selected by Farthest Point Sampling (FPS)
+with the smooth overlap of atomic positions (SOAP) descriptor. The generality of
+the NNPs was tested by (biased) MD and nudged-elastic band (NEB) calculations.
+The end-to-end learned representations are used for Δ-learning and construction of
+ML collective variables (ML CV). b t-distributed stochastic neighbor embedding (t-
+SNE) plot of the average representation vectors of all conﬁgurations in the training
+database (color codes shown on the left). Generalization tests are highlighted in red
+(Si: yellow, Al: gray, O: red, H: white). c Reaction energy error distribution ΔEr (see
+Eq 1) of the NNPs in comparison with ReaxFF58.
+Article
+https://doi.org/10.1038/s41467-024-48609-2
+Nature Communications|   (2024) 15:4215 
+2

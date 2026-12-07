@@ -1,0 +1,36 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 3,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p003.png",
+  "printed_page": 2,
+  "layout": "two_column",
+  "visual_anchor": "Text-only page; red 'npj' logo and printed page number '2' top-left; 'RESULTS' / 'Summary' headings mid right column; 'Structural transitions in BaTiO3' subheading lower right",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Running header 'L. Gigli et al.' and footer 'npj Computational Materials (2022) 209 / Published in partnership...' are not present as segments (not extracted).",
+   "b003 starts with subheading 'Structural transitions in BaTiO3' merged into the paragraph; b002 starts with 'RESULTS / Summary' headings merged into the paragraph.",
+   "Text 'cell distorsions' (b002) is the author's spelling on the page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p003-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p003-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p003-03.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p003-04.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p003-05.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p003:b005", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "Lone printed page number '2' at top-left under the npj logo."},
+  {"segment_id": "doc_feaec166d7fc:p003:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "ligature_or_spacing"], "table_ref": null, "basis": "Full left column matches crops: 'Hubbard-corrected DFT30,31, meta-GGAs,32 and hybrids33', 'SA-GPR method35', 'decade34,36–56', 'GAP)34'; ends '...atom-centered density-correlation'. Justified spacing splits some words onto separate lines."},
+  {"segment_id": "doc_feaec166d7fc:p003:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "ligature_or_spacing"], "table_ref": null, "basis": "Right column top paragraph matches crop: 'LODE75,76', 'works45,47,49,50,57,58,60,77,78', 'molecules79,80', 'ref. 81 and ref. 82', 'Supplementary Note 3'."},
+  {"segment_id": "doc_feaec166d7fc:p003:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "author_text_quirk"], "table_ref": null, "basis": "'RESULTS / Summary' headings plus summary paragraph match crop; subsection titles 'Structural transition in BaTiO3', 'Thermodynamics of BaTiO3' verified; 'distorsions' spelled so on page."},
+  {"segment_id": "doc_feaec166d7fc:p003:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"], "table_ref": null, "basis": "Subheading 'Structural transitions in BaTiO3' plus paragraph match crop, including cell parameters '(a, b, c, α, β, γ)' and '(see SI)'."}
+ ]
+}

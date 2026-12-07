@@ -1,0 +1,84 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 9,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p009.png",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b002 (bbox x 39.7–294.9, y 357.1–404.1, ro=0) 与 b003 (bbox x 306.1–561.4, y 357.2–404.1, ro=2) 同处 y≈357–404 pt 的同一行高，分居左右栏；其下 b000 (x 39.7–294.9, y 423.9–732.0, ro=1) 与 b001 (x 306.1–561.4, y 423.9–732.0, ro=3) 各占一栏下半页，两块的 y 区间完全重合。y<357 pt 的区域没有任何 segment。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 7 的图注跨两栏：左栏 b002（bbox x 39.7–294.9）在 “d Evolution of” 处结束，右栏 b003（bbox x 306.1–561.4）以 “the most relevant distances along the reaction coordinate.” 接续；解析器把 b003 标成 body_candidate，按文本接续关系应属同一图注 caption。",
+   "ro 顺序为左栏 b002→b000、右栏 b003→b001，是按栏自上而下的次序，阅读次序本身一致。",
+   "Fig. 7 图形区（y<357 pt）没有产生任何 segment，页面上也无 figure_text 块。",
+   "本页没有印出页码，没有独立公式块，也没有表格；该文档的 tables.jsonl 为空。",
+   "b001 末句 “consistent with our results for PsAlg7.” 中的名称比本页他处的 “PsAlg7A/PsAlg7C” 少一个字母；文本层无法判断是原文写法还是丢字，未按缺陷处理。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudgement",
+    "segments": [
+     "doc_315048085506:p009:b003"
+    ],
+    "finding": "右栏 y≈357–404 pt 的块以 “the most relevant distances along the reaction coordinate.” 开头，直接接续左栏 b002 图注末尾的 “d Evolution of”，内容是 Fig. 7 panel e 的说明与 (nR = 2000, nTS = 50 and nP = 2000) 统计；解析器给出 content_role=body_candidate，应属该图图注 caption。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [],
+  "review_mode": "text_layer_only"
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p009:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "左栏图注块，文本逐字含 “Fig. 7 | Computational modeling of the syn β-elimination reaction catalyzed by”、“QM/MM OPES simulations”、“minimum free energy pathway”、“Potential Mean Force (PMF)”；行尾 “cata-/lytic” 是换行连字符（flags 的 ambiguous_line_end_hyphen 指向此处），内容与 b003 的接续句在语义上连贯。"
+  },
+  {
+   "segment_id": "doc_315048085506:p009:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "glyph_map:ɑ=α"
+   ],
+   "table_ref": null,
+   "basis": "左栏正文（bbox 宽 255.2 pt，单栏宽），文本逐字给出残基编号 “Y223/Y220 and H129/H124 (PsAlg7A/PsAlg7C numbering)”、底物 “HexaM”、构象路径 “4C1 →[2SO]‡ →2E”（箭头 → 与 ‡ 均原样出现）、引文 “glycosidases1,2”；行尾连字符（resi-/asynchro-/transi-/deli-/low-）为换行连字符。糖环构象记号的上下标被压平（4C1、2SO、2E），“ɑ” 为拉丁 alpha 字形代替希腊 α，映射明确。"
+  },
+  {
+   "segment_id": "doc_315048085506:p009:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏上部块（y 357.2–404.1，与左栏 b002 同高），首句 “the most relevant distances along the reaction coordinate.” 接续 b002 末尾的 “d Evolution of”，随后是 “Mulliken charges” 与 “mean values ± SD”（± 逐字存在）、“nR = 2000, nTS = 50 and nP = 2000”；nR/nTS/nP 的下标被压平但数值与符号齐全。"
+  },
+  {
+   "segment_id": "doc_315048085506:p009:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏正文 29 行，文本逐字含反应类别标签 “PL1 and PL10”、“E1cb”、“concerted asynchronous E2 reaction49”、“syn-β-elimination47” 与交叉引用 “(Fig. 8b)”；引文号 16,46 / 47 / 48 / 49 粘在词尾（superscript_citation_merged），行尾连字符（experi-/anti-elim-/elimina-/observa-/conforma-）为换行连字符。"
+  }
+ ]
+}

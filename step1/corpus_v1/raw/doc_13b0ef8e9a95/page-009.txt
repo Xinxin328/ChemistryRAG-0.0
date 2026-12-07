@@ -1,0 +1,124 @@
+9
+FIG. 3.
+The fraction folded of chignolin estimated from
+the multithermal-multibaric simulation. The inset shows the
+same quantity over a smaller range of temperatures at 1 bar
+(highlighted with a gray box), in order to compare it with the
+reference results from Lindorﬀ-Larsen et al.[61].
+water, relative to a reference Lennard-Jones system. The
+TIP4P potential energy (UT IP 4P ) is made of an electro-
+static energy term and a van der Waals type interaction
+between the oxygens described by a Lenard-Jones po-
+tential (ULJ). The free energy of a Lennard-Jones ﬂuid
+with the same ULJ potential has been ﬁt to an equation of
+state and thus is a good reference[65]. For the simulations
+we use the LAMMPS[66] molecular dynamics software,
+patched with PLUMED. We perform an NVT canonical
+simulation at 443 K using the TIP4P water potential,
+thus u0(x) = βUT IP 4P (x), with N = 384 molecules. The
+reference system is characterized by u1(x) = βULJ(x).
+Being β a constant, we consider as collective variable
+∆U(x) ≡ULJ(x) −UT IP 4P (x), and write the bias ac-
+cording to Eq. (8):
+v(∆U) = −log
+ 
+1
+N{λ}
+X
+λ
+e−λβ∆U+∆F (λ)
+!
+.
+(21)
+From a short 20 ps unbiased run we obtain with the usual
+automatic procedure (Sec. V) 30 equispaced points in the
+interval 0 < λ < 1, that deﬁne our target distribution.
+The evolution of ∆U as a function of simulation time is
+shown in Fig. 4a. There is an initial transient of about
+3 ns until the bias potential is optimized and then the
+system diﬀuses freely. This has to be compared with a
+simulation for a given value of λ in which the ﬂuctuations
+of ∆U would be very small. From this simulation the
+integrand
+D
+∂uλ(x)
+∂λ
+E
+uλ
+= β⟨∆U⟩λ can be calculated via
+reweighting, Eq. (12),
+⟨∆U⟩λ =
+Pn
+k ∆Uk wk(λ)
+Pn
+k wk(λ)
+,
+(22)
+where ∆Uk = ULJ(xk) −UT IP 4P (xk) and wk(λ) =
+e−λβ∆Uk+v(k)
+k−1. The values of ⟨∆U⟩λ thus calculated are
+shown in Fig. 4b. Using these results and Eq. (19) we ﬁnd
+a free energy diﬀerence ∆FT IP 4P →LJ = FLJ −FT IP 4P =
+7.00(1) (NkBT units) in agreement with the result re-
+ported in Ref. 33.
+VI.
+BEYOND LINEARITY:
+MULTIUMBRELLA ENSEMBLE
+We consider now another important kind of expanded
+ensemble, namely the one obtained by combining all
+the diﬀerent windows of a typical umbrella sampling
+simulation[18]. We will refer to such an ensemble as mul-
+tiumbrella ensemble.
+Multiple windows umbrella sampling[32] allows for the
+free energy surface (FES) reconstruction along some col-
+lective variable s = s(x), that can be the reaction co-
+ordinate or some slow mode of the system.
+Typically
+one simulates multiple copies of the system, each one
+with a parabolic bias potential centered at a diﬀerent sλ-
+point, in such a way that the resulting probability distri-
+butions have an overlap and cover the whole CV range.
+Post-processing via WHAM[34] or other methods is then
+needed to combine the data in a single FES estimate.
+Here instead we aim at sampling all the umbrella win-
+dows in the same simulation via a single global potential,
+and obtain the FES with the simple reweighting scheme
+described in Sec IV B, without further post-processing.
+Given a system with reduced potential u0(x) and equi-
+librium Boltzmann distribution P0(x), we can write the
+reduced potential of each umbrella window as uλ(x) =
+u0(x) + ∆uλ(x), with expansion CVs
+∆uλ(x) = (s(x) −sλ)2
+2σ2
+.
+(23)
+The associated probability distribution is Pλ(x)
+∝
+P0(x)Gσ(s(x), sλ), where Gσ(s, sλ) is a Gaussian of
+width σ centered in sλ. The resulting expanded target
+p{λ}(x) =
+1
+N{λ}
+P
+λ Pλ(x) is clearly not linear in λ, and
+in fact requires an extra parameter σ to be deﬁned. The
+width σ can in principle vary with λ, but we consider
+here only the case of uniform umbrellas.
+Since the expansion CVs, Eq. (23), depend on x only
+through s = s(x), it is natural to write the bias as a
+function of the s CV
+v(s) = −log
+ 
+1
+N{λ}
+X
+λ
+e−
+(s−sλ)2
+2σ2
++∆F (sλ)
+!
+.
+(24)
+Contrary to the linear case, in this multiumbrella case
+both the bias v(s) and the free energy diﬀerences

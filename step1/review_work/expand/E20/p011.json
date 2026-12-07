@@ -1,0 +1,52 @@
+{
+ "page": {
+  "doc_id": "doc_d23e7f8ece71",
+  "pdf_page": 11,
+  "image": "step1/corpus_v1/review_images/doc_d23e7f8ece71-p011.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 的 bbox 为 x=51.5—291.5、y=59.8—358.9，只占左栏宽度；右栏 x=315.4—555.5 范围内没有任何 segment；b001 为 x=51.5—548.5、y=39.4—49.4 的页眉，横跨整个版心。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b001 为页眉 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，ro=0。",
+   "全页只有左栏 b000 一段，是参考文献 (58)—(65)，右栏与页面下半部分无 segment，文献列表在此页结束。",
+   "b000 中的 (60) 条目逐字印出软件版本 'RDKit: open-source cheminformatics, version 2022.03.4'，URL 被行断裂为 'http:// / www.rdkit.org'。",
+   "本页无表格、公式或图注段。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [
+   {
+    "software": "RDKit",
+    "version": "2022.03.4",
+    "segment_id": "doc_d23e7f8ece71:p011:b000",
+    "quote": "(60) RDKit: open-source cheminformatics, version 2022.03.4; http://www.rdkit.org."
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_d23e7f8ece71:p011:b001",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，是期刊页眉，bbox y=39.4—49.4 位于版心之上。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p011:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏是参考文献 (58)—(65)，如 '(61) Imbalzano, G.; Zhuang, Y.; Kapil, V.; Rossi, K.; Engel, E. A.; Grasselli, F.; Ceriotti, M. Uncertainty estimation for molecular dynamics and sampling. J. Chem. Phys. 2021, 154, No. 074102.'，编号与上页 (57) 连续，按 references 排除。"
+  }
+ ]
+}

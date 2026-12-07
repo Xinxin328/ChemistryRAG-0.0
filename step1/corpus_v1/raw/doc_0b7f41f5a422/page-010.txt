@@ -1,0 +1,116 @@
+outliers with respect to the experimental Rg values. Although some of
+the system-speciﬁc deviations could potentially be alleviated by e.g.
+more accurately assigning and modeling the restraints on the folded
+domains, the overall deviation from the experimental data suggests that
+a more fundamental rebalancing of non-bonded interactions, and per-
+haps also CG mapping scheme, is necessary to describe the behaviour
+of IDPs and multidomain proteins within the Martini framework. Again,
+we suggest that the data we have collected here will be useful to test any
+such changes, and the results obtained with λPP = 0.88 are a useful point
+of reference for other force ﬁeld modiﬁcations. The increased sensi-
+tivity to sequence perturbations observed for the hnRNPA1 LCD
+sequence variants and the series of mTurq-GSX-mNeon proteins also
+suggests that λPP = 0.88 could provide a good starting point for reba-
+lancing protein interactions at the amino acid or bead level to improve
+the speciﬁcity in weaker protein-protein interactions.
+For other types of systems, it has been suggested that the non-
+bonded interactions in Martini 3 must be rescaled to a different extent
+to reach agreement with experimental observations. For example,
+modifying protein-water interactions in Martini 3 affects the pro-
+pensity of the disordered LCD of FUS to form condensates in a waythat
+appears to depend on the salt concentration66, while the insertion of
+transmembrane helices into the phospholipid bilayer may require
+decreased
+protein-water
+interactions67.
+Additionally,
+unmodiﬁed
+Martini 3 has been shown to provide accurate free energies of dimer-
+ization for transmembrane proteins6. Our results show that this
+behaviour is preserved when rescaling protein-water interactions,
+whereas decreasing the strength of protein-protein interactions is
+likely not suitable for systems with speciﬁc protein self-association in
+the membrane. In light of these results, it seems that uniformly
+rescaling non-bonded interactions may not be able to provide a uni-
+versally transferable protein model within the Martini framework, and
+that a more detailed rebalancing of interactions or CG mapping
+scheme is necessary. Future work could, for example, examine the
+combined effects of more modest rescaling of protein-protein and
+protein-water interactions, or focus on secondary-structure depen-
+dent force ﬁeld parameters as recently proposed for another CG force
+ﬁeld68.
+Overall, however, our results demonstrate that for soluble pro-
+teins decreasing the non-bonded interactions between all protein
+beads by 12% leads to a more accurate balance of interactions while
+retaining the speciﬁcity of protein-membrane interactions. We foresee
+that our protocol will be a useful starting point to investigate the
+interactions of IDPs with lipid membranes using chemically transfer-
+able MD simulations, and that these investigations will further provide
+insights into possible strategies on future force ﬁeld development
+efforts. Since CG simulations also play an important role in integrative
+structural biology1, we also expect that these developments will enable
+an even tighter link between simulations and experiments to study
+large and complex biomolecular assemblies.
+Methods
+IDP simulations
+We performed MD simulations of a set of 12 IDPs with SAXS data
+available (Supplementary Table 4) and ﬁve IDPs with intramolecular
+PRE data available (Supplementary Table 5)7,44 using Gromacs 2020.369.
+We ran simulations with the Martini 3 force ﬁeld6 with the well-depth, ϵ,
+in the Lennard-Jones potential between all protein beads rescaled by a
+factor λPP or with ϵ in the Lennard-Jones potential between all protein
+backbone and water beads rescaled by a factor λPW-BB. We generated
+CG structures using Martinize2 based on initial all-atom structures
+corresponding to the 95th percentile of the Rg-distributions from
+simulations in Tesei et al.44. Secondary structure and elastic net-
+work restraints were not assigned for IDPs. Structures were placed in a
+dodecahedral box using Gromacs editconf and solvated, with NaCl
+concentrations corresponding to the ionic strength used in SAXS or PRE
+experiments, using the Insane python script70. The systems were equi-
+librated for 10 ns with a 2 fs time step using the Velocity-Rescaling
+thermostat71 and Parinello-Rahman barostat72. Production simulations
+were run for 40 μs with a 20 fs time step using the Velocity-Rescaling
+thermostat71 and Parinello-Rahman barostat72. The simulation tem-
+perature was set to match the SAXS or PRE experiment, and the pres-
+sure was set to 1 bar. Non-bonded interactions were treated with the
+Verlet cut-off scheme. A cut-off of 1.1 nm was used for van der Waals
+interactions. A dielectric constant of 15 and cut-off of 1.1 nm were used
+for Coulomb interactions. Simulation frames were saved every 1 ns.
+Molecule breaks from crossing the periodic boundaries were treated
+with Gromacs trjconv using the ﬂags: -pbc whole -center. Convergence
+of the simulations was assessed by block-error analysis73 of Rg calculated
+from simulation coordinates using the blocking code from: https://
+github.com/fpesceKU/BLOCKING.
+All
+CG
+trajectories
+were
+back-
+mapped to all-atom structures using a simpliﬁed version13 of the Back-
+ward algorithm74, in which simulation runs are excluded and the two
+energy minimization runs are shortened to 200 steps.
+Multidomain protein structures
+We performed MD simulations of a set of 15 multidomain proteins with
+SAXS data available (Supplementary Table 6). We built the initial
+structure of MyBP-CMTHB-C2 based on the NMR structure containing
+both domains (PDB: 5K6P)27. We built the structures of the linear
+polyubiquitin chains, Ubq2, Ubq3, and Ubq4, based on the crystal
+structure of the open conformation of Ubq2 (PDB: 2W9N)75. For Ubq3
+and Ubq4, the linker regions between the original and extended
+Fig. 8 | Transmembrane protein self-association. a, b Snapshots of simulation
+systems (left) and corresponding potential of mean force proﬁles for dimerization
+(right) for transmembrane domains of EphA1 and ErbB1. The two copies of the
+protein are shown in green and orange. Lipid headgroups are shown in gray and
+lipid tails are shown in yellow. Potential of mean force proﬁles for the transmem-
+brane domains of EphA1 and ErbB1 were calculated from simulations with unmo-
+diﬁed Martini 3 (blue), Martini 3 with protein-water interactions rescaled by
+λPW = 1.10 (orange), and Martini 3 with protein-protein interactions rescaled by
+λPP = 0.88 (green). Proﬁles were aligned to zero at the plateau region at r = 3.4 nm,
+indicated by the dashed black line. The dashed red line corresponds to the
+experimental values of association free energy (ΔG) from FRET experiments for
+EphA1 and ErbB1. The errors represents the standard deviation of four proﬁles
+calculated from 2 μs blocks. Source data are provided as a Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Nature Communications|   (2024) 15:6645 
+10

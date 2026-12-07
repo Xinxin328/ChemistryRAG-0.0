@@ -1,0 +1,87 @@
+polysaccharides in the middle of the chain, or exo-acting, which cleave
+the polysaccharide, or more often the AOSs, by attacking one of the
+terminal ends. Whereas the endo-acting ALs initially release alginate
+oligosaccharides (AOS) that often are further degraded to di- and tri-
+AOS, the exo-acting attack either the reducing end (C1) or the non-
+reducing (C4) end to liberate a monomer11–13. The increased use of
+alginates in industrial applications has led to an interest in controlling
+their modiﬁcation by enzymatic processing. However, our under-
+standing of the mechanisms by which enzymes catalyze alginate
+modiﬁcations is incomplete due to the lack of catalytically competent
+Michaelis–Menten structures in complex with substrate and products,
+limiting our ability to tailor-make alginates and AOSs7,14,15.
+PLs cleave O'-C4 glycosidic bonds via a β-elimination reaction,
+leading to the formation of the 4,5-unsaturated sugar 4-deoxy-L-ery-
+thro-hex-4-enopyranosyluronic acid (denoted as Δ) at the non-
+reducing end of the released product11,16 (Fig. 1b). A catalytic base
+(usually a negatively charged tyrosine or a histidine)15 is expected to
+abstract the H5 proton from the sugar moiety at subsite +1, resulting in
+the formation of an unsaturated bond between C4 and C5. The bond
+cleavage is assisted by the transfer of a proton from a general acid to
+the glycosidic oxygen16 (Fig. 1b). The reaction can take place in syn or
+anti, depending on whether the abstracted proton is on the same side
+of the departing glycosidic oxygen (syn) or it is on the opposite side
+(anti), with respect to the sugar ring (Fig. 1b). In the syn-elimination, a
+single residue, typically a tyrosine17, acts as both catalytic base and
+acid17,18, whereas two residues are needed when the reaction is anti 3,15.
+The identity of the catalytic base and the general acid remains
+unknown for several PLs. In addition, fundamental aspects of the cat-
+alysis, such as whether the reaction is concerted or stepwise, are
+unanswered.
+The PL7 family holds the largest number of ALs that degrade
+alginates. This family harbors members that speciﬁcally degrade M, G
+or MG blocks in alginates, and some that are able to degrade two or
+three different blocks in endo or exo fashion12,15,17. Crystal structures,
+mainly originating from bacterial enzymes, have revealed that PL7
+enzymes display a β-jelly roll fold (Fig. 1c and Supplementary
+Figs. 1 and 2)12,17, which is shared with other PL families such as PL1819
+and PL3620, that forms a groove harboring the active site (Fig. 1c). Some
+PL7 members, such as the G-speciﬁc enzyme from Sphingomonas sp.
+A1,
+have
+been
+suggested
+to
+employ
+an
+anti
+β-elimination
+mechanism21,22. Other PL7 enzymes, such as the Flavobacterium sp.
+alginate lyase A (FlAlyA), were suggested to follow a syn β-elimination
+mechanism to degrade its preferred substrate polyM, based on crystal
+structure data and mutational analysis17. Such a mechanism was also
+recently proposed for the β-D-glucuronan lyase TpPL7A from the fun-
+gus Trichoderma parareesei23. However, the reaction mechanism of ALs
+remains unresolved due to either low resolution of the crystal struc-
+tures or misplacement of substrates from subsites −1 and +1 due to
+enzyme mutations21,22,24. A recent high-resolution24 crystal structure of
+a PyAly from the alga Neopyropia yezoensis in complex with PentaM
+(Supplementary Fig. 2c) revealed that two loops around the substrate
+binding cleft determine the distribution of products. Unfortunately,
+catalytically relevant substrate–enzyme interactions at the −1 and +1
+subsites could not be analyzed due to the mutation of critical active
+site residues (H125A/Y223A). Therefore, detailed characterization of
+the active site and the catalytic mechanism of PL7 enzymes and ALs
+remains elusive.
+Here, we employ a multidisciplinary approach, including single
+crystals X-ray and neutron diffraction, NMR spectroscopy, and QM/
+MM simulations to uncover substrate recognition and the molecular
+mechanism for M-speciﬁc PL7 enzymes. Time-resolved NMR was used
+to follow the reactions of two PL7 members PsAlg7A and PsAlg7C, from
+the marine fungus Paradendryphiella salina, afﬁrming that they are
+endolytic and M-speciﬁc. In addition, we obtained high-resolution X-
+ray crystal structures of the two alginate lyases in complex with M
+oligosaccharides, which, combined with neutron diffraction structures
+Fig. 1 | Alginate degradation. a Stylized chemical structure of alginate. The unit
+blocks, α-L-guluronic acid and β-D-mannuronic acid, are colored orange and green,
+respectively. b Chemical reactions catalyzed by alginate lyases (ALs). The syn
+reaction is presented above, while anti reaction is shown below. Acid and base
+residues, which belong to the enzyme, are denoted as A and B, respectively, and
+colored in blue. c Structure representation of a PL7 (at the top, PDB 6YWF), a PL18
+(in the middle, PDB 4Q8K), and a PL36 (at the bottom, PDB 6KCW) to show the
+shared jelly roll folding. A rotation of 90° over the Y axis highlights the character-
+istic solvent-exposed catalytic groove where they bind to the polymer.
+Article
+https://doi.org/10.1038/s41467-025-56754-5
+Nature Communications|   (2025) 16:2670 
+2

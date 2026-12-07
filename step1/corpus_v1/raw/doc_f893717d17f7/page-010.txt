@@ -1,0 +1,131 @@
+30% identity47), suggesting that compounds targeting allosteric site 2
+can show high receptor speciﬁcity. MIPS521, an allosteric modulator/
+agonist for the adenosine A1 receptor (A1R), was recently reported to
+bind to a site close to the 4-CMTB binding site48 (Supplementary
+Fig. 13a, b), supporting the potential of allosteric site 2 for the design of
+receptor- and state-speciﬁc allosteric agonists/PAMs for a broad range
+of class A GPCRs. Notably, the structural comparison of active A1R and
+FFA2 with and without their allosteric agonists revealed that the
+binding of 4-CMTB or MIPS521 does not cause further signiﬁcant
+conformational changes in allosteric site 2, including the orientation of
+side chains comprising the site (Supplementary Fig. 13c, d). This
+implies that the structural information of active GPCRs is sufﬁcient to
+design the allosteric agonists/PAMs targeting site 2.
+Recently, allosteric ligands have gained attention as promising
+regulators of GPCR function with potential therapeutic beneﬁts49.
+Beyond 4-CMTB and MIPS521, several other allosteric modulators have
+been reported to target the outer surfaces of TM regions to regulate
+GPCR activities50,51. For example, AS408, an allosteric antagonist/NAM
+of β2AR, binds to the external surfaces of TMs 3 and 5, inhibiting
+receptor activity by preventing structural changes in the PIF motif50
+(Supplementary Fig. 13e). In contrast, ZCZ011, an allosteric agonist/
+PAM of CB1, binds to TMs 2,3, and 4, activating the receptor by
+destabilizing the Na+ binding pocket51 (Supplementary Fig. 13f). In
+addition, our study (Supplementary Fig. 7j) suggests that 4-CMTB
+binds to TMs 5 and 6, acting as an agonist/PAM by affecting both the
+Na+ binding pocket and the dynamics of the NPxxY/DPxxF motif. While
+our understanding of allosteric ligands’ diverse binding modes and
+mechanisms has grown, further research will be essential for com-
+prehensively understanding their working mechanisms and rationally
+designing next-generation allosteric modulators.
+During the preparation of this manuscript, active structures of
+acetate-, TUG-1375-, and butyrate-bound FFA2 in complex with G
+proteins were published52–54 (Supplementary Fig. 13g–j). Structural
+comparisons indicate that these receptors are highly conserved,
+particularly within their ligand-binding pockets. The key residues in
+the orthosteric binding pocket that interact with TUG-1375—Y903.33,
+R1805.39, Y2386.51, H2426.55, and R2557.35—exhibit nearly identical con-
+formations. This supports our proposed mechanism of probe
+dependence by 4-CMTB: rather than directly affecting the orthos-
+teric binding site, 4-CMTB functions as a PAM by shifting the
+receptor’s equilibrium toward its active state. Furthermore, despite
+minor structural deviations, the comparison reveals that the carboxyl
+groups of each ligand are similarly positioned, which is consistent
+with our MD simulations and mutational analyses (Fig. 2 and Sup-
+plementary Fig. 4b). Importantly, our study elucidates the mechan-
+isms underlying fatty-acid chain length preferences, the precise
+receptor activation processes initiated by orthosteric agonists, and
+the binding modes and mechanisms of action of the synthetic
+allosteric antagonist GLPG0974 and the allosteric agonist 4-CMTB.
+Hence, these previous and current studies are complementary,
+offering a comprehensive view of FFA2 pharmacology and signaling,
+which will accelerate the design and development of new drugs for
+inﬂammatory and metabolic diseases.
+Methods
+Expression and puriﬁcation of FFA2
+The wild-type human FFA2 (FFA2, UniProtKB O15552; residues 1–325),
+truncated at the C-terminus, was engineered with an N-terminal Flag-
+tag and a C-terminal fusion of 2 × maltose-binding protein (MBP),
+monomeric enhanced green ﬂuorescent protein (mEGFP) and a 10 ×
+histidine (His) tag. Both the N-terminal and C-terminal tags were
+designed for removalvia cleavage by tobacco etchvirus (TEV)protease
+and human rhinovirus 3 C protease, respectively (See also Supple-
+mentary Fig. 1a). ΔGnTI HEK293S cells were cultured in suspension
+using FreeStyle™293 expression medium (Thermo Fisher Scientiﬁc)
+until they reached a density of 3.5 × 106 cells/mL. The cells were then
+infected with FFA2 baculovirus (Expression Systems) and shaken at
+37 °C for 24 hours. 10 mM sodium butyrate (Sigma-Aldrich) was added
+to the culture and shaken at 30 °C for an additional 24 h. The cell
+pellets were washed by a low salt buffer (20 mM HEPES–NaOH pH 7.5,
+20 mM NaCl, 10 mM MgCl2, 1 mM benzamidine, and 1 μg/mL leu-
+peptin) twice, and were disrupted in a hypertonic lysis buffer (20 mM
+HEPES–NaOH pH 7.5, 1 M NaCl, 10 mM MgCl2, 1 mM benzamidine, and
+1 μg/mL leupeptin) by homogenizing with a glass dounce homo-
+genizer, and the crude membrane fraction was collected by ultra-
+centrifugation (Type 45 Ti rotor, 40,000 rpm (185,717 × g), 1 hour,
+4 °C). This process was repeated twice. The membrane fraction was
+disrupted by homogenizing with a glass dounce homogenizer in a
+membrane storage buffer (20 mM HEPES–NaOH pH 7.5, 500 mM NaCl,
+10 mM imidazole, 20% glycerol, 1 mM benzamidine, and 1 μg/mL leu-
+peptin) and stored at −80 °C. To purify FFA2 proteins, the membrane
+fraction was lysed with a solubilization buffer (1% lauryl maltose neo-
+pentyl glycol (LMNG, Anatrace), 0.1% cholesteryl hemisuccinate tris
+salt (CHS), 20 mM HEPES–NaOH pH 7.5, 300 mM NaCl, 5 mM imida-
+zole, 1 mM benzamidine, and 1 μg/mL leupeptin) containing 10 μM
+TUG-1375 (Axon medchem), 10 µM 4-CMTB (FujiFilm Wako Pure Che-
+mical), and solubilized for 1.5 h at 4 °C. The insoluble cell debris was
+removed by ultracentrifugation (Type 45 Ti rotor, 40,000 rpm
+(185,717 × g), 35 min, 4 °C), and the supernatant was mixed with the Ni-
+NTA superﬂow resin (QIAGEN) for 1.5 h at 4 °C. The Ni-NTA resin was
+collected into a glass chromatography column, washed with 18 CV
+wash buffer (0.01% LMNG, 0.001% CHS, 20 mM HEPES–NaOH pH 7.5,
+300 mM NaCl, 30 mM imidazole, 1 μM TUG-1375, and 10 µM 4-CMTB),
+and was eluted with a wash buffer supplemented with 300 mM imi-
+dazole. After cleavage of the 2 × MBP-mEGFP-10 × His tag with 3 C
+protease (made in-house), the sample was further puriﬁed and con-
+centrated by size-exclusion chromatography on a Superdex 200
+Increase 10/300 GL column (Cytiva) in a ﬁnal buffer (20 mM
+HEPES–NaOH pH 7.5, 100 mM NaCl, 0.005% LMNG, 0.0005% CHS,
+1 μM TUG-1375, and 10 µM 4-CMTB). The peak fractions were pooled
+and concentrated to approximately 1.5 mg/mL.
+Expression and puriﬁcation of heterotrimeric Gi
+Gi1 heterotrimer was expressed and puriﬁed as previously described18.
+In brief, Trichoplusia ni insect cells (High Five™, Expression Systems)
+were co-infected with two viruses, one encoding the wild-type human
+Gαi1 subunit and another encoding the wild-type human Gβ1Gγ2 sub-
+units with an 8× His tag inserted at the N terminus of the Gβ1 subunit.
+Cultures were collected 48 h after infection. Cells were lysed in a
+hypotonic buffer, and lipid-modiﬁed heterotrimeric Gi1 was extracted
+in a buffer containing 1% sodium cholate. The soluble fraction was
+puriﬁed using Ni-NTA chromatography, and the detergent was
+exchanged from sodium cholate to n-dodecyl-β-D-maltoside (DDM,
+Anatrace) on a column. After elution, the protein was dialyzed against a
+dialysis buffer (20 mM HEPES–NaOH pH 7.5, 100 mM NaCl, 0.05%
+DDM, 1 mM MgCl2, 100 μM TCEP, and 10 μM GDP) and concentrated to
+approximately 20 mg/mL.
+Expression and puriﬁcation of scFv16
+The single-chain construct of Fab16 (scFv16) was expressed and pur-
+iﬁed as previously described19. In brief, a C-terminal 6 × His-tagged
+scFv16 was expressed in secreted form from Trichoplusia ni insect cells
+(High Five™, Expression Systems) using the baculovirus method and
+puriﬁed by Ni-NTA (Qiagen) chromatography. The C-terminal 6 × His
+tag of the Ni-NTA eluent was cleaved by the 3 C protease, and the
+proteins were dialyzed into a buffer containing 20 mM HEPES–NaOH
+pH 7.5, and 100 mM NaCl. The sample was reloaded onto the Ni-NTA
+column to remove the cleaved 6 × His. The ﬂow-through containing
+scFv16 was collected, concentrated, and puriﬁed through size-
+exclusion chromatography on a Superdex 200 10/300 GL column
+Article
+https://doi.org/10.1038/s41467-025-57983-4
+Nature Communications|   (2025) 16:2809 
+10

@@ -1,0 +1,165 @@
+{
+ "page": {
+  "doc_id": "doc_fc5c14ec43a2",
+  "pdf_page": 3,
+  "image": "step1/corpus_v1/review_images/doc_fc5c14ec43a2-p003.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "three_column_with_figure_band",
+  "visual_anchor": "Panel labels are 6-7 pt-wide boxes in the figure band y49.3-319.3: 'A','D','G' at x72.5-79.3, 'B' at x219.9 and 'E/F' at x218.0-301.4, 'C' at x384.5 and 'H' at x398.5-405.0; the Fig. 2 caption occupies y461.6-532.3 in two blocks, b012 at x36.8-291.1 and b013 at x303.0-557.2; three body columns at x36.9-201.1 (b000), x214.9-379.1 (b001) and x393.0-557.3 (b002, b003) start at y560.9 and run to y716; b015 is the 10.7 pt-wide rotated strip at x563.7-574.4.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Figure panel labels A-H are separate small blocks; b006 holds both 'E' and 'F' in one 83 pt-wide box, the others one letter each. None carries body text.",
+   "The Fig. 2 caption is split across b012 (left) and b013 (right) in the y461.6-532.3 band; b013 is typed body_candidate but is the caption's continuation.",
+   "Reading order inversion: b001 (middle column, ro=10) precedes b000 (left column, ro=11), although b000's closing words '...agreed well with calculations' are continued by b001's opening '(black line)'.",
+   "The sentence '...new planar sp2' at the bottom of b002 is continued by 'carbon allotropes and their properties.' at the head of b003.",
+   "No formula or table segments on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "reading_order",
+    "segments": ["doc_fc5c14ec43a2:p003:b000", "doc_fc5c14ec43a2:p003:b001"],
+    "finding": "b001 (middle column, ro=10) is ordered before b000 (left column, ro=11), but the paragraph runs from b000's '...agreed well with calculations' into b001's '(black line). This decrease...'."
+   },
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_fc5c14ec43a2:p003:b013"],
+    "finding": "b013 is the right-hand continuation of the Fig. 2 caption (same y461.6-532.3 band as b012, starts 'of the PFPP chains in (A)...') but carries content_role body_candidate; recorded as caption."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'A' in a 6x10 pt bbox (72.8,49.3)-(78.8,59.3), at the top of the figure band above the caption."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'B' in a 6.1x10 pt bbox (219.9,49.6)-(226.0,59.6), panel label in the figure band at the left edge of the middle panels."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'C' in a 6.1x10 pt bbox (384.5,49.5)-(390.6,59.5), panel label in the figure band at the left edge of the right panels."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Block bbox (218.0,177.5)-(301.4,187.5) with the two letters 'E / F' on one short line; panel labels inside the figure band, not body text."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'D' in a 6.3x10 pt bbox (73.0,177.5)-(79.3,187.5), panel label inside the figure band."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'G' in a 6.4x10 pt bbox (72.5,309.3)-(78.9,319.3), panel label at the bottom of the left figure panels."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'H' in a 6.5x10 pt bbox (398.5,309.3)-(405.0,319.3), panel label at the bottom of the right figure panels."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b012",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "Caption bbox (36.8,461.6)-(291.1,532.3), left half of the Fig. 2 caption. Verbatim: 'Fig. 2. Formation of biphenylene network by two-step polymerization of DHTP. (A and B) Overview STM images taken after deposition of DHTP onto Au(111) at 300 K followed by post-annealing to 500 K (A) and 680 K (B). ... (C) nc-AFM image of a wide biphenylene ribbon (BPR) obtained by further annealing of the sample in (B) to 700 K.' Ends '...Zoom-in STM image', completed by b013."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b013",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Right caption block bbox (303.0,461.6)-(557.2,532.3), same y-band as b012 and continuing it: 'of the PFPP chains in (A) overlaid with chemical structures; 2D enantiomers labeled with Ra and Sa. ... Scale bars, 5 nm [(A) and (B)], 0.5 nm [(C) to (F)]. (G) XPS spectra ... (H) Mass spectrometer signals for the indicated m/z values recorded during controlled heating (1 K/s) of bare and monolayer DHTP-covered Au(111).' The enantiomer subscripts in 'Ra'/'Sa' are flattened."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b015",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Rotated strip bbox (563.7,235.3)-(574.4,520.6), quality flag rotated_text; text is the 'Downloaded from https://www.science.org at Xiamen University on September 24, 2026' watermark."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "reading_order_page_level"],
+   "table_ref": null,
+   "basis": "Middle body column bbox (214.9,560.9)-(379.1,716.0), ro=10. Opens '(black line).', completing b000's '...agreed well with calculations'. Verbatim values: '18-BPR and 21-BPR', 'from 2.35 to 0 eV', 'HSE06', 'fig. S19', 'fig. S20'. Line-end hyphens retained ('Ac- cording', 'band- gaps')."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "reading_order_page_level"],
+   "table_ref": null,
+   "basis": "Left body column bbox (36.9,560.9)-(201.1,716.0), ro=11 although b001 (ro=10) continues it. Opens 'voltages, indicating the closing of the gap corresponding to metallic electronic structure', linking to p002 b002's '...at all bias'. Verbatim: 'simu- lation', 'fig. S19', 'Fig. 4', 'HSE06', 'magenta line'; ends '...agreed well with calculations'. Hyphens retained ('cor- responding', 'consist- ent')."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Right column upper block bbox (393.0,560.9)-(557.3,632.3). Verbatim: 'dielectric', 'gap of 2 eV', 'previous theoretical study (21)', 'new planar sp2' (flattened superscript). Ends mid-phrase '...new planar sp2', continued by b003 'carbon allotropes'."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p003:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "Right column lower block bbox (393.1,634.1)-(557.2,716.0), directly below b002 in the same column. Verbatim: 'carbon allotropes and their properties', 'solution-based reactions (37)', 'metal-oxide surfaces (28, 30)'. Line-end hyphens retained ('Fur- ther', 'increas- ing'); ends 'Further direct', continued on p004 b000 'potential for applications...'."
+  }
+ ]
+}

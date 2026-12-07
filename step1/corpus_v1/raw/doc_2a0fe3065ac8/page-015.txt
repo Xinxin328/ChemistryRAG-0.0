@@ -1,0 +1,141 @@
+50. Gasteiger, J., Groß, J. & Günnemann, S. Directional message pas-
+sing for molecular graphs. In International Conference on Learning
+Representations (2020).
+51.
+Frank, T. & Chmiela, S. Detect the interactions that matter in matter:
+Geometric attention for many-body systems. arXiv preprint
+arXiv:2106.02549 (2021).
+52. Batatia, I., Kovacs, D. P., Simm, G., Ortner, C. & Csányi, G. Mace:
+Higher order equivariant message passing neural networks for fast
+and accurate force ﬁelds. Adv. Neural Inf. Process. Syst. 35,
+11423–11436 (2022).
+53. Musaelian, A. et al. Learning local equivariant representations for
+large-scale atomistic dynamics. Nat. Commun. 14, 579 (2023).
+54. Khan, D., Heinen, S. & von Lilienfeld, O. A. Kernel based quantum
+machine learning at record rate: Many-body distribution functionals
+as compact representations. The Journal of Chemical Phy-
+sics159 (2023).
+55. Bradbury, J. et al. JAX: composable transformations of Python
++NumPy programs (2018). http://github.com/google/jax.
+56. Unke, O. T. & Maennel, H. E3x: E(3)-equivariant deep learning made
+easy. arXiv preprint arXiv:2401.07595 (2024).
+57. Schoenholz, S. S. & Cubuk, E. D. Jax, md a framework for differ-
+entiable physics. J. Stat. Mech.: Theory Exp. 2021, 124016 (2021).
+58. Lobanov, M. Y., Bogatyreva, N. & Galzitskaya, O. Radius of gyration
+as an indicator of protein structure compactness. Mol. Biol. 42,
+623–628 (2008).
+59. Funari, R., Bhalla, N. & Gentile, L. Measuring the radius of gyration
+and intrinsic ﬂexibility of viral proteins in buffer solution using
+small-angle x-ray scattering. ACS Meas. Sci. Au 2, 547–552 (2022).
+60. Yamamoto, E., Akimoto, T., Mitsutake, A. & Metzler, R. Universal
+relation between instantaneous diffusivity and radius of gyration of
+proteins in aqueous solution. Phys. Rev. Lett. 126, 128101 (2021).
+61.
+Chmiela, S. et al. Accurate global machine learning force ﬁelds for
+molecules with hundreds of atoms. Sci. Adv. 9, eadf0873 (2023).
+62. DiStasio, R. A., Gobre, V. V. & Tkatchenko, A. Many-body van der
+waals interactions in molecules and condensed matter. J. Phys.
+Condens. Matter 26, 213202 (2014).
+63. Roduner, E. Size matters: why nanomaterials are different. Chem.
+Soc. Rev. 35, 583–592 (2006).
+64. Kimoto, Y. et al. Molecular dynamics study of double-walled carbon
+nanotubes for nano-mechanical manipulation. Jpn. J. Appl. Phys.
+44, 1641 (2005).
+65. Sauceda, H. E., Gastegger, M., Chmiela, S., Müller, K.-R. & Tkatch-
+enko, A. Molecular force ﬁelds with gradient-domain machine
+learning (gdml): Comparison and synergies with classical force
+ﬁelds. J. Chem. Phys. 153, 124109 (2020).
+66. Becker, O. M. & Karplus, M. The topology of multidimensional
+potential energy surfaces: Theory and application to peptide
+structure and kinetics. J. Chem. Phys. 106, 1495–1517 (1997).
+67. Spiwok, V., Králová, B. & Tvaroška, I. Continuous metadynamics in
+essential coordinates as a tool for free energy modelling of con-
+formational changes. J. Mol. Model. 14, 995–1002 (2008).
+68. Lindorff-Larsen, K., Trbovic, N., Maragakis, P., Piana, S. & Shaw, D. E.
+Structure and dynamics of an unfolded protein examined by
+molecular dynamics simulation. J. Am. Chem. Soc. 134,
+3787–3791 (2012).
+69. Westermayr, J. et al. Machine learning enables long time scale
+molecular photodynamics simulations. Chem. Sci. 10, 8100–8107
+(2019).
+70. Langer, M. F. et al. Heat ﬂux for semilocal machine-learning
+potentials. Phys. Rev. B. 108, L100302 (2023).
+71.
+Langer, M. F., Frank, J. T. & Knoop, F. Stress and heat ﬂux via
+automatic differentiation. J. Chem. Phys. 159, 174105 (2023).
+72.
+Brandon, A., Hy, T.-S. & Kondor, R. Cormorant: covariant molecular
+neural networks. In Advances in Neural Information Processing
+Systems 32 (NIPS, 2019).
+73. Schmitz, N. F., Müller, K.-R. & Chmiela, S. Algorithmic differentiation
+for automated modeling of machine learned force ﬁelds. J. Phys.
+Chem. Lett. 13, 10183–10189 (2022).
+74. Passaro, S. & Zitnick, C. L. Reducing SO(3) convolutions to SO(2) for
+efﬁcient equivariant GNNs. International Conference on Machine
+Learning 202, 27420–27438 (2023)
+75. Luo, S., Chen, T. & Krishnapriyan, A. S. Enabling efﬁcient equivariant
+operations in the fourier basis via gaunt tensor products. Interna-
+tional Conference on Learning Representations (2024).
+76. Drautz, R. Atomic cluster expansion for accurate and transferable
+interatomic potentials. Phys. Rev. B 99, 014104 (2019).
+77.
+Drautz, R. & Ortner, C. Atomic cluster expansion and wave function
+representations. arXiv preprint arXiv:2206.11375 (2022).
+78. Batatia, I. et al. The design space of e (3)-equivariant atom-centered
+interatomic potentials. arXiv preprint arXiv:2205.06643 (2022).
+79. Blücher, S., Müller, K.-R. & Chmiela, S. Reconstructing kernel-based
+machine learning force ﬁelds with superlinear convergence. J.
+Chem. Theory Comput. 19, 4619–4630 (2023).
+80. Yu, H., Hong, L., Chen, S., Gong, X. & Xiang, H. Capturing long-
+range interaction with reciprocal space neural network. arXiv pre-
+print arXiv:2211.16684 (2022).
+81.
+Muhli, H. et al. Machine learning force ﬁelds based on local para-
+metrization of dispersion interactions: Application to the phase
+diagram of c 60. Phys. Rev. B 104, 054106 (2021).
+82. Westermayr, J., Chaudhuri, S., Jeindl, A., Hofmann, O. T. & Maurer,
+R. J. Long-range dispersion-inclusive machine learning potentials
+for structure search and optimization of hybrid organic–inorganic
+interfaces. Digital Discov. 1, 463–475 (2022).
+83. Artrith, N., Morawietz, T. & Behler, J. High-dimensional neural-net-
+work potentials for multicomponent systems: Applications to zinc
+oxide. Phys. Rev. B 83, 153101 (2011).
+84. Morawietz, T., Sharma, V. & Behler, J. A neural network potential-
+energy surface for the water dimer based on environment-
+dependent atomic energies and charges. J. Chem. Phys. 136,
+064103 (2012).
+85. Ko, T. W., Finkler, J. A., Goedecker, S. & Behler, J. A fourth-
+generation high-dimensional neural network potential with accu-
+rate electrostatics including non-local charge transfer. Nat. Com-
+mun. 12, 1–11 (2021).
+86. Pagotto J, Zhang J, Duignan T. Predicting the properties of salt
+water using neural network potentials and continuum solvent
+theory. ChemRxiv https://doi.org/10.26434/chemrxiv-2022-
+jndlx (2022)
+87. Li, Y. et al. Long-short-range message-passing: A physics-informed
+framework to capture non-local interaction for scalable molecular
+dynamics simulation. International Conference on Learning Repre-
+sentations (2023).
+88. Davidchack, R. L., Ouldridge, T. & Tretyakov, M. New langevin and
+gradient thermostats for rigid body dynamics J. Chem. Phys.
+142 (2015).
+89. Barfoot, T. D.State Estimation For Robotics (Cambridge University
+Press, 2017).
+90. Kingma, D. P. & Ba, J. Adam: a method for stochastic optimization.
+International Conference on Learning Representations (2015).
+91.
+Wang, Y. et al. Enhancing geometric representations for molecules
+with equivariant vector-scalar interactive message passing. Nat.
+Commun. 15, 313 (2024).
+92. Frank, T., Unke, O. T., Müller, K.-R. & Chmiela, S. A euclidean
+transformer for fast and stable machine learned force ﬁelds.
+https://doi.org/10.5281/zenodo.11473653 (2024).
+93. Thompson, A. P. et al. Lammps-a ﬂexible simulation tool for
+particle-based materials modeling at the atomic, meso, and con-
+tinuum scales. Comput. Phys. Commun. 271, 108171 (2022).
+94. Hu, W. et al. Forcenet: a graph neural network for large-scale
+quantum calculations. arXiv preprint arXiv:2103.01436 (2021).
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+15

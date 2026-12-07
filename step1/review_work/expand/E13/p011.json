@@ -1,0 +1,118 @@
+{
+ "page": {
+  "doc_id": "doc_777432b5efaa",
+  "pdf_page": 11,
+  "image": "step1/corpus_v1/review_images/doc_777432b5efaa-p011.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 x 39.7—294.9：b000 单行 (48.2—57.3)、b001 (58.9—142.9)、b002 (154.2—228.6)、b003 (239.8—314.3)，其下 b004 参考文献从 y 325.5 直到页底 742.5；右栏 b005 (306.1,49.1,561.3,742.5) 整栏都是参考文献，首条为编号 14。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 以 'and NNP level simulations used…' 开头，续接第 10 页 b004 末尾的 'NNP training'。",
+   "b002 与 b003 的标题 'Data availability'、'Code availability' 并入各自声明段；按手册这两类是知识内容，判 body_text。",
+   "DOI 被换行拆开：b002 的 'https://doi.org/10.5281/zenodo. / 10361794'、b003 的 '10.5281/ / zenodo.10938033'。",
+   "参考文献在左栏从编号 1 排到 13，右栏从 14 排到 35，列表续于下一页。",
+   "b002 逐字给出 'CC-BY-NC-SA 4.0 license'，已登记为许可声明。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [
+   {
+    "software": "SchNetPack",
+    "version": "1.0",
+    "segment_id": "doc_777432b5efaa:p011:b001",
+    "quote": "(version 1.0)"
+   }
+  ],
+  "license_statements": [
+   {
+    "statement": "Zenodo repository under CC-BY-NC-SA 4.0 license",
+    "segment_id": "doc_777432b5efaa:p011:b002"
+   }
+  ],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "https://doi.org/10.5281/zenodo.10361794",
+    "segment_id": "doc_777432b5efaa:p011:b002"
+   },
+   {
+    "kind": "code",
+    "pointer": "https://doi.org/10.5281/zenodo.10938030",
+    "segment_id": "doc_777432b5efaa:p011:b003"
+   },
+   {
+    "kind": "code",
+    "pointer": "10.5281/zenodo.10938033",
+    "segment_id": "doc_777432b5efaa:p011:b003"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_777432b5efaa:p011:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏顶部单行 (39.7,48.2,294.8,57.3)，文本为 'and NNP level simulations used the Python packages SchNetPack107'，软件名与引文号逐字可见。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p011:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏 (39.7,58.9,294.9,142.9) 逐字含 '(version 1.0)'、'atomic simulation environment (ASE)108'、'Materials Studio suite'、'Solvate module'、'IZA database96,97'、'constant (zero) pressure'；软件版本号完整。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p011:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏 (39.7,154.2,294.9,228.6) 顶部为标题 'Data availability'，正文逐字含 'Neural Network Potentials (NNP and ΔNNP model)'、'(SCAN+D3(BJ) and ωB97X-D3(BJ))'、'CC-BY-NC-SA 4.0 license'、DOI 10.5281/zenodo.10361794；DOI 在 'zenodo.' 与 '10361794' 之间被换行拆开。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p011:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏 (39.7,239.8,294.8,314.3) 顶部为标题 'Code availability'，正文逐字含 'variational autoencoders (see also ref. 34)'、'https://doi.org/10.5281/zenodo.10938030'、'modified PLUMED library'、'10.5281/zenodo.10938033'；两个 DOI 均被换行拆开但数字齐全。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p011:b004",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏下半 (39.7,325.5,294.9,742.5) 以标题 'References' 开头，继以编号 1—13 的文献条目，含 'Chem. Soc. Rev. 44, 7207–7233 (2015)'、'Science 372, 952–957 (2021)' 等卷页年信息，是参考文献列表。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p011:b005",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏整栏 (306.1,49.1,561.3,742.5) 为编号 14—35 的文献条目，首条 '14. Silaghi, M.-C., Chizallet, C., Sauer, J. & Raybaud, P.'，含 'J. Catal. 339, 242–255 (2016)'、arXiv DOI 等，是参考文献列表。"
+  }
+ ]
+}

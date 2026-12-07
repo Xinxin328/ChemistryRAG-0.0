@@ -1,0 +1,103 @@
+{
+ "page": {
+  "doc_id": "doc_2a0fe3065ac8",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_2a0fe3065ac8-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b003 (x 39.7-294.8, y 322.9-399.7) 与 b004 (x 306.1-561.3, y 322.8-389.7) 左右拼接为图 5 的通栏图注；其下左栏 b000 纵贯 y 423.9-742.7，右栏 b001 (y 423.9-667.7) 与 b002 (y 680.5-742.7) 依次排列。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "页面上半部为图 5 图像区（无文本 segment），图注左半 b003 与右半 b004 分居两栏，ro 分别为 0 与 2。",
+   "b004 在图注中承担右半，但 content_role 为 body_candidate。",
+   "b000 含行内力误差公式 'ϵi = jj~F pred i <0x05> ~F ref i jj2'，其中 <0x05> 为控制字符，符号不可读。",
+   "b002 起始于 'Radius of gyration'，为新小节。tables.jsonl 为空，本页无表格候选。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": [
+     "doc_2a0fe3065ac8:p007:b004"
+    ],
+    "finding": "b004 是图 5 图注后半（'...time computationally efficient, simulations. ...' 至 'dashed gray line).'），content_role 却标 body_candidate，应与 b003 同判 caption。"
+   },
+   {
+    "kind": "math_glyph_control_char",
+    "segments": [
+     "doc_2a0fe3065ac8:p007:b000"
+    ],
+    "finding": "行内力误差式 'ϵi = jj~F pred i <0x05> ~F ref i jj2' 中 <0x05> 为数学字体控制字符，符号（疑为减号）不可读，建议单独立案。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2a0fe3065ac8:p007:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "图注 'Fig. 5 | Stable, long-timescale molecular dynamics (MD) simulations and extrapolation to larger bio-molecules. a ... For the buckyball catcher, the ball stays in the catcher over the full simula- tion time of 20 ns ... b Distribution of the radius of gyration (ROG) for Ac-Ala3-NHMe ... 60–80 ns simulation time'；数值 20 ns、60–80 ns 逐字齐备，保留 'simula- tion'、'non- covalent' 行尾连字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p007:b000",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "左栏整栏正文中 'ϵi = jj~F pred i <0x05> ~F ref i jj2' 与 'P i2Sϵi' 含控制字符 <0x05> 及被替换的求和符号，符号层不可读；另 '0.5 fs attemperatures' 缺空格。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p007:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "图注后半 '...time computationally efficient, simulations. In Supplementary Fig. 8 the ROG ... c Dynamics of Ala15 obtained from a SO3KRATES model, trained on only 1k data points ... (dashed gray line).'；面板字母 c 与 'Ala15'、'1k'、'Ac-Ala3-NHMe' 齐备，自身完整但 ro=2 排在左栏 b000 之后。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p007:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "右栏正文 'to the SO3KRATES model itself, we also trained a SCHNET model ...' 至 '...per unit simulation time.'；'500 K'、'six runs'、'AT-AT'、'π-π-interactions'、'20 ps'、'Supplementary Fig. 6'、'Fig. 5a' 逐字齐备，保留 'inter- actions'、'supra- molecular' 行尾连字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p007:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "小节标题 'Radius of gyration' 及其正文 'The radius of gyration (ROG) is an important observable ... which'（页末断句）；引文号 'proteins58'、'accessible59'、'nanoseconds60' 粘在词尾，保留 'deter- mining' 行尾连字符。"
+  }
+ ]
+}

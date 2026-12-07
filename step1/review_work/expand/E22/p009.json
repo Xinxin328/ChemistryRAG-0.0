@@ -1,0 +1,86 @@
+{
+ "page": {
+  "doc_id": "doc_e4345168e5cb",
+  "pdf_page": 9,
+  "image": "step1/corpus_v1/review_images/doc_e4345168e5cb-p009.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "页面 y≈185 以上无 segment（图 6 区域）；图注跨栏：b004 x=39.7—294.9、y=185.7—242.6，b005 x=306.1—561.3、y=185.8—233.3；左栏 b000 单段从 y=274.0 到 742.7，右栏 b001（274.0—367.8）、b002（379.1—699.8）、b003（712.6—742.7）三段连续。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "图 6 图注跨栏拆分：b004 结尾 'PDB 1RA1 and 1RX2)'，b005 以 'corresponding to the closed (blue) and open (red) states.' 接续。",
+   "b002 为 Methods 起始节（Preparation of the systems），逐字印出 AmberTools20、Propka 3.0、ff19SB、OPC water、tleap、pmemd 等软件与力场名。",
+   "b000 中 'defined by a ψ /ϕ pair' 的空格排布属原文换行，符号本身完好。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [
+   {"software": "AmberTools", "version": "20", "segment_id": "doc_e4345168e5cb:p009:b002", "quote": "tleap from AmberTools20"},
+   {"software": "Propka", "version": "3.0", "segment_id": "doc_e4345168e5cb:p009:b002", "quote": "Propka 3.0"},
+   {"software": "Amber", "version": "20", "segment_id": "doc_e4345168e5cb:p009:b002", "quote": "pmemd of Amber20"}
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "data", "pointer": "Data availability 一节所列参数文件与两种状态的弛豫结构", "segment_id": "doc_e4345168e5cb:p009:b002"}
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_e4345168e5cb:p009:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["reading_order_page_level"],
+   "table_ref": null,
+   "basis": "图注前半段逐字含 'M20 loop closed-to-open conformational change in EcDHFR'、'95% CI'、'PDB 1RA1 and 1RX2'，句末在 segment 边界中断，续文见 b005，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p009:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "讨论主体逐字含 'Asp181-Phe182 or Asp356-Gln357'、'Glu17-Asn18'、'Grote–Hynes equation'、'Kramers’ approximation'、'ψ /ϕ pair'，残基编号与方法名完整，无控制字符；'transi-'/'tion'、'rearran-'/'gement' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p009:b005",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["reading_order_page_level", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "图注后半段逐字给（c）说明，含 'ϕ17, ψ17, ϕ18 torsional angles'、'Asn18Cγ-His45Cα (d1)'、'Asn18Cγ-Glu120Cα (d2)'，符号与编号完整，与 b004 拼接成完整图注。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p009:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "正文以 'friction, which is a more collective effect' 承接左栏末句，段落收束完整，逐字含 'conformational changes of larger protein motifs51'，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p009:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Methods 段逐字印出 'PDB structure 6B90'、'4Y14'、'AmberTools20'、'Propka 3.053'（53 为文献号）、'ff19SB force field54'、'OPC water55'、'8.0 Å'、'2.0 ps−1'、'pH = 7.0'、'PDB structures ... 1YPT and 2I42'、'1RX2 and 1RA1'，软件名、版本号、单位齐全，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p009:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "小节标题 'Conventional molecular dynamics' 与正文首段，逐字含 '10 × 100 ns NVT simulations'，乘号与单位完整，无控制字符；段末 'in each' 续下页。"
+  }
+ ]
+}

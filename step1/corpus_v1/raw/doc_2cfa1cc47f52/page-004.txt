@@ -1,0 +1,60 @@
+Orientational relaxation dynamics
+Having validated the forces and polarization against DFT reference
+data, we now apply the PNNP to simulate the relaxation of water
+orientation in response to interaction with an electric ﬁeld. We extract
+20 independent conﬁgurations from a sample of liquid water equili-
+brated for 1 ns with ﬁeld-free c-NNP MD and use them as starting
+conﬁgurations for 40 ps PNNP MD simulations, each run at a ﬁeld
+strength of 0.0257 V Å−1. In addition, we take the same initial conﬁg-
+urations and perform explicit AIMD simulations at the same ﬁeld
+strength and integration time step (1 fs). The orientation of the water
+molecules at a given time, t, is described by the angle between the
+direction of the applied electric ﬁeld and the bisector between the two
+intramolecular OH bond vectors averaged over all water molecules,
+〈Θ〉(t). The results are shown in Fig. 2. At t = 0, the initial average
+orientation is very close to 90∘corresponding to the expectation value
+of the randomly oriented water molecules at equilibrium. When the
+ﬁeld is switched on at t = 0, the relaxation dynamics obtained from
+PNNP MD are in very good agreement with the results from AIMD.
+Exponential ﬁts give time constants τ = 5.9 ps−1 (R2 = 0.99) for PNNP
+compared to τ = 6.6 ps−1 (R2 = 0.99) for AIMD. Moreover, the PNNP and
+AIMD simulations converge to nearly the same ﬁnal average angle of
+60∘and 61∘, respectively. Since the standard deviations in 〈Θ〉overlap
+for the two methods (shaded areas in Fig. 2), we ascribe the remaining
+small differences to statistical uncertainty. A much larger number of
+trajectories totalling several nanoseconds would be needed to clarify
+this point, but this is unfeasible due to the computational expense
+of AIMD.
+Electric ﬁeld sweep
+In the following we vary the strength of the ﬁeld in time and monitor
+the structural and dielectric response of the water sample as obtained
+from PNNP simulations. The results are presented in Fig. 3. The tem-
+poral proﬁle of the applied electric ﬁeld strength is shown in panel A,
+the average water orientation 〈Θ〉(t) in panel B and the total dipole
+moment in the direction of the applied electric ﬁeld, Mz(t), in panel C.
+We obtain an approximately linear response in the average orientation
+and a concomitant linear increase in the dipole moment as the ﬁeld is
+stepped up from 0 to 0.0154 V Å−1 (in increments of 0.0026 V Å−1). This
+Fig. 1 | Error metrics of the trained Perturbed Neural Network Potential (PNNP).
+Scatter plots are presented comparing the predicted PNNP forces on the atoms
+with the corresponding reference density functional theory (DFT) forces for the
+total force (A), which is broken down into the unperturbed force contribution
+predicted by the committee Neural Network Potential (c-NNP) (B) and the ﬁeld-
+induced force contribution predicted by the Atomic Polar Tensor Neural Network
+(APTNN) (C).The ﬁeld strength was 0.0129 V Å−1, and 101 conﬁgurations were tested
+against. Forces acting on O and H atoms are colour-coded in blue and red,
+respectively. The root-mean-square-error (RMSE) of the PNNP forces relative to
+DFT forces as a function of the ﬁeld strength is shown in panel (D), where the total
+force, unperturbed force contribution and ﬁeld-induced force contribution are
+depicted in squares, circles, and left-facing triangles, respectively. The corre-
+sponding relative RMSE, deﬁned by the ratio of the force RMSE (FRMSE) to the root
+mean square of the DFT forces (FRMS), is displayed as a percentage in panel (E) (see
+Supplementary Note 4 for detailed deﬁnition). The relative error of the mean
+polarization in the direction of the ﬁeld (〈Pz〉), obtained by integrating the total
+dipole moment time derivative (Eq. (5)), is shown in panel (F) as a function of the
+number of DFT reference calculations of dipole moments per 100 ps, see main text
+for details. Source data are provided in the Source Data ﬁles.
+Article
+https://doi.org/10.1038/s41467-024-52491-3
+Nature Communications|   (2024) 15:8192 
+4

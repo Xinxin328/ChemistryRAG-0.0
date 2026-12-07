@@ -1,0 +1,76 @@
+10
+FIG. 4. Calculation of the free energy of liquid TIP4P water using a single-simulation thermodynamic integration. (a) Evolution
+of the collective variable ∆U as a function of simulation time. (b) Integrand for the thermodynamic integration obtained through
+reweighting.
+∆F(s) = −log⟨Gσ(s(x), s)⟩u0 are expressed as functions
+of the same CV.
+The N{λ} sλ-points can be chosen to be uniformly dis-
+tributed in the desired ∆s = smax −smin interval, in such
+a way to be at most at a distance of σ, ensuring over-
+lap between contiguous Pλ. For a small enough σ, the
+estimate ∆Fn(s) converges precisely to the free energy
+surface (FES), while if σ is too broad there will be small
+artifacts, similarly to what happens when a too broad
+bandwidth is used in kernel density estimation.
+It is instructive to consider the marginal of the target
+probability with respect to the CV, p{λ}(s). In the limit
+of inﬁnitely small σ and thus inﬁnitely large N{λ}, the
+multiumbrella target p{λ}(s) is a uniform ﬂat distribution
+over the ∆s interval.
+In the opposite limit, of a very
+broad σ, the target distribution will look like the original,
+hard-to-sample P0. As a rule of thumb σ should be as
+small as the smallest features of the FES we are interested
+in.
+We notice that this is the same criterion used to
+chose the σ parameter in metadynamics[67], and it can
+typically be guessed from a short unbiased run. For this
+reason we prefer to use as parameter σ instead of the
+more commonly used strength of the harmonic umbrella
+potential K = 1/σ2[32].
+In some cases it proved useful to introduce two small
+modiﬁcations to make the multiumbrella iterative opti-
+mization scheme more robust. We leave the explanation
+of them to Appendix B, since they have not been neces-
+sary for the examples presented in the paper.
+For simplifying the exposition we presented the pro-
+cedure in case of a 1D CV, but it is straightforward to
+extend it to higher dimension, by using multidimensional
+Gaussians and placing the sλ-points on an appropriate
+multidimensional grid. When dealing with higher dimen-
+sions it might be interesting to use some more elaborate
+shapes for the umbrellas, e.g. a Gaussian mixture in a
+similar but complementary way to Ref. 68, or to follow a
+speciﬁc path, as in Ref. 69.
+Example: Double-well Model
+As an example for the multiumbrella ensemble we con-
+sider a Langevin dynamics on a 2D model potential[70]
+using as CV the x coordinate only, Fig. 5a. Such CV
+is suboptimal, in the sense that it does not include all
+the slow modes of the system, and can be problematic
+when performing standard umbrella sampling with mul-
+tiple windows. For instance the window centered at x = 0
+cannot be eﬃciently sampled in a single simulation, since
+it presents a barrier along y. With our approach this sub-
+optimality only causes a slower convergence, but does not
+constitute a problem, and no extra care is required to
+handle it.
+Figure 5b shows how the target distribution changes
+for diﬀerent σ choices, expressed in units of the unbiased
+standard deviation in the basins, σ0 ≈0.18 . The FES
+estimate could be directly obtained from the ∆Fn(s), but
+in the case of large σ this would lead to an estimate in
+which features are oversmoothed (see SM). As a general
+rule it is better to estimate the FES via the reweighting
+procedure.
+In the supplemental material we provide all the simula-
+tion details and show the convergence of the free energy,
+comparing it to well-tempered OPES and metadynam-
+ics.
+While in metadynamics and well-tempered OPES
+the bias is constructed in such a way to push the sys-
+tem out of the visited areas, with multiumbrella OPES
+we are forcing the system to stay in a chosen CV region.
+Despite this diﬀerence in both cases we have similar tar-
+get distributions and the resulting sampling allows us to
+reconstruct the FES.

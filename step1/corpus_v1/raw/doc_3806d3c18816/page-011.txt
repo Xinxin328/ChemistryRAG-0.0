@@ -1,0 +1,34 @@
+visibly new ordered structure diﬀerent from the hexagonal stanene, and is thus missing in
+the initial training set, as shown in Fig.3c. The uncertainty is low in honeycomb lattice, as
+expected, and becomes high around the bi-layer defect, exhibiting also a strong correlation
+with the coordination number. Thus, the mapped uncertainty is an accurate automatic
+indicator of the novelty of the new conﬁgurations.
+We note that after iterative model
+reﬁnement by the hierarchical training scheme, the triangular lattice no longer appears in the
+simulation. This example illustrates how the hierarchical active learning scheme helps avoid
+qualitatively incorrect results that arise due to the a priori unknown relevant conﬁgurations.
+In contrast, a single-pass training of a force ﬁeld based on manually chosen conﬁgurations
+is very likely to result in non-physical predictions.
+To investigate the full phase transition mehanism of stanene, we consider low tempera-
+ture (below 200K) and high temperature (above 500K) values, corresponding to the crystal
+and liquid phase for bulk tin. In studying the graphite-diamond transition, Khaliullin et
+al.[51] identiﬁed that nucleation and growth of the disordered phase play key roles in the
+phase transition process. We also ﬁnd that in stanene the phase transition begins with the
+appearance of defects and the consequent nucleation and growth of the disordered phase
+that eventually transforms the structure.
+From DFT ab-initio calculations, the ground state energy of honeycomb monolayer is
+∼0.38 eV/atom higher than the bulk, so the 2D monolayer structure is expected to be
+metastable. The full transformation described below is therefore a sequence of 2D melting,
+followed by a kinetically controlled transition to the bulk phase of lower free energy. We
+set up the simulation of stanene monolayer of size 15.6nm × 18.1nm (3000 atoms), and
+run MD in the NPT ensemble for 3 ns at the temperature of 200K. We discover that the
+ordered honeycomb monolayer loses long-range order and undergoes densiﬁcation, and ﬁnally
+rearranges into the bcc bulk structure spontaneously, following three transformation steps.
+At ﬁrst, the atoms vibrate around the honeycomb lattice sites, and the monolayer remains
+in its ordered 2D phase (Fig.4a - 0.3 ns). The main deviation from the ideal lattice is the
+out-of-plane rippling due to membrane ﬂuctuations. The ﬂuctuating ripples are similar to
+what was reported in simulations of graphene [47–49]. Next, double-layer stacking defects
+appear due to buckling and densiﬁcation. These defect regions grow and quickly expand to
+the whole system, indicative of a ﬁrst order phase transition in 2D. The atomic conﬁguration
+appears to be a “disordered” phase (Fig.4a - 0.8 ns). In this stage, the structure becomes
+11

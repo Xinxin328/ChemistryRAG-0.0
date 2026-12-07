@@ -1,0 +1,124 @@
+3
+tributions has already been explored[36–38]. In particu-
+lar, a target distribution has been proposed for sampling
+multithermal-multibaric ensembles[39] and also for com-
+bining them with a CV that drives a phase transition[40].
+It is this paper that inspired us to try a generalized uni-
+ﬁed approach.
+Our goal here is to introduce explicitly the expanded
+ensemble target distribution and show that it can be sam-
+pled by using a CV-based bias potential method such as
+VES or OPES. In doing so we will introduce the concept
+of expansion CVs, that allows us to deﬁne both the tar-
+get expanded distribution and the bias needed to sample
+it. The method we propose is thus capable of sampling
+both kind of target distributions, those typical of replica
+exchange, but also the uniform and well-tempered dis-
+tributions similarly to metadynamics.
+In this sense it
+provides a uniﬁed approach to enhanced sampling.
+III.
+ON-THE-FLY PROBABILITY
+ENHANCED SAMPLING
+The recently developed on-the-ﬂy probability en-
+hanced sampling (OPES)[3] is a collective-variables-
+based method. Collective variables (CVs) are function
+of the microscopic conﬁguration, s = s(x), that provide
+a low dimensional description of the system. In OPES we
+aim at modifying the physical probability distribution of
+s, P(s), in order to reach a given target probability distri-
+bution, ptg(s). To achieve this we must add the following
+bias potential
+V (s) = −1
+β log ptg(s)
+P(s) ,
+(1)
+where β is the inverse temperature. OPES has been in-
+troduced as an evolution of metadynamics and in this
+spirit we ﬁrst have used the well-tempered target distri-
+bution, deﬁned as pW T (s) ∝[P(s)]1/γ, where γ > 1 is
+known as bias factor. This target distribution aims at
+increasing the transition rate between metastable states
+of the system, by lowering of a factor γ the free energy
+barriers along the CVs. In the limit of γ = ∞it is equiv-
+alent to choosing a uniform target.
+Since P(s) is not known a priori, we resort to an it-
+erative scheme. The core idea in OPES is to estimate
+the probability distribution at each step n, Pn(s), by
+reweighting on-the-ﬂy a simulation that is biased with
+Vn(s) which is itself constructed from such Pn(s) esti-
+mate according to Eq. (1). The Pn(s) is obtained via a
+weighted kernel density estimation, adding a new kernel
+at a ﬁxed small interval, similarly to metadynamics.
+We refer the interested reader to Ref. 3, where the
+OPES iterative equations for the case of a well-tempered
+and a uniform target are presented in detail, and to
+Refs. 41, 42 for some initial applications. In the present
+paper we introduce a class of target distributions that
+allows sampling any expanded ensemble.
+We will also
+present in detail the OPES iterative scheme for this class
+of targets. While the core ingredients of OPES remain
+the same, the resulting method will look quite diﬀerent
+from the one presented in Ref. 3. In particular, when tar-
+geting expanded ensembles we will not need to use the
+kernel density estimation that plays instead a crucial role
+in the well-tempered case.
+In applying OPES to sample expanded ensembles we
+ﬁnd a method that is similar in spirit to that of Ref. 2 and
+to other more recent methods, such as integrated temper-
+ing sampling[30], inﬁnite switch simulated tempering[43],
+and variationally-derived intermediates[44].
+IV.
+TARGETING EXPANDED ENSEMBLES
+Let us call u(x) the adimensional reduced potential
+that contains all the terms depending on the thermo-
+dynamic constraints, such as temperature, pressure, or
+others. With x we concisely indicate the atomic coor-
+dinates and any other conﬁgurational variable that the
+reduced potential might depend on, such as the volume
+or the box tensor.
+As an example, in the case of the
+canonical ensemble one has u(x) = βU(x), where β is
+the inverse temperature and U(x) is the potential energy
+of the system. Let us consider a system with a reduced
+potential uλ(x) that is a function of λ, where λ could
+be either a single parameter or a set of parameters, and
+might indicate e.g. a thermodynamic property such as the
+temperature. At equilibrium its probability distribution
+follows Boltzmann statistics:
+Pλ(x) = e−uλ(x)
+Zλ
+,
+(2)
+where Zλ is the partition function, Zλ =
+R
+e−uλ(x)dx.
+We are interested in sampling conﬁgurations in a range
+∆λ of λ-values. Instead of running multiple independent
+simulations at diﬀerent values of λ, we can sample a gen-
+eralized ensemble which contains all the relevant micro-
+scopic conﬁgurations, and then reweight them to retrieve
+the correct statistics for any λ ∈∆λ. Sampling such en-
+semble over ∆λ instead of the separate single λ-ensembles
+is more eﬃcient when diﬀerent λ-ensembles overlap in the
+coordinate space, and it can also help in solving ergodic-
+ity problems.
+We must choose as target a distribution that covers all
+the microscopic conﬁgurations relevant to the chosen ∆λ
+range. Similarly to what is done in replica exchange, we
+choose a set {λ} of N{λ} values λ ∈∆λ such that there
+is a good overlap between contiguous Pλ(x). We then
+deﬁne our target distribution as:
+p{λ}(x) =
+1
+N{λ}
+X
+λ
+Pλ(x) .
+(3)
+We will refer to this class of target probability distri-
+butions as expanded ensemble target distributions.
+In
+the present paper we limit ourselves to considering non-
+weighted expanded targets, that assign the same 1/N{λ}

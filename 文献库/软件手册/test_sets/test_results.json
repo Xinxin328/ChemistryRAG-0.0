@@ -1,0 +1,442 @@
+{
+ "sections": 129,
+ "questions": 14,
+ "summary": {
+  "bm25": {
+   "hit1": 0.42857142857142855,
+   "hit3": 0.8571428571428571
+  },
+  "vector": {
+   "hit1": 0.8571428571428571,
+   "hit3": 1.0
+  },
+  "hybrid": {
+   "hit1": 0.7142857142857143,
+   "hit3": 1.0
+  },
+  "fact_in_top1": 0.7142857142857143,
+  "fact_in_top3": 0.9285714285714286
+ },
+ "rows": [
+  {
+   "qid": "cp2k-01",
+   "query": "CP2K 平面波截断能 CUTOFF 的默认值是多少，单位是什么？",
+   "software": "CP2K",
+   "expected": "cp2k-2023.1:MGRID/CUTOFF",
+   "expected_fact": "280",
+   "arms": {
+    "bm25": {
+     "rank": 6,
+     "hit1": false,
+     "hit3": false,
+     "top1": "cp2k-2023.1:MGRID/MULTIGRID_CUTOFF"
+    },
+    "vector": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:MGRID/CUTOFF"
+    },
+    "hybrid": {
+     "rank": 2,
+     "hit1": false,
+     "hit3": true,
+     "top1": "cp2k-2023.1:XC/TAU_CUTOFF"
+    }
+   },
+   "top1_text": "|\nTAU_CUTOFF\n|\n|\n| TAU_CUTOFF {Real}\n|\n| The cutoff on tau used by the xc calculation\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one real.\n|\n|\nDefault value:\n1.00000000E-010",
+   "fact_in_top1": false,
+   "fact_in_top3": true
+  },
+  {
+   "qid": "cp2k-02",
+   "query": "CP2K 的 REL_CUTOFF 默认取多少？",
+   "software": "CP2K",
+   "expected": "cp2k-2023.1:MGRID/REL_CUTOFF",
+   "expected_fact": "40",
+   "arms": {
+    "bm25": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:MGRID/REL_CUTOFF"
+    },
+    "vector": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:MGRID/REL_CUTOFF"
+    },
+    "hybrid": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:MGRID/REL_CUTOFF"
+    }
+   },
+   "top1_text": "|\nREL_CUTOFF\n|\n|\n| REL_CUTOFF {Real}\n|\n| Determines the grid at which a Gaussian is mapped, giving the cutoff used for a gaussian with alpha=1. A value 50+-10Ry might be required for highly accurate results, Or for simulations with a variable cell. Versions prior to 2.3 used a default of 30Ry.\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one real.\n|\n|\nDefault value:\n4.00000000E+001\n|\n| Default unit:\n[Ry]\n|\n|\nAlias names for this keyword:\nRELATIVE_CUTOFF",
+   "fact_in_top1": true,
+   "fact_in_top3": true
+  },
+  {
+   "qid": "cp2k-03",
+   "query": "CP2K 的 SCF 默认最多迭代多少次？",
+   "software": "CP2K",
+   "expected": "cp2k-2023.1:SCF/MAX_SCF",
+   "expected_fact": "50",
+   "arms": {
+    "bm25": {
+     "rank": 3,
+     "hit1": false,
+     "hit3": true,
+     "top1": "cp2k-2023.1:SCF/MAX_SCF_HISTORY"
+    },
+    "vector": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:SCF/MAX_SCF"
+    },
+    "hybrid": {
+     "rank": 2,
+     "hit1": false,
+     "hit3": true,
+     "top1": "cp2k-2023.1:SCF/MAX_SCF_HISTORY"
+    }
+   },
+   "top1_text": "|\nMAX_SCF_HISTORY\n|\n|\n| MAX_SCF_HISTORY {Integer}\n|\n| Maximum number of SCF iterations after the history pipeline is filled\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one integer.\n|\n|\nThe lone keyword defaults to\n1\n|\n|\nDefault value:\n0\n|\n|\nAlias names for this keyword:\nMAX_SCF_HIST",
+   "fact_in_top1": false,
+   "fact_in_top3": true
+  },
+  {
+   "qid": "cp2k-04",
+   "query": "CP2K 中 EPS_SCF 的默认收敛阈值是多少？",
+   "software": "CP2K",
+   "expected": "cp2k-2023.1:SCF/EPS_SCF",
+   "expected_fact": "1.0E-5",
+   "arms": {
+    "bm25": {
+     "rank": 2,
+     "hit1": false,
+     "hit3": true,
+     "top1": "cp2k-2023.1:SCF/EPS_SCF_HISTORY"
+    },
+    "vector": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:SCF/EPS_SCF"
+    },
+    "hybrid": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:SCF/EPS_SCF"
+    }
+   },
+   "top1_text": "|\nEPS_SCF\n|\n|\n| EPS_SCF {Real}\n|\n| Target accuracy for the SCF convergence.\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one real.\n|\n|\nDefault value:\n1.00000000E-005",
+   "fact_in_top1": true,
+   "fact_in_top3": true
+  },
+  {
+   "qid": "cp2k-05",
+   "query": "CP2K 的 OT 方法默认使用哪种最小化算法？",
+   "software": "CP2K",
+   "expected": "cp2k-2023.1:OT/MINIMIZER",
+   "expected_fact": "CG",
+   "arms": {
+    "bm25": {
+     "rank": 3,
+     "hit1": false,
+     "hit3": true,
+     "top1": "cp2k-2023.1:OT/SECTION_PARAMETERS"
+    },
+    "vector": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:OT/MINIMIZER"
+    },
+    "hybrid": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:OT/MINIMIZER"
+    }
+   },
+   "top1_text": "|\nMINIMIZER\n|\n|\n| MINIMIZER {Keyword}\n|\n| Minimizer to be used with the OT method\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one keyword.\n|\n|\nDefault value:\nCG\n|\n|\nList of valid keywords:\nBROYDEN\nBroyden mixing approximating the inverse Hessian\nCG\nConjugate Gradients: most reliable, use for difficult systems. The total energy should decrease at every OT CG step if the line search is appropriate.\nDIIS\nDirect inversion in the iterative subspace: less reliable than CG, but sometimes about 50% faster\nSD\nSteepest descent: not recommended",
+   "fact_in_top1": true,
+   "fact_in_top3": true
+  },
+  {
+   "qid": "cp2k-06",
+   "query": "CP2K 里 Broyden 混合参数 BROYDEN_BETA 的默认值是多少？",
+   "software": "CP2K",
+   "expected": "cp2k-2023.1:OT/BROYDEN_BETA",
+   "expected_fact": "0.9",
+   "arms": {
+    "bm25": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:OT/BROYDEN_BETA"
+    },
+    "vector": {
+     "rank": 2,
+     "hit1": false,
+     "hit3": true,
+     "top1": "cp2k-2023.1:MIXING/BROY_W0"
+    },
+    "hybrid": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:OT/BROYDEN_BETA"
+    }
+   },
+   "top1_text": "|\nBROYDEN_BETA\n|\n|\n| BROYDEN_BETA {Real}\n|\n| Underrelaxation for the broyden mixer\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one real.\n|\n|\nDefault value:\n9.00000000E-001",
+   "fact_in_top1": true,
+   "fact_in_top3": true
+  },
+  {
+   "qid": "cp2k-07",
+   "query": "CP2K 初始波函数的猜测方式 SCF_GUESS 默认是什么？",
+   "software": "CP2K",
+   "expected": "cp2k-2023.1:SCF/SCF_GUESS",
+   "expected_fact": "ATOMIC",
+   "arms": {
+    "bm25": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:SCF/SCF_GUESS"
+    },
+    "vector": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:SCF/SCF_GUESS"
+    },
+    "hybrid": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:SCF/SCF_GUESS"
+    }
+   },
+   "top1_text": "|\nSCF_GUESS\n|\n|\n| SCF_GUESS {Keyword}\n|\n| Change the initial guess for the wavefunction.\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one keyword.\n|\n|\nDefault value:\nATOMIC\n|\n|\nList of valid keywords:\nATOMIC\nGenerate an atomic density using the atomic code\nCORE\nDiagonalize the core hamiltonian for an initial guess.\nHISTORY_RESTART\nExtrapolated from previous RESTART files.\nMOPAC\nUse same guess as MOPAC for semi-empirical methods or a simple diagonal density matrix for other methods\nNONE\nSkip initial guess (only for NON-SCC DFTB).\nRANDOM\nUse random wavefunction coefficients.\nRESTART\nUse the RESTART file as an initial guess (and ATOMIC if not present).\nSPARSE\nGenerate a sparse wavefunction using the atomic code (for OT based methods)",
+   "fact_in_top1": true,
+   "fact_in_top3": true
+  },
+  {
+   "qid": "cp2k-08",
+   "query": "CP2K 的 KPOINTS SCHEME 关键字可以选哪些值？",
+   "software": "CP2K",
+   "expected": "cp2k-2023.1:KPOINTS/SCHEME",
+   "expected_fact": "MONKHORST-PACK",
+   "arms": {
+    "bm25": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:KPOINTS/SCHEME"
+    },
+    "vector": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:KPOINTS/SCHEME"
+    },
+    "hybrid": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:KPOINTS/SCHEME"
+    }
+   },
+   "top1_text": "|\nSCHEME\n|\n|\n| SCHEME {Word} ...\n|\n| Kpoint scheme to be used.\nAvailable options: NONE, GAMMA, MONKHORST-PACK, MACDONALD, and GENERAL.\nFor MONKHORST-PACK and MACDONALD the number of k points in all 3 dimensions has to be supplied along with the keyword. E.g.\nMONKHORST-PACK 12 12 8.\n|\n|\nThis keyword cannot be repeated\nand it expects\na list of words.\n|\n|\nThis keyword cites the following references:\n[MacDonald1978]\n[Monkhorst1976]",
+   "fact_in_top1": true,
+   "fact_in_top3": true
+  },
+  {
+   "qid": "vasp-01",
+   "query": "VASP 的 ENCUT 默认值是什么？",
+   "software": "VASP",
+   "expected": "vasp-wiki:ENCUT",
+   "expected_fact": "ENMAX",
+   "arms": {
+    "bm25": {
+     "rank": 2,
+     "hit1": false,
+     "hit3": true,
+     "top1": "vasp-wiki:PREC"
+    },
+    "vector": {
+     "rank": 2,
+     "hit1": false,
+     "hit3": true,
+     "top1": "vasp-wiki:PREC"
+    },
+    "hybrid": {
+     "rank": 2,
+     "hit1": false,
+     "hit3": true,
+     "top1": "vasp-wiki:PREC"
+    }
+   },
+   "top1_text": "PREC = Normal | Single | SingleN | Accurate | Low | Medium | High\n| Default: PREC\n| = Medium\n| for VASP.4.X\n|\n| = Normal\n| since VASP.5.X\nDescription: PREC specifies the \"precision\" mode.\nPREC sets default values for the energy cutoff ENCUT, the FFT grids (NGX,NGY,NGZ) and (NGXF,NGYF,NGZF), and the accuracy of the projectors in real space ROPT (used only when LREAL=.TRUE.). Details are given below in the table.\nWe recommend using PREC=Normal or PREC=Accurate. PREC=Normal can be used for most routine calculations. PREC=Accurate leads to a denser grid (NGX,NGY,NGZ). Thus, it reduces egg-box effects and strictly avoids any aliasing/wrap-around errors. PREC=Normal and PREC=Accurate use an augmentation fine grid (NGXF,NGYF,NGZF) that is twice larger than the grid (NGX,NGY,NGZ) used for the representation of the pseudo-orbitals. PREC=Accurate increases the memory requirements somewhat, but it should be used (in combination with an increased value for ENCUT) when a very good accuracy is required, e.g., for accurate forces, for phonons and stress tensor or in general when second derivatives are computed. The accuracy of forces can also be sometimes further improved by specifying ADDGRID=.TRUE., however, reports from users are somewhat contradictory about whether this really helps. More details can be found at Energy cutoff and FFT mesh.\n| Important:\nWe strongly recommend specifying the energy cutoff ENCUT always manually in the INCAR file to ensure the same accuracy between calculations. Otherwise, the default ENCUT may differ among the different calculations (e.g., for the calculation of the cohesive energy), with the consequence that the total energies, for instance, can not be compared.\nSetting PREC=Accurate does not necessarily mean that the results are converged. The convergence of the results with respect to the energy cutoff ENCUT has to be checked separately.\nSetting ENAUG has an effect only if PREC is set to one of the deprecated settings (Low, Medium or High); otherwise, it is ignored.\n| Mind:\nThe value of a parameter set by PREC (e.g., ENCUT) can be overridden by specifying explicitly the value of that parameter in the INCAR file.\nPREC=Normal and PREC=Accurate are only available in VASP.4.5 and newer versions. The setting PREC=Single is only available as of VASP.5.1, and has been updated in VASP.6.\n| Deprecated: The old settings PREC=Medium, High and Low are no longer recommended and are available only for backward compatibility. Essentially, PREC=High only increases the energy cutoff by 30 %, which can also be achieved by just manually increasing ENCUT.\nDefault values set by PREC\nDefault values set by PREC for the parameters ENCUT, (NGX,NGY,NGZ), (NGXF,NGYF,NGZF) and ROPT:\n| PREC\n| ENCUT\n| NGX,Y,Z\n| NGXF,YF,ZF\n| ROPT (LREAL=A)\n| ROPT (LREAL=O)\n| Normal\n| max(ENMAX)\n| 3/2×[math]\\displaystyle{ G_{\\rm cut} }[/math]\n| 2×NGX\n| -5×10-4\n| 1.0\n| Single (VASP.5)\n| max(ENMAX)\n| 3/2×[math]\\displaystyle{ G_{\\rm cut} }[/math]\n| NGX\n| -5×10-4\n| 1.0\n| Single (VASP.6)\n| max(ENMAX)\n| 2×[math]\\displaystyle{ G_{\\rm cut} }[/math]\n| NGX\n| -5×10-4\n| 1.0\n| SingleN (VASP.6)\n| max(ENMAX)\n| 3/2×[math]\\displaystyle{ G_{\\rm cut} }[/math]\n| NGX\n| -5×10-4\n| 1.0\n| Accurate\n| max(ENMAX)\n| 2×[math]\\displaystyle{ G_{\\rm cut} }[/math]\n| 2×NGX\n| -2.5×10-4\n| 1.0\n| Deprecated settings:\n| Low\n| max(ENMIN)\n| 3/2×[math]\\displaystyle{ G_{\\rm cut} }[/math]\n| 3×[math]\\displaystyle{ G_{\\rm aug} }[/math]\n| -1×10-2\n| 2/3\n| Medium\n| max(ENMAX)\n| 3/2×[math]\\displaystyle{ G_{\\rm cut} }[/math]\n| 4×[math]\\displaystyle{ G_{\\rm aug} }[/math]\n| -2×10-3\n| 1.0\n| High\n| 1.3×max(ENMAX)\n| 2×[math]\\displaystyle{ G_{\\rm cut} }[/math]\n| 16/3×[math]\\displaystyle{ G_{\\rm aug} }[/math]\n| -4×10-4\n| 1.5\nwhere max(ENMAX) and max(ENMIN) are the maxima of ENMAX and ENMIN found in the POTCAR file, and [math]\\displaystyle{ G_{\\rm cut} }[/math] and [math]\\displaystyle{ G_{\\rm aug} }[/math] are defined by\n[math]\\displaystyle{ E_{\\rm cut}=\\frac{\\hbar^2}{2m_e}G_{\\rm cut}^2 \\qquad E_{\\rm aug}=\\frac{\\hbar^2}{2m_e}G_{\\rm aug}^2 }[/math]\nwith [math]\\displaystyle{ E_{\\rm cut} }[/math]=ENCUT and [math]\\displaystyle{ E_{\\rm aug} }[/math]=ENAUG.\nFurther remarks\nWith PREC=Normal, Single, and Accurate the grid (NGXF,NGYF,NGZF) representing the augmentation charges, charge densities and potentials has either the same size (PREC=Single) or the double size (PREC=Normal or Accurate) as the grid (NGX,NGY,NGZ). With the deprecated (and no longer recommended) settings for PREC (Low, Medium and High), the grid (NGXF,NGYF,NGZF) is determined by some heuristic formula from ENAUG.\nPREC=Single uses the same grid (NGX,NGY,NGZ) as PREC=Normal in VASP.5, but the same grid as PREC=Accurate in VASP.6. However, the double grid technique is not used, i.e., (NGXF,NGYF,NGZF)=(NGX,NGY,NGZ). This is convenient if one needs to cut down on storage demands or if one wants to reduce the size of the files CHG and CHGCAR. Furthermore, PREC=Single avoids high-frequency oscillations caused by the double-grid technique and the resulting Fourier interpolation. It is often expedient for scanning tunneling simulations or other calculations where high-frequency wiggles of the charge density in the vacuum region are undesirable.\nPREC=High should guarantee that the absolute energies are converged to a few meV and the stress tensor converged within a few kBar.\nRelated tags and articles\nNGX,\nNGY,\nNGZ,\nNGXF,\nNGYF,\nNGZF,\nENCUT,\nENAUG,\nENMIN,\nENMAX,\nROPT,\nLREAL,\nADDGRID,\nPRECFOCK,\nEnergy cutoff and FFT mesh,\nWrap-around errors\nExamples that use this tag\n<div class=\"printfooter\"",
+   "fact_in_top1": true,
+   "fact_in_top3": true
+  },
+  {
+   "qid": "vasp-02",
+   "query": "VASP 的 ISMEAR 默认值是多少？",
+   "software": "VASP",
+   "expected": "vasp-wiki:ISMEAR",
+   "expected_fact": "1",
+   "arms": {
+    "bm25": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "vasp-wiki:ISMEAR"
+    },
+    "vector": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "vasp-wiki:ISMEAR"
+    },
+    "hybrid": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "vasp-wiki:ISMEAR"
+    }
+   },
+   "top1_text": "ISMEAR = -15 | -14 | -5 | -4 | -3 | -2 | -1 | 0 | [integer]>0\nDefault: ISMEAR = 1\nDescription: ISMEAR determines how the partial occupancies fnk are set for each orbital. SIGMA determines the width of the smearing in eV.\nPlease consider how-to guide to choose the optimal smearing technique.\nTag options\nISMEAR > 0: method of Methfessel-Paxton order ISMEAR with width SIGMA.\n| Mind: Methfessel-Paxton can yield erroneous results for insulators because the partial occupancies can be unphysical.\nISMEAR = 0: Gaussian smearing with width SIGMA.\nISMEAR = -1: Fermi smearing with width SIGMA.\nISMEAR = -2: Partial occupancies are read in from the WAVECAR and kept fixed throughout run. Alternatively, you can also choose occupancies in the INCAR file with the tag FERWE (and FERDO for ISPIN = 2 calculations).\nISMEAR = -3: perform a loop over SMEARINGS parameters supplied in the INCAR file.\nISMEAR = -4: Tetrahedron method without smearing.\nISMEAR = -5: Tetrahedron method with Blöchl corrections[1] without smearing.\nISMEAR = -14: Tetrahedron method with Fermi-Dirac smearing SIGMA.\nISMEAR = -15: Tetrahedron method with Blöchl corrections[1] with Fermi-Dirac smearing SIGMA.\n| Mind: Use a Γ-centered k-mesh for the tetrahedron methods.\nRelated tags and articles\nSIGMA,\nEFERMI,\nEFERMI_NEDOS,\nFERWE,\nFERDO,\nSMEARINGS,\nSmearing technique,\nK-point integration\nExamples that use this tag\nReferences\n↑ a b P.E. Blöchl, O. Jepsen, and O.K. Andersen, Phys. Rev. B 49, 16223 (1994).\n<div class=\"printfooter\"",
+   "fact_in_top1": true,
+   "fact_in_top3": true
+  },
+  {
+   "qid": "vasp-03",
+   "query": "VASP 的 EDIFF 默认电子步收敛标准是多少？",
+   "software": "VASP",
+   "expected": "vasp-wiki:EDIFF",
+   "expected_fact": "10^-4",
+   "arms": {
+    "bm25": {
+     "rank": 3,
+     "hit1": false,
+     "hit3": true,
+     "top1": "vasp-wiki:IBRION"
+    },
+    "vector": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "vasp-wiki:EDIFF"
+    },
+    "hybrid": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "vasp-wiki:EDIFF"
+    }
+   },
+   "top1_text": "EDIFF = [real]\nDefault: EDIFF = [math]\\displaystyle{ 10^{-4} }[/math]\nDescription: EDIFF specifies the global break condition for the electronic SC-loop. EDIFF is specified in units of eV.\nThe relaxation of the electronic degrees of freedom stops if the total (free) energy change and the band-structure-energy change ('change of eigenvalues') between two steps are both smaller than EDIFF (in eV). For EDIFF=0, strictly NELM electronic self-consistency steps will be performed.\nIn most cases, the convergence speed is quadratic, so often the cost for the additional iterations is small. Hence, for well converged calculations, we strongly recommend to decrease EDIFF to 1E-6. For finite difference calculations (e.g. phonons), even EDIFF = 1E-7 might be required in order to obtain precise results. On the other hand, for large systems with many atoms and/or when using METAGGA functionals, attaining an energy convergence of 1E-8 or even 1E-7 might be difficult. So, overall EDIFF= 1E-6 is likely the best compromise.\n| Tip: You can get information at each electronic step using NWRITE = 2,3.\nRelated tags and articles\nEDIFFG, NWRITE\nExamples that use this tag\n<div class=\"printfooter\"",
+   "fact_in_top1": false,
+   "fact_in_top3": false
+  },
+  {
+   "qid": "vasp-04",
+   "query": "VASP 做结构优化时 IBRION 应该怎么选？",
+   "software": "VASP",
+   "expected": "vasp-wiki:IBRION",
+   "expected_fact": "2",
+   "arms": {
+    "bm25": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "vasp-wiki:IBRION"
+    },
+    "vector": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "vasp-wiki:IBRION"
+    },
+    "hybrid": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "vasp-wiki:IBRION"
+    }
+   },
+   "top1_text": "IBRION = -1 | 0 | 1 | 2 | 3 | 5 | 6 | 7 | 8 | 11 | 12 | 40 | 44\n| Default: IBRION\n| = -1\n| for NSW=−1 or 0\n|\n| = 0\n| else\nDescription: determines how the crystal structure changes during the calculation:\nno update\nIBRION = -1 (Avoid setting IBRION = -1 with NSW > 0 to prevent recomputing the same structure NSW times).\nMolecular dynamics\nIBRION = 0\nStructure optimization\nIBRION = 1 RMM-DIIS\nIBRION = 2 conjugate gradient\nIBRION = 3 damped molecular dynamics\nComputing phonon modes\nIBRION = 5 finite differences without symmetry (deprecated; use 6 instead)\nIBRION = 6 finite differences with symmetry\nIBRION = 7 perturbation theory without symmetry (deprecated; use 8 instead)\nIBRION = 8 perturbation theory with symmetry\nAnalyzing transition states\nIBRION = 40 intrinsic-reaction-coordinate calculations\nIBRION = 44 improved dimer method\nUser-supplied interactive changes\nIBRION = 11 from standard input\nIBRION = 12 from Python plugin\nMolecular dynamics\nIn molecular-dynamics (MD) simulations the positions of the ions are updated using a classical equation of motion for the ions. There are several algorithms for the time propagation in MD controlled by selecting MDALGO and the choice of the thermostats. The MD run performs NSW timesteps of length POTIM.\nFrequently, performing an ab-initio calculations in every step of an MD simulation is too expensive so that machine-learned force fields are needed.\n| Tip: In order to limit the output of the MD simulation, control the verbosity by setting NWRITE=0,1, or reduce the frequency of output using ML_OUTBLOCK, NBLOCK, or KBLOCK.\nStructure optimization\nVASP optimizes the structure based on the degrees of freedom selected with the ISIF tag and (if used) the selective dynamics POSCAR file.\nGenerally, the larger the number of degrees of freedom, the harder it is to find the optimal solution.\nTo find the solution, VASP provides multiple algorithms:\nRMM-DIIS (IBRION = 1) reduces the forces by linear combination of previous positions. It is the method of choice for larger systems (>20 degrees of freedom) that are reasonably close to the ground-state structure.\nConjugate gradient (IBRION = 2) finds the optimal step size along a search direction. It is a robust default choice but may need more iterations than RMM-DIIS.\nDamped molecular dynamics (IBRION = 3) runs a MD simulation with decreasing velocity of the ions. Use this for large systems far away from the minimum to get to a better starting point for the other algorithms.\nConsult the structure optimization page for advise on how to choose the optimization algorithm.\nComputing the phonon modes\nThe second-order derivatives of the total energy [math]\\displaystyle{ E }[/math] with respect to ionic positions [math]\\displaystyle{ R_{\\alpha i} }[/math] of ion [math]\\displaystyle{ \\alpha }[/math] in the direction [math]\\displaystyle{ i }[/math], is computed using a first-order derivative of the forces [math]\\displaystyle{ F_{\\beta j} }[/math]. Then, the dynamical matrix [math]\\displaystyle{ D_{\\alpha i \\beta j} }[/math] is constructed, diagonalized, and the phonon modes and frequencies of the system are reported in the OUTCAR file and vaspout.h5. Also see theory on phonons.\n| Tip: It may be necessary to set EDIFF <= 1E-6 because the default (EDIFF = 1E-4) often results in unacceptably large errors.\nVASP implements two different methods to compute the phonon modes and can use symmetry to reduce the number of computed displacements:\nIBRION = 5 finite differences without symmetry\nIBRION = 6 finite differences with symmetry\nIBRION = 7 density-functional-perturbation theory without symmetry\nIBRION = 8 density-functional-perturbation theory with symmetry\nIt is strongly recommended to use symmetry (6 or 8), as this can reduce the computational effort by several orders of magnitude without sacrifying accuracy.\nFor finite differences, the elastic tensors and internal strain tensors are computed for ISIF >= 3.\nCompute Born-effective charges, piezoelectric constants, and the ionic contribution to the dielectric tensor by specifying LEPSILON = .TRUE. (linear response theory) or LCALCEPS = .TRUE. (finite external field).\nAlso see computing the phonon dispersion and DOS.\nAnalyzing transition states\nTo study the kinetics of chemical reactions, one may want to construct transition states or follow the reaction path.\nFor the analysis of transition states the following methods are available:\nSetting IBRION = 40, you can start from a transition state and monitor the energy along an intrinsic-reaction coordinate (IRC). The IRC calculations section describes this method.\nWith the improved dimer method (IBRION = 44), you can search for a the transition state starting from an arbitrary structure in the investigated phase space.\nThe nudged elastic bands method finds an approximate reaction path based on the initial and final structure, i.e., reactant and product.\nInteractively supplied positions and lattice vectors\nOccasionally, you may want to run VASP for related structures where the overhead of restarting VASP is significant.\nIn these scenarios, VASP provides the following alternatives\nWith IBRION = 11, you can provide new structures via the standard input, cf. the INTERACTIVE tag. For ISIF >= 3, a complete POSCAR file is read, otherwise just the positions in fractional coordinates.\nIf you linked VASP with Python, you can write a Python plugin to modify the structure. Set IBRION = 12 or PLUGINS/STRUCTURE = T to activate it.\nRelated tags and articles\nRelated tags: NSW,\nPOTIM,\nMDALGO,\nSMASS,\nNFREE,\nISIF,\nLEPSILON,\nLCALCEPS\nRelated files: POSCAR, CONTCAR, XDATCAR, vaspout.h5\nRelated topics and how-to pages: Time-propagation algorithms in molecular dynamics,\nStructure optimization,\nSelective dynamics,\nComputing the phonon dispersion and DOS,\nTransition states,\nIRC calculations,\nImproved Dimer Method,\nWriting a Python plugin\nExamples that use this tag\n<div class=\"printfooter\"",
+   "fact_in_top1": true,
+   "fact_in_top3": true
+  },
+  {
+   "qid": "vasp-05",
+   "query": "What does NSW control in VASP and what is its default value?",
+   "software": "VASP",
+   "expected": "vasp-wiki:NSW",
+   "expected_fact": "0",
+   "arms": {
+    "bm25": {
+     "rank": 2,
+     "hit1": false,
+     "hit3": true,
+     "top1": "vasp-wiki:IBRION"
+    },
+    "vector": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "vasp-wiki:NSW"
+    },
+    "hybrid": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "vasp-wiki:NSW"
+    }
+   },
+   "top1_text": "NSW = [integer]\nDefault: NSW = 0\nDescription: NSW sets the maximum number of ionic steps.\nIBRION = 0:\nNSW gives the number of steps in all molecular dynamics runs. It has to be supplied, otherwise VASP exits immediately after having started. We recommend splitting long MD runs containing ab-initio calculations into multiple calculations with NSW⪅20000. For ML_MODE=run larger values of NSW should be possible, but consider setting ML_OUTBLOCK.\nIBRION != 0:\nIn all minimization algorithms (quasi-Newton, conjugate gradient, and damped molecular dynamics) NSW defines the maximum number of ionic steps.\nWithin each ionic step at most NELM electronic steps are performed. It is fewer if the convergence criterion set by EDIFF is met before. Forces and stresses are calculated according to the setting of ISIF for each ionic step.\nRelated tags and articles\nstructure optimization, NBLOCK, KBLOCK, ML_OUTBLOCK\nExamples that use this tag\n<div class=\"printfooter\"",
+   "fact_in_top1": true,
+   "fact_in_top3": true
+  },
+  {
+   "qid": "cp2k-09",
+   "query": "What is the default plane-wave cutoff in CP2K?",
+   "software": "CP2K",
+   "expected": "cp2k-2023.1:MGRID/CUTOFF",
+   "expected_fact": "280",
+   "arms": {
+    "bm25": {
+     "rank": 7,
+     "hit1": false,
+     "hit3": false,
+     "top1": "vasp-wiki:ENCUT"
+    },
+    "vector": {
+     "rank": 1,
+     "hit1": true,
+     "hit3": true,
+     "top1": "cp2k-2023.1:MGRID/CUTOFF"
+    },
+    "hybrid": {
+     "rank": 2,
+     "hit1": false,
+     "hit3": true,
+     "top1": "vasp-wiki:ENCUT"
+    }
+   },
+   "top1_text": "ENCUT = [real]\n| Default: ENCUT\n| = largest ENMAX in the POTCAR file\n|\nDescription: ENCUT specifies the energy cutoff for the plane-wave basis set in eV.\nAll plane waves with a kinetic energy smaller than [math]\\displaystyle{ E_{\\mathrm{cut}} }[/math] are included in the basis set, i.e.,\n[math]\\displaystyle{ | \\mathbf{G} + \\mathbf{k} | < G_{\\mathrm{cut}} }[/math] with [math]\\displaystyle{ E_{\\mathrm{cut}} = \\frac{\\hbar^2}{2m} G^2_{\\mathrm{cut}} }[/math]\nWith this energy cutoff, the number of plane waves included in the basis set depends on the k-point, leading to a superior behavior. For instance, for energy-volume calculations the total number of plane waves changes fairly smoothly according to the volume, while the criterion [math]\\displaystyle{ | \\mathbf{G} | < G_{\\mathrm{cut}} }[/math] (i.e. same number of plane waves for all k-points) would lead to a very rough energy-volume curve and, generally, to a slower energy convergence with respect to the basis set size.\nThe POTCAR files contain a default ENMAX (and ENMIN). Therefore, it is, in principle, not necessary to specify ENCUT in the INCAR file.\nFor calculations with more than one species, the maximum cutoff ENMAX (or ENMIN) value is used for the calculation (see PREC).\n| Important:\nThe convergence of the quantity of interest with respect to the energy cutoff ENCUT should always be checked.\nWe strongly recommend specifying the energy cutoff ENCUT always manually in the INCAR file to ensure the same accuracy between calculations. Otherwise, the default ENCUT may differ among the different calculations (e.g., for the calculation of the cohesive energy), with the consequence that the total energies, for instance, can not be compared.\nRelated tags and articles\nENMAX,\nENMIN,\nENINI,\nENAUG,\nPREC,\nNGX,\nNGY,\nNGZ,\nNGXF,\nNGYF,\nNGZF,\nPOTCAR\nExamples that use this tag\n<div class=\"printfooter\"",
+   "fact_in_top1": false,
+   "fact_in_top3": true
+  }
+ ]
+}

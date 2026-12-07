@@ -1,0 +1,115 @@
+simulation times, and that combining AlphaFold-predicted distances
+with experimental data, including NMR spectroscopy, SAXS, and cryo-
+electron microscopy (cryo-EM), would also be possible using the
+metainference framework.
+Methods
+AlphaFold-predicted distances
+Average inter-residue distances were predicted through the distogram
+head of AlphaFold1. These distances are deﬁned between the β carbon
+atom positions for all amino acid types except glycine, for which the α
+carbon atom positions were instead used. The multiple sequence
+alignment (MSA) was conducted by MMseqs251 (default setting) on
+BFD/MGnify3 and Uniclust3052. Model 1.1.1 of AlphaFold (default
+setting)1 was used for the predictions, with no structural templates.
+AlphaFold provides distributions of inter-residue distances into 64
+bins of equal width, covering the range from 2.15625 to 21.84375 Å,
+with the last bin also including distances longer than 21.84375 Å. For
+each pair of residues (i and j), AlphaFold predicts the probability pb
+ij
+that their distance is within bin b. The predicted distance ^dij and the
+standard deviation σij of the predicted distribution of the distances
+between residue i and j are calculated by
+^dij =
+X
+64
+b = 1
+dbpb
+ij
+ð1Þ
+σij =
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+X
+64
+b = 1
+db  ^dij
+
+2
+pb
+ij
+v
+u
+u
+t
+ð2Þ
+where db represents the central value of bin b.
+Metainference
+Metainference is a Bayesian inference method that enables the deter-
+mination of structural ensembles by combining prior information and
+experimental data according to the maximum entropy principle28. In
+this work, we implemented this method by using the distogram (or
+distance map) dAF predicted by AlphaFold as pseudo-experimental
+data. By design, metainference can disentangle structural hetero-
+geneity from systematic errors, such as force ﬁeld or forward
+model inaccuracies, random errors in the data, and errors due to the
+limited sample size of the ensemble28. The molecular simulations are
+carried
+out
+according
+to
+the
+metainference
+energy
+function,
+E =  kBT log pMI
+
+
+, where kB is the Boltzmann constant, T is the
+temperature, and pMI is the metainference, maximum-entropy-com-
+patible, posterior probability
+pMI X, σSEM, σBjD
+
+
+=
+Y
+NR
+r = 1
+p Xr
+
+ Y
+ND
+i = 1
+pðDj X, σSEM
+i
+, σB
+r, iÞpðσr, iÞ
+ð3Þ
+In this formula, X denotes the vector comprising the atomic
+coordinates of the structural ensemble, consisting of individual repli-
+cas Xr (NR in total), σSEM the error associated to the limited number of
+replicas in the ensemble, σB the random and systematic errors in the
+prior molecular dynamics force ﬁeld as well as in the forward model
+and the data, and dAF the AlphaFold distogram. Note that σSEM is cal-
+culated for each data point (σi
+SEM), while σB is computed for each data
+point i and replica r as σr,i
+B. The functional form of the likelihood
+Fig. 5 | Structural ensemble of human prion protein predicted using AlphaFold-
+Metainference. A An individual structure predicted by AlphaFold46. The colors
+correspond to the predicted local distance difference test (pLDDT) score of
+AlphaFold. The presence of long regions of low pLDDT score (red) indicates that
+the disordered regions are not well predicted. B Structural ensemble predicted by
+AlphaFold-Metainference. C Comparison between the pairwise distance distribu-
+tions obtained by SAXS (black) with those predicted by AlphaFold single structure
+(purple) and by AlphaFold-Metainference (green).
+Fig. 4 | Structural ensemble of ataxin-3 predicted using AlphaFold-
+Metainference. A An individual structure of ataxin-3 predicted by AlphaFold46. The
+colors correspond to the predicted local distance difference test (pLDDT) score of
+AlphaFold. The presence of long regions of low pLDDT score (red) indicates that
+the disordered regions are not well predicted. B Structural ensemble of ataxin-3
+predicted by AlphaFold-Metainference. C Comparison between the pairwise dis-
+tance distributions obtained by SAXS (black) with those predicted by AlphaFold
+single structure (purple) and by AlphaFold-Metainference (green).
+Article
+https://doi.org/10.1038/s41467-025-56572-9
+Nature Communications|   (2025) 16:1632 
+5

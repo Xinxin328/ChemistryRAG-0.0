@@ -1,0 +1,103 @@
+{
+ "page": {
+  "doc_id": "doc_fc5c14ec43a2",
+  "pdf_page": 5,
+  "image": "step1/corpus_v1/review_images/doc_fc5c14ec43a2-p005.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "three_column_back_matter",
+  "visual_anchor": "All text segments sit in the band y50.4-120.4: b000 in the left column x36.9-201.0, b001 in the middle column x214.9-378.6, and b002-b004 stacked in the right column x393.1 (widths 89-148 pt); the rest of the page below y120.4 carries no segment; b007 is the 10.7 pt-wide rotated strip at x563.7-574.4.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "The page is the back-matter continuation: funding and author contributions (b000), author contributions/competing interests with the data-availability statement (b001), supplementary-materials listing (b002, b003), and the received/accepted line with DOI (b004).",
+   "Reading order inversion: b001 (middle column, ro=0) precedes b000 (left column, ro=1), although b000's '...synthesized the precursor monomers;' is continued by b001's 'S.R.K. did the TPD experiments;'.",
+   "b001 mixes back-matter sentences with the data-availability statement; only the data statement is indexed as knowledge content.",
+   "No formula or table segments on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "reading_order",
+    "segments": ["doc_fc5c14ec43a2:p005:b000", "doc_fc5c14ec43a2:p005:b001"],
+    "finding": "b001 (middle column, ro=0) is ordered before b000 (left column, ro=1), but the sentence runs from b000's '...synthesized the precursor monomers;' into b001's 'S.R.K. did the TPD experiments;'."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [
+   {
+    "segment_id": "doc_fc5c14ec43a2:p005:b001",
+    "statement": "Data and metadata for all simulations are openly available at doi.org/10.5281/zenodo.4740196 under a CC-BY 4.0 license."
+   }
+  ],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "doi.org/10.5281/zenodo.4740196",
+    "segment_id": "doc_fc5c14ec43a2:p005:b001"
+   },
+   {
+    "kind": "supplement",
+    "pointer": "science.sciencemag.org/content/372/6544/852/suppl/DC1",
+    "segment_id": "doc_fc5c14ec43a2:p005:b003"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_fc5c14ec43a2:p005:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Middle column block bbox (214.9,50.4)-(378.6,120.4), ro=0. Contains the author-contribution sentences ('S.R.K. did the TPD experiments; ... M.W.T. synthesized the precursor monomers'), 'Competing interests: The authors declare no competing financial interests.', and the data statement 'All data are available in the main text or the supplementary materials. Data and metadata for all simulations are openly available at doi.org/10.5281/zenodo.4740196 under a CC-BY 4.0 license.' The data-availability sentence is knowledge content; the block also carries back-matter sentences (contributions, competing interests)."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p005:b000",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Left column block bbox (36.9,50.4)-(201.0,120.4), ro=1. Continues p004 b005's funding paragraph ('research fellowship for postdoctoral researchers (Q.F.); the European Union’s Horizon 2020 ... nos. 839242 and 845060', 'WPI, MEXT, Japan') and the author-contribution statement ('J.M.G., P.L., and U.K. conceived and supervised the experiments; ...'); funding and author contributions are back matter."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p005:b002",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Heading block bbox (393.1,50.5)-(482.4,56.5), text 'SUPPLEMENTARY MATERIALS'; section label at the head of the right back-matter column."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p005:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Listing bbox (393.1,60.4)-(540.7,98.4): 'science.sciencemag.org/content/372/6544/852/suppl/DC1', 'Materials and Methods', 'Supplementary Text', 'Figs. S1 to S24', 'References (39–51)'; publisher supplementary-materials index. The supplement URL is recorded as a page-level resource pointer."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p005:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Block bbox (393.1,106.2)-(490.5,120.4): '6 January 2021; accepted 14 April 2021' and DOI '10.1126/science.abg4509'; receipt/acceptance line and publication DOI, back matter."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p005:b007",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Rotated strip bbox (563.7,235.3)-(574.4,520.6), quality flag rotated_text; text is the 'Downloaded from https://www.science.org at Xiamen University on September 24, 2026' watermark."
+  }
+ ]
+}

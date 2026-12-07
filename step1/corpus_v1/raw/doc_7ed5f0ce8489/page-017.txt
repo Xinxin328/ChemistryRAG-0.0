@@ -1,0 +1,39 @@
+VESTA.109 Unless stated otherwise, all systems are structurally optimized using the Broyden-
+Fletcher-Goldfarb-Shanno (BFGS) algorithm110 with convergence thresholds of 10−4 Ry,
+10−3 Ry/Bohr, and 0.5 kbar for the total energy, forces, and pressure, respectively.
+KS
+wavefunctions (charge density) are expanded in plane waves up to a kinetic-energy cutoff
+of 90 Ry (1080 Ry) using PBE111 pseudopotentials for pyrite and the Fe(II) molecular com-
+plexes, and PBEsol pseudopotentials for β-MnO2 4 taken from the SSSP Precision library
+v. 1.1.2.115,116 The projected density of states (PDOS) is obtained using a Gaussian smear-
+ing with a broadening parameter of 0.02 Ry and employing the diag basis feature of the
+projwfc.x code, which projects the wavefunctions onto the eigenstates of the occupation
+matrix rather than using unrotated atomic orbital projectors.54 This allows for a clear dis-
+tinction between tg/t2g and eg states, regardless of the orientation of the global coordinate
+system. Fe(II) molecular complexes are simulated at a fixed +2 charge state in cubic boxes
+with an edge length of 15 ˚A and using only the Γ point to sample the Brillouin zone. The
+total magnetization of the molecular complexes is always fixed to either 4.0 µB or 0.0 µB in
+order to compute high-spin (HS) and low-spin (LS) configurations, respectively. The start-
+ing geometries of the Fe(II) molecular complexes are taken from the SI of Ref. 76, whereas
+experimental structures are chosen as a starting points for FeS2 and β-MnO2. The Brillouin
+zones of FeS2 and β-MnO2 are sampled with uniform Γ-centered Monkhorst-Pack meshes of
+sizes 9 × 9 × 9 and 4 × 4 × 6, respectively.
+We use L¨owdin-orthogonalized atomic orbitals as Hubbard projectors (OAO)91,95 for all
+DFT+U calculations including those with orbital-resolved U parameters.
+Shell-averaged
+Hubbard parameters are evaluated using the DFPT implementation51,52 of the HP code
+(hp.x)67 included in Quantum ESPRESSO , employing q point meshes of size 2 × 2 × 2
+for FeS2 and β-MnO2, and 1 × 1 × 1 for the Fe(II) molecular complexes, respectively. We
+compute orbital-resolved U parameters according to the LR-cDFT approach described in
+4We
+used
+Fe.pbe-spn-kjpaw psl.0.2.1.UPF,112
+s pbe v1.4.uspp.F.UPF,113
+O.pbe-n-kjpaw psl.0.1.UPF,112 H.pbe-rrkjus psl.1.0.0.UPF,114 P.pbe-n-rrkjus psl.1.0.0.UPF,114
+C.pbe-n-kjpaw psl.1.0.0.UPF,114
+N.pbe-n-radius 5.UPF
+(THEOS
+pseudo)
+and
+mn pbesol v1.5.uspp.F.UPF113 and O.pbesol-n-kjpaw psl.0.1.UPF112 for β-MnO2.
+17

@@ -1,0 +1,76 @@
+where α and β label Cartesian coordinates, and
+∂
+∂Riα indicates the partial derivative of
+the kernel with respect to the position of atom i.
+The n-body energy kernel function
+k(n)(ρ(n)
+i , ρ(n)
+j ) is ﬁrst expressed in terms of the partitions of n atoms of the two atomic
+environments ρi and ρj, and is deﬁned as:
+k(n)(ρ(n)
+i , ρ(n)
+j ) =
+X
+p∈ρ(n)
+i
+q∈ρ(n)
+j
+˜k(n)(p, q) =
+X
+p∈ρ(n)
+i
+q∈ρ(n)
+j
+σ(n)
+sig exp
+
+−(d(n)
+ij )2
+2(l(n))2
+
+ϕ(n)
+cut ,
+(6)
+where ˜k(n)(p, q) is a Gaussian kernel function, built using the deﬁnition of distance between
+n-atoms subsets as described before. The σ(n)
+sig and l(n) are hyperparameters independent of p
+and q, that set the signal variance related to the maximum uncertainty and the length scale,
+respectively. The smooth cutoﬀfunction ϕ(n)
+cut dampens the kernel to zero as interatomic
+distances approach rcut. In this work, we chose a quadratic form for the cutoﬀfunction,
+ϕ(2)
+cut(p, q) = (rq −rcut)2(rp −rcut)2,
+(7)
+ϕ(3)
+cut(p, q) =
+Y
+s
+(rs
+p −rcut)2 Y
+t
+(rt
+q −rcut)2.
+(8)
+The GP regression model uses training data as a reference set of NT atomic environments.
+In particular, predictions of force values and variances require a 3NT×3NT covariance matrix
+Σ = Σiα,jβ = kαβ(ρi, ρj) + σ2
+nδijδαβ
+(9)
+where σn is a noise parameter (indices iα and jβ are grouped together).
+We deﬁne an
+auxiliary 3NT dimensional vector η with components
+ηiα := (Σ−1)iα,jβFjβ .
+(10)
+In order to make a prediction of forces and their errors on a target structure ρi, we
+compute the Gaussian kernel vector ¯kiα for atom i and a direction α (α = x, y, z), where the
+components of the vector are kernel distances (¯kiα)jβ := kαβ(ρi, ρj) between the prediction
+iα and the training set points jβ, j = 1, ..., NT, β = x, y, z. Finally, the predictions of the
+mean value of the Cartesian component α of the force Fiα acting on the atom at the center
+of the atomic environment ρi and its variance Viα are given by [60]:
+Fiα = ¯k⊤
+iαη ,
+(11)
+Viα = kαα(ρi, ρi) −¯k⊤
+iαΣ−1¯kiα .
+(12)
+19

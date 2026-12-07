@@ -1,0 +1,1296 @@
+{
+  "width": 612.0,
+  "height": 792.0,
+  "blocks": [
+    {
+      "source_block_index": 0,
+      "bbox": [
+        71.88984680175781,
+        72.84463500976562,
+        538.397705078125,
+        84.81741333007812
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            72.84463500976562,
+            538.397705078125,
+            84.81741333007812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "expensive, instead of updating the model at each learning step, we update it at the end of",
+              "bbox": [
+                71.88984680175781,
+                72.84463500976562,
+                538.397705078125,
+                84.81741333007812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                81.81524658203125
+              ]
+            }
+          ],
+          "text": "expensive, instead of updating the model at each learning step, we update it at the end of"
+        }
+      ],
+      "raw_text": "expensive, instead of updating the model at each learning step, we update it at the end of"
+    },
+    {
+      "source_block_index": 1,
+      "bbox": [
+        71.88984680175781,
+        93.77548217773438,
+        538.4097290039062,
+        105.74826049804688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            93.77548217773438,
+            538.4097290039062,
+            105.74826049804688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "each MD simulation. This “batching” approach is one of many possible training schemes",
+              "bbox": [
+                71.88984680175781,
+                93.77548217773438,
+                538.4097290039062,
+                105.74826049804688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                102.74609375
+              ]
+            }
+          ],
+          "text": "each MD simulation. This “batching” approach is one of many possible training schemes"
+        }
+      ],
+      "raw_text": "each MD simulation. This “batching” approach is one of many possible training schemes"
+    },
+    {
+      "source_block_index": 2,
+      "bbox": [
+        71.88984680175781,
+        114.70730590820312,
+        407.366943359375,
+        126.68008422851562
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            114.70730590820312,
+            407.366943359375,
+            126.68008422851562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "and is chosen for reasons of eﬃciency. The procedure is as below:",
+              "bbox": [
+                71.88984680175781,
+                114.70730590820312,
+                407.366943359375,
+                126.68008422851562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                123.67791748046875
+              ]
+            }
+          ],
+          "text": "and is chosen for reasons of eﬃciency. The procedure is as below:"
+        }
+      ],
+      "raw_text": "and is chosen for reasons of eﬃciency. The procedure is as below:"
+    },
+    {
+      "source_block_index": 3,
+      "bbox": [
+        86.70280456542969,
+        145.98904418945312,
+        406.475341796875,
+        157.96182250976562
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.70280456542969,
+            145.98904418945312,
+            406.475341796875,
+            157.96182250976562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "1. Run MD simulation on a system of a given size with MGP;",
+              "bbox": [
+                86.70280456542969,
+                145.98904418945312,
+                406.475341796875,
+                157.96182250976562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.70280456542969,
+                154.95965576171875
+              ]
+            }
+          ],
+          "text": "1. Run MD simulation on a system of a given size with MGP;"
+        }
+      ],
+      "raw_text": "1. Run MD simulation on a system of a given size with MGP;"
+    },
+    {
+      "source_block_index": 4,
+      "bbox": [
+        86.70280456542969,
+        176.23623657226562,
+        457.8471984863281,
+        188.20901489257812
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.70280456542969,
+            176.23623657226562,
+            457.8471984863281,
+            188.20901489257812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "2. Predict mapped uncertainties for the frames from the MD trajectory;",
+              "bbox": [
+                86.70280456542969,
+                176.23623657226562,
+                457.8471984863281,
+                188.20901489257812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.70280456542969,
+                185.20684814453125
+              ]
+            }
+          ],
+          "text": "2. Predict mapped uncertainties for the frames from the MD trajectory;"
+        }
+      ],
+      "raw_text": "2. Predict mapped uncertainties for the frames from the MD trajectory;"
+    },
+    {
+      "source_block_index": 5,
+      "bbox": [
+        86.70280456542969,
+        206.48342895507812,
+        538.39111328125,
+        218.45620727539062
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.70280456542969,
+            206.48342895507812,
+            538.39111328125,
+            218.45620727539062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "3. Select frames of highest uncertainties in diﬀerent structures (crystal, transition state",
+              "bbox": [
+                86.70280456542969,
+                206.48342895507812,
+                538.39111328125,
+                218.45620727539062
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.70280456542969,
+                215.45404052734375
+              ]
+            }
+          ],
+          "text": "3. Select frames of highest uncertainties in diﬀerent structures (crystal, transition state"
+        }
+      ],
+      "raw_text": "3. Select frames of highest uncertainties in diﬀerent structures (crystal, transition state"
+    },
+    {
+      "source_block_index": 6,
+      "bbox": [
+        101.7918930053711,
+        227.41427612304688,
+        383.7442932128906,
+        239.38705444335938
+      ],
+      "lines": [
+        {
+          "bbox": [
+            101.7918930053711,
+            227.41427612304688,
+            383.7442932128906,
+            239.38705444335938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "and disordered phase) for additional DFT calculations;",
+              "bbox": [
+                101.7918930053711,
+                227.41427612304688,
+                383.7442932128906,
+                239.38705444335938
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                101.7918930053711,
+                236.3848876953125
+              ]
+            }
+          ],
+          "text": "and disordered phase) for additional DFT calculations;"
+        }
+      ],
+      "raw_text": "and disordered phase) for additional DFT calculations;"
+    },
+    {
+      "source_block_index": 7,
+      "bbox": [
+        86.70280456542969,
+        257.6614685058594,
+        538.4152221679688,
+        269.6342468261719
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.70280456542969,
+            257.6614685058594,
+            538.4152221679688,
+            269.6342468261719
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "4. Add atomic environments from those frames based on uncertainty to the training set",
+              "bbox": [
+                86.70280456542969,
+                257.6614685058594,
+                538.4152221679688,
+                269.6342468261719
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.70280456542969,
+                266.632080078125
+              ]
+            }
+          ],
+          "text": "4. Add atomic environments from those frames based on uncertainty to the training set"
+        }
+      ],
+      "raw_text": "4. Add atomic environments from those frames based on uncertainty to the training set"
+    },
+    {
+      "source_block_index": 8,
+      "bbox": [
+        101.7918930053711,
+        278.59326171875,
+        135.53335571289062,
+        290.5660400390625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            101.7918930053711,
+            278.59326171875,
+            135.53335571289062,
+            290.5660400390625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "of GP;",
+              "bbox": [
+                101.7918930053711,
+                278.59326171875,
+                135.53335571289062,
+                290.5660400390625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                101.7918930053711,
+                287.5638732910156
+              ]
+            }
+          ],
+          "text": "of GP;"
+        }
+      ],
+      "raw_text": "of GP;"
+    },
+    {
+      "source_block_index": 9,
+      "bbox": [
+        86.70280456542969,
+        308.8394775390625,
+        366.71759033203125,
+        320.812255859375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.70280456542969,
+            308.8394775390625,
+            366.71759033203125,
+            320.812255859375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "5. Construct a new MGP BFF using the updated GP;",
+              "bbox": [
+                86.70280456542969,
+                308.8394775390625,
+                366.71759033203125,
+                320.812255859375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.70280456542969,
+                317.8100891113281
+              ]
+            }
+          ],
+          "text": "5. Construct a new MGP BFF using the updated GP;"
+        }
+      ],
+      "raw_text": "5. Construct a new MGP BFF using the updated GP;"
+    },
+    {
+      "source_block_index": 10,
+      "bbox": [
+        86.70280456542969,
+        339.0867004394531,
+        456.41180419921875,
+        351.0594787597656
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.70280456542969,
+            339.0867004394531,
+            456.41180419921875,
+            351.0594787597656
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "6. Repeat the process for same or larger simulation using the new BFF.",
+              "bbox": [
+                86.70280456542969,
+                339.0867004394531,
+                456.41180419921875,
+                351.0594787597656
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.70280456542969,
+                348.05731201171875
+              ]
+            }
+          ],
+          "text": "6. Repeat the process for same or larger simulation using the new BFF."
+        }
+      ],
+      "raw_text": "6. Repeat the process for same or larger simulation using the new BFF."
+    },
+    {
+      "source_block_index": 11,
+      "bbox": [
+        86.84087371826172,
+        370.3683776855469,
+        538.3975830078125,
+        382.3411560058594
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.84087371826172,
+            370.3683776855469,
+            538.3975830078125,
+            382.3411560058594
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "The above steps form one iteration, and can be run several times to reﬁne the force",
+              "bbox": [
+                86.84087371826172,
+                370.3683776855469,
+                538.3975830078125,
+                382.3411560058594
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.84087371826172,
+                379.3389892578125
+              ]
+            }
+          ],
+          "text": "The above steps form one iteration, and can be run several times to reﬁne the force"
+        }
+      ],
+      "raw_text": "The above steps form one iteration, and can be run several times to reﬁne the force"
+    },
+    {
+      "source_block_index": 12,
+      "bbox": [
+        71.88984680175781,
+        391.3002014160156,
+        538.4216918945312,
+        403.2729797363281
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            391.3002014160156,
+            538.4216918945312,
+            403.2729797363281
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "ﬁeld. In our force ﬁeld training for stanene, we performed one iteration of 32 atoms as",
+              "bbox": [
+                71.88984680175781,
+                391.3002014160156,
+                538.4216918945312,
+                403.2729797363281
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                400.27081298828125
+              ]
+            }
+          ],
+          "text": "ﬁeld. In our force ﬁeld training for stanene, we performed one iteration of 32 atoms as"
+        }
+      ],
+      "raw_text": "ﬁeld. In our force ﬁeld training for stanene, we performed one iteration of 32 atoms as"
+    },
+    {
+      "source_block_index": 13,
+      "bbox": [
+        71.88984680175781,
+        412.2320556640625,
+        538.4337158203125,
+        424.204833984375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            412.2320556640625,
+            538.4337158203125,
+            424.204833984375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "described before, and two iterations all on the system size of 200 atoms at 500K, a relatively",
+              "bbox": [
+                71.88984680175781,
+                412.2320556640625,
+                538.4337158203125,
+                424.204833984375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                421.2026672363281
+              ]
+            }
+          ],
+          "text": "described before, and two iterations all on the system size of 200 atoms at 500K, a relatively"
+        }
+      ],
+      "raw_text": "described before, and two iterations all on the system size of 200 atoms at 500K, a relatively"
+    },
+    {
+      "source_block_index": 14,
+      "bbox": [
+        71.88984680175781,
+        433.1628723144531,
+        538.3976440429688,
+        445.1356506347656
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            433.1628723144531,
+            538.3976440429688,
+            445.1356506347656
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "high temperature to explore diverse structures in the conﬁguration phase space. We denote",
+              "bbox": [
+                71.88984680175781,
+                433.1628723144531,
+                538.3976440429688,
+                445.1356506347656
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                442.13348388671875
+              ]
+            }
+          ],
+          "text": "high temperature to explore diverse structures in the conﬁguration phase space. We denote"
+        }
+      ],
+      "raw_text": "high temperature to explore diverse structures in the conﬁguration phase space. We denote"
+    },
+    {
+      "source_block_index": 15,
+      "bbox": [
+        71.88984680175781,
+        454.0946960449219,
+        538.3859252929688,
+        466.0674743652344
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            454.0946960449219,
+            538.3859252929688,
+            466.0674743652344
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the MGP BFF from the on-the-ﬂy training of 32 atoms as MGP-1, the ones from the two",
+              "bbox": [
+                71.88984680175781,
+                454.0946960449219,
+                538.3859252929688,
+                466.0674743652344
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                463.0653076171875
+              ]
+            }
+          ],
+          "text": "the MGP BFF from the on-the-ﬂy training of 32 atoms as MGP-1, the ones from the two"
+        }
+      ],
+      "raw_text": "the MGP BFF from the on-the-ﬂy training of 32 atoms as MGP-1, the ones from the two"
+    },
+    {
+      "source_block_index": 16,
+      "bbox": [
+        71.88984680175781,
+        475.0255126953125,
+        538.4097900390625,
+        486.998291015625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            475.0255126953125,
+            538.4097900390625,
+            486.998291015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "iterations of training on 200 atoms as MGP-2 and MGP-3. MD are simulated by MGP-1, 2,",
+              "bbox": [
+                71.88984680175781,
+                475.0255126953125,
+                538.4097900390625,
+                486.998291015625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                483.9961242675781
+              ]
+            }
+          ],
+          "text": "iterations of training on 200 atoms as MGP-2 and MGP-3. MD are simulated by MGP-1, 2,"
+        }
+      ],
+      "raw_text": "iterations of training on 200 atoms as MGP-2 and MGP-3. MD are simulated by MGP-1, 2,"
+    },
+    {
+      "source_block_index": 17,
+      "bbox": [
+        71.88984680175781,
+        495.9573669433594,
+        538.3856811523438,
+        507.9301452636719
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            495.9573669433594,
+            538.3856811523438,
+            507.9301452636719
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "3 and the predicted uncertainties of the frames from the three MD trajectories predicted by",
+              "bbox": [
+                71.88984680175781,
+                495.9573669433594,
+                538.3856811523438,
+                507.9301452636719
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                504.927978515625
+              ]
+            }
+          ],
+          "text": "3 and the predicted uncertainties of the frames from the three MD trajectories predicted by"
+        }
+      ],
+      "raw_text": "3 and the predicted uncertainties of the frames from the three MD trajectories predicted by"
+    },
+    {
+      "source_block_index": 18,
+      "bbox": [
+        71.88984680175781,
+        516.8881225585938,
+        538.3856811523438,
+        528.8609008789062
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            516.8881225585938,
+            538.3856811523438,
+            528.8609008789062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "MGP BFF are shown in Fig.3a. First, there is a drastic increase of uncertainty within each",
+              "bbox": [
+                71.88984680175781,
+                516.8881225585938,
+                538.3856811523438,
+                528.8609008789062
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                525.8587646484375
+              ]
+            }
+          ],
+          "text": "MGP BFF are shown in Fig.3a. First, there is a drastic increase of uncertainty within each"
+        }
+      ],
+      "raw_text": "MGP BFF are shown in Fig.3a. First, there is a drastic increase of uncertainty within each"
+    },
+    {
+      "source_block_index": 19,
+      "bbox": [
+        71.88984680175781,
+        537.8200073242188,
+        538.4336547851562,
+        549.7927856445312
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            537.8200073242188,
+            538.4336547851562,
+            549.7927856445312
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "trajectory at a certain time. This increase corresponds to the transition from crystal lattice",
+              "bbox": [
+                71.88984680175781,
+                537.8200073242188,
+                538.4336547851562,
+                549.7927856445312
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                546.7906494140625
+              ]
+            }
+          ],
+          "text": "trajectory at a certain time. This increase corresponds to the transition from crystal lattice"
+        }
+      ],
+      "raw_text": "trajectory at a certain time. This increase corresponds to the transition from crystal lattice"
+    },
+    {
+      "source_block_index": 20,
+      "bbox": [
+        71.88984680175781,
+        558.7507934570312,
+        538.4337158203125,
+        570.7235717773438
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            558.7507934570312,
+            538.4337158203125,
+            570.7235717773438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "to a disordered phase, so the uncertainty acts as an automatic indicator of the structural",
+              "bbox": [
+                71.88984680175781,
+                558.7507934570312,
+                538.4337158203125,
+                570.7235717773438
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                567.721435546875
+              ]
+            }
+          ],
+          "text": "to a disordered phase, so the uncertainty acts as an automatic indicator of the structural"
+        }
+      ],
+      "raw_text": "to a disordered phase, so the uncertainty acts as an automatic indicator of the structural"
+    },
+    {
+      "source_block_index": 21,
+      "bbox": [
+        71.88984680175781,
+        579.6826782226562,
+        538.4215087890625,
+        591.6554565429688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            579.6826782226562,
+            538.4215087890625,
+            591.6554565429688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "change. Next, the uncertainties of MGP-1, 2, 3 decrease iteration by iteration, indicating our",
+              "bbox": [
+                71.88984680175781,
+                579.6826782226562,
+                538.4215087890625,
+                591.6554565429688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                588.6533203125
+              ]
+            }
+          ],
+          "text": "change. Next, the uncertainties of MGP-1, 2, 3 decrease iteration by iteration, indicating our"
+        }
+      ],
+      "raw_text": "change. Next, the uncertainties of MGP-1, 2, 3 decrease iteration by iteration, indicating our"
+    },
+    {
+      "source_block_index": 22,
+      "bbox": [
+        71.88984680175781,
+        600.6134643554688,
+        538.3977661132812,
+        612.5862426757812
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            600.6134643554688,
+            538.3977661132812,
+            612.5862426757812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "model becomes more conﬁdent as it collects more data. The mean absolute error (MAE) of",
+              "bbox": [
+                71.88984680175781,
+                600.6134643554688,
+                538.3977661132812,
+                612.5862426757812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                609.5841064453125
+              ]
+            }
+          ],
+          "text": "model becomes more conﬁdent as it collects more data. The mean absolute error (MAE) of"
+        }
+      ],
+      "raw_text": "model becomes more conﬁdent as it collects more data. The mean absolute error (MAE) of"
+    },
+    {
+      "source_block_index": 23,
+      "bbox": [
+        71.88984680175781,
+        621.5453491210938,
+        538.3857421875,
+        633.5181274414062
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            621.5453491210938,
+            538.3857421875,
+            633.5181274414062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "force predictions of MGP BFF against DFT is investigated, as presented in Fig.3b, showing",
+              "bbox": [
+                71.88984680175781,
+                621.5453491210938,
+                538.3857421875,
+                633.5181274414062
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                630.5159912109375
+              ]
+            }
+          ],
+          "text": "force predictions of MGP BFF against DFT is investigated, as presented in Fig.3b, showing"
+        }
+      ],
+      "raw_text": "force predictions of MGP BFF against DFT is investigated, as presented in Fig.3b, showing"
+    },
+    {
+      "source_block_index": 24,
+      "bbox": [
+        71.88984680175781,
+        642.4771728515625,
+        538.3857421875,
+        654.449951171875
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            642.4771728515625,
+            538.3857421875,
+            654.449951171875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "that MGP BFF becomes also more accurate with each subsequent training iterations. The",
+              "bbox": [
+                71.88984680175781,
+                642.4771728515625,
+                538.3857421875,
+                654.449951171875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                651.4478149414062
+              ]
+            }
+          ],
+          "text": "that MGP BFF becomes also more accurate with each subsequent training iterations. The"
+        }
+      ],
+      "raw_text": "that MGP BFF becomes also more accurate with each subsequent training iterations. The"
+    },
+    {
+      "source_block_index": 25,
+      "bbox": [
+        71.88984680175781,
+        663.407958984375,
+        538.397705078125,
+        675.3807373046875
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            663.407958984375,
+            538.397705078125,
+            675.3807373046875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "accuracy of force prediction from MGP force ﬁeld is also much higher than BOP [41] for",
+              "bbox": [
+                71.88984680175781,
+                663.407958984375,
+                538.397705078125,
+                675.3807373046875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                672.3786010742188
+              ]
+            }
+          ],
+          "text": "accuracy of force prediction from MGP force ﬁeld is also much higher than BOP [41] for"
+        }
+      ],
+      "raw_text": "accuracy of force prediction from MGP force ﬁeld is also much higher than BOP [41] for"
+    },
+    {
+      "source_block_index": 26,
+      "bbox": [
+        71.88984680175781,
+        684.33984375,
+        399.8196716308594,
+        696.3126220703125
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            684.33984375,
+            399.8196716308594,
+            696.3126220703125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "diﬀerent phases of stanene, as shown in Supplementary Table 4.",
+              "bbox": [
+                71.88984680175781,
+                684.33984375,
+                399.8196716308594,
+                696.3126220703125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                693.3104858398438
+              ]
+            }
+          ],
+          "text": "diﬀerent phases of stanene, as shown in Supplementary Table 4."
+        }
+      ],
+      "raw_text": "diﬀerent phases of stanene, as shown in Supplementary Table 4."
+    },
+    {
+      "source_block_index": 27,
+      "bbox": [
+        86.84087371826172,
+        705.2706298828125,
+        538.40966796875,
+        717.243408203125
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.84087371826172,
+            705.2706298828125,
+            538.40966796875,
+            717.243408203125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "It is worth noting that in the transition process of the simulation by MGP-1, there appear",
+              "bbox": [
+                86.84087371826172,
+                705.2706298828125,
+                538.40966796875,
+                717.243408203125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.84087371826172,
+                714.2412719726562
+              ]
+            }
+          ],
+          "text": "It is worth noting that in the transition process of the simulation by MGP-1, there appear"
+        }
+      ],
+      "raw_text": "It is worth noting that in the transition process of the simulation by MGP-1, there appear"
+    },
+    {
+      "source_block_index": 28,
+      "bbox": [
+        71.88984680175781,
+        726.2025146484375,
+        538.4096069335938,
+        738.17529296875
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            726.2025146484375,
+            538.4096069335938,
+            738.17529296875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "a bi-layer stacked defect and a speciﬁc compact triangular lattice around the defect. It is a",
+              "bbox": [
+                71.88984680175781,
+                726.2025146484375,
+                538.4096069335938,
+                738.17529296875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                735.1731567382812
+              ]
+            }
+          ],
+          "text": "a bi-layer stacked defect and a speciﬁc compact triangular lattice around the defect. It is a"
+        }
+      ],
+      "raw_text": "a bi-layer stacked defect and a speciﬁc compact triangular lattice around the defect. It is a"
+    },
+    {
+      "source_block_index": 29,
+      "bbox": [
+        293.41387939453125,
+        756.1045532226562,
+        305.1355285644531,
+        768.0773315429688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            293.41387939453125,
+            756.1045532226562,
+            305.1355285644531,
+            768.0773315429688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "10",
+              "bbox": [
+                293.41387939453125,
+                756.1045532226562,
+                305.1355285644531,
+                768.0773315429688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                293.41387939453125,
+                765.0751953125
+              ]
+            }
+          ],
+          "text": "10"
+        }
+      ],
+      "raw_text": "10"
+    }
+  ]
+}

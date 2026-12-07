@@ -1,0 +1,156 @@
+charge equilibrium method, the charges are calculated using the forward path of
+the GNN. The explicit Coulombic interaction term was not included. This
+modiﬁcation has two purposes. One is to allow PFP users to use the output charges
+for post-processing molecular dynamics. The other is to increase the number of
+learned properties for the same DFT calculations.
+NNP characteristics. In this section, the characteristics of PFP are summarized
+from the perspective of NNP architecture.
+PFP, or its GNN architecture TeaNet, has invariance for E(3) transformations.
+In other words, PFP holds rotational invariance, translational invariance, and
+mirror-image reversal invariance. In addition, PFP is a fully local interaction
+model. This means that the information of the local structure cannot propagate
+over an inﬁnite distance. For example, suppose there are two molecules, A and B,
+that are sufﬁciently far apart. It is guaranteed that whatever state molecule B is in
+(i.e., stationary, in the middle of a chemical reaction, or artiﬁcially erased at a
+certain moment during the simulation), molecule A is, in principle, unaffected. The
+number of GNN layers is 5. The cutoff distance of the GNN layer depends on the
+stage of the layer; they are set to 3, 3, 4, 6, and 6 Å, respectively. This was
+determined by considering the balance between computational cost and accuracy.
+This can be regarded as a special case where all cutoff distances are equal to 6 Å,
+which is the original TeaNet architecture. Since GNN is multi-layered, the
+information of the atoms propagates through the network to their neighbors, and
+thus the distance at which one atom interacts with another is the summation of
+those cutoff distances, which is 22 Å. The physical counterpart of this phenomenon
+is the long-range interactions that occur as a result of the connected electron
+orbitals, such as metallic bonds and interactions through π-bonds.
+Those properties are beneﬁcial for improving generalization. Since both
+invariances and the local interaction model are satisﬁed, the spatial invariances are
+maintained for two spatially separated molecules independently. Furthermore, the
+extensive energy properties are preserved. In other words, when a system is
+composed of the sum of separated subsystems, the energy is also the sum of such
+subsystems. In addition, when the size of the system is doubled in the direction of
+the periodic boundary, the energy of the system is guaranteed to double.
+PFP follows TeaNet’s differentiable nature up to a higher order with respect to
+the position of the atom. The smoothness of the energy surface is a property
+directly related to the stability of the calculation, both in minimization calculations,
+such as structural relaxation calculations and NEB methods, and in long-time
+dynamics calculations. Furthermore, although molecular dynamics simulations use
+forces corresponding to ﬁrst-order derivatives of energy, they often require
+quantities corresponding to higher-order derivatives, such as elastic modulus
+calculation, or minimization based on the quasi-Newton method.
+The additional benchmark of the PFP architecture using OC20 dataset is shown
+in Supplementary Notes 1, 3, 4 and 8. The regression score for our dataset is
+shown in Supplementary Note 2 and Note 5.
+Data availability
+The simulation script ﬁles and output data corresponding to the result section data
+generated in this study are provided in Supplementary Data 1. The atomic structure
+dataset called the high-temperature multi-element 2021 (HME21) dataset generated in
+this study have been deposited in open access repository ﬁgshare under accession code
+https://doi.org/10.6084/m9.ﬁgshare.1965853852.
+Code availability
+The code for NNP architecture benchmark using HME21 including TeaNet (base model
+of PFP) implementation with the trained parameters is provided in Supplementary
+Data 2. PFP is provided in the proprietary software named Matlantis. The code and
+trained parameters are not open-source, but PFP can be used to reproduce the results
+through software-as-a-service (https://matlantis.com/).
+Received: 21 August 2021; Accepted: 10 May 2022;
+References
+1.
+Reymond, J.-L. The chemical space project. Acc. Chem. Res. 48, 722–730
+(2015). PMID: 25687211.
+2.
+Jones, J. E. On the determination of molecular ﬁelds.-i. from the variation of
+the viscosity of a gas with temperature. Proc. R. Soc. Lond. Ser. A 106, 441–462
+(1924).
+3.
+Daw, M. S. & Baskes, M. I. Embedded-atom method: derivation and
+application to impurities, surfaces and other defects in metals. Phys. Rev. B 29,
+6443–6453 (1984).
+4.
+Finnis, M. W. & Sinclair, J. E. A simple empirical n-body potential for
+transition metals. Philos. Mag. A 50, 45–55 (1984).
+5.
+Tersoff, J. Modeling solid-state chemistry: Interatomic potentials for
+multicomponent systems. Phys. Rev. B 39, 5566–5568 (1989).
+6.
+van Duin, A. C. T., Dasgupta, S., Lorant, F. & Goddard, W. A. Reaxff: A
+reactive force ﬁeld for hydrocarbons. J. Phys. Chem. A 105, 9396–9409 (2001).
+7.
+Senftle, T. P. et al. The reaxff reactive force-ﬁeld: development, applications
+and future directions. npj Comput. Mater. 2, 1–14 (2016).
+8.
+Bartók, A. P., Kermode, J., Bernstein, N. & Csányi, G. Machine learning a
+general-purpose interatomic potential for silicon. Phys. Rev. X 8, 041048
+(2018).
+9.
+Bartók, A. P., Payne, M. C., Kondor, R. & Csányi, G. Gaussian approximation
+potentials: the accuracy of quantum mechanics, without the electrons. Phys.
+Rev. Lett. 104, 136403 (2010).
+10. Rupp, M., Tkatchenko, A., Müller, K.-R. & von Lilienfeld, O. A. Fast and
+accurate modeling of molecular atomization energies with machine learning.
+Phys. Rev. Lett. 108, 058301 (2012).
+11. Vitek, A., Stachon, M., Krömer, P. & Snášel, V. Towards the modeling of
+atomic and molecular clusters energy by support vector regression. In Proc.
+2013 5th International Conference on Intelligent Networking and Collaborative
+Systems, INCOS ’13, USA, 2013 (eds Xhafa, F., Barolli, L. & Chen, X.) (IEEE
+Computer Society).
+12. Ruddigkeit, L., van Deursen, R., Blum, L. C. & Reymond, J.-L. Enumeration of
+166 billion organic small molecules in the chemical universe database gdb-17.
+J. Chem. Inf. Model. 52, 2864–2875 (2012).
+13. Ramakrishnan, R., Dral, P. O., Rupp, M. & von Lilienfeld, O. A. Quantum
+chemistry structures and properties of 134 kilo molecules. Sci. Data 1, 140022
+(2014).
+14. Smith, J. S., Isayev, O. & Roitberg, A. E. Ani-1: an extensible neural network
+potential with dft accuracy at force ﬁeld computational cost. Chem. Sci. 8,
+3192–3203 (2017).
+15. Devereux, C. et al. Extending the applicability of the ANI deep learning
+molecular potential to sulfur and halogens. J. Chem. Theory Comput. 16,
+4192–4202 (2020). PMID: 32543858.
+16. Xie, T. & Grossman, J. C. Crystal graph convolutional neural networks for an
+accurate and interpretable prediction of material properties. Phys. Rev. Lett.
+120, 145301 (2018).
+17. Chen, C., Ye, W., Zuo, Y., Zheng, C. & Ong, S. P. Graph networks as a
+universal machine learning framework for molecules and crystals. Chem.
+Mater. 31, 3564–3572 (2019).
+18. Jain, A. et al. The Materials Project: a materials genome approach to
+accelerating materials innovation. APL Mater. 1, 011002 (2013).
+19. Zitnick, C. L. et al. An introduction to electrocatalyst design using machine
+learning for renewable energy storage. Preprint at https://doi.org/10.48550/
+arXiv.2010.09435 (2020).
+20. Chanussot, L. et al. Open catalyst 2020 (oc20) dataset and community
+challenges. ACS Catal. 11, 6059–6072 (2021).
+21. Kaplan, J. et al. Scaling laws for neural language models. Preprint at https://
+doi.org/10.48550/arXiv.2001.08361 (2020).
+22. Liu, H., Dai, Z., So, D. R. & Le, Q. V. Pay attention to mlps. Preprint at https://
+doi.org/10.48550/arXiv.2105.08050 (2021).
+23. Van der Ven, A., Aydinol, M. K., Ceder, G., Kresse, G. & Hafner, J. First-
+principles investigation of phase stability in Lixcoo2. Phys. Rev. B 58, 2975
+(1998).
+24. Yamada, Y. et al. Hydrate-melt electrolytes for high-energy-density aqueous
+batteries. Nat. Energy 1, 1–9 (2016).
+25. Morgan, D., Van der Ven, A. & Ceder, G. Li conductivity in li x mpo 4 (m=
+mn, fe, co, ni) olivine materials. Electrochem. Solid State Lett. 7, A30 (2003).
+26. He, X., Zhu, Y. & Mo, Y. Origin of fast ion diffusion in super-ionic
+conductors. Nat. Commun. 8, 1–7 (2017).
+27. Jónsson, H., Mills, G. & Jacobsen, K. W. Nudged Elastic Band Method for
+Finding Minimum Energy Paths of Transitions 385–404 (World Scientiﬁc Pub
+Co Pte Ltd, 1998).
+28. Henkelman, G., Uberuaga, B. P. & Jónsson, H. A climbing image nudged
+elastic band method for ﬁnding saddle points and minimum energy paths. J.
+Chem. Phys. 113, 9901–9904 (2000).
+29. Recham, N. et al. A 3.6 v lithium-based ﬂuorosulphate insertion positive
+electrode for lithium-ion batteries. Nat. Mater. 9, 68–74 (2010).
+30. Mueller, T., Hautier, G., Jain, A. & Ceder, G. Evaluation of tavorite-structured
+cathode materials for lithium-ion batteries using high-throughput computing.
+Chem. Mater. 23, 3854–3862 (2011).
+31. Momma, K. & Izumi, F. Vesta 3 for three-dimensional visualization of crystal,
+volumetric and morphology data. J. Appl. Crystallogr. 44, 1272–1276 (2011).
+32. Dudarev, S. L., Botton, G. A., Savrasov, S. Y., Humphreys, C. J. & Sutton, A. P.
+Electron-energy-loss spectra and the structural stability of nickel oxide: an
+lsda+ u study. Phys. Rev. B 57, 1505 (1998).
+33. Groom, C. R., Bruno, I. J., Lightfoot, M. P. & Ward, S. C. The Cambridge
+structural database. Acta Crystallogr. Sect. B 72, 171–179 (2016).
+NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-022-30687-9
+ARTICLE
+NATURE COMMUNICATIONS |  (2022) 13:2991 | https://doi.org/10.1038/s41467-022-30687-9 | www.nature.com/naturecommunications
+9

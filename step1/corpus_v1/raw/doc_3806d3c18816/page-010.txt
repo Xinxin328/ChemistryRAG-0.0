@@ -1,0 +1,30 @@
+expensive, instead of updating the model at each learning step, we update it at the end of
+each MD simulation. This “batching” approach is one of many possible training schemes
+and is chosen for reasons of eﬃciency. The procedure is as below:
+1. Run MD simulation on a system of a given size with MGP;
+2. Predict mapped uncertainties for the frames from the MD trajectory;
+3. Select frames of highest uncertainties in diﬀerent structures (crystal, transition state
+and disordered phase) for additional DFT calculations;
+4. Add atomic environments from those frames based on uncertainty to the training set
+of GP;
+5. Construct a new MGP BFF using the updated GP;
+6. Repeat the process for same or larger simulation using the new BFF.
+The above steps form one iteration, and can be run several times to reﬁne the force
+ﬁeld. In our force ﬁeld training for stanene, we performed one iteration of 32 atoms as
+described before, and two iterations all on the system size of 200 atoms at 500K, a relatively
+high temperature to explore diverse structures in the conﬁguration phase space. We denote
+the MGP BFF from the on-the-ﬂy training of 32 atoms as MGP-1, the ones from the two
+iterations of training on 200 atoms as MGP-2 and MGP-3. MD are simulated by MGP-1, 2,
+3 and the predicted uncertainties of the frames from the three MD trajectories predicted by
+MGP BFF are shown in Fig.3a. First, there is a drastic increase of uncertainty within each
+trajectory at a certain time. This increase corresponds to the transition from crystal lattice
+to a disordered phase, so the uncertainty acts as an automatic indicator of the structural
+change. Next, the uncertainties of MGP-1, 2, 3 decrease iteration by iteration, indicating our
+model becomes more conﬁdent as it collects more data. The mean absolute error (MAE) of
+force predictions of MGP BFF against DFT is investigated, as presented in Fig.3b, showing
+that MGP BFF becomes also more accurate with each subsequent training iterations. The
+accuracy of force prediction from MGP force ﬁeld is also much higher than BOP [41] for
+diﬀerent phases of stanene, as shown in Supplementary Table 4.
+It is worth noting that in the transition process of the simulation by MGP-1, there appear
+a bi-layer stacked defect and a speciﬁc compact triangular lattice around the defect. It is a
+10

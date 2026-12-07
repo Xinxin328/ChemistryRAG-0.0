@@ -1,0 +1,127 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 14,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p014.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "两栏：左栏 b000-b004 的 bbox x=39.7-294.9、ro=0-4；右栏 b005 的 bbox x=306.1-561.4、ro=5 且纵向贯通 y=49.1-742.5。参考文献从 b004 左栏底部延续到 b005 整栏。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Data availability 与 Code availability 为可用性声明，按 body_text 判；其余 b001 为出版方 Reporting summary 样板，b004/b005 为参考文献列表。",
+   "多个 URL 被换行拆开（如 'https://github. / com/...'、'https://doi.org/10.17894/ucph.80cbd22e-bb35-46ac- / b14c-95ea92899608'），拼接后可用但需注意断行。",
+   "参考文献编号单独成行（'1. /'、'2. /' …），条目 7 由 b004 末跨到 b005 开头。",
+   "本页无表格、无独立公式。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "https://github.com/KULL-Centre/_2023_Thomasen_Martini",
+    "segment_id": "doc_0b7f41f5a422:p014:b002"
+   },
+   {
+    "kind": "data",
+    "pointer": "https://doi.org/10.5281/zenodo.11545138",
+    "segment_id": "doc_0b7f41f5a422:p014:b002"
+   },
+   {
+    "kind": "data",
+    "pointer": "https://zenodo.org/record/8154919",
+    "segment_id": "doc_0b7f41f5a422:p014:b002"
+   },
+   {
+    "kind": "data",
+    "pointer": "https://zenodo.org/records/10949496",
+    "segment_id": "doc_0b7f41f5a422:p014:b002"
+   },
+   {
+    "kind": "data",
+    "pointer": "https://doi.org/10.17894/ucph.80cbd22e-bb35-46ac-b14c-95ea92899608",
+    "segment_id": "doc_0b7f41f5a422:p014:b002"
+   },
+   {
+    "kind": "data",
+    "pointer": "https://zenodo.org/record/8010043",
+    "segment_id": "doc_0b7f41f5a422:p014:b002"
+   },
+   {
+    "kind": "supplement",
+    "pointer": "Supplementary Table 11 (PDB accession codes)",
+    "segment_id": "doc_0b7f41f5a422:p014:b002"
+   },
+   {
+    "kind": "code",
+    "pointer": "https://github.com/KULL-Centre/_2023_Thomasen_Martini",
+    "segment_id": "doc_0b7f41f5a422:p014:b003"
+   },
+   {
+    "kind": "code",
+    "pointer": "https://doi.org/10.5281/zenodo.11545138",
+    "segment_id": "doc_0b7f41f5a422:p014:b003"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p014:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "接 p013 的 Comparison with atomistic ensembles 段，逐字含 'λPP = 0.88'、'Protein Ensemble Database PED00212'、'MDAnalysis112'、'Cα RMSD'、'every 10th frame ... a total of 4001 frames'、'residues 2-258'、'2998 frames from the Amber03ws simulation'、'Amber99sb-disp'，数字与力场名齐全。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p014:b001",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "出版方说明块：'Reporting summary' 与 'Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article.'，不是知识内容。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p014:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "Data availability 声明（按规则属知识内容），逐字含仓库 'KULL-Centre/_2023_Thomasen_Martini'、DOI '10.5281/zenodo.11545138'、'zenodo.org/record/8154919'、'zenodo.org/records/10949496'、'10.17894/ucph.80cbd22e-…'、'zenodo.org/record/8010043'、'λPP = 0.88'、'Supplementary Table 11'、'Source data are provided with this paper'；URL 与 DOI 有多处换行拆开，但字符齐全。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p014:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "Code availability 声明，逐字含 'https://github.com/KULL-Centre/_2023_Thomasen_Martini'（解析为 'https://github. / com/...' 断行）与 'https://doi.org/10.5281/zenodo.11545138'，字符齐全。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p014:b004",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "参考文献列表标题 'References' 及编号 1-7 条目（如 '1. Thomasen, F. E. & Larsen, K. L. ... Biochem. Soc. Trans. 50, 541–554 (2022).'），属参考文献，不入索引。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p014:b005",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "参考文献续列，编号 7 末段至 27（含 '8. Stark, A. C. ...' 'Souza, PauloC. T.' 等条目与期刊卷页如 '18, 2033–2041 (2022)'），属参考文献。"
+  }
+ ]
+}

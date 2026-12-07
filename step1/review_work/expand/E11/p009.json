@@ -1,0 +1,37 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 9,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p009.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "图 7 图注 b003 的 bbox 为 x 60.5-300.5、y=272.2-332.0，其上 y=57.9-272.2 无 segment；图 8 图注 b004 的 bbox 横跨整页 (60.5-564.5)、位于 y=714.2-763.3 页底，正文 b000/b001/b002 分居左右栏。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "第 9 页无印出页码，页眉重复 b005。",
+   "左栏 y=57.9-272.2 为图 7 图形区（无 segment）；左右两栏正文在 y=535.9 结束，y=535.9-714.2 的整幅空隙为图 8 图形区。",
+   "b001 中 'higher- / lying' 行末连字符保留；'α̃ ≈1.67' 的约等号保留。",
+   "b000 引用 Supporting Information Section S10，b001 引用 Section S11、S12，并再次指向 Section S3 对 WT-FPS 的说明。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "Supporting Information, Section S10（α = 1 的 landmark 选择与 PT embedding 比较）", "segment_id": "doc_618654a6094b:p009:b000"},
+   {"kind": "supplement", "pointer": "Supporting Information, Section S12（较大 α 值的 embedding 结果）", "segment_id": "doc_618654a6094b:p009:b001"},
+   {"kind": "supplement", "pointer": "Supporting Information, Section S11（WT-FPS landmark 选择结果）", "segment_id": "doc_618654a6094b:p009:b001"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_618654a6094b:p009:b005", "decision": "excluded", "content_kind": "front_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "文本为 'The Journal of Physical Chemistry A / pubs.acs.org/JPCA / Article'，期刊页眉，bbox y=47.9-57.9。"},
+  {"segment_id": "doc_618654a6094b:p009:b003", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": [], "table_ref": null, "basis": "图 7 图注完整：'Figure 7. Results for alanine dipeptide in vacuum at 300 K.'、'the tempering parameter α in the weight-tempered random sampling'、'(Φ, Ψ)' 与 'The units are nm.' 逐字可读。"},
+  {"segment_id": "doc_618654a6094b:p009:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "左栏正文：'In the bottom row, we show the effective FES of selected / landmarks projected on the Ψ dihedral angle.'、'for α = 1, equivalent to weighted random sampling,76'、'the C7ax state' 与 'Section S10 in Supporting Information' 均逐字可读，C7ax 下标压平。"},
+  {"segment_id": "doc_618654a6094b:p009:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"], "table_ref": null, "basis": "右栏长段：flags=ambiguous_line_end_hyphen 对应 'higher- / lying'；'using a value of α = 2 / for the tempering parameter'、'α̃ ≈1.67 (see eqs 19 and 20)'（约等号保留）、'Section S11'/'Section S12' 与 'Figure 10 below' 完整。"},
+  {"segment_id": "doc_618654a6094b:p009:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "右栏正文：'the 300 K replica used for the analysis and / training'、'We refer to the embedding trained on the PT / simulation data as the PT embedding.'、'we bias the (Φ, / Ψ) angles' 与 'bias factors from 2 to / 10' 逐字完整。"},
+  {"segment_id": "doc_618654a6094b:p009:b004", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": [], "table_ref": null, "basis": "图 8 图注完整：'Figure 8. Results for alanine dipeptide in vacuum at 300 K.'、'the 4000 landmarks selected for different values of the α parameter' 与 'a negative logarithm of the / histogram of the selected landmarks' 均逐字可读。"}
+ ]
+}

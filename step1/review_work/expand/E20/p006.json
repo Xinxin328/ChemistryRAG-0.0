@@ -1,0 +1,109 @@
+{
+ "page": {
+  "doc_id": "doc_d23e7f8ece71",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_d23e7f8ece71-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b002 的 bbox 为 x=51.5—555.5、y=436.8—467.3，横跨两栏宽度，ro=1；b003—b005 的 bbox 为 x=51.5—291.5、y=479.7—608.1（左栏表格区），ro=2—4；b000 为 x=51.5—291.5、y=624.2—755.2，b001 为 x=315.4—555.5、y=479.1—755.2；页眉之下 y=49.4—436.8 无 segment。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b006 为页眉 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，ro=0，bbox y=39.4—49.4。",
+   "页顶 y=49.4—436.8 之间没有 segment，对应图 3 的版面区域；b002 是图 3 的图注，bbox 横跨两栏。",
+   "b003 是 Table 1 的表注，b004 为表头 'test set / RMSE [ppm] / MAE [ppm] / R2'，b005 为表体四行加脚注 'aThe values are given for ShiftML1 and ShiftML2, separated by a slash.'。",
+   "tables.jsonl 全文档只有 p001:t00 一条，没有本页 Table 1 的条目，行列结构无法校验，整表按 hold 处理；表注 b003 按 caption 自身文本单独判。",
+   "b000 的末句 'when including' 与右栏 b001 的 'structures containing F, Cl, P, or K atoms' 跨栏接续，断句完整。"
+  ],
+  "tables": [
+   {
+    "table_ref": "doc_d23e7f8ece71:p006:table1",
+    "segments": [
+     "doc_d23e7f8ece71:p006:b004",
+     "doc_d23e7f8ece71:p006:b005"
+    ],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 无该表条目，无法校验行列数；表注外的表头与表体共 2 段，单元格文本（如 '0.48/0.46'、'0.37/0.35'、'0.98/0.98'）虽逐字可读，但无结构化行列可对齐，整表 hold。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "missing_table_detection",
+    "segments": ["doc_d23e7f8ece71:p006:b004", "doc_d23e7f8ece71:p006:b005"],
+    "finding": "本页 Table 1 有完整表头与四行数据，但 tables.jsonl 未登记该表，且段的 table_ids 为空、未标 fragmented_formula_table_or_figure，属表格漏检。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_d23e7f8ece71:p006:b006",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，是期刊页眉，bbox y=39.4—49.4 位于版心之上。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p006:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "图注逐字含 'Figure 3. Comparison of DFT-computed 1H shieldings and predictions using ShiftML1 (A, C, E) or ShiftML2 (B, D, F)'、'(C, D) relaxed structures containing only H, C, N, O, and S'、'(E, F) MD structures'，六个面板字母与元素表齐全；'1H' 上标压平但无歧义。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p006:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "表注逐字为 'Table 1. Chemical Shift Root-Mean-Square Error (RMSE), Mean Absolute Error (MAE), and R2 Coefficient of ShiftML1 and ShiftML2 Compared to DFT-Computed Shieldingsa'，四项指标名称齐全，脚注上标 a 粘在 'Shieldings' 末尾。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p006:b004",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p006:table1",
+   "basis": "表头行逐字为 'test set / RMSE [ppm] / MAE [ppm] / R2'，四列；tables.jsonl 无本表条目，行数与列边界无从校验，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p006:b005",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p006:table1",
+   "basis": "表体四行 'ShiftML1 / 0.48/0.46 / 0.37/0.35 / 0.98/0.98'、'ShiftML2, relaxed only / 0.51/0.47 / 0.38/0.35 / 0.98/0.98'、'ShiftML2, MD only / 0.98/0.53 / 0.71/0.40 / 0.91/0.97'、'ShiftML2, all / 0.78/0.50 / 0.54/0.38 / 0.94/0.98'，每格为一对以斜杠分隔的值；tables.jsonl 无条目，单元格切分与列归属无法校验，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p006:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "逐字含 'We obtain a RMSE of 0.47 ppm, compared to 0.35 ppm using DFT'、'is 0.41 ppm for ShiftML2, compared to 0.39 ppm for ShiftML1 and 0.36 for DFT'，三组数值完整；末行 'when including' 在栏末截断，由右栏 b001 接续。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p006:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "逐字含 'Computing DFT chemical shifts for the 13 structures required over 56 CPU days'、'ShiftML2 required less than 20 CPU minutes'、'less than four CPU minutes'、'more than 24,000-fold speedup'、'RMSE below 0.6 ppm'、'Figure 5B−D'，数值、单位与 Figure 标签齐全。"
+  }
+ ]
+}

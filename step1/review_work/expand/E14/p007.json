@@ -1,0 +1,324 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 7,
+  "layout": "single_column",
+  "visual_anchor": "b000–b026 正文段 bbox 统一为 x=72.0–540.0 通栏；b008/b019 段首 bbox 起点 89.6 显示缩进；b001–b003、b005、b012–b013、b018、b023 的 bbox 高 13.7–18.1 pt 对应上下标；b027 页码底部居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为第 1 节正文续页（承接 p006 末句 'func-/tionals'），单栏通排。",
+   "b000 引号对收尾输出为同形 “（应为 ”），已登记 glyph_map。",
+   "b020 两行合并于单行高度 bbox；b013 'd −p' 的减号为 U+2212 但两侧多空格；b026 '+V .' 空格异常。",
+   "t2g、eg、Umm′、FeS2 等上下标以平排输出，已在 caveats 登记。",
+   "底部孤立数字 '7' 为印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "glyph_map:“=”"
+   ],
+   "table_ref": null,
+   "basis": "文本为 'tional because of their “itinerant“ behavior that arises due to the strong σ overlap between'，引号对的收尾被输出为同形的 “（应为 ”），映射单一、无字母数字丢失；希腊字母 σ 保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'O-2p and M-eg orbitals. Pickett et al. adopted the cDFT approach to compute the Hub-'，2p、eg 的下标以平排输出（bbox 高 13.8 pt）；行末连字符保留，下一段接 'bard'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'bard parameters of Fe in bulk FeO as a matrix (U) with U values specific to the t2g and'，t2g 记为 t_2g 的平排形式；FeO 分子式逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'eg manifolds, respectively.27 Using a different scheme, orbital-resolved Hubbard parameters'，eg 下标平排，引文号 27 粘在句点后；bbox 高 18.1 pt 反映上下标。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'were obtained by mapping shell-averaged U and J parameters onto orbital-dependent inter-'，行末连字符保留，下一段接 'action' 组成 'interaction'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'action and exchange matrices Umm′ and Jmm′ using atomic Slater integrals and Gaunt’s num-'，Umm′/Jmm′ 的 mm 下标以平排输出、撇号 ′ 保留；行末连字符保留，下一段接 'bers'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'bers.80–83 Other works focused on the spin-dependence of U, finding that the spin-resolved'，引文号 80–83 行内化且范围符号 – 保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'on-site parameters can be pivotal for a physical description of magnetic systems.49,50,84'，三组引文号粘在句点后；bbox 止于 516.5 为段末短行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Despite these early efforts, orbital-resolved Hubbard U parameters have not gained'，首行缩进（bbox 起点 89.6），'orbital-resolved' 连字符完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'widespread use in the DFT community. This is surprising in light of the fact that orbital-'，行末连字符保留，下一段接 'specific'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'specific Hubbard manifolds are quite common in the dynamical mean-field theory (DMFT)'，DMFT 缩写与 'mean-field' 连字符完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'community.85–88 In the latter, Hubbard U parameters are routinely computed for manifolds'，引文号 85–88 行内化，范围符号 – 保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'that range from groups of orbitals (e.g., t2g models) to combinations of multiple shells local-'，t2g 下标平排；行末连字符保留，下一段接 'ized'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "'ized on different atoms (e.g., d −p models)86 using cRPA in conjunction with various sets of'，文本 'd −p' 中的减号为 U+2212（存在），但前后各有多余空格；引文号 86 行内化。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'Wannier projector functions that encompass the specific manifold of interest.31,32 To date,'，引文号 31,32 粘在句点后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'only a few publicly available DFT codes incorporate this capability. For example, DFT' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'codes that use Wannier function-based Hubbard projectors (e.g., ONETEP89) indirectly'，ONETEP 为逐字软件名，引文号 89 粘在其后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'facilitate orbital-resolved DFT+U calculations as the Wannier functions can be chosen to' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'only represent the desired subset of orbitals, e.g., t2g.55'，t2g 下标平排，引文号 55 粘在 't2g.' 后；bbox 止于 353.6 为段末短行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'In this paper we present a user-friendly yet general implementation of orbital-resolved'，首行缩进（bbox 起点 89.6），'user-friendly' 连字符完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "文本 'DFT+U that works with any kind of Hubbard projector.' 与 'The numerical values of the' 两行合并于同一 segment，bbox 高度 11.9 pt 却含换行；文本齐全。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'necessary parameters are extracted from first principles using an orbital-resolved LR-cDFT'，LR-cDFT 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'approach.8 We benchmark the orbital-resolved scheme by carrying out calculations of bulk'，引文号 8 粘在 'approach.' 后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'pyrite (FeS2), bulk pyrolusite (β-MnO2) and six Fe(II) molecular hexacomplexes of varying'，FeS2/β-MnO2 下标平排，β 与 Fe(II) 括号保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'ligand strength. For all of these strongly covalent compounds, the refined approach leads to' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'a substantial improvement in the prediction of structural and energetic properties, aligning' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "'more closely with experimental observations than conventional DFT+U or even DFT+U +V .'，'+V' 前后多出空格、句点前亦有一空格，加号本身保留；词句无缺。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p007:b027",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立数字 '7'，bbox=(303.1,740.5,308.9,752.5) 底部居中，为页码。"
+  }
+ ]
+}

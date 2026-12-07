@@ -1,0 +1,34 @@
+mechanism, the variance of the posterior prediction distribution, which can be used to keep
+track of the error on forces during a molecular dynamics (MD) run. For instance, Jinnouchi
+et al. [32, 33] used high-dimensional SOAP descriptors with Bayesian linear regression [19].
+Gaussian Process (GP) regression [18, 19, 34–36] is a Bayesian method that has been shown
+to learn accurate forces with relatively small training data sets. Bartok et al. [21] used
+GP uncertainty with the GAP/SOAP framework to obtain only qualitative estimates of the
+force ﬁeld’s accuracy. Recently Vandermause et al. [16] demonstrated a GP-based Bayesian
+active learning (BAL) scheme in the FLARE framework, utilizing rigorously principled and
+quantitatively calibrated uncertainty, applying it to a variety of multi-component materials.
+In the most common form, however, GP models require using the whole training data
+set for prediction of both the force and uncertainty, meaning that the computational cost of
+prediction grows linearly with the size of the training set, and so accuracy increases together
+with computational cost. In complex multi-component structures, more than O(102) training
+structures or O(103) local environments are typically required to construct an accurate GP
+model, which makes predictions slow [37, 38]. Because of the linear scaling of GP, the on-
+the-ﬂy training becomes slower as more data are collected. This precludes the active learning
+of GP on larger system sizes which may be needed due to ﬁnite size eﬀects, as well as longer
+time scales needed to explore phase space more thoroughly. To accelerate the on-the-ﬂy
+training, fast and lossless mappings as approximations of both the force and uncertainty are
+desired, such that the mappings can replace GP to make predictions during the Bayesian
+active learning.
+The force mapping has been addressed by Glielmo et al.[34–36] and Vandermause et al.
+[16]. They noted that, for a suitable choice of the n-body kernel function, it is possible to
+decompose GP force/energy prediction into a summation of low-dimensional functions of
+atomic positions. As a result, one can construct a parametric mapping of the n-body kernel
+function combined with a ﬁxed training set. This approach reaches a constant scaling, which
+increases the speed of the GP model without accuracy loss. We also present the formalism
+of the force mapping in the Methods section.
+Since the uncertainty plays a central role in the on-the-ﬂy training [16] and also suﬀers
+from the linear-scaling complexity with respect to the training set size, it is desirable to
+have a similar mapping of the uncertainty as that of the force.
+However, this was not
+attempted in [16, 34–36], since the mathematical form of the predictive variance results in
+3

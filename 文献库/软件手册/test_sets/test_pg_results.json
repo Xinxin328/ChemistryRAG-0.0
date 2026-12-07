@@ -1,0 +1,244 @@
+{
+ "summary": {
+  "manual_questions": 14,
+  "k": 5,
+  "hit1": 1.0,
+  "hit3": 1.0,
+  "hitk": 1.0,
+  "paper_questions": 20,
+  "paper_with_manual_in_topk": 0.05,
+  "paper_manual_item_share": 0.010416666666666666
+ },
+ "manual": [
+  {
+   "qid": "cp2k-01",
+   "expected": "cp2k-2023.1:MGRID/CUTOFF",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "cp2k_2023_1_MGRID_CUTOFF",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "|\nCUTOFF\n|\n|\n| CUTOFF {Real}\n|\n| The cutoff of the finest grid level. Default value for SE or DFTB calculation is 1.0 [Ry].\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one real.\n|\n|\nD"
+  },
+  {
+   "qid": "cp2k-02",
+   "expected": "cp2k-2023.1:MGRID/REL_CUTOFF",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "cp2k_2023_1_MGRID_REL_CUTOFF",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "|\nREL_CUTOFF\n|\n|\n| REL_CUTOFF {Real}\n|\n| Determines the grid at which a Gaussian is mapped, giving the cutoff used for a gaussian with alpha=1. A value 50+-10Ry might be required for highly accurate r"
+  },
+  {
+   "qid": "cp2k-03",
+   "expected": "cp2k-2023.1:SCF/MAX_SCF",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top": [
+    {
+     "id": "cp2k_2023_1_SCF_MAX_SCF",
+     "kind": "manual_section"
+    },
+    {
+     "id": "cp2k_2023_1_SCF_MAX_SCF_HISTORY",
+     "kind": "manual_section"
+    },
+    {
+     "id": "doc_315048085506:c0039",
+     "kind": "chunk"
+    },
+    {
+     "id": "cp2k_2023_1_OT_STEPSIZE",
+     "kind": "manual_section"
+    },
+    {
+     "id": "doc_315048085506:c0071",
+     "kind": "chunk"
+    }
+   ],
+   "top1_text": "|\nMAX_SCF\n|\n|\n| MAX_SCF {Integer}\n|\n| Maximum number of SCF iteration to be performed for one optimization\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one integer.\n|\n|\nDefault value:\n"
+  },
+  {
+   "qid": "cp2k-04",
+   "expected": "cp2k-2023.1:SCF/EPS_SCF",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "cp2k_2023_1_SCF_EPS_SCF",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "|\nEPS_SCF\n|\n|\n| EPS_SCF {Real}\n|\n| Target accuracy for the SCF convergence.\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one real.\n|\n|\nDefault value:\n1.00000000E-005"
+  },
+  {
+   "qid": "cp2k-05",
+   "expected": "cp2k-2023.1:OT/MINIMIZER",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top": [
+    {
+     "id": "cp2k_2023_1_OT_MINIMIZER",
+     "kind": "manual_section"
+    },
+    {
+     "id": "cp2k_2023_1_OT_LINESEARCH",
+     "kind": "manual_section"
+    },
+    {
+     "id": "cp2k_2023_1_OT_ALGORITHM",
+     "kind": "manual_section"
+    },
+    {
+     "id": "doc_2cfa1cc47f52:c0053",
+     "kind": "chunk"
+    },
+    {
+     "id": "cp2k_2023_1_OT_STEPSIZE",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "|\nMINIMIZER\n|\n|\n| MINIMIZER {Keyword}\n|\n| Minimizer to be used with the OT method\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one keyword.\n|\n|\nDefault value:\nCG\n|\n|\nList of valid keyw"
+  },
+  {
+   "qid": "cp2k-06",
+   "expected": "cp2k-2023.1:OT/BROYDEN_BETA",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "cp2k_2023_1_OT_BROYDEN_BETA",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "|\nBROYDEN_BETA\n|\n|\n| BROYDEN_BETA {Real}\n|\n| Underrelaxation for the broyden mixer\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one real.\n|\n|\nDefault value:\n9.00000000E-001"
+  },
+  {
+   "qid": "cp2k-07",
+   "expected": "cp2k-2023.1:SCF/SCF_GUESS",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "cp2k_2023_1_SCF_SCF_GUESS",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "|\nSCF_GUESS\n|\n|\n| SCF_GUESS {Keyword}\n|\n| Change the initial guess for the wavefunction.\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one keyword.\n|\n|\nDefault value:\nATOMIC\n|\n|\nList of"
+  },
+  {
+   "qid": "cp2k-08",
+   "expected": "cp2k-2023.1:KPOINTS/SCHEME",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "cp2k_2023_1_KPOINTS_SCHEME",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "|\nSCHEME\n|\n|\n| SCHEME {Word} ...\n|\n| Kpoint scheme to be used.\nAvailable options: NONE, GAMMA, MONKHORST-PACK, MACDONALD, and GENERAL.\nFor MONKHORST-PACK and MACDONALD the number of k points in all 3 "
+  },
+  {
+   "qid": "vasp-01",
+   "expected": "vasp-wiki:ENCUT",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "vasp_wiki_ENCUT",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "ENCUT = [real]\n| Default: ENCUT\n| = largest ENMAX in the POTCAR file\n|\nDescription: ENCUT specifies the energy cutoff for the plane-wave basis set in eV.\nAll plane waves with a kinetic energy smaller "
+  },
+  {
+   "qid": "vasp-02",
+   "expected": "vasp-wiki:ISMEAR",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "vasp_wiki_ISMEAR",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "ISMEAR = -15 | -14 | -5 | -4 | -3 | -2 | -1 | 0 | [integer]>0\nDefault: ISMEAR = 1\nDescription: ISMEAR determines how the partial occupancies fnk are set for each orbital. SIGMA determines the width of"
+  },
+  {
+   "qid": "vasp-03",
+   "expected": "vasp-wiki:EDIFF",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "vasp_wiki_EDIFF",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "EDIFF = [real]\nDefault: EDIFF = [math]\\displaystyle{ 10^{-4} }[/math]\nDescription: EDIFF specifies the global break condition for the electronic SC-loop. EDIFF is specified in units of eV.\nThe relaxat"
+  },
+  {
+   "qid": "vasp-04",
+   "expected": "vasp-wiki:IBRION",
+   "rank": 1,
+   "route": "hybrid_matched",
+   "top": [
+    {
+     "id": "vasp_wiki_IBRION",
+     "kind": "manual_section"
+    },
+    {
+     "id": "doc_777432b5efaa:c0064",
+     "kind": "chunk"
+    },
+    {
+     "id": "doc_f5e538c35463:c0073",
+     "kind": "chunk"
+    },
+    {
+     "id": "doc_8e13fbc56035:c0024",
+     "kind": "chunk"
+    },
+    {
+     "id": "doc_3806d3c18816:c0085",
+     "kind": "chunk"
+    }
+   ],
+   "top1_text": "IBRION = -1 | 0 | 1 | 2 | 3 | 5 | 6 | 7 | 8 | 11 | 12 | 40 | 44\n| Default: IBRION\n| = -1\n| for NSW=−1 or 0\n|\n| = 0\n| else\nDescription: determines how the crystal structure changes during the calculati"
+  },
+  {
+   "qid": "vasp-05",
+   "expected": "vasp-wiki:NSW",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "vasp_wiki_NSW",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "NSW = [integer]\nDefault: NSW = 0\nDescription: NSW sets the maximum number of ionic steps.\nIBRION = 0:\nNSW gives the number of steps in all molecular dynamics runs. It has to be supplied, otherwise VAS"
+  },
+  {
+   "qid": "cp2k-09",
+   "expected": "cp2k-2023.1:MGRID/CUTOFF",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "cp2k_2023_1_MGRID_CUTOFF",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "|\nCUTOFF\n|\n|\n| CUTOFF {Real}\n|\n| The cutoff of the finest grid level. Default value for SE or DFTB calculation is 1.0 [Ry].\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one real.\n|\n|\nD"
+  }
+ ]
+}

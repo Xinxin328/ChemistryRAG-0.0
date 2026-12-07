@@ -1,0 +1,213 @@
+{
+ "page": {
+  "doc_id": "doc_d23e7f8ece71",
+  "pdf_page": 2,
+  "image": "step1/corpus_v1/review_images/doc_d23e7f8ece71-p002.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000—b004 的 bbox 均为 x=51.5—291.5（左栏），ro=1—5 自 y=55.8 排到 y=752.4；b005 起 bbox 变为 x=315.4—555.5（右栏），ro=6 自 y=56.3 开始；公式 (2) 的碎片 b007—b013 的 bbox 全部落在 x=332.5—555.5、y=602.2—633.4 一带。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b015 为页眉 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，bbox y=39.4—49.4，ro=0。",
+   "左栏以 'of the remaining 140,373 structures' 接续上页，正文到 b003 结束；右栏自 b005 'Here, the kernel function...' 开始，栏位分配与 ro 一致。",
+   "b004 是公式 (1) 的碎片（flag fragmented_formula_table_or_figure），文本为 '= / + / D X X / k X X ... (1)'，符号顺序已乱，无法转写。",
+   "公式 (2) 被拆成 b007、b008、b009、b010、b011、b012、b013 共 7 段，其中只有 b007 带 fragmented_formula_table_or_figure 标记，b008—b013 均未标记，属漏标。",
+   "b006 以 'as follows:' 结束并接公式 (2)，b014 为公式后的解释正文，页面在此处截断，句子在下一页继续。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "(1)",
+    "segments": ["doc_d23e7f8ece71:p002:b004"],
+    "defects": ["formula_not_transcribed"],
+    "note": "左栏底部宽 x=63.6—291.5 的公式碎片，文本顺序为 '= / + / D X X / k X X / k X / X / k X X / ( / , / ) ...'，含编号 (1)，符号与上下标无法从文本层还原。"
+   },
+   {
+    "label": "(2)",
+    "segments": [
+     "doc_d23e7f8ece71:p002:b007",
+     "doc_d23e7f8ece71:p002:b008",
+     "doc_d23e7f8ece71:p002:b009",
+     "doc_d23e7f8ece71:p002:b010",
+     "doc_d23e7f8ece71:p002:b011",
+     "doc_d23e7f8ece71:p002:b012",
+     "doc_d23e7f8ece71:p002:b013"
+    ],
+    "defects": ["formula_not_transcribed"],
+    "note": "右栏 y=602—633 带内被拆成 7 段，b009/b011 为孤立的 'N'，b008 为 'i'，b010 为 'i / i / i'，b012 为 'i / T / i'，b013 为编号 '(2)'。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "under_flagged_formula",
+    "segments": [
+     "doc_d23e7f8ece71:p002:b008",
+     "doc_d23e7f8ece71:p002:b009",
+     "doc_d23e7f8ece71:p002:b010",
+     "doc_d23e7f8ece71:p002:b011",
+     "doc_d23e7f8ece71:p002:b012",
+     "doc_d23e7f8ece71:p002:b013"
+    ],
+    "finding": "公式 (2) 的 6 个碎片段 quality_flags 为 '-'，未标 fragmented_formula_table_or_figure；它们与已标记的 b007 共同组成同一公式，应在解析阶段补标。"
+   }
+  ],
+  "software_versions": [
+   {
+    "software": "USSP pseudopotential database",
+    "version": "v1.0.0",
+    "segment_id": "doc_d23e7f8ece71:p002:b006",
+    "quote": "the ultrasoft pseudopotentials with GIPAW reconstruction from the USSP pseudopotential database v1.0.0."
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b015",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，是期刊页眉，bbox y=39.4—49.4 位于版心之上，非知识内容。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "左栏首段逐字含 '(CSD),37'、'containing C, H, N, O, and S atoms'、'thousands of atoms14'、引用号 'protocol.38' 与 'crystals.39'，句句完整；'on- / the-fly' 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "逐字含 'over 14,000 structures containing any of 12 common elements (H, C, N, O, S, F, P, Cl, Na, Ca, Mg, and K)'、'1H RMSE of 0.47 ppm against 0.51 ppm'、'described in ref 15'，元素表与两组数值齐全；行末 'perform- / ance' 连字符保留；段尾同样粘上节标题 '■METHODS'。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "逐字含 'unit cells containing no more than 200 atoms'、'random selection of 1,000 molecular crystals as a test set'、'farthest point sampling (FPS)42'，数值与术语完整；'high- / throughput' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "两行完整句 'of the remaining 140,373 structures based on the kernel- / induced pairwise distances.'，数值 140,373 逐字完整，行末 'kernel- / induced' 为正常断词。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 '= / + / D X X / k X X / k X / X / k X X / ( / , / ) / ( / , / ) / ( / , / ) / 2 ( / , / ) / i / j / ... / (1)'，是公式 (1) 的碎片，符号与下标顺序已散乱（含孤立 i、j、D、k），文本层无法还原公式，按规则 hold/formula。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "右栏正文逐字含 'The first 10,000 FPS-sorted (most structurally diverse) structures'、'energy cut-offs of 60 and 240 Ry'、'short constant-volume MD simulations of 500 fs'、'timestep of 1 fs'、'equilibrate the system at 300 K'、'all 22,000 resulting structures'，数值与单位齐全；'FPS- / sorted'、'wave- / function' 连字符保留；行内 k( · , · ) = (Xi · Xj)2 的上标被压平但可读。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "逐字含 'a maximum spacing of 0.06 Å−1'、'2650 structures were discarded'、'removed 3313 additional structures containing Br or I atoms'、'discarded 24 structures'、'final training and test sets containing 14,254 and 1759 structures'，数值与 Å 单位齐全；'USSP pseudopotential database v1.0.0' 版本号逐字保留。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅为孤立字符 'N'，bbox (364.2,602.2)—(369.1,609.2) 落在公式 (2) 的 y 带内、位于 b007 之上，是求和上标的一部分，属公式碎片，无法转写。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅为孤立字符 'N'，bbox (432.1,602.2)—(437.0,609.2) 与 b009 同一 y 带、x 更靠右，属公式 (2) 的上标碎片，无法转写。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'i / T / i'，bbox (448.4,609.9)—(475.3,623.9) 位于公式 (2) 区域，是转置符号与下标碎片，无法还原成公式。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 '= / = / · / X / wk X X / w X X / ( ) / ( , / ) / ( / )'，flag 为 fragmented_formula_table_or_figure，是公式 (2) 的主体碎片，符号顺序已乱，无法转写。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'i / i / i'，bbox (380.4,616.9)—(435.4,633.1) 的宽扁区域位于公式 (2) 下方，是三个下标碎片，无法转写。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅为公式编号 '(2)'，bbox (543.9,624.4)—(555.5,633.4) 位于公式区右端，按规则孤立公式编号行 hold/formula。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅为孤立字符 'i'，bbox (365.9,626.1)—(367.5,633.1) 与 b009 的 'N' 上下相邻，属公式 (2) 的下标碎片，无法转写。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p002:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "公式后的解释正文逐字含 'where X and Xi are symmetry-adapted descriptors'、'denotes the regression weight associated with training sample i'、'k(·,·) is the kernel function'、'raised to a power ζ'、'such that eq 2 is best satisfied'，希腊字母 ζ 保留、句意完整；Xi、wi 的下标压平但无歧义；句末 'with an' 在页底截断，下一页续接。"
+  }
+ ]
+}

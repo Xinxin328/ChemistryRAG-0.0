@@ -1,0 +1,134 @@
+The new model will thus accelerate NMR crystallography by
+allowing large-scale computations for candidate structures,
+either from MD trajectories or in direct optimization methods.
+The models are freely available on https://dx.doi.org/10.
+5281/zenodo.7097427.
+■ASSOCIATED CONTENT
+*
+sı Supporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acs.jpcc.2c03854.
+SOAP hyperparameters; GIPAW pseudopotentials; de-
+tails on model training; and training set selection for all
+elements beyond 1H and number of training samples in
+different 1H DFT shielding ranges (PDF)
+■AUTHOR INFORMATION
+Corresponding Author
+Lyndon Emsley −Laboratory of Magnetic Resonance, Institute
+of Chemical Sciences and Engineering and National Centre
+for Computational Design and Discovery of Novel Materials
+MARVEL, Ecole Polytechnique Fédérale de Lausanne,
+Lausanne CH-1015, Switzerland;
+orcid.org/0000-0003-
+1360-2572; Email: lyndon.emsley@epfl.ch
+Authors
+Manuel Cordova −Laboratory of Magnetic Resonance,
+Institute of Chemical Sciences and Engineering and National
+Centre for Computational Design and Discovery of Novel
+Materials MARVEL, Ecole Polytechnique Fédérale de
+Lausanne, Lausanne CH-1015, Switzerland;
+orcid.org/
+0000-0002-8722-6541
+Edgar A. Engel −Theory of Condensed Matter Group,
+Cavendish Laboratory, University of Cambridge, Cambridge
+CB3 0HE, U.K.
+Artur Stefaniuk −Laboratory of Magnetic Resonance, Institute
+of Chemical Sciences and Engineering, Ecole Polytechnique
+Fédérale de Lausanne, Lausanne CH-1015, Switzerland
+Federico Paruzzo −Laboratory of Magnetic Resonance,
+Institute of Chemical Sciences and Engineering, Ecole
+Polytechnique Fédérale de Lausanne, Lausanne CH-1015,
+Switzerland; Present Address: Bruker Switzerland AG,
+8117 Fällanden, Switzerland
+Albert Hofstetter −Laboratory of Magnetic Resonance,
+Institute of Chemical Sciences and Engineering, Ecole
+Polytechnique Fédérale de Lausanne, Lausanne CH-1015,
+Switzerland; Present Address: Laboratory of Physical
+Chemistry, ETH, Zurich, CH-8093 Zurich, Switzerland
+Michele Ceriotti −National Centre for Computational Design
+and Discovery of Novel Materials MARVEL and Laboratory
+of Computational Science and Modelling, Institute of
+Materials, Ecole Polytechnique Fédérale de Lausanne,
+Lausanne CH-1015, Switzerland;
+orcid.org/0000-0003-
+2571-2832
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acs.jpcc.2c03854
+Notes
+The authors declare no competing financial interest.
+■ACKNOWLEDGMENTS
+This work was supported by the Swiss National Science
+Foundation Grant No. 200020_178860 and by the NCCR
+MARVEL, a National Centre of Competence in Research,
+funded by the Swiss National Science Foundation (grant
+number 182892). E.A.E. acknowledges financial support
+through a Junior Research Fellowship by Trinity College,
+Cambridge.
+■REFERENCES
+(1) Reif, B.; Ashbrook, S. E.; Emsley, L.; Hong, M. Solid-state NMR
+spectroscopy. Nat. Rev. Methods Primers 2021, 1, 2.
+(2) Hodgkinson, P. NMR crystallography of molecular organics.
+Prog. Nucl. Magn. Reson. Spectrosc. 2020, 118-119, 10−53.
+(3) Baias, M.; Dumez, J. N.; Svensson, P. H.; Schantz, S.; Day, G.
+M.; Emsley, L. De novo determination of the crystal structure of a
+large drug molecule by crystal structure prediction-based powder
+NMR crystallography. J. Am. Chem. Soc. 2013, 135, 17501−17507.
+(4) Southern, S. A.; Bryce, D. L. In Annual Reports on Nmr
+Spectroscopy, Webb, G. A., Ed., 2021; vol 102; pp 1−80.
+(5) Czernek, J.; Brus, J. Polymorphic Forms of Valinomycin
+Investigated by NMR Crystallography. Int. J. Mol. Sci. 2020, 21, 4907.
+(6) Dudek, M. K.; Paluch, P.; Sniechowska, J.; Nartowski, K. P.; Day,
+G. M.; Potrzebowski, M. J. Crystal structure determination of an
+elusive methanol solvate - hydrate of catechin using crystal structure
+prediction and NMR crystallography. CrystEngComm 2020, 22,
+4969−4981.
+(7) Nilsson Lill, S. O.; Widdifield, C. M.; Pettersen, A.; Svensk
+Ankarberg, A.; Lindkvist, M.; Aldred, P.; Gracin, S.; Shankland, N.;
+Shankland, K.; Schantz, S.; et al. Elucidating an Amorphous Form
+Stabilization Mechanism for Tenapanor Hydrochloride: Crystal
+Structure Analysis Using X-ray Diffraction, NMR Crystallography,
+and Molecular Modeling. Mol. Pharmaceutics 2018, 15, 1476−1487.
+(8) Al-Johani, H.; Abou-Hamad, E.; Jedidi, A.; Widdifield, C. M.;
+Viger-Gravel, J.; Sangaru, S. S.; Gajan, D.; Anjum, D. H.; Ould-Chikh,
+S.; Hedhili, M. N.; et al. The structure and binding mode of citrate in
+the stabilization of gold nanoparticles. Nat. Chem. 2017, 9, 890−895.
+(9) Hope, M. A.; Nakamura, T.; Ahlawat, P.; Mishra, A.; Cordova,
+M.; Jahanbakhshi, F.; Mladenovic, M.; Runjhun, R.; Merten, L.;
+Hinderhofer, A.; et al. Nanoscale Phase Segregation in Supra-
+molecular pi-Templating for Hybrid Perovskite Photovoltaics from
+NMR Crystallography. J. Am. Chem. Soc. 2021, 143, 1529−1538.
+(10) Ni, Q. Z.; Yang, F.; Can, T. V.; Sergeyev, I. V.; D’Addio, S. M.;
+Jawla, S. K.; Li, Y.; Lipert, M. P.; Xu, W.; Williamson, R. T.; et al. In
+Situ Characterization of Pharmaceutical Formulations by Dynamic
+Nuclear Polarization Enhanced MAS NMR. J. Phys. Chem. B 2017,
+121, 8132−8141.
+(11) Brus, J.; Czernek, J.; Hruby, M.; Svec, P.; Kobera, L.; Abbrent,
+S.; Urbanova, M. Efficient Strategy for Determining the Atomic-
+Resolution Structure of Micro- and Nanocrystalline Solids within
+Polymeric Microbeads: Domain-Edited NMR Crystallography.
+Macromolecules 2018, 51, 5364−5374.
+(12) Mueller, L. J.; Dunn, M. F. NMR crystallography of enzyme
+active sites: probing chemically detailed, three-dimensional structure
+in tryptophan synthase. Acc. Chem. Res. 2013, 46, 2008−2017.
+(13) Klein, A.; Rovo, P.; Sakhrani, V. V.; Wang, Y.; Holmes, J. B.;
+Liu, V.; Skowronek, P.; Kukuk, L.; Vasa, S. K.; Guntert, P.; et al.
+Atomic-resolution chemical characterization of (2x)72-kDa trypto-
+phan synthase via four- and five-dimensional (1)H-detected solid-
+state NMR. Proc. Natl. Acad. Sci. U. S. A. 2022, 119,
+No. e2114690119.
+(14) Cordova, M.; Balodis, M.; Hofstetter, A.; Paruzzo, F.; Nilsson
+Lill, S. O.; Eriksson, E. S. E.; Berruyer, P.; Simoes de Almeida, B.;
+Quayle, M. J.; Norberg, S. T.; et al. Structure determination of an
+amorphous drug through large-scale NMR predictions. Nat. Commun.
+2021, 12, 2964.
+(15) Engel, E. A.; Anelli, A.; Hofstetter, A.; Paruzzo, F.; Emsley, L.;
+Ceriotti, M. A Bayesian approach to NMR crystal structure
+determination. Phys. Chem. Chem. Phys. 2019, 21, 23385−23400.
+(16) Dracinsky, M.; Unzueta, P.; Beran, G. J. O. Improving the
+accuracy of solid-state nuclear magnetic resonance chemical shift
+The Journal of Physical Chemistry C
+pubs.acs.org/JPCC
+Article
+https://doi.org/10.1021/acs.jpcc.2c03854
+J. Phys. Chem. C 2022, 126, 16710−16720
+16718

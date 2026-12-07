@@ -1,0 +1,267 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 47,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p047.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 47,
+  "layout": "single_column",
+  "visual_anchor": "b000 为续行（x 起 104.5），b002—b024 为参考文献行：编号行 x 起 77.9，回行 x 起 104.5，右止 540；y 自 74.6 递增至 723.2；b025 bbox=(300.1,740.5,311.9,752.5) 页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000/b001 是上页第 (42) 条参考文献的续行；本页随后为条目 (43)—(49)。",
+   "b012“Abru˜na”的 ñ 以分离 ˜ 字形出现。",
+   "b024 的 URL 指 arxiv.org/abs/2306.06286，但同段 arXiv 号写作 arXiv:2201.04213，与上一条 (48) 的 b021 重复；文献元数据自相矛盾，仅作记录（参考文献不进入索引）。",
+   "b025 页底数字 47 是页码，却被标为 references_candidate。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_7ed5f0ce8489:p047:b025"],
+    "finding": "页底孤立页码 47 被判为 references_candidate，应为 page_artifact。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b000“( M = Fe , Mn) from extended Hubbard functionals. Phys. Rev. Materials 2019, 3,”是第 (42) 条跨页续行，带下标空格。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b001“033801.”为第 (42) 条文章编号收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b002“(43) Ricca, C.; Timrov, I.; Cococcioni, M.; Marzari, N.; Aschauer, U. Self-consistent site-”为第 43 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b003",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b003“dependent DFT+U study of stoichiometric and defective SrMnO3. Phys. Rev. B 2019,”为第 43 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b004",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b004“99, 094102.”为第 43 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b005",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b005“(44) Sun, Y.; Cococcioni, M.; Wentzcovitch, R. Phys. Rev. Mater. 2020, 4, 063605.”为第 44 条单行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b006",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b006“(45) Kirchner-Hall, N. E.; Zhao, W.; Xiong, Y.; Timrov, I.; Dabo, I. Extensive Benchmark-”为第 45 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b007",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b007“ing of DFT+U Calculations for Predicting Band Gaps. Appl. Sci. 2021, 11, 2395.”为第 45 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b008",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b008“(46) Xiong, Y.; Campbell, Q.; Fanghanel, J.; Badding, C.; Wang, H.; Kirchner-Hall, N.;”为第 46 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b009",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b009“Theibault, M.; Timrov, I.; Mondschein, J.; Seth, K.; Katz, R.; Molina Villarino, A.;”为第 46 条作者续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b010",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b010“Pamuk, B.; Penrod, M.; Khan, M.; Rivera, T.; Smith, N.; Quintana, X.; Orbe, P.;”为第 46 条作者续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b011",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b011“Fennie, C.; Asem-Hiablie, S.; Young, J.; Deutsch, T.; Cococcioni, M.; Gopalan, V.;”为第 46 条作者续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b012",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b012“Abru˜na, H.; Schaak, R.; Dabo, I. Optimizing accuracy and efficacy in data-driven”为第 46 条作者续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b013",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b013“materials discovery for the solar production of hydrogen. Energy Environ. Sci. 2021,”为第 46 条题名续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b014",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b014“14, 2335.”为第 46 条卷期页收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b015",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b015“(47) Zhou, J.-J.; Park, J.; Timrov, I.; Floris, A.; Cococcioni, M.; Marzari, N.; Bernardi, M.”为第 47 条作者行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b016",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b016“Ab Initio Electron-Phonon Interactions in Correlated Electron Systems. Phys. Rev.”为第 47 条题名。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b017",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b017“Lett. 2021, 127, 126404.”为第 47 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b018",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b018“(48) Moore, G. C.; Horton, M. K.; Ganose, A. M.; Siron, M.; Linscott, E.; O’Regan, D. D.;”为第 48 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b019",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b019“Persson, K. A. High-throughput determination of Hubbard U and Hund J values for”为第 48 条作者与题名续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b020",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b020“transition metal oxides via linear response formalism. 2022; http://arxiv.org/abs/”为第 48 条题名续行含 URL 前半。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b021",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b021“2201.04213, arXiv:2201.04213.”为第 48 条 arXiv 号收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b022",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b022“(49) Haddadi, F.; Linscott, E.; Timrov, I.; Marzari, N.; Gibertini, M. On-Site and Inter-Site”为第 49 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b023",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b023“Hubbard Corrections in Magnetic Monolayers: The Case of FePS3 and CrI3. 2023;”为第 49 条题名续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b024",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b024“http://arxiv.org/abs/2306.06286, arXiv:2201.04213.”为第 49 条收尾；URL 编号与所写 arXiv 号不一致（arXiv 号与第 48 条相同）。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p047:b025",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b025 内容仅“47”，bbox=(300.1,740.5,311.9,752.5) 页底居中，是孤立印出页码。"
+  }
+ ]
+}

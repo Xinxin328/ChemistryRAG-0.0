@@ -1,0 +1,82 @@
+{
+ "page": {
+  "doc_id": "doc_f893717d17f7",
+  "pdf_page": 10,
+  "image": "step1/corpus_v1/review_images/doc_f893717d17f7-p010.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000(ro=0, y48.2-260.7)、b001(ro=1, y263.2-614.2)、b002(ro=2, y625.4-742.7) 的 x 均为 39.7-294.9；右栏 b003(ro=3, y45.6-432.1)、b004(ro=4, y444.8-603.4)、b005(ro=5, y616.1-742.7) 的 x 均为 306.1-561.4；ro 与栏内 y 递增次序一致",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 首行 '30% identity47)' 接续 p009 末行 'approximately 20-'，跨页断词成立",
+   "b002 起进入 Methods，段内先出现 'Methods' 与 'Expression and purification of FFA2' 两级标题后接正文",
+   "b005 末行 'Superdex 200 10/300 GL column' 无句号，句子续 p011"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "data", "pointer": "UniProtKB O15552", "segment_id": "doc_f893717d17f7:p010:b002"}
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f893717d17f7:p010:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "左栏正文，逐字含 '30% identity47)'、'MIPS521'、'adenosine A1 receptor (A1R)'、'4-CMTB binding site48'、'AS408'、'β2AR'、'PIF motif50'；引文号 47-51 粘在词末；'modulator/ / agonist' 的行末斜杠被拆到两行。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p010:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "sub_superscript_flattened", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "左栏正文，逐字含 'ZCZ011'、'Na+ binding pocket51'、'published52-54'、'Y903.33, R1805.39, Y2386.51, H2426.55, and R2557.35'、'TUG-1375'、'GLPG0974'；残基上下标编号压平，引文号 51-54 粘在词末，'com-prehensively'、'orthos-teric' 保留行末连字符。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p010:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["ligature_or_spacing", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "左栏末块，逐字含 'Methods'、'Expression and purification of FFA2'、'UniProtKB O15552; residues 1-325'、'2 × maltose-binding protein (MBP)'、'mEGFP'、'10 × histidine (His)'、'ΔGnTI HEK293S'、'FreeStyle™293'；'removalvia'、'etchvirus'、'(TEV)protease' 缺空格，'Flag- / tag'、'Supple-mentary' 保留行末连字符。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p010:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏 Methods 正文，逐字含 '3.5 × 106 cells/mL'、'37 °C'、'30 °C'、'40,000 rpm (185,717 × g)'、'−80 °C'、'1 μg/mL leupeptin'、'Superdex 200 Increase 10/300 GL column (Cytiva)'、'1.5 mg/mL'；细胞密度上标 6 被压平，负号 '−80' 与 '×' 均在，'leu-peptin'、'homo-genizer' 保留行末连字符。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p010:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏正文，逐字含 'Expression and purification of heterotrimeric Gi'、'Gαi1'、'Gβ1Gγ2'、'8× His tag'、'n-dodecyl-β-D-maltoside (DDM, Anatrace)'、'100 μM TCEP'、'10 μM GDP'、'20 mg/mL'；亚基下标压平，'sub-units' 保留行末连字符。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p010:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏末块，逐字含 'Expression and purification of scFv16'、'Fab16 (scFv16)'、'6 × His-tagged'、'Trichoplusia ni insect cells (High Five™, Expression Systems)'、'Superdex 200 10/300 GL column'；'pur-ified' 保留行末连字符，末句在页末续下页。"
+  }
+ ]
+}

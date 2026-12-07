@@ -1,0 +1,85 @@
+SAXS validation of highly disordered structural ensembles
+As mentioned above, the use of SAXS measurements enables the cal-
+culation of pairwise distance distributions (Fig. 2A–K, black curves).
+We compared these experimentally-derived distance distributions
+with those obtained from structural ensembles determined from the
+AlphaFold-Metainference simulations (Fig. 2A–K, green curves) (see
+Methods) for the 11 highly disordered proteins described above. We
+chose this set of proteins because of the availability of SAXS data, and
+the range of length (24–414 residues) and scaling exponent ν
+(0.49–0.62) (see Methods and Supplementary Fig. 4). For comparison,
+we also show the distance distributions obtained using CALVADOS-2
+(Fig. 2A–K, orange curves) and directly from the AlphaFold-derived
+distance distributions generated from individual AlphaFold structures
+(Fig. 2A–K, purple curves). To provide a quantitative comparison, we
+show that AlphaFold-Metainference and CALVADOS-2 provide struc-
+tural ensembles in better agreement with SAXS data compared to
+individual AlphaFold-derived structures (Fig. 2L). Together with the
+comparison of the radius of gyration (Rg) values from AlphaFold-
+Metainference and AlphaFold with experimental SAXS values (Sup-
+plementary Fig. 4), these results indicate that individual AlphaFold
+structures of are not in good agreement with experimental SAXS data.
+We further compared the structural ensembles using NMR che-
+mical shifts, which were back-calculated at each time step using
+CamShift41,42 (Supplementary Fig. 5). Although the structure-based
+predictions of chemical shifts can be made only with considerable
+errors41,42 (Supplementary Fig. 5, grey bars), as an illustration we found
+that the HN chemical shifts for Sic1, from AlphaFold-Metainference are
+marginally more accurate than those from CALVADOS-2, while in all
+other cases we could not reliably rank the performances of the two
+approaches (Supplementary Fig. 5).
+We further show how the highly disordered proteins described
+above span values for the scaling exponent ν that deviate from the
+Flory value for random coils (ν = 0.5) (Supplementary Fig. 4B). For
+these highly disordered proteins, AlphaFold-Metainference generates
+structural ensembles in better agreement with the Rg values derived
+from SAXS experiments. These results further illustrate how, when
+AlphaFold-predicted distances are applied as structural restraints in
+molecular
+simulations
+through
+the
+AlphaFold-Metainference
+approach, they generate accurate distance distributions (Fig. 2).
+We also show the sequence separation of the AlphaFold-predicted
+distances that are used as restraints in AlphaFold-Metainference after
+introducing a ﬁltering criterion described (see Methods, Supplemen-
+tary Fig. 6). For these proteins, AlphaFold-Metainference tends to
+improve the agreement with the experimental SAXS data compared to
+CALVADOS-2, as measured using the Kullback–Leibler distance (see
+Methods) (Fig. 2L). This ﬁnding can be attributed to the introduction of
+short-range distances restraints (Supplementary Fig. 6).
+SAXS validation of partially disordered structural ensembles
+To illustrate the application of AlphaFold-Metainference to partially
+disordered proteins, we considered a set of 6 proteins that contain both
+ordered and disordered domains, spanning a range sequence lengths,
+and for which SAXS data are available for validation (see Methods).
+We ﬁrst present the results for TDP-43, a multifunctional RNA-
+binding protein with a modular structure that allows it to engage in
+various cellular processes, including transcription, pre-mRNA splicing,
+and mRNA stability31. TDP-43 is also associated with ALS and other
+neurodegenerative diseases31. The sequence of TDP-43 comprises 414
+amino acids, which form different domains (Fig. 3). These domains
+include a folded N-terminal domain (residues 1–76), a disordered
+region (residues 77–105), a folded RNA recognition motif (residues
+106–176), a second disordered region (residues 177–190), another
+folded RNA recognition motif (residues 191–259), and an long dis-
+ordered C-terminal domain (residues 274–414), which contains a
+glycine-rich region, is involved in protein-protein interactions, and
+harbors most of the mutations associated with ALS43. Because of the
+Fig. 2 | Comparison of pairwise distance distributions for highly disordered
+proteins from SAXS data and from structural ensembles obtained by mole-
+cular simulations. A–K Experimental pairwise distance distributions obtained by
+SAXS (SAXS, black lines) are compared with those directly calculated from the
+AlphaFold single-structure predictions (AF, purple lines), and the AlphaFold-
+Metainference structural ensembles (AF-MI, green lines). For comparison, the
+pairwise distance distributions obtained using CALVADOS-2 are also shown (C2,
+orange lines). The proteins are the same shown in Fig. 1A–K. L Quantitative
+assessment using the Kullback–Leibler divergence of the agreement between
+experimental and calculated distance probability distributions between SAXS and
+AlphaFold single-structure (purple), CALVADOS-2 (orange), and AlphaFold-
+Metainference (green).
+Article
+https://doi.org/10.1038/s41467-025-56572-9
+Nature Communications|   (2025) 16:1632 
+3

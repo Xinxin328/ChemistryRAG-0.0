@@ -1,0 +1,84 @@
+the response matrix, all off-diagonal intra-shell matrix elements are set to zero:
+(χ)II
+i̸=j = 0 , and (χ0)II
+i̸=j = 0.
+(18)
+This ensures that the resulting orbital-resolved Hubbard parameters incorporate the effect of
+tg ↔eg screening. The parameters Utg and Ueg converge rapidly, reaching their self-consistent
+values of 3.29 eV and 2.16 eV, respectively, within just three iterations of self-consistency.
+The final response matrices read
+
+
+
+
+Utg
+0
+0
+Ueg
+
+
+
+
+=
+
+
+
+
+
+
+−0.3516
+0
+0
+−0.1948
+
+
+
+
+
+
+−1
+−
+
+
+
+
+
+
+−0.1998
+0
+0
+−0.1187
+
+
+
+
+
+
+−1
+=
+
+
+
+
+3.29
+0
+0
+2.16
+
+
+
+.
+(19)
+Following the approach of Solovyev et al., one may also exclusively target the tg manifold
+and not correct the eg states at all. This choice is driven by the expectation that inter-
+actions of genuine on-site character should manifest within the occupied tg orbitals rather
+than in the hybridized and formally empty eg manifold. Moreover, as previously stated, it
+is unlikely that one-center atomic orbital projectors are suited to provide meaningful on-site
+occupation numbers for the eg orbitals. With Ueg corrections absent, the converged value of
+Utg slightly decreases to 3.01 eV. Having established the necessary parameters, we now focus
+on their impact in practical calculations. Table 2 shows that the orbital-resolved approach
+consistently outperforms the shell-averaged approach, except when U is tuned empirically
+(U emp). When utilizing only Utg, both the lattice parameter and the S–S bond length exhibit
+deviations of less than 1% from the experimental values. With orbital-resolved corrections
+applied to tg and eg, this agreement with the experimental data is slightly worsened but
+27

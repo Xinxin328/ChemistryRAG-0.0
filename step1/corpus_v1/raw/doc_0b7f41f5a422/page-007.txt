@@ -1,0 +1,92 @@
+chose to investigate protein interactions with lipid membranes. We
+had two main motivations for this choice: ﬁrst, protein-membrane
+interactions have been thoroughly characterized using Martini24,46,47;
+second, Martini has been particularly focused on lipid membranes and
+protein-membrane interactions since its early development days9,48,49.
+We therefore performed simulations of peripheral proteins in the
+presence of lipid bilayers, using both unmodiﬁed Martini 3 and the two
+modiﬁed versions, λPP = 0.88 and λPW = 1.10, following a protocol we
+have previously described24. In short, we ran unbiased MD simulations
+starting with the protein at a minimum distance of 3 nm away from the
+bilayer. Over the course of the MD simulation, the proteins interact,
+often transiently and reversibly, with the membrane (Supplementary
+Fig. 11-12), and membrane binding was quantiﬁed as previously
+described24 based on deﬁning bound states when the minimum dis-
+tance was lower than or equal to 0.7 nm.
+To characterize the effect of our rescaling protocol on a broad set
+of protein-membrane interactions, we selected a diverse set of pro-
+teins: (i) one negative control, hen egg-white lysozyme, which is highly
+soluble in water and is not expected to interact speciﬁcally with the
+membrane in the absence of negatively charged phospholipids50; (ii)
+three peripheral membrane proteins consisting of a single folded
+domain (Phospholipase2, Arf1 in its GTP-bound state, and the C2
+domain of Lactadherin) for which we previously characterized the
+membrane-binding behaviour24; (iii) two membrane-binding multi-
+domain proteins: PTEN (1–351), containing a N-terminal Phosphatase
+domain and C2 domain that are known to be sufﬁcient for membrane
+binding, and the Talin FERM domain, which has multiple sub-domains
+(F0 to F3) and binds to membranes through speciﬁc phosphoinosi-
+tol(4,5)phosphate
+(PIP2)
+binding
+sites
+present
+in
+its
+F2
+and
+F3 subdomains51; (iv) two IDRs that have been characterized as
+membrane-binding regions: the N-terminal IDR of TRPV452 and a short
+C-terminal motif (CTM) of Complexin53. For the two IDRs, simulations
+in solution with both λPP = 0.88 and λPW = 1.10 result in expanded
+ensembles and a larger average value of Rg compared to unmodiﬁed
+Martini 3 (Supplementary Fig. 13).
+As hypothesized, the different force ﬁeld modiﬁcations have
+different effects on protein-membrane interactions (Fig. 6). In
+particular, we found that simulations with decreased protein-
+protein interactions (λPP = 0.88) provide a similar degree of
+protein-membrane interaction when compared with unmodiﬁed
+Martini-3. In contrast, simulations with an increased strength of
+protein-water interactions (λPW = 1.10) show signiﬁcantly reduced
+membrane afﬁnity and binding for all proteins, almost always
+leading to a complete lack of interactions between the protein and
+the lipid bilayer. Importantly, we observe a clear difference between
+lysozyme (as a non-interacting negative control) and all other pro-
+teins (as membrane binding) in our simulations with unmodiﬁed
+Martini
+3
+and
+λPP = 0.88,
+while
+this
+is
+not
+the
+case
+in
+our simulations with λPW = 1.10. Given that λPW = 1.10 and λPP = 0.88
+provide a comparably good description of IDPs and multidomain
+proteins in solution, and that λPP = 0.88 more accurately retains the
+speciﬁcity and strength of protein-membrane interactions as ori-
+ginally parameterized in Martini 3, we suggest that λPP = 0.88 is
+overall a more robust and transferable modiﬁcation to Martini 3.
+Capturing effects of sequence changes
+Having selected λPP = 0.88 as the preferred force ﬁeld modiﬁcation for
+proteins in solution, we next examined to what extent this force ﬁeld
+could capture more subtle sequence effects in IDPs and multidomain
+proteins.
+Fig. 6 | Protein-membrane interactions. MD simulations (four replicas, each 3 μs
+long) were performed for peripheral membrane proteins, multidomain proteins,
+and intrinsically disordered regions with appropriate membrane composition (see
+Methods for details). Simulations were performed with unmodiﬁed Martini 3 (blue),
+protein-water interactions in Martini 3 rescaled by λPW = 1.10 (orange), and protein-
+protein interactions in Martini 3 rescaled by λPP = 0.88 (green). For each system, the
+corresponding atomistic structure of the protein is shown on top. Boxplots show
+the ﬁrst quartile, median, and third quartile; whiskers extend from the box to the
+farthest data point lying within 1.5 times the inter-quartile range from the box, and
+points outside the whiskers are shown individually. Source data are provided as a
+Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Nature Communications|   (2024) 15:6645 
+7

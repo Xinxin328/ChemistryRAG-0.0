@@ -1,0 +1,277 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 32,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p032.png",
+  "printed_page": 2,
+  "layout": "single_column",
+  "visual_anchor": "Bold all-caps 'SUPPLEMENTARY METHODS' heading top-left, one centred display equation (1) with large parentheses around the exponent and phi_cut factor; lower 45% of page blank; printed '2' bottom centre.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Supplementary Method 1 (multi-component kernel): SI methods prose, not references; round-2 exclusion as references was wrong.",
+   "Eq. (1) is split into three segments (b009 left side, b010 denominator, b011 phi_cut factor + number); b011 is ordered before b009; b009/b011 carry an unmapped big-parenthesis glyph.",
+   "Inline math in b005/b006/b013 is flattened (subscripts i, j pushed to separate lines; tilde/hat accents detached) but the prose claims remain readable."
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq.1",
+    "segments": [
+     "doc_3806d3c18816:p032:b009",
+     "doc_3806d3c18816:p032:b010",
+     "doc_3806d3c18816:p032:b011"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Multi-component kernel k~(n)(p,q)=delta_{sp,sq} exp(-d^2/2l^2) phi_cut; split across 3 segments, ro order b011 before b009, unmapped parenthesis glyphs."
+   }
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p032-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p032-02.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p032:b000",
+     "doc_3806d3c18816:p032:b001",
+     "doc_3806d3c18816:p032:b002",
+     "doc_3806d3c18816:p032:b003",
+     "doc_3806d3c18816:p032:b004",
+     "doc_3806d3c18816:p032:b005",
+     "doc_3806d3c18816:p032:b006",
+     "doc_3806d3c18816:p032:b007",
+     "doc_3806d3c18816:p032:b008",
+     "doc_3806d3c18816:p032:b012",
+     "doc_3806d3c18816:p032:b013",
+     "doc_3806d3c18816:p032:b014",
+     "doc_3806d3c18816:p032:b015",
+     "doc_3806d3c18816:p032:b016"
+    ],
+    "finding": "Supplementary Method 1 headings and prose labelled references_candidate; they are SI methods body text/headings."
+   },
+   {
+    "kind": "unflagged_formula",
+    "segments": [
+     "doc_3806d3c18816:p032:b009",
+     "doc_3806d3c18816:p032:b010",
+     "doc_3806d3c18816:p032:b011"
+    ],
+    "finding": "Display Eq. (1) is not flagged as a formula; fragments split into three segments with b011 ordered before b009."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p032:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Bold heading 'SUPPLEMENTARY METHODS' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Bold subheading 'Supplementary Method 1: Multi-Component Systems' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Line 'In the main text, we derived ... single com-' matches image; hyphen split 'com-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Line 'ponent. We note that our GP and MGP are natural to extend to multiple components, by' matches image (GP, MGP verified)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Line 'differentiating combinations of species ... n-body kernel' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "inline_math_garbled",
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "300 dpi crop: 'p ∈ ρ_i^(n), q ∈ ρ_j^(n)'; text keeps ρ(n) but subscripts i, j are displaced onto separate lines. Claim (kernel compares two n-atom subsets) unaffected; 'sys-' split."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Crop shows k-tilde^(n)(p,q); text has detached tilde '˜k(n)(p, q)'. 'non-zero only when p and q have the same' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Line matches image; bold s_p rendered as 'sp'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Line 'species of atom in p, we define the multi-component kernel as' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "embedded_supplement",
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "Right part of display Eq. (1): unmapped big-parenthesis glyph, phi_cut^(n)(p,q) and number '(1)'; ordered before the left part."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Left part of display Eq. (1) (k~ = delta exp( − d(n)(p,q)^2) with unmapped parenthesis glyph; fraction structure lost."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Denominator fragment '2(l(n))2' of Eq. (1); squared exponent flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Line 'Therefore, the mapped force and variance can be extended to multi-component system' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "inline_math_garbled",
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'for each possible s_p, we construct f-hat^(n)(p) and phi-hat^(n)(p)'; hats detached, '(n)' of phi pushed to a new line, bold s_p flattened. Claim intact."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Line 'component system that is described in the main text. In prediction, the force and variance' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Line 'contributions from n-atom subsets in the testing atomic environment are predicted by the' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p032:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Line 'spline functions corresponding to their species.' matches image."
+  }
+ ]
+}

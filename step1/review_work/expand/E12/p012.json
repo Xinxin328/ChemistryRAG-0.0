@@ -1,0 +1,62 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 12,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p012.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "single_column",
+  "visual_anchor": "b003 页眉 bbox 60.5—557.5、ro=0；其余三块 b000（y 211.9—261.0）、b001（y 464.9—513.9）、b002（y 677.1—736.1）的 bbox 均为 x 60.5—564.5 的整幅宽，ro=1、2、3 自上而下单调递增。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页只有图注：Figure 12、13、14 三个整幅宽图依次排列，图区（y 57.9—211.9、261.0—464.9、513.9—677.1、736.1 以下）没有抽出任何 figure_text 文本，也没有正文。",
+   "本页无表格（doc 的 tables.jsonl 仅 p001 一条），无独立公式段，公式仅以 'eq 21'、'eq 9' 的行内引用出现。",
+   "b001 与 b002 中 Φ1、Φ2、Φ3、s1—s10 的下标被拉平为同行文本。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_618654a6094b:p012:b003",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为期刊页眉 'The Journal of Physical Chemistry A / pubs.acs.org/JPCA / Article'，bbox 位于页顶 y=47.9—57.9、整页宽，非知识内容。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p012:b000",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Figure 12 图注完整可读：'joint probability density functions for the pairwise distances'、'Figure 10'、'identity line y = x'、'range 0 to 1' 逐字出现，无控制字符或符号丢失，bbox 为整幅宽。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p012:b001",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Figure 13 图注含 'Conditional FESs (eq 21)'、'function of Φ1 and Φ2 for two minima of Φ3 labeled as A and B'、's1 to s10'、'F(Φ3)'、'Section 3.4'，句子完整无截断、无控制字符；下标被拉平但含义无歧义。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p012:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Figure 14 图注完整：'trained and evaluated on the PT simulation data'、'(b,c)'、'see eq 9'、'Figure 13a'、'units for the MRSE embeddings are arbitrary' 逐字可读，无控制字符。"
+  }
+ ]
+}

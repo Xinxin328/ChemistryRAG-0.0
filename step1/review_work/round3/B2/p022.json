@@ -1,0 +1,496 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 22,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p022.png",
+  "printed_page": 22,
+  "layout": "single_column",
+  "visual_anchor": "Bold 'Step 2' and 'Step 3' paragraph labels near top; unnumbered display equation F-hat_alpha(rho) with three sums; bold subheading 'Mapped Variance Field'; Eq.(18) with two-line sum limit p in rho^(n), q in rho^(n')",
+  "reading_order_ok": false,
+  "page_findings": [
+   "b001 contains control characters 0x00/0x01 (binomial-coefficient parentheses of (n choose 2)) and the fraction n(n-1)/2 is split, with denominator '2' in b002",
+   "Unnumbered display equation for F-hat_alpha(rho) (b009-b014) plus numbered Eqs.(18),(19); all fragments held as formula",
+   "Eq.(18) fragment order wrong: lone sums b020/b023 (ro 18-19) precede LHS b018 (ro 20); sum limits after summand",
+   "Prose numbers verified: 'n > 3', '3-body kernel', '6-D function'"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq.unnumbered (F-hat, after Step 3)",
+    "segments": [
+     "doc_3806d3c18816:p022:b009",
+     "doc_3806d3c18816:p022:b011",
+     "doc_3806d3c18816:p022:b013",
+     "doc_3806d3c18816:p022:b014",
+     "doc_3806d3c18816:p022:b010",
+     "doc_3806d3c18816:p022:b012"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Mapped force prediction as triple sum; sums as 'X'; no equation number printed."
+   },
+   {
+    "label": "Eq.18",
+    "segments": [
+     "doc_3806d3c18816:p022:b020",
+     "doc_3806d3c18816:p022:b023",
+     "doc_3806d3c18816:p022:b018",
+     "doc_3806d3c18816:p022:b024",
+     "doc_3806d3c18816:p022:b019",
+     "doc_3806d3c18816:p022:b021",
+     "doc_3806d3c18816:p022:b022"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Variance decomposition; seven fragments out of order."
+   },
+   {
+    "label": "Eq.19",
+    "segments": [
+     "doc_3806d3c18816:p022:b026"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "v_{s,t}^{(n,n')} definition; minus and Sigma^-1 present, scripts split."
+   }
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p022-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p022-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p022-03.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p022-04.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "unflagged_formula",
+    "segments": [
+     "doc_3806d3c18816:p022:b009",
+     "doc_3806d3c18816:p022:b010",
+     "doc_3806d3c18816:p022:b011",
+     "doc_3806d3c18816:p022:b012",
+     "doc_3806d3c18816:p022:b013",
+     "doc_3806d3c18816:p022:b018",
+     "doc_3806d3c18816:p022:b019",
+     "doc_3806d3c18816:p022:b020",
+     "doc_3806d3c18816:p022:b021",
+     "doc_3806d3c18816:p022:b022",
+     "doc_3806d3c18816:p022:b023"
+    ],
+    "finding": "Display-equation fragments (unnumbered F-hat equation and Eq.18) are body_candidate without quality flag."
+   },
+   {
+    "kind": "inline_math_control_chars",
+    "segments": [
+     "doc_3806d3c18816:p022:b001",
+     "doc_3806d3c18816:p022:b002"
+    ],
+    "finding": "Inline binomial (n choose 2) = n(n-1)/2: parentheses stored as control chars 0x00/0x01, fraction denominator split into b002."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p022:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'upper bound b can be set to the cutoffradius' (space lost)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b001",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Contains control chars <0x00>/<0x01> where the image shows binomial parentheses of (n over 2); fraction n(n−1)/2 split, denominator in b002."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b002",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fragment '2 | is the': fraction denominator of n(n−1)/2 detached from b001; not readable alone."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop 'number of interatomic distances in the n-atom subset.'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b004",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Step 2 states values {f_s^(n)(x_k)}; superscript (n) and subscript s emitted on separate lines inside set notation, expression not reliably readable."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop 'point xk using Eq.17.'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b006",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Step 3 (flagged fragment): spline f-hat_s^(n) and point set {(x_k^(n), f_s^(n)(x_k))} with scripts on separate lines; math-dominated sentence not readable."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Matches image; 'contributions from all n-bodies are added up'; ends 'environ-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image 'ment ρ is predicted as:'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "LHS of unnumbered F-hat equation with first sum 'X'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone sum 'X'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone sum 'X'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b014",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Summand f-hat r-hat of unnumbered equation (flagged fragment)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone sum index 'n'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Sum limit 'p∈ρ(n)'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b015",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bold subsection heading 'Mapped Variance Field' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; '(Eq.16)' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop 'decomposition of the variance'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b020",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone sum 'X' of Eq.(18)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b023",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone sum 'X' of Eq.(18)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b018",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "LHS 'Viα =' and sum of Eq.(18)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b024",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Summand and number (18)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b019",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Sum limit 'n,n′' of Eq.(18)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b021",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Sum limit 'p∈ρ(n)' of Eq.(18)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b022",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Sum limit 'q∈ρ(n′)' of Eq.(18)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone connective 'where' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b026",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.(19) with number; scripts split."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop 'with the covariance matrix Σ defined in Eq.9.'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('dimensionality twice that of f')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b029",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; 'n > 3' verified with > sign."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b030",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; '3-body kernel' and '6-D function' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b031",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('computational time and memory footprint')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b032",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop 'limits its usage to simple benchmarks.'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b033",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('critical for adopting Bayesian active learning')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b034",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('accurate yet efficient approximate')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b035",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; bold mu_s^(n)(p) emitted as 'µ(n)' newline 's (p)', symbol recoverable and claim (simplifying this vector) intact."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b036",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('most computationally expensive term for predicting variance')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p022:b037",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'µ(n) s (p) evaluates the kernel function between the test point p and all' with script split, recoverable."
+  }
+ ]
+}

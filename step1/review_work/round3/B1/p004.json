@@ -1,0 +1,318 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 4,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p004.png",
+  "printed_page": 4,
+  "layout": "single_column",
+  "visual_anchor": "Full-width text with italic 'Bayesian force field', 'Methods' and 'Mapped Gaussian Process'; three paragraphs, last ends mid-sentence 'at the temperature of'; page number 4 bottom centre",
+  "reading_order_ok": true,
+  "page_findings": [
+   "All lines match the image; one segment per printed line.",
+   "b007 contains an embedded line break before 'The mathematical formalism'.",
+   "Printed page number '4' has no segment."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p004-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p004-02.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'decomposition with twice the dimension of the corresponding mean function' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '...evaluation with spline interpolation. Thus, to' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'date there is no method...modest training data requirement' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'and fast prediction of both forces...In this work,' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'we introduce a dimensionality reduction technique...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'the interpolation can be done on the same dimensionality...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '...Bayesian force field (BFF) models for complex' matches (italics dropped)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Line 'materials. The mathematical formalism...' matches; embedded line break in text."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Methods section.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'In this article, we present an accurate mapping of both force (mean) and uncertainty' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '(variance) implemented as the Mapped Gaussian Process (MGP) method' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'MGP method benefits from the capability...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'time retaining cost independent of training size...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'accelerated by the fast evaluation of forces and uncertainties of MGP...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'be extended to larger system sizes...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'GP. To illustrate the performance...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'LAMMPS [39]' verified at 300 dpi; line matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'and apply it to the investigation of phase transformation dynamics...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'shown to be efficient for large-scale (million atom) simulations...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'to classical analytical force fields, several orders of magnitude faster...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'full GP approaches.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'As a test application, we focus on stanene, a 2D material...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'quantum spin Hall insulator [40]' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '...bond-order potential by Cherukara et' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'al.[41]' and 'low-temperature crystalline characteristics' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'as common to many empirical interatomic potentials...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'temperature. In particular, we show that MGP...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'wide range of temperatures, below and around the melting temperature' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'efficiently monitor the uncertainty on forces at each time step...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b029",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '...by hierarchical active' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b030",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'training. Using parallel simulations of large-scale structures...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p004:b031",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '...2D monolayer transforms to bcc bulk Sn at the temperature of' matches; continues on next page."
+  }
+ ]
+}

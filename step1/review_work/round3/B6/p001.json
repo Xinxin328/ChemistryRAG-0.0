@@ -1,0 +1,35 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 1,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p001.png",
+  "printed_page": null,
+  "layout": "single_column",
+  "visual_anchor": "White Rose Research Online teal banner with rose logo at top; University of Leeds / Sheffield / York logo band at bottom; large blank area between DOI link and 'Reuse' block",
+  "reading_order_ok": true,
+  "page_findings": [
+   "PDF p1 is the White Rose repository cover (not part of the article); article pages start on PDF p2, so printed page = PDF page - 1 (round-2 C-05).",
+   "Cover carries the deposit record: eprint 226108, Published Version, DOI 10.1038/s41524-022-00845-0, CC BY reuse statement."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": ["step1/review_work/round3/crops/doc_feaec166d7fc-p001-01.png"],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [
+   {"text": "This article is distributed under the terms of the Creative Commons Attribution (CC BY) licence. This licence allows you to distribute, remix, tweak, and build upon the work, even commercially, as long as you credit the authors for the original work. More information and the full terms of the licence here: https://creativecommons.org/licenses/", "segment_id": "doc_feaec166d7fc:p001:b007"}
+  ],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p001:b000", "decision": "excluded", "content_kind": "cover", "defects": [], "caveats": [], "table_ref": null, "basis": "Repository banner contact lines (eprints@whiterose.ac.uk, eprints URL) in the top-right of the White Rose cover banner."},
+  {"segment_id": "doc_feaec166d7fc:p001:b001", "decision": "excluded", "content_kind": "cover", "defects": [], "caveats": [], "table_ref": null, "basis": "Banner line 'Universities of Leeds, Sheffield and York' on the repository cover."},
+  {"segment_id": "doc_feaec166d7fc:p001:b002", "decision": "excluded", "content_kind": "cover", "defects": [], "caveats": [], "table_ref": null, "basis": "Cover deposit line 'Deposited via The University of York.'; repository metadata, not article content."},
+  {"segment_id": "doc_feaec166d7fc:p001:b003", "decision": "excluded", "content_kind": "cover", "defects": [], "caveats": [], "table_ref": null, "basis": "Cover eprint URL line (eprint/226108) matches image; repository metadata."},
+  {"segment_id": "doc_feaec166d7fc:p001:b004", "decision": "excluded", "content_kind": "cover", "defects": [], "caveats": [], "table_ref": null, "basis": "Cover line 'Version: Published Version'; repository metadata."},
+  {"segment_id": "doc_feaec166d7fc:p001:b005", "decision": "excluded", "content_kind": "cover", "defects": [], "caveats": [], "table_ref": null, "basis": "Cover citation block (Gigli, Veit, Kotiuga et al. 2022, ISSN 2057-3960) matches image; repository metadata, the article's own title block is on PDF p2."},
+  {"segment_id": "doc_feaec166d7fc:p001:b006", "decision": "excluded", "content_kind": "cover", "defects": [], "caveats": [], "table_ref": null, "basis": "Cover DOI link 10.1038/s41524-022-00845-0 matches image; repository metadata."},
+  {"segment_id": "doc_feaec166d7fc:p001:b007", "decision": "excluded", "content_kind": "cover", "defects": [], "caveats": [], "table_ref": null, "basis": "Cover 'Reuse' block with CC BY statement, verified verbatim at 300 dpi; recorded in license_statements (applies to the article)."},
+  {"segment_id": "doc_feaec166d7fc:p001:b008", "decision": "excluded", "content_kind": "cover", "defects": [], "caveats": [], "table_ref": null, "basis": "Cover 'Takedown' notice of White Rose Research Online; repository boilerplate."}
+ ]
+}

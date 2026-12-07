@@ -1,0 +1,133 @@
+{
+ "page": {
+  "doc_id": "doc_777432b5efaa",
+  "pdf_page": 9,
+  "image": "step1/corpus_v1/review_images/doc_777432b5efaa-p009.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 x 39.7—294.9 自上而下为 b000 (48.9—68.0)、b001 (79.2—369.2)、b002 (358.7—518.6)、b003 (508.7—572.2)、b004 (562.3—742.7)，相邻块 bbox 各重叠约 10 pt；右栏 x 306.1—561.4 为 b005 (49.0—153.6) 与 b006 (166.5—742.7)。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "左栏被切成 5 个 y 区间略有重叠的块，重叠处文本并不重复；但块边界切在引文号上：b001 末 'θ-Al2O3' 的单位引文 '83' 落在 b002 开头，b002 末 '(H2O)20' 的引文 '88.' 落在 b003 开头，b003 末 'Ice Ih' 的引文 '90)' 落在 b004 开头。",
+   "b001 顶部并入 'Methods' 与 'Dataset generation' 两个标题；b006 顶部并入 'Generalization tests and reaction path searches'。",
+   "b006 中 'atclose-to-equilibrium' 词间空格丢失。",
+   "b004 写 'hydrogen being replaced by tritium'，b006 写 'replaced by deuterium'，两处叙述不一致，属原文内容层面的差异。",
+   "b004 再次出现 'SCAN-D3(BJ)' 写法，与同页 b004 自身及全文的 'SCAN+D3(BJ)' 并存。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "missed_heading",
+    "segments": [
+     "doc_777432b5efaa:p009:b001",
+     "doc_777432b5efaa:p009:b006"
+    ],
+    "finding": "'Methods'、'Dataset generation'、'Generalization tests and reaction path searches' 三个标题被并进正文 segment。"
+   },
+   {
+    "kind": "citation_split",
+    "segments": [
+     "doc_777432b5efaa:p009:b002",
+     "doc_777432b5efaa:p009:b003",
+     "doc_777432b5efaa:p009:b004"
+    ],
+    "finding": "上标引文号被切到下一 segment 开头（'83, γ-AlO(OH)'、'88. All clusters'、'90) were deformed'），与上一块末尾的化合物名分离。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "BEGDB database (begdb.org)",
+    "segment_id": "doc_777432b5efaa:p009:b002"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_777432b5efaa:p009:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏顶端短块 (39.7,48.9,294.8,68.0)，文本为 'of industrial application is already underway, with more data-efficient / rotationally equivariant NNP architectures being adopted.'，语句完整。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p009:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏 (39.7,79.2,294.9,369.2) 顶部并入 'Methods' 与 'Dataset generation'，正文逐字含 'more than 300 k hypothetical zeolites'、'150 initial structures'、'0 to~1.1 g cm−3'、'~1–32'、'12 Å vacuum layer'、'153 initial configurations'、'10 ps at 1200, 2400, and 3600 K'、'210 unit cell deformations'；行末 'con- struction'、'opti- mized' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p009:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏 (39.7,358.7,294.9,518.6) 逐字含 '83, γ-AlO(OH)'、'α-Al(OH)3 (Gibbsite)85'、'Si3Al2O12H3 (H3O-Natrolite)'、'Al2Si2O5(OH)4 (Dickite)'、'64 water molecules'、'(0.9, 1.0, 1.1 g cm−3)'、'(300, 600, and 900 K)'、'38 isomers from (H2O)2 to (H2O)10'、'begdb.org'；化学式下标压平但数字齐全。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p009:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏 (39.7,508.7,294.9,572.2) 逐字含 '88. All clusters'、'at least 1 nm'、'210 lattice deformations'、'Ice II89 and Ice Ih'；正文与 b002 无重复。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p009:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "author_text_quirk"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏 (39.7,562.3,294.9,742.7) 逐字含 'PBE + D3(BJ)35'、'Grimme et al. (D3)36'、'Becke- Johnson (BJ)37'、'(NVT) ensemble'、'1 fs time step'、'tritium'、'Nosé-Hoover thermostat91,92'、'SCAN-D3(BJ) level46'、'248,439 structures'、'ensemble of six SchNet51'；行末 'Becke- Johnson'、'Struc- turally' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p009:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏上部 (306.1,49.0,561.4,153.6) 逐字含 '80% of the data points ... 10% as validation and test set'、'6 Å cutoff'、'6 interaction blocks'、'128 feature vector elements'、'60 Gaussians'、'trade-off 0.01'、'ADAM optimizer93'、'from 10−4 to 3 ⋅10−6'、'factor 0.75'；指数与乘号 ⋅ 均保留。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p009:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏长块 (306.1,166.5,561.4,742.7) 顶部并入标题 'Generalization tests and reaction path searches'，逐字含 'four MD runs (1 ns, 300 K)'、'48 T-sites'、'Si/Al = 47'、'1, 4, 48 water molecules'、'500 configurations'、'96 water molecules'、'12 Å vacuum layer'、'T7, T9, T10, and T12'、'165 water molecules'、'2 ns at 1600 K'、'3000 K'、'0.5 fs'、'40 fs'、'2700 configurations'；'atclose-to-equilibrium' 为词间空格丢失。"
+  }
+ ]
+}

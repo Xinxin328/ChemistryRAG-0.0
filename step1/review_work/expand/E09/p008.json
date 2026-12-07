@@ -1,0 +1,103 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b003 (bbox 39.7—294.9, y 442.0—468.9) 与 b004 (bbox 306.1—561.2, y 441.9—459.0) 处于同一横带的左、右两栏，同为图 6 图注；y<441 无文本 segment，对应该页上半幅的图 6；左栏正文 b000 (y 488.1—742.7)，右栏 b001 (y 488.0—571.3)、b002 (y 582.5—742.7)；ro 序 b003(0)→b000(1)→b004(2)→b001(3)→b002(4)。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页无印刷页码。",
+   "图 6 图注被分栏拆开：b003 止于 'contoured'，续文 'at 0.5σ with a cutoff at 1.6 Å. …' 在右栏 b004。",
+   "b004 的内容角色标为 body_candidate，实际是图 6 图注续文，属角色判错。",
+   "小节标题 'Discussion' 被并入正文段 b002 段首。",
+   "b000 首句 'contact between the oxygen atom of Y223…' 承接上一页末句。",
+   "b002 中 'O’-C4' 的撇号是原文键位标记的转写形式（与第 2 页 'O'-C4' 同类）。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudged",
+    "segments": [
+     "doc_315048085506:p008:b004"
+    ],
+    "finding": "b004 是 'Fig. 6' 图注的续文，却被标为 body_candidate。"
+   },
+   {
+    "kind": "structure",
+    "segments": [
+     "doc_315048085506:p008:b002"
+    ],
+    "finding": "小节标题 'Discussion' 被并入正文段首，未单独立为 heading。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p008:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "图 6 图注逐字含 'Fig. 6 | Protonation states of putative catalytic residues.'、'Structure of a PsAlg7C, b PsAlg7C soaked with PentaM and c superimposition of both'、'Nuclear density map 2Fo-Fc (blue mesh and magenta mesh for apo and soaked, respectively)'；面板字母齐全，止于 'contoured'，续文在 b004。"
+  },
+  {
+   "segment_id": "doc_315048085506:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'the C5 atom acquires negative charge'、'delocalized over C6'、'the C4–C5 and C5–C6 bonds'、'the glycosidic O4–C4 bond'、'envelope (2E) conformation'、'4,5-unsaturated sugar (4-deoxy-L-erythro-hex-4-enopyranosyluronic acid)'、'4C1 →[2SO]‡ →2E conformational itinerary'；箭头、‡ 符号、环构象编号与 en dash 齐全。"
+  },
+  {
+   "segment_id": "doc_315048085506:p008:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "图注续段逐字含 'at 0.5σ with a cutoff at 1.6 Å. The disordered deuterium was tentatively placed in a riding position on the hydroxyl group of Y220.'；σ、Å 与数值齐全，与 b003 拼合后为完整图注。"
+  },
+  {
+   "segment_id": "doc_315048085506:p008:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'the free energy barrier for proton exchange is very small (<1 kcal/mol) (Supplementary Fig. 18)'、'low-energy barrier hydrogen bond between Y223 and the new reducing end'、'Y220 states, protonated and neutral, in PsAlg7C (Fig. 6b)'；小于号与数值 1 kcal/mol 齐全。"
+  },
+  {
+   "segment_id": "doc_315048085506:p008:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "讨论段逐字含 'the cleavage of the O’-C4 glycosidic bond'、'a 4,5-unsaturated sugar at the non-reducing end'、'PL7 ALs that degrade alginates, i.e. PsAlg7A and PsAlg7C from the marine fungus P. salina'、'a single mutant (Y to F)'；撇号键位标记与连字符完整，仅行末断词。"
+  }
+ ]
+}

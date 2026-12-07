@@ -1,0 +1,576 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 21,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p021.png",
+  "printed_page": 21,
+  "layout": "single_column",
+  "visual_anchor": "Eqs.(14) and (15) have square-bracketed left-hand sides with subscript j-beta; bold 'Step 1:' near page bottom with binomial (n over 2) exponent",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Display Eqs.(13)-(17) split into many fragments (43 segments on page); all held as formula",
+   "Within Eqs.(13),(15),(16) the sum-limit fragments (b002, b004, b014, b016, b025) are ordered after the right-hand side fragments",
+   "Inline r_p^s = ||r_p^s|| (b022) and binomial exponent (n choose 2) in Step 1 (b041, rendered '(n' newline '2)') are held",
+   "Author typo 'is define in Eq.10' is on the page"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq.13",
+    "segments": [
+     "doc_3806d3c18816:p021:b001",
+     "doc_3806d3c18816:p021:b003",
+     "doc_3806d3c18816:p021:b005",
+     "doc_3806d3c18816:p021:b006",
+     "doc_3806d3c18816:p021:b002",
+     "doc_3806d3c18816:p021:b004"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Force-kernel decomposition; sums as 'X', six fragments."
+   },
+   {
+    "label": "Eq.14",
+    "segments": [
+     "doc_3806d3c18816:p021:b008",
+     "doc_3806d3c18816:p021:b009",
+     "doc_3806d3c18816:p021:b010"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Square brackets rendered as 'h' and 'i' (math-font glyphs)."
+   },
+   {
+    "label": "Eq.15",
+    "segments": [
+     "doc_3806d3c18816:p021:b012",
+     "doc_3806d3c18816:p021:b013",
+     "doc_3806d3c18816:p021:b015",
+     "doc_3806d3c18816:p021:b017",
+     "doc_3806d3c18816:p021:b018",
+     "doc_3806d3c18816:p021:b014",
+     "doc_3806d3c18816:p021:b016"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "mu_s^(n) definition; brackets as 'h'/'i', sums as 'X'."
+   },
+   {
+    "label": "Eq.16",
+    "segments": [
+     "doc_3806d3c18816:p021:b024",
+     "doc_3806d3c18816:p021:b026",
+     "doc_3806d3c18816:p021:b027",
+     "doc_3806d3c18816:p021:b025"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Mapped force as double sum; sums as 'X'."
+   },
+   {
+    "label": "Eq.17",
+    "segments": [
+     "doc_3806d3c18816:p021:b029"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "f_s^(n)(p) := mu_s^(n)T(p) eta; scripts split onto separate lines."
+   }
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p021-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p021-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p021-03.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p021-04.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "unflagged_formula",
+    "segments": [
+     "doc_3806d3c18816:p021:b001",
+     "doc_3806d3c18816:p021:b002",
+     "doc_3806d3c18816:p021:b003",
+     "doc_3806d3c18816:p021:b004",
+     "doc_3806d3c18816:p021:b005",
+     "doc_3806d3c18816:p021:b008",
+     "doc_3806d3c18816:p021:b009",
+     "doc_3806d3c18816:p021:b010",
+     "doc_3806d3c18816:p021:b012",
+     "doc_3806d3c18816:p021:b013",
+     "doc_3806d3c18816:p021:b014",
+     "doc_3806d3c18816:p021:b015",
+     "doc_3806d3c18816:p021:b016",
+     "doc_3806d3c18816:p021:b017",
+     "doc_3806d3c18816:p021:b024",
+     "doc_3806d3c18816:p021:b025",
+     "doc_3806d3c18816:p021:b026"
+    ],
+    "finding": "Display-equation fragments of Eqs.(13)-(16) are body_candidate without any quality flag."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p021:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image 'the bond. Then the force kernel has decomposition'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "LHS of Eq.(13) k-bar_ia^(n) and first sum 'X'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Middle term of Eq.(13) with sum 'X'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone summation sign 'X' of Eq.(13)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Summand mu_s^(n)(p) r-hat and equation number (13)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Sum limit 'p∈ρi' of Eq.(13)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone sum index 'p' of Eq.(13)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone connective 'where' between Eqs.(13) and (14) matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "LHS of Eq.(14); square brackets rendered 'h' ... 'i'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Subscript j-beta, ':=' and derivative numerator of Eq.(14)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Derivative denominator and number (14)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone connective 'and' between Eqs.(14) and (15) matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "LHS of Eq.(15) with brackets as 'h'/'i'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "':=' and sum 'X' of Eq.(15)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Second sum sign 'X' of Eq.(15)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b017",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Derivative numerator of Eq.(15)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b018",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Derivative denominator, r-hat and number (15)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b014",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Sum limit 'q∈ρj' of Eq.(15)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone sum index 't' of Eq.(15)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; space R^{3N_T} rendered 'R3NT' (blackboard bold and exponent flattened, still readable); 'Eq.13 ... Eq.' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('6, and in the second equality we first convert the derivative')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('relative distances of the n-atom subset')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b022",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Ends with inline identity r_p^s = ||r_p^s||; superscript s and subscript p split onto separate lines, identity unreadable."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop 'Therefore, forces may be written as'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b024",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "LHS of Eq.(16) and sum 'X'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b026",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Second sum 'X' of Eq.(16)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b027",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Summand and number (16)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b025",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Sum limit 'p∈ρi' of Eq.(16)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone connective 'where' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b029",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.(17) with number; transpose and scripts split."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b030",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop 'and η is define in Eq.10.'; 'define' typo is on the page."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b031",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image; 'Ref. [34]' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b032",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('parametric method ... such functions f')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b033",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('without evaluating kernel distances from all')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b034",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('cost independent of the size of the training set')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b035",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('computational bottleneck of the full GP implementation')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b036",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('we use a cubic')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b037",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('spline interpolation on a uniform grid of points')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b038",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('continuous second derivative')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b039",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('MGP BFF prediction can be made arbitrarily close')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b040",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('construction of the mapped force field includes the following steps')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b041",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "exponent_lost"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Grid {x_k in [a,b]^(n choose 2)}: binomial exponent rendered '(n' newline '2)', so the grid dimensionality is not readable."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p021:b042",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'lower bound a ≥0' with ≥ preserved; bold r_p as 'rp'."
+  }
+ ]
+}

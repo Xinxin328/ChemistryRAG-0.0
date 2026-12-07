@@ -1,0 +1,66 @@
+Supplementary Figure 2: Convergence
+23
+43
+83
+163 323 643 1283
+Grid number of 3-body map (G)
+10
+5
+10
+4
+10
+3
+10
+2
+10
+1
+MAE of forces (eV/A)
+a
+50
+100 150 200 250
+Rank (m)
+23
+43
+83
+163
+323
+643
+1283
+Grid number of 3-body map (G)
+M > full rank
+b
+10
+7
+10
+6
+10
+5
+10
+4
+10
+3
+10
+2
+10
+1
+10
+0
+MAE of uncertainties (eV/A)
+FIG. 2: a. Convergence of the MGP force w.r.t. the GP forces with diﬀerent grid numbers
+(G). b. Convergence of the MGP uncertainty prediction w.r.t. the GP uncertainty with
+diﬀerent grid numbers (G) and SVD ranks (m)
+As a demonstration of the accuracy of the mapping method, a training set of 100 atomic
+environments from the stanene system is used to build up the Gaussian Process model, based
+on which the MGP with mapped force and uncertainty is constructed. Then the GP and
+MGP are used to predict both the forces and uncertainties for a testing conﬁguration, and
+the mean absolute error (MAE) of the MGP predictions with respect to the GP predictions
+are computed.
+The Gaussian process model uses 2+3-body kernel functions with optimized hyperpa-
+rameters. The 2-body component and the 3-body component are mapped separately and
+summed over in prediction. The uncertainty mapping for the 2-body component is cheap in
+terms of both the computational cost and storage requirement, and is ﬁxed using 144 grid
+points and full rank 144. The uncertainty mapping for the 3-body component is constructed
+with diﬀerent grid numbers, ranging from 2 × 2 × 2 to 128 × 128 × 128, as presented in
+the y-axis of Fig.2b. For each grid number, diﬀerent ranks are used for prediction, ranging
+from 5 to 3NT = 300 (the full rank with NT = 100 training points), as presented in the
+9

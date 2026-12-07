@@ -1,0 +1,140 @@
+{
+ "software": "LAMMPS",
+ "version": "stable",
+ "base_url": "https://docs.lammps.org/",
+ "fetched_at": "2026-12-04T07:43:23+00:00",
+ "pages": [
+  {
+   "page_id": "010_units",
+   "url": "https://docs.lammps.org/units.html",
+   "note": "unit style: real/metal/lj",
+   "status": 200,
+   "final_url": "https://docs.lammps.org/units.html",
+   "content_type": "text/html",
+   "bytes": 37851,
+   "sha256": "99439af21a6e0d221e8a09d9a480ef4ae3f1c1c1c5707484b594dc81ff4bf60a",
+   "title": "units command &mdash; LAMMPS documentation"
+  },
+  {
+   "page_id": "020_pair_style",
+   "url": "https://docs.lammps.org/pair_style.html",
+   "note": "force-field styles and cutoffs",
+   "status": 200,
+   "final_url": "https://docs.lammps.org/pair_style.html",
+   "content_type": "text/html",
+   "bytes": 81637,
+   "sha256": "0733ca255ae9d3c0dd7adff1579792631db7ffa0fab8b748a6c8d49f07eb0cdc",
+   "title": "pair_style command &mdash; LAMMPS documentation"
+  },
+  {
+   "page_id": "030_fix_nh",
+   "url": "https://docs.lammps.org/fix_nh.html",
+   "note": "Nose-Hoover thermostat/barostat",
+   "status": 200,
+   "final_url": "https://docs.lammps.org/fix_nh.html",
+   "content_type": "text/html",
+   "bytes": 98119,
+   "sha256": "05d0270730a6c9941880fed5979b9374014f0b4ba201f30e77428909f38c22f9",
+   "title": "fix nvt command &mdash; LAMMPS documentation"
+  },
+  {
+   "page_id": "040_fix_langevin",
+   "url": "https://docs.lammps.org/fix_langevin.html",
+   "note": "Langevin thermostat",
+   "status": 200,
+   "final_url": "https://docs.lammps.org/fix_langevin.html",
+   "content_type": "text/html",
+   "bytes": 70222,
+   "sha256": "de978b07c35873bc00c39dcb8b4b02d8c8cdcbc3c4e959b452dc10414b2e1cc3",
+   "title": "fix langevin command &mdash; LAMMPS documentation"
+  },
+  {
+   "page_id": "050_fix_nve",
+   "url": "https://docs.lammps.org/fix_nve.html",
+   "note": "NVE integration",
+   "status": 200,
+   "final_url": "https://docs.lammps.org/fix_nve.html",
+   "content_type": "text/html",
+   "bytes": 52214,
+   "sha256": "2889f69a8270d5aca45e32f5636dfb82d844b41d6069c800c4d81eb60c981bb8",
+   "title": "fix nve command &mdash; LAMMPS documentation"
+  },
+  {
+   "page_id": "060_timestep",
+   "url": "https://docs.lammps.org/timestep.html",
+   "note": "MD time step",
+   "status": 200,
+   "final_url": "https://docs.lammps.org/timestep.html",
+   "content_type": "text/html",
+   "bytes": 27298,
+   "sha256": "c025dee4bc3d37d80988dd786a347a430bdef995c0bfdc8b84476557633b859c",
+   "title": "timestep command &mdash; LAMMPS documentation"
+  },
+  {
+   "page_id": "070_velocity",
+   "url": "https://docs.lammps.org/velocity.html",
+   "note": "initial velocities and temperature",
+   "status": 200,
+   "final_url": "https://docs.lammps.org/velocity.html",
+   "content_type": "text/html",
+   "bytes": 41339,
+   "sha256": "dcc870a28e85f3c88e872cc94bbc3945bcf66880cf6f18cf1b8f60b6da05fbab",
+   "title": "velocity command &mdash; LAMMPS documentation"
+  },
+  {
+   "page_id": "080_run",
+   "url": "https://docs.lammps.org/run.html",
+   "note": "run command, pre/post processing",
+   "status": 200,
+   "final_url": "https://docs.lammps.org/run.html",
+   "content_type": "text/html",
+   "bytes": 39946,
+   "sha256": "3061f533c99c9ede5b67a62a030039a8c2a861e3ce7b916d7062bc005aaf63cd",
+   "title": "run command &mdash; LAMMPS documentation"
+  },
+  {
+   "page_id": "090_minimize",
+   "url": "https://docs.lammps.org/minimize.html",
+   "note": "energy minimization",
+   "status": 200,
+   "final_url": "https://docs.lammps.org/minimize.html",
+   "content_type": "text/html",
+   "bytes": 51895,
+   "sha256": "8f8472ef509642bc9b067d895f73ff53e9b695f172dc91e94f9f29e1f52a5851",
+   "title": "minimize command &mdash; LAMMPS documentation"
+  },
+  {
+   "page_id": "100_neighbor",
+   "url": "https://docs.lammps.org/neighbor.html",
+   "note": "neighbor list skin",
+   "status": 200,
+   "final_url": "https://docs.lammps.org/neighbor.html",
+   "content_type": "text/html",
+   "bytes": 31762,
+   "sha256": "00c21ee50f7d1afa66ed172bb6d49555585f24d12d96ae8e2396ab53bf6294ba",
+   "title": "neighbor command &mdash; LAMMPS documentation"
+  },
+  {
+   "page_id": "110_kspace_style",
+   "url": "https://docs.lammps.org/kspace_style.html",
+   "note": "PPPM/Ewald and accuracy",
+   "status": 200,
+   "final_url": "https://docs.lammps.org/kspace_style.html",
+   "content_type": "text/html",
+   "bytes": 68206,
+   "sha256": "455364de7b2aedb750130b50fc27bea5ad36b6aed61f4a7916aba96b7a12ea8f",
+   "title": "kspace_style command &mdash; LAMMPS documentation"
+  },
+  {
+   "page_id": "120_thermo_style",
+   "url": "https://docs.lammps.org/thermo_style.html",
+   "note": "thermodynamic output columns",
+   "status": 200,
+   "final_url": "https://docs.lammps.org/thermo_style.html",
+   "content_type": "text/html",
+   "bytes": 60519,
+   "sha256": "806546cd1b2f0fda4effa179565155da880e0c22a4ed9e94645031b5d9057a4f",
+   "title": "thermo_style command &mdash; LAMMPS documentation"
+  }
+ ]
+}

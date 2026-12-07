@@ -1,0 +1,118 @@
+energies. The statistical uncertainties obtained for the opening and
+closing activation free energies (see SI) are of 1.1 kcal·mol−1.
+The observed agreement between experimental and calculated
+rate constants supports the theoretical framework chosen to describe
+the loop opening process. In our approach, the rate is determined by a
+combination of a free energy barrier and a friction term, which enters
+through the transmission coefﬁcient and slows down the process.
+Notably, the effect of the friction on the rate constant is not negligible.
+The value of the transmission coefﬁcient according to GH is κ = 0.17
+(see Supplementary Table 6), which reduces the rate of the process by
+almost one order of magnitude with respect to the TST estimation.
+Although the value of κ is small, Kramers’ prediction is signiﬁcantly
+smaller (κKr = 0.05), indicating that this theory overestimates the effect
+of
+friction
+by
+ignoring
+its
+time
+dependence,
+as
+previously
+recognized33,41. In general, the GH theory yields values that align more
+closely with transmission coefﬁcients obtained from molecular
+dynamics (MD) simulations compared to Kramers’ approach42. The
+value predicted here by GH theory agrees with the calculated ratio of
+reactive trajectories estimated from the free trajectories initiated at
+the TS depicted in Supplementary Fig. 5 (13 out of 60 trajectories are
+reactive, i.e., evolve from closed-to-open states, some of them under-
+going recrossings). This ratio serves as a qualitative estimation of the
+transmission coefﬁcient derived from MD simulations and is useful to
+stress the better performance of GH theory with respect to Kramers’
+approach.
+The molecular origin of friction during protein folding processes
+has been long discussed in the literature. In general, both solvent and
+protein degrees of freedom contribute to this friction, but the extent
+of their participation seems to be case-dependent19,21,38,43. Our frame-
+work provides a strategy for a systematic analysis. The time-dependent
+friction and its power spectra for the conformational change of the
+PTP1B WPD-loop are presented in Fig. 4. The friction exerted by the
+environment on the reaction coordinate is so high (the friction at t = 0
+equals 960cm−1) that it leads to a force that surpasses the force pro-
+duced by the underlying free energy barrier  1
+2 ω2
+eqðs  szÞ, where
+ωeq = 409cm1. This indicates that the motion of the system at the TS
+enters the so-called polarization caging regime (different friction
+regimes in GH theory are discussed in the SI)42. In this regime, the
+environment can dynamically trap the system in the TS region, so that
+relaxation of the system from the TS is controlled by the motion of the
+coupled degrees of freedom in the environment. The analysis of the
+free trajectories started at the TS conﬁrms such a caging regime, where
+the system remains in the TS region for several ps in some of the
+trajectories (see Supplementary Fig. 5).
+A unique feature of our GH approach is that it provides a detailed
+determination of the degrees of freedom responsible for the friction
+on loop motion. To determine which degrees of freedom are coupled
+to the reaction coordinate we recalculated the friction coming from
+the forces exerted by the solvent and the protein separately, taking
+advantage of the pairwise nature of the force ﬁeld. We further
+decomposed the protein contribution to the friction into inter- and
+intramolecular contributions (backbone and sidechain torsions). Fig-
+ure 4a shows the different contributions to the total friction including
+solvent and protein intramolecular contributions (stretching, bending,
+and torsions). This demonstrates that the protein term almost entirely
+determines the friction acting on the loop conformational change.
+Figure 4b shows the power spectrum of the friction, focusing on the
+lower frequency region. Slower movements are responsible for the
+deviation of the transmission coefﬁcient from unity since these
+motions may lag behind the progress of the system along the reaction
+coordinate, causing the trajectory to return to the reactants valley or
+the caging effect mentioned above. An analysis of the friction power
+spectrum indicates that some stretching/bending contributions
+appear in the 200–700 cm−1 region while torsions mainly appear in the
+region below 400 cm−1 and constitute the only contribution below
+200 cm−1. Among these torsions, ϕ and ψ backbone angles make the
+most signiﬁcant contribution to the friction, indicating the resistance
+of the loop backbone to follow the rotation of the Asp181-Phe182
+peptide group. Supplementary Fig. 6 shows a Fourier Transform ana-
+lysis of the motion of the ϕ and ψ backbone angles coupled to the
+reaction coordinate at the TS, which shows that the low-frequency
+contributions to the friction are largely dominated by two particular
+Fig. 4 | Contributions to the friction acting on the conformational change of
+the WPD-loop in PTP1B. a Time-dependent friction acting on the reaction coor-
+dinate for the closed-to-open loop transition in PTP1B, calculated at the TS. The
+total friction is decomposed into contributions from solvent and intramolecular
+protein forces, which is responsible for almost all the friction; b Power spectra of
+the total friction and the contribution caused by torsions, separating the con-
+tributions of backbone torsions (ϕ and ψ) from the remaining protein torsions.
+Table 1 | Experimental and calculated values for the rate
+constants (in s−1) and equilibrium constant corresponding to
+the opening/closing process of the WPD-loop in PTP1B
+and YoPH
+kopening
+kclosing
+Keq
+PTP1B
+Exp.
+890
+22
+40
+Calc.
+470
+470
+1.0
+YoPH
+Exp.
+42000
+1240
+34
+Calc.
+79000
+610
+130
+Article
+https://doi.org/10.1038/s41467-024-46723-9
+Nature Communications|   (2024) 15:2490 
+6

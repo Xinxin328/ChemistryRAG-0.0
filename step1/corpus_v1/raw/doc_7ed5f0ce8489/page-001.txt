@@ -1,0 +1,25 @@
+Orbital-resolved DFT+U for molecules and solids
+Eric Macke,∗,† Iurii Timrov,‡,§ Nicola Marzari,‡,¶ and Lucio Colombi Ciacchi†
+†Faculty of Production Engineering, Bremen Center for Computational Materials Science
+and MAPEX Center for Materials and Processes, Hybrid Materials Interfaces Group,
+University of Bremen, Am Fallturm 1, 28359 Bremen, Germany
+‡Theory and Simulation of Materials (THEOS) and National Centre for Computational
+Design and Discovery of Novel Materials (MARVEL), ´Ecole Polytechnique F´ed´erale de
+Lausanne, CH-1015 Lausanne, Switzerland
+¶University of Bremen Excellence Chair, Bremen Center for Computational Materials
+Science
+§Present address: Laboratory for Materials Simulations (LMS), Paul Scherrer Institut
+(PSI), CH-5232 Villigen PSI, Switzerland
+E-mail: emacke@uni-bremen.de
+Abstract
+We present an orbital-resolved extension of the Hubbard U correction to density-
+functional theory (DFT). Compared to the conventional shell-averaged approach, the
+prediction of energetic, electronic and structural properties is strongly improved, par-
+ticularly for compounds characterized by both localized and hybridized states in the
+Hubbard manifold. The numerical values of all Hubbard parameters are readily ob-
+tained from linear-response calculations. The relevance of this more refined approach
+is showcased by its application to bulk solids pyrite (FeS2) and pyrolusite (β-MnO2),
+as well as to six Fe(II) molecular complexes. Our findings indicate that a careful defini-
+tion of Hubbard manifolds is indispensable for extending the applicability of DFT+U
+1
+arXiv:2312.13580v1  [cond-mat.mtrl-sci]  21 Dec 2023

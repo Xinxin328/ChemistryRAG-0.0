@@ -1,0 +1,84 @@
+{
+  "tool": "scripts/step2/build_chunks.py",
+  "chunk_version": "step2-chunk-1.0",
+  "config": "scripts\\step2\\step2_config.json",
+  "config_sha256": "38734dc8602259f7f9c888ebde073016d9faa0f3277482162abcdff3bc128c35",
+  "script_sha256": "b99786e87f659b182af666e88ee999d12fed7f70fdb57e5e4b524b7699b2db8a",
+  "inputs": {
+    "approved_segments": {
+      "path": "step1/review_v1/approved_segments.jsonl",
+      "sha256": "241a83d38e005988e3761aed16c3f413dc25647bed72f40aac57320b7b6fc99e"
+    },
+    "segment_decisions": {
+      "path": "step1/review_v1/segment_review_decisions.jsonl",
+      "sha256": "105111fe068a23acc0a2af789372b947e208865dd517462388e90246dcfc023d"
+    },
+    "page_review_log": {
+      "path": "step1/review_v1/page_review_log.jsonl",
+      "sha256": "331eca1a88377e15b2cc7e95efb5a92ebc0e1fc21320f767192d6c17996addfe"
+    },
+    "document_labels": {
+      "path": "step1/review_v1/document_labels.jsonl",
+      "sha256": "8b03c974afa9b7365bf7ea1710759c6ec649770671a54f645858e5ec3490003d"
+    },
+    "software_evidence": {
+      "path": "step1/review_v1/software_and_license_evidence.jsonl",
+      "sha256": "26f3c81dee125c4da19efe653f61ce4a12ed1733102249ad50c78de16274df0c"
+    },
+    "manifest": {
+      "path": "step1/pilot_v3/manifest.jsonl",
+      "sha256": "5b51a180472aa093551a804bf953b297bfc9f66cfc72fb973e1ba363b5515768"
+    }
+  },
+  "pilot_v3_documents": {
+    "doc_3806d3c18816": {
+      "clean_sha256": "dea394ca4fab0f091ac2842f108d9c5a50c7cf33042f42dc965eaa23617636d3"
+    },
+    "doc_8e13fbc56035": {
+      "clean_sha256": "ada45eee22ebd545fba3bf42d3a68f911930016268c9385c2f8f84b2b1a3007e"
+    },
+    "doc_a3ea5a9695dd": {
+      "clean_sha256": "b62c7dfd75b089234f146e47dad214a707a7494247af62618670525303acb419"
+    },
+    "doc_f5e538c35463": {
+      "clean_sha256": "5308bf6cded45d46addc398dc2ad009064686e3dd7b44bcfeaa1c82446c6f3ac"
+    },
+    "doc_feaec166d7fc": {
+      "clean_sha256": "5894dd4aa79060a0182ff74b6ae6a5be33eae324901502fe8749e57be3aae552"
+    }
+  },
+  "counts": {
+    "approved_segments": 971,
+    "parents": 284,
+    "chunks": 335,
+    "by_unit_kind": {
+      "heading": 9,
+      "body_text": 276,
+      "caption": 43,
+      "table": 7
+    },
+    "by_content_type": {
+      "heading": 9,
+      "body": 203,
+      "computational_setup": 63,
+      "caption": 43,
+      "data_code_availability": 10,
+      "table": 7
+    },
+    "by_doc": {
+      "doc_3806d3c18816": 99,
+      "doc_8e13fbc56035": 37,
+      "doc_a3ea5a9695dd": 37,
+      "doc_f5e538c35463": 79,
+      "doc_feaec166d7fc": 83
+    },
+    "split_parents": 43,
+    "segments_in_more_than_one_chunk": 45
+  },
+  "index_tokens": {
+    "min": 29,
+    "median": 190,
+    "max": 430,
+    "over_target": 37
+  }
+}

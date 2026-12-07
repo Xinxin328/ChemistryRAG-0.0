@@ -1,0 +1,28 @@
+Section 2 by applying perturbations of α = [−0.05, 0.05] eV to the manifold of interest
+and recording the non-interacting and interacting responses of the orbital occupations. To
+avoid interactions of perturbations with their periodic images, the calculations of FeS2 and
+β-MnO2 are conducted in a 2 × 2 × 2 supercell containing 96 atoms. We emphasize that
+DFPT and LR-cDFT are equivalent by construction, and therefore yield the same Hubbard
+parameters when applied to identical systems.51 As the orbital response depends on the
+system’s electronic structure, calculated Hubbard parameters may vary significantly when
+transitioning from a PBE/PBEsol ground state to a PBE/PBEsol+U one. Therefore, to
+achieve self-consistency of the computed U values, we employ an iterative procedure that
+consists of structural optimizations and subsequent perturbative calculations.30,52,117 This
+procedure is repeated until the difference between the input and output parameters falls
+below the predefined threshold of ∼0.1 eV. The resulting Hubbard parameters are reported
+in Section 4.
+4
+Results and discussion
+4.1
+Pyrite (FeS2)
+4.1.1
+Challenging theoretical description
+Under normal conditions, pyrite is the stable polymorph of FeS2 and crystallizes in the cubic
+space group Pa¯3 with an experimental lattice parameter a = 5.418 ˚A.118 The crystal struc-
+ture, shown in Figure 1, consists of S2 dimers octahedrally coordinating Fe2+ ions, which
+form a fcc sublattice.119 At 0 K, the compound is diamagnetic (S = 0) due to the preferred
+LS configuration of the Fe2+ ions. Pyrite’s natural abundance, optical band gap of ∼0.95 eV,
+and large optical absorption coefficient make it an appealing material for photovoltaic appli-
+cations. Nevertheless, despite theoretical predictions suggesting an open circuit voltage of
+∼0.71 V based on the Shockley-Queisser equations, experimental results have consistently
+18

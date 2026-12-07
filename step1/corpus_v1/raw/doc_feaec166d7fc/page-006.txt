@@ -1,0 +1,127 @@
+possible to investigate whether the displacements and ferro-
+electric states are still observable.
+Two-dimensional histograms of the Ti-displacements for a series of
+representative trajectories at 25, 80, 130, and 250 K are provided in
+Fig. 3. The lowest-temperature trajectory is equivalent to a fast-
+freezing experiment, where the Ti atoms relax to the closest potential
+energy minimum. We still observe off-centered states according to
+the eight-site model picture, but no transitions between neighboring
+cubic sites take place due to the negligible thermal ﬂuctuations.
+By slightly increasing the temperature, the thermal ﬂuctuations
+are still smaller than the energy barrier between neighboring
+cubic sites but are sufﬁcient to induce rare jumps between them.
+The Ti atoms consequently freeze in a local minimum, but notably,
+they all collectively jump to a single off-centered state after a small
+transient of the order of a few ps. The system stays trapped in this
+state for the whole simulation time.
+This gives us evidence that the GAP inherently favors correlated
+ferroelectric displacements, despite the short-ranged description
+of the interactions (in an Ising-like fashion) and indicates that a
+low-temperature ferroelectric state arises in fully ﬂexible simula-
+tions and in experiments as a consequence of a dipolar ordering,
+which is suppressed at high-temperatures by thermal ﬂuctuations.
+At higher temperatures, thermal ﬂuctuations enable transitions
+between cubic sites with a rate that increases with the temperature.
+Due to the restored cubic centrosymmetry of the displacements,
+states with a net polarization are no longer observed, provided
+sufﬁciently long MD runs are performed. We ﬁnd this same
+sequence of states in NVT cubic simulations (see Supplementary
+Note 7), showing that constraining the volume does not affect
+the qualitative picture of Fig. 3. Additionally, we note that the
+intermediate tetragonal and orthorhombic states do not occur in
+these simulations, as opposed to the fully ﬂexible ones.
+In conclusion, the presence of a dipolar ordering is responsible
+for the emergence of a low-temperature ferroelectric state, as
+shown in Fig. 4 and in agreement with ref. 88. At the same time,
+the absence of cell distortions considerably affects the shape of
+the FES, as the intermediate tetragonal and orthorhombic states
+do not occur with a ﬁxed cell. This effect has also been reported in
+ref. 22, where Monte-Carlo simulation with no homogeneous strain
+showed the disappearance of such phases.
+Thermodynamics of BaTiO3
+A challenge in modeling phase transitions such as the ones we
+focus on in this paper is that they are associated with small
+structural distortions that are comparable with the thermal
+ﬂuctuations of individual atoms. A commonly-used strategy to
+improve the signal-to-noise ratio is to use collective variables
+(CVs), such as the lattice parameters60, which are naturally
+averaged over multiple atomic environments and directly reﬂect
+the macroscopic observables associated with the transition. Cell
+vectors, however, are not symmetry-adapted so that multiple
+equivalent states are mapped to different values of the CVs.
+What is more, as we have seen in the previous subsection, cell
+distortions alone do not drive the different phase transitions of
+BaTiO3, making them poor order parameters to distinguish these
+phases (see Supplementary Note 4 for a discussion of our
+metadynamics simulations that use a symmetrized combination
+of lattice parameters).
+More effective characterization of the ferroelectric ordering can
+be obtained by explicitly using the predicted polarization P as an
+order parameter and, in particular, by building descriptors that
+show the orientation of the cell polarization relative to the atomic
+distortions. In Methods, subsection “Physically-inspired order
+parameters”, we provide the construction of a two-component
+CV, namely s = (s1, s2), that gives us an effective low-dimensional
+description of the phases of BaTiO3.
+In Fig. 5, we show 2D contour lines of s across fully ﬂexible
+MD runs of a BaTiO3 4 × 4 × 4 supercell between 10 and 250 K.
+These represent molecular dynamics runs where the GAP
+predicts the coexistence of R-O, O-T, and T-C states respec-
+tively, with comparable probability. Four distinct phases are
+clearly
+visible,
+showing
+how
+a
+polarization-derived
+two-
+component CV can easily identify the subtle differences
+between the four phases. The relative positions of the clusters
+give additional (but only qualitative) physical insights: as the
+C-T-O clusters are maximally distinguishable by s1 and the C
+center corresponds to the one with the lowest s1 value, the ﬁrst
+CV is clearly related to the average polarization magnitude.
+This is predicted to be exactly zero for paraelectric cubic
+BaTiO3 in the thermodynamic limit while positive and increas-
+ingly large for the ferroelectric tetragonal and orthorhombic
+phases. The CV s1 can then be used to discriminate ferroelectric
+and paraelectric BaTiO3 states. Further evidence in this respect
+is provided in Supplementary Fig. 12, where we show how
+it is possible to reconstruct free-energy proﬁles as a function
+of s1 across the T-C transition and thus capture their ﬁnite-
+temperature stability.
+On the other hand, s2 maximizes the difference between the
+R-O-T ferroelectric states; thus, we can relate it physically to the
+polarization orientation, in agreement with our observations of
+the subsection “Structural transitions in BaTiO3”. Additional
+evidence for this interpretation is provided in Supplementary
+Fig. 8, where we analyze the correlation between the CVs,
+Fig. 3
+2D displacement maps, mapped onto the three principal
+Cartesian
+planes
+(X-Y,
+X-Z,
+and
+Y-Z)
+in
+a
+series
+of
+NpT
+4 × 4 × 4 simulations with restricted cubic geometry. The 20 K
+trajectory shows fast fast-freezing of the Ti degrees of freedom to
+the nearest cubic sites (depending on the initial conﬁguration) in
+the ﬁrst few ps of trajectory. In this speciﬁc case, only states
+corresponding to positive displacements along the y-axis are
+sampled across the 4 × 4 × 4 supercell. At 80 K the presence of one
+single maximum in the 3D density marks the onset of a clear
+“rhombohedral-like” ferroelectric state (with a polarization parallel to
+the [−1, +1, +1] axis), showing how the GAP favors aligned
+displacements even in the presence of geometric constraints on the
+supercell. Simulations at higher temperatures (250 K and beyond)
+restore instead the eight-site structure of the displacement density.
+L. Gigli et al.
+5
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences
+npj Computational Materials (2022)  209 

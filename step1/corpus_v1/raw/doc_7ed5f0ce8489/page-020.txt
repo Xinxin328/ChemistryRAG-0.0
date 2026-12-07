@@ -1,0 +1,43 @@
+-5
+-4
+-3
+-2
+-1
+0
+1
+2
+3
+E
+EVBM (eV)
+0
+5
+10
+15
+20
+25
+PDOS (states/eV/cell)
+Fe-tg
+Fe-eg
+S-(s+p)
+Figure 2: Stacked projected density of states (PDOS) of the nonmagnetic PBE ground-state
+of pyrite FeS2. The small tg contributions5 in the conduction band and the eg contributions
+close to the VBM are likely projection artifacts resulting from the slightly canted geometry
+of the FeS6 octahedra.
+applied U = 2.0 eV (with PAW projectors),120 whereas Schena et al. used a combination
+of U = 3.0 eV with J = 1.0 eV (Muffin-Tin sphere projectors).124 Notably, no set of ab
+initio computed Hubbard parameters has been published for this material to date, to the
+best of our knowledge. The rationale behind the use of empirical parameters likely lies in
+a pronounced influence of shell-averaged U corrections on the equilibrium properties, as we
+demonstrate hereinafter.
+4.1.2
+Double impact of shell-averaged U corrections
+We perform PBE+U calculations incorporating empirical on-site Hubbard U corrections
+ranging from 1.0 to 5.0 eV and analyze their impact on the estimated band gap and on
+the crystal structure.
+To differentiate between a band gap broadening caused by struc-
+tural changes and one resulting directly from the influence of U on the electronic structure,
+we perform the calculations under three different constrained conditions. Initially, we re-
+tain the PBE ionic structure, keeping the cell vectors and ionic positions fixed (setup 1).
+Subsequently, we perform another set of calculations with ionic position relaxations while
+maintaining a constant cell volume (setup 2). Lastly, we conduct full optimization, allow-
+20

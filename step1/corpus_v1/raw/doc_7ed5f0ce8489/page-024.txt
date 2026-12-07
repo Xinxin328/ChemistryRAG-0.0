@@ -1,0 +1,28 @@
+of a projection of the KS wave functions onto atom-centered OAO. The accuracy of on-
+site occupations provided by atomic-like projectors relies on the similarity between a given
+orbital’s shape in the system under inspection and that in a free atom, since the general
+shape and extension of projector AOs is typically determined in free atom calculations.
+However, one-center projections using atomic orbitals struggle to account for strong orbital
+hybridization, where electrons localize ‘off-site’ between the bonded atoms. In the case of
+FeS2, the tg manifold is only marginally bonding, while the formally unoccupied eg orbitals
+form σ MOs with neighboring S-3pz orbitals. Consequently, it is misleading to interpret the
+eigenvalues corresponding to dx2−y2 and dz2 as indicative of actual on-site orbital occupancies
+in the context of Hubbard U corrections. Moreover, their numerical values significantly hinge
+on computational factors like the chosen pseudopotentials and the specific charge state for
+which they were parameterized.56,121
+Within the setup of this study, the U correction effectively penalizes the hybridization
+between Fe and S; however, the use of different Hubbard projector functions cause the
+opposite effect, for example, if NAO projectors yield eg eigenvalues larger than 0.5. In this
+case, the Hubbard correction would draw electrons into the eg manifold rather than expelling
+them (see Eq. (3)).
+4.1.3
+Absence of intra-shell screening in shell-averaged LR-cDFT
+Having investigated how the shell-averaged U parameter affects equilibrium observables, our
+focus now shifts to understanding the implications when this parameter is determined from
+first principles. Applying DFPT to the PBE ground state of FeS2 yields a U value of 7.37 eV.
+After undergoing four iterations within the self-consistency loop detailed in Section 2.3, U
+converges to 6.47 eV. Unfortunately, neither of these parameters can reasonably reproduce
+the experimental characteristics of pyrite. In fact, both values result in the stabilization
+of a spurious ferromagnetic ground state (2 µB/cell) in unrestricted open-shell calculations.
+For comparison, all of the following U parameters and observables are reported for the
+24

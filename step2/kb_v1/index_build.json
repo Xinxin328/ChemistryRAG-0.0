@@ -1,0 +1,51 @@
+{
+  "tool": "scripts/step2/build_indexes.py",
+  "config": "scripts/step2/step2_config.json",
+  "config_sha256": "38734dc8602259f7f9c888ebde073016d9faa0f3277482162abcdff3bc128c35",
+  "script_sha256": {
+    "scripts/step2/build_indexes.py": "32c0271d61c1a408dbb762a60f6f12e828f87ce02787ceb0ec42c6fcd3fa83ea",
+    "scripts/step2/kb_common.py": "70e3cd6d9afad32734054ee13c2457c28f79d232b65cf87fdf72b0c6dc250372"
+  },
+  "chunks_sha256": "548bd274724a1a3ca6b42eab9a2984b7025fbdfbdacedf782dc1f8954836738b",
+  "n_chunks": 335,
+  "bm25": {
+    "k1": 0.9,
+    "b": 0.4,
+    "tokenizer_version": "step2-bm25-tok-1.0",
+    "vocabulary": 5596,
+    "avg_doc_tokens": 99.1,
+    "build_seconds": 0.08,
+    "sha256": "2f354ebdbf85b561fad35a85d89660322c606172d028aebe2d96ff8e0a044144"
+  },
+  "vectors": {
+    "model_id": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "weights_sha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+    "dimension": 1024,
+    "dtype": "float32",
+    "pooling": "last_token",
+    "normalize": "l2",
+    "document_prefix": "",
+    "query_template": "Instruct: {task}\nQuery:{query}",
+    "query_task": "Given a computational chemistry question, retrieve passages from research papers that contain the evidence needed to answer it",
+    "faiss_index": "IndexFlatIP rebuilt from vectors.npy at load time",
+    "device": "cuda",
+    "encode_seconds": 27.89,
+    "sha256": "6be5449c78bd63e426bff164e002b68f4a764cd74467b9300c876f2a19336a71"
+  },
+  "environment": {
+    "python": "3.9.1",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.56.2",
+    "faiss": "1.13.0",
+    "numpy": "2.0.2",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "contamination_check": {
+    "files": [
+      "step1/review_v1/development_questions.jsonl"
+    ],
+    "question_text_in_index": 0
+  },
+  "external_api_calls": 0
+}

@@ -1,0 +1,21 @@
+{
+  "software": "PLUMED",
+  "version": "2.9",
+  "base_url": "https://www.plumed.org/doc-v2.9/user-doc/html/",
+  "source": "PLUMED 2.9 user documentation; one action per page (Doxygen names use letter-separated files)",
+  "licence": "LGPL-3.0 for PLUMED; documentation pages state no separate licence",
+  "terms_url": "https://www.plumed.org/",
+  "pages": [
+    {"page_id": "010_metad", "url": "https://www.plumed.org/doc-v2.9/user-doc/html/_m_e_t_a_d.html", "split": "page", "keyword": "METAD", "section_path": ["PLUMED", "bias", "METAD"], "note": "metadynamics"},
+    {"page_id": "020_opes", "url": "https://www.plumed.org/doc-v2.9/user-doc/html/_o_p_e_s.html", "split": "page", "keyword": "OPES", "section_path": ["PLUMED", "bias", "OPES"], "note": "on-the-fly probability enhanced sampling"},
+    {"page_id": "030_plumed", "url": "https://www.plumed.org/doc-v2.9/user-doc/html/_p_l_u_m_e_d.html", "split": "page", "keyword": "PLUMED", "section_path": ["PLUMED", "action", "PLUMED"], "note": "main action, units and restart"},
+    {"page_id": "040_distance", "url": "https://www.plumed.org/doc-v2.9/user-doc/html/_d_i_s_t_a_n_c_e.html", "split": "page", "keyword": "DISTANCE", "section_path": ["PLUMED", "collective variable", "DISTANCE"], "note": "distance CV"},
+    {"page_id": "050_angle", "url": "https://www.plumed.org/doc-v2.9/user-doc/html/_a_n_g_l_e.html", "split": "page", "keyword": "ANGLE", "section_path": ["PLUMED", "collective variable", "ANGLE"], "note": "angle CV"},
+    {"page_id": "060_torsion", "url": "https://www.plumed.org/doc-v2.9/user-doc/html/_t_o_r_s_i_o_n.html", "split": "page", "keyword": "TORSION", "section_path": ["PLUMED", "collective variable", "TORSION"], "note": "dihedral CV"},
+    {"page_id": "070_coordination", "url": "https://www.plumed.org/doc-v2.9/user-doc/html/_c_o_o_r_d_i_n_a_t_i_o_n.html", "split": "page", "keyword": "COORDINATION", "section_path": ["PLUMED", "collective variable", "COORDINATION"], "note": "coordination number"},
+    {"page_id": "080_upper_walls", "url": "https://www.plumed.org/doc-v2.9/user-doc/html/_u_p_p_e_r__w_a_l_l_s.html", "split": "page", "keyword": "UPPER_WALLS", "section_path": ["PLUMED", "bias", "UPPER_WALLS"], "note": "upper wall restraint"},
+    {"page_id": "090_lower_walls", "url": "https://www.plumed.org/doc-v2.9/user-doc/html/_l_o_w_e_r__w_a_l_l_s.html", "split": "page", "keyword": "LOWER_WALLS", "section_path": ["PLUMED", "bias", "LOWER_WALLS"], "note": "lower wall restraint"},
+    {"page_id": "100_restraint", "url": "https://www.plumed.org/doc-v2.9/user-doc/html/_r_e_s_t_r_a_i_n_t.html", "split": "page", "keyword": "RESTRAINT", "section_path": ["PLUMED", "bias", "RESTRAINT"], "note": "harmonic restraint"},
+    {"page_id": "110_histogram", "url": "https://www.plumed.org/doc-v2.9/user-doc/html/_h_i_s_t_o_g_r_a_m.html", "split": "page", "keyword": "HISTOGRAM", "section_path": ["PLUMED", "analysis", "HISTOGRAM"], "note": "histogram analysis"}
+  ]
+}

@@ -1,0 +1,78 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "正文 b000 占左栏 x 39.7—294.9、y 49.1—367.8；右栏 x 306.1—561.4 内 b001 在 y 45.6—303.6、b002 在 y 316.4—367.8；Fig. 6 图注在页面底部：b003 左栏 y 679.2—737.3、b004 右栏 y 679.3—726.1，与正文之间留下 y 约 380—670 的图区空白。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 自上一页续排，句首 \"chose to investigate protein interactions with lipid membranes.\"；句末 \"(iv) two IDRs that have been characterized as\" 由右栏 b001 开头 \"membrane-binding regions: the N-terminal IDR of TRPV452...\" 续接。",
+   "Fig. 6 图注被分栏拆成 b003（左栏，止于 \"For each system, the\"）与 b004（右栏，续 \"corresponding atomistic structure...\"）。",
+   "b000 与 b001 中都有一词一行的 justified 排版拆行（如 \"phosphoinosi- tol(4,5)phosphate (PIP2) binding sites...\"、\"Martini / 3 / and / λPP = 0.88...\"），词序未乱。",
+   "b002 是\"Capturing effects of sequence changes\"小标题及其短段，单独成块。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Source Data file",
+    "segment_id": "doc_0b7f41f5a422:p007:b004"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p007:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "左栏长段完整；距离与参数逐字可读：\"minimum distance of 3 nm\"、\"0.7 nm\"、\"λPP = 0.88\"、\"λPW = 1.10\"；蛋白名与结构域完整：\"Phospholipase2\"、\"Arf1\"、\"PTEN (1–351)\"、\"Talin FERM domain (F0 to F3)\"、\"PIP2\"；\"phosphoinosi- / tol(4,5)phosphate / (PIP2) / binding / sites\" 一词一行为排版拆行；引文号粘词如 \"Martini24,46,47\"、\"phospholipids50\"。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p007:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Fig. 6 图注左半逐字完整：\"Fig. 6 | Protein-membrane interactions. MD simulations (four replicas, each 3 μs long)...\"；参数可读：\"λPW = 1.10\"、\"λPP = 0.88\"、\"3 μs\"；\"protein- / protein\" 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p007:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏长段完整，止于 \"...a more robust and transferable modification to Martini 3.\"；参数与蛋白名逐字可读：\"λPP = 0.88\"、\"λPW = 1.10\"、\"TRPV452\"、\"Complexin53\"、\"lysozyme\"；中间 \"Martini / 3 / and / λPP = 0.88 / while ...\" 一词一行为 justified 拆行；行末连字符 \"pro- / teins\"、\"ori- / ginally\" 保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p007:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "小标题 \"Capturing effects of sequence changes\" 与其短段逐字完整：\"...we next examined to what extent this force field could capture more subtle sequence effects in IDPs and multidomain proteins.\"，无断词或符号问题。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p007:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "Fig. 6 图注右半完整，止于 \"Source data are provided as a Source Data file.\"；数值可读：\"1.5 times the inter-quartile range\"、\"first quartile, median, and third quartile\"；\"a / Source Data file\" 跨行但句子完整。"
+  }
+ ]
+}

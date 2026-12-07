@@ -1,0 +1,114 @@
+{
+ "page": {
+  "doc_id": "doc_777432b5efaa",
+  "pdf_page": 14,
+  "image": "step1/corpus_v1/review_images/doc_777432b5efaa-p014.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column_sparse_back_matter",
+  "visual_anchor": "左栏 x 39.7—294.8 自上而下为 b000 (47.1—67.8)、b001 (79.2—121.3)、b002 (134.8—153.5)、b003 (166.9—207.0)、b004 (220.4—239.1)、b005 (252.6—271.3)，六块均为短段、y 间距约 12—13 pt；右栏只有 b006 (306.1,49.1,561.3,185.6) 与 b007 (306.1,199.1,384.0,207.0)，即许可声明与版权行。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为出版方背材料：Competing interests、Additional information（补充材料 DOI）、通讯地址、Peer review information、Reprints、Publisher's note、Open Access 许可声明与版权行。",
+   "b001 的补充材料语句给出 DOI 'https://doi.org/10.1038/s41467-024-48609-2'，已登记为 supplement 指针。",
+   "b006 逐字给出 'Creative Commons Attribution 4.0 International License' 与 'http://creativecommons.org/licenses/by/4.0/'，已登记为许可声明。",
+   "b005 中 'jur- isdictional'、b003 中 'Vaz- quez-Mayagoitia' 为行末连字符保留。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [
+   {
+    "statement": "Open Access: Creative Commons Attribution 4.0 International License, http://creativecommons.org/licenses/by/4.0/",
+    "segment_id": "doc_777432b5efaa:p014:b006"
+   }
+  ],
+  "resource_pointers": [
+   {
+    "kind": "supplement",
+    "pointer": "https://doi.org/10.1038/s41467-024-48609-2",
+    "segment_id": "doc_777432b5efaa:p014:b001"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_777432b5efaa:p014:b000",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏首块 (39.7,47.1,199.2,67.8)，文本为 'Competing interests / The authors declare no competing interests.'，是利益冲突声明。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p014:b001",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏 (39.7,79.2,243.2,121.3) 为 'Additional information / Supplementary information The online version contains supplementary material available at https://doi.org/10.1038/s41467-024-48609-2.'，是出版方补充材料说明。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p014:b002",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏 (39.7,134.8,285.9,153.5) 为 'Correspondence and requests for materials should be addressed to Andreas Erlebach or Lukáš. Grajciar.'，是通讯作者联系信息。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p014:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏 (39.7,166.9,294.8,207.0) 为 'Peer review information Nature Communications thanks Alvaro Vaz- quez-Mayagoitia, Tomas Bucko…'，是同行评审说明。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p014:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏 (39.7,220.4,230.3,239.1) 为 'Reprints and permissions information is available at http://www.nature.com/reprints'，是转载许可说明。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p014:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏 (39.7,252.6,284.6,271.3) 为 'Publisher's note Springer Nature remains neutral…'，是出版方免责声明。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p014:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏 (306.1,49.1,561.3,185.6) 为 Open Access 许可全文，逐字含 'Creative Commons Attribution 4.0 International License'、'http://creativecommons.org/licenses/by/4.0/'，属许可样板。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p014:b007",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏短行 (306.1,199.1,384.0,207.0)，文本为 '© The Author(s) 2024'，是版权行。"
+  }
+ ]
+}

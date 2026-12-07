@@ -1,0 +1,37 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 6,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p006.png",
+  "printed_page": 5,
+  "layout": "two_column_with_column_figure",
+  "visual_anchor": "Fig. 3 top of left column: 4x3 grid of blue displacement maps (X-Y, X-Z, Y-Z) with row labels T = 20 K, 80 K, 130 K, 250 K and axis ticks -0.15/0.00/0.15",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 3 internal text (axis ticks, T labels) not present as segments.",
+   "Body text b000 lists trajectories at '25, 80, 130, and 250 K' while the Fig. 3 panels and caption say 20 K; this inconsistency is on the page itself (author quirk), not a parse error.",
+   "Fig. 3 caption contains the author's duplicated word 'fast fast-freezing'.",
+   "Page number b005 sits between the left and right column in ro order (harmless)."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p006-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p006-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p006-03.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p006-04.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p006-05.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p006:b003", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["ligature_or_spacing", "author_text_quirk"], "table_ref": null, "basis": "Fig. 3 caption matches 300-dpi crop: 'NpT 4 × 4 × 4', '20 K', '80 K', '[−1, +1, +1] axis' with minus and plus signs retained, '250 K and beyond'; 'fast fast-freezing' is on the page; words split by line breaks in first lines."},
+  {"segment_id": "doc_feaec166d7fc:p006:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "Left column text matches crop: 'at 25, 80, 130, and 250 K are provided in Fig. 3', 'few ps', ends '...no longer observed, provided'."},
+  {"segment_id": "doc_feaec166d7fc:p006:b005", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "Lone printed page number '5' top right."},
+  {"segment_id": "doc_feaec166d7fc:p006:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Right column top paragraph matches crop: 'NVT cubic simulations (see Supplementary Note 7)', 'Fig. 4 and in agreement with ref. 88', 'ref. 22'."},
+  {"segment_id": "doc_feaec166d7fc:p006:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing"], "table_ref": null, "basis": "Subheading 'Thermodynamics of BaTiO3' plus text match crops: 's = (s1, s2)' (subscripts flattened), '4 × 4 × 4 supercell between 10 and 250 K', 'Supplementary Fig. 12', 'Supplementary Fig. 8'."}
+ ]
+}

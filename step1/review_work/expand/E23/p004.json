@@ -1,0 +1,110 @@
+{
+ "page": {
+  "doc_id": "doc_f893717d17f7",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_f893717d17f7-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b003（x=39.7—294.4、y=294.2—341.0）与 b004（x=306.1—561.3、y=294.2—341.0）同起于 y=294.2，并排于两栏顶端；b000 在左栏自 y=370.3 通到页底 742.7，右栏 b001（y=369.5—485.6）与 b002（y=498.4—742.7）上下相接，ro=3/4；但 ro 上 b004=2 排在 b000=1 之后，与两栏顶端并排的图注版位不一致。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Fig. 3 的图注同样被跨栏切成 b003（起 'Fig. 3 | Lipid chain length selectivity…'，止 'inactive FFA2'）与 b004（起 '(e), and active FFA1 (f)…' 至 'each performed in duplicate.'），需拼合才完整。",
+   "b004 被 parser 标为 body_candidate，实际是图注续段，且 ro 排在左栏正文 b000 之后。",
+   "b000 首句 'carboxyl groups of both ligands…' 承接上一页末的 'and the'；b000 末止于 'T1424.58,'，由右栏 b001 的 'and I1454.61…' 续接。",
+   "b002 把小节标题 'Allosteric inhibition of FFA2 by GLPG0974' 与正文并块。",
+   "页面未印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudgment",
+    "segments": [
+     "doc_f893717d17f7:p004:b004"
+    ],
+    "finding": "b004 是 Fig. 3 图注的后半段（起句 '(e), and active FFA1 (f)…'），被标为 body_candidate 并排入 ro=2，应并入 b003 的 caption。"
+   },
+   {
+    "kind": "caption_split",
+    "segments": [
+     "doc_f893717d17f7:p004:b003",
+     "doc_f893717d17f7:p004:b004"
+    ],
+    "finding": "一条图注跨两栏被分成两个 segment，各自单独入索引都不完整，且 ro 顺序未反映栏位。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f893717d17f7:p004:b003",
+   "decision": "hold",
+   "content_kind": "caption",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 自 'Fig. 3 | Lipid chain length selectivity…' 起，到 'd–f Structural comparison around FFA1’s ligand entry site among active FFA2 (d), inactive FFA2' 中止，句子与后续 'g' 小项都不在段内；'FFA124 (PDB ID: 8EJC)' 的文献上标与 'repre- sentation' 断词均在 text 中。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "左栏多段文本连贯，残基与编号 'R5.39'、'R7.35'、'Y6.51'、'P803.26'、'V813.27'、'V843.30'、'G1394.58'、'F1424.61'、'A833.26' 逐字出现；'for both FFA125 and FFA2' 的文献上标 25 与 'FFA1' 粘连，'hydrophobic/ / hydrophilic' 斜杠换行保留。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p004:b004",
+   "decision": "hold",
+   "content_kind": "caption",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 以 '(e), and active FFA1 (f).' 开头，是 b003 未完小节的续写，缺句首；段内 'F873.30A/T1424.58G/I1454.61A'、'palmitic acid (a long-chain fatty acid)'、'3 indepen- dent experiments' 为 Fig. 3 注的其余部分。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "文本承接左栏 'T1424.58,' 后以 'and I1454.61, respectively' 起，突变体 'L843.27, F873.30, T1424.58, and I1454.61' 与三联突变 'F873.30A/T1424.58G/I1454.61A' 逐字；'16-carbon chain'、'palmitic acid' 均在 text 内。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p004:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "右栏段含小节标题与两段正文，'GLPG0974, an FFA2 antagonist developed in 2014'、'benzothiophene-3-carbonyl group'、'3-chloro-benzyl amino and carboxyl groups'、'poses 1 and 2'、'three rounds of simulations' 逐字；'clinical studies15,17'、'GLPG097416' 的上标粘连。"
+  }
+ ]
+}

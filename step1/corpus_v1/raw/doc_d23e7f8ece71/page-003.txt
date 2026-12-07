@@ -1,0 +1,148 @@
+additional regularization term that reduces the magnitude of
+regression weights. Further information is available in the SI.
+Uncertainty Estimation. Uncertainty estimation is
+performed using a resampling approach to generate a
+committee of M = 32 KRR models,57 trained on random
+two-fold splits of the training data. The final prediction for a
+sample i in the test set, σ̂i, is given by the mean of the
+prediction for each model, and the estimated uncertainty is
+defined as the standard deviation si of the prediction of each
+model, rescaled by a factor α given by57
+=
++
+M
+M
+M
+N
+s
+1
+3
+1
+1
+(
+)
+i
+i
+i
+i
+test
+test
+2
+2
+(3)
+where Ntest is the size of the test set, and the sum runs over all
+test samples.
+Local Atomic Environment Descriptor. We describe
+local atomic environments using smooth overlap of atomic
+positions (SOAP) power spectra43 as implemented in
+librascal.58 We use a sparse implementation of the SOAP
+descriptors, making use of the sparsity of elements in local
+environments around individual atoms.
+The relevant hyperparameters were optimized by five-fold
+cross-validation performed on the 1H environments of a subset
+of 1000 training structures, selected at random other than
+including all training structures containing Na, Ca, Mg, or K.
+The latter ensures that these elements are represented during
+hyperparameter optimization, despite their low abundance in
+the training data. The structures selected for hyperparameter
+optimization contain a total of 27,802 1H environments. In
+each cross-validation fold, the training data were partitioned
+into three equal parts, and a KRR model was trained on each
+part. This was done in order to reduce the computational
+resources required to train the models for each split. The
+selection of descriptor parameter values was based on the
+RMSE obtained on the validation data. The explored and
+selected hyperparameter values can be found in the SI. We
+note that ref 15 found almost identical hyperparameters to be
+optimal for H, C, N, O, and S through independent
+optimizations for the different elements. We therefore apply
+the hyperparameters optimized for 1H to the other elements
+without further optimization, except for the optimal radial
+basis,59 which was constructed individually with the complete
+final training data for each element.
+Farthest Point Sampling of Training Environments.
+The training data were sorted using FPS42 based on distances
+between pairs of environments Xi and Xj defined as in eq 1.
+This serves two purposes: first, it permits the removal of
+duplicate environments arising from, for example, equivalent
+atomic sites related by the crystal symmetries in relaxed
+structures. Second, it identifies the most structurally diverse set
+of training environments.
+To eliminate redundant environments and distill a computa-
+tionally manageable number of informative environments, we
+split the training data into randomly selected batches of 50,000
+samples (atomic environments) (because FPS is not computa-
+tionally feasible on the whole set). FPS was then used on each
+batch and stopped once the minimum distance between FPS-
+selected samples reached 10−2 for 1H and 10−3 for all other
+elements. The FPS selection was then repeated after shuffling
+the environments, recombining them into different batches of
+50,000 samples and increasing the distance threshold in each
+batch by steps of 10−3, until a total of fewer than 100,000
+environments remained.
+Outlier Detection and Model Training. When required,
+the FPS-selected training environments were randomly
+selected to a maximum of 216 samples in order to limit the
+size of the kernel required to predict chemical shifts. Then,
+five-fold cross-validation was performed. For each fold, a
+committee of eight KRR models was trained. To this end, the
+training split was further subsampled, training each KRR model
+on a random selection of half of the training split for a given
+fold. For each fold, the predictions and associated uncertainty
+estimates for the validation split were used to identify and
+discard outlier environments. In practice, environments were
+discarded if the residual error exceeded both the standard
+deviation of the shifts in the training data and twice the
+associated uncertainty estimate. After removing these outliers,
+32 KRR models were trained on randomly selected environ-
+ments making up half of the remaining curated data to
+construct the final model of shifts. The rescaling factor α for
+uncertainty estimation was obtained from the predictions on
+the test set.
+Atom Type Identification. The different atom types,
+defined here as hybridization and formal charge, in the training
+and test structures were identified using the RDKit60 Python
+package on the asymmetric unit of the crystals extracted using
+the CSD Python API.37 The structures where RDKit failed to
+identify bonds and/or formal charges were discarded from the
+atom-type analysis. Carbon atoms identified as charged were
+set to a neutral charge, as well as nitrogen atoms identified with
+a negative charge and oxygen atoms identified as positively
+charged. This was done upon visual inspection of a subset of
+crystal structures displaying such unusual atom types,
+confirming that such atom types were incorrectly determined
+by the package. In total, atomic types of 6,960 out of the
+10,593 final training structures and 1,443 out of the 1,759 test
+structures were identified.
+Comparison with Experimental Chemical Shifts. To
+further test the resulting models, we performed plane-wave
+DFT calculations for 13 structures with assigned experimental
+chemical shifts with the same level of theory as for the
+computation of DFT shieldings of the training and test sets.
+Comparison between computed (or predicted) shieldings and
+experimental chemical shifts was performed by linear
+regression of the shieldings computed with the corresponding
+experimental shifts, using average values of chemically
+equivalent shifts and resolving any assignment ambiguity by
+selecting the assignment resulting in the minimum RMSE.
+■RESULTS AND DISCUSSION
+Training Set Selection and Model Training. Because of
+the lack of large databases of experimental chemical shifts in
+molecular solids, we trained the model on shielding values
+computed by DFT, as was done previously for ShiftML1.15,36
+This ensures both consistency in the training data as well as the
+ability to perform high-throughput computations to obtain a
+substantial amount of training data in reasonable time. The
+training structures were chosen to be as diverse as possible
+through FPS. Because computed shieldings are related to
+chemical shifts by a simple linear relationship, we use the two
+terms interchangeably.
+High quality of the training data is key to producing an
+accurate machine learning model. In addition, the kernel
+model framework used here has a linear time and memory
+The Journal of Physical Chemistry C
+pubs.acs.org/JPCC
+Article
+https://doi.org/10.1021/acs.jpcc.2c03854
+J. Phys. Chem. C 2022, 126, 16710−16720
+16712

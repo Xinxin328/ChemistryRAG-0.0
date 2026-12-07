@@ -1,0 +1,54 @@
+distribution that progressively goes from a distribution closer to
+the equilibrium one to more ﬂatter distribution as we increase γ
+(see eq 5). In this way, we can test how the MRSE training and
+reweighting procedure works when handling simulation data
+obtained under diﬀerent biasing strengths.
+For the WT-MetaD training data sets, we also investigate the
+eﬀect of not incorporating the weight into the training via a
+reweighted feature pairwise probability distribution (i.e., all
+weights equal to unity in eq 9). In this case, only the weight-
+tempered random sampling landmark selection takes the
+weights into account. In the following, we refer to these WT-
+MetaD embeddings as without reweighting or not-reweighted.
+To be consistent and allow for a fair comparison between
+embeddings, we evaluate all the trained WT-MetaD embeddings
+on the unbiased PT simulation data and use the resulting
+projections to perform analysis and generate FESs. This
+procedure is possible as both the unbiased PT and the biased
+WT-MetaD simulations sample all metastable states of alanine
+dipeptide (i.e., the WT-MetaD simulations do not sample
+metastable states that the PT simulation does not).
+To establish that the MRSE embeddings correctly map the
+metastable states, we start by considering the clustering results in
+Figure 9. We can see that the PT embedding (second panel)
+preserves the topography of the FES and correctly maps all the
+important metastable states. We can say the same for the
+reweighted (third panel) and not-reweighted (fourth panel)
+embeddings. Thus, the embeddings map both the local and
+global characteristics of the FES accurately. Next, we consider
+the MRSE embeddings for the diﬀerent bias factors.
+In Figure 10, we show the FESs for the diﬀerent embeddings
+along with the FES for the Φ and Ψ dihedral angles. For the
+reweighted WT-MetaD embeddings (top row of panel c), we
+can observe that all the embeddings are of consistent quality and
+exhibit a clear separation of the metastable states. In contrast, we
+can see that the not-reweighted WT-MetaD embeddings
+(bottom row of panel c) have a slightly worse separation of
+Figure 9. Results for alanine dipeptide in vacuum at 300 K. Clustering of the PT simulation data for the diﬀerent embeddings. The results show how
+the embeddings map the metastable states. The data points are colored accordingly to their cluster. The ﬁrst panel shows the metastable state clusters in
+the (Φ, Ψ) space. The second panel shows the results for the PT embedding. The third and fourth panels show the results for a representative case of a
+WT-MetaD embedding (γ = 5), obtained with and without incorporating weights into the training via a reweighted feature probability distribution (see
+eq 9), respectively. For the details about clustering,96 see Section S5 in theSupporting Information. The units for the MRSE embeddings are arbitrary
+and only shown as a visual guide.
+Figure 10. Results for alanine dipeptide in vacuum at 300 K. MRSE embeddings trained on unbiased and biased simulation data. (a) Free energy
+landscape F(Φ, Ψ) from the PT simulation. The metastable states C7eq, C5, and C7ax are shown. (b) FES for the MRSE embedding trained using the
+PT simulation data. (c) FESs for the MRSE embeddings trained using the WT-MetaD simulation data. We show results obtained from the simulations
+using diﬀerent bias factors γ. We show WT-MetaD embeddings obtained with (top row) and without (bottom row) incorporating weights into the
+training via a reweighted feature pairwise probability distribution (see eq 9). We obtain all the FESs by calculating the embeddings on the PT
+simulation data and using KDE as described in Section 3.4. The units for the MRSE embeddings are arbitrary and only shown as a visual guide.
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6295

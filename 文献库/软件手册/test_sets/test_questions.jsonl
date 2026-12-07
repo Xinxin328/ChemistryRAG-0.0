@@ -1,0 +1,14 @@
+{"qid":"cp2k-01","software":"CP2K","query":"CP2K 平面波截断能 CUTOFF 的默认值是多少，单位是什么？","expected_section":"cp2k-2023.1:MGRID/CUTOFF","expected_fact":"280","expected_unit":"Ry"}
+{"qid":"cp2k-02","software":"CP2K","query":"CP2K 的 REL_CUTOFF 默认取多少？","expected_section":"cp2k-2023.1:MGRID/REL_CUTOFF","expected_fact":"40","expected_unit":"Ry"}
+{"qid":"cp2k-03","software":"CP2K","query":"CP2K 的 SCF 默认最多迭代多少次？","expected_section":"cp2k-2023.1:SCF/MAX_SCF","expected_fact":"50"}
+{"qid":"cp2k-04","software":"CP2K","query":"CP2K 中 EPS_SCF 的默认收敛阈值是多少？","expected_section":"cp2k-2023.1:SCF/EPS_SCF","expected_fact":"1.0E-5"}
+{"qid":"cp2k-05","software":"CP2K","query":"CP2K 的 OT 方法默认使用哪种最小化算法？","expected_section":"cp2k-2023.1:OT/MINIMIZER","expected_fact":"CG"}
+{"qid":"cp2k-06","software":"CP2K","query":"CP2K 里 Broyden 混合参数 BROYDEN_BETA 的默认值是多少？","expected_section":"cp2k-2023.1:OT/BROYDEN_BETA","expected_fact":"0.9"}
+{"qid":"cp2k-07","software":"CP2K","query":"CP2K 初始波函数的猜测方式 SCF_GUESS 默认是什么？","expected_section":"cp2k-2023.1:SCF/SCF_GUESS","expected_fact":"ATOMIC"}
+{"qid":"cp2k-08","software":"CP2K","query":"CP2K 的 KPOINTS SCHEME 关键字可以选哪些值？","expected_section":"cp2k-2023.1:KPOINTS/SCHEME","expected_fact":"MONKHORST-PACK"}
+{"qid":"vasp-01","software":"VASP","query":"VASP 的 ENCUT 默认值是什么？","expected_section":"vasp-wiki:ENCUT","expected_fact":"ENMAX"}
+{"qid":"vasp-02","software":"VASP","query":"VASP 的 ISMEAR 默认值是多少？","expected_section":"vasp-wiki:ISMEAR","expected_fact":"1"}
+{"qid":"vasp-03","software":"VASP","query":"VASP 的 EDIFF 默认电子步收敛标准是多少？","expected_section":"vasp-wiki:EDIFF","expected_fact":"10^-4"}
+{"qid":"vasp-04","software":"VASP","query":"VASP 做结构优化时 IBRION 应该怎么选？","expected_section":"vasp-wiki:IBRION","expected_fact":"2"}
+{"qid":"vasp-05","software":"VASP","query":"What does NSW control in VASP and what is its default value?","expected_section":"vasp-wiki:NSW","expected_fact":"0"}
+{"qid":"cp2k-09","software":"CP2K","query":"What is the default plane-wave cutoff in CP2K?","expected_section":"cp2k-2023.1:MGRID/CUTOFF","expected_fact":"280"}

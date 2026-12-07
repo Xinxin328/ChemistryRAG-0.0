@@ -1,0 +1,219 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 5,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p005.png",
+  "printed_page": 5,
+  "layout": "single_column_with_figure",
+  "visual_anchor": "Fig. 1 BAL workflow diagram (green 'Molecular dynamics' and yellow 'Active learning' panels, 'Size iterations' column of three atom images) in lower half; RESULTS heading and bold subsection heading at top",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 1 diagram text (MD step(s), Uncertainty, DFT quantum calculation, Mapped GP, etc.) has no segments; nothing to exclude.",
+   "Fig. 1 caption is split over two segments: b018 (caption_candidate) and b019 (body_candidate); b019 is the caption continuation.",
+   "Printed page number '5' has no segment."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p005-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p005-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p005-03.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "content_role",
+    "segments": [
+     "doc_3806d3c18816:p005:b019"
+    ],
+    "finding": "Second line of the Fig. 1 caption ('different system sizes to refine the force field.') labelled body_candidate; it belongs to the caption b018."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Temperatures '200K' and '500K' verified at 300 dpi; sentence completes the previous page."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Section heading 'RESULTS' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b002",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Subsection heading 'Accelerated Bayesian Active Learning with Mapped Gaussian Processes' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'In a MD simulation, it is likely...unseen' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'before, and are far from those in the training set...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'predictions will grow to large values...Therefore,' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'it is desirable to obtain an accurate estimate...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'relatively expensive first principles calculation...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'set of the GP regression model.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Line '...Bayesian Active Learning (BAL), where training exam-' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'ples are added on the fly...Bayesian' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'machine learning models such as GP...uncertainty-based' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'active learning approaches...probability distribution over model' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'outputs which can be used to extract rigorous estimates...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'point [42, 43].' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'Here we adopt BAL to achieve automatic training...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'on our earlier workflow [16]...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'particularly in the configuration regions...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b018",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 caption line 'FIG. 1. Bayesian active learning (BAL) workflow with MGP. Iterations of BAL can be run for' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p005:b019",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Second caption line 'different system sizes to refine the force field.' matches; part of the Fig. 1 caption despite body_candidate role."
+  }
+ ]
+}

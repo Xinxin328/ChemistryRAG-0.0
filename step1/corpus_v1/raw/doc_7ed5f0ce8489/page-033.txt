@@ -1,0 +1,60 @@
+2.0
+2.2
+2.4
+2.6
+2.8
+3.0
+q +
+-0.4
+-0.3
+-0.2
+-0.1
+0.0
+0.1
+0.2
+0.3
+0.4
+Edev (eV)
+LS (S = 0)
+2.0
+2.2
+2.4
+2.6
+2.8
+3.0
+q +
+-0.4
+-0.3
+-0.2
+-0.1
+0.0
+0.1
+0.2
+0.3
+0.4
+Edev (eV)
+HS (S = 2)
+PBE
+PBE+U
+PBE+Ut2g
+PBE+Ut2g + Ueg
+Figure 7:
+Deviation from piecewise linearity of the total energy upon fractional addi-
+tion/removal of charge of [Fe(CNH)6](q+) in low-spin (left) and high-spin (right) configu-
+rations. Note that the data points of PBE+Ut2g and PBE+Ut2g +Ueg overlap in the LS case.
+Etot(q = 3). Note that this explicit approach differs from the method employed by Mari-
+ano et al., who approximate Edev using a cubic interpolation parameterized by the energy
+difference ∆Eq = Etot(q = 2) −Etot(q = 3) and the HOMO and LUMO eigenvalues of the
+integer-charge system.76
+Figure 7 shows that while shell-averaged Hubbard U corrections markedly reduce the
+deviation from PWL of HS [Fe(CNH)6]q+, the global curvature of the LS compound is
+not eased. In fact, in the LS case the typical convex-shaped FCE displayed by bare PBE
+is transformed into a concave one of similar magnitude. In contrast, the orbital-resolved
+corrections reduce the deviation from PWL by an order of magnitude for both the LS and
+the HS configurations. It is worth noting that the remaining curvature barely differs between
+manifold I (+Ut2g only) and manifold II (+Ut2g + Ueg). Again, this observation is likely
+related to the low numerical value of the Ueg parameters, which further supports the previous
+assumption that the primary contributor to the FCE is the rather localized t2g manifold. For
+the same reason, applying U corrections to ligand orbitals like C-p is unlikely to significantly
+affect the FCE.
+33

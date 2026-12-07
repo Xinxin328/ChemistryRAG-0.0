@@ -1,0 +1,18 @@
+{
+  "split": "dev",
+  "k": 10,
+  "arms": {
+    "fused": {
+      "table_value": {
+        "n": 86,
+        "top5": 84,
+        "top10": 84
+      },
+      "relation": {
+        "n": 330,
+        "top5": 222,
+        "top10": 234
+      }
+    }
+  }
+}

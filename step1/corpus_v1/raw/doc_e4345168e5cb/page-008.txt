@@ -1,0 +1,64 @@
+with the friction analysis presented above that emphasizes the role of
+contiguous torsions during the rotation of a peptide group. The dis-
+tances selected to guide the displacement of the loop were Asn18Cγ-
+His45Cα and Asn18Cγ-Glu120Cα, that increase/decrease signiﬁcantly
+from the closed to the open state, respectively. The ﬁrst distance
+corresponds to a contact formed in the closed state, while the distance
+with respect to Glu120 deﬁnes the positioning of the Met20 loop
+relative to the FG one (see Supplementary Fig. 8c). The results of the
+string calculations carried out for this set of 5 CVs is shown in Fig. 6.
+The conformational change from closed-to-open present an activation
+free energy of 6.5 kcal·mol−1 (Fig. 6a), which is compatible with the
+values observed for the complete conformational transition50. The
+loop RMSD values determined with respect to the X-ray structures,
+show that our simulations successfully lead the protein from the
+closed-to-open state (Fig. 6b). As in the preceding examples the free
+energy proﬁle shows two minima corresponding to the closed and
+open states separated by torsional barriers. The main contribution to
+this barrier is the rotation of the peptide Glu17-Asn18, as observed
+from the evolution of the CVs (Fig. 6c). In this case, the conformational
+readjustment of the contiguous torsion ϕ17 causes a second free
+energy barrier before ψ17 and ϕ18 can relax to the values correspond-
+ing to the open state. Note that this second torsional barrier can be
+seen as an extreme case of strong friction leading to a caging regime
+discussed above, reﬂected here in the existence of a high-energy
+intermediate. MD simulations (see Supplementary Fig. 9) show that
+this intermediate can exist during tens of ns before relaxing to the
+open state. The results obtained in the case of the EcDHFR M20 loop
+thus conﬁrm the picture derived from the simulations of PTPs
+enzymes: loop conformational transitions can be described as a local
+change in a peptide group coupled to neighbor backbone torsions.
+Discussion
+Loop motions are crucial constituents of protein dynamics during the
+catalytic cycle of many enzymes. Loop opening and closing allow the
+binding of the substrate in the active site and/or bring different reac-
+tion partners together within adequate distances and orientation.
+Therefore, understanding the mechanisms that govern loop motions is
+necessary to rationalize enzyme behavior and to engineer better bio-
+catalysts. In this study, we conducted a computational analysis of the
+opening/closing conformational change of the WPD-loop in two PTP
+enzymes, PTP1B and YopH, and of the M20 loop in EcDHFR. The WPD-
+loop loop contains one of the key residues for the phosphatase activity
+of these enzymes, Asp181 or Asp356, and loop closing over the active
+site is a necessary step for catalysis. Our simulations are based on a
+path-collective variable that depends on a combination of few dis-
+tances and torsions that deﬁne the position of the loop and the con-
+formational changes in the backbone. The rate constants for the loop
+opening and closing transitions obtained within this picture are in
+Fig. 5 | Results for the closed-to-open conformational change of the WPD-loop
+in YopH. a Free energy proﬁle for the closed (left) to open (right) transition along
+the s path-CV as obtained from the string method. The shaded region corresponds
+to the statistical uncertainty (95% CI); b Evolution of the individual CVs (distances in
+right vertical axis and dihedrals left vertical axis) along the MFEP. The selected CVs
+are the torsional angles ψ357, ϕ358 and the distances Asp356Cγ-Arg409Cζ (d1),
+Asp356Cγ-Ser289 Oγ (d2) and Asp356Cα-Gly408Cα (d3). c Time-dependent friction
+acting on the reaction coordinate for the closed-to-open loop transition calculated
+at the TS. The total friction is decomposed in contributions coming from solvent
+and intramolecular protein contributions, the latter is responsible for most of the
+friction; d Power spectra of the total friction and the contribution due to torsions,
+with the contributions of backbone (ϕ and ψ) separated from the rest of the protein
+torsions.
+Article
+https://doi.org/10.1038/s41467-024-46723-9
+Nature Communications|   (2024) 15:2490 
+8

@@ -1,0 +1,124 @@
+reduction kinetics of Cu-ZnZrOx and Cu-ZrOx shows signiﬁcant dif-
+ferences
+(Supplementary Fig.
+24),
+with
+a
+monotonous
+mono-
+exponential decay being observed for Cu-ZnZrOx. In contrast, Cu-ZrOx
+clearly shows a component that decays with the same rate as the Cu2+
+in Cu-ZnZrOx, whereas the other starts decreasing at a later stage and is
+signiﬁcantly slower, which is most likely related to the reduction of
+copper nanoparticles present on Cu-ZrOx, in line with microscopy
+results (Supplementary Fig. 14a). Furthermore, these observations
+indicate that the overall Cu2+ reduction is more efﬁcient on Cu-ZnZrOx
+due likely to a series of coupled factors such as its speciation and
+strong interaction with zinc and oxygen vacancies. Interestingly,
+exposing the Cu-ZnZrOx catalyst to oxygen at room temperature after
+the reaction reveals a full recovery of the Cu2+ signal (Supplementary
+Fig. 25), hinting at the stable nature of copper sites. Overall, EPR
+experiments demonstrate that oxygen vacancy generation is aug-
+mented on Cu-ZnZrOx upon reaction, which most likely contributes to
+its enhanced performance. Indeed, these ﬁndings strongly suggest
+that these defect sites are an integral component of the low-nuclearity
+zinc-rich CuZn catalytic ensembles present on Cu-ZnZrOx, with their
+role being multifaceted and likely including (i) stabilization of copper
+atoms and/or reaction intermediates, and (ii) activation of reactants.
+Insights on the reaction mechanism
+CO2 hydrogenation to methanol requires the efﬁcient activation of
+CO2 and H2, followed by selective proton-hydride transfers to avoid
+the CO formation through the RWGS reaction. A bifunctional
+mechanism combining the properties of oxidic (CO2 activation and
+hydrogenation) and metallic (H2 activation) phases in close proximity
+is key to avoid transport of active species and achieve high methanol
+productivities11,19. Accordingly, adsorption of key reactants, inter-
+mediates, and byproduct species (CO2, CO, H2, HCOO*, and CH3O*) on
+selected models displayed in Fig. 5 was assessed through DFT simu-
+lations to rationalize the catalytic properties of Cu-ZrOx, ZnZrOx, and
+Cu-ZnZrOx. CO2 adsorption is favored on basic sites of m-ZrO2 (−111)
+whereas H2 activation on this surface is endothermic (Fig. 7), with an
+activation energy (Ea) of 0.70 eV, and occurs heterolytically, forming
+hydrides (H–) and protons (H+) on a Zr-O pair (Supplementary Fig. 26).
+In contrast, Cu (111) poorly activates CO2 but homolytic H2 dissociation
+takes place (Ea = 0.58 eV) and the adsorption of its products (hydrogen
+atoms) is highly favored (Fig. 7). Hence, spillover from Cu nano-
+particles onto the ZrO2 surface, where CO2 is activated and hydro-
+genated, is required for the Cu-ZrOx catalyst. Consequently, this leads
+to a sluggish transport of active species, which hampers methanol
+synthesis on this system, thereby contributing to its inferior perfor-
+mance. For ZnZrOx, heterolytic H2 activation on a Zn-O pair is more
+favored
+(Ea = 0.21 eV
+and
+Eads,H2 = 0.02 eV)
+compared
+to
+ZrO2
+(Figs. 7 and 9). Additionally, CO2 is activated as carbonate in a nearby
+site, thus avoiding unnecessary transport of active species onto the
+catalyst surface, which explains its higher methanol productivity
+compared to Cu-ZrOx. Adsorption energies for CO2 and H2-dissociated
+products on the Cu2-Zn5ZrOx model, which better describes active
+ensembles on the Cu-ZnZrOx system, indicate that this conﬁguration
+enhances activation of these reactants at spatially resolved sites,
+thereby also circumventing long-range transport of species (Fig. 7).
+Moreover, H2 activation is barrierless and found to proceed in a
+homolytic manner on metallic Cu atoms (Figs. 7 and 9), further cor-
+roborating the key role of Cu in improving the H2 splitting ability of
+ZnZrOx. Similar results were observed for analog models also com-
+prising partially reduced Zn atoms incorporated into surface lattice
+positions of ZrO2, oxygen vacancies, and metallic Cu atoms deposited
+on a different arrangement (Cu2-Zn5ZrOx-b, Supplementary Fig. 27). In
+contrast, adsorption energies of reactant species on the Cu5Zn8 (110)
+surface exhibit similar trends as Cu(111), favored H2 activation and
+unfavored CO2 adsorption, suggesting that partially reduced zinc
+species, present on Cu-ZnZrOx, rather than metallic counterparts are
+required to enable an efﬁcient activation and subsequent transfor-
+mation of reactants into methanol (Supplementary Fig. 27).
+To gain experimental insights into key reactive intermediate
+species formed on Cu-ZrOx, ZnZrOx, and Cu-ZnZrOx catalysts under
+reaction conditions, operando diffuse reﬂectance infrared Fourier
+transform spectroscopy (DRIFTS) experiments were conducted (Fig. 8
+and Supplementary Fig. 28). Upon exposure to the reaction mixture
+(H2/CO2 = 4, 1.5 MPa, and 573 K; Fig. 8a-c, and Supplementary Fig. 28),
+all catalysts exhibited bands characteristic of formate (HCOO*, 1586,
+1373, 2736, 2875, and 2965 cm−1) and methoxy species (CH3O*, 1051,
+1140, 2827, and 2928 cm−1), which can be assigned to distinct vibra-
+tional modes (Supplementary Table 6, 7)2,25,28–30. These results
+demonstrate that methanol synthesis via CO2 hydrogenation over all
+catalysts follows the formate pathway, which is in line with previous
+studies on ZnZrOx
+2,6 and indicates that the copper promotion in Cu-
+ZnZrOx is not governed by a different mechanism. Interestingly, a
+strong signal attributed to gas-phase CO6,31 (Supplementary Fig. 28) is
+detected for Cu-ZrOx, which is in agreement with its tendency to
+promote this undesired product, thus explaining its lower SMeOH
+CO2
+H2
+CO
+m-ZrO2
+Cu
+ZnZrOx
+Cu2-Zn5ZrOx
+3.0
+2.5
+2.0
+1.5
+1.0
+-0.5
+0.0
+0.5
+Eads / eV
+HCOO*
+CH3O*
+Fig. 7 | Adsorption energies of reactive species. Adsorption energies, Eads of key
+reactive species on relevant surfaces representative of Cu-ZrOx, ZnZrOx, and Cu-
+ZnZrOx catalytic systems. Color code of DFT models: Zn (blue), Zr (green), Cu (light
+pink), and O (red). While only the most energetically favorable Eads of key reactive
+species for each model is displayed in Fig. 7, other adsorption structures and Eads
+and are shown in Supplementary Fig. 26 and 27, respectively.
+Article
+https://doi.org/10.1038/s41467-024-47447-6
+Nature Communications|   (2024) 15:3101 
+8

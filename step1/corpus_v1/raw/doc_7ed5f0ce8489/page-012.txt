@@ -1,0 +1,28 @@
+of projector-augmented-wave (PAW) pseudopotentials).
+An alternative, parameter-free approach to circumvent truncation involves orthogonal-
+izing NAO across all atomic sites, e.g., using L¨owdin’s scheme,95 thus transforming them
+into orthogonalized atomic orbitals (OAO).54,91 The resulting inter-site orthogonality clears
+the overlap of projectors on different sites91 and even accounts for possible hybridization
+between them, albeit to a limited extent. Several benchmark studies have shown that OAO
+projectors consistently outperform NAO projectors with respect to structural, electronic and
+spectral properties.45,54,69
+Finally, Wannier functions are also viable Hubbard projector functions.29,96,97 Specifically,
+maximally localized Wannier functions (MLWF)98,99 can separate manifolds in a system-
+specific fashion,100 and can serve as effective Hubbard projector functions within the gen-
+eralized DFT+U framework presented in Eq. (6). Despite the extensive use of Wannier
+functions, their current adoption in DFT+U calculations remains limited,55,101,102 possibly
+due to the non-trivial steps of finding an appropriate starting guess and disentangling over-
+lapping bands during wannierization. Moreover, features relevant for practical studies such
+as the calculation of forces and stresses are cumbersome to implement.
+2.3
+LR-cDFT to compute orbital-resolved U parameters
+LR-cDFT is based on using the DFT+U energy functional to (heuristically) restore piecewise-
+linearity for the Hubbard manifold in (semi-)local DFT functionals suffering from electron
+self-interaction.8,12 An important manifestation of the latter are so-called fractional charge
+errors (FCE), which are spurious (usually convex) deviations from linearity of EDFT with
+respect to fractional addition or removal of charge,15 i.e.,
+FCE = ∂2EDFT
+∂q2
+,
+(8)
+12

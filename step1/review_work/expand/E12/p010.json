@@ -1,0 +1,72 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 10,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p010.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b004 页眉 bbox 60.5—557.5 横跨整页宽、ro=0；b002（y=169.9—229.7）与 b003（y=485.5—544.5）的 bbox 均为 x 60.5—564.5 的整幅宽块，ro=1、2；b000 与 b001 的 bbox 分别为 x 60.5—300.5 与 x 324.5—564.5、y 同为 556.3—763.5，ro=3、4，构成下半页左右两栏。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "两个整幅宽图（Figure 9、Figure 10）位于页面中部，只有图注 segment（b002/b003），无 figure_text 段。",
+   "b000 末句 'all metastable states of alanine' 在 b001 开头以 'dipeptide (...)' 续写，属正常跨栏断句。",
+   "b001 结尾 'have a slightly worse separation of' 在下一页续写，非本页缺文。",
+   "本页无表格；doc 的 tables.jsonl 仅有一条 p001 表格记录，与本页无关。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_618654a6094b:p010:b004",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'The Journal of Physical Chemistry A / pubs.acs.org/JPCA / Article'，是期刊页眉的三段式刊名/网址/栏目标签，bbox 位于页顶 y=47.9—57.9 且整页宽，属版式页眉，非知识内容。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p010:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "Figure 9 图注文本连贯完整：'alanine dipeptide in vacuum at 300 K'、'WT-MetaD embedding (γ = 5)'、'eq 9'、'Section S5' 均逐字可读，无控制字符或符号丢失；仅 'theSupporting Information' 缺一个空格，登记为 spacing 差异。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p010:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Figure 10 图注含 'F(Φ, Ψ)'、'C7eq, C5, and C7ax'、'bias factors γ'、'Section 3.4' 与 (a)/(b)/(c) 面板字母，句间完整无截断，无控制字符；亚稳态名 C7eq/C5/C7ax 的下标被拉平成同行文本，含义无歧义。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p010:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "正文左栏：'more flatter distribution as we increase γ (see eq 5)'、'weights equal to unity in eq 9'、'unbiased PT simulation data' 等逐字可读，无控制字符；flags 标 ambiguous_line_end_hyphen，对应 'weight- / tempered'、'WT- / MetaD' 两处行末连字符保留，按 caveat 登记。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p010:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "正文右栏：以 'dipeptide (i.e., the WT-MetaD simulations do not sample...)' 接续左栏断句，含 'Figure 9'、'Figure 10'、'Φ and Ψ dihedral angles'、'top row of panel c' 等可核细节，文本连续无控制字符或符号缺失。"
+  }
+ ]
+}

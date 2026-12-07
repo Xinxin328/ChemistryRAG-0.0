@@ -1,0 +1,29 @@
+5
+Outlook: orbital-resolved inter-site Hubbard inter-
+actions?
+Hubbard U corrections are primarily designed to mitigate the FCE in KS states exhibiting
+strong atomic-like character, that is, at the on-site level. Orbitals involved in strong inter-
+atomic hybridization should not be corrected using U terms. This limitation is a consequence
+of the one-center projectors that are typically used to determine the occupation numbers for
+the Hubbard U energy functional, which inherently lack the ability to adequately represent
+localization on hybrid (i.e., molecular) orbitals.
+To counteract the FCE within covalent
+environments, the extended DFT+U +V framework was introduced in Ref. 53, where con-
+ventional shell-averaged U corrections are augmented with an inter-site term scaled by a
+Hubbard parameter V in a way that restores ligand hybridization through two-center (dual)
+occupation numbers. However, although the +V correction often improves the predictions
+of electronic and structural properties compared to plain DFT+U, the results presented for
+FeS2 and MnO2 exemplify that it only partially mitigates the impact of shell-averaged U
+corrections. Specifically, inter-site terms cannot rectify a substantial bias in the total energy
+arising from on-site terms since the values of U (for first-row TM elements) are typically
+between 4 and 10 eV, which is several times greater than typical values of V , which amount
+to ≈1 eV. For instance, the Hubbard U and V parameters of the strong-field molecular
+complex [Fe(CNH)6]2+ from Sec. 4 are 8.42 (for Fe-3d states) and 1.12 eV (between Fe-3d
+and C-2p states) for the LS configuration, and 6.57 and 1.11 eV for the HS configuration,
+respectively. Applying these parameters, one obtains an adiabatic spin energy difference
+∆EH−L = −0.42 eV that erroneously suggests a HS ground state for [Fe(CNH)6]2+ (the
+CASPT2/CC reference is +2.82 eV, see Figure 6).
+Given that the majority of spurious contributions to the total energy arise from the
+shell-averaged form of U, the implementation of orbital-resolved DFT+U+V is an intriguing
+prospect, as already hinted in the concluding remarks of Ref. 53. This extension could ex-
+38

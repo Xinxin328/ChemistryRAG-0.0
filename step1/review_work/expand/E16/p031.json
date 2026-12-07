@@ -1,0 +1,340 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 31,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p031.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 31,
+  "layout": "single_column",
+  "visual_anchor": "ro=0-10（b000-b010）的 bbox 全落在 x≈186.4-422.1、y≈78.4-236.5 的区域内：纵轴刻度块统一在 x≈198.5-205.4 一列依次下排（y 78.4→208.8），b010 在 x=230.5-294.9、y=78.7-136.4 是图例文字块，b000 在 y=215.1-236.5 横排于图底部；b011 bbox=(72.0,249.5,540.0,290.4) 横跨整栏宽、占三行，是图注；b012 起回到 x=72.0-540.0 单栏正文，b027 x0=89.6 为段落首行缩进；b029 位于页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页上部是图 6 的绘图区：ro=0-10 的 11 个块是纵轴刻度（5 至 −2）、旋转的纵轴标题 'EH / L (eV)'、图例文字与横轴配合物标签，均属图内文字。",
+   "tables.jsonl 的 doc_7ed5f0ce8489:p031:t00（bbox 188.45-423.55, 74.33-218.06）把图 6 的绘图区误判为表格，其 bbox 正好覆盖上述图内块；本页没有真正的表格，不按 table_content 处理。",
+   "b012 的引文号 131 与 'CASPT2/CC' 粘连；b020、b021 的配合物化学式上下标拍平。",
+   "页底孤立页码 31（b029）。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "false_table_detection",
+    "segments": [
+     "doc_7ed5f0ce8489:p031:b000",
+     "doc_7ed5f0ce8489:p031:b001",
+     "doc_7ed5f0ce8489:p031:b002",
+     "doc_7ed5f0ce8489:p031:b003",
+     "doc_7ed5f0ce8489:p031:b004",
+     "doc_7ed5f0ce8489:p031:b005",
+     "doc_7ed5f0ce8489:p031:b006",
+     "doc_7ed5f0ce8489:p031:b007",
+     "doc_7ed5f0ce8489:p031:b008",
+     "doc_7ed5f0ce8489:p031:b009",
+     "doc_7ed5f0ce8489:p031:b010"
+    ],
+    "finding": "corpus_v1 把图 6 的坐标轴刻度与图例判成 table_candidate（t00），并把相应块标为 table_candidate 角色；实际是图内文字，应判 figure_text 并从 tables.jsonl 移除该条目。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "supplement",
+    "pointer": "SI of Ref. 76",
+    "segment_id": "doc_7ed5f0ce8489:p031:b011"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '5'，bbox=(201.1,78.4,205.4,87.5) 宽 4.3 pt，与 b007-b001 同一 x 列纵向等距排列（y 78.4→208.8），是图 6 的纵轴刻度标签。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'CASPT2/CC [60] / PBE [60] / PBE+U [60] / PBE+U (this study) / PBE+Ut2g or PBE + Ueg / PBE+Ut2g + Ueg'，bbox=(230.5,78.7,294.9,136.4) 高 57.7 pt 的窄条，六行短线状排列，是图 6 的图例。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '4'，bbox=(201.1,95.7,205.4,104.9)，位于刻度列自顶第二项，属图 6 纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '3'，bbox=(201.1,113.0,205.4,122.2)，与相邻刻度间距 17.3 pt，属图 6 纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "flags=rotated_text，text='EH / L (eV)'，bbox=(186.4,122.8,197.9,163.8) 宽 11.5 pt、高 41.0 pt，紧贴刻度列左侧，是图 6 的旋转纵轴标题。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '2'，bbox=(201.1,130.3,205.4,139.5)，位于刻度列中部，属图 6 纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '1'，bbox=(201.1,147.7,205.4,156.8)，与 b005 间距 17.4 pt，属图 6 纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0'，bbox=(201.1,165.0,205.4,174.1)，为刻度列的零刻度，属图 6 纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-1'，bbox=(198.5,182.3,205.4,191.4) 左缘较正数刻度外扩 2.6 pt 以容纳负号，属图 6 纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b001",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-2'，bbox=(198.5,199.6,205.4,208.8)，为刻度列最下一项，属图 6 纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b000",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'H2O / NH3 / NCH / PH3 / CO / CNH / Ligand'，bbox=(208.5,215.1,422.1,236.5) 横排在绘图区下方、与刻度列下方对齐，是图 6 横轴的配体标签行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b011",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 以 'Figure 6:' 起头，逐字含 'six Fe(II)-hexacomplexes'、'CASPT2/CC'、'SI of Ref. 76'，数字 six 与文献号 76 完整；bbox=(72.0,249.5,540.0,290.4) 横跨整栏宽、位于图区下方。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'CASPT2/CC131 reference values' 与 'Mariano et al.'，引文号 131 粘在 CC 后；bbox=(72.0,310.3,540.0,326.6)、ro=12。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'PBE+U drastically overstabilizes HS configurations and fails to reproduce the trend of in-'，行末 'in-' 断词保留；bbox 高 11.9 pt、ro=13。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'creasing ∆EH−L. Conversely, uncorrected PBE displays its known bias towards LS con-'，∆ 与下标 H−L 保留，行末 'con-' 断词；bbox 高 12.8 pt、ro=14。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'figurations. The introduction of orbital-resolved U corrections substantially enhances the'，与 b014 拼合为 'configurations'；bbox 宽 468.0 pt、ro=15。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'predictive accuracy across all complexes analyzed, outperforming both PBE and the shell-'，行末 'shell-' 断词保留；bbox 宽 468.0 pt、ro=16。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'averaged PBE+U by a large margin. Correcting either t2g or eg (manifold I) closely aligns'，括号闭合、t2g 下标拍平；bbox 高 13.7 pt、ro=17。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'adiabatic spin energy differences with the CASPT2/CC values, resulting in the lowest MAE'，缩写 MAE 与 CC 完整；bbox 宽 468.0 pt、ro=18。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'of 0.27 eV. The simultaneous correction of t2g and eg (manifold II) yields a slightly higher'，数值 0.27 eV 与括号完整；bbox 高 16.2 pt、ro=19。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'MAE of 0.57 eV'、'[Fe(PH3)6]2+ and [Fe(CNH)6]2+'，两个数值与配合物式完整、上下标拍平；bbox 高 17.9 pt、ro=20。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'a better agreement for [Fe(NCH)6]2+' 与 'Ueg corrections are smaller and less sig-'，行末 'sig-' 断词；bbox 高 16.7 pt、ro=21。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'nificant for the overall quantitative agreement than Ut2g corrections, since the t2g orbitals'，与 b021 拼合为 'significant'；bbox 高 14.9 pt、ro=22。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'host more – and more localized – electrons.'，两处 en dash 保留、句号完整；bbox 宽 468.0 pt、ro=23。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'quantitative) of orbital-resolved PBE+U with the CASPT2/CC data is surprising since the'，括号与缩写完整；bbox 宽 468.0 pt、ro=24。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'latter is a multiconfigurational approach, while the former can only improve the accuracy of'，'multiconfigurational' 拼写完整；bbox 宽 468.1 pt、ro=25。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为整句 'a single reference state.'，bbox=(72.0,649.4,191.5,661.3) 行短符合段末，ro=26。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'The good performance of the orbital-resolved U compared to the shell-averaged approach'，bbox x0=89.6 为段落首行缩进；ro=27。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'stems from two main factors. First, excluding the eg orbitals from the Hubbard manifold of'，'two' 数值与句读完整；bbox 高 13.7 pt、ro=28。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p031:b029",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '31'，bbox=(300.1,740.5,311.9,752.5) 位于页底居中页脚位置，是孤立页码。"
+  }
+ ]
+}

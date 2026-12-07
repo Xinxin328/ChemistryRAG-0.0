@@ -1,0 +1,97 @@
+{
+ "page": {
+  "doc_id": "doc_f893717d17f7",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_f893717d17f7-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000（x=39.7—294.9、y=48.9—389.3）、b001（y=402.1—689.2）、b002（y=688.2—742.7）自上而下；右栏 b003（x=306.1—561.4、y=49.0—517.8）与 b004（y=529.0—742.7）上下相接；两栏顶端同起于 y≈49，ro=0—4 与左栏→右栏的栏序一致。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 被 parser 标为 caption_candidate，实际是上一页正文的续段（起句 'Supplementary Fig. 6a–c), indicating…'），不属任何图注。",
+   "b001 与 b004 把小节标题（'Proposed FFA2 activation/inactivation mechanisms…'、'Discussion'）与正文并块。",
+   "b002 末 'These interaction losses between TMs 2, 3, 6, and 7 release' 由右栏 b003 起句 'TMs 6 and 7 from the receptor core' 续接。",
+   "b003 末 'Conversely,' 与 b004 在栏底/页底处截断，续于下一页。",
+   "页面未印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudgment",
+    "segments": [
+     "doc_f893717d17f7:p007:b000"
+    ],
+    "finding": "b000 的 content_role 为 caption_candidate，但文本是正文续段（含 '4-CMTB specifically binds to and stabilizes TMs 6 and 7…' 等论述），应归 body_text。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f893717d17f7:p007:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 以 'Supplementary Fig. 6a–c), indicating that the amino acid positioned at 7.48…' 承接上一页，全段以句点收尾；残基 'L2296.42'、'L2687.48'、'N2306.43' 与引用标记 'orthosteric agonists33'、'a PAM effect29'、'receptor34,35' 逐字，'pro- pose'、'selec- tivity' 保留行末连字符。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p007:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "小节标题 'Proposed FFA2 activation/inactivation mechanisms by orthos- teric agonists, allosteric agonists, and allosteric antagonists' 与正文同块；'Y903.33, R1805.39, Y2386.51, H2426.55, and R2557.35'、'D552.50, S963.39, N2657.45, and D2697.49'、'Na+' 与 '30-fold' 类量值逐字，'inactive state36' 上标粘连。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p007:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "短段文本完整：'D2697.49, a part of the Na+ binding site and the NPxxY motif (DPxxF motif in FFA2)' 与 'N2306.43' 逐字；段末 '…TMs 2, 3, 6, and 7 release' 在页底 y=742.7 处截断，由右栏 b003 续接。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p007:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "右栏长段连贯：'F2737.53 packs against F321.57, L512.46, L1003.43, and L2727.52'、'α5 helix of the Gα protein'、'allosteric site 1'、'allosteric site 2' 逐字；'out- ward'、'Supple- mentary'、'clock- wise' 等行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p007:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "标题 'Discussion' 与正文同块；受体列举 'FFA2, FFA1, FFA3, GPR34, P2RY10, GPR174, PAFR, GPR183, GPR55, DP2, GPR132, and MRGPRX4' 与计数 'Among 30 reported structures, 12 receptors' 逐字，段末 'Conversely,' 处截断续下页。"
+  }
+ ]
+}

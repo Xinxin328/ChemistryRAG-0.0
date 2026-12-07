@@ -1,0 +1,127 @@
+14
+and a system-speciﬁc order parameter, Sec. VI A.
+We notice that in deﬁning the target distribution
+ptg(x) we consider only the positional degrees of freedom,
+and not the atomic velocities. Thus the ensembles sam-
+pled by our method are not identical to the ones sampled
+for instance by replica exchange, even though the target
+distribution is the same. In fact the two methods sam-
+ple the same conﬁguration space, but a diﬀerent velocity
+space.
+This does not have an eﬀect on any statistical
+average of observables that are function of the coordi-
+nates only, but might be an interesting point for further
+research.
+In the future it would be interesting to combine ex-
+panded target distributions with well-tempered-like dis-
+tributions, which can scale better with higher dimension-
+ality. Also weighted expanded targets might be of inter-
+est, where each sub-ensemble λ has a speciﬁc diﬀerent
+normalized weight. More generally, we believe that our
+perspective of focusing on the target distribution has fur-
+ther potential that should be explored.
+DATA AVAILABILITY STATEMENT
+The method is implemented in the open source
+PLUMED enhanced sampling library[56], and will be
+available as a contributed module called OPES. All the
+input ﬁles and post-processing scripts used for this pa-
+per are openly available on the PLUMED-NEST[78]
+(www.plumed-nest.org plumID:20.022), and in the Ma-
+terials Cloud Archive (www.materialscloud.org mate-
+rialscloud:2020.81), where also the trajectories of the sim-
+ulations are stored.
+ACKNOWLEDGMENTS
+The authors thank Riccardo Capelli and Sandro Bot-
+taro for useful discussions, and Andrea Rizzi for helpful
+feedback on the manuscript.
+This research was supported by the NCCR MAR-
+VEL, funded by the Swiss National Science Founda-
+tion, and European Union Grant No. ERC-2014-AdG-
+670227/VARMET. P.M.P. acknowledges support from
+the Swiss National Science Foundation through an Early
+Postdoc.Mobility fellowship.
+Calculations were carried
+out on Euler cluster at ETH Zurich and in Swiss Na-
+tional Supercomputing Center (CSCS) cluster Piz Daint.
+Appendix A: Weighted Block Average
+It is well know that when performing molecular dynam-
+ics one should take into account for the time correlation
+of the samples in order to compute the uncertainty of
+a given estimate. Methods such as block averaging[79]
+are commonly used to properly handle this. The eﬀect
+of such time correlation is to make the sample size ef-
+fectively smaller, thus simply taking the square root of
+the variance divided by the number of samples would un-
+derestimate the actual uncertainty. When dealing with
+weighted samples, as it is the case when a bias poten-
+tial is used, the eﬀective sample size is further reduced
+by the presence of these weights.
+We must take into
+account also for this eﬀect when we perform block av-
+eraging. We report here the protocol that we follow to
+estimate uncertainties, which is the same as the one pre-
+sented in Ref 52, but here we highlight the role played
+by the eﬀective sample size.
+We are interested in estimating the ensemble average
+of an observable O = O(x) from a biased ensemble
+⟨O⟩≈ˆO =
+Pn
+k=1 Okwk
+Pn
+k=1 wk
+,
+(A1)
+where wk are the weights due to the bias potential, as in
+Eq. (12). In order to estimate the uncertainty we divide
+the data into M sub-sets or blocks, each containing an
+equal number of samples n/M. We then calculate the
+estimate ˆOi from each block, via a weighted average, and
+also the weight of the ith block
+Wi =
+i(n/M)
+X
+k=(i−1)(n/M)
+wk .
+(A2)
+In this way the total estimate can be obtained as the
+weighted average of the blocks,
+ˆO =
+PM
+i=1 Wi ˆOi
+PM
+i=1 Wi
+.
+(A3)
+Then according to the usual block average procedure we
+estimate the unbiased variance between the blocks, that
+in this case is a weighted variance:
+σ2
+O =
+Meﬀ
+Meﬀ−1
+PM
+i=1 Wi( ˆOi −ˆO)2
+PM
+i=1 Wi
+,
+(A4)
+where instead of the total number of blocks M, we use
+the eﬀective block size Meﬀ< M:
+Meﬀ=
+PM
+i=1 Wi
+2
+PM
+i=1 W 2
+i
+,
+(A5)
+that is the same as Eq. (13).
+The statistical error on
+the ˆO estimate is then σO/√Meﬀ. When the number of
+blocks M is small, or when the weight Wi are unbalanced,
+using M instead of Meﬀcan introduce a considerable un-
+derestimate of the real uncertainty.
+The usual block average procedure can then be car-
+ried out, repeating the analysis using diﬀerent number of
+blocks M and looking for a plateau in the error estimate.

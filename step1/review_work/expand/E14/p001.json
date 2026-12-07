@@ -1,0 +1,264 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 1,
+  "layout": "single_column",
+  "visual_anchor": "b000 bbox=(72.8,119.5,539.2,140.2) 横跨正文宽度居顶；b001 作者行次之；b024 为 (10.9,175.6,37.6,620.0) 的左侧窄竖条；b014 起摘要行 bbox 宽约 409 pt，无分栏。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "文章首页：标题、作者、†‡¶§ 单位块与邮箱脚注，其后为 Abstract。",
+   "b024 为旋转的 arXiv 侧边戳（flags=rotated_text），位于左缘，已在 ro=2 处插入。",
+   "摘要以逐行 segment 存放，b014/b016/b018/b021 行末连字符保留；b020 中 FeS2、MnO2 下标平排。",
+   "底部孤立数字 '1' 为印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "标题逐字为 'Orbital-resolved DFT+U for molecules and solids'，bbox=(72.8,119.5,539.2,140.2) 横跨正文宽度、ro=0 为页首块，无缺失或替换字符。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "作者行含 Macke、Timrov、Marzari、Colombi Ciacchi 四名与 ∗†‡§¶ 脚注符，符号与姓名同层输出，无字符丢失。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b024",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "flags=rotated_text，bbox=(10.9,175.6,37.6,620.0) 为左缘窄竖条；文本为 'arXiv:2312.13580v1  [cond-mat.mtrl-sci]  21 Dec 2023'，属 arXiv 侧边戳，不含正文知识内容。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b002",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单位行以 † 开头，逐字为 'Faculty of Production Engineering, Bremen Center for Computational Materials Science'，ro=3 紧随作者行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b003",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单位行续行 'and MAPEX Center for Materials and Processes, Hybrid Materials Interfaces Group,'，bbox x 范围 87.0–525.0 与 b002 同列。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b004",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单位行末行 'University of Bremen, Am Fallturm 1, 28359 Bremen, Germany'，邮编逐字 28359，居中 bbox 140.9–471.1 表明单位段结束。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b005",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "以 ‡ 开头的单位行 'Theory and Simulation of Materials (THEOS) and National Centre for Computational'，逐字无缺。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b006",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "glyph_map:´=重音符号置于元音前（´Ecole=École，F´ed´erale=Fédérale）"
+   ],
+   "table_ref": null,
+   "basis": "文本为 'Design and Discovery of Novel Materials (MARVEL), ´Ecole Polytechnique F´ed´erale de'，重音符号 U+00B4 置于元音之前，映射明确、无字母数字丢失。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b007",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单位行 'Lausanne, CH-1015 Lausanne, Switzerland'，bbox 196.1–415.9 居中收束，与 b006 同属 ‡ 单位块。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b008",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "以 ¶ 开头的单位行 'University of Bremen Excellence Chair, Bremen Center for Computational Materials'，逐字无缺。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b009",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单字 'Science' 接在 b008 之后，bbox=(287.2,376.5,324.8,388.5) 为同行标题的词尾行，属 ¶ 单位名称的一部分。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b010",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "以 § 开头的现地址行 'Present address: Laboratory for Materials Simulations (LMS), Paul Scherrer Institut'，逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b011",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "现地址续行 '(PSI), CH-5232 Villigen PSI, Switzerland'，bbox 198.6–413.4 居中，与 b010 同列。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b012",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'E-mail: emacke@uni-bremen.de'，属邮箱脚注，按 back_matter 排除；bbox y=460.0 位于单位块与摘要标题之间。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b013",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Abstract' 单项，bbox=(282.0,501.6,330.0,512.6) 居中，为摘要标题，ro=14 位于摘要正文之前。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "摘要首行 'We present an orbital-resolved extension of the Hubbard U correction to density-'，Hubbard U 与 DFT 术语逐字无误；行末连字符保留，下一段接 'functional'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'functional theory (DFT). Compared to the conventional shell-averaged approach, the'，DFT 缩写与 'shell-averaged' 逐字可读。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'prediction of energetic, electronic and structural properties is strongly improved, par-'，行末连字符保留，下一段接 'ticularly'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'ticularly for compounds characterized by both localized and hybridized states in the'，与 b016 的 par- 拼合后句义完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'Hubbard manifold. The numerical values of all Hubbard parameters are readily ob-'，行末连字符保留，下一段接 'tained'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'tained from linear-response calculations. The relevance of this more refined approach'，'linear-response' 连字符在段内完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "化学式 'FeS2' 与 'β-MnO2' 的化学计量数字以平排形式输出（FeS2、MnO2），β 字符保留，含义无歧义。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'as well as to six Fe(II) molecular complexes. Our findings indicate that a careful defini-'，'six Fe(II)' 与 'Fe(II)' 氧化态括号完整；行末连字符保留，下一段接 'tion'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'tion of Hubbard manifolds is indispensable for extending the applicability of DFT+U'，DFT+U 记号逐字无误。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p001:b023",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立数字 '1'，bbox=(303.1,740.5,308.9,752.5) 位于页面底部居中，为页码，按 page_artifact 排除。"
+  }
+ ]
+}

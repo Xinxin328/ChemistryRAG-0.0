@@ -1,0 +1,3384 @@
+{
+  "width": 612.0,
+  "height": 792.0,
+  "blocks": [
+    {
+      "source_block_index": 0,
+      "bbox": [
+        86.84087371826172,
+        72.84463500976562,
+        538.43359375,
+        84.81741333007812
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.84087371826172,
+            72.84463500976562,
+            538.43359375,
+            84.81741333007812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "We notice that this formulation has two major computational bottlenecks, that we intend",
+              "bbox": [
+                86.84087371826172,
+                72.84463500976562,
+                538.43359375,
+                84.81741333007812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.84087371826172,
+                81.81524658203125
+              ]
+            }
+          ],
+          "text": "We notice that this formulation has two major computational bottlenecks, that we intend"
+        }
+      ],
+      "raw_text": "We notice that this formulation has two major computational bottlenecks, that we intend"
+    },
+    {
+      "source_block_index": 1,
+      "bbox": [
+        71.88984680175781,
+        90.61898803710938,
+        538.3557739257812,
+        107.54214477539062
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            90.61898803710938,
+            538.3557739257812,
+            107.54214477539062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "to address in this work. First, the vector ",
+              "bbox": [
+                71.88984680175781,
+                90.61898803710938,
+                283.67730712890625,
+                105.74826049804688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                102.74609375
+              ]
+            },
+            {
+              "text": "¯",
+              "bbox": [
+                283.67730712890625,
+                90.61898803710938,
+                289.5381164550781,
+                102.59176635742188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                283.67730712890625,
+                99.589599609375
+              ]
+            },
+            {
+              "text": "k",
+              "bbox": [
+                282.8839416503906,
+                93.77548217773438,
+                290.1082763671875,
+                105.73629760742188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMIB10",
+              "flags": 22,
+              "origin": [
+                282.8839416503906,
+                102.74609375
+              ]
+            },
+            {
+              "text": "iα",
+              "bbox": [
+                290.1053161621094,
+                98.5595932006836,
+                298.4300231933594,
+                106.53343963623047
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                290.1053161621094,
+                104.53997802734375
+              ]
+            },
+            {
+              "text": " needs to be constructed for every force predic-",
+              "bbox": [
+                298.4300231933594,
+                93.77548217773438,
+                538.3557739257812,
+                107.54214477539062
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                298.4300231933594,
+                104.53997802734375
+              ]
+            }
+          ],
+          "text": "to address in this work. First, the vector ¯kiα needs to be constructed for every force predic-"
+        }
+      ],
+      "raw_text": "to address in this work. First, the vector ¯kiα needs to be constructed for every force predic-"
+    },
+    {
+      "source_block_index": 2,
+      "bbox": [
+        71.88981628417969,
+        111.55081176757812,
+        538.3724365234375,
+        128.47396850585938
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88981628417969,
+            111.55081176757812,
+            538.3724365234375,
+            128.47396850585938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "tion; for each atom, the evaluation of ",
+              "bbox": [
+                71.88981628417969,
+                111.55081176757812,
+                268.2430725097656,
+                126.68008422851562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88981628417969,
+                123.67791748046875
+              ]
+            },
+            {
+              "text": "¯",
+              "bbox": [
+                268.2430725097656,
+                111.55081176757812,
+                274.1038818359375,
+                123.52359008789062
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                268.2430725097656,
+                120.52142333984375
+              ]
+            },
+            {
+              "text": "k",
+              "bbox": [
+                267.44970703125,
+                114.70730590820312,
+                274.6740417480469,
+                126.66812133789062
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMIB10",
+              "flags": 22,
+              "origin": [
+                267.44970703125,
+                123.67791748046875
+              ]
+            },
+            {
+              "text": "iα",
+              "bbox": [
+                274.67010498046875,
+                119.49141693115234,
+                282.9947814941406,
+                127.46526336669922
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                274.67010498046875,
+                125.4718017578125
+              ]
+            },
+            {
+              "text": " requires the evaluation of the kernel between the",
+              "bbox": [
+                282.9947814941406,
+                114.70730590820312,
+                538.3724365234375,
+                128.47396850585938
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                282.9947814941406,
+                125.4718017578125
+              ]
+            }
+          ],
+          "text": "tion; for each atom, the evaluation of ¯kiα requires the evaluation of the kernel between the"
+        }
+      ],
+      "raw_text": "tion; for each atom, the evaluation of ¯kiα requires the evaluation of the kernel between the"
+    },
+    {
+      "source_block_index": 3,
+      "bbox": [
+        71.88984680175781,
+        135.63815307617188,
+        538.3638916015625,
+        149.40579223632812
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            135.63815307617188,
+            538.3638916015625,
+            149.40579223632812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "atomic environment and the entire training data set, i.e.",
+              "bbox": [
+                71.88984680175781,
+                135.63815307617188,
+                364.7864990234375,
+                147.61093139648438
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                144.6087646484375
+              ]
+            },
+            {
+              "text": " N",
+              "bbox": [
+                364.7864990234375,
+                135.63815307617188,
+                380.7518310546875,
+                147.59896850585938
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                364.7864990234375,
+                144.6087646484375
+              ]
+            },
+            {
+              "text": "T",
+              "bbox": [
+                380.7529296875,
+                140.42324829101562,
+                386.8688659667969,
+                148.3970947265625
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 4,
+              "origin": [
+                380.7529296875,
+                146.40362548828125
+              ]
+            },
+            {
+              "text": " calls to the Gaussian kernel.",
+              "bbox": [
+                386.8688659667969,
+                135.63815307617188,
+                538.3638916015625,
+                149.40579223632812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                386.8688659667969,
+                146.40362548828125
+              ]
+            }
+          ],
+          "text": "atomic environment and the entire training data set, i.e. NT calls to the Gaussian kernel."
+        }
+      ],
+      "raw_text": "atomic environment and the entire training data set, i.e. NT calls to the Gaussian kernel."
+    },
+    {
+      "source_block_index": 4,
+      "bbox": [
+        71.88981628417969,
+        153.41348266601562,
+        538.3837890625,
+        169.32794189453125
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88981628417969,
+            153.41348266601562,
+            538.3837890625,
+            169.32794189453125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "We discuss an approach to speed up the evaluation of ",
+              "bbox": [
+                71.88981628417969,
+                153.41348266601562,
+                342.5950012207031,
+                168.54275512695312
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88981628417969,
+                165.54058837890625
+              ]
+            },
+            {
+              "text": "¯",
+              "bbox": [
+                342.5950012207031,
+                153.41348266601562,
+                348.455810546875,
+                165.38626098632812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                342.5950012207031,
+                162.38409423828125
+              ]
+            },
+            {
+              "text": "k",
+              "bbox": [
+                341.8016052246094,
+                156.56997680664062,
+                349.02593994140625,
+                168.53079223632812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMIB10",
+              "flags": 22,
+              "origin": [
+                341.8016052246094,
+                165.54058837890625
+              ]
+            },
+            {
+              "text": "iα",
+              "bbox": [
+                349.0229797363281,
+                161.35409545898438,
+                357.3476867675781,
+                169.32794189453125
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                349.0229797363281,
+                167.33447265625
+              ]
+            },
+            {
+              "text": ". Second, every variance calculation",
+              "bbox": [
+                357.8471374511719,
+                156.56997680664062,
+                538.3837890625,
+                168.54275512695312
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                357.8471374511719,
+                165.54058837890625
+              ]
+            }
+          ],
+          "text": "We discuss an approach to speed up the evaluation of ¯kiα. Second, every variance calculation"
+        }
+      ],
+      "raw_text": "We discuss an approach to speed up the evaluation of ¯kiα. Second, every variance calculation"
+    },
+    {
+      "source_block_index": 5,
+      "bbox": [
+        71.88981628417969,
+        177.50082397460938,
+        538.4217529296875,
+        189.47360229492188
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88981628417969,
+            177.50082397460938,
+            538.4217529296875,
+            189.47360229492188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "requires a matrix-vector multiplication that is computationally expensive, and thus will be",
+              "bbox": [
+                71.88981628417969,
+                177.50082397460938,
+                538.4217529296875,
+                189.47360229492188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88981628417969,
+                186.471435546875
+              ]
+            }
+          ],
+          "text": "requires a matrix-vector multiplication that is computationally expensive, and thus will be"
+        }
+      ],
+      "raw_text": "requires a matrix-vector multiplication that is computationally expensive, and thus will be"
+    },
+    {
+      "source_block_index": 6,
+      "bbox": [
+        71.88981628417969,
+        198.43270874023438,
+        281.2631530761719,
+        210.40548706054688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88981628417969,
+            198.43270874023438,
+            281.2631530761719,
+            210.40548706054688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "further discussed in the",
+              "bbox": [
+                71.88981628417969,
+                198.43270874023438,
+                192.1199951171875,
+                210.40548706054688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88981628417969,
+                207.4033203125
+              ]
+            },
+            {
+              "text": " Methods",
+              "bbox": [
+                192.1199951171875,
+                198.43270874023438,
+                237.91793823242188,
+                210.40548706054688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMTI12",
+              "flags": 6,
+              "origin": [
+                192.1199951171875,
+                207.4033203125
+              ]
+            },
+            {
+              "text": " section.",
+              "bbox": [
+                237.91793823242188,
+                198.43270874023438,
+                281.2631530761719,
+                210.40548706054688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                237.91793823242188,
+                207.4033203125
+              ]
+            }
+          ],
+          "text": "further discussed in the Methods section."
+        }
+      ],
+      "raw_text": "further discussed in the Methods section."
+    },
+    {
+      "source_block_index": 7,
+      "bbox": [
+        86.8408432006836,
+        261.26177978515625,
+        197.47837829589844,
+        272.1759948730469
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.8408432006836,
+            261.26177978515625,
+            197.47837829589844,
+            272.1759948730469
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Mapped Force Field",
+              "bbox": [
+                86.8408432006836,
+                261.26177978515625,
+                197.47837829589844,
+                272.1759948730469
+              ],
+              "size": 10.914227485656738,
+              "font": "CMBX10",
+              "flags": 20,
+              "origin": [
+                86.8408432006836,
+                269.44744873046875
+              ]
+            }
+          ],
+          "text": "Mapped Force Field"
+        }
+      ],
+      "raw_text": "Mapped Force Field"
+    },
+    {
+      "source_block_index": 8,
+      "bbox": [
+        86.8408432006836,
+        298.4546813964844,
+        538.3735961914062,
+        310.4274597167969
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.8408432006836,
+            298.4546813964844,
+            538.3735961914062,
+            310.4274597167969
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "In GP regression, a kernel function is used to build weights that depend on the distance",
+              "bbox": [
+                86.8408432006836,
+                298.4546813964844,
+                538.3735961914062,
+                310.4274597167969
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.8408432006836,
+                307.42529296875
+              ]
+            }
+          ],
+          "text": "In GP regression, a kernel function is used to build weights that depend on the distance"
+        }
+      ],
+      "raw_text": "In GP regression, a kernel function is used to build weights that depend on the distance"
+    },
+    {
+      "source_block_index": 9,
+      "bbox": [
+        71.88981628417969,
+        319.385498046875,
+        538.4815063476562,
+        331.3582763671875
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88981628417969,
+            319.385498046875,
+            538.4815063476562,
+            331.3582763671875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "from training data: training data that are similar to the test data contribute with a larger",
+              "bbox": [
+                71.88981628417969,
+                319.385498046875,
+                538.4815063476562,
+                331.3582763671875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88981628417969,
+                328.3561096191406
+              ]
+            }
+          ],
+          "text": "from training data: training data that are similar to the test data contribute with a larger"
+        }
+      ],
+      "raw_text": "from training data: training data that are similar to the test data contribute with a larger"
+    },
+    {
+      "source_block_index": 10,
+      "bbox": [
+        71.88981628417969,
+        340.3173522949219,
+        538.421630859375,
+        352.2901306152344
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88981628417969,
+            340.3173522949219,
+            538.421630859375,
+            352.2901306152344
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "weight, and vice versa, dissimilar training data contributes less. To make a prediction on a",
+              "bbox": [
+                71.88981628417969,
+                340.3173522949219,
+                538.421630859375,
+                352.2901306152344
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88981628417969,
+                349.2879638671875
+              ]
+            }
+          ],
+          "text": "weight, and vice versa, dissimilar training data contributes less. To make a prediction on a"
+        }
+      ],
+      "raw_text": "weight, and vice versa, dissimilar training data contributes less. To make a prediction on a"
+    },
+    {
+      "source_block_index": 11,
+      "bbox": [
+        71.88981628417969,
+        361.2491760253906,
+        538.4214477539062,
+        373.2219543457031
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88981628417969,
+            361.2491760253906,
+            538.4214477539062,
+            373.2219543457031
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "data point (force on an atom in its local environment), the GP regression model requires the",
+              "bbox": [
+                71.88981628417969,
+                361.2491760253906,
+                538.4214477539062,
+                373.2219543457031
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88981628417969,
+                370.21978759765625
+              ]
+            }
+          ],
+          "text": "data point (force on an atom in its local environment), the GP regression model requires the"
+        }
+      ],
+      "raw_text": "data point (force on an atom in its local environment), the GP regression model requires the"
+    },
+    {
+      "source_block_index": 12,
+      "bbox": [
+        71.88981628417969,
+        382.17999267578125,
+        538.3753051757812,
+        395.9466247558594
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88981628417969,
+            382.17999267578125,
+            538.3753051757812,
+            395.9466247558594
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "evaluation of the kernel between such point and all the",
+              "bbox": [
+                71.88981628417969,
+                382.17999267578125,
+                348.2445373535156,
+                394.15277099609375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88981628417969,
+                391.1506042480469
+              ]
+            },
+            {
+              "text": " N",
+              "bbox": [
+                348.2445373535156,
+                382.17999267578125,
+                360.88946533203125,
+                394.14080810546875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                348.2445373535156,
+                391.1506042480469
+              ]
+            },
+            {
+              "text": "T",
+              "bbox": [
+                360.89056396484375,
+                386.9640808105469,
+                367.0065002441406,
+                394.93792724609375
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 4,
+              "origin": [
+                360.89056396484375,
+                392.9444580078125
+              ]
+            },
+            {
+              "text": " training set data points. The GP",
+              "bbox": [
+                367.0065002441406,
+                382.17999267578125,
+                538.3753051757812,
+                395.9466247558594
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                367.0065002441406,
+                392.9444580078125
+              ]
+            }
+          ],
+          "text": "evaluation of the kernel between such point and all the NT training set data points. The GP"
+        }
+      ],
+      "raw_text": "evaluation of the kernel between such point and all the NT training set data points. The GP"
+    },
+    {
+      "source_block_index": 13,
+      "bbox": [
+        71.88981628417969,
+        403.11181640625,
+        538.40966796875,
+        415.0845947265625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88981628417969,
+            403.11181640625,
+            538.40966796875,
+            415.0845947265625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "mean prediction is a weighted average of the training labels, using the distances as measured",
+              "bbox": [
+                71.88981628417969,
+                403.11181640625,
+                538.40966796875,
+                415.0845947265625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88981628417969,
+                412.0824279785156
+              ]
+            }
+          ],
+          "text": "mean prediction is a weighted average of the training labels, using the distances as measured"
+        }
+      ],
+      "raw_text": "mean prediction is a weighted average of the training labels, using the distances as measured"
+    },
+    {
+      "source_block_index": 14,
+      "bbox": [
+        71.88981628417969,
+        424.0426330566406,
+        538.376220703125,
+        436.0154113769531
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88981628417969,
+            424.0426330566406,
+            538.376220703125,
+            436.0154113769531
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "by the kernel function as",
+              "bbox": [
+                71.88981628417969,
+                424.0426330566406,
+                196.72491455078125,
+                436.0154113769531
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88981628417969,
+                433.01324462890625
+              ]
+            },
+            {
+              "text": " weights",
+              "bbox": [
+                196.72491455078125,
+                424.0426330566406,
+                236.79652404785156,
+                436.0154113769531
+              ],
+              "size": 11.960819244384766,
+              "font": "CMTI12",
+              "flags": 6,
+              "origin": [
+                196.72491455078125,
+                433.01324462890625
+              ]
+            },
+            {
+              "text": ". In Eq. 11, we notice that the predictive mean requires the",
+              "bbox": [
+                236.79629516601562,
+                424.0426330566406,
+                538.376220703125,
+                436.0154113769531
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                236.79629516601562,
+                433.01324462890625
+              ]
+            }
+          ],
+          "text": "by the kernel function as weights. In Eq. 11, we notice that the predictive mean requires the"
+        }
+      ],
+      "raw_text": "by the kernel function as weights. In Eq. 11, we notice that the predictive mean requires the"
+    },
+    {
+      "source_block_index": 15,
+      "bbox": [
+        71.88983154296875,
+        441.8179931640625,
+        538.39208984375,
+        457.7323913574219
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88983154296875,
+            441.8179931640625,
+            538.39208984375,
+            457.7323913574219
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "evaluation of a 3",
+              "bbox": [
+                71.88983154296875,
+                444.9744873046875,
+                155.79498291015625,
+                456.947265625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88983154296875,
+                453.9450988769531
+              ]
+            },
+            {
+              "text": "N",
+              "bbox": [
+                155.76724243164062,
+                444.9744873046875,
+                165.14453125,
+                456.935302734375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                155.76724243164062,
+                453.9450988769531
+              ]
+            },
+            {
+              "text": "T",
+              "bbox": [
+                165.1456298828125,
+                449.758544921875,
+                171.26156616210938,
+                457.7323913574219
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 4,
+              "origin": [
+                165.1456298828125,
+                455.7389221191406
+              ]
+            },
+            {
+              "text": "-dimensional vector ",
+              "bbox": [
+                171.7627410888672,
+                441.8179931640625,
+                275.1692810058594,
+                456.947265625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                171.7627410888672,
+                453.9450988769531
+              ]
+            },
+            {
+              "text": "¯",
+              "bbox": [
+                275.1692810058594,
+                441.8179931640625,
+                281.03009033203125,
+                453.790771484375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                275.1692810058594,
+                450.7886047363281
+              ]
+            },
+            {
+              "text": "k",
+              "bbox": [
+                274.37591552734375,
+                444.9744873046875,
+                281.6002502441406,
+                456.935302734375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMIB10",
+              "flags": 22,
+              "origin": [
+                274.37591552734375,
+                453.9450988769531
+              ]
+            },
+            {
+              "text": "iα",
+              "bbox": [
+                281.5963134765625,
+                449.758544921875,
+                289.9210205078125,
+                457.7323913574219
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                281.5963134765625,
+                455.7389221191406
+              ]
+            },
+            {
+              "text": ", which quantitatively weighs the contribution to",
+              "bbox": [
+                290.42047119140625,
+                444.9744873046875,
+                538.39208984375,
+                456.947265625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                290.42047119140625,
+                453.9450988769531
+              ]
+            }
+          ],
+          "text": "evaluation of a 3NT-dimensional vector ¯kiα, which quantitatively weighs the contribution to"
+        }
+      ],
+      "raw_text": "evaluation of a 3NT-dimensional vector ¯kiα, which quantitatively weighs the contribution to"
+    },
+    {
+      "source_block_index": 16,
+      "bbox": [
+        71.88983154296875,
+        465.9053039550781,
+        490.3842468261719,
+        479.6729431152344
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88983154296875,
+            465.9053039550781,
+            490.3842468261719,
+            479.6729431152344
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the test atomic environment",
+              "bbox": [
+                71.88983154296875,
+                465.9053039550781,
+                216.73538208007812,
+                477.8780822753906
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88983154296875,
+                474.87591552734375
+              ]
+            },
+            {
+              "text": " ρ",
+              "bbox": [
+                216.73538208007812,
+                465.9053039550781,
+                226.66592407226562,
+                477.8661193847656
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                216.73538208007812,
+                474.87591552734375
+              ]
+            },
+            {
+              "text": "i",
+              "bbox": [
+                226.6665496826172,
+                470.6903991699219,
+                229.55308532714844,
+                478.66424560546875
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                226.6665496826172,
+                476.6707763671875
+              ]
+            },
+            {
+              "text": " coming from the training atomic environments",
+              "bbox": [
+                229.55308532714844,
+                465.9053039550781,
+                472.8464660644531,
+                479.6729431152344
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                229.55308532714844,
+                476.6707763671875
+              ]
+            },
+            {
+              "text": " ρ",
+              "bbox": [
+                472.8464660644531,
+                465.9053039550781,
+                482.7462158203125,
+                477.8661193847656
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                472.8464660644531,
+                474.87591552734375
+              ]
+            },
+            {
+              "text": "j",
+              "bbox": [
+                482.746826171875,
+                470.6903991699219,
+                486.1755676269531,
+                478.66424560546875
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                482.746826171875,
+                476.6707763671875
+              ]
+            },
+            {
+              "text": ".",
+              "bbox": [
+                487.1308898925781,
+                465.9053039550781,
+                490.3842468261719,
+                477.8780822753906
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                487.1308898925781,
+                474.87591552734375
+              ]
+            }
+          ],
+          "text": "the test atomic environment ρi coming from the training atomic environments ρj."
+        }
+      ],
+      "raw_text": "the test atomic environment ρi coming from the training atomic environments ρj."
+    },
+    {
+      "source_block_index": 17,
+      "bbox": [
+        86.8408432006836,
+        489.7034606933594,
+        538.3695068359375,
+        501.6762390136719
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.8408432006836,
+            489.7034606933594,
+            538.3695068359375,
+            501.6762390136719
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "In the following discussion, we consider a speciﬁc subset size",
+              "bbox": [
+                86.8408432006836,
+                489.7034606933594,
+                393.85113525390625,
+                501.6762390136719
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.8408432006836,
+                498.674072265625
+              ]
+            },
+            {
+              "text": " n",
+              "bbox": [
+                393.85113525390625,
+                489.7034606933594,
+                404.4388122558594,
+                501.6642761230469
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                393.85113525390625,
+                498.674072265625
+              ]
+            },
+            {
+              "text": ", capturing",
+              "bbox": [
+                404.43304443359375,
+                489.7034606933594,
+                460.1345520019531,
+                501.6762390136719
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                404.43304443359375,
+                498.674072265625
+              ]
+            },
+            {
+              "text": " n",
+              "bbox": [
+                460.1345520019531,
+                489.7034606933594,
+                470.7009582519531,
+                501.6642761230469
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                460.1345520019531,
+                498.674072265625
+              ]
+            },
+            {
+              "text": "-body atomic",
+              "bbox": [
+                470.6951904296875,
+                489.7034606933594,
+                538.3695068359375,
+                501.6762390136719
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                470.6951904296875,
+                498.674072265625
+              ]
+            }
+          ],
+          "text": "In the following discussion, we consider a speciﬁc subset size n, capturing n-body atomic"
+        }
+      ],
+      "raw_text": "In the following discussion, we consider a speciﬁc subset size n, capturing n-body atomic"
+    },
+    {
+      "source_block_index": 18,
+      "bbox": [
+        71.88981628417969,
+        507.4788513183594,
+        538.3778076171875,
+        525.9386596679688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88981628417969,
+            507.4788513183594,
+            236.89700317382812,
+            522.6080932617188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structure information, i.e. (",
+              "bbox": [
+                71.88981628417969,
+                510.6353454589844,
+                218.69692993164062,
+                522.6080932617188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88981628417969,
+                519.60595703125
+              ]
+            },
+            {
+              "text": "¯",
+              "bbox": [
+                218.99392700195312,
+                507.4788513183594,
+                224.854736328125,
+                519.4515991210938
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                218.99392700195312,
+                516.449462890625
+              ]
+            },
+            {
+              "text": "k",
+              "bbox": [
+                218.67579650878906,
+                510.6353454589844,
+                224.76385498046875,
+                522.59619140625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                218.67579650878906,
+                519.60595703125
+              ]
+            },
+            {
+              "text": "(",
+              "bbox": [
+                225.16783142089844,
+                507.5116882324219,
+                228.46102905273438,
+                515.4855346679688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 5,
+              "origin": [
+                225.16783142089844,
+                513.4920654296875
+              ]
+            },
+            {
+              "text": "n",
+              "bbox": [
+                228.46339416503906,
+                507.5116882324219,
+                233.6065216064453,
+                515.4855346679688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 7,
+              "origin": [
+                228.46339416503906,
+                513.4920654296875
+              ]
+            },
+            {
+              "text": ")",
+              "bbox": [
+                233.6038055419922,
+                507.5116882324219,
+                236.89700317382812,
+                515.4855346679688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 5,
+              "origin": [
+                233.6038055419922,
+                513.4920654296875
+              ]
+            }
+          ],
+          "text": "structure information, i.e. (¯k(n)"
+        },
+        {
+          "bbox": [
+            224.76666259765625,
+            507.5116882324219,
+            288.85040283203125,
+            525.6725463867188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "iα",
+              "bbox": [
+                224.76666259765625,
+                516.6900024414062,
+                233.09136962890625,
+                524.6638793945312
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                224.76666259765625,
+                522.67041015625
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                233.09136962890625,
+                510.6353454589844,
+                237.39659118652344,
+                525.6725463867188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                233.09136962890625,
+                522.67041015625
+              ]
+            },
+            {
+              "text": ")",
+              "bbox": [
+                237.39659118652344,
+                510.6353454589844,
+                241.9536590576172,
+                522.6080932617188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                237.39659118652344,
+                519.60595703125
+              ]
+            },
+            {
+              "text": "jβ",
+              "bbox": [
+                241.95172119140625,
+                515.4193725585938,
+                250.59536743164062,
+                523.3932495117188
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 7,
+              "origin": [
+                241.95172119140625,
+                521.3997802734375
+              ]
+            },
+            {
+              "text": " =",
+              "bbox": [
+                250.59536743164062,
+                510.6353454589844,
+                265.6236877441406,
+                524.4019165039062
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                250.59536743164062,
+                521.3997802734375
+              ]
+            },
+            {
+              "text": " k",
+              "bbox": [
+                265.6236877441406,
+                510.6353454589844,
+                276.7172546386719,
+                522.59619140625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 7,
+              "origin": [
+                265.6236877441406,
+                519.60595703125
+              ]
+            },
+            {
+              "text": "(",
+              "bbox": [
+                277.12225341796875,
+                507.5116882324219,
+                280.41546630859375,
+                515.4855346679688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 5,
+              "origin": [
+                277.12225341796875,
+                513.4920654296875
+              ]
+            },
+            {
+              "text": "n",
+              "bbox": [
+                280.4167785644531,
+                507.5116882324219,
+                285.5599060058594,
+                515.4855346679688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 7,
+              "origin": [
+                280.4167785644531,
+                513.4920654296875
+              ]
+            },
+            {
+              "text": ")",
+              "bbox": [
+                285.55718994140625,
+                507.5116882324219,
+                288.85040283203125,
+                515.4855346679688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 5,
+              "origin": [
+                285.55718994140625,
+                513.4920654296875
+              ]
+            }
+          ],
+          "text": "iα )jβ = k(n)"
+        },
+        {
+          "bbox": [
+            276.72003173828125,
+            507.5116882324219,
+            311.67413330078125,
+            525.9386596679688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "αβ",
+              "bbox": [
+                276.72003173828125,
+                516.9561157226562,
+                286.9106140136719,
+                524.9299926757812
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                276.72003173828125,
+                522.9365234375
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                286.9106140136719,
+                510.6353454589844,
+                289.3509826660156,
+                525.9386596679688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                286.9106140136719,
+                522.9365234375
+              ]
+            },
+            {
+              "text": "(",
+              "bbox": [
+                289.3509826660156,
+                510.6353454589844,
+                293.9080505371094,
+                522.6080932617188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                289.3509826660156,
+                519.60595703125
+              ]
+            },
+            {
+              "text": "ρ",
+              "bbox": [
+                293.9051208496094,
+                510.6353454589844,
+                299.9453430175781,
+                522.59619140625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 7,
+              "origin": [
+                293.9051208496094,
+                519.60595703125
+              ]
+            },
+            {
+              "text": "(",
+              "bbox": [
+                299.9459533691406,
+                507.5116882324219,
+                303.2391662597656,
+                515.4855346679688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 5,
+              "origin": [
+                299.9459533691406,
+                513.4920654296875
+              ]
+            },
+            {
+              "text": "n",
+              "bbox": [
+                303.2405090332031,
+                507.5116882324219,
+                308.3836364746094,
+                515.4855346679688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 7,
+              "origin": [
+                303.2405090332031,
+                513.4920654296875
+              ]
+            },
+            {
+              "text": ")",
+              "bbox": [
+                308.38092041015625,
+                507.5116882324219,
+                311.67413330078125,
+                515.4855346679688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 5,
+              "origin": [
+                308.38092041015625,
+                513.4920654296875
+              ]
+            }
+          ],
+          "text": "αβ (ρ(n)"
+        },
+        {
+          "bbox": [
+            299.9459533691406,
+            507.5116882324219,
+            335.190185546875,
+            525.66064453125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "i",
+              "bbox": [
+                299.9459533691406,
+                516.6900024414062,
+                302.8324890136719,
+                524.6638793945312
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                299.9459533691406,
+                522.67041015625
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                302.8324890136719,
+                510.6353454589844,
+                312.1746826171875,
+                525.66064453125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                302.8324890136719,
+                522.67041015625
+              ]
+            },
+            {
+              "text": ", ρ",
+              "bbox": [
+                312.1746826171875,
+                510.6353454589844,
+                323.4656982421875,
+                522.59619140625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 7,
+              "origin": [
+                312.1746826171875,
+                519.60595703125
+              ]
+            },
+            {
+              "text": "(",
+              "bbox": [
+                323.46099853515625,
+                507.5116882324219,
+                326.75421142578125,
+                515.4855346679688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 5,
+              "origin": [
+                323.46099853515625,
+                513.4920654296875
+              ]
+            },
+            {
+              "text": "n",
+              "bbox": [
+                326.7565612792969,
+                507.5116882324219,
+                331.8996887207031,
+                515.4855346679688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 7,
+              "origin": [
+                326.7565612792969,
+                513.4920654296875
+              ]
+            },
+            {
+              "text": ")",
+              "bbox": [
+                331.89697265625,
+                507.5116882324219,
+                335.190185546875,
+                515.4855346679688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 5,
+              "origin": [
+                331.89697265625,
+                513.4920654296875
+              ]
+            }
+          ],
+          "text": "i , ρ(n)"
+        },
+        {
+          "bbox": [
+            323.46099853515625,
+            510.6354064941406,
+            538.3778076171875,
+            525.6725463867188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "j",
+              "bbox": [
+                323.46099853515625,
+                516.6900024414062,
+                326.8897399902344,
+                524.6638793945312
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                323.46099853515625,
+                522.67041015625
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                326.8897399902344,
+                510.6354064941406,
+                335.6897277832031,
+                525.6725463867188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                326.8897399902344,
+                522.67041015625
+              ]
+            },
+            {
+              "text": ") without loss of generality. The same",
+              "bbox": [
+                335.6897277832031,
+                510.6354064941406,
+                538.3778076171875,
+                522.608154296875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                335.6897277832031,
+                519.6060180664062
+              ]
+            }
+          ],
+          "text": "j ) without loss of generality. The same"
+        }
+      ],
+      "raw_text": "structure information, i.e. (¯k(n)\niα )jβ = k(n)\nαβ (ρ(n)\ni , ρ(n)\nj ) without loss of generality. The same"
+    },
+    {
+      "source_block_index": 19,
+      "bbox": [
+        71.88981628417969,
+        531.5662231445312,
+        538.3627319335938,
+        543.5390014648438
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88981628417969,
+            531.5662231445312,
+            538.3627319335938,
+            543.5390014648438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "treatment below can be implemented on each",
+              "bbox": [
+                71.88981628417969,
+                531.5662231445312,
+                304.3484191894531,
+                543.5390014648438
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88981628417969,
+                540.536865234375
+              ]
+            },
+            {
+              "text": " n",
+              "bbox": [
+                304.3484191894531,
+                531.5662231445312,
+                315.1588439941406,
+                543.527099609375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                304.3484191894531,
+                540.536865234375
+              ]
+            },
+            {
+              "text": " and summed over the mappings of all “",
+              "bbox": [
+                315.1588439941406,
+                531.5662231445312,
+                520.9224243164062,
+                543.5390014648438
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                315.1588439941406,
+                540.536865234375
+              ]
+            },
+            {
+              "text": "n",
+              "bbox": [
+                520.894775390625,
+                531.5662231445312,
+                527.891845703125,
+                543.527099609375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                520.894775390625,
+                540.536865234375
+              ]
+            },
+            {
+              "text": "”s",
+              "bbox": [
+                527.8850708007812,
+                531.5662231445312,
+                538.3627319335938,
+                543.5390014648438
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                527.8850708007812,
+                540.536865234375
+              ]
+            }
+          ],
+          "text": "treatment below can be implemented on each n and summed over the mappings of all “n”s"
+        }
+      ],
+      "raw_text": "treatment below can be implemented on each n and summed over the mappings of all “n”s"
+    },
+    {
+      "source_block_index": 20,
+      "bbox": [
+        71.88978576660156,
+        552.498046875,
+        476.53643798828125,
+        564.4708251953125
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88978576660156,
+            552.498046875,
+            476.53643798828125,
+            564.4708251953125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "to get the ﬁnal prediction if we are using a kernel function of the form of Eq.5.",
+              "bbox": [
+                71.88978576660156,
+                552.498046875,
+                476.53643798828125,
+                564.4708251953125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88978576660156,
+                561.4686889648438
+              ]
+            }
+          ],
+          "text": "to get the ﬁnal prediction if we are using a kernel function of the form of Eq.5."
+        }
+      ],
+      "raw_text": "to get the ﬁnal prediction if we are using a kernel function of the form of Eq.5."
+    },
+    {
+      "source_block_index": 21,
+      "bbox": [
+        86.84081268310547,
+        576.2962036132812,
+        538.4215698242188,
+        588.2689819335938
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.84081268310547,
+            576.2962036132812,
+            538.4215698242188,
+            588.2689819335938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Starting with the idea introduced in Ref. [34], the kernel deﬁnition (Eq.6) allows us to",
+              "bbox": [
+                86.84081268310547,
+                576.2962036132812,
+                538.4215698242188,
+                588.2689819335938
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.84081268310547,
+                585.266845703125
+              ]
+            }
+          ],
+          "text": "Starting with the idea introduced in Ref. [34], the kernel deﬁnition (Eq.6) allows us to"
+        }
+      ],
+      "raw_text": "Starting with the idea introduced in Ref. [34], the kernel deﬁnition (Eq.6) allows us to"
+    },
+    {
+      "source_block_index": 22,
+      "bbox": [
+        71.88978576660156,
+        597.22705078125,
+        538.3740844726562,
+        609.1998291015625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88978576660156,
+            597.22705078125,
+            538.3740844726562,
+            609.1998291015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "decompose the force prediction into contributions from",
+              "bbox": [
+                71.88978576660156,
+                597.22705078125,
+                355.7441101074219,
+                609.1998291015625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88978576660156,
+                606.1976928710938
+              ]
+            },
+            {
+              "text": " n",
+              "bbox": [
+                355.7441101074219,
+                597.22705078125,
+                366.9931945800781,
+                609.1879272460938
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                355.7441101074219,
+                606.1976928710938
+              ]
+            },
+            {
+              "text": "-atom subsets, and to decompose",
+              "bbox": [
+                366.9874267578125,
+                597.22705078125,
+                538.3740844726562,
+                609.1998291015625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                366.9874267578125,
+                606.1976928710938
+              ]
+            }
+          ],
+          "text": "decompose the force prediction into contributions from n-atom subsets, and to decompose"
+        }
+      ],
+      "raw_text": "decompose the force prediction into contributions from n-atom subsets, and to decompose"
+    },
+    {
+      "source_block_index": 23,
+      "bbox": [
+        71.88978576660156,
+        618.1588745117188,
+        383.3760681152344,
+        630.1316528320312
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88978576660156,
+            618.1588745117188,
+            383.3760681152344,
+            630.1316528320312
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the variance into contributions from pairs of",
+              "bbox": [
+                71.88978576660156,
+                618.1588745117188,
+                298.8105163574219,
+                630.1316528320312
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88978576660156,
+                627.1295166015625
+              ]
+            },
+            {
+              "text": " n",
+              "bbox": [
+                298.8105163574219,
+                618.1588745117188,
+                309.66827392578125,
+                630.1197509765625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                298.8105163574219,
+                627.1295166015625
+              ]
+            },
+            {
+              "text": "-atom subsets.",
+              "bbox": [
+                309.6614685058594,
+                618.1588745117188,
+                383.3760681152344,
+                630.1316528320312
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                309.6614685058594,
+                627.1295166015625
+              ]
+            }
+          ],
+          "text": "the variance into contributions from pairs of n-atom subsets."
+        }
+      ],
+      "raw_text": "the variance into contributions from pairs of n-atom subsets."
+    },
+    {
+      "source_block_index": 24,
+      "bbox": [
+        86.84081268310547,
+        641.9560546875,
+        538.3612670898438,
+        655.7236938476562
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.84081268310547,
+            641.9560546875,
+            538.3612670898438,
+            655.7236938476562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "To see this, we ﬁrst note that the kernel vector of atomic environments",
+              "bbox": [
+                86.84081268310547,
+                641.9560546875,
+                448.3684997558594,
+                653.9288330078125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.84081268310547,
+                650.9266967773438
+              ]
+            },
+            {
+              "text": " ρ",
+              "bbox": [
+                448.3684997558594,
+                641.9560546875,
+                458.0185546875,
+                653.9169311523438
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                448.3684997558594,
+                650.9266967773438
+              ]
+            },
+            {
+              "text": "i",
+              "bbox": [
+                458.0191650390625,
+                646.7411499023438,
+                460.90570068359375,
+                654.7150268554688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                458.0191650390625,
+                652.7215576171875
+              ]
+            },
+            {
+              "text": " can be decom-",
+              "bbox": [
+                460.90570068359375,
+                641.9560546875,
+                538.3612670898438,
+                655.7236938476562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                460.90570068359375,
+                652.7215576171875
+              ]
+            }
+          ],
+          "text": "To see this, we ﬁrst note that the kernel vector of atomic environments ρi can be decom-"
+        }
+      ],
+      "raw_text": "To see this, we ﬁrst note that the kernel vector of atomic environments ρi can be decom-"
+    },
+    {
+      "source_block_index": 25,
+      "bbox": [
+        71.88978576660156,
+        662.8878784179688,
+        538.3549194335938,
+        675.6458740234375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88978576660156,
+            662.8878784179688,
+            538.3549194335938,
+            675.6458740234375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "posed into the kernel of all the",
+              "bbox": [
+                71.88978576660156,
+                662.8878784179688,
+                230.45440673828125,
+                674.8606567382812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88978576660156,
+                671.8585205078125
+              ]
+            },
+            {
+              "text": " n",
+              "bbox": [
+                230.45440673828125,
+                662.8878784179688,
+                241.56629943847656,
+                674.8487548828125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                230.45440673828125,
+                671.8585205078125
+              ]
+            },
+            {
+              "text": "-atom subsets in",
+              "bbox": [
+                241.5605010986328,
+                662.8878784179688,
+                326.13543701171875,
+                674.8606567382812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                241.5605010986328,
+                671.8585205078125
+              ]
+            },
+            {
+              "text": " ρ",
+              "bbox": [
+                326.13543701171875,
+                662.8878784179688,
+                336.30938720703125,
+                674.8487548828125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                326.13543701171875,
+                671.8585205078125
+              ]
+            },
+            {
+              "text": "i",
+              "bbox": [
+                336.30999755859375,
+                667.6719970703125,
+                339.196533203125,
+                675.6458740234375
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                336.30999755859375,
+                673.6524047851562
+              ]
+            },
+            {
+              "text": ", and the kernel of an",
+              "bbox": [
+                339.6925964355469,
+                662.8878784179688,
+                451.1794128417969,
+                674.8606567382812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                339.6925964355469,
+                671.8585205078125
+              ]
+            },
+            {
+              "text": " n",
+              "bbox": [
+                451.1794128417969,
+                662.8878784179688,
+                462.2889404296875,
+                674.8487548828125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                451.1794128417969,
+                671.8585205078125
+              ]
+            },
+            {
+              "text": "-atom subset",
+              "bbox": [
+                462.28216552734375,
+                662.8878784179688,
+                528.353759765625,
+                674.8606567382812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                462.28216552734375,
+                671.8585205078125
+              ]
+            },
+            {
+              "text": " p",
+              "bbox": [
+                528.353759765625,
+                662.8878784179688,
+                538.3549194335938,
+                674.8487548828125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                528.353759765625,
+                671.8585205078125
+              ]
+            }
+          ],
+          "text": "posed into the kernel of all the n-atom subsets in ρi, and the kernel of an n-atom subset p"
+        }
+      ],
+      "raw_text": "posed into the kernel of all the n-atom subsets in ρi, and the kernel of an n-atom subset p"
+    },
+    {
+      "source_block_index": 26,
+      "bbox": [
+        71.88975524902344,
+        683.5206909179688,
+        538.3897094726562,
+        704.272705078125
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88975524902344,
+            683.5206909179688,
+            538.3897094726562,
+            704.272705078125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "can be further decomposed into the contributions from all the",
+              "bbox": [
+                71.88975524902344,
+                683.8197021484375,
+                386.11248779296875,
+                695.79248046875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88975524902344,
+                692.7903442382812
+              ]
+            },
+            {
+              "text": " n",
+              "bbox": [
+                386.11248779296875,
+                683.8197021484375,
+                396.5970764160156,
+                695.7805786132812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                386.11248779296875,
+                692.7903442382812
+              ]
+            },
+            {
+              "text": " −",
+              "bbox": [
+                396.5970764160156,
+                683.5206909179688,
+                407.7716979980469,
+                704.272705078125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMSY10",
+              "flags": 6,
+              "origin": [
+                396.5970764160156,
+                692.7903442382812
+              ]
+            },
+            {
+              "text": "1 neighbor atoms (except",
+              "bbox": [
+                409.6434326171875,
+                683.8197021484375,
+                538.3897094726562,
+                695.79248046875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                409.6434326171875,
+                692.7903442382812
+              ]
+            }
+          ],
+          "text": "can be further decomposed into the contributions from all the n −1 neighbor atoms (except"
+        }
+      ],
+      "raw_text": "can be further decomposed into the contributions from all the n −1 neighbor atoms (except"
+    },
+    {
+      "source_block_index": 27,
+      "bbox": [
+        71.88975524902344,
+        700.4105224609375,
+        538.3671875,
+        725.2035522460938
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88975524902344,
+            703.4007568359375,
+            254.4898681640625,
+            716.7233276367188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "for the center atom",
+              "bbox": [
+                71.88975524902344,
+                704.7505493164062,
+                168.6647491455078,
+                716.7233276367188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88975524902344,
+                713.72119140625
+              ]
+            },
+            {
+              "text": " i",
+              "bbox": [
+                168.6647491455078,
+                704.7505493164062,
+                175.82862854003906,
+                716.71142578125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                168.6647491455078,
+                713.72119140625
+              ]
+            },
+            {
+              "text": "). We denote",
+              "bbox": [
+                175.82958984375,
+                704.7505493164062,
+                241.88922119140625,
+                716.7233276367188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                175.82958984375,
+                713.72119140625
+              ]
+            },
+            {
+              "text": " r",
+              "bbox": [
+                241.88922119140625,
+                704.7505493164062,
+                250.5811004638672,
+                716.7233276367188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMBX12",
+              "flags": 20,
+              "origin": [
+                241.88922119140625,
+                713.72119140625
+              ]
+            },
+            {
+              "text": "s",
+              "bbox": [
+                250.57470703125,
+                703.4007568359375,
+                254.4898681640625,
+                711.3746337890625
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 7,
+              "origin": [
+                250.57470703125,
+                709.3811645507812
+              ]
+            }
+          ],
+          "text": "for the center atom i). We denote rs"
+        },
+        {
+          "bbox": [
+            250.57470703125,
+            700.4105224609375,
+            538.3671875,
+            725.2035522460938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "p",
+              "bbox": [
+                250.57470703125,
+                710.6981811523438,
+                254.84071350097656,
+                718.6720581054688
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                250.57470703125,
+                716.6785888671875
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                254.84071350097656,
+                704.7505493164062,
+                258.66046142578125,
+                719.6807250976562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                254.84071350097656,
+                716.6785888671875
+              ]
+            },
+            {
+              "text": ":=",
+              "bbox": [
+                258.66046142578125,
+                704.7505493164062,
+                271.0279235839844,
+                716.7233276367188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                258.66046142578125,
+                713.72119140625
+              ]
+            },
+            {
+              "text": " R",
+              "bbox": [
+                271.0279235839844,
+                704.7505493164062,
+                284.3799743652344,
+                716.7233276367188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMBX12",
+              "flags": 21,
+              "origin": [
+                271.0279235839844,
+                713.72119140625
+              ]
+            },
+            {
+              "text": "s",
+              "bbox": [
+                284.3815612792969,
+                703.4007568359375,
+                288.2967224121094,
+                711.3746337890625
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 7,
+              "origin": [
+                284.3815612792969,
+                709.3811645507812
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                289.9962158203125,
+                704.4515380859375,
+                299.3017272949219,
+                725.2035522460938
+              ],
+              "size": 11.960819244384766,
+              "font": "CMSY10",
+              "flags": 7,
+              "origin": [
+                289.9962158203125,
+                713.72119140625
+              ]
+            },
+            {
+              "text": "R",
+              "bbox": [
+                300.4991149902344,
+                704.7505493164062,
+                310.53424072265625,
+                716.7233276367188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMBX12",
+              "flags": 21,
+              "origin": [
+                300.4991149902344,
+                713.72119140625
+              ]
+            },
+            {
+              "text": "i",
+              "bbox": [
+                310.5358581542969,
+                703.4007568359375,
+                313.4223937988281,
+                711.3746337890625
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 7,
+              "origin": [
+                310.5358581542969,
+                709.3811645507812
+              ]
+            },
+            {
+              "text": " as a bond in",
+              "bbox": [
+                313.4223937988281,
+                700.4105224609375,
+                378.4789733886719,
+                716.7233276367188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                313.4223937988281,
+                709.3811645507812
+              ]
+            },
+            {
+              "text": " p",
+              "bbox": [
+                378.4789733886719,
+                704.7505493164062,
+                387.5310363769531,
+                716.71142578125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 7,
+              "origin": [
+                378.4789733886719,
+                713.72119140625
+              ]
+            },
+            {
+              "text": ", where",
+              "bbox": [
+                387.5360107421875,
+                704.7505493164062,
+                424.0404052734375,
+                716.7233276367188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                387.5360107421875,
+                713.72119140625
+              ]
+            },
+            {
+              "text": " s",
+              "bbox": [
+                424.0404052734375,
+                704.7505493164062,
+                432.754638671875,
+                716.71142578125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 7,
+              "origin": [
+                424.0404052734375,
+                713.72119140625
+              ]
+            },
+            {
+              "text": " labels the remaining",
+              "bbox": [
+                432.754638671875,
+                704.7505493164062,
+                538.3671875,
+                716.7233276367188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                432.754638671875,
+                713.72119140625
+              ]
+            }
+          ],
+          "text": "p := Rs−Ri as a bond in p, where s labels the remaining"
+        }
+      ],
+      "raw_text": "for the center atom i). We denote rs\np := Rs−Ri as a bond in p, where s labels the remaining"
+    },
+    {
+      "source_block_index": 28,
+      "bbox": [
+        71.88975524902344,
+        724.3316040039062,
+        538.3760986328125,
+        746.1353759765625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88975524902344,
+            724.3316040039062,
+            358.460693359375,
+            746.1353759765625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "n",
+              "bbox": [
+                71.88975524902344,
+                725.682373046875,
+                78.88683319091797,
+                737.6432495117188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                71.88975524902344,
+                734.6530151367188
+              ]
+            },
+            {
+              "text": " −",
+              "bbox": [
+                78.88683319091797,
+                725.3833618164062,
+                91.1899642944336,
+                746.1353759765625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMSY10",
+              "flags": 6,
+              "origin": [
+                78.88683319091797,
+                734.6530151367188
+              ]
+            },
+            {
+              "text": "1 neighbor atoms, and introduce the unit vector ˆ",
+              "bbox": [
+                94.19123077392578,
+                725.682373046875,
+                355.36767578125,
+                737.6551513671875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                94.19123077392578,
+                734.6530151367188
+              ]
+            },
+            {
+              "text": "r",
+              "bbox": [
+                348.9429016113281,
+                725.682373046875,
+                354.2176208496094,
+                737.6432495117188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                348.9429016113281,
+                734.6530151367188
+              ]
+            },
+            {
+              "text": "s",
+              "bbox": [
+                354.5455322265625,
+                724.3316040039062,
+                358.460693359375,
+                732.3054809570312
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 7,
+              "origin": [
+                354.5455322265625,
+                730.31201171875
+              ]
+            }
+          ],
+          "text": "n −1 neighbor atoms, and introduce the unit vector ˆrs"
+        },
+        {
+          "bbox": [
+            354.2203674316406,
+            724.3316040039062,
+            389.1311340332031,
+            740.611572265625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "p",
+              "bbox": [
+                354.2203674316406,
+                731.6290283203125,
+                358.48638916015625,
+                739.6029052734375
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                354.2203674316406,
+                737.6094360351562
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                358.48638916015625,
+                725.682373046875,
+                363.17059326171875,
+                740.611572265625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                358.48638916015625,
+                737.6094360351562
+              ]
+            },
+            {
+              "text": ":=",
+              "bbox": [
+                363.17059326171875,
+                725.682373046875,
+                375.5380554199219,
+                737.6551513671875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                363.17059326171875,
+                734.6530151367188
+              ]
+            },
+            {
+              "text": " r",
+              "bbox": [
+                375.5380554199219,
+                725.682373046875,
+                385.22235107421875,
+                737.6551513671875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMBX12",
+              "flags": 21,
+              "origin": [
+                375.5380554199219,
+                734.6530151367188
+              ]
+            },
+            {
+              "text": "s",
+              "bbox": [
+                385.2159729003906,
+                724.3316040039062,
+                389.1311340332031,
+                732.3054809570312
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 7,
+              "origin": [
+                385.2159729003906,
+                730.31201171875
+              ]
+            }
+          ],
+          "text": "p := rs"
+        },
+        {
+          "bbox": [
+            385.2159729003906,
+            724.3316040039062,
+            405.35272216796875,
+            739.6029052734375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "p",
+              "bbox": [
+                385.2159729003906,
+                731.6290283203125,
+                389.48199462890625,
+                739.6029052734375
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                385.2159729003906,
+                737.6094360351562
+              ]
+            },
+            {
+              "text": "/r",
+              "bbox": [
+                389.97918701171875,
+                725.682373046875,
+                401.1147155761719,
+                737.6432495117188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 7,
+              "origin": [
+                389.97918701171875,
+                734.6530151367188
+              ]
+            },
+            {
+              "text": "s",
+              "bbox": [
+                401.43756103515625,
+                724.3316040039062,
+                405.35272216796875,
+                732.3054809570312
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 7,
+              "origin": [
+                401.43756103515625,
+                730.31201171875
+              ]
+            }
+          ],
+          "text": "p/rs"
+        },
+        {
+          "bbox": [
+            401.1123962402344,
+            725.682373046875,
+            538.3760986328125,
+            740.611572265625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "p",
+              "bbox": [
+                401.1123962402344,
+                731.6290283203125,
+                405.37841796875,
+                739.6029052734375
+              ],
+              "size": 7.973846435546875,
+              "font": "CMMI8",
+              "flags": 6,
+              "origin": [
+                401.1123962402344,
+                737.6094360351562
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                405.37841796875,
+                725.682373046875,
+                410.2877197265625,
+                740.611572265625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                405.37841796875,
+                737.6094360351562
+              ]
+            },
+            {
+              "text": "denoting the direction of",
+              "bbox": [
+                410.2877197265625,
+                725.682373046875,
+                538.3760986328125,
+                737.6551513671875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 5,
+              "origin": [
+                410.2877197265625,
+                734.6530151367188
+              ]
+            }
+          ],
+          "text": "p denoting the direction of"
+        }
+      ],
+      "raw_text": "n −1 neighbor atoms, and introduce the unit vector ˆrs\np := rs\np/rs\np denoting the direction of"
+    },
+    {
+      "source_block_index": 29,
+      "bbox": [
+        293.4137878417969,
+        756.1046752929688,
+        305.13543701171875,
+        768.0774536132812
+      ],
+      "lines": [
+        {
+          "bbox": [
+            293.4137878417969,
+            756.1046752929688,
+            305.13543701171875,
+            768.0774536132812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "20",
+              "bbox": [
+                293.4137878417969,
+                756.1046752929688,
+                305.13543701171875,
+                768.0774536132812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                293.4137878417969,
+                765.0753173828125
+              ]
+            }
+          ],
+          "text": "20"
+        }
+      ],
+      "raw_text": "20"
+    }
+  ]
+}

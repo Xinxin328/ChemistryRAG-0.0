@@ -1,0 +1,1542 @@
+
+
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+    <title>4.2.21. GATEWAY &#8212; Molcas Manual (version 26.10)</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans:400,400italic,700,700italic|Noto+Serif:400,400italic,700,700italic|Cousine:400,400italic,700,700italic&subset=latin,latin-ext" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/molcas.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/fonts.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/style.css" />
+    <link rel="stylesheet" title="Default" type="text/css" href="../../_static/colors.css" />
+    <link rel="alternate stylesheet" title="No colors" type="text/css" href="../../_static/nocolors.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/specific.css" />
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/styleswitcher.js"></script>
+    <script src="../../_static/functions.js"></script>
+    <script src="../../_static/mathjax_config.js"></script>
+    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="shortcut icon" href="../../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="4.2.22. GENANO" href="genano.html" />
+    <link rel="prev" title="4.2.20. FFPT" href="ffpt.html" /> 
+  </head><body>
+    <div class="header-wrapper" role="banner">
+      <div class="header">
+          <p class="logo"><a href="../../index.html">
+            <img class="logo" src="../../_static/logo.png" alt="Logo"/>
+          </a></p> 
+        <div class="headertitle"><a
+          href="../../index.html"><span class="sc">Molcas</span> Manual (version v26.10-1510-g44691a879)</a></div>
+        <div class="styles"></div>
+        <div class="currenttitle"><span class="section-number">4.2.21. </span><span class="program">GATEWAY</span></div>
+        <div class="rel" role="navigation" aria-label="related navigation">
+          <a href="ffpt.html" title="4.2.20. FFPT"
+             accesskey="P">previous</a> |
+          <a href="genano.html" title="4.2.22. GENANO"
+             accesskey="N">next</a> |
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a>
+        </div>
+       </div>
+    </div>
+
+    <div class="content-wrapper">
+      <div class="content">
+        <div class="document">
+            
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="gateway">
+<span id="ug-sec-gateway"></span><span id="index-0"></span><h1><span class="section-number">4.2.21. </span><span class="program">GATEWAY</span><a class="headerlink" href="#gateway" title="Permalink to this headline">¶</a></h1>
+<div class="contents local topic" id="contents">
+<ul class="simple">
+<li><p><a class="reference internal" href="#input" id="id7">Input</a></p>
+<ul>
+<li><p><a class="reference internal" href="#general-keywords" id="id8">General keywords</a></p></li>
+<li><p><a class="reference internal" href="#molecular-structure-coordinates-symmetry-and-basis-sets" id="id9">Molecular structure: coordinates, symmetry and basis sets</a></p>
+<ul>
+<li><p><a class="reference internal" href="#z-matrix-and-xyz-input" id="id10">Z-matrix and XYZ input</a></p></li>
+<li><p><a class="reference internal" href="#advanced-xyz-input" id="id11">Advanced XYZ input</a></p></li>
+<li><p><a class="reference internal" href="#native-input" id="id12">Native input</a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="#constraints" id="id13">Constraints</a></p></li>
+<li><p><a class="reference internal" href="#explicit-auxiliary-basis-sets" id="id14">Explicit auxiliary basis sets</a></p></li>
+<li><p><a class="reference internal" href="#reaction-field-calculations" id="id15">Reaction field calculations</a></p>
+<ul>
+<li><p><a class="reference internal" href="#the-kirkwood-model" id="id16">The Kirkwood Model</a></p></li>
+<li><p><a class="reference internal" href="#the-polarizable-continuum-model-pcm" id="id17">The Polarizable Continuum Model, PCM</a></p></li>
+<li><p><a class="reference internal" href="#input-for-the-kirkwood-and-pcm-models" id="id18">Input for the Kirkwood and PCM models</a></p>
+<ul>
+<li><p><a class="reference internal" href="#files" id="id19">Files</a></p></li>
+<li><p><a class="reference internal" href="#id4" id="id20">Input</a></p></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="#keywords-associated-to-one-electron-integrals" id="id21">Keywords associated to one-electron integrals</a></p></li>
+<li><p><a class="reference internal" href="#keywords-associated-with-nuclear-charge-distribution-models" id="id22">Keywords associated with nuclear charge distribution models</a></p></li>
+<li><p><a class="reference internal" href="#the-saddle-method-for-transition-state-optimization" id="id23">The Saddle method for transition state optimization</a></p></li>
+<li><p><a class="reference internal" href="#geometry-optimization-using-constrained-internal-coordinates" id="id24">Geometry optimization using constrained internal coordinates</a></p></li>
+<li><p><a class="reference internal" href="#qm-mm-calculations-with-molcas-gromacs" id="id25">QM/MM calculations with <span class="sc">Molcas</span>/<span class="program">GROMACS</span></a></p></li>
+</ul>
+</li>
+</ul>
+</div>
+<p>The Gateway module collects information about molecular
+system (geometry, basis sets, symmetry) to be used for future calculations.</p>
+<p>Gateway module is a subset of <span class="program">SEWARD</span>. All keywords
+for this module can also appear as an input for <span class="program">SEWARD</span>, however,
+for clarity the information about molecular system can be placed
+as an input for this module. Note, that <span class="program">GATEWAY</span> does not
+compute any integral, and so must be followed by run of <span class="program">SEWARD</span>
+module.</p>
+<p><span class="program">GATEWAY</span> destroys the communication file <span class="file">RUNFILE</span>,
+if it is used in a combination with geometry optimization it should run
+outside the optimization loop.</p>
+<section id="input">
+<h2><span class="section-number">4.2.21.1. </span>Input<a class="headerlink" href="#input" title="Permalink to this headline">¶</a></h2>
+<p>This sections will describe the various possible input blocks in <span class="program">GATEWAY</span>.
+These control</p>
+<ul class="simple">
+<li><p>the molecular structure (coordinates, symmetry and basis sets),</p></li>
+<li><p>explicit auxiliary basis sets in terms of CD basis sets (aCD and acCD) or
+external auxiliary basis sets,</p></li>
+<li><p>parameters for reaction field calculations, i.e. parameters for the Kirkwood model
+or the PCM model and options for Pauli repulsion integral and external field integrals,</p></li>
+<li><p>options for finite nuclear charge distribution models in association with relativistic calculations, and</p></li>
+<li><p>the option to use the Saddle method to locate transitions state geometries.</p></li>
+</ul>
+<p>The <span class="program">GATEWAY</span> input section always starts with the program reference:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;GATEWAY
+</pre></div>
+</div>
+<section id="general-keywords">
+<h3><span class="section-number">4.2.21.1.1. </span>General keywords<a class="headerlink" href="#general-keywords" title="Permalink to this headline">¶</a></h3>
+<dl class="keywordlist simple">
+<dt><span class="kword">TITLE</span></dt><dd><p>The keyword followed by a title.</p>
+</dd>
+<dt><span class="kword">TEST</span></dt><dd><p><span class="program">GATEWAY</span> will only process the input and generate a non-zero return code.</p>
+</dd>
+<dt><span class="kword">EXPErt</span></dt><dd><p>Activates “expert mode”, in which various default settings are
+altered. This will, for example, allow the user to combine
+relativistic and non-relativistic basis sets.</p>
+</dd>
+<dt><span class="kword">BASDIR</span></dt><dd><p>The keyword allows to set up an extra location for basis set files.
+The value can be either an absolute path (started from /) or relative to
+submit directory, e.g. BASDIR=.
+In order to use a local copy of a basis set file with name FOO — place
+this file into directory specified in BASDIR</p>
+</dd>
+<dt><span class="kword">BASLIB</span></dt><dd><p>The keyword followed by the absolute path to the basis set library directory. The default
+is the <span class="file">$MOLCAS/basis_library</span> directory. Note that this directory must also be host to
+local copies of the .tbl files.</p>
+</dd>
+<dt><span class="kword">RTRN</span></dt><dd><p>Max number of atoms for which bond lengths, angles and dihedral
+angles are listed, and
+the radius defining the maximum length of a bond follows on
+the next line. The latter is used as a threshold when printing out
+angles and dihedral angles. The length can be followed by
+<span class="kword">bohr</span> or
+<span class="kword">angstrom</span> which indicates the unit in which the length
+was specified, the default is
+<span class="kword">bohr</span>.
+The default values are 15 and 3.0 au.</p>
+</dd>
+<dt><span class="kword">ISOTopes</span></dt><dd><p>Specify isotopic substitutions or atomic masses. By default, the mass of the most
+abundant or stable isotope is used for each atom. With this keyword different
+isotopes or arbitrary masses can be chosen. The keyword is followed by the number
+<span class="math notranslate nohighlight">\(n\)</span> of isotopic specifications, and then by <span class="math notranslate nohighlight">\(n\)</span> lines. Each of these
+lines should contain the symmetry-unique index of the atom for which the default
+mass is to be modified and either the mass number of the desired isotope (tabulated
+masses for most known isotopes are available in the code, use <code class="docutils literal notranslate"><span class="pre">0</span></code> for the default
+isotope) or the desired mass in dalton, in the latter case the keyword <span class="kword">Dalton</span>
+should follow. Note that all atoms belonging to the same “center type” must have the
+same mass. This usually means all atoms of a given element with the same basis set.
+If more fine-grained specifications are wanted, additional center types must be
+created by using several <span class="kword">BASIs Set</span> blocks for the same element (native
+input) or by using labels (XYZ input).</p>
+</dd>
+<dt><span class="kword">ECPShow</span></dt><dd><p>Force <span class="program">GATEWAY</span> to print ECP parameters.</p>
+</dd>
+<dt><span class="kword">AUXShow</span></dt><dd><p>Force <span class="program">GATEWAY</span> to print auxiliary basis set parameters.</p>
+</dd>
+<dt><span class="kword">BSSHow</span></dt><dd><p>Force <span class="program">GATEWAY</span> to print basis set parameters.</p>
+</dd>
+<dt><span class="kword">VERBose</span></dt><dd><p>Force <span class="program">GATEWAY</span> to print a bit more verbose.</p>
+</dd>
+</dl>
+</section>
+<section id="molecular-structure-coordinates-symmetry-and-basis-sets">
+<h3><span class="section-number">4.2.21.1.2. </span>Molecular structure: coordinates, symmetry and basis sets<a class="headerlink" href="#molecular-structure-coordinates-symmetry-and-basis-sets" title="Permalink to this headline">¶</a></h3>
+<p>There are three different ways to specify the molecular structure, symmetry and
+the basis sets in <span class="program">GATEWAY</span>:</p>
+<ul class="simple">
+<li><p>XYZ input,</p></li>
+<li><p>the so-called native input (old <span class="sc">Molcas</span> standard).</p></li>
+</ul>
+<p>Note that only XYZ input for <span class="program">GATEWAY</span> is supported by Graphical User interface.
+<span class="program">GATEWAY</span> makes a decision about the type of the input based on keywords.
+If <span class="kword">Coord</span> is used, it assumes that the input is in XYZ format.</p>
+<p>The three different modes will be described below.</p>
+<section id="z-matrix-and-xyz-input">
+<h4><span class="section-number">4.2.21.1.2.1. </span>Z-matrix and XYZ input<a class="headerlink" href="#z-matrix-and-xyz-input" title="Permalink to this headline">¶</a></h4>
+<p>Some times it is more convenient to set up information about coordinates in
+a standard form of Z-matrix or Cartesian coordinates. In this case,
+the basis set for the atoms should be specified after the <span class="kword">XBAS</span>
+keyword. After that either <span class="kword">ZMAT</span> or <span class="kword">XYZ</span> should appear
+to specify the coordinates.
+Note that coordinates in these formats use ångström as units.</p>
+<dl class="keywordlist">
+<dt><span class="kword">XBAS</span></dt><dd><p>A keyword to specify the basis for atoms. The specification is very similar
+to the native format: <code class="docutils literal notranslate"><span class="pre">ATOM.BasisSet</span></code>. Each new atom is written at a new line.
+The end of the keyword is marked by an <span class="kword">End of basis</span> line.</p>
+<p>If all atoms have the same basis, e.g. ANO-S-VDZ, it is possible to use
+this name without element name. In this case there is no need to specify
+<span class="kword">End of basis</span>.</p>
+<div class="compound">
+<p class="compound-first">Example:</p>
+<div class="compound-middle highlight-none notranslate"><div class="highlight"><pre><span></span>XBAS=STO-3G
+</pre></div>
+</div>
+<p class="compound-middle">or</p>
+<div class="compound-last highlight-none notranslate"><div class="highlight"><pre><span></span>XBAS
+C.STO-3G
+H.STO-3G
+End of basis
+</pre></div>
+</div>
+</div>
+</dd>
+<dt><span class="kword">ZMAT</span></dt><dd><p>Alternative format to give coordinates in terms of bond lengths,
+bond angles, and dihedral angles.
+Each line of a Z-matrix gives the
+internal coordinates for one of the atoms within the molecule with the following
+syntax:</p>
+<div class="list docutils container">
+<p><strong>Name  I bond-length  J bond-angle  K dihedral-angle</strong></p>
+<p><strong>Name</strong> is the label (atomic symbol + string) for a symmetry distinct center L;</p>
+<p><strong>I bond-length</strong> distance of L from atom I;</p>
+<p><strong>J bond-angle</strong> planar angle between atoms L–I–J;</p>
+<p><strong>K dihedral-angle</strong> dihedral angle between atoms L–I–J–K.</p>
+</div>
+<p>Note that the first atom only requires the <strong>Name</strong> and defines the origin of
+Cartesian axis.
+The second atom requires <strong>Name  I bond-length</strong> and it will define the Z axis.
+The third atom requires <strong>Name  I bond-length  J bond-angle</strong> and defines the
+XZ plane (and implicitly, the Y axis).</p>
+<p>Only numerical values must be used (no variable names) and ångströms
+and degrees are assumed as units.</p>
+<p>Two types of special atoms are allowed: <em>dummy</em> <strong>X</strong> atoms and
+<em>ghost</em> <strong>Z</strong> atoms. The former will appear in the calculations,
+they have a nuclear charge of 0 and have not electrons and Basis Set.
+They will also appear in the definition of internal coordinates in <span class="program">SLAPAF</span>.
+The latter are used only within the Z-Matrix definition of the geometry but
+they will appear in the final Z-matrix section in <span class="program">SLAPAF</span>.
+Both special atoms can be used to define the Cartesian axis and the symmetry elements.</p>
+<p><strong>End of ZMAT</strong> or a blank line mark the end of the section.</p>
+<p>Here is an example for (S)-1-chloroethanol (<span class="math notranslate nohighlight">\(C_1\)</span> symmetry):</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>XBAS
+H.ANO-L...2s1p.
+C.ANO-L...3s2p1d.
+O.ANO-L...3s2p1d.
+Cl.ECP.Huzinaga.7s7p1d.1s2p1d.7e-NR-AIMP.
+End of basis
+ZMAT
+C1
+O2      1   1.40000
+C3      1   1.45000   2   109.471
+H4      1   1.08900   2   109.471     3   120.000
+Cl5     1   1.75000   2   109.471     3  -120.000
+H6      2   0.94700   1   109.471     3   180.000
+H7      3   1.08900   1   109.471     2   180.000
+H8      3   1.08900   1   109.471     7   120.000
+H9      3   1.08900   1   109.471     7   240.000
+End of z-matrix
+</pre></div>
+</div>
+<p>In geometry optimizations, <span class="program">SLAPAF</span> will regenerate the coordinates as
+Z-matrix in the section with the summary concerning each iteration. This will
+be possible only if <em>ghost</em> atoms are used within the first three atoms or
+if they are not used at all.</p>
+<p>Both <span class="kword">BASIs</span> and <span class="kword">ZMAT</span> keywords can be used at the same time. Here is an example
+for a complex between methanol and water (<span class="math notranslate nohighlight">\(C_s\)</span> symmetry):</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>Symmetry
+ Y
+XBAS
+H.ANO-L...1s.
+C.ANO-L...2s1p.
+O.ANO-L...2s1p.
+End of basis
+ZMAT
+C1
+O2  1 1.3350
+H3  1 1.0890  2 109.471
+H4  1 1.0890  2 109.471  3 -120.
+H6  2 1.0890  1 109.471  3  180.
+End of z-matrix
+Basis set
+O.ANO-L...2s1p.
+ O    -2.828427     0.000000     2.335000  / angstrom
+End of basis
+Basis set
+H.ANO-L...1s.
+ H    -2.748759     0.819593     2.808729  / angstrom
+End of basis
+</pre></div>
+</div>
+<p>In this case <span class="program">SLAPAF</span> will not regenerate the Z-matrix.</p>
+</dd>
+<dt><span class="kword">XYZ</span></dt><dd><p>The keyword is followed by XYZ formatted file (a reference to a file),
+or file, inlined into the input.</p>
+<div class="compound">
+<p class="compound-first">Example:</p>
+<div class="compound-middle highlight-none notranslate"><div class="highlight"><pre><span></span>XBAS=STO-3G
+XYZ=$CurrDir/Water.xyz
+</pre></div>
+</div>
+<p class="compound-middle">or</p>
+<div class="compound-last highlight-none notranslate"><div class="highlight"><pre><span></span>XBAS=STO-3G
+XYZ
+1
+ note angstrom units!
+C 0 0 0
+</pre></div>
+</div>
+</div>
+<p>Currently, the <span class="kword">XYZ</span> keyword does not operate with symmetry, and
+the calculation is always performed without symmetry.</p>
+</dd>
+</dl>
+</section>
+<section id="advanced-xyz-input">
+<h4><span class="section-number">4.2.21.1.2.2. </span>Advanced XYZ input<a class="headerlink" href="#advanced-xyz-input" title="Permalink to this headline">¶</a></h4>
+<p>If the geometry is specified in XYZ format, all atoms should be specified.
+The default units are ångströms. By default, maximum possible symmetry is used.</p>
+<p>“Molcas XYZ” file format is an extension of plain XYZ format.</p>
+<ul>
+<li><p>First line of this file contains the number of atoms.</p></li>
+<li><p>Second line (a comment line) can contain “a.u.” or “bohr” to
+use atomic units, instead of default ångströms.
+Also this line can contain keyword TRANS, followed by 3 numbers,
+and/or ROT, followed by 9 numbers (in this case coordinates
+will be Translated by specified vector, and/or Rotated), and SCALE (or
+SCALEX, SCALEY, SCALEZ) followed by a scale factor.</p></li>
+<li><p>Remaining lines are used to specify Element and cartesian
+coordinates.</p>
+<p>Element name might be optionally followed by a Number (e.g. <code class="docutils literal notranslate"><span class="pre">H7</span></code>),
+a Label (separated by <code class="docutils literal notranslate"><span class="pre">_</span></code>: e.g. <code class="docutils literal notranslate"><span class="pre">H_INNER</span></code>), or Basis Set (separated by <code class="docutils literal notranslate"><span class="pre">.</span></code>,
+e.g. <code class="docutils literal notranslate"><span class="pre">H.STO-3G</span></code>)</p>
+</li>
+</ul>
+<dl class="keywordlist">
+<dt><span class="kword">COORD</span></dt><dd><p>The keyword followed on the next line by the name of an HDF5 (created by any module), or the name of an XYZ file,
+or inline coordinates in XYZ format. If the file is located in the same directory, where
+<span class="sc">Molcas</span> job was submitted there is no need to specify the PATH to this file.
+The keyword may appear several times. In this case all coordinate files
+will be concatenated, and considered as individual fragments.</p>
+</dd>
+<dt><span class="kword">BASIS</span></dt><dd><p>The keyword can be used to specify global basis set for all atoms, or for a group of atoms.
+The keyword followed by a label of basis set, or by comma separated list of basis sets for
+individual atoms.</p>
+<p>Note! The basis set definition in XYZ mode does not allow to use
+inline basis set.</p>
+<p>Example:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>COORD
+4
+
+C           0.00000 0.00000 0.00000
+H           1.00000 0.00000 0.00000
+H           0.00000 1.00000 0.00000
+H           0.00000 0.00000 1.00000
+BASIS
+STO-3G, H.6-31G*
+</pre></div>
+</div>
+<p>In this example, the C atom (in the origin) will have the basis set STO-3G and
+the H atoms 6-31G*.</p>
+<p>An individual instance of <span class="kword">BASIS</span> is limited to 80 characters, but the keyword can
+be given multiple times, e.g.</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>BASIS
+STO-3G
+BASIS
+H.6-31G*
+</pre></div>
+</div>
+<p>If the keyword <span class="kword">BASIS</span> never appears in the input, the default basis,
+ANO-S-MB, will be used.</p>
+</dd>
+<dt><span class="kword">GROUP</span></dt><dd><p>The keyword can be used to specify the symmetry of the molecule.</p>
+<p>The keyword must be followed by one of:</p>
+<ul class="simple">
+<li><p>FULL (default) — use maximum possible subgroup of <span class="math notranslate nohighlight">\(D_{2h}\)</span></p></li>
+<li><p>NOSYM (same as E, or C1)</p></li>
+<li><p>space separated list of generators: e.g. X XY (for more details see SYMMETRY keyword)</p></li>
+</ul>
+</dd>
+</dl>
+<p>If XYZ input has been used in <span class="program">GATEWAY</span>, a file with native <span class="sc">Molcas</span> input will be
+produced and stored in working directory under the name <span class="file">findsym.std</span>.</p>
+<p>Note that choosing XYZ input you are expecting that the coordinates might be transformed.
+It can be shown by the following example:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;gateway
+coord
+3
+
+O 0 0 0
+H 1.0000001 0 0
+H 0 1 0.0000001
+*nomove
+*group=c1
+</pre></div>
+</div>
+<p>The geometry of the molecule is slightly distorted, but within a threshold it is <span class="math notranslate nohighlight">\(C_{2v}\)</span>.
+Thus by default (keywords <span class="kword">nomove</span> and <span class="kword">group</span> are not active), the
+coordinates will be transformed to maintain the highest possible symmetry.
+If keyword <span class="kword">nomove</span> is active, the molecule is not allowed to rotate, and
+a mirror plane <span class="math notranslate nohighlight">\(xy\)</span> is the only symmetry element. Since the third hydrogen atom is
+slightly out of this plane, it will be corrected. Only activation of the keyword <span class="kword">group=C1</span>
+will ensure that the geometry is unchanged.</p>
+</section>
+<section id="native-input">
+<h4><span class="section-number">4.2.21.1.2.3. </span>Native input<a class="headerlink" href="#native-input" title="Permalink to this headline">¶</a></h4>
+<p>If the geometry is specified in a native <span class="sc">Molcas</span> format, only symmetry
+inequivalent atoms should be specified. The default units are atomic units.
+By default, symmetry is not used in the calculation.</p>
+<dl class="keywordlist">
+<dt><span class="kword">SYMMetry</span></dt><dd><p>Symmetry specification follows on next line. There may be up to
+three different point group generators specified on that line. The
+generators of a point group is the minimal set of symmetry operators
+which is needed to generate all symmetry
+operators of a specific point group. A generator is in the input
+represented as a sequence of up to three of the characters x, y, and
+z. The order within a given sequence is arbitrary and the generators
+can be given in any sequence. Observe that the order of the irreps
+is defined by the order of the generators as
+(<span class="math notranslate nohighlight">\(E\)</span>, <span class="math notranslate nohighlight">\(g_1\)</span>, <span class="math notranslate nohighlight">\(g_2\)</span>, <span class="math notranslate nohighlight">\(g_1g_2\)</span>, <span class="math notranslate nohighlight">\(g_3\)</span>, <span class="math notranslate nohighlight">\(g_1g_3\)</span>, <span class="math notranslate nohighlight">\(g_2g_3\)</span>,
+<span class="math notranslate nohighlight">\(g_1g_2g_3\)</span>)! Note that <span class="math notranslate nohighlight">\(E\)</span> is always assumed and should never
+be specified.</p>
+<p>Below is listed the possible generators.</p>
+<ul class="simple">
+<li><p><strong>x</strong> — Reflection in the <span class="math notranslate nohighlight">\(yz\)</span>-plane.</p></li>
+<li><p><strong>y</strong> — Reflection in the <span class="math notranslate nohighlight">\(xz\)</span>-plane.</p></li>
+<li><p><strong>z</strong> — Reflection in the <span class="math notranslate nohighlight">\(xy\)</span>-plane.</p></li>
+<li><p><strong>xy</strong> — Twofold rotation around the <span class="math notranslate nohighlight">\(z\)</span>-axis.</p></li>
+<li><p><strong>xz</strong> — Twofold rotation around the <span class="math notranslate nohighlight">\(y\)</span>-axis.</p></li>
+<li><p><strong>yz</strong> — Twofold rotation around the <span class="math notranslate nohighlight">\(x\)</span>-axis.</p></li>
+<li><p><strong>xyz</strong> — Inversion through the origin.</p></li>
+</ul>
+<p>The default is no symmetry.</p>
+</dd>
+<dt><span class="kword">BASIs Set</span></dt><dd><p>This notes the start of a basis set definition.
+The next line always contains a basis set label.
+The basis set definition is alway terminated with the “End of Basis” keyword.
+For the definitions of basis set labels see the subsequent sections.
+Below follows a description of the options associated with the
+basis set definition.</p>
+<ul class="simple">
+<li><p><strong>Label [/ option]</strong> —
+The label is a specification of a specific basis set, e.g.
+C.ANO…4s3p2d., which is an ANO basis set.
+If no option is specified
+<span class="program">GATEWAY</span> will look for the basis
+set in the default basis directory. If an option is specified it
+could either be the name of an alternative basis directory or
+the wording “Inline” which defines
+that the basis set will follow in the current input
+file. For the format of the
+<strong>Inline</strong> option see the section
+“Basis set format”. Observe that the label is arbitrary for this
+option and will not be decoded.
+The <strong>Label</strong> card is mandatory.</p></li>
+<li><p><strong>Name x, y, z (angstrom or bohr)</strong> —
+This card specifies an arbitrary (see next sentence!) name
+for a symmetry distinct center and its Cartesian coordinates.
+Observe, that the
+name “DBAS” is restricted to assign the center of the
+diffuse basis functions required to model the continuum
+orbitals in R-matrix calculations.
+The label is truncated to four characters. Observe that this
+label must be unique to each center. The coordinate unit can
+be specified as an option. The default unit is bohr.
+There should at least be one card of this type in a basis set
+definition.</p></li>
+<li><p><strong>Charge</strong> —
+The real entry on the subsequent line defines
+the charge associated with
+this basis set. This will override the default which is defined in
+the basis set library. The option can be used to put in ghost
+orbitals as well as to augment the basis sets of the library.
+The <strong>Charge</strong> card is optional.</p></li>
+<li><p><strong>Spherical</strong> [option] —
+Specifying which shells will be in real spherical Gaussians. Valid options
+are “all” or a list of the shell characters separated by a blank. The
+shell characters are s, p, d, f, etc. All shells after p are by
+default in real spherical Gaussians, except for the d-functions in the
+6-31G family of basis sets which are in Cartesian.
+The <strong>Spherical</strong> card is optional. The s and p shells and the d-functions of
+the 6-31G family of basis sets are by default in Cartesian Gaussians.</p></li>
+<li><p><strong>Cartesian</strong> [option] —
+Specifying which shells will be in a Cartesian Gaussian representation. For syntax
+consult the corresponding <strong>Spherical</strong> keyword.</p></li>
+<li><p><strong>Contaminant</strong> [option] —
+Specifying for which shells the contaminant will be kept.
+The contaminants are functions of lower rank which are generated
+when a Cartesian shell is transformed to a spherical representation
+(e.g. <span class="math notranslate nohighlight">\(r^2=x^2+y^2+z^2\)</span> for d-shells, p contaminants for f-shells,
+s and d contaminants for g-shells, etc.).
+Valid options are the same as for the <strong>Spherical</strong> keyword.
+The default is no contaminant in any shell. The <strong>Contaminant</strong> card is optional.</p></li>
+<li><p><strong>Muon</strong> —
+Specifying that the basis set is muonic.</p></li>
+<li><p><strong>End of Basis set</strong> —
+Marks the end of the basis set specification.
+This card is mandatory.</p></li>
+</ul>
+</dd>
+</dl>
+<p>Example of an input in native <span class="sc">Molcas</span> format:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;GATEWAY
+Title
+formaldehyde
+SYMMETRY
+X Y
+Basis set
+H.STO-3G....
+H1           0.000000    0.924258   -1.100293 /angstrom
+End of basis
+
+Basis set
+C.STO-3G....
+C3           0.000000    0.000000   -0.519589 /angstrom
+End of basis
+
+Basis set
+O.STO-3G....
+O            0.000000    0.000000    0.664765 /angstrom
+End of basis
+
+End of input
+</pre></div>
+</div>
+<p>Advanced keywords:</p>
+<dl class="keywordlist simple">
+<dt><span class="kword">SYMThreshold</span></dt><dd><p>followed by a real number — threshold for symmetry recognition (default is 0.01 Å)</p>
+</dd>
+<dt><span class="kword">CSPF</span></dt><dd><p>Turn on the use of Condon–Shortley phase factors.
+Note that this changes the sign of basis functions, and orbital files will not be compatible
+with runs without this keyword, and orbital visualizations may be wrong!</p>
+</dd>
+<dt><span class="kword">MOVE</span></dt><dd><p>allow to translate and rotate molecule in order to find highest possible symmetry.
+(this is a default for all groups, except of <span class="math notranslate nohighlight">\(C_1\)</span>)</p>
+</dd>
+<dt><span class="kword">NOMOVE</span></dt><dd><p>do not allow to transform coordinates while searching for highest group (default for <span class="math notranslate nohighlight">\(C_1\)</span> group)</p>
+</dd>
+<dt><span class="kword">BSSE</span></dt><dd><p>followed by an integer. Indicates which XYZ-file that should be
+treated like ghost atoms.</p>
+</dd>
+<dt><span class="kword">VART</span></dt><dd><p>Specifies that the energy should not be considered invariant to translations.
+Translational variance is detected automatically, but sometimes it may be useful to enforce it.</p>
+</dd>
+<dt><span class="kword">VARR</span></dt><dd><p>Specifies that the energy should not be considered invariant to rotations.
+Rotational variance is detected automatically, but sometimes it may be useful to enforce it.</p>
+</dd>
+<dt><span class="kword">NUMErical</span></dt><dd><p>Forces the calculation of numerical gradients even when analytic gradients are available.</p>
+</dd>
+<dt><span class="kword">SHAKe</span></dt><dd><p>Randomly modifies the initial coordinates of the atoms, maintaining the input (or computed)
+symmetry. This can be useful to avoid a geometry optimization converging to a higher-symmetry
+saddle point. The maximum displacement per atom is read from the following
+real number. This number can be followed by <span class="kword">bohr</span> or <span class="kword">angstrom</span>, which indicates
+the unit in which the displacement is specified, the default is <span class="kword">bohr</span>.</p>
+</dd>
+</dl>
+<div class="compound">
+<p class="compound-first">Example:</p>
+<div class="compound-middle highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;GATEWAY
+COORD
+water.xyz
+BASIS
+STO-3G
+</pre></div>
+</div>
+<p class="compound-middle">or, in short EMIL notation:</p>
+<div class="compound-last highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;GATEWAY
+COORD=water.xyz; BASIS=STO-3G
+</pre></div>
+</div>
+</div>
+<p>Coordinate file may contain variables, as demonstrated in an example:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&gt;&gt;FILE H2.input
+2
+scale $DD
+H 0.35 0 0
+H -0.35 0 0
+&gt;&gt;EOF
+
+&gt;&gt; FOREACH DD IN ( 0.9 1.0 1.1 )
+&amp;GATEWAY
+COORD=$WorkDir/H2.input
+BASIS=STO-3G
+&amp;SEWARD
+&amp;SCF
+&gt;&gt;ENDDO
+</pre></div>
+</div>
+<p>The atom name in XYZ file can contain an orbitrary label (to simplify assigning of different
+basis sets). To indicate the label, use <code class="docutils literal notranslate"><span class="pre">_</span></code>: e.g. <code class="docutils literal notranslate"><span class="pre">C_SMALL</span></code>. The same label should be
+defined in the basis section: <code class="docutils literal notranslate"><span class="pre">BASIS=C_SMALL.ANO-S-MB</span></code>. The basis set label can be also
+added into the name of an element:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>COORD
+1
+
+O.ANO-S-VDZP 0 0 0
+</pre></div>
+</div>
+<p>XYZ file can also contain information about point charges. There are three possibilities to
+setup atomic charges in XYZ file. The main option is to use <code class="docutils literal notranslate"><span class="pre">Q</span></code> as an element name, and in this
+case the forth number, the charge, should be specified. Another possibility is to use element
+names ended with minus sign. In this case, a formal charge for the element will be used.
+E.g. <code class="docutils literal notranslate"><span class="pre">H-</span></code>, <code class="docutils literal notranslate"><span class="pre">Li-</span></code>, <code class="docutils literal notranslate"><span class="pre">Na-</span></code>, <code class="docutils literal notranslate"><span class="pre">K-</span></code> defines <span class="math notranslate nohighlight">\(+1\)</span> charge located in the corresponding location.
+<code class="docutils literal notranslate"><span class="pre">Mg-</span></code>, <code class="docutils literal notranslate"><span class="pre">Ca-</span></code> — defines charge <span class="math notranslate nohighlight">\(+2\)</span>, <code class="docutils literal notranslate"><span class="pre">Al-</span></code> — <span class="math notranslate nohighlight">\(+3\)</span>, <code class="docutils literal notranslate"><span class="pre">C-</span></code>, <code class="docutils literal notranslate"><span class="pre">Si-</span></code> <span class="math notranslate nohighlight">\(+4\)</span>, for anions, <code class="docutils literal notranslate"><span class="pre">F-</span></code>, <code class="docutils literal notranslate"><span class="pre">Cl-</span></code>, <code class="docutils literal notranslate"><span class="pre">Br-</span></code>, <code class="docutils literal notranslate"><span class="pre">I-</span></code> defines <span class="math notranslate nohighlight">\(-1\)</span>,
+<code class="docutils literal notranslate"><span class="pre">O-</span></code>, <code class="docutils literal notranslate"><span class="pre">S-</span></code> — <span class="math notranslate nohighlight">\(-2\)</span>. Finally, a label at the comment line of XYZ file — CLUSTER followed by
+an integer number can specify how many atoms are “real”, so the rest will be treated as
+charges with default values for this element.</p>
+</section>
+</section>
+<section id="constraints">
+<h3><span class="section-number">4.2.21.1.3. </span>Constraints<a class="headerlink" href="#constraints" title="Permalink to this headline">¶</a></h3>
+<p>In case of optimizations with constraints these are defined in the <span class="program">GATEWAY</span> input.
+For a complete description of this keyword see <a class="reference internal" href="slapaf.html#ug-sec-definition-of-internal-coordinates"><span class="std std-numref">Section 4.2.55.4.1</span></a>.</p>
+<dl class="keywordlist simple">
+<dt><span class="kword">CONStraints</span></dt><dd><p>This marks the start of the definition of the constraints
+which the optimization is subject to.
+This section is always ended by the keyword
+<span class="kword">End of Constraints</span>.
+This option can be used in conjunction with any definition of the
+internal coordinates.</p>
+</dd>
+<dt><span class="kword">NGEXclude</span></dt><dd><p>This marks the start of the definition of additional restrictions for numerical differentiation.
+This section is always ended by the keyword <span class="kword">End of NGExclude</span>.
+The syntax of this section is like that of normal constraints, and the degrees of
+freedom specified here will be excluded from numerical differentiation (like phantom constraints).
+If a line containing only “Invert” is included inside the section,
+the definition is reversed and only these degrees of freedom are differentiated.
+<span class="kword">NGEXclude</span> is intended for use with the <span class="kword">KEEPOldGradient</span> keyword in <span class="program">ALASKA</span>,
+and can be combined with <span class="kword">CONStraints</span>, which will further reduce
+the numerical differentiation subspace <span id="id1">[<a class="reference internal" href="../../references.html#id309" title="M. Stenrup, R. Lindh, I. Fdez. Galván. J. Comput. Chem., 36[22] (2015) 1698-1708.">31</a>]</span>.
+Note that the value assigned to the constraints in this section is unused, but a <code class="docutils literal notranslate"><span class="pre">Value</span></code> block
+must still be included.</p>
+</dd>
+</dl>
+</section>
+<section id="explicit-auxiliary-basis-sets">
+<h3><span class="section-number">4.2.21.1.4. </span>Explicit auxiliary basis sets<a class="headerlink" href="#explicit-auxiliary-basis-sets" title="Permalink to this headline">¶</a></h3>
+<p>The so-called Resolution of Identity (RI) technique (also called Density
+Fitting, DF) is implemented in the <span class="sc">Molcas</span> package. This option involves the use
+of an auxiliary basis set in the effective computation of the 2-electron
+integrals. <span class="sc">Molcas</span> incorporates both the use of conventionally computed,
+externally provided, auxiliary basis sets (RIJ, RIJK, and RIC types), and
+on-the-fly generated auxiliary basis sets. The latter are atomic CD (aCD) or the
+atomic compact CD (acCD) basis
+sets, based on the Cholesky decomposition method. The externally provided
+auxiliary basis sets are very compact, since they are tailored for special
+wave function methods. However, they are not provided for all available valence
+basis sets. The aCD or acCD RI auxiliary basis sets are a more general option and
+provides auxiliary basis sets for any wave function model and valence basis set.
+If <span class="variable">MOLCAS_NEW_DEFAULTS</span> is set to <code class="docutils literal notranslate"><span class="pre">YES</span></code>, acCD RI (<span class="kword">RICD</span>)
+will be enabled by default, it can be disabled with <span class="kword">NOCD</span>.</p>
+<dl class="keywordlist simple">
+<dt><span class="kword">RIJ</span></dt><dd><p>Use the RI-J basis in the density fitting (DF) approach to treat the two-electron integrals. Note that the valence
+basis set must have a supporting auxiliary basis set for this to work.</p>
+</dd>
+<dt><span class="kword">RIJK</span></dt><dd><p>Use the RI-JK auxiliary basis in the density fitting (DF) approach to treat the two-electron integrals. Note that the valence
+basis set must have a supporting auxiliary basis set for this to work.</p>
+</dd>
+<dt><span class="kword">RIC</span></dt><dd><p>Use the RI-C auxiliary basis in the density fitting (DF) approach to treat the two-electron integrals. Note that the valence
+basis set must have a supporting auxiliary basis set for this to work.</p>
+</dd>
+<dt><span class="kword">RICD</span></dt><dd><p>Use the aCD or acCD approach <span id="id2">[<a class="reference internal" href="../../references.html#id170" title="F. Aquilante, R. Lindh, T. B. Pedersen. J. Chem. Phys., 127 (2007) 114107(1–7).">10</a>]</span> to treat the two-electron integrals.
+This procedure will use an on-the-fly generated auxiliary basis set.</p>
+</dd>
+<dt><span class="kword">DCCD</span></dt><dd><p>One-center two-electron integrals will be computed exactly in the selected RI scheme.</p>
+</dd>
+<dt><span class="kword">XRICd</span></dt><dd><p>Use an externally generated RICD basis set available in the file <span class="file">$Project.RICDLib</span>.</p>
+</dd>
+<dt><span class="kword">NOCD</span></dt><dd><p>Disable Cholesky decomposition.
+Useful in the case <span class="kword">RICD</span> has been made the default with <span class="variable">MOLCAS_NEW_DEFAULTS</span>.</p>
+</dd>
+<dt><span class="kword">CDTHreshold</span></dt><dd><p>Threshold for on-the-fly generation of aCD or acCD auxiliary basis sets for RI calculations
+(default value 1.0d-4).</p>
+</dd>
+<dt><span class="kword">SHAC</span></dt><dd><p>Skip high angular combinations when creating on-the-fly basis sets, following the angular structure of the universal JK fitting sets of Weigend <span id="id3">[<a class="reference internal" href="../../references.html#id361" title="F. Weigend. J. Comput. Chem., 29[2] (2008) 167-175.">89</a>]</span>.
+(default off).</p>
+</dd>
+<dt><span class="kword">KHAC</span></dt><dd><p>Keep high angular combinations when creating on-the-fly basis sets
+(default on).</p>
+</dd>
+<dt><span class="kword">aCD basis</span></dt><dd><p>Generate an atomic CD (aCD) auxiliary basis sets (default off).</p>
+</dd>
+<dt><span class="kword">acCD basis</span></dt><dd><p>Generate an atomic compact CD (acCD) auxiliary basis sets (default on).</p>
+</dd>
+</dl>
+</section>
+<section id="reaction-field-calculations">
+<span id="ug-sec-rfield"></span><span id="index-1"></span><h3><span class="section-number">4.2.21.1.5. </span>Reaction field calculations<a class="headerlink" href="#reaction-field-calculations" title="Permalink to this headline">¶</a></h3>
+<p>The effect of the solvent on the quantum chemical calculations has been
+introduced in <span class="sc">Molcas</span> through the reaction field created
+by the surrounding environment, represented by a polarizable dielectric
+continuum outside the boundaries of a cavity containing the solute molecule.
+<span class="sc">Molcas</span> supports Self Consistent Reaction Field (SCRF) and Multi
+Configurational Self Consistent Reaction Field (MCSCRF) calculations within
+the framework of the <span class="program">SCF</span> and the <span class="program">RASSCF</span> programs.
+The reaction field, computed in a self-consistent fashion, can be
+later added as a constant perturbation for the remaining programs, as
+for example <span class="program">CASPT2</span> and <span class="program">MCPDFT</span>.</p>
+<p>The purpose of this facility is to incorporate
+the effect of the environment (a solvent or a solid matrix) on the studied molecule.
+The utility itself it is not a program, but requires
+an additional input which has to be provided to the
+<span class="program">GATEWAY</span> program.
+Two methods are available for SCRF calculations: one is based on the Kirkwood
+model, the other is the so called Polarizable Continuum Model (PCM).
+The reaction field is computed as the response of a dielectric medium polarized
+by the solute molecule: the solute is placed in a “cavity” surrounded by the
+dielectric. In Kirkwood model the cavity is always spherical, whereas in PCM the
+cavity is modeled on the actual solute shape.</p>
+<p>The possible set of parameters controlled by input are:</p>
+<ul class="simple">
+<li><p>the Kirkwood model,</p></li>
+<li><p>the PCM model, and</p></li>
+<li><p>one-electron integrals representing
+Pauli repulsion and external fields.</p></li>
+</ul>
+<p>First a brief presentation of the Kirkwood and the PCM models.</p>
+<section id="the-kirkwood-model">
+<span id="index-2"></span><h4><span class="section-number">4.2.21.1.5.1. </span>The Kirkwood Model<a class="headerlink" href="#the-kirkwood-model" title="Permalink to this headline">¶</a></h4>
+<p>The Kirkwood model is an expansion of the so-called Onsager model where
+the surrounding will be characterized by its dielectric
+permitivity and a radius describing a spherical cavity,
+indicating where the dielectric medium starts.
+(Note that all atoms in the studied molecule must be inside the spherical cavity.) The Pauli repulsion
+due to the medium can be introduced by use of the spherical well
+integrals which are generated by <span class="program">SEWARD</span>.
+The charge distribution of the molecule will introduce
+an electric field acting on the dielectric medium. This reaction field will interact with the
+charge distribution of the molecule. This interaction will manifest itself as
+a perturbation to the one-electron Hamiltonian. The perturbation will be
+automatically computed in a direct fashion (no multipole integrals are stored on
+disk) and added to the one-electron Hamiltonian. Due to the direct way in which
+this contribution is computed rather high terms in the multipole expansion of the
+charge can be afforded.</p>
+</section>
+<section id="the-polarizable-continuum-model-pcm">
+<span id="index-3"></span><h4><span class="section-number">4.2.21.1.5.2. </span>The Polarizable Continuum Model, PCM<a class="headerlink" href="#the-polarizable-continuum-model-pcm" title="Permalink to this headline">¶</a></h4>
+<p>The PCM has been developed in order to describe the solvent reaction field in a
+more realistic way, basically through the use of cavities of general shape, modeled on the
+solute. The cavity is built as the envelope of spheres centered on solute atoms or atomic
+groups (usually, hydrogen atoms are included in the same sphere as the heavy atoms they are
+bonded to). The reaction field is described by means of apparent charges (solvation
+charges) spread on the cavity surface, designed to reproduced the electrostatic potential
+due to the polarized dielectric inside the cavity.
+Such charges are used both to compute solute-solvent interactions (modifying the total energy
+of the solute), and to perturb the molecular Hamiltonian through a suitable operator
+(thus distorcing the solute wave-function, and affecting all the electronic properties).
+The PCM operator contains both one- and two-electron terms: it is computed using
+atomic integrals already present in the program, through a “geometry matrix”
+connecting different points lying on the cavity surface. It can be shown that
+with this approach the SCF and RASSCF variational procedures lead to the
+free energy of the given molecule in solution: this is the thermodynamic meaning
+of the SCF or CI energy provided by the program. More precisely, this is the
+solute-solvent electrostatic contribution to the free energy
+(of course, other terms depending on solute atomic motions, like vibrational and
+rotational free energies, should be included separately);
+it can be used to get a good
+approximation of the solvation free energy, by subtracting the SCF or CI energy
+computed in vacuo, and also to compute directly energy surfaces and reaction paths
+in solution. On the other hand, the solute wave-function perturbed by the
+reaction field can be used to compute any electronic property in solution.</p>
+<p>Also other quantities can be computed, namely the cavitation free energy (due
+the the work spent to create the cavity in the dielectric) and the
+dispersion-repulsion free energy: these terms affect only the total free energy of the molecule,
+and not its electronic distribution. They are collectively referred to as
+non-electrostatic contributions.</p>
+<p>Note that two other keywords are defined for the <span class="program">RASSCF</span>
+program:
+they refer to the CI root selected for the calculation of the reaction field (RFROOT), and
+to the possibility to perform a non-equilibrium calculation (NONEQ) when vertical electronic
+transitions are studied in solution. These keywords are referenced in the
+<span class="program">RASSCF</span> section. To include the reaction field perturbation in a <span class="program">SCF</span>, <span class="program">RASSCF</span>, <span class="program">CASPT2</span>, <span class="program">MCPDFT</span> or <span class="program">RASSI</span>
+calculation, another keyword must be specified (RFPERT), as explained in the
+respective program sections.</p>
+<p>Complete and detailed examples of how to add a reaction field,
+through the Kirkwood or the PCM model, into quantum chemical
+calculations in <span class="sc">Molcas</span> is presented in <a class="reference internal" href="../../advanced.examples/ex-rc.html#tut-sec-cavity"><span class="std std-numref">Section 5.1.6</span></a> of the
+examples manual. The user is encouraged to read that section for further details.</p>
+</section>
+<section id="input-for-the-kirkwood-and-pcm-models">
+<h4><span class="section-number">4.2.21.1.5.3. </span>Input for the Kirkwood and PCM models<a class="headerlink" href="#input-for-the-kirkwood-and-pcm-models" title="Permalink to this headline">¶</a></h4>
+<section id="files">
+<span id="ug-sec-rfield-files"></span><h5><span class="section-number">4.2.21.1.5.3.1. </span>Files<a class="headerlink" href="#files" title="Permalink to this headline">¶</a></h5>
+<p>The reaction field calculations will store the information in the following files, which
+will be used by the following programs</p>
+<dl class="filelist simple">
+<dt><span class="file">ONEINT</span></dt><dd><p>One-electron integral file used to store the Pauli repulsion integrals</p>
+</dd>
+<dt><span class="file">RUNFILE</span></dt><dd><p>Communications file. The last computed self-consistent reaction field (SCF or RASSCF)
+will be stored here to be used by following programs</p>
+</dd>
+<dt><span class="file">GV.off</span></dt><dd><p>Input file for the external program “geomview” (see Tutorial section
+“Solvent models”), for the visualization of PCM cavities</p>
+</dd>
+</dl>
+</section>
+<section id="id4">
+<h5><span class="section-number">4.2.21.1.5.3.2. </span>Input<a class="headerlink" href="#id4" title="Permalink to this headline">¶</a></h5>
+<p>Below follows a description of the input to the reaction field utility in the
+<span class="program">GATEWAY</span> program. The <span class="program">RASSCF</span> program has
+its own keywords to compute reaction fields for excited states.</p>
+<p>Compulsory keywords</p>
+<dl class="keywordlist simple">
+<dt><span class="kword">RF-Input</span></dt><dd><p>Activate reaction field options.</p>
+</dd>
+<dt><span class="kword">END Of RF-Input</span></dt><dd><p>This marks the end of the input to the reaction field utility.</p>
+</dd>
+</dl>
+<p>Optional keywords for the Kirkwood Model</p>
+<dl class="keywordlist simple">
+<dt><span class="kword">REACtion Field</span></dt><dd><p>This command is exclusive to the Kirkwood model.
+It indicates the beginning of the specification of the
+reaction field parameters. The subsequent line will contain
+the dielectric constant of the medium, the radius of the
+cavity in bohrs (the cavity is always centered around the
+origin), and the angular quantum number of the highest multipole
+moment used in the expansion of the change distribution of
+the molecule (only charge is specified as 0, charge and dipole
+moments as 1, etc.).
+The input specified below specifies that
+a dielectric permitivity of 80.0 is used, that the cavity radius is 14.00 a.u.,
+and that the expansion of the charge distribution is truncated after <span class="math notranslate nohighlight">\(l=4\)</span>, i.e. hexadecapole
+moments are the last moments included in the expansion.
+Optionally a fourth argument can be added giving the value of the dielectric constant of the
+fast component of the solvent (default value 1.0).</p>
+</dd>
+</dl>
+<p>Sample input for the reaction field part (Kirkwood model)</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>RF-Input
+Reaction field
+80.0 14.00 4
+End Of RF-Input
+</pre></div>
+</div>
+<p>Sample input for a complete reaction field calculation using the Kirkwood model.
+The <span class="program">SCF</span> computes the reaction field in a
+self consistent manner while the <span class="program">MRCI</span>
+program adds the effect as a constant perturbation.</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;GATEWAY
+Title = HF molecule
+Symmetry
+X Y
+Basis set
+F.ANO-S...3S2P.
+F      0.00000   0.00000   1.73300
+End of basis
+Basis set
+H.ANO-S...2S.
+H      0.00000   0.00000   0.00000
+End of basis
+Well integrals
+ 4
+ 1.0 5.0  6.75
+ 1.0 3.5  7.75
+ 1.0 2.0  9.75
+ 1.0 1.4 11.75
+
+RF-Input
+Reaction field
+ 80.0 4.75 4
+End of RF-Input
+
+&amp;SEWARD
+
+&amp;SCF
+Occupied =  3 1 1 0
+
+&amp;MOTRA
+LumOrb
+Frozen   =  1 0 0 0
+RFPert
+
+&amp;GUGA
+Electrons =     8
+Spin      =     1
+Inactive  =     2    1    1    0
+Active    =     0    0    0    0
+CiAll     =     1
+
+&amp;MRCI
+SDCI
+</pre></div>
+</div>
+<p>Optional keywords for the PCM Model</p>
+<dl class="keywordlist simple">
+<dt><span class="kword">PCM-model</span></dt><dd><p>If no other keywords are specified, the program will execute a standard PCM calculation
+with water as solvent. The solvent reaction field will be included in all the
+programs (<span class="program">SCF</span>, <span class="program">RASSCF</span>, <span class="program">MCPDFT</span>, <span class="program">CASPT2</span>, etc.)
+invoked after <span class="program">SEWARD</span>: note that in some cases additional keywords are required
+in the corresponding program sections. Some PCM parameters can be changed through the following
+keywords.</p>
+</dd>
+<dt><span class="kword">SOLVent</span></dt><dd><p>Used to indicate which solvent is to be simulated. The name of the requested solvent
+must be written in the line below this keyword. Find implemented solvents in the PCM model below this section.</p>
+</dd>
+<dt><span class="kword">DIELectric constant</span></dt><dd><p>Defines a different dielectric constant for the selected solvent; useful to describe
+the system at temperatures other that 298 K, or to mimic solvent mixtures.
+The value is read in the line below the keyword.
+An optional second value might be added on the same line which
+defines a different value for the infinite frequency dielectric constant for
+the selected solvent (this is used in non-equilibrium calculations; by
+default it is defined for each solvent at 298 K).</p>
+</dd>
+<dt><span class="kword">CONDuctor version</span></dt><dd><p>It requires a PCM calculation where the solvent is represented as a polarized conductor:
+this is an approximation to the dielectric model which works very well for
+polar solvents (i.e. dielectric constant greater than about 5), and it has some
+computational advantages being based on simpler equations. It can be useful in cases
+when the dielectric model shows some convergence problems.</p>
+</dd>
+<dt><span class="kword">AAREa</span></dt><dd><p>It is used to define the average area (in Å²)
+of the small elements on the cavity surface
+where solvation charges are placed; when larger elements are chosen, less charges
+are defined, what speeds up the calculation but risks to worsen the results. The
+default value is 0.4 Å² (i. e. 60 charges on a sphere of radius 2 Å).
+The value is read in the line below the keyword.</p>
+</dd>
+<dt><span class="kword">R-MIn</span></dt><dd><p>It sets the minimum radius (in Å) of the spheres that the program adds to the atomic
+spheres in order to smooth the cavity surface (default 0.2 Å).
+For large solute, if the programs
+complains that too many sphere are being created, or if computational times
+become too high, it can be useful to enlarge this value (for example to 1 or 1.5
+Å), thus reducing the number of added spheres.
+The value is read in the line below the keyword.</p>
+</dd>
+<dt><span class="kword">PAULing</span></dt><dd><p>It invokes the use of Pauling’s radii to build the solute cavity: in
+this case, hydrogens get their own sphere (radius 1.2 Å).</p>
+</dd>
+<dt><span class="kword">SPHEre radius</span></dt><dd><p>It is used to provide sphere radii from input: for each sphere given
+explicitly by the user, the keyword “Sphere radius” is required,
+followed by a line containing two numbers: an integer indicating the
+atom where the sphere has to be centered, and a real indicating its
+radius (in Å). For example, “Sphere radius” followed by “3 1.5”
+indicates that a sphere of radius 1.5 Å is placed around atom #3;
+“Sphere radius” followed by “4 2.0” indicates that another sphere of
+radius 2 Å is placed around atom #4 and so on.</p>
+</dd>
+</dl>
+<p>Solvents implemented in the PCM model are</p>
+<table class="docutils align-default" id="tab-pcm-solvents">
+<colgroup>
+<col style="width: 66%" />
+<col style="width: 34%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Name</p></th>
+<th class="head"><p>Dielectric
+constant</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>water</p></td>
+<td><p>78.39</p></td>
+</tr>
+<tr class="row-odd"><td><p>dimethylsulfoxide</p></td>
+<td><p>46.70</p></td>
+</tr>
+<tr class="row-even"><td><p>nitromethane</p></td>
+<td><p>38.20</p></td>
+</tr>
+<tr class="row-odd"><td><p>acetonitrile</p></td>
+<td><p>36.64</p></td>
+</tr>
+<tr class="row-even"><td><p>methanol</p></td>
+<td><p>32.63</p></td>
+</tr>
+<tr class="row-odd"><td><p>ethanol</p></td>
+<td><p>24.55</p></td>
+</tr>
+<tr class="row-even"><td><p>acetone</p></td>
+<td><p>20.70</p></td>
+</tr>
+<tr class="row-odd"><td><p>isoquinoline</p></td>
+<td><p>10.43</p></td>
+</tr>
+<tr class="row-even"><td><p>dichloroethane</p></td>
+<td><p>10.36</p></td>
+</tr>
+<tr class="row-odd"><td><p>quinoline</p></td>
+<td><p>9.03</p></td>
+</tr>
+<tr class="row-even"><td><p>methylenchloride</p></td>
+<td><p>8.93</p></td>
+</tr>
+<tr class="row-odd"><td><p>tetrahydrofuran</p></td>
+<td><p>7.58</p></td>
+</tr>
+<tr class="row-even"><td><p>aniline</p></td>
+<td><p>6.89</p></td>
+</tr>
+<tr class="row-odd"><td><p>chlorobenzene</p></td>
+<td><p>5.62</p></td>
+</tr>
+<tr class="row-even"><td><p>chloroform</p></td>
+<td><p>4.90</p></td>
+</tr>
+<tr class="row-odd"><td><p>ethylether</p></td>
+<td><p>4.34</p></td>
+</tr>
+<tr class="row-even"><td><p>toluene</p></td>
+<td><p>2.38</p></td>
+</tr>
+<tr class="row-odd"><td><p>benzene</p></td>
+<td><p>2.25</p></td>
+</tr>
+<tr class="row-even"><td><p>carbontetrachloride</p></td>
+<td><p>2.23</p></td>
+</tr>
+<tr class="row-odd"><td><p>cyclohexane</p></td>
+<td><p>2.02</p></td>
+</tr>
+<tr class="row-even"><td><p>heptane</p></td>
+<td><p>1.92</p></td>
+</tr>
+<tr class="row-odd"><td><p>xenon</p></td>
+<td><p>1.71</p></td>
+</tr>
+<tr class="row-even"><td><p>krypton</p></td>
+<td><p>1.52</p></td>
+</tr>
+<tr class="row-odd"><td><p>argon</p></td>
+<td><p>1.43</p></td>
+</tr>
+</tbody>
+</table>
+<p>Sample input for the reaction field part (PCM model): the solvent is
+water, a surface element average area of 0.2 Å² is requested.</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>RF-input
+PCM-model
+Solvent
+water
+AAre
+0.2
+End of RF-input
+</pre></div>
+</div>
+<p>Sample input for a standard PCM calculation in water.
+The <span class="program">SCF</span> and <span class="program">RASSCF</span> programs compute the reaction field
+self consistently and add its contribution to the Hamiltonian. The <span class="program">RASSCF</span> is
+repeated twice: first the ground state is determined, then a non-equilibrium
+calculation on the first excited state is performed.</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;GATEWAY
+Coord
+4
+formaldehyde
+O 0.000000 0.000000 -1.241209
+C 0.000000 0.000000 0.000000
+H 0.000000 0.949585 0.584974
+H 0.000000 -0.949585 0.584974
+
+Basis = STO-3G
+Group = C1
+RF-input
+PCM-model
+solvent = water
+End of RF-input
+
+&amp;SEWARD ; &amp;SCF
+
+&amp;RASSCF
+nActEl   = 4 0 0
+Symmetry = 1
+Inactive = 6
+Ras2     = 3
+CiRoot
+1 1
+1
+LumOrb
+
+&amp;RASSCF
+nActEl   = 4 0 0
+Symmetry = 1
+Inactive = 6
+Ras2     = 3
+CiRoot
+2 2
+1 2
+0 1
+JOBIPH
+NonEq
+RFRoot  = 2
+</pre></div>
+</div>
+<p>Again the user is recommended to read <a class="reference internal" href="../../advanced.examples/ex-rc.html#tut-sec-cavity"><span class="std std-numref">Section 5.1.6</span></a> of the
+examples manual for further details.</p>
+</section>
+</section>
+</section>
+<section id="keywords-associated-to-one-electron-integrals">
+<h3><span class="section-number">4.2.21.1.6. </span>Keywords associated to one-electron integrals<a class="headerlink" href="#keywords-associated-to-one-electron-integrals" title="Permalink to this headline">¶</a></h3>
+<dl class="keywordlist simple">
+<dt><span class="kword">FNMC</span></dt><dd><p>Request that the so-called Finite Nuclear Mass Correction, excluded by the Born–Oppenheimer approximation,
+be added to the one-electron Hamiltonian.</p>
+</dd>
+<dt><span class="kword">WELL integrals</span></dt><dd><p>Request computation of Pauli repulsion integrals for dielectric
+cavity reaction field calculations.
+The first line specifies the total number of primitive well integrals in the
+repulsion integral. Then follows a number of lines, one for each
+well integral, specifying the coefficient of the well integral in the
+linear combination of the well integrals which defines the repulsion integral,
+the exponent of the well integral, and the distance of the center of the
+Gaussian from the origin. In total three entries on each line.
+All entries in atomic units.
+If zero or a negative number is specified for the number of well integrals
+a standard set of 3 integrals with their position adjusted for the radius of
+the cavity will be used.
+If the distance of the center of the Gaussian from the origin is
+negative displacements relative to the cavity radius is assumed.</p>
+</dd>
+<dt><span class="kword">XFIEld integrals</span></dt><dd><p>Request the presence of an external electric field represented by a
+number of partial charges and dipoles. Optionally, polarisabilities may be specified whose
+induced dipoles are determined self-consistently during the SCF iteration.
+The first line may contain, apart from the first integer [nXF] (number of centers), up to
+four additional integers. The second integer [nOrd] specifies the maximum multipole order,
+or -1 signifying no permanent multipoles. Default is 1 (charges and dipoles). The third
+integer [p] specifies the type of external polarisabilities: 0 (default) no polarisabilities,
+1 (isotropic), or 2 (anisotropic). The fourth integer [nFrag] specifies the number of fragments one
+multipole may contribute to (relevant only if polarisabilities are present). The default is 0,
+meaning that each permanent multipole is only excluded in the calculation of the field at its own
+polarisability, 1 means that one gives a fragment number to each multipole and that the static
+multipoles do not contribute to the polarising field within the same fragment, whereas 2 can be
+used in more complex situations, e.g. polymers, allowing you to specify a second fragment number
+so that junction atoms does not contribute to either of the neighbouring fragments.
+Finally, the fifth and last integer [nRead] (relevant only if Langevin dipoles are used) may
+be 0 or 1 (where 0 is default), specifying whether an element number (e.g. 8 for oxygen) should be
+read for each multipole. In that case the default radius for that element is used to determine which
+Langevin grid points should be annihilated. A negative element number signifies that a particular
+radius should be used for that multipole, in thousandths of a bohr (-1400 meaning 1.4 bohr).
+Then follows nXF lines, one for each center. On each line is first nFrag+nRead (which may equal 0)
+integers, specifying the fragments that the multipole should not contribute to (the first fragment is
+taken as the fragment that the polarisability belongs to) and the element number. Then follows
+the three coordinates of the center, followed by the multipoles and polarisabilities. The number of
+multipole entries is 0 for nOrd=-1, 1 for nOrd=0, 4 for nOrd=1, and 10 for nOrd=2. The number of
+polarisability entries are 0 for p=0, 1 for p=1, and 6 for p=2. The order of quadrupole moment and
+anisotropic polarisability entries is xx, xy, xz, yy, yz, zz. If default is used, i.e. only specifying
+the number of centers on the first line, each of these lines will contain 7 entries (coordinates,
+charge, and dipole vector). All entries are in atomic units, if not otherwise requested by the <span class="kword">angstrom</span>
+keyword that must be placed between nXF and nOrd. All these data can be stored in a separate file whose
+name must be passed as an argument of the <span class="kword">XField</span> keyword.</p>
+</dd>
+<dt><span class="kword">SDIPole</span></dt><dd><p>Requests computation of velocity integrals. This is usually enabled by default.</p>
+</dd>
+<dt><span class="kword">ANGM</span></dt><dd><p>Supplement
+<span class="file">ONEINT</span> for transition angular momentum calculations.
+Entry which specifies the angular momentum origin (in au).
+By default this is enabled with the origin at the center of mass.</p>
+</dd>
+<dt><span class="kword">OMQI</span></dt><dd><p>Supplement
+<span class="file">ONEINT</span> for transition orbital magnetic quadrupole calculations.
+Entry which specifies the orbital magnetic quadrupole origin (in au).</p>
+</dd>
+<dt><span class="kword">AMPR</span></dt><dd><p>Request the computation of angular momentum product integrals.
+The keyword is followed by values which specifies the angular momentum
+origin (in au).</p>
+</dd>
+<dt><span class="kword">DSHD</span></dt><dd><p>Requests the computation of diamagnetic shielding integrals. The first
+entry specifies the gauge origin. Then follows an integer
+specifying the number of points at which the diamagnetic
+shielding will be computed. If this entry is zero, the diamagnetic
+shielding will be computed at each nucleus. If nonzero, then the
+coordinates (in au) for each origin has to be supplied, one entry for each
+origin.</p>
+</dd>
+<dt><span class="kword">MXTC</span></dt><dd><p>Requests the computation of X2C transformed hyperfine magnetic integrals (used in subsequent
+hyperfine calculations), has to be used together with the keyword <span class="kword">RX2C</span>.
+If one wants to calculate the non-relativistic limit, one can simply set up a large
+speed of light value.
+See reference for details <span id="id5">[<a class="reference internal" href="../../references.html#id358" title="R. Feng, T. J. Duignan, J. Autschbach. J. Chem. Theory Comput., 17 (2021) 255-268.">90</a>]</span>.</p>
+</dd>
+<dt><span class="kword">RX2C</span></dt><dd><p>Request the scalar relativistic X2C (eXact-two-Component) corrections to the
+one-electron Hamiltonian as well as the property integrals.</p>
+</dd>
+<dt><span class="kword">RBSS</span></dt><dd><p>Request the scalar relativistic BSS (Barysz–Sadlej–Snijders) corrections to the
+one-electron Hamiltonian as well as the property integrals. The non-iterative
+scheme is employed for the construction of BSS transformation.</p>
+</dd>
+<dt><span class="kword">NOAMfi</span></dt><dd><p>Explicit request for no computation of atomic mean-field integrals.</p>
+</dd>
+<dt><span class="kword">AMFI</span></dt><dd><p>Explicit request for the computation of atomic mean-field integrals (used in
+subsequent spin–orbit calculations). These integrals are computed by default for the
+ANO-RCC and ANO-DK3 basis sets.</p>
+</dd>
+<dt><span class="kword">EPOT</span></dt><dd><p>An integer follows which represents the
+number of points for which the electric potential will be computed. If
+this number is zero, the electric potential acting on each nucleus will be
+computed. If nonzero, then the coordinates (in au) for each point have to be
+supplied, one entry for each point.
+This keyword is mutually exclusive with <span class="kword">EFLD</span> and <span class="kword">FLDG</span>.</p>
+</dd>
+<dt><span class="kword">EFLD</span></dt><dd><p>An integer follows which represents the
+number of points for which the electric potential and electric field will be computed. If
+this number is zero, the electric field acting on each nucleus will be
+computed. If nonzero, then the coordinates (in au) for each point have to be
+supplied, one entry for each point.
+This keyword is mutually exclusive with <span class="kword">EPOT</span> and <span class="kword">FLDG</span>.</p>
+</dd>
+<dt><span class="kword">FLDG</span></dt><dd><p>An integer required which represents the
+number of points for which the electric potential, electric field and electric field gradient will be
+computed. If this number is zero, the electric field gradient acting
+on each nucleus will be computed. If nonzero, then either the coordinates (in au) for
+each point or labels for each atom center have to be supplied, one entry for each point.
+In case a label is supplied it must match one of those given previous in the input during specification
+of the coordinates of the atom centers. Using a label instead of a coordinate can e.g. be useful
+in something like a geometry optimization where the coordinate isn’t known when the input is written.
+This keyword is mutually exclusive with <span class="kword">EPOT</span> and <span class="kword">EFLD</span>.</p>
+</dd>
+<dt><span class="kword">EMPC</span></dt><dd><p>Use point charges specified by the keyword <span class="kword">XField</span> when calculating the Orbital-Free Embedding potential.</p>
+</dd>
+<dt><span class="kword">RF-Input</span></dt><dd><p>Specification of reaction field parameters, consult the reaction field section of this manual.</p>
+</dd>
+</dl>
+</section>
+<section id="keywords-associated-with-nuclear-charge-distribution-models">
+<h3><span class="section-number">4.2.21.1.7. </span>Keywords associated with nuclear charge distribution models<a class="headerlink" href="#keywords-associated-with-nuclear-charge-distribution-models" title="Permalink to this headline">¶</a></h3>
+<p>Input parameters associated with different models of the nuclear charge distribution. The
+default is to use a point charge representation.</p>
+<dl class="keywordlist simple">
+<dt><span class="kword">FINIte</span></dt><dd><p>Request a finite center representation of the nuclei by a single exponent s-type Gaussian.</p>
+</dd>
+<dt><span class="kword">MGAUSsian</span></dt><dd><p>Request a finite center representation of the nuclei by a modified Gaussian.</p>
+</dd>
+</dl>
+</section>
+<section id="the-saddle-method-for-transition-state-optimization">
+<h3><span class="section-number">4.2.21.1.8. </span>The Saddle method for transition state optimization<a class="headerlink" href="#the-saddle-method-for-transition-state-optimization" title="Permalink to this headline">¶</a></h3>
+<p>The Saddle method <span id="id6">[<a class="reference internal" href="../../references.html#id173" title="J. M. del Campo, A. M. Köster. J. Chem. Phys., 129 (2008) 024107(1–12).">91</a>]</span> is a method to locate transition states (TS). The method, in practice, can be viewed as a
+series of constrained optimization along the reaction path, which connects two starting structure (could be
+the reactants and products of a reaction), to locate the region of the TS and a subsequent unconstrained optimization
+to locate the TS. The only data needed for the procedure are the energies and coordinates of the two structures.
+<strong>Note</strong> that this option will overwrite the
+coordinates which have already been specified with the normal input of the molecular geometry. However, this does
+not make that input section redundant and should always be included.</p>
+<dl class="keywordlist">
+<dt><span class="kword">RP-Coordinates</span></dt><dd><p>This activates the Saddle method for TS geometry optimization.
+The line is followed by an integer specifying the number of symmetry unique coordinates to be specified. This
+is followed by two sets of input — one line with the energy and then the Cartesian coordinates in bohr — for
+each of the two starting structures of the Saddle method. Note that the order of the coordinates must always
+match the order specified with the conventional input of the coordinates of the molecular system.
+Alternatively, two lines with the filenames containing the coordinates of reactants and products, respectively,
+(in XYZ format) can be given.</p>
+</dd>
+<dt><span class="kword">NOALign</span></dt><dd><p>By default, the two starting structures are aligned to minimize the root mean square distance (RMSD) between them,
+in particular, the first structure is moved and the second structure remains fixed.
+If this keyword is given, the starting structures are used as given.</p>
+</dd>
+<dt><span class="kword">ALIGn only</span></dt><dd><p>The two starting structures are aligned, but nothing more is done.
+An input block for <span class="program">SEWARD</span> is still needed, but no integrals are computed.</p>
+</dd>
+<dt><span class="kword">WEIGhts</span></dt><dd><p>Relative weights of each atom to use for the alignment and for the calculations of the
+“distance” between structures. The possibilities are:</p>
+<div class="list docutils container">
+<p><strong>MASS</strong>. This is the default. Each atom is given a weight proportional to its mass. Equivalent
+to mass-weighted coordinates.</p>
+<p><strong>EQUAL</strong>. All atoms have an equal weight.</p>
+<p><strong>HEAVY</strong>. Only heavy atoms are considered, with equal weights. Hydrogens are given zero weight.</p>
+</div>
+<div class="compound">
+<p class="compound-first">A list of <span class="math notranslate nohighlight">\(N\)</span> numbers can also be provided, and they will be used as weights for the <span class="math notranslate nohighlight">\(N\)</span>
+symmetry-unique atoms. For example:</p>
+<div class="compound-middle highlight-none notranslate"><div class="highlight"><pre><span></span>WEIGhts
+0 0 0 0 0 0 1 1 1 1 1 1 0 0 0 0
+</pre></div>
+</div>
+<p class="compound-last">will align only atoms 7–12 out of 16.</p>
+</div>
+<p>Note that, in any case, weights of 0 are likely to cause problems with constraints, and they will
+be increased automatically.</p>
+</dd>
+<dt><span class="kword">SADDle</span></dt><dd><p>Step size reduction for each macro iteration of the saddle method.
+The value is given in weighted coordinates, divided by the square root of the total weight
+(see the <span class="kword">WEIGHTS</span> keyword).
+Default value is 0.1 au.</p>
+</dd>
+</dl>
+</section>
+<section id="geometry-optimization-using-constrained-internal-coordinates">
+<h3><span class="section-number">4.2.21.1.9. </span>Geometry optimization using constrained internal coordinates<a class="headerlink" href="#geometry-optimization-using-constrained-internal-coordinates" title="Permalink to this headline">¶</a></h3>
+<div class="compound">
+<p class="compound-first">These keyword are used together with the <span class="program">GEO</span> to optimize the relative position of two or
+more rigid fragments. The starting geometry can either be defined by supplying an xyz-file for each
+fragment using the keyword <span class="kword">coord</span> or by placing a file named <span class="file">$Project.zmt</span> in a directory
+named <span class="file">$Project.GEO</span>. The z-matrix should be in the following format:</p>
+<div class="compound-middle highlight-none notranslate"><div class="highlight"><pre><span></span>O     0.982011 0                                 1
+H     0.982013 0   104.959565 0                  2   1
+H     1.933697 1   107.655494 1   114.496053 1   2   3   1
+O     0.988177 0   173.057942 1   -56.200750 1   4   2   3
+H     0.979890 0   104.714572 0   179.879745 1   5   4   2
+</pre></div>
+</div>
+<p class="compound-last">where the three columns of real numbers are internal coordinates, and the last
+three columns of integers indicate which other atoms that are used to define
+the coordinate. The type of coordinates from left to right are bond distances,
+bond angles and dihedral angels, both for the coordinates and the link. The
+column of integers just to the right of each coordinate indicate if this
+coordinate should be optimized or not (1 = optimize, 0 = do not optimize).</p>
+</div>
+<p>There are also two utility-keywords used to create a z-matrix or to write out
+a constraint-definition for <span class="program">SLAPAF</span> and keywords to rotate and translate
+fragments. (See documentation for <span class="program">GEO</span> for more details)</p>
+<dl class="keywordlist simple">
+<dt><span class="kword">HYPER</span></dt><dd><p>This keyword is used to specify that a geometry optimization with constrained
+internal coordinates shall be performed later, a z-matrix and a set of
+displaced geometries are therefore constructed. The keyword should be followed by three
+real numbers defining the maximum displacement for each coordinate type.
+The order from left to right is bond distances, bond angles and dihedral angles.
+To use default values for the parameters the mutually exclusive keyword
+<span class="kword">geo</span> should be entered instead.</p>
+</dd>
+<dt><span class="kword">GEO</span></dt><dd><p>This keyword is used to specify that a geometry optimization with constrained
+internal coordinates shall be performed later, a z-matrix and a set of displaced
+geometries are therefore constructed. Default values of 0.15 Å, 2.5 degrees,
+and 2.5 degrees are used for the maximum displacement of bond distances, bond
+angles and dihedral angles respectively. To enter other values for the parameters
+the mutually exclusive keyword <span class="kword">hyper</span> should be used.</p>
+</dd>
+<dt><span class="kword">OPTH</span></dt><dd><p>This keyword is used to define the specific details of the optimization algorithm used
+for the geometry optimization in constrained internal coordinates.
+This keyword should be followed by two to three lines of parameter. The first line should
+contain an integer indicating optimization type (1 = steepest descent, 2 = a mix of
+steepest descent and Newton’s method, and 3 = Newton’s method). The second line
+should contain a real number defining a step factor.
+This number is multiplied with the gradient to obtain the step length.
+For optimization type 2 a third line containing a real number that defines a gradient limit
+should be entered. This limit determines how large the gradient must be for the steepest
+descent algorithm to be used. When the gradient is smaller than this limit Newton’s method
+is used instead.</p>
+</dd>
+<dt><span class="kword">OLDZ</span></dt><dd><p>This keyword is used both to start a new calculation from a user-defined z-matrix and
+to restart calculations. When using the keyword for a new calculation a directory
+<span class="file">$Project.GEO</span> must exist and contain a file called <span class="file">$Project.zmt</span> with a z-matrix in
+the format defined above. The directory must not contain any files with the suffix <span class="file">.info</span>
+when performing a fresh calculation since these files contain restart information.</p>
+</dd>
+<dt><span class="kword">ZONLY</span></dt><dd><p>This keyword is used to construct a z-matrix from a set of xyz-files (fragments)
+and store it in the directory <span class="file">$Project.GEO</span>. The optimization parameters
+of the resulting z-matrix are set so that only coordinates linking fragments are
+set to 1 (= optimize coordinate).</p>
+</dd>
+<dt><span class="kword">ZCONS</span></dt><dd><p>This keyword is used to define constraints from a set of xyz-files (fragments)
+on a form that could be supplied to the
+<span class="program">SLAPAF</span> in order to keep the fragments rigid. The resulting constraints-file
+is named <span class="file">$Project.cns</span> and stored in the directory <span class="file">$Project.GEO</span>. The
+atom-numbers in this constraint-file will not match those of your original xyz-file and
+should not be used together with this. Instead a new xyz-file named <span class="file">cons.xyz</span> is created
+and placed into the directory <span class="file">$Project.GEO</span>, this has the proper numbering to use together with the constraints.</p>
+</dd>
+<dt><span class="kword">ORIGIN</span></dt><dd><p>This keyword is used to translate and rotate a set of xyz-files. The keyword must be entered
+before the xyz-files is entered with <span class="kword">coord</span>.
+The keyword should be followed by two lines for each fragment in the input.
+The first row should contain 3 real numbers defining a translation (x, y, z),
+the second row should contain 9 numbers defining a rotation (row1, row2, row3 of
+rotation matrix). The keyword <span class="kword">origin</span> is mutually exclusive with the keyword <span class="kword">frgm</span>
+which is an alternative way to express the same rotations and translations.</p>
+</dd>
+<dt><span class="kword">FRGM</span></dt><dd><p>This keyword is used together with the keywords <span class="kword">rot</span> and <span class="kword">trans</span> to define
+rotation and translation of a specific fragment. <span class="kword">Frgm</span> defines an active fragment (each xyz-file is considered a fragment, the files are numbered based on
+order of appearance in the input from top to bottom). The keyword must be entered before the xyz-file it is supposed to modify is
+entered with <span class="kword">coord</span>. Each occurence of
+<span class="kword">frgm</span> should be followed by either one of or both of the keywords <span class="kword">rot</span> and <span class="kword">trans</span>
+to define rotation and translation. This keyword is mutually exclusive with the keyword <span class="kword">origin</span></p>
+</dd>
+<dt><span class="kword">ROT</span></dt><dd><p>This keyword should be followed by nine real numbers defining the rotation for the fragment defined by
+the preceding <span class="kword">frgm</span>. The numbers should be the nine elements of a rotation matrix
+listed with one full row at the time.</p>
+</dd>
+<dt><span class="kword">TRANS</span></dt><dd><p>This keyword should be followed by three real numbers defining the translation for the fragment defined
+by the preceding <span class="kword">frgm</span>. The numbers should be the x, y and z coordinates of the translation
+in that order.</p>
+</dd>
+</dl>
+<p>Example of an input:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;GATEWAY
+Title
+Water Dimer
+frgm=2
+trans=3.0 0.0 0.0
+Coord=water_monomer.xyz
+Coord=water_monomer.xyz
+Group=c1
+basis=cc-pVTZ
+hyper
+0.2 3.0 3.0
+opth
+3
+15.0d0
+</pre></div>
+</div>
+<p>In this example a water dimer is constructed from a single monomer by translating
+it 3.0 Å with the keyword trans. An optimization in constrained internal
+coordinates using newtons method with a step-factor of 15.0d0 are prepared for. For
+more details on these optimization see the manual entry for the module
+<span class="program">GEO</span>.</p>
+</section>
+<section id="qm-mm-calculations-with-molcas-gromacs">
+<h3><span class="section-number">4.2.21.1.10. </span>QM/MM calculations with <span class="sc">Molcas</span>/<span class="program">GROMACS</span><a class="headerlink" href="#qm-mm-calculations-with-molcas-gromacs" title="Permalink to this headline">¶</a></h3>
+<p>The following keywords apply to QM/MM calculations performed with the <span class="sc">Molcas</span>/<span class="program">GROMACS</span> interface (see <a class="reference internal" href="espf.html#ug-sec-espf"><span class="std std-numref">Section 4.2.15</span></a> for more details).</p>
+<dl class="keywordlist simple">
+<dt><span class="kword">GROMacs</span></dt><dd><p>Requests that the definition of the full QM+MM system should be imported from <span class="program">GROMACS</span>. The keyword should be followed by one of the options <span class="kword">SIMPLE</span> or <span class="kword">CASTMM</span> on the next line. In the case of <span class="kword">SIMPLE</span>, all MM atoms defined in the <span class="program">GROMACS</span> input will be treated as <em>outer</em> MM atoms in <span class="sc">Molcas</span>. This means, for example, that in a geometry optimization, their positions will be updated using microiterations rather than the conventional optimization scheme. Conversely, <span class="kword">CASTMM</span> requests that certain MM atoms should be treated as <em>inner</em> MM atoms in <span class="sc">Molcas</span>. Their positions will be updated with the same scheme as used for the QM atoms. The <span class="kword">CASTMM</span> option should be followed by two additional input lines, the first one containing the number of MM atoms to convert from outer to inner type, and the second containing a list of those atoms (using their corresponding <span class="program">GROMACS</span> indices).</p>
+</dd>
+<dt><span class="kword">LINKatoms</span></dt><dd><p>Defines link atoms for use with the Morokuma updating scheme. The desired number of link atoms should be given as an integer on the next line. This should be followed by additional input lines, one for each link atom to be defined. Each definition should be of the form ILA, IQM, IMM, SCALE, where ILA, IQM and IMM are the <span class="program">GROMACS</span> indices of the link atom and the corresponding QM and MM frontier atoms, respectively. SCALE is the scaling factor to be used in the Morokuma scheme. Note that each link atom must be defined as a QM atom in the <span class="program">GROMACS</span> input. In addition, the frontier MM atom must be an inner MM atom specified as discussed above.</p>
+</dd>
+</dl>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+        </div>
+        <div class="sidebar">
+          <h3>Table of Contents</h3>
+          <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../intro.html">1. Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../installation.guide/ig.html">2. Installation Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../tutorials/tut.html">3. Short Guide to <span class="sc">Molcas</span></a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../ug.html">4. User’s Guide</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../env-main.html">4.1. The <span class="sc">Molcas</span> environment</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="../programs.html">4.2. Programs</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="alaska.html">4.2.1. <span class="program">ALASKA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="averd.html">4.2.2. <span class="program">AVERD</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="caspt2.html">4.2.3. <span class="program">CASPT2</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="casvb.html">4.2.4. <span class="program">CASVB</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="ccsdt.html">4.2.5. <span class="program">CCSDT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="chcc.html">4.2.6. <span class="program">CHCC</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="cht3.html">4.2.7. <span class="program">CHT3</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="cmocorr.html">4.2.8. <span class="program">CMOCORR</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="cpf.html">4.2.9. <span class="program">CPF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="dimerpert.html">4.2.10. <span class="program">DIMERPERT</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dmrgscf.html">4.2.11. <span class="program">DMRGSCF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="dynamix.html">4.2.12. <span class="program">DYNAMIX</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="eda.html">4.2.13. <span class="program">EDA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="embq.html">4.2.14. <span class="program">EMBQ</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="espf.html">4.2.15. <span class="program">ESPF</span> (+ QM/MM interface)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="expbas.html">4.2.16. <span class="program">EXPBAS</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="extf.html">4.2.17. <span class="program">EXTF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="falcon.html">4.2.18. <span class="program">FALCON</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="false.html">4.2.19. <span class="program">FALSE</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="ffpt.html">4.2.20. <span class="program">FFPT</span></a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">4.2.21. <span class="program">GATEWAY</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="genano.html">4.2.22. <span class="program">GENANO</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="geo.html">4.2.23. <span class="program">GEO</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="grid_it.html">4.2.24. <span class="program">GRID_IT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="guessorb.html">4.2.25. <span class="program">GUESSORB</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="guga.html">4.2.26. <span class="program">GUGA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gugaci.html">4.2.27. <span class="program">GUGACI</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gugadrt.html">4.2.28. <span class="program">GUGADRT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="level.html">4.2.29. <span class="program">LEVEL</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="localisation.html">4.2.30. <span class="program">LOCALISATION</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="loprop.html">4.2.31. <span class="program">LOPROP</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mbpt2.html">4.2.32. <span class="program">MBPT2</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mckinley.html">4.2.33. <span class="program">MCKINLEY</span> (a.k.a. <span class="program">DENALI</span>)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mclr.html">4.2.34. <span class="program">MCLR</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mcpdft.html">4.2.35. <span class="program">MCPDFT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mknemo.html">4.2.36. <span class="program">MKNEMO</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="motra.html">4.2.37. <span class="program">MOTRA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mpprop.html">4.2.38. <span class="program">MPPROP</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mpssi.html">4.2.39. <span class="program">MPSSI</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mrci.html">4.2.40. <span class="program">MRCI</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mula.html">4.2.41. <span class="program">MULA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="nemo.html">4.2.42. <span class="program">NEMO</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="nevpt2.html">4.2.43. <span class="program">NEVPT2</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="numerical_gradient.html">4.2.44. <span class="program">NUMERICAL_GRADIENT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="poly_aniso.html">4.2.45. <span class="program">POLY_ANISO</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="qmstat.html">4.2.46. <span class="program">QMSTAT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="quater.html">4.2.47. <span class="program">QUATER</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="rasscf.html">4.2.48. <span class="program">RASSCF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="rassi.html">4.2.49. <span class="program">RASSI</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="rhodyn.html">4.2.50. <span class="program">RHODYN</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="rpa.html">4.2.51. <span class="program">RPA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="scf.html">4.2.52. <span class="program">SCF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="seward.html">4.2.53. <span class="program">SEWARD</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="single_aniso.html">4.2.54. <span class="program">SINGLE_ANISO</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="slapaf.html">4.2.55. <span class="program">SLAPAF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="surfacehop.html">4.2.56. <span class="program">SURFACEHOP</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="symmetrize.html">4.2.57. <span class="program">SYMMETRIZE</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="vibrot.html">4.2.58. <span class="program">VIBROT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="wfa.html">4.2.59. <span class="program">WFA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../basis_library.html">4.2.60. The Basis Set Libraries</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../tools.html">4.3. GUI</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../advanced.examples/ae.html">5. Advanced Examples and Annexes</a></li>
+</ul>
+
+          <div role="search">
+            <h3 style="margin-top: 1.5em;">Search</h3>
+            <form class="search" action="../../search.html" method="get">
+                <input type="text" name="q" />
+                <input type="submit" value="Go" />
+                <input type="hidden" name="check_keywords" value="yes" />
+                <input type="hidden" name="area" value="default" />
+            </form>
+          </div>
+        </div>
+        <div class="clearer"></div>
+      </div>
+    </div>
+
+    <div class="footer-wrapper">
+      <div class="footer">
+        <div class="left">
+          <div role="navigation" aria-label="related navigaton">
+            <a href="ffpt.html" title="4.2.20. FFPT"
+              >previous</a> |
+            <a href="genano.html" title="4.2.22. GENANO"
+              >next</a> |
+            <a href="../../genindex.html" title="General Index"
+              >index</a>
+          </div>
+          <div role="note" aria-label="source link" class="source_link">
+              <a href="../../../Manual.pdf">Get PDF</a>
+              |
+              <a href="../../_sources/users.guide/programs/gateway.rst.txt"
+                rel="nofollow">Show Source</a>
+          </div>
+        </div>
+
+        <div class="right">
+          
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017–2026, MOLCAS Team.
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    </div>
+        </div>
+        <div class="clearer"></div>
+      </div>
+    </div>
+
+  </body>
+</html>

@@ -1,0 +1,29 @@
+Hubbard parameters are derived from first principles. For this purpose, we have employed an
+adapted version of the LR-cDFT approach, enabling perturbative calculations with orbital
+resolution. This approach intrinsically incorporates intra-shell screening, which often causes
+orbital-resolved U parameters to be significantly smaller than their shell-averaged counter-
+parts. Provided a proper selection of the target manifold, the orbital resolution therefore
+enables a more surgical use of DFT+U that avoids overcorrections, as comparative calcula-
+tions of six Fe(II) molecular hexacomplexes as well as of the charge-transfer insulators pyrite
+and pyrolusite underscore.
+For instance, the orbital-resolved approach effectively addresses the bias in adiabatic spin
+energies towards HS states observed in shell-averaged DFT+U.76 Particularly noteworthy is
+its success in accurately predicting spin energies across a diverse spectrum of Fe(II) hexa-
+complexes, achieved through selective corrections of the highly localized t2g orbitals. Explicit
+fractional charge calculations on Fe[CNH]6
+2+ suggest that these improvements are not co-
+incidental: the orbital-resolved approach reliably counteracts the spurious global curvature
+of DFT with (semi-)local functionals with respect to the fractional addition or removal of
+electrons, reducing the FCE by an order of magnitude. In contrast, shell-averaged Hub-
+bard U corrections exhibit a mixed performance: while they effectively diminish the FCE
+in the HS states, their efficacy wanes when addressing the LS states. Here, instead of rec-
+tifying the FCE, the convex error characteristic of (semi-)local DFT is converted into a
+comparably pronounced concave error. The results also suggest that a sole correction of the
+localized t2g orbitals performs slightly better than a joint correction of t2g and the rather
+hybridized eg manifold, even when using orbital-resolved U parameters. The superiority of
+the orbital-resolved formulation over the shell-averaged approximation also extends to the
+charge-transfer insulators FeS2 and β-MnO2. The correct non-magnetic ground state of the
+former is only stabilized when orbital-resolved Hubbard parameters are used. The magni-
+tude of the large experimental band gap of the latter can only be achieved by applying a
+pinpointed Hubbard correction to the frontier O-pz orbitals, whereas standard Hubbard U
+40

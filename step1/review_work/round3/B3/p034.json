@@ -1,0 +1,292 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 34,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p034.png",
+  "printed_page": 4,
+  "layout": "single_column",
+  "visual_anchor": "Small ruled 4-column table (empty top-left cell, 'grid number / lower bound / upper bound') with '128 × 128 × 128' and 'π rad' in the 3-body row, caption 'TABLE 2: MGP hyperparameters' below; italic 'interpolation.py' in last line; lower half blank.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Supplementary Table 2 (MGP hyperparameters) and SI methods prose on MGP grids; round-2 exclusion as references was wrong.",
+   "Table 2 approved as a whole: 2-body row is '/'-delimited; 3-body row b003 has no cell delimiters but cell boundaries are recoverable from units ('... 0 rad' ends lower bound). Values incl. ×, π, Å verified at 300 dpi.",
+   "Third-party code pointer: 1-D/3-D cubic splines from 'Github repository interpolation.py [8]' (no URL on this page)."
+  ],
+  "tables": [
+   {
+    "table_ref": "Supplementary Table 2",
+    "segments": [
+     "doc_3806d3c18816:p034:b001",
+     "doc_3806d3c18816:p034:b002",
+     "doc_3806d3c18816:p034:b003"
+    ],
+    "complete": true,
+    "structure_ok": true,
+    "values_match_image": true,
+    "note": "Header row (3 labels; top-left cell empty) + 2 data rows, each one segment. 3-body row lacks '/' cell separators; boundaries recoverable from units. All values (144; 128 × 128 × 128; 2.35 Å; 7.2 Å; 0 rad; π rad) match crop."
+   }
+  ],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p034-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p034-02.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p034:b000",
+     "doc_3806d3c18816:p034:b001",
+     "doc_3806d3c18816:p034:b002",
+     "doc_3806d3c18816:p034:b003",
+     "doc_3806d3c18816:p034:b004",
+     "doc_3806d3c18816:p034:b005",
+     "doc_3806d3c18816:p034:b006",
+     "doc_3806d3c18816:p034:b007",
+     "doc_3806d3c18816:p034:b008",
+     "doc_3806d3c18816:p034:b009",
+     "doc_3806d3c18816:p034:b010",
+     "doc_3806d3c18816:p034:b011",
+     "doc_3806d3c18816:p034:b012",
+     "doc_3806d3c18816:p034:b013",
+     "doc_3806d3c18816:p034:b014",
+     "doc_3806d3c18816:p034:b015",
+     "doc_3806d3c18816:p034:b016",
+     "doc_3806d3c18816:p034:b017",
+     "doc_3806d3c18816:p034:b018"
+    ],
+    "finding": "Supplementary Table 2 heading, cells, caption and SI methods prose labelled references_candidate; should be heading/table/caption/body."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "code",
+    "pointer": "Github repository interpolation.py [8]",
+    "segment_id": "doc_3806d3c18816:p034:b018"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p034:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Bold subheading 'Supplementary Table 2: On-the-fly Training Settings of Mapped Gaussian Process' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b001",
+   "decision": "approved",
+   "content_kind": "table_content",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": "Supplementary Table 2",
+   "basis": "Header cells 'grid number / lower bound / upper bound' match crop (top-left cell empty)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b002",
+   "decision": "approved",
+   "content_kind": "table_content",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": "Supplementary Table 2",
+   "basis": "Row '2-body / 144 / 2.35 Å / 7.2 Å' matches crop cell by cell."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b003",
+   "decision": "approved",
+   "content_kind": "table_content",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": "Supplementary Table 2",
+   "basis": "Row '3-body | 128 × 128 × 128 | 2.35 Å, 2.35 Å, 0 rad | 7.2 Å, 7.2 Å, π rad' matches crop; × and π retained; no cell separators but boundaries recoverable."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Caption 'TABLE 2: MGP hyperparameters' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'For MGP, the hyperparameters are shown in Table 2. To interpolate a function, we need' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'to choose a closed interval and determine the grid points in this interval. The number of' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "'grid points for the mapped spline models ... trade-off between accuracy' matches; rendered 'trade-offbetween'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'For 2-body, the interval is chosen as [a, b], where a should' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'be smaller than the minimal interatomic distance in MD simulation, and b is set to be the' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "'same as the 2-body cutoff of GP. For 3-body, we choose a “cube” space' matches; 'cutoffof'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'closed interval in each dimension. Since 3-body describes triplets, i.e. the triangle formed' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'... two bonds connected to the center atom, r1,' matches; subscript flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "inline_math_garbled",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'a12 = ⟨r̂1, r̂2⟩ between r1 and r2, we use (r1, r2, a12)'; hats detached ('ˆr1'), space lost before 'between'; meaning intact."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'up interpolation function. So the interval for r1 and r2 should be chosen the same as 2-body,' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "'only the upper bound is changed to the 3-body cutoff of GP. For the angle, the lower bound' matches; 'cutoffof'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'fixed to be 0 and π' matches; π retained."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'chosen by users.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p034:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'The 1-D and 3-D cubic spline functions come from Github repository interpolation.py [8].' matches (italic lost only)."
+  }
+ ]
+}

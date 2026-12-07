@@ -1,0 +1,177 @@
+that
+selectivity
+is
+determined
+within
+the micropores.
+We
+qualitatively identiﬁed the effect of such modiﬁed concentrations
+in the branched-selective hydroformylation by using published
+kinetic laws for the rate of formation of the branched (RB) and of
+the linear (RL) aldehyde that have been empirically determined
+for the hydroformylation of propene30. The two kinetic laws are
+shown in Eqs. (1) and (2) and depict the rate of formation of the
+branched and linear product, respectively, in the hydroformyla-
+tion of propene with kB (110 °C) = 2.12 × 10−7 (m3/mol)/1.94 s,
+KBCO (110 °C) = 1.35 × 10−3 m3/mol, kL (110 °C) = 2.01 × 10−7
+(m3/mol)/2.17 s and KLCO (110 °C) = 8.014 × 10−3 m3/mol.
+RB ¼ kB H2
+½
+0:32 CO
+½
+ Co2 CO
+ð
+Þ8
+
+0:62 alkene
+½
+
+1 þ KBCO CO
+½
+
+ð
+Þ2
+;
+ð1Þ
+RL ¼ kL½H20:55½CO½Co2ðCOÞ80:75½alkene0:87
+ð1 þ KLCO CO
+½
+Þ2
+:
+ð2Þ
+A qualitative assessment of the effect of concentration within
+the pores of the MOF can be done by calculating RB/RL rates
+relative to that calculated for standard homogeneous conditions,
+assuming that the order on the different reactants and catalysts is
+the same using 1-hexene and propene as oleﬁns under the same
+conditions, which is a good approximation since the overall rate is
+not dependent on the size of the linear terminal oleﬁn54. The
+concentration of H2 and CO at different pressures in 1-hexene
+was
+calculated
+using
+the
+Soave
+modiﬁcations
+of
+the
+Redlich–Kwong equation (SRK) (Supplementary Table 19)55.
+We used the Monte Carlo simulation data presented above to
+calculate the concentrations of the reactants within the MOF
+pores by multiplying the concentrations found in the homo-
+geneous reaction by a factor Z derived in the Monte Carlo
+simulations (Supplementary Tables 20–23). Figure 3b shows the
+syngas pressure dependence of RB/RL in UMCM-1-NH2 (green)
+and MOF-74(Zn) (blue) compared to the homogeneous reaction
+(red) and depicts how we can increase RB/RL at 15–25 bar within
+the pores of UMCM-1-NH2 and MOF-74(Zn), the latter being
+superior
+as
+supported
+by
+experimental
+results.
+The
+local
+concentration of the different species and the—in part favoured
+—isomerization of the alkene inﬂuence the rate of formation of
+the branched and of the linear aldehydes. The MOF micropores
+create the right conditions to tune the concentration of the
+reactants and push the kinetic limit of the homogeneous reaction
+favouring
+the
+formation
+of
+the
+branched
+aldehydes.
+The
+correlation between experimental B/L ratio (Fig. 3a) and
+calculated data (Fig. 3b) as function of syngas pressure is evident.
+The deviations are more prominent in the MOF-74(Zn) case at
+high pressure and are caused by a lower Co uptake (36% at 61
+bar, Supplementary Table 4) and by higher conversion.
+In summary, MOFs can provide the right microporous
+environment to enhance branched selectivity by increasing the
+branched rate of formation while decreasing that of the linear
+because of concentration variations within their micropores. Not
+all microporous materials can push such limits since the material
+should adsorb the Co complex while minimizing the coordinative
+interaction with the catalyst and be inert towards syngas.
+Substrate scope. Substrate scope was performed with screening
+aimed at achieving full conversion to show that this easy
+5.6
+4.6
+3.6
+2.6
+1.6
+0.6
+25
+35
+45
+55
+65
+75
+85
+95
+RB/RL [MOF]÷RB/RL [homogeneous]
+Syngas pressure [CO:H2 = 1] (bar)
+1.55
+1.45
+1.35
+1.25
+1.15
+1.05
+0.95
+5
+15
+25
+35
+45
+55
+65
+75
+85
+95
+15
+105
+a
+Calculated
+Syngas pressure [CO:H2 = 1] (bar)
+B/L [MOF]÷B/L [homogeneous]
+b
+Experimental
+Homogeneous
+UMCM-1-NH2
+MOF-74(Zn)
+Fig. 3 Experimental and calculated selectivity comparison. a Experimental branched to linear ratios (B/L) with MixUMCM-1-NH2 (28%) and MOF-74
+(Zn) relative to the homogeneous B/L as function of syngas pressure (Supplementary Table 9). b Calculated relative rates of formation of the branched
+and linear aldehydes (RB/RL) in the MOFs UMCM-1-NH2 and MOF-74(Zn) and homogeneous phase referenced to the homogeneous system as a function
+of syngas pressure.
+Table 2 Afﬁnity of the different species with the frameworks is reported as percentage occupancy (%occup.)a.
+Entry
+MOF
+1-hexene Rel. density
+H2 %occup.
+CO %occup.
+1
+UMCM-1
+1.04 ± 0.01
+40.0 ± 0.5%
+41.3 ± 0.5%
+2
+UMCM-1-NH2
+1.04 ± 0.01
+39.1 ± 0.1%
+40.8 ± 0.5%
+3
+MOF-74(Zn)
+1.14 ± 0.01
+22.4 ± 0.7%
+21.9 ± 1.4%
+a% occup is related to the average number of molecules of that species in the MOF’s simulation box. The error is computed as standard deviation over ten independent simulations. The ﬁrst column
+reports the relative density of 1-hexene (Rel. density) computed in the pore volume with respect to the density observed in the homogeneous simulation box (see also Supplementary Tables 17 and 18).
+NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-020-14828-6
+ARTICLE
+NATURE COMMUNICATIONS |  (2020) 11:1059 | https://doi.org/10.1038/s41467-020-14828-6 | www.nature.com/naturecommunications
+5

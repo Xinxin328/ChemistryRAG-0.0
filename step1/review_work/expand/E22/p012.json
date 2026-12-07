@@ -1,0 +1,142 @@
+{
+ "page": {
+  "doc_id": "doc_e4345168e5cb",
+  "pdf_page": 12,
+  "image": "step1/corpus_v1/review_images/doc_e4345168e5cb-p012.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000 为文献段，bbox x=39.7—294.9、y=49.1—549.7，其下 b001（x=39.7—294.8, y=561.1—592.6）为致谢开头；右栏 b002—b011 bbox 均 x=306.1—561.3，y 从 49.1 依次排到 581.8，各段较矮、逐段下移。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 为文献 44—59，与第 11 页的 1—43 续接编号完整。",
+   "b000 第 44 条把 Å 印成 '.ANG.'（'1.9-.ANG. resolution'），属参考文献内字形替换，条目已整段排除。",
+   "本页其余为致谢、作者贡献、利益冲突、补充材料与通讯信息、同行评审说明、重印许可、出版方声明与 CC BY 4.0 许可声明，均按 back_matter 排除；许可文字逐字登记在 license_statements。",
+   "b005 给出补充材料地址 https://doi.org/10.1038/s41467-024-46723-9。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [
+   {"software": "PyMOL", "version": "2.5.0", "segment_id": "doc_e4345168e5cb:p012:b000", "quote": "The PyMOL Molecular Graphics System, Version 2.5.0"},
+   {"software": "AMBER", "version": "2020", "segment_id": "doc_e4345168e5cb:p012:b000", "quote": "Case, D. A. et al. AMBER 2020"}
+  ],
+  "license_statements": [
+   {"segment_id": "doc_e4345168e5cb:p012:b010", "statement": "This article is licensed under a Creative Commons Attribution 4.0 International License", "url": "http://creativecommons.org/licenses/by/4.0/"}
+  ],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "https://doi.org/10.1038/s41467-024-46723-9", "segment_id": "doc_e4345168e5cb:p012:b005"}
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_e4345168e5cb:p012:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "编号 44—59 的文献条目，逐字含 'Biochemistry 29, 6609–6618 (1990)'、'J. Chem. Phys. 98, 10089–10092 (1993)'、'Zenodo https://doi.org/10.5281/zenodo.10670371 (2023)'；第 44 条含 Å 的字形替换 '.ANG.'，但整段按手册排除为 references。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p012:b001",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "致谢段，逐字含 'PID2021-123332OB-C22'、'MCIN/AEI/10.13039/501100011033/'、'ERDF A way of making Europe'，属资助致谢，按手册归 back_matter。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p012:b002",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "致谢续段，逐字含 'CIPROM/2021/079 of Generalitat Valenciana'、'Maria Zambrano fellowship'、'Salvador de Madariaga'，为资助与致谢内容，按手册归 back_matter。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p012:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "标题为 'Author contributions'，正文说明 K.Z.、P.G.、C.A. R-G. 等分工，属作者贡献声明，按手册归 back_matter。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p012:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "标题 'Competing interests'，正文 'The authors declare no competing interests.'，属利益冲突声明，按手册归 back_matter。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p012:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "出版方附加信息：'Supplementary information The online version contains supplementary material available at https://doi.org/10.1038/s41467-024-46723-9.'，属出版方说明，按手册归 back_matter；补充材料地址已登记为 resource_pointer。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p012:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "通讯信息样板 'Correspondence and requests for materials should be addressed to Iñaki Tuñón.'，按手册归 back_matter。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p012:b007",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "同行评审说明 'Nature Communications thanks the anonymous reviewer(s)...'，属出版方说明，按手册归 back_matter。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p012:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "重印与许可信息样板，含 'http://www.nature.com/reprints'，按手册归 back_matter。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p012:b009",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "出版方声明 'Publisher’s note Springer Nature remains neutral...'，按手册归 back_matter。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p012:b010",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Open Access 许可样板，逐字含 'Creative Commons Attribution 4.0 International License' 与 'http://creativecommons.org/licenses/by/4.0/'，属许可声明，按手册归 back_matter，并登记到 license_statements。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p012:b011",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅 '© The Author(s) 2024'，为版权行，按手册归 back_matter。"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 14,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p014.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b005 页眉 bbox 60.5—557.5、ro=0；左栏 b000（y 67.7—89.6）与 b001（y 90.6—763.5）的 x 均为 60.5—300.5，ro=1、2；右栏 b002（y 68.5—636.6）、b003（y 642.6—663.6）、b004（y 674.7—763.5）的 x 均为 324.5—564.5（b003 右缘止于 505.1），ro=3、4、5。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b002 是一个纵贯右栏 y=68.5—636.6 的巨型合并段，把结语正文、代码/数据可用性、'■ASSOCIATED CONTENT' 的 Supporting Information 说明、'■AUTHOR INFORMATION' 的通讯作者与 ORCID/邮箱全部并进同一 segment。",
+   "右栏底部 b003 为出版方联系方式样板、b004 为 Notes/致谢（含 '■ACKNOWLEDGMENTS'）。",
+   "ORCID '0000-0001-7971- / 4767' 与 SI 段中的 'sı' 图标字符按行内文本保留。",
+   "本页无表格；doc 的 tables.jsonl 只有 p001 一条记录；本页无独立公式段。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "merged_segment_body_with_back_matter",
+    "segments": ["doc_618654a6094b:p014:b002"],
+    "finding": "b002 把结语正文、数据/代码可用性、Supporting Information 说明与 AUTHOR INFORMATION（通讯作者、ORCID、邮箱）合并成一段，应拆分为正文、resource pointer 与 back_matter 三类。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Zenodo DOI: 10.5281/zenodo.4756093",
+    "segment_id": "doc_618654a6094b:p014:b002"
+   },
+   {
+    "kind": "code",
+    "pointer": "PLUMED NEST60 plumID:21.023 at https://www.plumed-nest.org/eggs/21/023/",
+    "segment_id": "doc_618654a6094b:p014:b002"
+   },
+   {
+    "kind": "supplement",
+    "pointer": "https://pubs.acs.org/doi/10.1021/acs.jpca.1c02869",
+    "segment_id": "doc_618654a6094b:p014:b002"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_618654a6094b:p014:b005",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "期刊页眉 'The Journal of Physical Chemistry A / pubs.acs.org/JPCA / Article'，bbox 60.5—557.5、y=47.9—57.9，非知识内容。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p014:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "短段 'so viewing multiple embeddings obtained with different perplexity values is quite common.106'，与上页末尾 'with a single set of bandwidths,' 衔接，无控制字符；引文号 106 粘在句末已登记 caveat。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p014:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "左栏整段：'we use a Gaussian mixture where each term has its bandwidths optimized for a different perplexity value'、'limit α →∞'、'Ceriotti et al.73'、'WT-FPS107'、'Section 4.2' 逐字可读，无控制字符；'weight- / tempered' 等行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p014:b002",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": ["text_extra_or_interleaved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "该段先为结语正文（'we have implemented the MRSE method and weight-tempered random sampling in the open-source PLUMED library'、Zenodo DOI 10.5281/zenodo.4756093），随后直接混入 '■ASSOCIATED CONTENT / sı Supporting Information'、SI 目录与 '■AUTHOR INFORMATION' 的通讯作者、ORCID 与邮箱；一段之内混排了正文、资源指针与 back_matter，原样入索引不可靠，故 hold（内容未出错，缺的是分段）。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p014:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 'Complete contact information is available at: https://pubs.acs.org/10.1021/acs.jpca.1c02869' 是出版方通讯地址样板，bbox 位于右栏底部，属 back_matter。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p014:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Notes / The authors declare no competing financial interest.' 与 '■ACKNOWLEDGMENTS / We want to thank ...' 的致谢段落，属利益冲突与致谢类 back_matter。"
+  }
+ ]
+}

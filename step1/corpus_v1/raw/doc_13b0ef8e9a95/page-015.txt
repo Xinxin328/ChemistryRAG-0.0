@@ -1,0 +1,114 @@
+15
+TABLE I. Some of the most common expanded ensembles, together with the expansion collective variables ∆uλ(x) that deﬁne
+the OPES target bias, Eq. (8), and the free energy diﬀerences ∆F(λ), Eq. (5). Each of the considered target biases can in turn
+be expressed as a function of one or two CVs. It is also possible to easily combine these ensembles to form new ones, as shown
+in Sec. VI A.
+Target Ensemble
+Expansion CVs
+Parameters
+CVs
+Linearly Expanded
+λ∆u(x)
+{λ}
+∆u(x)
+Multicanonical
+(β −β0)U(x)
+{β}
+U(x)
+Multibaric
+β0(p −p0)V (x)
+{p}
+V (x)
+Multithermal-Multibaric
+(β −β0)U(x) + (βp −β0p0)V (x)
+{β, p}
+U(x), V (x)
+Multiumbrella
+(s(x) −sλ)2/(2σ2)
+{sλ}
+s(x)
+Appendix B: Improving Robustness for
+the Multiumbrella Target
+In order to make the iterative optimization scheme
+more eﬀective, in some cases it proved useful to intro-
+duce two small modiﬁcations when targeting the mul-
+tiumbrella ensemble.
+When the iterative scheme starts, the ﬁrst guess of
+the ∆Fn(sλ) comes from just one single point, and is
+thus very inaccurate for CV values far away from the
+visited one. In particular it tends to become extremely
+large, which causes the bias to be very strong in pushing
+the system to the farthest sλ-value. This initial bias is
+stronger the smaller the σ, and might even cause the
+simulation to fail during the very ﬁrst biased steps. To
+avoid this, we can limit the initial value of the ∆Fn(sλ)
+estimates to be always smaller than a given value, thus
+∆F0(sλ) ≤∆E. This ∆E value can be set to be equal
+to an estimate of the free energy barrier that has to be
+overcome.
+Thus, similarly to Ref. 3, we add an extra
+optional parameter called “barrier”, that sets the value
+of ∆E. This barrier guess does not have to be perfect and
+a very rough estimate typically suﬃces. Also, we did not
+observe signiﬁcant change in the convergence speed, thus
+we suggest to use this extra parameter only in case of an
+initial failure of the simulation, due to a too strong initial
+bias. The barrier parameter can in principle be used also
+with types of expansion other than the multiumbrella
+one, even though in those cases it might be less useful.
+The second modiﬁcation, comes from the observation
+that, contrary to the previously considered expanded en-
+sembles, the multiumbrella one is not granted to sample
+the full unbiased distribution P0(x). This can be a prob-
+lem for the iterative scheme, because all the ∆Fn(sλ)
+use as reference the unbiased free energy F0 = −log Z0,
+whose estimate can vary substantially if P0 is not prop-
+erly sampled. Typically it should be easy to chose an
+interval ∆s that contains all the s values relevant for P0,
+but if this is not the case then the problem can be ﬁxed by
+simply adding P0 itself to the target distribution. To add
+P0 to the target, it is suﬃcient to add an extra expansion
+CV ∆u0(x) ≡0, that always returns zero.
+In the examples presented in the paper we did not have
+to use any of these two modiﬁcations.
+[1] D. J. Earl and M. W. Deem, Parallel tempering: Theory,
+applications, and new perspectives, Physical Chemistry
+Chemical Physics 7, 3910 (2005).
+[2] A. P. Lyubartsev, A. A. Martsinovski, S. V. Shevkunov,
+and P. N. VorontsovVelyaminov, New approach to Monte
+Carlo calculation of the free energy: Method of expanded
+ensembles, The Journal of Chemical Physics 96, 1776
+(1992).
+[3] M. Invernizzi and M. Parrinello, Rethinking Metady-
+namics: From Bias Potentials to Probability Distribu-
+tions, The Journal of Physical Chemistry Letters 11,
+2731 (2020), arXiv:1909.07250.
+[4] A. Laio and M. Parrinello, Escaping free-energy min-
+ima, Proceedings of the National Academy of Sciences
+99, 12562 (2002).
+[5] G. M. Torrie and J. P. Valleau, Monte Carlo free energy
+estimates using non-Boltzmann sampling: Application to
+the sub-critical Lennard-Jones ﬂuid, Chemical Physics
+Letters 28, 578 (1974).
+[6] G. Torrie and J. Valleau, Nonphysical sampling distri-
+butions in Monte Carlo free-energy estimation:
+Um-
+brella sampling, Journal of Computational Physics 23,
+187 (1977).
+[7] R. H. Swendsen and J.-S. Wang, Replica Monte Carlo
+Simulation of Spin-Glasses, Physical Review Letters 57,
+2607 (1986).
+[8] E. Marinari and G. Parisi, Simulated Tempering: A New
+Monte Carlo Scheme, Europhysics Letters (EPL) 19, 451
+(1992).
+[9] Y. Sugita and Y. Okamoto, Replica-exchange molecular
+dynamics method for protein folding, Chemical Physics
+Letters 314, 141 (1999).
+[10] G. Bussi, F. L. Gervasio, A. Laio, and M. Parrinello, Free-
+Energy Landscape for β Hairpin Folding from Combined
+Parallel Tempering and Metadynamics, Journal of the
+American Chemical Society 128, 13435 (2006).
+[11] S. Piana and A. Laio, A Bias-Exchange Approach to Pro-
+tein Folding, The Journal of Physical Chemistry B 111,
+4553 (2007).
+[12] M. Bonomi and M. Parrinello, Enhanced Sampling in the

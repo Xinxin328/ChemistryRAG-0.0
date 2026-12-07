@@ -1,0 +1,85 @@
+{
+ "page": {
+  "doc_id": "doc_2cfa1cc47f52",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_2cfa1cc47f52-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 fills the whole left column (x 39.7-294.9, y 49.1-742.7, ro=0); the right column holds b001 (x 306.1-561.4, y 49.1-400.0, ro=1), then b002 starting with the 'Methods' heading (y 411.2-614.2, ro=2) and b003 starting with the 'Training of c-NNP and APTNN' heading (y 627.0-742.7, ro=3). No figure, table or formula region has extracted text.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "The page is continuous prose: left column (b000, the limitations and conclusion paragraphs) then right column b001-b003, where the Methods section begins at b002 and its subsection at b003.",
+   "Software named in the Methods text is cp2k, e3nn, PyTorch, i-PI and n2p2, but no version number is printed with any of them, so software_versions is empty.",
+   "b003 states 'an equilibrated 128 water molecule box', the same training box that p007 b002 renders as '128-meter molecule box'; the two pages disagree on the unit word.",
+   "Several words are glued or emitted one per line by justification ('as / recently / implemented / in / the / cp2k / software / package44', 'envir- / onment').",
+   "No page number or running footer was segmented; printed_page is null."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "cross_page_inconsistency",
+    "segments": [
+     "doc_2cfa1cc47f52:p007:b002",
+     "doc_2cfa1cc47f52:p008:b003"
+    ],
+    "finding": "The same c-NNP/APTNN training box is described as '128-meter molecule box' on p007 and '128 water molecule box' on p008; the digit 128 agrees but the unit word does not, and the text layer alone cannot decide which page is faithful."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2cfa1cc47f52:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Full left column of the Discussion (limitations + conclusion); field values '0.2 V Å−1' keep their minus sign, references '(Fig. 1F)', '(Fig. 4)', '(Eq. (5))' are intact, and 'electro- / statics' / 'mul- / tipole' / 'deno- / ted' retain line-end hyphens with both halves present."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p008:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Right-column conclusion text from 'boundary conditions, it does not require training...' to '...dielectric screening is not as strong as in water.'; the reference to 'ϵr' has a flattened subscript, citation markers ('simulations8', 'APT framework') are intact, and 'magni- / tude' / 'con- / densed' keep line-end hyphens."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p008:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Methods headings ('Methods', 'Implementation of PNNP') plus the implementation paragraph; the software names 'cp2k', 'e3nn', 'PyTorch', 'i-PI' and the references 'Eq. (2)' appear intact, with citation digits welded on ('package44', 'e3nn73', 'library74', 'implementation75'). One justified line is emitted one word per line and 'envir- / onment' keeps a line-end hyphen."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p008:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "Subsection heading 'Training of c-NNP and APTNN' plus the first paragraph; 'n2p276' is the package name n2p2 with citation 76 welded on, 'RPBE-D337' likewise, and the counts '27 snapshots' and '10,368 APTs' appear verbatim; 'sym- / metry' retains its line-end hyphen."
+  }
+ ]
+}

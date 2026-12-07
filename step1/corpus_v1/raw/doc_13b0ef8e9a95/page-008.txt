@@ -1,0 +1,71 @@
+8
+FIG. 2. Multithermal-multibaric simulation of chignolin. (a) Sampled target distribution in the CV space of potential energy
+and volume. (b) Relative eﬀective sample size at diﬀerent temperatures and pressures. The bottom corner of high temperatures
+and low pressures is excluded from the target to avoid vaporization of the system. (c) Time evolution of the two biased CVs
+and of the Cα-RSMD for one of the 40 walkers. An RMSD threshold between folded and unfolded is highlighted with a dashed
+line.
+other miniprotein can have a non-trivial phase diagram,
+with unfolding both at low temperature and at high pres-
+sure.
+C.
+Thermodynamic Integration
+Another interesting application of our method is its
+use for performing thermodynamic integration[64]. Let’s
+consider a system with reduced potential energy u0(x)
+and free energy F0 = −log Z0 and another similar system
+with potential u1(x) and free energy F1. We are inter-
+ested in calculating the free energy diﬀerence ∆F0→1 =
+F1 −F0, for instance because we know the free energy of
+one of the two systems and in this way we can retrieve
+the other one. The key idea of thermodynamic integra-
+tion is to deﬁne a ladder of intermediate systems with
+reduced potentials uλ(x) and 0 < λ < 1, to connect the
+two systems.
+The free energy diﬀerence ∆F0→1 to go
+from the u0 system to the u1 can be calculated via the
+following integral:
+∆F0→1 =
+1
+Z
+0
+∂uλ(x)
+∂λ
+
+uλ
+dλ .
+(19)
+Typically individual simulations are run using uλ(x)
+for diﬀerent values of λ and the ensemble average
+D
+∂uλ(x)
+∂λ
+E
+uλ
+is estimated for each of them.
+Then the
+integration in Eq. (19) can be carried out numerically,
+e.g. using the trapezoid rule or a Gaussian quadrature.
+The most common way to deﬁne the intermediate
+states uλ(x) is via a linear interpolation
+uλ(x) = u0(x) + λ∆u(x) ,
+(20)
+where ∆u(x) ≡u1(x) −u0(x).
+In this case we have
+∂uλ/∂λ = ∆u.
+In the spirit of the present paper, we aim at perform-
+ing a single simulation that samples all values of λ si-
+multaneously. It is then possible to reweight for any λ
+and calculate the integral in Eq. (19). Thus we simu-
+late the system at u0(x) and build a target p{λ}(x) as in
+Eq. (3) using N{λ} λ-points in the interval 0 < λ < 1.
+The OPES iterative equations, Eqs. (10) and (11), can be
+written using the expansion CVs ∆uλ = λ∆u as deﬁned
+in Eq. (20).
+Finally we notice that thermodynamic integration can
+be performed using interpolation schemes diﬀerent from
+the linear one, and our method is general and can be ap-
+plied also in those scenarios, simply by properly deﬁning
+the expansion CVs ∆uλ(x).
+Example: TIP4P Water to Lennard-Jones
+We now use the thermodynamic integration formalism
+described above to calculate the free energy of TIP4P

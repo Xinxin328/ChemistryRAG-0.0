@@ -1,0 +1,317 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 31,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p031.png",
+  "printed_page": 1,
+  "layout": "single_column",
+  "visual_anchor": "Large roman 'Supplementary Materials' heading at mid-page above a dotted-free contents list with right-aligned page numbers 2-14; rotated arXiv stamp in left margin; two email footnotes bottom-left; printed '1' bottom centre.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "SI title page of embedded arXiv supplement (arXiv:2008.11796v2), printed page 1.",
+   "Title, author and affiliation lines b000-b006 duplicate the main-article title block p001:b000-b006 verbatim; excluded as duplicated front matter.",
+   "Contents list b008-b020 is navigation only; round-2 held it, round-3 excludes it as front_matter.",
+   "arXiv side stamp b024 is interleaved at ro=4 between affiliation lines (margin artefact, excluded).",
+   "Printed page number '1' has no segment."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p031:b020",
+     "doc_3806d3c18816:p031:b021",
+     "doc_3806d3c18816:p031:b022"
+    ],
+    "finding": "pilot_v3 labels the contents entry 'Supplementary References 14' and the two corresponding-author email footnotes as references_candidate; they are contents navigation and author email footnotes, not bibliography."
+   },
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p031:b010",
+     "doc_3806d3c18816:p031:b011",
+     "doc_3806d3c18816:p031:b012",
+     "doc_3806d3c18816:p031:b013",
+     "doc_3806d3c18816:p031:b014",
+     "doc_3806d3c18816:p031:b015",
+     "doc_3806d3c18816:p031:b016",
+     "doc_3806d3c18816:p031:b017",
+     "doc_3806d3c18816:p031:b018",
+     "doc_3806d3c18816:p031:b019"
+    ],
+    "finding": "Contents-list entries are labelled caption_candidate; they are table-of-contents navigation lines, not captions."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p031:b000",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Title line 1 'Bayesian Force Fields from Active Learning for Simulation of' matches image, but it duplicates main-article title p001:b000."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b001",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Title line 2 'Inter-Dimensional Transformation of Stanene' matches image; duplicate of p001:b001."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b002",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Author line (Yu Xie ... Boris Kozinsky with 1,2 and */dagger marks) matches image; duplicate of p001:b002; '*' glued before 'Jonathan'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b003",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Affiliation 1 'John A. Paulson School of Engineering and Applied Sciences,' matches image; duplicate of p001:b003."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b024",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Rotated arXiv side stamp 'arXiv:2008.11796v2 [physics.comp-ph] 18 Feb 2021' in left margin."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b004",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Affiliation continuation 'Harvard University, Cambridge, MA 02138, USA' matches image; duplicate of p001:b004."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b005",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Affiliation 2 'Robert Bosch LLC, Research and Technology Center,' matches image; duplicate of p001:b005."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b006",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'Cambridge, Massachusetts 02142, USA' matches image; duplicate of p001:b006."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b007",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Large 'Supplementary Materials' title-page line; carries no content."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b008",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry 'Supplementary Methods ... 2'; navigation only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b009",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry 'Supplementary Method 1: Multi-Component Systems ... 2'; navigation only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b010",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry 'Supplementary Tables ... 3'; navigation only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b011",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry 'Supplementary Table 1: On-the-fly Training Settings of Gaussian Process ... 3'; navigation only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b012",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry for Supplementary Table 2 (page 4); navigation only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b013",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry 'Supplementary Table 3: Bulk Polymorphism ... 5'; navigation only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b014",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry 'Supplementary Table 4: Accuracy Validation ... 6'; navigation only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b015",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry 'Supplementary Figures ... 7'; navigation only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b016",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry 'Supplementary Figure 1: Bulk Polymorphism ... 7'; navigation only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b017",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry 'Supplementary Figure 2: Convergence ... 9'; navigation only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b018",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry 'Supplementary Figure 3: Phase Transition Process ... 11'; navigation only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b019",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry 'Supplementary Figure 4: Performance ... 13'; navigation only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b020",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Contents entry 'Supplementary References ... 14'; navigation, not a reference entry (pilot role references_candidate is wrong)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b021",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Corresponding-author email footnote '* xiey@g.harvard.edu' at page bottom."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p031:b022",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Corresponding-author email footnote '† bkoz@seas.harvard.edu' at page bottom."
+  }
+ ]
+}

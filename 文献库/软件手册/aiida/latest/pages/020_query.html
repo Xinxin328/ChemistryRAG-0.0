@@ -1,0 +1,1097 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>How to find and query for data &#8212; AiiDA 3.0.0.dev0 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/design-style.1e8bd061cd6da7fc9cf755528e8ffc24.min.css?v=0a3b3ea7" />
+    <link rel="stylesheet" type="text/css" href="../_static/aiida-custom.css?v=b8032fec" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../_static/documentation_options.js?v=afcbd73c"></script>
+    <script src="../_static/doctools.js?v=888ff710"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=4398fdc2"></script>
+    <script src="../_static/design-tabs.js?v=36754332"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'howto/query';</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="How to share data" href="share_data.html" />
+    <link rel="prev" title="How to work with data" href="data.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <script async type="text/javascript" src="/_/static/javascript/readthedocs-addons.js"></script><meta name="readthedocs-project-slug" content="aiida-core" /><meta name="readthedocs-version-slug" content="latest" /><meta name="readthedocs-resolver-filename" content="/howto/query.html" /><meta name="readthedocs-http-status" content="200" /></head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../_static/logo_aiida_docs.png" class="logo__image only-light" alt="AiiDA 3.0.0.dev0 documentation - Home"/>
+    <script>document.write(`<img src="../_static/logo_aiida_docs.png" class="logo__image only-dark" alt="AiiDA 3.0.0.dev0 documentation - Home"/>`);</script>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../intro/index.html">
+    Introduction
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../installation/index.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="index.html">
+    How-To Guides
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../topics/index.html">
+    Topics
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../internals/index.html">
+    Internal architecture
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../reference/core_plugins.html">
+    Core plugins
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../reference/index.html">
+    Reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="http://aiida.net" title="AiiDA" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../_static/logo-aiida-gray.svg" class="icon-link-image" alt="AiiDA"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://aiida.discourse.group" title="Discourse" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-discourse fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Discourse</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.github.com/aiidateam/aiida-core" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.twitter.com/aiidateam" title="Twitter" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-x-twitter fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Twitter</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../intro/index.html">
+    Introduction
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../installation/index.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="index.html">
+    How-To Guides
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../topics/index.html">
+    Topics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../internals/index.html">
+    Internal architecture
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../reference/core_plugins.html">
+    Core plugins
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../reference/index.html">
+    Reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="http://aiida.net" title="AiiDA" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../_static/logo-aiida-gray.svg" class="icon-link-image" alt="AiiDA"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://aiida.discourse.group" title="Discourse" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-discourse fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Discourse</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.github.com/aiidateam/aiida-core" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.twitter.com/aiidateam" title="Twitter" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-x-twitter fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Twitter</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="interact.html">How to interact with AiiDA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="daemon.html">How to manage the daemon</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugins_install.html">How to install plugins</a></li>
+<li class="toctree-l1"><a class="reference internal" href="run_codes.html">How to run external codes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="run_shell_commands.html">How to run shell commands</a></li>
+<li class="toctree-l1"><a class="reference internal" href="run_workflows.html">How to run multi-step workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ssh.html">How to setup SSH connections</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugin_codes.html">How to write a plugin for an external code</a></li>
+<li class="toctree-l1"><a class="reference internal" href="write_workflows.html">How to write and extend workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="workchains_restart.html">How to write error-resistant workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="data.html">How to work with data</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">How to find and query for data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="share_data.html">How to share data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="archive_profile.html">How to inspect an archive</a></li>
+<li class="toctree-l1"><a class="reference internal" href="visualising_graphs.html">How to visualize provenance</a></li>
+<li class="toctree-l1"><a class="reference internal" href="installation.html">How to manage your installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tune_performance.html">How to tune high-throughput performance</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugins_develop.html">How to package plugins</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cookbook.html">Cookbook</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tricks_real_world_runs.html">Real-world calculations: tips and tricks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="faq.html">Frequently Asked Questions</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="index.html" class="nav-link">How-To Guides</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page">How to find...</li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="how-to-find-and-query-for-data">
+<span id="how-to-query"></span><h1>How to find and query for data<a class="headerlink" href="#how-to-find-and-query-for-data" title="Link to this heading">#</a></h1>
+<p>An AiiDA database stores a graph of connected entities, which can be <em>queried</em> with the <code class="xref py py-class docutils literal notranslate"><span class="pre">QueryBuilder</span></code> class.</p>
+<p>Before starting to write a query, it helps to:</p>
+<ul>
+<li><div class="line-block">
+<div class="line">Know what you want to query for.</div>
+<div class="line">In the language of databases, you need to tell the backend what <em>entity</em> you are looking for and optionally which of its properties you want to <em>project</em>.</div>
+<div class="line">For example, you might be interested in the label of a calculation and the PKs of all its outputs.</div>
+</div>
+</li>
+<li><div class="line-block">
+<div class="line">Know the relationships between entities you are interested in.</div>
+<div class="line">Nodes of an AiiDA graph (vertices) are connected with links (edges).</div>
+<div class="line">A node can for example be either the input or output of another node, but also an ancestor or a descendant.</div>
+</div>
+</li>
+<li><div class="line-block">
+<div class="line">Know how you want to filter the results of your query.</div>
+</div>
+</li>
+</ul>
+<p>Once you are clear about what you want and how you can get it, the <code class="xref py py-class docutils literal notranslate"><span class="pre">QueryBuilder</span></code> will build an SQL-query for you.</p>
+<p>There are two ways of using the <code class="xref py py-class docutils literal notranslate"><span class="pre">QueryBuilder</span></code>:</p>
+<ol class="arabic simple">
+<li><p>In the <em>appender</em> method, you construct your query step by step using the <code class="docutils literal notranslate"><span class="pre">QueryBuilder.append()</span></code> method.</p></li>
+<li><p>In the <em>dictionary</em> approach, you construct a dictionary that defines your query and pass it to the <code class="xref py py-class docutils literal notranslate"><span class="pre">QueryBuilder</span></code>.</p></li>
+</ol>
+<p>Both APIs provide the same functionality - the appender method may be more suitable for interactive use, e.g., in the <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">shell</span></code>, whereas the dictionary method can be useful in scripting.
+In this section we will focus on the basics of the appender method.
+For more advanced queries or more details on the query dictionary, see the <a class="reference internal" href="../topics/database.html#topics-database-advancedquery"><span class="std std-ref">topics section on advanced querying</span></a>.</p>
+<section id="selecting-entities">
+<span id="how-to-query-select"></span><h2>Selecting entities<a class="headerlink" href="#selecting-entities" title="Link to this heading">#</a></h2>
+<p>Using the <code class="docutils literal notranslate"><span class="pre">append()</span></code> method of the <code class="xref py py-class docutils literal notranslate"><span class="pre">QueryBuilder</span></code>, you can query for the entities you are interested in.
+Suppose you want to query for calculation job nodes in your database:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida.orm</span><span class="w"> </span><span class="kn">import</span> <span class="n">QueryBuilder</span>
+<span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>       <span class="c1"># Instantiating instance. One instance -&gt; one query</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">CalcJobNode</span><span class="p">)</span>    <span class="c1"># Setting first vertex of path</span>
+</pre></div>
+</div>
+<p>If you are interested in instances of different classes, you can also pass an iterable of classes.
+However, they have to be of the same ORM-type (e.g. all have to be subclasses of <code class="xref py py-class docutils literal notranslate"><span class="pre">Node</span></code>):</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>       <span class="c1"># Instantiating instance. One instance -&gt; one query</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">([</span><span class="n">CalcJobNode</span><span class="p">,</span> <span class="n">WorkChainNode</span><span class="p">])</span> <span class="c1"># Setting first vertices of path, either WorkChainNode or Job.</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Processes have both a run-time <code class="xref py py-class docutils literal notranslate"><span class="pre">Process</span></code> that executes them and a <code class="xref py py-class docutils literal notranslate"><span class="pre">Node</span></code> that stores their data in the database (see the <a class="reference internal" href="../topics/processes/concepts.html#topics-processes-concepts-types"><span class="std std-ref">corresponding topics section</span></a> for a detailed explanation).
+The <code class="xref py py-class docutils literal notranslate"><span class="pre">QueryBuilder</span></code> allows you to pass either the <code class="xref py py-class docutils literal notranslate"><span class="pre">Node</span></code> class (e.g. <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJobNode</span></code>) or the <code class="xref py py-class docutils literal notranslate"><span class="pre">Process</span></code> class (e.g. <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJob</span></code>), which will automatically select the right entity for the query.
+Using either <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJobNode</span></code> or <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJob</span></code> will produce the same query results.</p>
+</div>
+</section>
+<section id="retrieving-results">
+<span id="how-to-query-results"></span><h2>Retrieving results<a class="headerlink" href="#retrieving-results" title="Link to this heading">#</a></h2>
+<p>Once you have <em>appended</em> the entity you want to query for to the <code class="xref py py-class docutils literal notranslate"><span class="pre">QueryBuilder</span></code>, the next question is how to get the results.
+There are several ways to obtain data from a query:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>                 <span class="c1"># Instantiating instance</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">CalcJobNode</span><span class="p">)</span>              <span class="c1"># Setting first vertices of path</span>
+
+<span class="n">first_row</span> <span class="o">=</span> <span class="n">qb</span><span class="o">.</span><span class="n">first</span><span class="p">()</span>              <span class="c1"># Returns a list (!) of the results of the first row</span>
+
+<span class="n">all_results_d</span> <span class="o">=</span> <span class="n">qb</span><span class="o">.</span><span class="n">dict</span><span class="p">()</span>           <span class="c1"># Returns all results as a list of dictionaries</span>
+
+<span class="n">all_results_l</span> <span class="o">=</span> <span class="n">qb</span><span class="o">.</span><span class="n">all</span><span class="p">()</span>            <span class="c1"># Returns a list of lists</span>
+</pre></div>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>If your query only has a single projection, use <code class="docutils literal notranslate"><span class="pre">flat=True</span></code> in the <code class="docutils literal notranslate"><span class="pre">first</span></code> and <code class="docutils literal notranslate"><span class="pre">all</span></code> methods to return a single value or a flat list, respectively.</p>
+</div>
+<p>You can also return your query as a generator:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">all_res_d_gen</span> <span class="o">=</span> <span class="n">qb</span><span class="o">.</span><span class="n">iterdict</span><span class="p">()</span>       <span class="c1"># Return a generator of dictionaries</span>
+<span class="n">all_res_l_gen</span> <span class="o">=</span> <span class="n">qb</span><span class="o">.</span><span class="n">iterall</span><span class="p">()</span>        <span class="c1"># Returns a generator of lists</span>
+</pre></div>
+</div>
+<p>This will retrieve the data in batches, and you can start working with the data before the query has completely finished.
+For example, you can iterate over the results of your query in a for loop:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">qb</span><span class="o">.</span><span class="n">iterall</span><span class="p">():</span>
+    <span class="c1"># do something with a single entry in the query result</span>
+</pre></div>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>When looping over the result of a query, use the <code class="docutils literal notranslate"><span class="pre">iterall</span></code> (or <code class="docutils literal notranslate"><span class="pre">iterdict</span></code>) generator instead of <code class="docutils literal notranslate"><span class="pre">all</span></code> (or <code class="docutils literal notranslate"><span class="pre">dict</span></code>).
+This avoids loading the entire query result into memory, and it also delays committing changes made to AiiDA objects inside the loop until the end of the loop is reached.
+If an exception is raised before the loop ends, all changes are reverted.</p>
+</div>
+</section>
+<section id="filters">
+<span id="how-to-query-filters"></span><h2>Filters<a class="headerlink" href="#filters" title="Link to this heading">#</a></h2>
+<p>Usually you do not want to query for <em>all</em> entities of a certain class, but rather <em>filter</em> the results based on certain properties.
+Suppose you do not want all <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJobNode</span></code> data, but only those that are <code class="docutils literal notranslate"><span class="pre">finished</span></code>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>                 <span class="c1"># Initialize a QueryBuilder instance</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+    <span class="n">CalcJobNode</span><span class="p">,</span>                    <span class="c1"># Append a CalcJobNode</span>
+    <span class="n">filters</span><span class="o">=</span><span class="p">{</span>                       <span class="c1"># Specify the filters:</span>
+        <span class="s1">'attributes.process_state'</span><span class="p">:</span> <span class="s1">'finished'</span><span class="p">,</span>  <span class="c1"># the process is finished</span>
+    <span class="p">},</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>You can apply multiple filters to one entity in a query.
+Say you are interested in all calculation jobs in your database that are <code class="docutils literal notranslate"><span class="pre">finished</span></code> <strong>and</strong> have <code class="docutils literal notranslate"><span class="pre">exit_status</span> <span class="pre">==</span> <span class="pre">0</span></code>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>                 <span class="c1"># Initialize a QueryBuilder instance</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+    <span class="n">CalcJobNode</span><span class="p">,</span>                    <span class="c1"># Append a CalcJobNode</span>
+    <span class="n">filters</span><span class="o">=</span><span class="p">{</span>                       <span class="c1"># Specify the filters:</span>
+        <span class="s1">'attributes.process_state'</span><span class="p">:</span> <span class="s1">'finished'</span><span class="p">,</span>     <span class="c1"># the process is finished AND</span>
+        <span class="s1">'attributes.exit_status'</span><span class="p">:</span> <span class="mi">0</span>                 <span class="c1"># has exit_status == 0</span>
+    <span class="p">},</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>In case you want to query for calculation jobs that satisfy one of these conditions, you can use the <code class="docutils literal notranslate"><span class="pre">or</span></code> operator:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+    <span class="n">CalcJobNode</span><span class="p">,</span>
+    <span class="n">filters</span><span class="o">=</span><span class="p">{</span>
+        <span class="s1">'or'</span><span class="p">:[</span>
+            <span class="p">{</span><span class="s1">'attributes.process_state'</span><span class="p">:</span> <span class="s1">'finished'</span><span class="p">},</span>
+            <span class="p">{</span><span class="s1">'attributes.exit_status'</span><span class="p">:</span> <span class="mi">0</span><span class="p">}</span>
+        <span class="p">]</span>
+    <span class="p">},</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>If we had written <code class="docutils literal notranslate"><span class="pre">and</span></code> instead of <code class="docutils literal notranslate"><span class="pre">or</span></code> in the example above, we would have performed the exact same query as the previous one, because <code class="docutils literal notranslate"><span class="pre">and</span></code> is the default behavior if you provide several filters as key-value pairs in a dictionary to the <code class="docutils literal notranslate"><span class="pre">filters</span></code> argument.
+In case you want all calculation jobs with state <code class="docutils literal notranslate"><span class="pre">finished</span></code> or <code class="docutils literal notranslate"><span class="pre">excepted</span></code>, you can also use the <code class="docutils literal notranslate"><span class="pre">in</span></code> operator:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+    <span class="n">CalcJobNode</span><span class="p">,</span>
+    <span class="n">filters</span><span class="o">=</span><span class="p">{</span>
+        <span class="s1">'attributes.process_state'</span><span class="p">:</span> <span class="p">{</span><span class="s1">'in'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'finished'</span><span class="p">,</span> <span class="s1">'excepted'</span><span class="p">]}</span>
+    <span class="p">},</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<section id="programmatic-syntax-for-filters">
+<span id="how-to-query-filters-programmatic"></span><h3>Programmatic syntax for filters<a class="headerlink" href="#programmatic-syntax-for-filters" title="Link to this heading">#</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">New in version 2.6.</span></p>
+</div>
+<p>Filter keys may be defined programmatically, providing in modern IDEs (including AiiDA’s <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">shell</span></code>) autocompletion of fields and operators.
+For example, the above query may be given as</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+    <span class="n">CalcJobNode</span><span class="p">,</span>
+    <span class="n">filters</span><span class="o">=</span><span class="p">{</span>
+        <span class="n">CalcJobNode</span><span class="o">.</span><span class="n">fields</span><span class="o">.</span><span class="n">process_state</span><span class="p">:</span> <span class="p">{</span><span class="s1">'in'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'finished'</span><span class="p">,</span> <span class="s1">'excepted'</span><span class="p">]},</span>
+    <span class="p">},</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<p>In this approach, <code class="docutils literal notranslate"><span class="pre">CalcJobNode.fields.</span></code> will suggest (autocomplete) the queryable fields of <code class="docutils literal notranslate"><span class="pre">CalcJobNode</span></code> allowing the user to explore the node’s attributes directly while constructing the query.</p>
+<p>Alternatively, the entire filtering expression may be provided programmatically as logical expressions:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+    <span class="n">CalcJobNode</span><span class="p">,</span>
+    <span class="n">filters</span><span class="o">=</span><span class="n">CalcJobNode</span><span class="o">.</span><span class="n">fields</span><span class="o">.</span><span class="n">process_state</span><span class="o">.</span><span class="n">in_</span><span class="p">([</span><span class="s1">'finished'</span><span class="p">,</span> <span class="s1">'excepted'</span><span class="p">]),</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Logical operations are distributed by type. As such, <code class="docutils literal notranslate"><span class="pre">Node.fields.&lt;some_field&gt;.</span></code> will <cite>only</cite> provide the <a class="reference internal" href="../topics/database.html#topics-database-advancedquery"><span class="std std-ref">supported operations</span></a> for the type of <code class="docutils literal notranslate"><span class="pre">some_field</span></code>, in this case <code class="docutils literal notranslate"><span class="pre">==</span></code>, <code class="docutils literal notranslate"><span class="pre">in_</span></code>, <code class="docutils literal notranslate"><span class="pre">like</span></code>, and <code class="docutils literal notranslate"><span class="pre">ilike</span></code>, for type <code class="docutils literal notranslate"><span class="pre">str</span></code>.</p>
+</div>
+<p>Logical expressions may be strung together with <code class="docutils literal notranslate"><span class="pre">&amp;</span></code> and <code class="docutils literal notranslate"><span class="pre">|</span></code> to construct complex queries.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">filters</span><span class="o">=</span><span class="p">(</span>
+    <span class="p">(</span><span class="n">Node</span><span class="o">.</span><span class="n">fields</span><span class="o">.</span><span class="n">ctime</span> <span class="o">&lt;</span> <span class="n">datetime</span><span class="p">(</span><span class="mi">2030</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">))</span>
+    <span class="o">&amp;</span> <span class="p">(</span>
+        <span class="p">(</span><span class="n">Node</span><span class="o">.</span><span class="n">fields</span><span class="o">.</span><span class="n">pk</span><span class="o">.</span><span class="n">in_</span><span class="p">([</span><span class="mi">4</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">15</span><span class="p">,</span> <span class="mi">16</span><span class="p">,</span> <span class="mi">23</span><span class="p">,</span> <span class="mi">42</span><span class="p">]))</span>
+        <span class="o">|</span> <span class="p">(</span><span class="n">Node</span><span class="o">.</span><span class="n">fields</span><span class="o">.</span><span class="n">label</span><span class="o">.</span><span class="n">like</span><span class="p">(</span><span class="s2">"</span><span class="si">%s</span><span class="s2">ome_label%"</span><span class="p">))</span>
+    <span class="p">)</span>
+    <span class="o">&amp;</span> <span class="p">(</span><span class="n">Node</span><span class="o">.</span><span class="n">fields</span><span class="o">.</span><span class="n">extras</span><span class="o">.</span><span class="n">has_key</span><span class="p">(</span><span class="s2">"some_key"</span><span class="p">))</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p><code class="docutils literal notranslate"><span class="pre">()</span></code> may be used to override the natural precedence of <code class="docutils literal notranslate"><span class="pre">|</span></code>.</p>
+</div>
+</section>
+<section id="operator-negations">
+<span id="how-to-query-filters-operator-negations"></span><h3>Operator negations<a class="headerlink" href="#operator-negations" title="Link to this heading">#</a></h3>
+<p>A filter can be turned into its associated <strong>negation</strong> by adding an exclamation mark, <code class="docutils literal notranslate"><span class="pre">!</span></code>, in front of the operator.
+So, to query for all calculation jobs that are not a <code class="docutils literal notranslate"><span class="pre">finished</span></code> or <code class="docutils literal notranslate"><span class="pre">excepted</span></code> state:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+    <span class="n">CalcJobNode</span><span class="p">,</span>
+    <span class="n">filters</span><span class="o">=</span><span class="p">{</span>
+        <span class="s1">'attributes.process_state'</span><span class="p">:</span> <span class="p">{</span><span class="s1">'!in'</span><span class="p">:</span> <span class="p">[</span><span class="s1">'finished'</span><span class="p">,</span> <span class="s1">'excepted'</span><span class="p">]}</span>
+    <span class="p">},</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The above rule applies to all operators.
+For example, you can check non-equality with <code class="docutils literal notranslate"><span class="pre">!==</span></code>, since this is the equality operator (<code class="docutils literal notranslate"><span class="pre">==</span></code>) with a negation prepended.</p>
+</div>
+<p>A complete list of all available operators can be found in the <a class="reference internal" href="../topics/database.html#topics-database-advancedquery-tables-operators"><span class="std std-ref">advanced querying section</span></a>.</p>
+<div class="versionadded" id="how-to-query-filters-operator-negations-new">
+<p><span class="versionmodified added">New in version 2.6: </span>Programamtic filter negation</p>
+<p>In the new <a class="reference internal" href="#how-to-query-filters-programmatic"><span class="std std-ref">logical expression syntax</span></a>, negation can be achieved by prepending <code class="docutils literal notranslate"><span class="pre">~</span></code> to any expression.
+For example <code class="docutils literal notranslate"><span class="pre">~(Int.fields.value</span> <span class="pre">&lt;</span> <span class="pre">5)</span></code> is equivalent to <code class="docutils literal notranslate"><span class="pre">Int.fields.value</span> <span class="pre">&gt;=</span> <span class="pre">5</span></code>.</p>
+</div>
+</section>
+</section>
+<section id="relationships">
+<span id="how-to-query-relationships"></span><h2>Relationships<a class="headerlink" href="#relationships" title="Link to this heading">#</a></h2>
+<p>It is possible to query for data based on its relationship to another entity in the database.
+Imagine you are not interested in the calculation jobs themselves, but in one of the outputs they create.
+You can build upon your initial query for all  <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJobNode</span></code>’s in the database using the relationship of the output to the first step in the query:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">CalcJobNode</span><span class="p">,</span> <span class="n">tag</span><span class="o">=</span><span class="s1">'calcjob'</span><span class="p">)</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">Int</span><span class="p">,</span> <span class="n">with_incoming</span><span class="o">=</span><span class="s1">'calcjob'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>In the first <code class="docutils literal notranslate"><span class="pre">append</span></code> call, we query for all  <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJobNode</span></code>’s in the database, and <em>tag</em> this step with the <em>unique</em> identifier <code class="docutils literal notranslate"><span class="pre">'calcjob'</span></code>.
+Next, we look for all <code class="docutils literal notranslate"><span class="pre">Int</span></code> nodes that are an output of the  <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJobNode</span></code>’s found in the first step, using the <code class="docutils literal notranslate"><span class="pre">with_incoming</span></code> relationship argument.
+The <code class="docutils literal notranslate"><span class="pre">Int</span></code> node was created by the  <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJobNode</span></code> and as such has an <em>incoming</em> create link.</p>
+<p>In the context of our query, we are building a <em>path</em> consisting of <em>vertices</em> (i.e. the entities we query for) connected by <em>edges</em> defined by the relationships between them.
+The complete set of all possible relationships you can use query for, as well as the entities that they connect to, can be found in the <a class="reference internal" href="../topics/database.html#topics-database-advancedquery-tables-relationships"><span class="std std-ref">advanced querying section</span></a>.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">tag</span></code> identifier can be any alphanumeric string, it is simply a label used to refer to a previous vertex along the query path when defining a relationship.</p>
+</div>
+</section>
+<section id="projections">
+<span id="how-to-query-projections"></span><h2>Projections<a class="headerlink" href="#projections" title="Link to this heading">#</a></h2>
+<p>By default, the <code class="xref py py-class docutils literal notranslate"><span class="pre">QueryBuilder</span></code> returns the instances of the entities corresponding to the final append to the query path.
+For example:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">CalcJobNode</span><span class="p">,</span> <span class="n">tag</span><span class="o">=</span><span class="s1">'calcjob'</span><span class="p">)</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">Int</span><span class="p">,</span> <span class="n">with_incoming</span><span class="o">=</span><span class="s1">'calcjob'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The above code snippet will return all <code class="docutils literal notranslate"><span class="pre">Int</span></code> nodes that are outputs of any  <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJobNode</span></code>.
+However, you can also <em>project</em> other entities in the path by adding <code class="docutils literal notranslate"><span class="pre">project='*'</span></code> to the corresponding <code class="docutils literal notranslate"><span class="pre">append()</span></code> call:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">CalcJobNode</span><span class="p">,</span> <span class="n">tag</span><span class="o">=</span><span class="s1">'calcjob'</span><span class="p">,</span> <span class="n">project</span><span class="o">=</span><span class="s1">'*'</span><span class="p">)</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">Int</span><span class="p">,</span> <span class="n">with_incoming</span><span class="o">=</span><span class="s1">'calcjob'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>This will return all  <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJobNode</span></code>’s that have an <code class="docutils literal notranslate"><span class="pre">Int</span></code> output node.</p>
+<p>However, in many cases we are not interested in the entities themselves, but rather their PK, UUID, <em>attributes</em> or some other piece of information stored by the entity.
+This can be achieved by providing the corresponding <em>column</em> to the <code class="docutils literal notranslate"><span class="pre">project</span></code> keyword argument:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">CalcJobNode</span><span class="p">,</span> <span class="n">tag</span><span class="o">=</span><span class="s1">'calcjob'</span><span class="p">)</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">Int</span><span class="p">,</span> <span class="n">with_incoming</span><span class="o">=</span><span class="s1">'calcjob'</span><span class="p">,</span> <span class="n">project</span><span class="o">=</span><span class="s1">'id'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>In the above example, executing the query returns all <em>PK’s</em> of the <code class="docutils literal notranslate"><span class="pre">Int</span></code> nodes which are outputs of all  <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJobNode</span></code>’s in the database.
+Moreover, you can project more than one piece of information for one vertex by providing a list:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">CalcJobNode</span><span class="p">,</span> <span class="n">tag</span><span class="o">=</span><span class="s1">'calcjob'</span><span class="p">)</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">Int</span><span class="p">,</span> <span class="n">with_incoming</span><span class="o">=</span><span class="s1">'calcjob'</span><span class="p">,</span> <span class="n">project</span><span class="o">=</span><span class="p">[</span><span class="s1">'id'</span><span class="p">,</span> <span class="s1">'attributes.value'</span><span class="p">])</span>
+</pre></div>
+</div>
+<p>For the query above, <code class="docutils literal notranslate"><span class="pre">qb.all()</span></code> will return a list of lists, for which each element corresponds to one entity and contains two items: the PK of the <code class="docutils literal notranslate"><span class="pre">Int</span></code> node and its value.
+Finally, you can project information for multiple vertices along the query path:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">CalcJobNode</span><span class="p">,</span> <span class="n">tag</span><span class="o">=</span><span class="s1">'calcjob'</span><span class="p">,</span> <span class="n">project</span><span class="o">=</span><span class="s1">'*'</span><span class="p">)</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">Int</span><span class="p">,</span> <span class="n">with_incoming</span><span class="o">=</span><span class="s1">'calcjob'</span><span class="p">,</span> <span class="n">project</span><span class="o">=</span><span class="p">[</span><span class="s1">'id'</span><span class="p">,</span> <span class="s1">'attributes.value'</span><span class="p">])</span>
+</pre></div>
+</div>
+<p>All projections must start with one of the <em>columns</em> of the entities in the database, or project the instances themselves using <code class="docutils literal notranslate"><span class="pre">'*'</span></code>.
+Examples of columns we have encountered so far are <code class="docutils literal notranslate"><span class="pre">id</span></code>, <code class="docutils literal notranslate"><span class="pre">uuid</span></code> and <code class="docutils literal notranslate"><span class="pre">attributes</span></code>.
+If the column is a dictionary, you can expand the dictionary values using a dot notation, as we have done in the previous example to obtain the <code class="docutils literal notranslate"><span class="pre">attributes.value</span></code>.
+This can be used to project the values of nested dictionaries as well.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Be aware that for consistency, <code class="docutils literal notranslate"><span class="pre">QueryBuilder.all()</span></code> / <code class="docutils literal notranslate"><span class="pre">iterall()</span></code> always returns a list of lists, even if you only project one property of a single entity.
+Use <code class="docutils literal notranslate"><span class="pre">QueryBuilder.all(flat=True)</span></code> to return the query result as a flat list in this case.</p>
+</div>
+<div class="versionadded" id="how-to-query-projections-programmatic">
+<p><span class="versionmodified added">New in version 2.6: </span>Programmatic syntax for projections</p>
+<p>Similar to <a class="reference internal" href="#how-to-query-filters-programmatic"><span class="std std-ref">filters</span></a>, projections may also be provided programmatically, leveraging the autocompletion feature of modern IDEs.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
+    <span class="n">Int</span><span class="p">,</span>
+    <span class="n">project</span><span class="o">=</span><span class="p">[</span>
+        <span class="n">Int</span><span class="o">.</span><span class="n">fields</span><span class="o">.</span><span class="n">pk</span><span class="p">,</span>
+        <span class="n">Int</span><span class="o">.</span><span class="n">fields</span><span class="o">.</span><span class="n">value</span><span class="p">,</span>
+    <span class="p">],</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<hr class="docutils" />
+<p>As mentioned in the beginning, this section provides only a brief introduction to the <code class="xref py py-class docutils literal notranslate"><span class="pre">QueryBuilder</span></code>’s basic functionality.
+To learn about more advanced queries, please see <a class="reference internal" href="../topics/database.html#topics-database-advancedquery"><span class="std std-ref">the corresponding topics section</span></a>.</p>
+</section>
+<section id="shortcuts">
+<span id="how-to-query-shortcuts"></span><h2>Shortcuts<a class="headerlink" href="#shortcuts" title="Link to this heading">#</a></h2>
+<p>The <code class="xref py py-class docutils literal notranslate"><span class="pre">QueryBuilder</span></code> is the generic way of querying for data in AiiDA.
+For certain common queries, shortcuts have been added to the AiiDA python API to save you a couple of lines of code.</p>
+<section id="incoming-and-outgoing-links">
+<span id="how-to-query-shortcuts-incoming-outgoing"></span><h3>Incoming and outgoing links<a class="headerlink" href="#incoming-and-outgoing-links" title="Link to this heading">#</a></h3>
+<p>The provenance graph in AiiDA is a <a class="reference internal" href="../topics/provenance/concepts.html#topics-provenance-concepts"><span class="std std-ref">directed graph</span></a>.
+The vertices of the graph are the <em>nodes</em>, and the edges that connect them are called <em>links</em>.
+Since the graph is directed, any node can have <em>incoming</em> and <em>outgoing</em> links that connect it to neighboring nodes.</p>
+<p>To discover the neighbors of a given node, you can use the methods <code class="xref py py-meth docutils literal notranslate"><span class="pre">get_incoming()</span></code> and <code class="xref py py-meth docutils literal notranslate"><span class="pre">get_outgoing()</span></code>.
+They have the exact same interface but will return the neighbors connected to the current node with a link coming into it or with links going out of it, respectively.
+For example, for a given <code class="docutils literal notranslate"><span class="pre">node</span></code>, to inspect all the neighboring nodes from which a link is incoming to the <code class="docutils literal notranslate"><span class="pre">node</span></code>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">node</span><span class="o">.</span><span class="n">get_incoming</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>This will return an instance of the <code class="xref py py-class docutils literal notranslate"><span class="pre">LinkManager</span></code>.
+From that manager, you can request the results in a specific format.
+If you are only interested in the neighboring nodes themselves, you can call the <code class="xref py py-class docutils literal notranslate"><span class="pre">all_nodes</span></code> method:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">node</span><span class="o">.</span><span class="n">get_incoming</span><span class="p">()</span><span class="o">.</span><span class="n">all_nodes</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>This will return a list of <code class="xref py py-class docutils literal notranslate"><span class="pre">Node</span></code> instances that correspond to the nodes that are neighbors of <code class="docutils literal notranslate"><span class="pre">node</span></code>, where the link is going towards <code class="docutils literal notranslate"><span class="pre">node</span></code>.
+Calling the <code class="xref py py-meth docutils literal notranslate"><span class="pre">all()</span></code> method of the manager instead will return a list of <code class="xref py py-class docutils literal notranslate"><span class="pre">LinkTriple</span></code> named tuples.
+These tuples contain, in addition to the neighboring node, also the link label and the link type with which they are connected to the origin <code class="docutils literal notranslate"><span class="pre">node</span></code>.
+For example, to list all the neighbors of a node from which a link is incoming:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">for</span> <span class="n">link_triple</span> <span class="ow">in</span> <span class="n">node</span><span class="o">.</span><span class="n">get_incoming</span><span class="p">()</span><span class="o">.</span><span class="n">all</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">link_triple</span><span class="o">.</span><span class="n">node</span><span class="p">,</span> <span class="n">link_triple</span><span class="o">.</span><span class="n">link_type</span><span class="p">,</span> <span class="n">link_triple</span><span class="o">.</span><span class="n">link_label</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Note that the <code class="xref py py-class docutils literal notranslate"><span class="pre">LinkManager</span></code> provides many convenience methods to get information from the neigboring nodes, such as <code class="xref py py-meth docutils literal notranslate"><span class="pre">all_link_labels()</span></code> if you only need the list of link labels.</p>
+<p>The <code class="xref py py-meth docutils literal notranslate"><span class="pre">get_incoming()</span></code> and <code class="xref py py-meth docutils literal notranslate"><span class="pre">get_outgoing()</span></code> methods accept various arguments that allow one to filter what neighboring nodes should be matched:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">node_class</span></code>: accepts a subclass of <code class="xref py py-class docutils literal notranslate"><span class="pre">Node</span></code>, only neighboring nodes with a class that matches this will be returned</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">link_type</span></code>: accepts a value of <code class="xref py py-class docutils literal notranslate"><span class="pre">LinkType</span></code>, only neighboring nodes that are linked with this link type will be returned</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">link_label_filter</span></code>: accepts a string  expression (with optional wildcards using the syntax of SQL <code class="docutils literal notranslate"><span class="pre">LIKE</span></code> patterns, see below), only neighboring nodes that are linked with a link label that matches the pattern will be returned</p></li>
+</ul>
+<p>As an example:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">node</span><span class="o">.</span><span class="n">get_incoming</span><span class="p">(</span><span class="n">node_class</span><span class="o">=</span><span class="n">Data</span><span class="p">,</span> <span class="n">link_type</span><span class="o">=</span><span class="n">LinkType</span><span class="o">.</span><span class="n">INPUT_CALC</span><span class="p">,</span> <span class="n">link_label_filter</span><span class="o">=</span><span class="s1">'output%node_'</span><span class="p">)</span><span class="o">.</span><span class="n">all_nodes</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>will return only neighboring data nodes that are linked to the <code class="docutils literal notranslate"><span class="pre">node</span></code> with a link of type <code class="docutils literal notranslate"><span class="pre">LinkType.INPUT_CALC</span></code> and where the link label matches the pattern <code class="docutils literal notranslate"><span class="pre">'output%node_'</span></code>.
+Reminder on the syntax of SQL <cite>LIKE</cite> patterns: the <code class="docutils literal notranslate"><span class="pre">%</span></code> character matches any string of zero or more characters, while the <code class="docutils literal notranslate"><span class="pre">_</span></code> character matches exactly one character.
+These two special characters can be escaped by prepending them with a backslash (note that when putting a backslash in a Python string you have to escape the backslash itself, so you will need two backslashes: e.g., to match exactly a link label <code class="docutils literal notranslate"><span class="pre">a_b</span></code> you need to pass <code class="docutils literal notranslate"><span class="pre">link_label_filter='a\\_b'</span></code>).</p>
+</section>
+<section id="inputs-and-outputs-of-processes">
+<span id="how-to-query-shortcuts-inputs-outputs"></span><h3>Inputs and outputs of processes<a class="headerlink" href="#inputs-and-outputs-of-processes" title="Link to this heading">#</a></h3>
+<p>The <code class="xref py py-meth docutils literal notranslate"><span class="pre">get_incoming()</span></code> and <code class="xref py py-meth docutils literal notranslate"><span class="pre">get_outgoing()</span></code> methods, described in the <a class="reference internal" href="#how-to-query-shortcuts-incoming-outgoing"><span class="std std-ref">previous section</span></a>, can be used to access all neighbors from a certain node and provide advanced filtering options.
+However, often one doesn’t need this expressivity and simply wants to retrieve all neighboring nodes with a syntax that is as succint as possible.
+A prime example is to retrieve the <em>inputs</em> or <em>outputs</em> of <a class="reference internal" href="../topics/processes/concepts.html#topics-processes-concepts"><span class="std std-ref">a process</span></a>.
+Instead of using <code class="xref py py-meth docutils literal notranslate"><span class="pre">get_incoming()</span></code> and <code class="xref py py-meth docutils literal notranslate"><span class="pre">get_outgoing()</span></code>, to get the inputs and outputs of a <code class="docutils literal notranslate"><span class="pre">process_node</span></code> one can do:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">inputs</span> <span class="o">=</span> <span class="n">process_node</span><span class="o">.</span><span class="n">inputs</span>
+<span class="n">outputs</span> <span class="o">=</span> <span class="n">process_node</span><span class="o">.</span><span class="n">outputs</span>
+</pre></div>
+</div>
+<p>These properties do not return the actual inputs and outputs directly, but instead return an instance of <code class="xref py py-class docutils literal notranslate"><span class="pre">NodeLinksManager</span></code>.
+The reason is because through the manager, the inputs or outputs are accessible through their link label (that, for inputs and outputs of processes, is unique) and can be tab-completed.
+For example, if the <code class="docutils literal notranslate"><span class="pre">process_node</span></code> has an output with the label <code class="docutils literal notranslate"><span class="pre">result</span></code>, it can be retrieved as:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">process_node</span><span class="o">.</span><span class="n">outputs</span><span class="o">.</span><span class="n">result</span>
+</pre></div>
+</div>
+<p>The inputs or outputs can also be accessed through key dereferencing:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">process_node</span><span class="o">.</span><span class="n">outputs</span><span class="p">[</span><span class="s1">'result'</span><span class="p">]</span>
+</pre></div>
+</div>
+<p>If there is no neighboring output with the given link label, a <code class="xref py py-class docutils literal notranslate"><span class="pre">NotExistentAttributeError</span></code> or <code class="xref py py-class docutils literal notranslate"><span class="pre">NotExistentKeyError</span></code> will be raised, respectively.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The <code class="docutils literal notranslate"><span class="pre">inputs</span></code> and <code class="docutils literal notranslate"><span class="pre">outputs</span></code> properties are only defined for <code class="xref py py-class docutils literal notranslate"><span class="pre">ProcessNode</span></code>’s.
+This means that you cannot <em>chain</em> these calls, because an input or output of a process node is guaranteed to be a <code class="xref py py-class docutils literal notranslate"><span class="pre">Data</span></code> node, which does not have inputs or outputs.</p>
+</div>
+</section>
+<section id="creator-caller-and-called">
+<span id="how-to-query-shortcuts-creator-caller-called"></span><h3>Creator, caller and called<a class="headerlink" href="#creator-caller-and-called" title="Link to this heading">#</a></h3>
+<p>Similar to the <code class="docutils literal notranslate"><span class="pre">inputs</span></code> and <code class="docutils literal notranslate"><span class="pre">outputs</span></code> properties of process nodes, there are some more properties that make exploring the provenance graph easier:</p>
+<ul class="simple">
+<li><p><code class="xref py py-meth docutils literal notranslate"><span class="pre">called()</span></code>: defined for <code class="xref py py-class docutils literal notranslate"><span class="pre">ProcessNode</span></code>’s and returns the list of process nodes called by this node.
+If this process node did not call any other processes, this property returns an empty list.</p></li>
+<li><p><code class="xref py py-meth docutils literal notranslate"><span class="pre">caller()</span></code>: defined for <code class="xref py py-class docutils literal notranslate"><span class="pre">ProcessNode</span></code>’s and returns the process node that called this node.
+If this node was not called by a process, this property returns <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p></li>
+<li><p><code class="xref py py-meth docutils literal notranslate"><span class="pre">creator()</span></code>: defined for <code class="xref py py-class docutils literal notranslate"><span class="pre">Data</span></code> nodes and returns the process node that created it.
+If the node was not created by a process, this property returns <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p></li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Using the <code class="docutils literal notranslate"><span class="pre">creator</span></code> and <code class="docutils literal notranslate"><span class="pre">inputs</span></code> properties, one can easily move <em>up</em> the provenance graph.
+For example, starting from some data node that represents the result of a long workflow, one can move up the provenance graph to find an initial input node of interest: <code class="docutils literal notranslate"><span class="pre">result.creator.inputs.some_input.creator.inputs.initial_input</span></code>.</p>
+</div>
+</section>
+<section id="calculation-job-results">
+<span id="how-to-query-shortcuts-calcjob-results"></span><h3>Calculation job results<a class="headerlink" href="#calculation-job-results" title="Link to this heading">#</a></h3>
+<p><code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJobNode</span></code>’s provide the <code class="xref py py-meth docutils literal notranslate"><span class="pre">res()</span></code> property, that can give easy access to the results of the calculation job.
+The requirement is that the <code class="xref py py-class docutils literal notranslate"><span class="pre">CalcJob</span></code> class that produced the node, defines a <em>default output node</em> in its spec.
+This node should be a <code class="xref py py-class docutils literal notranslate"><span class="pre">Dict</span></code> output that will always be created.
+An example is the <code class="xref py py-class docutils literal notranslate"><span class="pre">TemplatereplacerCalculation</span></code> plugin, that has the <code class="docutils literal notranslate"><span class="pre">output_parameters</span></code> output that is specified as its default output node.</p>
+<p>The <code class="xref py py-meth docutils literal notranslate"><span class="pre">res()</span></code> property will give direct easy access to all the keys within this dictionary output.
+For example, the following:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nb">list</span><span class="p">(</span><span class="n">node</span><span class="o">.</span><span class="n">res</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>will return a list of all the keys in the output node.
+Individual keys can then be accessed through attribute dereferencing:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">node</span><span class="o">.</span><span class="n">res</span><span class="o">.</span><span class="n">some_key</span>
+</pre></div>
+</div>
+<p>In an interactive shell, the available keys are also tab-completed.
+If you type <code class="docutils literal notranslate"><span class="pre">node.res.</span></code> followed by the tab key twice, a list of the available keys is printed.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The <code class="xref py py-meth docutils literal notranslate"><span class="pre">res()</span></code> property is really just a shortcut to quickly and easily access an attribute of the default output node of a calculation job.
+For example, if the default output node link label is <code class="docutils literal notranslate"><span class="pre">output_parameters</span></code>, then <code class="docutils literal notranslate"><span class="pre">node.res.some_key</span></code> is exactly equivalent to <code class="docutils literal notranslate"><span class="pre">node.outputs.output_parameters.dict.some_key</span></code>.
+That is to say, when using <code class="docutils literal notranslate"><span class="pre">res</span></code>, one is accessing attributes of one of the output nodes, and not of the calculation job node itself.</p>
+</div>
+<p>For an end-to-end example of querying an AiiDA database published on the Materials Cloud Archive, see also <a class="reference external" href="https://aiida.net/news/posts/2024-10-18-exploring-aiida-databases.html">Exploring AiiDA Databases</a>.</p>
+</section>
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="data.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">How to work with data</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="share_data.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">How to share data</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav class="bd-toc-nav page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#selecting-entities">Selecting entities</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#retrieving-results">Retrieving results</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#filters">Filters</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#programmatic-syntax-for-filters">Programmatic syntax for filters</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#operator-negations">Operator negations</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#relationships">Relationships</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#projections">Projections</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#shortcuts">Shortcuts</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#incoming-and-outgoing-links">Incoming and outgoing links</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#inputs-and-outputs-of-processes">Inputs and outputs of processes</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#creator-caller-and-called">Creator, caller and called</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#calculation-job-results">Calculation job results</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+  
+  <div class="tocsection editthispage">
+    <a href="https://github.com/aiidateam/aiida-core/edit/main/docs/source/howto/query.rst">
+      <i class="fa-solid fa-pencil"></i>
+      
+      
+        
+          Edit on GitHub
+        
+      
+    </a>
+  </div>
+</div>
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="../_sources/howto/query.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+<footer class="footer mt-5 mt-md-0">
+  <div class="container">
+    <p>
+    Supported by the <a class="reference external" href="http://www.marvel-nccr.ch">MARVEL National Centre of Competence in Research</a>, the <a class="reference external" href="http://www.max-centre.eu">MaX European Centre of Excellence</a> and the <a class="reference external" href="https://www.materialscloud.org/swissuniversities">swissuniversities P-5 project “Materials Cloud”</a>.<br>
+    AiiDA is a <a class="reference external" href="https://www.numfocus.org">NumFOCUS</a> affiliated project.
+        </p>
+  </div>
+</footer>
+<script>
+var editPagePath = document.querySelector("div.tocsection.editthispage a").href;
+var pathSegments = editPagePath.split('/');
+if (pathSegments.includes('apidoc') == true ) {
+    var editPageButton = document.querySelector("div.tocsection.editthispage");
+    editPageButton.style.display = "none";
+      }
+</script>
+
+  </body>
+</html>

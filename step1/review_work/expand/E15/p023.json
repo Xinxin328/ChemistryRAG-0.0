@@ -1,0 +1,57 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 23,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p023.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 23,
+  "layout": "single_column",
+  "visual_anchor": "b000—b015、b022 为 x=72.0—540.0 的整宽正文（b000 与 b022 左端 89.6 为段首缩进）；b016 为 x=72.0—540.0、y=460.6—544.8 的六行全宽表注；表格行 b017—b021 集中在 x=135.4—472.8、y=564.6—665.4，宽度明显窄于正文，是居中排版的 Table 1；b023 为版心底居中窄块 (300.1—311.9, y=740.5—752.5)，即印出页码。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页含 Table 1：b017 表头（Orbital / dx2−y2 / dz2 / dxy / dxz / dyz / 2Σ），b018—b021 为 setup 1 与 setup 3 的 λ、EU 两套数据行。",
+   "tables.jsonl 中该文档只有 7 条 unverified_detection（p020、p022、p031、p033、p037），没有 p023 的条目，无法据此核对行列，整表只能 hold。",
+   "b016 为 Table 1 表注，给出 a = 5.406/5.469 ˚A、S–S = 2.195/2.132 ˚A 等数值；表注中“2 P λ”“2 P EU”的求和符号 Σ 被提取为字母 P。",
+   "b003 被 corpus 标为 caption_candidate，实为引用 Table 1 的正文句子。",
+   "b023 文本“23”为印出页码，按 page_artifact 排除。"
+  ],
+  "tables": [
+   {"table_ref": "doc_7ed5f0ce8489:p023:Table1", "segments": ["doc_7ed5f0ce8489:p023:b017", "doc_7ed5f0ce8489:p023:b018", "doc_7ed5f0ce8489:p023:b019", "doc_7ed5f0ce8489:p023:b020", "doc_7ed5f0ce8489:p023:b021"], "complete": false, "structure_ok": false, "values_match_image": false, "note": "tables.jsonl 无本表记录；dump 中表头 7 列与 4 个数据行的单元格文本齐全，但行列归属只能靠文本顺序推断，且含 σ/Σ 字形问题，按保守规则整表 hold。"}
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {"kind": "missing_table_record", "segments": ["doc_7ed5f0ce8489:p023:b017", "doc_7ed5f0ce8489:p023:b018", "doc_7ed5f0ce8489:p023:b019", "doc_7ed5f0ce8489:p023:b020", "doc_7ed5f0ce8489:p023:b021"], "finding": "Table 1 在 corpus 中没有 tables.jsonl 记录（也无 table 候选 flag），整表未进入表格结构抽取。"},
+   {"kind": "role_misclassified_body", "segments": ["doc_7ed5f0ce8489:p023:b003"], "finding": "“Table 1 presents the eigenvalues…”为正文句，corpus 的 caption_candidate 为误标。"}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_7ed5f0ce8489:p023:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“We now shift our focus from conventional equilibrium properties to investigate the un-”左端 89.6 为段首缩进，行末“un-”与 b001“derlying”续词。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“derlying reasons behind the substantial influence of shell-averaged U corrections on these”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“bonds, which can be elucidated by examining the occupations of the individual orbitals.”完整句；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“Table 1 presents the eigenvalues of the Fe-d occupation matrix and the corresponding Hub-”是正文引用句（非表注），行末“Hub-”与 b004“bard”续词。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“bard energies EU for an illustrative case with U = 3.0 eV, both prior to and after complete”中 EU 为 E_U 扁平写法，U=3.0 eV 完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "line_end_hyphen_retained"], "table_ref": null, "basis": "“tg orbitals (dxy, dxz, dyz) approach idem-”中 dxy/dxz/dyz 下标压平但含义明确，行末“idem-”与 b006“potency”续词。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“potency, this manifold is responsible for the smaller share of the overall Hubbard energy,”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“approximately 33%. In contrast, the eg orbitals (dx2−y2 and dz2) contribute to nearly 66%”中 33%、66% 与 dx2−y2、dz2 下标压平但减号保留。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b008", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“of the total Hubbard energy due to possessing occupation eigenvalues far from either 0 or”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b009", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“1. Structural relaxation induces both intra-shell and inter-shell charge transfers that allow”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b010", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“for a 6% reduction of the total Hubbard energy. At the intra-shell level, the occupation”中 6% 完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b011", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“of tg orbitals grows at the expense of eg. Even more significantly, the overall d-occupancy”中 tg/eg 为 t_g/e_g 扁平写法；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b012", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“slightly drops from 6.996 to 6.970, indicating a migration of some eg electrons into adjacent”中 6.996 与 6.970 与表注中的总占据一致，数值完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b013", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“S-p orbitals. This transfer of charge effectively enhances the S–S bond order and leads to”中 S–S 短破折号保留；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b014", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“the observed contraction of dS−S. Thus, the unexpectedly potent influence of the value of U”中 dS−S 下标压平但减号保留；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b015", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“on the band gap is rooted in the correction of the eg manifold.”为段末完整句，bbox 止于 392.2。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b016", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["glyph_map:Σ=P", "angstrom_glyph_split", "sub_superscript_flattened", "ligature_or_spacing"], "table_ref": null, "basis": "表注“Table 1: Occupation eigenvalues λ …”中 a = 5.406/5.469 ˚A、S–S = 2.195/2.132 ˚A、U = 3.0 eV 等数值与单位逐字完整；“2 P λ”“2 P EU”的求和符号以字母 P 呈现，但同句“twice the sum (due to spin degeneracy)”点明其含义，映射明确（glyph_map:Σ=P）。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b017", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete"], "caveats": [], "table_ref": "doc_7ed5f0ce8489:p023:Table1", "basis": "表头行“Orbital / dx2−y2 / dz2 / dxy / dxz / dyz / 2Σ”有 7 个单元格且文本齐全，但 tables.jsonl 没有本表的行列记录，无法按结构核对，整表只能 hold/table_content。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b018", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete"], "caveats": [], "table_ref": "doc_7ed5f0ce8489:p023:Table1", "basis": "行“setup 1 / λ / 0.383 / 0.383 / 0.901 / 0.901 / 0.930 / 6.996”标签与 6 个数值齐全，但缺少 tables.jsonl 的列结构核对，不能整表批准。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b019", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete"], "caveats": [], "table_ref": "doc_7ed5f0ce8489:p023:Table1", "basis": "行“EU (meV) / 354 / 354 / 134 / 134 / 98 / 2148”数值与单位齐全，但 tables.jsonl 无本表记录，无法确认列归属。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b020", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete"], "caveats": [], "table_ref": "doc_7ed5f0ce8489:p023:Table1", "basis": "行“setup 3 / λ / 0.359 / 0.359 / 0.915 / 0.915 / 0.937 / 6.970”文本齐全且 6.970 与正文 b012 一致，但仍缺表格结构记录。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b021", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete"], "caveats": [], "table_ref": "doc_7ed5f0ce8489:p023:Table1", "basis": "行“EU (meV) / 343 / 343 / 117 / 117 / 89 / 2018”数值与单位齐全，但本表未被 tables.jsonl 收录，只能整表 hold。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b022", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“We recall that the eigenvalues listed in Table 1 are not universal quantities but the result”左端 89.6 为段首缩进，句子续下页；文本完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p023:b023", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "文本仅为“23”，bbox (300.1,740.5)—(311.9,752.5) 为版心底居中窄块，即印出页码。"}
+ ]
+}

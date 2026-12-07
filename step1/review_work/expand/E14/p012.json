@@ -1,0 +1,299 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 12,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p012.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 12,
+  "layout": "single_column",
+  "visual_anchor": "b000–b021 正文段 bbox x=72.0–540.0 通栏；b016 小节标题 bbox=(72.0,477.8,477.4,492.1) 上方留白约 33 pt；公式 (8) 由 b022（x 264.0–343.0）与 b023（x 315.5–540.0）在同一基线拼接；b024 页码底部居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页首为 2.2 小节末段（b000–b015），其后进入 2.3 小节 'LR-cDFT to compute orbital-resolved U parameters'。",
+   "页末为公式 (8)（FCE = ∂²E_DFT/∂q²），拆成 b022（左）与 b023（右）两段，按公式 hold。",
+   "b002 中 Löwdin 分音符输出为独立 ¨ 前置（'L¨owdin'），已登记 glyph_map；同页 b020 的 E_DFT 下标平排。",
+   "底部孤立数字 '12' 为印出页码。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (8)",
+    "segments": [
+     "doc_7ed5f0ce8489:p012:b022",
+     "doc_7ed5f0ce8489:p012:b023"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "FCE 的二阶导数定义式，分子在 b022、分母与编号在 b023，上下标压平；无法转写。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "页首续句 'of projector-augmented-wave (PAW) pseudopotentials).'，PAW 缩写与括号完整，承接 p011 末句。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'An alternative, parameter-free approach to circumvent truncation involves orthogonal-'，首行缩进（bbox 起点 89.6）；行末连字符保留，下一段接 'izing'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "glyph_map:¨=后一元音的分音符（L¨owdin=Löwdin）",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'izing NAO across all atomic sites, e.g., using L¨owdin’s scheme,95 thus transforming them'，Löwdin 分音符输出为独立 ¨ 前置；引文号 95 粘在 'scheme,' 后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'into orthogonalized atomic orbitals (OAO).54,91 The resulting inter-site orthogonality clears'，OAO 缩写在括号内，引文号 54,91 粘在句点后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'the overlap of projectors on different sites91 and even accounts for possible hybridization'，引文号 91 粘在 'sites' 后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'between them, albeit to a limited extent. Several benchmark studies have shown that OAO' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'projectors consistently outperform NAO projectors with respect to structural, electronic and' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'spectral properties.45,54,69'，三个引文号粘在句点后，段末短行（bbox 止于 201.4）。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'Finally, Wannier functions are also viable Hubbard projector functions.29,96,97 Specifically,'，首行缩进（bbox 起点 89.6），引文号 29,96,97 行内化。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'maximally localized Wannier functions (MLWF)98,99 can separate manifolds in a system-'，MLWF 缩写与引文号 98,99 逐字；行末连字符保留，下一段接 'specific'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'specific fashion,100 and can serve as effective Hubbard projector functions within the gen-'，引文号 100 行内化；行末连字符保留，下一段接 'eralized'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'eralized DFT+U framework presented in Eq. (6). Despite the extensive use of Wannier'，公式引用 'Eq. (6)' 逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'functions, their current adoption in DFT+U calculations remains limited,55,101,102 possibly'，引文号 55,101,102 粘在 'limited,' 后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'due to the non-trivial steps of finding an appropriate starting guess and disentangling over-'，'non-trivial' 连字符与行末连字符保留，下一段接 'lapping'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'lapping bands during wannierization. Moreover, features relevant for practical studies such' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'as the calculation of forces and stresses are cumbersome to implement.'，段末短行（bbox 止于 434.4）。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b016",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "两行小节标题 '2.3' 与 'LR-cDFT to compute orbital-resolved U parameters'，编号 2.3 逐字，bbox=(72.0,477.8,477.4,492.1) 高 14.3 pt 且上方留白约 33 pt。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'LR-cDFT is based on using the DFT+U energy functional to (heuristically) restore piecewise-'，行末连字符保留，下一段接 'linearity'；括号内 heuristically 完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'linearity for the Hubbard manifold in (semi-)local DFT functionals suffering from electron'，'(semi-)local' 括号与连字符完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'self-interaction.8,12 An important manifestation of the latter are so-called fractional charge'，引文号 8,12 粘在句点后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'errors (FCE), which are spurious (usually convex) deviations from linearity of EDFT with'，E_DFT 的下标以平排输出，FCE 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'respect to fractional addition or removal of charge,15 i.e.,'，引文号 15 粘在 'charge,' 后，'i.e.,' 逗号结构完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b022",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (8) 的左半 'FCE = ∂2EDFT'，含二阶偏导符号 ∂2 与下标 EDFT，属公式，不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b023",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (8) 的右半 '∂q2 / , (8)'，分母 ∂q² 与编号被拆出，bbox=(315.5,650.6,540.0,670.7)，属公式片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p012:b024",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立数字 '12'，bbox=(300.1,740.5,311.9,752.5) 底部居中，为页码。"
+  }
+ ]
+}

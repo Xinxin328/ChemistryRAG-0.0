@@ -1,0 +1,63 @@
+{
+ "software": "GROMACS",
+ "version": "2024.5",
+ "base_url": "https://manual.gromacs.org/2024.5/",
+ "fetched_at": "2026-12-04T07:44:28+00:00",
+ "pages": [
+  {
+   "page_id": "010_mdp_options",
+   "url": "https://manual.gromacs.org/2024.5/user-guide/mdp-options.html",
+   "note": "all run-control options: nsteps, dt, coulombtype, vdwtype, tcoupl, pcoupl, constraints",
+   "status": 200,
+   "final_url": "https://manual.gromacs.org/2024.5/user-guide/mdp-options.html",
+   "content_type": "text/html",
+   "bytes": 412877,
+   "sha256": "7102b799641169848dcad6084fc98f041b7d9902f5e3f7859d33e94a96988e87",
+   "title": "Molecular dynamics parameters (.mdp options) - GROMACS 2024.5 documentation"
+  },
+  {
+   "page_id": "020_molecular_dynamics",
+   "url": "https://manual.gromacs.org/2024.5/reference-manual/algorithms/molecular-dynamics.html",
+   "note": "integrators and algorithms",
+   "status": 200,
+   "final_url": "https://manual.gromacs.org/2024.5/reference-manual/algorithms/molecular-dynamics.html",
+   "content_type": "text/html",
+   "bytes": 219943,
+   "sha256": "5761aef957be6f5368cd34b5565207328d45a1608a065ff2e3d4ac173f7b4282",
+   "title": "Molecular Dynamics - GROMACS 2024.5 documentation"
+  },
+  {
+   "page_id": "030_nonbonded",
+   "url": "https://manual.gromacs.org/2024.5/reference-manual/functions/nonbonded-interactions.html",
+   "note": "cutoffs, PME, dispersion correction",
+   "status": 200,
+   "final_url": "https://manual.gromacs.org/2024.5/reference-manual/functions/nonbonded-interactions.html",
+   "content_type": "text/html",
+   "bytes": 98415,
+   "sha256": "b66ba9a40883d041138ab58fa6671a479bf7501a32bfb5fdab4ee5c85dc3121a",
+   "title": "Non-bonded interactions - GROMACS 2024.5 documentation"
+  },
+  {
+   "page_id": "040_free_energy",
+   "url": "https://manual.gromacs.org/2024.5/reference-manual/functions/free-energy-interactions.html",
+   "note": "free-energy perturbation, soft-core",
+   "status": 200,
+   "final_url": "https://manual.gromacs.org/2024.5/reference-manual/functions/free-energy-interactions.html",
+   "content_type": "text/html",
+   "bytes": 114976,
+   "sha256": "f61f35cb4a489c5a94dd7587a6c712fe3c2ac6a0fe8aff967bc21ff451303b49",
+   "title": "Free energy interactions - GROMACS 2024.5 documentation"
+  },
+  {
+   "page_id": "050_terminology",
+   "url": "https://manual.gromacs.org/2024.5/user-guide/terminology.html",
+   "note": "topology/run definitions",
+   "status": 200,
+   "final_url": "https://manual.gromacs.org/2024.5/user-guide/terminology.html",
+   "content_type": "text/html",
+   "bytes": 98520,
+   "sha256": "a928d4c2cb884254884e94bfcb2243a6ba7870dd6f1903fdccc4f43125669023",
+   "title": "Terminology - GROMACS 2024.5 documentation"
+  }
+ ]
+}

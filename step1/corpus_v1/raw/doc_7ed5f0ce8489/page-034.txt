@@ -1,0 +1,29 @@
+4.3
+The importance of correcting ligand states in β-MnO2
+Unlike in TM sulfides, partially filled d shells of TM oxides are a frequent target for on-site
+corrections (see the discussion e.g. in Ref. 73). While Mott-Hubbard insulators such as
+the prototypical w¨ustite (FeO) present an energy gap separating different d states, so-called
+charge-transfer insulators, often involving highly oxidized and/or heavy TM species, exhibit
+O-2p →d band gaps.133 The significant fraction of electrons localized on O-2p orbitals adds
+complexity to the definition of the Hubbard manifold for DFT+U calculations, as studied
+below for the case of β-MnO2.
+Crystallizing in the rutile structure (space group P42/mnm), β-MnO2 displays a complex
+helical (screw-type spiral) antiferromagnetic (AFM) ordering below TN = 92 K.134 As done
+here, this ordering can be approximated by a collinear arrangement of the Mn4+ ions along
+[001], referred to as A1-AFM.69 Considerable uncertainty surrounds the electronic properties
+of β-MnO2. Sato et al. measured a large electrical resistivity at 0.3 K, suggesting insulating
+behavior.134 However, the magnitude of the band gap has not been yet determined with uni-
+versally accepted accuracy. Mid-twentieth-century works reported narrow band gaps around
+0.26 −0.28 eV,135,136 while more recent optical absorption studies reported much larger val-
+ues ranging from 1.5 eV (nanocacti and nanorods)137 to 2.0 eV for β-MnO2 nanostructures
+grown on fluorine-doped tin oxide.138 These results align with a reported hybrid functional
+DFT (PBE0) value of 1.5 eV, but not with a prediction of the closely related HSE03 func-
+tional (0.6 eV).139 Previous works employing the shell-averaged DFT+U approach suggest
+that a band gap is not opened unless the Mn-d states are corrected using U values larger
+than 6 eV.54,139 In general, the calculated properties are sensitive to the choice of projector
+functions. For instance, NAO projectors stabilize a ferromagnetic ordering, whereas OAO
+projectors favor the expected A1-AFM ordering.54 Only by adding inter-site V between
+Mn-d and O-p states54 or Hund’s J corrections,140 small gaps ranging from 0.25 to 0.32 eV
+emerge. A band gap of 0.8 eV was also obtained83 with the anisotropic DFT+U+J approach
+of Czy˙zyk and Sawatzky. In this method, shell-averaged Hubbard U and J corrections are
+34

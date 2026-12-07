@@ -1,0 +1,54 @@
+{
+ "page": {
+  "doc_id": "doc_d23e7f8ece71",
+  "pdf_page": 10,
+  "image": "step1/corpus_v1/review_images/doc_d23e7f8ece71-p010.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 的 bbox 为 x=51.5—291.5、y=59.8—754.9（左栏整栏高），b001 的 bbox 为 x=315.4—555.5、y=59.8—754.8（右栏整栏高），ro 分别为 1、2；b002 为 y=39.4—49.4 的页眉，ro=0。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b002 为页眉 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，ro=0。",
+   "整页只有参考文献：左栏 b000 从 (16) 的末句 'prediction with a simple molecular correction.' 开始，到 (35) 结束；右栏 b001 从 (36) 到 (57) 结束。",
+   "两栏都是整栏高 bbox，栏内条目连续编号，跨栏处 (35)→(36) 编号连续，无缺号。",
+   "本页无表格、公式或图注段。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_d23e7f8ece71:p010:b002",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，是期刊页眉，bbox y=39.4—49.4 位于版心之上。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p010:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏整栏是参考文献 (16)—(35)，如 '(23) Yates, J. R.; Pickard, C. J.; Mauri, F. Calculation of NMR chemical shifts for extended systems using ultrasoft pseudopotentials. Phys. Rev. B 2007, 76, No. 024401.'，编号连续，按 references 排除。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p010:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏整栏是参考文献 (36)—(57)，如 '(43) Bartók, A. P.; Kondor, R.; Csányi, G. On representing chemical environments. Phys. Rev. B 2013, 87, No. 184115.'，编号从上一栏的 (35) 连续接续，按 references 排除。"
+  }
+ ]
+}

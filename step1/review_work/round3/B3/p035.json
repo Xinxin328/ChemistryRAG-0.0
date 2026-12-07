@@ -1,0 +1,339 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 35,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p035.png",
+  "printed_page": 5,
+  "layout": "single_column",
+  "visual_anchor": "Ruled table with a 'Phase' column whose α-Sn and β-Sn labels are vertically centred over 3 and 4 rows respectively, a horizontal rule separating the two phases, footnote superscripts a-d on Experiment values; caption 'TABLE 3: a. Ref.[9] ...' below; one prose paragraph; printed '5'.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Supplementary Table 3 (bulk polymorphism of α-Sn/β-Sn: lattice constants, bulk modulus, force MAE for MGP_f-label, MGP_e-label, DFT, Experiment). Round-2 exclusion as references was wrong.",
+   "Table 3 held: all numeric values match the 300 dpi crop, but the row-spanning Phase column is broken: 'α-Sn' is merged into the middle α row (b003), 'β-Sn' is a separate segment (b006) ordered after the c/a row, and the other four rows carry no phase; two 'Lattice constant a' rows and two 'Force MAE' rows are distinguishable only by segment order.",
+   "Experiment-column footnote superscripts (a-d) are flattened into values ('6.491a', '57.0c').",
+   "Caption b010 is only the footnote key (refs a-d); the table has no descriptive caption on the page beyond the heading b000."
+  ],
+  "tables": [
+   {
+    "table_ref": "Supplementary Table 3",
+    "segments": [
+     "doc_3806d3c18816:p035:b001",
+     "doc_3806d3c18816:p035:b002",
+     "doc_3806d3c18816:p035:b003",
+     "doc_3806d3c18816:p035:b004",
+     "doc_3806d3c18816:p035:b005",
+     "doc_3806d3c18816:p035:b007",
+     "doc_3806d3c18816:p035:b006",
+     "doc_3806d3c18816:p035:b008",
+     "doc_3806d3c18816:p035:b009"
+    ],
+    "complete": true,
+    "structure_ok": false,
+    "values_match_image": true,
+    "note": "7 data rows x 6 columns. Every value (6.44/6.48/6.48/6.491,6.483; 79.46/40.90/41.86/42.6; 0.024/0.043/-/-; 6.06/5.80/5.82/5.820,5.831; 0.541/0.552/0.546/0.546; 51.42/57.36/56.97/57.0,54.9; 0.034/0.053/-/-) matches. Phase rowspan lost: α-Sn inside b003, β-Sn as lone b006 between c/a and bulk modulus rows; footnote superscripts flattened."
+   }
+  ],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p035-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p035-02.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p035:b000",
+     "doc_3806d3c18816:p035:b001",
+     "doc_3806d3c18816:p035:b002",
+     "doc_3806d3c18816:p035:b003",
+     "doc_3806d3c18816:p035:b004",
+     "doc_3806d3c18816:p035:b005",
+     "doc_3806d3c18816:p035:b006",
+     "doc_3806d3c18816:p035:b007",
+     "doc_3806d3c18816:p035:b008",
+     "doc_3806d3c18816:p035:b009",
+     "doc_3806d3c18816:p035:b010",
+     "doc_3806d3c18816:p035:b011",
+     "doc_3806d3c18816:p035:b012",
+     "doc_3806d3c18816:p035:b013",
+     "doc_3806d3c18816:p035:b014",
+     "doc_3806d3c18816:p035:b015",
+     "doc_3806d3c18816:p035:b016",
+     "doc_3806d3c18816:p035:b017",
+     "doc_3806d3c18816:p035:b018",
+     "doc_3806d3c18816:p035:b019"
+    ],
+    "finding": "Supplementary Table 3 heading, cells, footnote caption and SI prose labelled references_candidate."
+   },
+   {
+    "kind": "table_structure",
+    "segments": [
+     "doc_3806d3c18816:p035:b001",
+     "doc_3806d3c18816:p035:b002",
+     "doc_3806d3c18816:p035:b003",
+     "doc_3806d3c18816:p035:b004",
+     "doc_3806d3c18816:p035:b005",
+     "doc_3806d3c18816:p035:b007",
+     "doc_3806d3c18816:p035:b006",
+     "doc_3806d3c18816:p035:b008",
+     "doc_3806d3c18816:p035:b009"
+    ],
+    "finding": "Row-spanning Phase labels not propagated: α-Sn merged into b003 only, β-Sn isolated as b006 (ro 7, between rows); phase membership of rows b002, b004, b005, b007, b008, b009 is implicit. Values themselves are correct."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p035:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Bold subheading 'Supplementary Table 3: Bulk Polymorphism' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b001",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": "Supplementary Table 3",
+   "basis": "Header 'Phase / Property / MGPf−label MGPe−label / DFT / Experiment' matches crop, but MGP column labels are not separated by '/'; held with table (phase rowspan broken)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b002",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": "Supplementary Table 3",
+   "basis": "Row 'Lattice constant a (Å) 6.44 6.48 6.48 6.491a, 6.483b' values match, but row lacks its α-Sn phase label."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b003",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": "Supplementary Table 3",
+   "basis": "Row 'α-Sn / Bulk modulus (GPa) / 79.46 / 40.90 / 41.86 / 42.6c' values match; the rowspan phase label for three rows is attached only to this row."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b004",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": "Supplementary Table 3",
+   "basis": "Row 'Force MAE (eV·Å−1) 0.024 0.043 - -' matches (minus in exponent kept); no phase label."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b005",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": "Supplementary Table 3",
+   "basis": "Row 'Lattice constant a (Å) 6.06 5.80 5.82 5.820a, 5.831b' matches; no β-Sn label, distinguishable from the α row only by order."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b007",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "embedded_supplement",
+    "reading_order_page_level"
+   ],
+   "table_ref": "Supplementary Table 3",
+   "basis": "Row 'Lattice constant c/a 0.541 0.552 0.546 0.546b' matches; no phase label."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b006",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": "Supplementary Table 3",
+   "basis": "Lone phase label 'β-Sn' (rowspan cell for 4 rows) is a separate segment placed between rows; structure broken."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b008",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": "Supplementary Table 3",
+   "basis": "Row 'Bulk modulus (GPa) 51.42 57.36 56.97 57.0c, 54.9d' matches; no phase label."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b009",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": "Supplementary Table 3",
+   "basis": "Row 'Force MAE (eV·Å−1) 0.034 0.053 - -' matches; no phase label."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b010",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Caption 'TABLE 3: a. Ref.[9], b. Ref.[10], c. Ref.[11], d. Ref.[12]' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'We also examine the ability of active learning and BFFs to capture the bulk polymorphism' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'of Sn by collecting training data from α-Sn and β-Sn' matches; Greek letters retained."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'properties such as lattice constant, bulk modulus and phonon dispersion with the resulting' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'force field. We compare the performance of two models with different training data. The' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'first model MGPf−label uses the training data of 872 force labels' matches crop; 872 verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'MGPe−label also includes 10 frames of global energies for training.' matches; 10 verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'modulus and mean absolute error of force prediction obtained from different methods are' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'compared in Table 3. We also computed the phonon dispersion of α-Sn and β-Sn, and the' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p035:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'results are shown in Supplementary Figure 1.' matches."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+Table 2: Comparison of the equilibrium lattice parameter a, the S–S bond length dS−S
+and the band gap Eg of pyrite derived from Hubbard-corrected PBE calculations targeting
+different manifolds. On-site Hubbard U1 and U2 refer to various parametrizations of the
+PBE+U approach, while V is the inter-site Hubbard parameter of the PBE+U+V approach.
+PBE
++U
++U +V
++U emp
++Utg + Ueg
++Utg
+Expt.
+U1 (eV)
+—
+6.47
+6.73
+1.50
+3.29
+3.01
+—
+U2 or V (eV)
+—
+—
+0.62
+—
+2.16
+—
+—
+a (˚A)
+5.41
+5.63
+5.51
+5.43
+5.46
+5.44
+5.42118
+dS−S (˚A)
+2.20
+2.10
+2.12
+2.16
+2.13
+2.14
+2.16118
+Eg (eV)
+0.41
+2.63
+2.06
+1.00
+1.70
+1.45
+0.95130
+still surpasses that of shell-averaged PBE+U, where the lattice parameter deviates by 4%.
+Furthermore, the significant overestimation of the band gap amounting to 177% in the case
+of shell-averaged PBE+U is substantially mitigated to 53% when switching to Utg. The
+DFT+U +V approach yields noticeable improvements compared to the traditional +U ap-
+proach; however, it appears that the inter-site V term lacks the strength to fully restore
+the hybridization between Fe and S that is suppressed by the shell-averaged on-site term.
+Therefore, the estimation of the lattice parameters and the band gap still remains notably
+worse than for the orbital-resolved PBE+U approach.
+These results underscore the critical importance of the choice of the Hubbard manifold in
+DFT+U calculations for the FeS2 polymorph pyrite. Under the shell-averaged approxima-
+tion, the ground-state properties are extremely sensitive to the numerical value of U. This
+sensitivity primarily arises due to the correction of the hybridized eg part of the d shell. More-
+over, the shell-averaged Hubbard parameter derived from LR-cDFT lacks full screening, as
+the intra-shell screening channel (tg ↔eg) is deactivated during the concurrent perturbation
+of both manifolds. On the other hand, the orbital-resolved approach accounts for intra-shell
+screening during perturbative calculations, resulting in significantly smaller Hubbard param-
+eters. We have shown that correcting the localized Fe-tg manifold alone suffices to obtain
+structural properties in very good agreement with experimental data, all without requiring
+28

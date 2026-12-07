@@ -1,0 +1,320 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/periodic_dft_aimd/10.1021_acs.jctc.3c01403",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "figure_data": 801,
+  "output": 493,
+  "paper_input": 337,
+  "script": 2,
+  "other": 532,
+  "doc": 3
+ },
+ "files_checked": 339,
+ "software_repos": [],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_3/feco6.relax.in",
+   "kind": "paper_input",
+   "size": 1740,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_3/feco6.scf2.in",
+   "kind": "paper_input",
+   "size": 1696,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_2/feco6.relax.in",
+   "kind": "paper_input",
+   "size": 1740,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_2/feco6.scf2.in",
+   "kind": "paper_input",
+   "size": 1696,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_1/feco6.relax.in",
+   "kind": "paper_input",
+   "size": 1399,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_1/feco6.scf2.in",
+   "kind": "paper_input",
+   "size": 1693,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_5/feph3.scf2.in",
+   "kind": "paper_input",
+   "size": 2515,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_5/feph3.relax.in",
+   "kind": "paper_input",
+   "size": 2559,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_3/feph3.scf2.in",
+   "kind": "paper_input",
+   "size": 2515,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_3/feph3.relax.in",
+   "kind": "paper_input",
+   "size": 2559,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_2/feph3.scf2.in",
+   "kind": "paper_input",
+   "size": 2515,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_2/feph3.relax.in",
+   "kind": "paper_input",
+   "size": 2559,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_4/feph3.scf2.in",
+   "kind": "paper_input",
+   "size": 2515,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_4/feph3.relax.in",
+   "kind": "paper_input",
+   "size": 2559,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_1/feph3.scf2.in",
+   "kind": "paper_input",
+   "size": 2513,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_1/feph3.relax.in",
+   "kind": "paper_input",
+   "size": 2557,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeNCH6_2+_LS/iter_3/fench6.relax.in",
+   "kind": "paper_input",
+   "size": 2193,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeNCH6_2+_LS/iter_3/fench6.scf2.in",
+   "kind": "paper_input",
+   "size": 2149,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeNCH6_2+_LS/iter_2/fench6.relax.in",
+   "kind": "paper_input",
+   "size": 2193,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeNCH6_2+_LS/iter_2/fench6.scf2.in",
+   "kind": "paper_input",
+   "size": 2149,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeNCH6_2+_LS/iter_1/fench6.relax.in",
+   "kind": "paper_input",
+   "size": 1977,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeNCH6_2+_LS/iter_1/fench6.scf2.in",
+   "kind": "paper_input",
+   "size": 2149,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeNH36_2+_HS/iter_3/fenh3.relax.in",
+   "kind": "paper_input",
+   "size": 2575,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeNH36_2+_HS/iter_3/fenh3.scf2.in",
+   "kind": "paper_input",
+   "size": 2531,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeNH36_2+_HS/iter_2/fenh3.relax.in",
+   "kind": "paper_input",
+   "size": 2575,
+   "info": {
+    "code": "QE"
+   }
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_3/feco6.relax.out",
+   "kind": "output",
+   "size": 287035
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_3/feco6.hp.out",
+   "kind": "output",
+   "size": 35110
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_3/feco6.scf2.out",
+   "kind": "output",
+   "size": 61373
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_2/feco6.relax.out",
+   "kind": "output",
+   "size": 321062
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_2/feco6.hp.out",
+   "kind": "output",
+   "size": 34720
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_2/feco6.scf2.out",
+   "kind": "output",
+   "size": 62867
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_1/feco6.relax.out",
+   "kind": "output",
+   "size": 315086
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_1/feco6.hp.out",
+   "kind": "output",
+   "size": 35305
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FeCO6_2+_LS/iter_1/feco6.scf2.out",
+   "kind": "output",
+   "size": 62867
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_5/feph3.scf2.out",
+   "kind": "output",
+   "size": 40683
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_5/feph3.hp.out",
+   "kind": "output",
+   "size": 16126
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_5/feph3.relax.out",
+   "kind": "output",
+   "size": 61564
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_3/feph3.scf2.out",
+   "kind": "output",
+   "size": 39189
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_3/feph3.hp.out",
+   "kind": "output",
+   "size": 15931
+  },
+  {
+   "path": "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip!/paper_um/DFT-U-DFPT/FePH36_2+_LS/iter_3/feph3.relax.out",
+   "kind": "output",
+   "size": 422813
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.24435_materialscloud_ky-03/README.txt",
+   12587
+  ],
+  [
+   "data/10.24435_materialscloud_ky-03/arxiv_2312.13580_RAWDATA.zip",
+   82984114
+  ],
+  [
+   "data/10.24435_materialscloud_ky-03/files_description.md",
+   404
+  ],
+  [
+   "meta.json",
+   1346
+  ],
+  [
+   "paper.pdf",
+   11006439
+  ],
+  [
+   "si/ct3c01403_si_001.pdf",
+   182876
+  ]
+ ]
+}

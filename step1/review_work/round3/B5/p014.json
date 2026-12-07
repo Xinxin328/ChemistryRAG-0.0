@@ -1,0 +1,141 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 14,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p014.png",
+  "printed_page": 14,
+  "layout": "two_column",
+  "visual_anchor": "Left column is references 41-61 down to about 90% page height; right column has references 62-64 at top, then bold serif headings 'Acknowledgements', 'Author contributions', 'Competing interests', 'Additional information' with bold run-in labels (Supplementary information, Correspondence, Peer review information, Reprints and permissions information, Publisher's note).",
+  "reading_order_ok": true,
+  "page_findings": [
+   "References 41-64 in b000 and b001; reference 64 cites the operando-ir code release v0.1.1 on Zenodo (doi 10.5281/zenodo.10818472).",
+   "All right-column sections after the references (acknowledgements, author contributions, competing interests, additional information, correspondence, peer review, reprints, publisher's note) are back matter; excluded.",
+   "b005 'Supplementary information' line carries the SI pointer https://doi.org/10.1038/s41467-024-47447-6; recorded as resource pointer though the segment itself is excluded as publisher back matter.",
+   "Running header/footer not segmented on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p014-01.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [
+   {
+    "software": "philpreikschas/operando-ir",
+    "version": "v0.1.1",
+    "segment_id": "doc_f5e538c35463:p014:b001",
+    "quote": "[Code - philpreikschas/operando-ir: v0.1.1 (v0.1.1)]"
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "supplement",
+    "pointer": "https://doi.org/10.1038/s41467-024-47447-6 (online version supplementary material)",
+    "segment_id": "doc_f5e538c35463:p014:b005"
+   },
+   {
+    "kind": "code",
+    "pointer": "Zenodo, https://doi.org/10.5281/zenodo.10818472 (operando-ir v0.1.1, ref. 64)",
+    "segment_id": "doc_f5e538c35463:p014:b001"
+   },
+   {
+    "kind": "data",
+    "pointer": "Zenodo, https://doi.org/10.5281/zenodo.8309938 (data set, ref. 61)",
+    "segment_id": "doc_f5e538c35463:p014:b000"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p014:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bibliography entries 41-61, left column."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p014:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bibliography entries 62-64, right column top."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p014:b002",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Acknowledgements section (NCCR Catalysis grant, ScopeM, A*STAR, Spanish Ministry grants, BSC-RES, SNBL)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p014:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Author contributions section."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p014:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Competing interests statement."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p014:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Additional information / Supplementary information publisher line; SI DOI recorded under resource_pointers."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p014:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Correspondence line (Javier Pérez-Ramírez)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p014:b007",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Peer review information boilerplate."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p014:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Reprints and permissions boilerplate."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p014:b009",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Publisher's note boilerplate."
+  }
+ ]
+}

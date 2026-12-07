@@ -1,0 +1,295 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 11,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p011.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 11,
+  "layout": "single_column",
+  "visual_anchor": "b000–b024 正文段 bbox x=72.0–540.0 通栏；b006 小节标题 bbox=(72.0,238.0,311.7,252.3) 上方留白约 32 pt；b025 脚注 bbox=(72.0,699.0,540.0,722.2) 为页底通栏小字区；b026 页码底部居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页首为 2.1 小节末段（b000–b005），其后是 2.2 小节 'Hubbard projector functions'。",
+   "b009 与 b025 各含两行文本合并于单行高度 bbox；b025 为页底脚注，首字符 '1' 与正文 b021 的脚注引用号对应。",
+   "b010 中 Löwdin 的分音符输出为独立 ¨ 前置（'L¨owdin'），已登记 glyph_map。",
+   "底部孤立数字 '11' 为印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "页首续句 'representation as this allows to use existing implementations of density mixing as well as the'，承接 p010 末段 'non-diagonal'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'calculation of forces and stresses with no further adaption.'，'adaption' 逐字如此；bbox 止于 372.5 为段末行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'A crucial aspect for a successful application of Hubbard corrections lies in finding a'，首行缩进（bbox 起点 89.6）。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'suitable projector function for the target manifold, as this controls the occupation eigenvalues' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "'λIσ / i / (Eq. (2)) which govern the corrective Hubbard energy. The next subsection offers a'，行内符号 λ 的上下标以斜杠平排；公式引用 'Eq. (2)' 逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'concise introduction to the prevailing and commonly utilized approaches.'，段末行（bbox 止于 447.1）。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b006",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "两行小节标题 '2.2' 与 'Hubbard projector functions'，编号 2.2 逐字，bbox=(72.0,238.0,311.7,252.3) 高 14.3 pt 且上方留白。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'There are many ways to define Hubbard projector functions within the DFT+U approach,' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'and the reader is referred to Ref. 91 and references therein for a more comprehensive'，'Ref. 91' 逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "文本 'overview.' 与 'For electronic-structure codes employing a localized basis set, natural choices' 两行合并于同一 segment（bbox 高 11.9 pt），属分行合并；文字齐全。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "glyph_map:¨=后一元音的分音符（L¨owdin=Löwdin）",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'for Hubbard occupations are either Mulliken or L¨owdin population matrices.92 In contrast,'，Löwdin 的分音符被输出为独立 ¨ 置于 o 前，映射明确；引文号 92 粘在句点后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'codes based on plane-wave basis sets often use atomic orbitals as projectors,8,93 whose lo-'，引文号 8,93 行内化；行末连字符保留，下一段接 'calized'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'calized functions are parameterized with free-atom calculations and then stored in the pseu-'，行末连字符保留，下一段接 'dopotentials'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'dopotentials. During the generation of pseudopotentials, the atomic orbitals are chosen to be' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'orthonormal to all other orbitals centered on the same atom. However, this cannot guarantee' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'orthogonality to orbitals localized on other sites during practical calculations. Hence, these' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'projector functions are referred to as nonorthogonalized atomic orbitals (NAO).54 While'，NAO 缩写与括号完整，引文号 54 粘在句点后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'straightforward to implement and use, NAO may display spatially extended ‘tails’, poten-'，行末连字符保留，下一段接 'tially'；单引号 ‘tails’ 成对保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'tially resulting in the same domain being tackled twice by Hubbard corrections if the atomic' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'orbitals of two neighboring atoms overlap.'，段末短行（bbox 止于 288.1）。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'Truncation spheres93 provide a means of ruling out such double counting by cutting off'，引文号 93 粘在 'spheres' 后；bbox 右端 543.6 略超出正文列宽，仍属正文行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "'possible tails. 1 However, the radius of these spheres represents an additional parameter that'，脚注引用号 1 以空格包围的行内形式出现（非上标），文字无缺。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'affects the obtained occupation numbers.94 The value of this parameter varies depending on'，引文号 94 粘在句点后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'the code utilized and may require manual adjustment (e.g., muffin-tin radius in the linearized'，'muffin-tin' 连字符与括号完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'augmented plane-wave approach) or can be embedded within the pseudopotential (typical'，句子在页末未完，接下一页；括号已闭合于 'approach)'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "页底脚注 'Note that this “double counting” must not be confused with the double counting term in DFT+U energy / functionals derived from the Hubbard model.'，首字符 1 为脚注序号（与正文 b021 的 '1' 对应）；两行合并于单行高度 bbox；正文完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p011:b026",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立数字 '11'，bbox=(300.1,740.5,311.9,752.5) 底部居中，为页码。"
+  }
+ ]
+}

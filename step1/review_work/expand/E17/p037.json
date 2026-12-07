@@ -1,0 +1,243 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 37,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p037.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 37,
+  "layout": "single_column",
+  "visual_anchor": "正文行 bbox 均为 x=72—540 通栏；b000/b001/b002/b003/b004/b005/b006/b007/b008 的 bbox 集中在 x=189—419、y=76—310，构成上半页的图区（b008 为 y=157—224 的窄竖条，rotated_text）；b009 bbox=(72.0,322.3,540.0,393.6) 横跨栏宽在图区之下；b019 bbox=(300.1,740.5,311.9,752.5) 位于页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页面上半部为 Figure 9 的图内文字（图例 Mn1-t2g/Mn1-eg/Mn2-t2g/Mn2-eg/O-s+p、面板名 PBEsol、纵轴 PDOS (arb. units)、横轴刻度 -8…4 与 E/EVBM (eV)）。",
+   "table_candidate t00—t02（PBEsol / UMn t2g / UMn t2g + UO pz，均由 2 行 2 列、第二行全空）是对图例词与下标的误检，本页没有真实表格。",
+   "b009 图注含行末连字符 com- puted 与 subpannels 原样拼写；b012/b014 正文行末为 lo-/over- 连字符。",
+   "页底孤立数字 37 为印出页码。"
+  ],
+  "tables": [
+   {
+    "table_ref": "doc_7ed5f0ce8489:p037:t00",
+    "segments": ["doc_7ed5f0ce8489:p037:b000"],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "误检：单个面板标签词 PBEsol，bbox 落在图区内，不是表格。"
+   },
+   {
+    "table_ref": "doc_7ed5f0ce8489:p037:t01",
+    "segments": ["doc_7ed5f0ce8489:p037:b002", "doc_7ed5f0ce8489:p037:b003"],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "误检：图例“UMn t2g”（b002+b003），第二行无内容。"
+   },
+   {
+    "table_ref": "doc_7ed5f0ce8489:p037:t02",
+    "segments": ["doc_7ed5f0ce8489:p037:b005", "doc_7ed5f0ce8489:p037:b006", "doc_7ed5f0ce8489:p037:b007"],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "误检：图例“UMn t2g + UO pz”（b005+b006+b007），第二行无内容。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_7ed5f0ce8489:p037:b001", "doc_7ed5f0ce8489:p037:b000", "doc_7ed5f0ce8489:p037:b008", "doc_7ed5f0ce8489:p037:b002", "doc_7ed5f0ce8489:p037:b003", "doc_7ed5f0ce8489:p037:b005", "doc_7ed5f0ce8489:p037:b006", "doc_7ed5f0ce8489:p037:b007", "doc_7ed5f0ce8489:p037:b004"],
+    "finding": "图内图例、面板名与坐标轴文字（含 rotated_text 的 b008）被判为 body_candidate/table_candidate，应标为 figure_text。"
+   },
+   {
+    "kind": "false_table_detection",
+    "segments": ["doc_7ed5f0ce8489:p037:b000", "doc_7ed5f0ce8489:p037:b002", "doc_7ed5f0ce8489:p037:b003", "doc_7ed5f0ce8489:p037:b005", "doc_7ed5f0ce8489:p037:b006", "doc_7ed5f0ce8489:p037:b007"],
+    "finding": "t00—t02 把图例词 PBEsol、UMn t2g、UMn t2g + UO pz 误检为 2×2 表格，第二行全空。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b001",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b001 文本为图例串“Mn1-t2g / Mn1-eg / Mn2-t2g / Mn2-eg / O-s+p”，bbox=(211.9,76.4,419.9,85.3) 位于页顶图区，属于 Figure 9 的图例，非索引所需知识内容。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b000",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b000 仅一个词“PBEsol”，bbox=(209.1,93.4,236.0,104.6)，紧接 b001 之下且在其图区范围内，是图面板名；它被列作 t00 但表中第二行无内容，不是表格单元格。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b008“PDOS (arb. units)”带 rotated_text 标记，bbox=(189.0,157.1,199.0,224.0) 是宽 10 点的窄竖条，为图区左侧纵轴标签。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b002“UMn”bbox=(209.1,160.4,223.3,171.8) 位于 b008 右侧同一图区，是图例“UMn t2g”的主行；t01 第二行空白，故非表格单元格。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b003“t2g”bbox=(214.9,165.0,222.2,173.1) 完全落在 b002 的 bbox 范围内（下标），属图例文字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b005“UMn”bbox=(209.1,227.2,223.3,238.6) 与 t02 图例段同 x 起止，是第二组图例“UMn t2g + UO pz”的首词。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b006“t2g + UO”bbox=(214.9,227.2,242.2,241.4) 起点 x 与 b005 下标位置一致，续接图例文字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b007“pz”bbox=(238.0,231.8,243.6,239.9) 紧接 b006 末尾，是图例下标收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b004 为横轴刻度串“-8 / -6 / -4 / -2 / 0 / 2 / 4 / E / EVBM (eV)”，bbox=(204.3,289.6,406.6,309.1) 位于图区底部，是坐标轴标注。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b009",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "author_text_quirk"],
+   "table_ref": null,
+   "basis": "b009 是 Figure 9 图注，文本从“Figure 9: Stacked spin-resolved PDOS of the A1-AFM collinear ordering of β-MnO2 com-”到“…spin-down channels, respectively.”完整，含 PBEsol+U 与 Mn t2g/O pz 下标被拆成独立行；行末 com- 为断词连字符，subpannels 为原文拼写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "b010 通栏正文行“Mn-O underbinding. For the same reason, applying corrections to the Mn-eg states is neither”，Mn-eg 下标被压平但词义完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b011“required nor useful.”是 b010 句子的短收尾行，bbox=(72.0,441.7,171.6,453.7) 紧接上一行，文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b012“In conclusion, the orbital-resolved approach pinpoints deviations from PWL in the lo-”行末连字符接 b013 的“calized”，为分栏断词。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "b013“calized O-pz orbitals as the potential root-cause of the absence of a band gap in β-MnO2”词句完整，O-pz 与 β-MnO2 的下标被压平。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b014“……frequently over-”行末连字符接 b015 的“looked significance”，为断词连字符。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b015“looked significance of ligand orbitals in electronic localization and establishes a foundation”整行通栏，无缺失或混入。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b016“for future investigations. Again, achieving more comprehensive descriptions of this intricate”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b017“……could entail incorporating the orbital-resolved U approach alongside”文本完整，无符号丢失。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b018“inter-site V and unlike-spin Hund’s J terms.”是段落收尾行，bbox=(72.0,609.1,300.0,621.0) 为半栏宽短行，符合段末。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p037:b019",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b019 内容仅为“37”，bbox=(300.1,740.5,311.9,752.5) 位于页底居中，是孤立印出页码。"
+  }
+ ]
+}

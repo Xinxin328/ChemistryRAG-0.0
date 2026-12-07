@@ -1,0 +1,381 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b001-b013 bbox 在 x=54.0-299.1，右栏 b014-b022 在 x=317.0-562.1；两栏自 y≈54 排至页底 y≈724。b012（x=119.9-233.2、y=574.4-583.3）与 b019（x=347.8-531.3、y=448.1-457.1）为小节标题。公式 (16) 的七个碎片集中在左栏 x=69.5-299.1、y=322.9-357.1；公式 (17) 的三个碎片在右栏 x=371.5-562.1、y=287.2-319.3。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "页面无印刷页码；纯双栏正文，含公式 (15)—(18)，均被拆成片段 segment。",
+   "b015 与 b017 的 text 含控制字符 <0x12>、<0x13>（flags 标 unmapped_glyph_or_control），是公式 (17) 的大括号字形未映射；这两段永远不能批准。",
+   "公式 (16) 的片段顺序异常：b006-b010（ro=5-9）排在 b004（ro=8）之前，且 b005/b009 的 text 为空（大括号碎片）。",
+   "b014 逐字提到 'GROMACS[55]'、'PLUMED[56]'，但本页未印出版本号。",
+   "b014 的 '(see SM for computational details)' 与 b018 的 'In the supplemental material we show...' 是补充材料指引。",
+   "b022 止于 'which come as a natural CVs'，句子未完结，续至 p007。",
+   "本页无图、无表。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (15)",
+    "segments": [
+     "doc_13b0ef8e9a95:p006:b002"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "多正则展开 CV '∆uλ(x) = λβ0U(x) = (β −β0)U(x)'，带编号 (15)。"
+   },
+   {
+    "label": "Eq. (16)",
+    "segments": [
+     "doc_13b0ef8e9a95:p006:b004",
+     "doc_13b0ef8e9a95:p006:b005",
+     "doc_13b0ef8e9a95:p006:b006",
+     "doc_13b0ef8e9a95:p006:b007",
+     "doc_13b0ef8e9a95:p006:b008",
+     "doc_13b0ef8e9a95:p006:b009",
+     "doc_13b0ef8e9a95:p006:b010"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved",
+     "text_missing"
+    ],
+    "note": "偏置 v(U) 的分式与求和，求和号解码为 'X'（b007），大括号碎片 b005/b009 的 text 为空，共七段。"
+   },
+   {
+    "label": "Eq. (17)",
+    "segments": [
+     "doc_13b0ef8e9a95:p006:b015",
+     "doc_13b0ef8e9a95:p006:b017",
+     "doc_13b0ef8e9a95:p006:b016"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "∆FAB 定义式；b015/b017 含控制字符 <0x12>、<0x13>（括号字形未映射），共三段。"
+   },
+   {
+    "label": "Eq. (18)",
+    "segments": [
+     "doc_13b0ef8e9a95:p006:b021"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "multithermal-multibaric 的 expansion CV，带编号 (18)。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p006:b012",
+     "doc_13b0ef8e9a95:p006:b019"
+    ],
+    "finding": "子标题 'Example: Alanine Dipeptide' 与 'B. Multithermal-Multibaric Ensemble' 被解析为 body_candidate，应为 heading。"
+   },
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p006:b002",
+     "doc_13b0ef8e9a95:p006:b004",
+     "doc_13b0ef8e9a95:p006:b005",
+     "doc_13b0ef8e9a95:p006:b006",
+     "doc_13b0ef8e9a95:p006:b007",
+     "doc_13b0ef8e9a95:p006:b008",
+     "doc_13b0ef8e9a95:p006:b009",
+     "doc_13b0ef8e9a95:p006:b010",
+     "doc_13b0ef8e9a95:p006:b015",
+     "doc_13b0ef8e9a95:p006:b016",
+     "doc_13b0ef8e9a95:p006:b017",
+     "doc_13b0ef8e9a95:p006:b021"
+    ],
+    "finding": "公式 (15)—(18) 的 12 个片段全部被解析为 body_candidate，应为 formula。"
+   },
+   {
+    "kind": "control_character",
+    "segments": [
+     "doc_13b0ef8e9a95:p006:b015",
+     "doc_13b0ef8e9a95:p006:b017"
+    ],
+    "finding": "公式 (17) 的括号字形以控制字符 <0x12>/<0x13> 存储（unmapped_glyph_or_control），文本层不可恢复，相关段不能入索引。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "supplement",
+    "pointer": "SM（补充材料中的计算细节）",
+    "segment_id": "doc_13b0ef8e9a95:p006:b014"
+   },
+   {
+    "kind": "supplement",
+    "pointer": "supplemental material（多正则与 well-tempered 运行的比较）",
+    "segment_id": "doc_13b0ef8e9a95:p006:b018"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏上段逐字含 'canonical simulations'、'u(x) = βU(x)'、'β = 1/(kBT)'、'kB is Boltzmann constant'、'λ = (β −β0)/β0'、'βmin < β < βmax'；减号 U+2212 与 < 号在文本中，下标压平，行末连字符（tempera-）保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (15) '∆uλ(x) = λβ0U(x) = (β −β0)U(x) , / (15)'（bbox x=96.0-299.1、y=201.1-212.0），独立公式段，本环境不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'the OPES iterative equations, Eqs. (10) and (11)'、'multicanonical simulation'、'∆F = ∆F(β)'、'∆F(β0) = 0'；行末连字符（sim-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (16) 的左侧 'v(U) = −log'（bbox x=69.5-125.7、y=335.7-345.8），减号 U+2212 在文本中，但公式分式被拆开，不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (16) 的左上大括号碎片，bbox x=127.5-136.3、y=322.9-332.9，text 为空，括号字形未捕获。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (16) 的分式 ' / 1 / N{β}'（bbox x=127.5-158.5、y=329.1-353.7），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (16) 的求和号被解码成单字母 'X'（bbox x=161.9-176.2、y=333.5-343.5），字形不可解析。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (16) 的求和体 'β / e−(β−β0)U+∆F (β)'（bbox x=166.6-250.6、y=333.9-357.1），上标压平，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (16) 的右上大括号碎片，bbox x=251.1-259.8、y=322.9-332.9，text 为空，括号字形未捕获。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (16) 的收尾 '. / (16)'（bbox x=251.1-299.1、y=335.8-350.8），属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏长段逐字含 'thermodynamic conjugate variable ∆u'、'flat energy distribution[22, 23, 39]'、'other tempering approaches[43]'、'∆F(β)'；行末连字符（temperature-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b012",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "子标题文本逐字为 'Example: Alanine Dipeptide'，bbox x=119.9-233.2、y=574.4-583.3 处于左栏，ro=11，单行完整。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "左栏末段逐字含 'alanine dipeptide in a vacuum'、'T0 = 300 K'、'φ and ψ dihedral angles'、'from 300 K up to 1000 K'、'well-tempered distribution[3]'；行末连字符（con-、en-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏上段逐字含 'molecular dynamics software GROMACS[55]'、'enhanced sampling library PLUMED[56]'、'(see SM for computational details)'、'500 simulation steps (1 ps)'、'100 ns multicanonical run'、'∆FAB'、'(Fig. 1b)'；无版本号印出，行末连字符（dynam-、computa-）保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (17) 左段 '∆FAB = −log / <0x12> ⟨χφ∈[0,π]⟩'（bbox x=371.5-488.3、y=287.2-312.8），含控制字符 <0x12>（unmapped_glyph_or_control），括号字形不可恢复。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (17) 的分母 '⟨χφ∈[−π,0]⟩'（bbox x=444.8-491.4、y=308.0-319.3），减号为 U+2212，但公式不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b017",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (17) 的收尾 '<0x13> / , / (17)'（bbox x=492.6-562.1、y=294.4-311.3），含控制字符 <0x13>（unmapped_glyph_or_control），括号字形不可恢复。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'where χ is a characteristic function, equal to 1 if the variable is in the proper range and 0 otherwise'、'In the supplemental material we show a comparison'、'roughly 10 times'；行末连字符保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b019",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "小节标题文本为 'B. / Multithermal-Multibaric Ensemble'（解析在序号后断行），bbox x=347.8-531.3、y=448.1-457.1 处于右栏，ro=18。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏段落逐字含 'λ = {λ1, λ2}'、'uλ(x) = u0 + λ1∆u1(x) + λ2∆u2(x)'、'NPT simulations'、'u0(x) = β0U(x) + β0p0V (x)'、'where p is the pressure and V (x) the volume'；行末连字符（ex-、simula-、pa-）保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b021",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (18) '∆uβ,p(x) = (β −β0)U(x) + (βp −β0p0)V (x) . / (18)'（bbox x=330.7-562.1、y=633.9-644.8），独立公式段，不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p006:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏末段逐字含 'a set of N{β} temperatures β ∈[βmin, βmax]'、'N{p} pressures p ∈ [pmin, pmax]'、'N{β,p} = N{β} × N{p}'、'v = v(U, V )'；乘号 × 在文本中，行末连字符（tem-、differ-）保留，句子在页底未完，续至 p007。"
+  }
+ ]
+}

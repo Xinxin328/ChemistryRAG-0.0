@@ -1,0 +1,387 @@
+Therefore, we want a smaller σi in dense regions and a larger σi in
+sparse regions. To achieve this task, we deﬁne the Shannon
+entropy of the ith Gaussian probability as
+∑
+= −
+ε
+ε
+H
+p
+p
+x
+( )
+log
+i
+ij
+j
+ij
+i
+i
+(11)
+where the term pij
+εi refers to matrix elements from the ith row of P
+as eq 11 is solved for each row independently. We can write
+=
+̃
+ε
+ε
+̅
+p
+K
+x x
+( ,
+)
+ij
+p
+i
+j
+1
+i
+i
+i
+, where
+= ∑
+̃ε
+p
+K
+x x
+( ,
+)
+i
+k
+i
+k
+i
+is a row-wise
+normalization constant.
+Inserting pij
+εi from eq 10 leads to the following expression
+´
+≠
+ÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖ
+Æ
+ÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖ
+∑
+∑
+ε
+=
+̅ +
+̅
+̃
+||
+−
+||
+−
+̅
+̃
+ε
+ε
+H
+p
+p
+K
+p
+K
+r
+x
+x x
+x
+x
+x x
+x x
+( )
+log
+( ,
+)
+1
+( ,
+)log ( ,
+)
+i
+i
+i
+i
+j
+i
+j
+i
+j
+i
+j
+i
+j
+i
+j
+H
+x
+2
+2
+( )
+i
+i
+V
+i
+(12)
+where HV(xi) is a correction term due to the reweighting factor
+r(xi, xj) introduced in eq 9. The reweighting factor is included
+also in the other two terms through K̃ εi(xi,xj). For weights of the
+exponential form, like in WT-MetaD (eq 6), we have w(xi) =
+eβV(xi), and the correction term HV(xi) further reduces to
+∑
+β
+= −
+̅
+̃
++
+ε
+i
+k
+jjjjjjj
+y
+{
+zzzzzzz
+H
+p
+K
+V
+V
+x
+x x
+x
+x
+( )
+2
+1
+( ,
+) ( )
+( )
+V
+i
+i
+j
+i
+j
+i
+j
+i
+(13)
+For the derivation of eqs 12 and 13, see Section S1 in
+Supporting Information.
+For an unbiased simulation, or if we do not incorporate the
+weights into the training, is r(xi, xj) ≡1 for 1 ≤i, j ≤N and the
+correction term HV(xi) vanishes. Equation 12 then becomes
+=
+̅ +
+∑
+||
+−
+||
+ε
+ε
+̅
+H
+p
+K
+x
+x x
+x
+x
+( )
+log
+( ,
+)
+i
+i
+p
+j
+i
+j
+i
+j 2
+2
+i
+i
+i
+.
+We use eq 12 to deﬁne an objective function for an
+optimization procedure that ﬁts the Gaussian kernel to the
+data by adjusting the scale parameter so that H(xi) is
+approximately log2PP (i.e., minεi[H(xi) −log2PP]). Here PP is
+a model parameter that represents the perplexity of a discrete
+probability distribution. Perplexity is deﬁned as an exponential
+of the Shannon entropy, PP = 2H, and measures the quality of
+predictions for a probability distribution.66 We can view the
+perplexity as the eﬀective number of neighbors in a
+manifold.25,26 To ﬁnd the optimal values of the scale parameters,
+we perform the optimization using a binary search separately for
+each row of P (eq 10).
+2.2.3. Multiscale Representation. As suggested in the work
+of Hinton and Roweis,24 the feature probability distribution can
+be extended to a mixture, as done in refs 67−69. To this aim, for
+a given value of the perplexity PP, we ﬁnd the optimal set of scale
+parameters εPP using eq 12. We do this for multiple values of the
+perplexity, PPl = 2LPP−l+1, where l goes from 0 to LPP = ⌊log N⌋−
+2, and N is the size of the training data set. We then write the
+probabilities pij as an average over the diﬀerent reweighted
+feature pairwise probability distributions
+∑
+=
+=
+ε
+≤
+≤
+=
+p
+p
+N
+p
+M
+( )
+and
+1
+ij
+i j
+N
+ij
+PP l
+L
+ij
+1
+,
+0
+PP
+PPl
+(14)
+where NPP is the number of perplexities. Therefore, by taking pij
+as a Gaussian mixture over diﬀerent perplexities, we obtain a
+multiscale representation of the feature probability distribution
+M, without the need of setting perplexity by the user.
+2.2.4. Latent Pairwise Probability Distribution. A known
+issue in many dimensionality reduction methods, including
+SNE, is the so-called “crowding problem”,24,70 which is caused
+partly by the curse of dimensionality.71 In the context of
+enhanced sampling, the crowding problem would lead to the
+deﬁnition of CVs that inadequately discriminate between
+metastable states due to highly localized kernel functions in
+the latent space. As shown in Figure 1, if we change from a
+Gaussian kernel to a more heavy-tailed kernel for the latent
+space probability distribution, like a t-distribution kernel, we
+enforce that close-by data points are grouped while far-away data
+points are separated.
+Therefore, for the pairwise probability distribution in the
+latent space, we use a one-dimensional heavy-tailed t-
+distribution, which is the same as in t-SNE. We set
+=
+=
++ ||
+−
+||
+∑
++ ||
+−
+||
+≤
+≤
+−
+−
+q
+q
+Q
+s
+s
+s
+s
+( )
+and
+(1
+)
+(1
+)
+ij
+i j
+N
+ij
+i
+j
+k
+i
+k
+1
+,
+2
+2
+1
+2
+2
+1
+(15)
+where qii = 0 and the latent variables (i.e., the CVs) are obtained
+via the embedding function; for example, si = fθ(xi).
+2.2.5. Minimization of Loss Function. For the loss function
+to be minimized during the training procedure, we use the KL
+divergence DKL(M||Q) to measure the statistical distance
+between the pairwise probability distributions M and Q.72
+The loss function L for a data batch is deﬁned as
+∑∑
+||
+=
+=
+=
+≠
+i
+k
+jjjjjjj
+y
+{
+zzzzzzz
+D
+N
+p
+p
+q
+M Q
+(
+)
+1
+log
+i
+N
+i
+i
+j
+N
+ij
+ij
+ij
+KL
+b
+1
+1
+b
+b
+(16)
+where DKL(M||Q) ≥0 with equality only when M = Q, and we
+split the training data into B batches of size Nb. We show the
+derivation of the loss function for the full set of N training data
+points in Section S2 in Supporting Information.
+For the parametric embedding function fθ(x), we employ a
+deep NN (see Figure 2). After minimizing the loss function, we
+can use the parametric NN embedding function to project any
+given point in feature space to the latent space without rerunning
+the training procedure. Therefore, we can use the embedding as
+Figure 1. Schematic representation depicting how MRSE (and t-SNE)
+preserves the local structure of high-dimensional data. The pairwise
+probability distributions are represented by Gaussian kernels in the
+high-dimensional feature space and by the t-distribution kernels in the
+low-dimensional latent space. The minimization of the Kullback−
+Leibler (KL) divergence between the pairwise probability distributions
+enforces similar feature samples close to each other and separates
+dissimilar feature samples in the latent space. As the diﬀerence between
+the distributions fulﬁlls Δ′ > Δ, MRSE is likely to group close-by points
+into metastable states that are well separated.
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6289

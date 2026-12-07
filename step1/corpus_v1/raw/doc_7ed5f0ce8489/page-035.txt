@@ -1,0 +1,78 @@
+augmented with orbital-resolved Umm′ and Jmm′ matrices parameterized from summation re-
+lations involving Slater integrals of atomic Hartree-Fock calculations.80 This approach thus
+differs from the here-presented scheme, which does not rely on model systems like the free
+atom and includes intra-manifold screening effects, such as t2g ↔eg.
+The wide range of band gap values reported in both the theoretical and experimental
+literature underscores the pressing need for a more profound understanding of the insulat-
+ing behavior of β-MnO2. Considering the charge-transfer nature of the band gap and the
+coexistence of relatively localized and strongly hybridized states in both the Mn-d shell and
+the O-p shell, orbital-resolved DFT+U calculations offer a promising starting point. In the
+interest of comparability, our calculations are carried out using a setup equivalent to that of
+Ref. 54, imposing the A1-AFM ordering in a 2 × 2 × 2 supercell containing 48 atoms and
+considering once again different Hubbard manifolds.
+Table 5: Comparison of equilibrium properties of A1-AFM β-MnO2 obtained from PBEsol
+without and with various Hubbard corrections.
+U1 and U2 refer to various parameteri-
+zations of the PBEsol+U approach, while V is the inter-site Hubbard parameter of the
+PBEsol+U+V approach. a and c are the lattice parameters, V0 is the unit cell volume,
+and Eg is the band gap value. All the presented results (including those from Ref.54) were
+obtained using OAO projectors.
+PBEsol
++U Mn
+t2g
++U Mn
+t2g + U O
+pz
++U Mn
+(Ref. 54)
++U Mn+V Mn−O
+(Ref. 54)
+Expt.
+U1 (eV)
+—
+1.59
+1.64
+6.34
+6.76
+—
+U2/V (eV)
+—
+—
+4.62
+—
+(0.99, 1.10)
+—
+a (˚A)
+4.37
+4.37
+4.38
+4.40
+4.39
+4.40141
+c (˚A)
+2.83
+2.86
+2.88
+2.94
+2.92
+2.88141
+V0 (˚A3)
+54.68
+54.64
+55.26
+57.07
+56.35
+55.79141
+Eg (eV)
+0.00
+0.00
+1.01
+0.02
+0.32
+0.26,135
+1.50,137 2.0138
+The first manifold solely considers the t2g orbitals in order to single out the impact of
+the localized Mn-d states. 6 As shown in Table 5, this correction only marginally influences
+6Here, we use the t2g irreducible representation in spite of the actual D4h site symmetry of Mn4+ and
+therefore neglect the small energetic splitting between the A1g, B1g and B2g representations.
+35

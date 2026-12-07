@@ -1,0 +1,25 @@
+Supplementary Table 2: On-the-ﬂy Training Settings of Mapped Gaussian Process
+grid number
+lower bound
+upper bound
+2-body
+144
+2.35 ˚A
+7.2 ˚A
+3-body 128 × 128 × 128 2.35 ˚A, 2.35 ˚A, 0 rad 7.2 ˚A, 7.2 ˚A, π rad
+TABLE 2: MGP hyperparameters
+For MGP, the hyperparameters are shown in Table 2. To interpolate a function, we need
+to choose a closed interval and determine the grid points in this interval. The number of
+grid points for the mapped spline models is chosen based on the trade-oﬀbetween accuracy
+and eﬃciency of the interpolation. For 2-body, the interval is chosen as [a, b], where a should
+be smaller than the minimal interatomic distance in MD simulation, and b is set to be the
+same as the 2-body cutoﬀof GP. For 3-body, we choose a “cube” space, where we ﬁnd a
+closed interval in each dimension. Since 3-body describes triplets, i.e. the triangle formed
+by three atoms, that can be determined by the two bonds connected to the center atom, r1,
+r2, and the angle a12 = ⟨ˆr1, ˆr2⟩between r1 and r2, we use (r1, r2, a12) as grid points to build
+up interpolation function. So the interval for r1 and r2 should be chosen the same as 2-body,
+only the upper bound is changed to the 3-body cutoﬀof GP. For the angle, the lower bound
+and upper bound are ﬁxed to be 0 and π, which are not varied in diﬀerent systems and not
+chosen by users.
+The 1-D and 3-D cubic spline functions come from Github repository interpolation.py [8].
+4

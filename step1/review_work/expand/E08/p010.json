@@ -1,0 +1,44 @@
+{
+ "page": {
+  "doc_id": "doc_2cfa1cc47f52",
+  "pdf_page": 10,
+  "image": "step1/corpus_v1/review_images/doc_2cfa1cc47f52-p010.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "The whole page is reference list: b000 fills the left column (x 39.7-295.0, y 49.1-742.5, ro=0) and b001 the right column (x 306.1-561.4, y 49.1-742.5, ro=1); every block is a full-height column of numbered entries with no figure, table or formula boxes.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Reference list only, continuing the numbering from p009: b000 holds entries 12-32, b001 entries 33-54.",
+   "The entries are excluded as references; no article content is on this page.",
+   "No page number or running footer was segmented; printed_page is null."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2cfa1cc47f52:p010:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Left column is a run of numbered bibliography entries from '12. Stengel, M., Spaldin, N. A. & Vanderbilt, D. Electric displacement as the fundamental variable...' to entry 32 (Schütt, Unke & Gastegger, ICML 2021), continuing the list started on p009; reference entries are excluded by rule."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p010:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Right column continues the bibliography from entry 33 (Wilkins et al., Proc. Natl. Acad. Sci. USA 116, 3401–3406) to entry 54 (Fernández et al., J. Phys. Chem. Ref. Data 26, 1125–1166); numbered reference entries only, excluded by rule."
+  }
+ ]
+}

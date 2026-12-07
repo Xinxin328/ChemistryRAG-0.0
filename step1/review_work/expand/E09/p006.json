@@ -1,0 +1,115 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b004 (bbox 39.7—294.9, y 421.6—458.4) 与 b005 (bbox 306.1—561.3, y 421.5—458.4) 处于同一横带的左、右两栏，同为图 5 图注；y<421 无文本 segment，对应该页上半幅的图 5；左栏正文 b000 (y 477.3—496.4)、b001 (y 509.0—742.7)，右栏 b002 (y 477.0—667.7)、b003 (y 680.5—742.7)；ro 序 b004(0)→b000(1)→b001(2)→b005(3)→b002(4)→b003(5)。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页无印刷页码。",
+   "图 5 图注被分栏拆开：b004 止于 'For simplicity, only sugars at'，续文 'subsites −1 and +1 are shown.' 在右栏 b005。",
+   "b005 的内容角色标为 body_candidate，实际是图 5 图注的后半，属角色判错。",
+   "三个小节标题 'Mutations affect the β-D-mannuronic acid moieties’ conformation'（b001）、'Surface binding site'（b002）、'Protonation states of putative catalytic residues'（b003）均被并入正文段首。",
+   "b001 内 '4C1'、'2H3' 的骨架编号上标被压平（如 'in the 4C1 conformation'、'a distorted 2H3 conformation'）。",
+   "b003 末句 '…the neutron structures suggest that the' 在下一页接续。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudged",
+    "segments": [
+     "doc_315048085506:p006:b005"
+    ],
+    "finding": "b005 是 'Fig. 5' 图注的续文（承接 b004 末句），却被标为 body_candidate。"
+   },
+   {
+    "kind": "structure",
+    "segments": [
+     "doc_315048085506:p006:b001",
+     "doc_315048085506:p006:b002",
+     "doc_315048085506:p006:b003"
+    ],
+    "finding": "三个小节标题被并入正文段首，未单独立为 heading。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p006:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "图 5 图注逐字含 'Fig. 5 | Organization of binding sites in the presence and absence of the ligand.'、'a The apo structures of PsAlg7A and b PsAlg7C'、'the PsAlg7A-Y223F and d PsAlg7C-Y220F mutants soaked with HexaM'；面板字母与突变体名齐全，止于 '…only sugars at'，续文在 b005。"
+  },
+  {
+   "segment_id": "doc_315048085506:p006:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "短段逐字含 'apo and complex structures (Fig. 5a–f)'、'the active site changes only little upon ligand binding'，连字符与文字完整。"
+  },
+  {
+   "segment_id": "doc_315048085506:p006:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'PsAlg7A-Y223F-HexaM complex'、'in the 4C1 conformation'、'2H3 conformation (Fig. 3b)'、'2-OH group of the sugar unit at the +1 subsite'、'H124'、'N124 is observed in two different conformations'；环构象编号与 +1 下标号完整，仅上标压平及排版间距异常（'complexes / (Supplementary / Fig. / 8)'）。"
+  },
+  {
+   "segment_id": "doc_315048085506:p006:b005",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "图注续段逐字含 'subsites −1 and +1 are shown'（U+2212 负号在）、'e PsAlg7A and f PsAlg7C'、'Yellow dotted lines indicate putative hydrogen bonds.'，与 b004 拼合后为完整图注。"
+  },
+  {
+   "segment_id": "doc_315048085506:p006:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'A surface (or secondary) binding site (SBS)'、'carbohydrate-binding domains (CBMs)'、'no SBSs have been previously identified in PLs'、'Four M moieties are observed at the SBS on PsAlg7C-H124N'、'parent catalytic domain30–32'；引文号压平、连字符完整。"
+  },
+  {
+   "segment_id": "doc_315048085506:p006:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'Protonation states of putative catalytic residues'、'determined at 2.15 Å resolution (see Supplementary Table 3 for sta- tistics)'；Å 字形与数值完整，段末续句留在下一页。"
+  }
+ ]
+}

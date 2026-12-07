@@ -1,0 +1,284 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 3,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p003.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b001-b007 bbox 均落在 x=54.0-299.1，右栏 b008-b017 落在 x=317.0-562.2；右栏自 y=54.3 起、左栏自 y=54.3 起，两栏齐排至页底约 y=724。b002（x=90.8-262.3）与 b009（x=327.6-551.5）为两栏各自顶部的节标题。公式片段 b004/b005/b006 横向占据 x=126.8-299.1、y=416.4-441.2，b011/b012 占 x=400.1-562.1、y=405.4-431.2，b014/b015/b016 占 x=381.1-562.1、y=642.6-670.7，均为栏内居中的窄条。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "页面无印刷页码；纯双栏正文，含三个独立公式 (1)(2)(3)，均被拆成多个片段 segment。",
+   "b001 以 'tributions has already been explored[36–38]' 起头，是上一页（p002 b003 末尾 'target dis-'）跨页断词的续接，句首缺 'dis-'。",
+   "公式片段的 ro 与 bbox 横向顺序不一致：b005（ro=3, x=169.3-219.0）排在 b004（ro=4, x=126.8-174.9）之前，左栏公式左右两段次序颠倒。",
+   "公式 (3) 中的求和号被解码成字母 'X'（b015），积分号在 b013 的行内式中被解码成 'R'。",
+   "b017 止于 'assign the same 1/N{λ}'，句子在页底未完结，应续至 p004。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (1)",
+    "segments": [
+     "doc_13b0ef8e9a95:p003:b004",
+     "doc_13b0ef8e9a95:p003:b005",
+     "doc_13b0ef8e9a95:p003:b006"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "偏置势定义 'V(s) = −1/β log [ptg(s)/P(s)]' 被拆成三段，文本层不作转写。"
+   },
+   {
+    "label": "Eq. (2)",
+    "segments": [
+     "doc_13b0ef8e9a95:p003:b011",
+     "doc_13b0ef8e9a95:p003:b012"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "玻尔兹曼分布 'Pλ(x) = e−uλ(x)/Zλ' 分两段，编号 (2) 粘在分母后。"
+   },
+   {
+    "label": "Eq. (3)",
+    "segments": [
+     "doc_13b0ef8e9a95:p003:b014",
+     "doc_13b0ef8e9a95:p003:b015",
+     "doc_13b0ef8e9a95:p003:b016"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "目标分布 'p{λ}(x) = 1/N{λ} Σ_λ Pλ(x)'，求和号被解码成 'X'，分三段。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p003:b002",
+     "doc_13b0ef8e9a95:p003:b009"
+    ],
+    "finding": "两个节标题（'III. ON-THE-FLY PROBABILITY ENHANCED SAMPLING'、'IV. TARGETING EXPANDED ENSEMBLES'）被解析为 body_candidate，应为 heading。"
+   },
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p003:b004",
+     "doc_13b0ef8e9a95:p003:b005",
+     "doc_13b0ef8e9a95:p003:b006",
+     "doc_13b0ef8e9a95:p003:b011",
+     "doc_13b0ef8e9a95:p003:b012",
+     "doc_13b0ef8e9a95:p003:b014",
+     "doc_13b0ef8e9a95:p003:b015",
+     "doc_13b0ef8e9a95:p003:b016"
+    ],
+    "finding": "三个公式的 8 个片段均被解析为 body_candidate，应为 formula；其中求和号（b015）与积分号（b013 行内）字形丢失。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "左栏上段逐字含 'explored[36–38]'、'multithermal-multibaric ensembles[39]'、'a CV that drives a phase transition[40]'、'VES or OPES'；开头 'tributions' 是 p002 末尾 'dis-' 的跨页续接，行末连字符（particu-、sam-、tar-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b002",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "文本为 'III. / ON-THE-FLY PROBABILITY / ENHANCED SAMPLING'，解析把三行连成序号加两行标题；bbox x=90.8-262.3、y=271.2-290.7 居左栏中部，ro=1。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏段落逐字含 'on-the-fly probability enhanced sampling (OPES)[3]'、'Collective variables (CVs)'、's = s(x)'、'ptg(s)'；行末连字符（en-、distri-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (1) 的左段 'V (s) = −1'（bbox x=126.8-174.9、y=417.7-434.4）；减号为 U+2212，但公式被拆段，本环境不转写，整式不可作为文本入索引。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (1) 的右段 'β log ptg(s)'（bbox x=169.3-219.0、y=416.4-441.2）；ro=3 却先于左段 b004（ro=4）出现，属公式片段且不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (1) 末段 'P(s) , / (1)'（bbox x=196.5-299.1、y=424.4-441.2），公式编号 (1) 粘在此段，属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏下段逐字含 'where β is the inverse temperature'、'pW T (s) ∝[P(s)]1/γ'、'γ > 1'、'bias factor'、'Ref. 3'、'Refs. 41, 42'；行末连字符（in-、distri-、equiv-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏首段逐字含 'Ref. 2'、'integrated tempering sampling[30]'、'infinite switch simulated tempering[43]'、'variationally-derived intermediates[44]'；行末连字符（tar-、temper-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b009",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "文本为 'IV. / TARGETING EXPANDED ENSEMBLES'，解析在序号后断行；bbox x=327.6-551.5、y=202.6-211.6 处于右栏，ro=8。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏段落逐字含 'u(x) = βU(x)'、'reduced potential'、'box tensor'、'Boltzmann statistics'、'thermodynamic constraints'；行末连字符（thermo-、coor-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (2) 的左段 'Pλ(x) = e−uλ(x)'（bbox x=400.1-471.2、y=405.4-424.4），上标指数被压平，公式不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (2) 的分母与编号 'Zλ / , / (2)'（bbox x=449.8-562.1、y=413.6-431.2），属公式片段，不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "inline_math_garbled",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏段落逐字含 'where Zλ is the partition function'、'λ ∈∆λ'、'set {λ} of N{λ} values'、'replica exchange'；行内定义 'Zλ = R e−uλ(x)dx' 的积分号被解码成 'R'，但同句已用文字声明其为配分函数，论断可读；行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b014",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (3) 的左段 'p{λ}(x) = / 1 / N{λ}'（bbox x=381.1-448.7、y=642.6-667.3），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (3) 的求和号被解码成单字母 'X'（bbox x=452.1-466.5、y=647.1-657.0），字形不可解析且公式不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (3) 的求和体与编号 'λ / Pλ(x) . / (3)'（bbox x=456.9-562.1、y=649.4-670.7），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p003:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "右栏末段逐字含 'expanded ensemble target distributions'、'non-weighted expanded targets'、'1/N{λ}'；行末连字符（distri-）保留，句子在页底未完，续至 p004。"
+  }
+ ]
+}

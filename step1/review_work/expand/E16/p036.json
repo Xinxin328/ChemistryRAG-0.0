@@ -1,0 +1,222 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 36,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p036.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 36,
+  "layout": "single_column",
+  "visual_anchor": "y=74.6 至 236.2 之间没有任何 segment；b000 的 bbox=(72.0,236.2,540.1,293.2) 高 57.0 pt、占四行，是横跨整栏宽的图注块；b001 起 bbox 为 x=72.0-540.1 的单栏正文（每行高约 12-17 pt、行距约 24 pt），b010、b011 等短行止于 x<200 或 x0=89.6 表示段首；b018 位于页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页上半部分是图 8（等值面图），在文本层没有留下任何 segment；可读内容从图注 b000 开始。",
+   "正文与图注中的 U Mn / t2g、U O / pz、O-pz、Mn-t2g、MnO6、sp2 均为上下标拍平的分段写法。",
+   "b010 的引文号 54 粘在 'parameter.' 后。",
+   "b015 以 'lower-' 结尾、b016 以 'lying' 开头，是行末断词保留。",
+   "页底孤立页码 36（b018）。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b000",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 以 'Figure 8:' 起头，逐字含 'A1-AFM β-MnO2'、'PBEsol+U Mn / t2g'、'π interactions between O-pz and Mn-t2g orbitals'、'MnO6 octahedron'；上下标全为分段拍平，π 与 β 字母保留；bbox=(72.0,236.2,540.1,293.2) 横跨整栏宽。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'the band gap or the structural properties in comparison to bare PBEsol. This observation'，承接上页句、句读完整；bbox=(72.0,315.7,540.1,327.7)、ro=1。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'U Mn / t2g = 1.59 eV'，数值 1.59 eV 与 b005 语境一致，上下标拍平；bbox 高 17.2 pt、ro=2。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'the t2g states. A much more significant improvement is achieved by considering the localized'，句号完整、t2g 下标拍平；bbox 高 13.8 pt、ro=3。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'O-pz orbitals (Figure 8). Correcting these states with a self-consistent Hubbard parameter'，图号 8 与括号完整；bbox 高 13.8 pt、ro=4。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'U O / pz = 4.62 eV (in addition to the U Mn / t2g correction) leads to an insulating gap of 1.01 eV.'，两个数值 4.62、1.01 eV 齐全、括号成对；bbox 高 17.3 pt、ro=5。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'Moreover, the lattice parameters approach their experimental values, resulting in an error'，句子未截断；bbox 宽 468.1 pt、ro=6。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'smaller than 1%'，百分号与数值 1% 保留；bbox 宽 468.0 pt、ro=7。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'as large as 6.34 eV for Mn-d states'，数值 6.34 eV 与 Mn-d 标签完整；bbox 宽 468.0 pt、ro=8。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'negligible band gap. This situation is only partly mended by the application of an additional'，句读完整；bbox 宽 468.1 pt、ro=9。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'inter-site V parameter.54'，引文号 54 粘在句号后；bbox=(72.0,529.7,199.2,542.8) 为段末短行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'The importance of including O-pz in the Hubbard manifold is evidenced by the PDOS'，bbox x0=89.6 为段落首行缩进，缩写 PDOS 完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'depicted in Figure 9. The states near the Fermi level exhibit notable O-p contributions'，图号 9 与 'Fermi level' 完整；bbox 宽 468.0 pt、ro=12。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'regardless of the correction applied. These contributions primarily stem from localized pz'，pz 的下标 z 拍平；bbox x1=539.2、ro=13。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'orbitals, which engage in π interactions with the Mn-t2g manifold (Figure 8). The other'，π 字母与图号 8 完整、括号闭合；bbox 高 13.8 pt、ro=14。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'two p orbitals are subject to sp2 hybridization and contribute to the formation of the lower-'，sp2 的上标 2 拍平，行末 'lower-' 断词保留；bbox 高 16.3 pt、ro=15。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'lying σ MOs in conjunction with Mn-eg states. This observation underscores that applying'，与 b015 拼合为 'lower-lying'，σ 字母与 Mn-eg 标签保留；bbox 高 13.8 pt、ro=16。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'shell-averaged U corrections to the entire O-p shell would weaken the σ bonds and lead to'，σ 字母保留，句子续至下页；bbox 高 12.0 pt、ro=17。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p036:b018",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '36'，bbox=(300.1,740.5,311.9,752.5) 位于页底居中页脚位置，是孤立页码。"
+  }
+ ]
+}

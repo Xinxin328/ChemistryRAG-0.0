@@ -1,0 +1,206 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 9,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p009.png",
+  "printed_page": 9,
+  "layout": "single_column_with_figure",
+  "visual_anchor": "Fig. 3 occupies upper two-thirds: panel a uncertainty (eV/Å) vs simulation time (ns) lines MGP-1/2/3, panel b MAE bar chart Crystal/Transition/Disordered, panel c red-hot uncertainty map with dashed box and two zoomed panels (Height Å, Coordination #)",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Only panel letters a, b, c of Fig. 3 are segmented (b001-b003); axis numbers/legends have no segments.",
+   "Fig. 3 caption split over b004 (caption_candidate) and b005-b012 (body_candidate).",
+   "Printed page number '9' has no segment."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p009-01.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "content_role",
+    "segments": [
+     "doc_3806d3c18816:p009:b005",
+     "doc_3806d3c18816:p009:b006",
+     "doc_3806d3c18816:p009:b007",
+     "doc_3806d3c18816:p009:b008",
+     "doc_3806d3c18816:p009:b009",
+     "doc_3806d3c18816:p009:b010",
+     "doc_3806d3c18816:p009:b011",
+     "doc_3806d3c18816:p009:b012"
+    ],
+    "finding": "Continuation lines of the Fig. 3 caption labelled body_candidate; they belong to caption b004."
+   },
+   {
+    "kind": "content_role",
+    "segments": [
+     "doc_3806d3c18816:p009:b001",
+     "doc_3806d3c18816:p009:b002",
+     "doc_3806d3c18816:p009:b003"
+    ],
+    "finding": "Fig. 3 panel letters labelled body_candidate; should be figure text."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p009:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'simulation cell.' completes the sentence from the previous page; matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b001",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Panel letter 'a' of Fig. 3."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Panel letter 'c' of Fig. 3."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Panel letter 'b' of Fig. 3."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Caption 'FIG. 3. Uncertainty and accuracy in the Bayesian active learning. a. Uncertainty of the force' matches (300 dpi)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b005",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 caption continuation (body_candidate in pilot_v3); 'decreases in three iterations. b. Mean absolute errors' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b006",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 caption continuation (body_candidate in pilot_v3); '(MAE) of MGP forces against DFT in three iterations' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b007",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 caption continuation (body_candidate in pilot_v3); '2048 atoms from MD simulation at 500K' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b008",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 caption continuation (body_candidate in pilot_v3); 'The outlined area has highest predicted uncertainty' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b009",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 caption continuation (body_candidate in pilot_v3); 'Lower-left: Zoomed-in structure of the region' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b010",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 caption continuation (body_candidate in pilot_v3); 'colored by atomic heights (z-coordinate)' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b011",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 3 caption continuation (body_candidate in pilot_v3); 'defect. Lower-right: The same snapshot colored by coordination number' matches; embedded line break."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b012",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 caption continuation (body_candidate in pilot_v3); 'correlation with the uncertainty measure.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'We continue with our hierarchical active learning scheme...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'retaining the training data from the previous smaller MD run...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'of atoms in the simulation, which allows us to explore...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p009:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'improve the quality of the model. Since the system becomes larger...' matches; continues on next page."
+  }
+ ]
+}

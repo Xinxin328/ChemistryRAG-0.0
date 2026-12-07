@@ -1,0 +1,133 @@
+{
+ "page": {
+  "doc_id": "doc_db88ead959ff",
+  "pdf_page": 9,
+  "image": "step1/corpus_v1/review_images/doc_db88ead959ff-p009.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000 (43.6-291.7, 51.8-355.6) 与 b001 (43.6-291.6, 370.9-423.9)；右栏 b002—b009 起点 x=303.6、右界 551.7（y=50.0-398.9）；左右两栏都只排到约 y=424，页面下部为空白",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页为末页：左栏为参考文献 30—43 条（b000）与致谢开头（b001），右栏为致谢续文、作者贡献、附加信息、利益冲突、转载许可、出版方说明、CC BY 4.0 许可全文与版权行。",
+   "b001 与 b002 是同一段致谢文字的跨栏续接（'...under Award # SC0001299/DE-FG02-09ER46577' / '(for fundamental research on electron–phonon interaction in thermoelectric materials)...'）。",
+   "b004 印出补充材料链接 'https://doi.org/10.1038/s41467-018-03866-w'，已登记为 supplement 型 resource_pointer。",
+   "b008 为 Creative Commons Attribution 4.0 International 许可全文，已逐字登记 license_statements。",
+   "全页均为参考文献与出版方样板，无正文知识内容。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [
+   {
+    "license": "Creative Commons Attribution 4.0 International",
+    "segment_id": "doc_db88ead959ff:p009:b008",
+    "quote": "This article is licensed under a Creative Commons Attribution 4.0 International License",
+    "url": "http://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "resource_pointers": [
+   {
+    "kind": "supplement",
+    "pointer": "https://doi.org/10.1038/s41467-018-03866-w",
+    "segment_id": "doc_db88ead959ff:p009:b004"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_db88ead959ff:p009:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 以 '30. Dronskowski, R. & Bloechl, P. E. Crystal orbital Hamilton populations (COHP)...' 起，连续到 '43. Carrete, J., ... Phys. Rev. X 4, 011019 (2014).'，是参考文献条目 30—43；bbox 43.6-291.7、y=51.8-355.6 占左栏。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p009:b001",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 以小标题 'Acknowledgements' 起，为致谢与资助说明（'Solid-State Solar-Thermal Energy Conversion Center (S3TEC)'、'Award # SC0001299/DE-FG02-09ER46577'）；bbox 43.6-291.6、y=370.9-423.9 位于左栏下部。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p009:b002",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "承接左栏致谢的续文：'(for fundamental research on electron–phonon interaction in thermoelectric materials) and by the DARPA MATRIX program, under Grant HR0011-16-2-0041...'，仍为资助说明；bbox 303.6-550.4、y=50.0-74.8 位于右栏顶部。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p009:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 以小标题 'Author contributions' 起，逐句说明各作者贡献（'J.Z., T.-H.L., and Q.S. carried out the first principles calculations.' 等）；bbox 303.6-551.7、y=87.9-140.8。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p009:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'Additional information / Supplementary Information accompanies this paper at https://doi.org/10.1038/s41467-018-03866-w.'，属出版方附加信息；其中的补充材料链接已登记为 resource_pointer；bbox 303.6-551.7、y=153.8-180.7。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p009:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'Competing interests: The authors declare no competing interests.'，是利益冲突声明；bbox 303.6-492.1、y=191.1-198.1。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p009:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'Reprints and permission information is available online at http://npg.nature.com/reprintsandpermissions/'，属转载与许可样板；bbox 303.6-538.7、y=208.5-224.3。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p009:b007",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'Publisher's note: Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.'，是出版方说明；bbox 303.6-551.7、y=234.7-250.4。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p009:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'Open Access This article is licensed under a Creative Commons Attribution 4.0 International License...' 的许可全文，末句 'To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.'，属许可样板（已单独登记 license_statements）；bbox 303.6-551.7、y=278.3-374.9。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p009:b009",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '© The Author(s) 2018'，是版权行；bbox 303.6-367.4、y=391.9-398.9 位于许可全文之下。"
+  }
+ ]
+}

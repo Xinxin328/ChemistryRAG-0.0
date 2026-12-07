@@ -1,0 +1,97 @@
+{
+ "page": {
+  "doc_id": "doc_f893717d17f7",
+  "pdf_page": 12,
+  "image": "step1/corpus_v1/review_images/doc_f893717d17f7-p012.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000(ro=0, y49.1-250.0)、b001(ro=1, y262.7-314.3)、b002(ro=2, y316.8-442.8)、b003(ro=3, y455.6-742.7) 的 x 为 39.7-294.9；右栏 b004(ro=4, y49.0-453.5)、b005(ro=5, y466.3-742.7) 的 x 为 306.1-561.4；ro 0-5 与栏内 y 递增一致",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 接续 p011 b008 页末的 'Krios G3i microscope...Gatan BioQuantum energy filter and' 句",
+   "b005 末句 'R219 and R255 were kept protonated in the MD simulations,' 在页末未完，续 p013",
+   "正文引用 Supplementary Table 1/2，本 PDF 批次内无对应表格 segment，tables.jsonl 为空",
+   "b000 中 7474 + 10,021 = 17,495，与 'The collected 17,495 movies' 自洽"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [
+   {"software": "cryoSPARC", "version": "v4.4.1", "segment_id": "doc_f893717d17f7:p012:b000", "quote": "cryoSPARC v4.4.1"},
+   {"software": "RELION", "version": "4.0", "segment_id": "doc_f893717d17f7:p012:b000", "quote": "RELION-4.0"},
+   {"software": "Maestro", "version": "2022-3", "segment_id": "doc_f893717d17f7:p012:b003", "quote": "Maestro (version 2022-3; Schrödinger, LLC)"},
+   {"software": "PPM", "version": "3.0", "segment_id": "doc_f893717d17f7:p012:b003", "quote": "PPM 3.0 web server67"},
+   {"software": "Dabble", "version": "2.7.9", "segment_id": "doc_f893717d17f7:p012:b003", "quote": "Dabble68 (version 2.7.9)"},
+   {"software": "AMBER", "version": "20", "segment_id": "doc_f893717d17f7:p012:b004", "quote": "AMBER20 software (AMBER20, University of California, San Francisco)"},
+   {"software": "AmberTools", "version": "17", "segment_id": "doc_f893717d17f7:p012:b004", "quote": "AmberTools17 CPPTRAJ package73"},
+   {"software": "VMD", "version": "1.9.4a57", "segment_id": "doc_f893717d17f7:p012:b004", "quote": "VMD; version 1.9.4a57)74"},
+   {"software": "vmd-python", "version": "3.0.6", "segment_id": "doc_f893717d17f7:p012:b004", "quote": "vmd-python (version 3.0.6)"},
+   {"software": "CHARMM", "version": "35b2", "segment_id": "doc_f893717d17f7:p012:b005", "quote": "CHARMM program75 (version 35b2)"},
+   {"software": "JAGUAR", "version": "7.9", "segment_id": "doc_f893717d17f7:p012:b005", "quote": "JAGUAR program (version 7.9; Schrödinger, LLC)"},
+   {"software": "MEAD", "version": "2.2.9", "segment_id": "doc_f893717d17f7:p012:b005", "quote": "MEAD program79 (version 2.2.9)"},
+   {"software": "Karlsberg", "version": "1.0.2", "segment_id": "doc_f893717d17f7:p012:b005", "quote": "Karlsberg program84 (version 1.0.2)"}
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "data", "pointer": "PDB 7TD4", "segment_id": "doc_f893717d17f7:p012:b002"}
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f893717d17f7:p012:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["glyph_map:–=−", "sub_superscript_flattened", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "左栏首块，逐字含 '300 kV'、'7474 movies'、'10,021 movies'、'17,495 movies'、'14.245 e–/pixel/s'、'0.83 Å'、'45.589 e–/Å2'、'57.9 e–/Å2'、'cryoSPARC v4.4.1'、'RELION-4.0'、'538,381 particles'、'5,581,238 particles'、'3.36 Å'、'76,538 particles'；U+2013 承担负号与 e− 记号，Å2 上标压平，'nom-inal'、'Hetero-geneous' 保留行末连字符。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p012:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "左栏正文，逐字含 'Model building and refinement'、'AlphaFold239'、'S1P1-Gi complex59'；词末 39、59 为粘上的引文号，段末句在 b002 顶端续 '(PDB ID: 7TD4)'。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p012:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "左栏正文，逐字含 '(PDB ID: 7TD4)'、'Coot60'、'Servalcat61,62'、'Molprobity63'、'Supplementary Table 1'、'UCSF Chimera64 and UCSF ChimeraX65'、'TM2, TM3, and the intracellular half of TM4'；引文号 60-65 粘在词末，'con-formational' 保留行末连字符。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p012:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "sub_superscript_flattened", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "左栏正文，逐字含 '12 independent simulations'、'1 µs'、'Maestro (version 2022-3; Schrödinger, LLC)'、'Dowser66'、'PPM 3.0 web server67'、'Dabble68 (version 2.7.9)'、'D552.50, E1063.49, E1825.41, and D2697.49'、'150 mM'、'49,264 atoms'、'125 lipid molecules'、'9319 water molecules'、'80 Å × 77 Å × 84 Å'、'Supplementary Table 2'；残基编号上标压平，引文号 66-68 粘在词末。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p012:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏长块，逐字含 'CHARMM36m'、'CHARMM TIP3P'、'AMBER20 software'、'PMEMD71'、'10.0 kcal·mol−1 · Å−2'、'310 K'、'1 bar'、'0.1 kcal·mol−1 · Å−2'、'4.0 fs'、'9.0 Å'、'0.31 Å−1'、'200 ps'、'AmberTools17 CPPTRAJ package73'、'VMD; version 1.9.4a57)74'、'vmd-python (version 3.0.6)'；上标负指数用 U+2212 保留，69-74 为粘上的引文号，'thermostatwith' 缺空格，'(CUDA) / version / of ...' 一行被拆成词间空格。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p012:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "sub_superscript_flattened", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏末块，逐字含 'CHARMM program75 (version 35b2)'、'CHARMM22 parameter set76'、'B3LYP'、'LACVP*'、'JAGUAR program (version 7.9; Schrödinger, LLC)'、'MEAD program79 (version 2.2.9)'、'12.0 for Arg, 4.0 for Asp, 9.5 for Cys, 4.4 for Glu, 10.4 for Lys, 9.6 for Tyr80'、'Nε and Nδ atoms'、'Karlsberg program84 (version 1.0.2)'；引文号 75-84 粘在词末，Nε/Nδ 下标压平，末句 'R219 and R255...' 在页末未完。"
+  }
+ ]
+}

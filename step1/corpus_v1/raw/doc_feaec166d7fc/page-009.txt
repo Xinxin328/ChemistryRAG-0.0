@@ -1,0 +1,185 @@
+ﬂuctuations of the system’s total dipole96. In the cubic phase:
+εr ¼ 1 þ
+M2
+
+
+3ε0VkBT þ ε1
+(4)
+where both the total dipole magnitude M and the vacuum
+permittivity ε0 are expressed in SI units and the average value of
+the cell dipole
+M
+h
+i ¼ 0 by symmetry. The optical (electronic)
+dielectric constant ε∞from both measurements and calcula-
+tions17,99,100 is in the range of 5 to 6, which is much smaller than
+the typical range of εr we calculate for this material, so this term
+will be neglected in the following analysis. In any case, the
+analyses below are nearly or completely insensitive to such a
+small constant shift. For non-cubic phases, we must modify the
+equation to subtract off the (now nonzero) average polarization,
+replacing
+M2
+
+
+with
+MαMβ
+
+
+ Mα
+h
+i Mβ
+
+
+, where α and β are
+Cartesian components of the total dipole vector101. Notably,
+since the non-cubic phases have an anisotropic structure, the
+dielectric tensor εr,αβ will also generally be anisotropic. Indeed,
+experimental measurements on single-domain crystals of BaTiO3
+have shown a pronounced dielectric anisotropy, especially in the
+tetragonal phase2,102.
+Comparison of our results with experiments is complicated by
+the dramatic variation in the measured value with temperature,
+composition, and grain size103–105. We, therefore, study the
+temperature dependence explicitly, as shown in Fig. 7. The
+calculated values for the orthorhombic, tetragonal, and cubic
+phases agree qualitatively with the calculations of ref. 100, which
+used a similar computational methodology but with a shell-model
+potential, as well as with measurements on single-domain
+crystals2,102. In the tetragonal phase, we see the expected strong
+anisotropy between the components parallel (ε∥) and perpendi-
+cular (ε⊥) to the polarization axis—as we can already see from
+Fig. 1, the polarization ﬂuctuations in the tetragonal phase are
+strongly
+suppressed along
+the polarization direction, which
+matches the much smaller value of ε∥seen here. In the
+orthorhombic phase, the experimental measurements are averages
+over different domains and thus do not show the same pattern of
+anisotropy—namely, the splitting into three separate principal
+components—seen here, but this splitting is present in ref. 100.
+In the cubic phase, the expected temperature dependence
+follows a version of the Curie–Weiss law103:
+εr ¼
+C
+T  Tc;ε
+þ εT!1
+(5)
+where Tc,ε is the (dielectric) Curie temperature, which should—in
+the limit of inﬁnite system size and statistical sampling—agree
+with the tetragonal-cubic phase transition temperature computed
+above, Tc, C−T = 182.4 K.
+From the temperature dependence data in Fig. 7, we determine
+the
+best-ﬁt
+parameters
+for
+the
+4 × 4 × 4
+cell
+data
+to
+be
+εT→∞= 90 ± 18,
+Tc,ε = (167.4 ± 2.3) K,
+and
+C = (57100 ± 3600) K.
+The most important discrepancy to note here is that the Curie
+point predicted by this ﬁt is still about 15 K lower than the
+thermodynamic phase transition temperature predicted for ambi-
+ent pressure in the subsection “Thermodynamics of BaTiO3”. This
+discrepancy is likely a result of ﬁnite-size effects due to the small
+supercell, which are known to broaden and shift critical points106.
+The 5 × 5 × 5 ﬁt, on the other hand, yields εT→∞= 99 ± 18,
+Tc,ε = (171 ± 6) K, and C = (62200 ± 2500) K: the Curie temperature
+Tc,ε is slightly closer to the predicted phase transition temperature
+Tc,C−T, which is now within the 95% conﬁdence interval of the ﬁt
+parameters. However, even with the larger supercell, we still note a
+discrepancy from the parameters determined by ﬁts to experimental
+data103,107—namely, the Curie–Weiss constant C is under-predicted
+by a factor of about 2 with respect to the experiment. This difference
+could be due to approximations inherent in the underlying DFT
+functional, either directly or indirectly, due to the underestimation of
+the phase transition temperatures. We test this hypothesis in more
+detail below by investigating the negative-pressure simulations.
+The equation for the static dielectric constant, Equation (4), is, in
+fact, only the zero-frequency limit of the whole frequency-
+dependent response function. We can compute the frequency-
+dependent susceptibility (and thus the relative dielectric constant)
+via linear response theory from the one-sided Fourier transform of
+the dipole–dipole autocorrelation function108,109 (again for the
+cubic phase):
+χðωÞ ¼
+1
+3ε0VkBT
+M2
+
+
+
+ iω
+R 1
+0
+MðτÞ  Mðt þ τÞ
+h
+ieiωtd t
+	
+¼ ðεr  1Þ 1  iω R 1
+0 ~CMMðtÞeiωtd t
+
+	
+(6)
+where ~CMMðtÞ ¼
+1
+M2
+h
+i Mð0Þ  MðtÞ
+h
+i is the normalized dipole–dipole
+autocorrelation function and εr is the static dielectric constant
+computed from Equation (4).
+We
+show
+the
+frequency-dependent
+susceptibility
+for
+a
+6 × 6 × 6
+supercell
+trajectory
+at
+250 K,
+computed
+using
+Equation (6), in Fig. 8. In general, we see the same structure as
+predicted for the high-temperature cubic phase by both theore-
+tical effective-Hamiltonian MD calculations25 and observed experi-
+mentally103, namely, that of a large absorption peak corresponding
+to the soft-mode (TO1) phonon frequency. Note the slight negative
+dip in the real dielectric constant is expected and seen in many
+previous observations25,101,102. This does not imply that the real or
+Fig. 7
+Static dielectric constant of BaTiO3. a Temperature depen-
+dence
+of
+the
+static
+dielectric
+constant
+computed
+for
+a
+4 × 4 × 4 supercell across the orthorhombic, tetragonal, and cubic
+phases. The phase transition temperatures computed from the
+chemical potential (see Table 1 are shown as vertical dashed lines.
+b Supercell-size comparison of dielectric constants computed in the
+cubic phase, including ﬁts to the Curie–Weiss law Equation (5)—
+note the log scale on the y-axis. The effective Curie temperature Tc,ε
+predicted by each ﬁt is shown by the shaded vertical spans and the
+error bars towards the bottom left of the ﬁgure. Error bars show one
+standard deviation and are computed as described in Supplemen-
+tary Note 6.
+L. Gigli et al.
+8
+npj Computational Materials (2022)  209 
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences

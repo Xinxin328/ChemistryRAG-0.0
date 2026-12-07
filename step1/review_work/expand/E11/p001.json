@@ -1,0 +1,144 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": "6286",
+  "layout": "two_column",
+  "visual_anchor": "b004 摘要块 bbox 横跨整页宽 (60.5-564.5)、ro=5；其后 b005 (x 60.5-300.5) 与 b006/b007 (x 324.5-564.5) 在 ro=6/7/8 分居左右栏；b010 与 b012 的 bbox y>766，位于页脚带。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "ACS 文章首页：标题、作者、Cite This 行、ABSTRACT，以及双栏版式的 INTRODUCTION 开头。",
+   "b008 是 Received/Revised/Published 出版日期元数据框，被解析为表 t00（1 行 2 列，第二格为空）；该段按 back_matter 排除，不作为数据表批准。",
+   "印出页码 6286 出现在 b010 末尾；b012 为重复的期刊页脚，含同一页码区间 6286-6302。",
+   "b009 页眉与 b003 的 ACCESS/Metrics & More/Article Recommendations 链接行为期刊版式元素，非知识内容。"
+  ],
+  "tables": [
+   {
+    "table_ref": "doc_618654a6094b:p001:t00",
+    "segments": ["doc_618654a6094b:p001:b008"],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 只给出 1 行 2 列，且第二格为空；内容为 Received/March 30, 2021、Revised/June 17, 2021、Published/July 2, 2021 的出版日期框，非数据表，按 back_matter 排除。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_618654a6094b:p001:b009",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Article / pubs.acs.org/JPCA'，是期刊页眉，不含知识内容；bbox 位于页面顶端 y=94-102。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "标题逐字为 'Multiscale Reweighted Stochastic Embedding: Deep Learning of Collective Variables for Enhanced Sampling'，单词完整无乱码；bbox 横跨整页宽 (60.5-542.1)。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "作者行为 'Jakub Rydzewski* and Omar Valsson*'，与标题下方相邻（y=157.7-173.3），逐字可读，无致谢内容。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p001:b002",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Cite This: J. Phys. Chem. A 2021, 125, 6286−6302 / Read Online'，是出版方的引用/在线阅读链接行，非正文知识内容。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p001:b003",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'ACCESS / Metrics & More / Article Recommendations / * / sı / Supporting Information'，是 ACS 网页式导航链接行，其中 'sı' 为图标文字残留，非索引内容。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p001:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "摘要首句 'ABSTRACT: Machine learning methods provide a general framework' 与结尾 'the Müller-Brown potential, alanine dipeptide, and alanine tetrapeptide' 均逐字完整，列举的 (1)(2)(3) 三项无缺字；bbox 跨整页宽、位于作者行之下。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p001:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "第一栏正文，含 'thermal / energy kBT'（kB 下标 T 被压平，含义无歧义）与引文区间 '2−4'、'8−10'（负号以 U+2212 保留）；小标题 '1. INTRODUCTION' 与首句 'Modeling the long-timescale behavior' 完整。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p001:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏段落，flags=ambiguous_line_end_hyphen 对应文本中的 'dimension- / ality' 行末连字符保留，拼读为 dimensionality 无歧义；首句 'However, despite immense progress in devising CVs' 完整。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p001:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏段落，'high- / dimensional' 行末连字符保留；引文号 17−19、20−23、24−26、27,28 与 'UMAP.29' 均在，文本无缺字。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p001:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Received: / March 30, 2021 / Revised: / June 17, 2021 / Published: July 2, 2021'，是出版日期元数据，不是数据表；tables.jsonl 中 t00 为 1 行 2 列且第二格空。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p001:b010",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 '© 2021 The Authors. Published by American Chemical Society / 6286'，是版权与出版方声明样板，并含印出页码 6286。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p001:b012",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'J. Phys. Chem. A 2021, 125, 6286−6302'，是页脚期刊名与页码区间，bbox 在 y=777.5-783.7 的页脚带。"
+  }
+ ]
+}

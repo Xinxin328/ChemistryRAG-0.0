@@ -1,0 +1,131 @@
+16
+Well-Tempered Ensemble, Physical Review Letters 104,
+190601 (2010), arXiv:0910.4914.
+[13] M. Nava, R. Quhe, F. Palazzesi, P. Tiwary, and M. Par-
+rinello, de Broglie Swapping Metadynamics for Quantum
+and Classical Sampling, Journal of Chemical Theory and
+Computation 11, 5114 (2015).
+[14] C. Abrams and G. Bussi, Enhanced sampling in molec-
+ular dynamics using metadynamics, replica-exchange,
+and temperature-acceleration, Entropy 16, 163 (2014),
+arXiv:1401.0387.
+[15] Y. I. Yang, Q. Shao, J. Zhang, L. Yang, and Y. Q. Gao,
+Enhanced sampling in molecular dynamics, The Journal
+of Chemical Physics 151, 070902 (2019).
+[16] L. Rosso, P. Min´ary, Z. Zhu, and M. E. Tuckerman, On
+the use of the adiabatic molecular dynamics technique
+in the calculation of free energy proﬁles, The Journal of
+Chemical Physics 116, 4389 (2002).
+[17] E. Darve and A. Pohorille, Calculating free energies using
+average force, The Journal of Chemical Physics 115, 9169
+(2001).
+[18] Y. Sugita, A. Kitao, and Y. Okamoto, Multidimen-
+sional replica-exchange method for free-energy calcula-
+tions, The Journal of Chemical Physics 113, 6042 (2000).
+[19] C. Micheletti, A. Laio, and M. Parrinello, Reconstructing
+the Density of States by History-Dependent Metadynam-
+ics, Physical Review Letters 92, 170601 (2004).
+[20] M. Mezei, Adaptive umbrella sampling: Self-consistent
+determination of the non-Boltzmann bias, Journal of
+Computational Physics 68, 237 (1987).
+[21] F. Wang and D. P. Landau, Eﬃcient, Multiple-Range
+Random Walk Algorithm to Calculate the Density of
+States, Physical Review Letters 86, 2050 (2001).
+[22] B. A. Berg and T. Neuhaus, Multicanonical algorithms
+for ﬁrst order phase transitions, Physics Letters B 267,
+249 (1991).
+[23] J. Lee, New Monte Carlo algorithm: Entropic sampling,
+Physical Review Letters 71, 211 (1993).
+[24] A. Barducci, G. Bussi, and M. Parrinello, Well-Tempered
+Metadynamics:
+A Smoothly Converging and Tunable
+Free-Energy Method, Physical Review Letters 100,
+020603 (2008), arXiv:0803.3861.
+[25] A. D. White, J. F. Dama, and G. A. Voth, Designing Free
+Energy Surfaces That Match Experimental Data with
+Metadynamics, Journal of Chemical Theory and Com-
+putation 11, 2451 (2015).
+[26] B. Hesselbo and R. B. Stinchcombe, Monte Carlo Simula-
+tion and Global Optimization without Parameters, Phys-
+ical Review Letters 74, 2151 (1995).
+[27] L. B. P´artay, A. P. Bart´ok, and G. Cs´anyi, Eﬃcient Sam-
+pling of Atomic Conﬁgurational Spaces, The Journal of
+Physical Chemistry B 114, 10502 (2010).
+[28] P. Liu, B. Kim, R. A. Friesner, and B. J. Berne, Replica
+exchange with solute tempering: A method for sampling
+biological systems in explicit water, Proceedings of the
+National Academy of Sciences 102, 13749 (2005).
+[29] G. Bussi, Hamiltonian replica exchange in GROMACS:
+a ﬂexible implementation, Molecular Physics 112, 379
+(2014).
+[30] Y. Q. Gao, An integrate-over-temperature approach for
+enhanced sampling, The Journal of Chemical Physics
+128, 064105 (2008).
+[31] H. Nymeyer, Serial tempering without exchange, The
+Journal of Chemical Physics 133, 114113 (2010).
+[32] J. K¨astner, Umbrella sampling, Wiley Interdisciplinary
+Reviews:
+Computational Molecular Science 1, 932
+(2011).
+[33] C. Vega, E. Sanz, J. L. F. Abascal, and E. G. Noya,
+Determination of phase diagrams via computer simula-
+tion: methodology and applications to water, electrolytes
+and proteins, Journal of Physics: Condensed Matter 20,
+153101 (2008).
+[34] S. Kumar, J. M. Rosenberg, D. Bouzida, R. H. Swend-
+sen, and P. A. Kollman, The weighted histogram analy-
+sis method for free-energy calculations on biomolecules.
+I. The method, Journal of Computational Chemistry 13,
+1011 (1992).
+[35] O. Valsson and M. Parrinello, Variational Approach to
+Enhanced Sampling and Free Energy Calculations, Phys-
+ical Review Letters 113, 090601 (2014).
+[36] P. Shaﬀer, O. Valsson, and M. Parrinello, Enhanced,
+targeted sampling of high-dimensional free-energy land-
+scapes using variationally enhanced sampling, with an
+application to chignolin, Proceedings of the National
+Academy of Sciences 113, 1150 (2016).
+[37] M. Invernizzi, O. Valsson, and M. Parrinello, Coarse
+graining from variationally enhanced sampling applied to
+the GinzburgLandau model, Proceedings of the National
+Academy of Sciences 114, 3370 (2017).
+[38] J. Debnath, M. Invernizzi, and M. Parrinello, Enhanced
+Sampling of Transition States, Journal of Chemical The-
+ory and Computation 15, 2454 (2019).
+[39] P. M. Piaggi and M. Parrinello, Multithermal-Multibaric
+Molecular Simulations from a Variational Principle,
+Physical Review Letters 122, 050601 (2019).
+[40] P. M. Piaggi and M. Parrinello, Calculation of phase
+diagrams in the multithermal-multibaric ensemble, The
+Journal of Chemical Physics 150, 244119 (2019).
+[41] L. Bonati, V. Rizzi, and M. Parrinello, Data-Driven Col-
+lective Variables for Enhanced Sampling, The Journal of
+Physical Chemistry Letters 11, 2998 (2020).
+[42] D. Mandelli, B. Hirshberg, and M. Parrinello, Metady-
+namics of Paths, Physical Review Letters 125, 026001
+(2020).
+[43] A. Martinsson, J. Lu, B. Leimkuhler, and E. Vanden-
+Eijnden, The simulated tempering method in the inﬁ-
+nite switch limit with adaptive weight learning, Journal
+of Statistical Mechanics: Theory and Experiment 2019,
+013207 (2019).
+[44] M. Reinhardt and H. Grubm¨uller, Determining Free En-
+ergy Diﬀerences Through Variationally-Derived Interme-
+diates, Journal of Chemical Theory and Computation
+116, acs.jctc.0c00106 (2020), arXiv:1906.12124.
+[45] J. Pfaendtner and M. Bonomi, Eﬃcient Sampling of
+High-Dimensional Free-Energy Landscapes with Paral-
+lel Bias Metadynamics, Journal of Chemical Theory and
+Computation 11, 5062 (2015).
+[46] R. W. Zwanzig, HighTemperature Equation of State by
+a Perturbation Method. I. Nonpolar Gases, The Journal
+of Chemical Physics 22, 1420 (1954).
+[47] P. Raiteri, A. Laio, F. L. Gervasio, C. Micheletti, and
+M. Parrinello, Eﬃcient Reconstruction of Complex Free
+Energy Landscapes by Multiple Walkers Metadynamics ,
+The Journal of Physical Chemistry B 110, 3533 (2006).
+[48] S. Park, Comparison of the serial and parallel algorithms
+of generalized ensemble simulations: An analytical ap-
+proach, Physical Review E 77, 016709 (2008).
+[49] B. K. Radak, D. Suh, and B. Roux, A generalized linear
+response framework for expanded ensemble and replica

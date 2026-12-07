@@ -1,0 +1,253 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 1,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p001.png",
+  "printed_page": 1,
+  "layout": "single_column_title_page",
+  "visual_anchor": "Rotated arXiv stamp 'arXiv:2008.11796v2 [physics.comp-ph] 18 Feb 2021' along left margin; abstract full width, footnote emails bottom-left, page number 1 bottom centre, large blank space below abstract",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Abstract is segmented one printed line per segment (b008-b018); each line matches the image but sentences span segments.",
+   "Printed page number '1' at bottom centre has no segment.",
+   "arXiv side stamp b022 is placed at ro=4 between affiliation lines; excluded as front_matter so it does not affect content order."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p001-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p001-02.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "content_role",
+    "segments": [
+     "doc_3806d3c18816:p001:b022"
+    ],
+    "finding": "Rotated arXiv identifier stamp labelled body_candidate; should be front_matter."
+   },
+   {
+    "kind": "content_role",
+    "segments": [
+     "doc_3806d3c18816:p001:b019",
+     "doc_3806d3c18816:p001:b020"
+    ],
+    "finding": "Corresponding-author email footnotes labelled body_candidate; should be back_matter."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Title line 1 'Bayesian Force Fields from Active Learning for Simulation of' matches the bold title on the image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Title line 2 'Inter-Dimensional Transformation of Stanene' matches the image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b002",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Author line checked at 300 dpi: five names with affiliation superscripts 1,* / 1 / 1 / 1 / 1,2,dagger; superscripts flattened into text and the asterisk spacing shifted."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b003",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Affiliation 1 'John A. Paulson School of Engineering and Applied Sciences,' matches; leading superscript 1 flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b022",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Rotated arXiv side stamp 'arXiv:2008.11796v2 [physics.comp-ph] 18 Feb 2021' on left margin; front matter."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b004",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Affiliation line 'Harvard University, Cambridge, MA 02138, USA'; ZIP 02138 verified in crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b005",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Affiliation 2 'Robert Bosch LLC, Research and Technology Center,' matches; superscript 2 flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b006",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Affiliation line 'Cambridge, Massachusetts 02142, USA'; ZIP 02142 verified in crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b007",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Section heading 'Abstract' matches the centred heading."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Abstract line 1 matches ('Gaussian process models for interatomic force')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Abstract line 2 matches ('many-body kernels'); ends with 'low-' (line break inside 'low-dimensional')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Abstract line 3 matches ('near-quantum')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Abstract line 4 matches ('constant cost of evaluation'); ends with hyphenated 'ana-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Abstract line 5 matches ('capable of simulating millions of atoms')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Abstract line 6 matches ('stanene monolayer')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Abstract line 7 matches ('2D stanene', 'bilayer defects')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Abstract line 8 matches ('disordered multilayer structure')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Abstract line 9 matches ('3D bcc crystal at low temperature')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Abstract line 10 matches ('uncertainty-aware models')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Abstract last line 'simulating long-time large-scale dynamics of complex materials.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b019",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Email footnote '* xiey@g.harvard.edu' (verified in crop); author contact footnote."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p001:b020",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Email footnote 'dagger bkoz@seas.harvard.edu' (verified in crop); author contact footnote."
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 15,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p015.png",
+  "printed_page": 15,
+  "layout": "single_column_with_table",
+  "visual_anchor": "Boxed two-column Table 1 'Performance in LAMMPS' centred in the upper half (8 rows, last two with '~ 2.3 x 10^6' and '~ 5.0 x 10^5'); page number 15 bottom centre",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Inline O(10^2) in b000 flattened to 'O(102)'; exponent lost, held.",
+   "Table 1 rows b012/b013: speeds printed with superscript exponents 10^6 and 10^5 are rendered as '106' and '105'; exponents lost. Whole table held.",
+   "pilot_v3 table object p015:t00 collapses Table 1 into one row of two multi-line cells and detaches the centred dot and tilde/times operators from their values (unverified_detection).",
+   "'cutoff radius' rendered 'cutoffradius' (ff-ligature spacing) in b018, b019, b026.",
+   "Printed page number '15' has no segment."
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 1",
+    "segments": [
+     "doc_3806d3c18816:p015:b006",
+     "doc_3806d3c18816:p015:b007",
+     "doc_3806d3c18816:p015:b008",
+     "doc_3806d3c18816:p015:b009",
+     "doc_3806d3c18816:p015:b010",
+     "doc_3806d3c18816:p015:b011",
+     "doc_3806d3c18816:p015:b012",
+     "doc_3806d3c18816:p015:b013"
+    ],
+    "complete": true,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "8 label/value rows, one segment each, all rows present. Rows 7-8 (BOP/MGP speed) lose the superscript exponents (10^6 -> 106, 10^5 -> 105), so values do not match the image at 300 dpi. Table object t00 has row_count=1 with operators split from numbers. Held as a whole."
+   }
+  ],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p015-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p015-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p015-03.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "exponent_flattening",
+    "segments": [
+     "doc_3806d3c18816:p015:b000"
+    ],
+    "finding": "O(10^2) rendered as 'O(102)'; superscript exponent lost."
+   },
+   {
+    "kind": "table_exponent_loss",
+    "segments": [
+     "doc_3806d3c18816:p015:b012",
+     "doc_3806d3c18816:p015:b013"
+    ],
+    "finding": "Table 1 speed values printed as ~2.3 x 10^6 and ~5.0 x 10^5 are rendered with exponents flattened ('106', '105'); read literally they are off by orders of magnitude."
+   },
+   {
+    "kind": "table_structure",
+    "segments": [
+     "doc_3806d3c18816:p015:b006",
+     "doc_3806d3c18816:p015:b007",
+     "doc_3806d3c18816:p015:b008",
+     "doc_3806d3c18816:p015:b009",
+     "doc_3806d3c18816:p015:b010",
+     "doc_3806d3c18816:p015:b011",
+     "doc_3806d3c18816:p015:b012",
+     "doc_3806d3c18816:p015:b013"
+    ],
+    "finding": "Table object doc_3806d3c18816:p015:t00 is a single row of two newline-joined cells with the centred dot and tilde/times operators detached onto separate lines; segments are row-wise and complete but the table record is not usable as-is."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p015:b000",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "exponent_lost"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Image shows O(10^2) with raised 2 (300 dpi crop); text has 'O(102)'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'data points when both force and variance are predicted...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'as reported in Supplementary Figure 4.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'We also note that although the prediction of MGP...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'set size, the construction of the mappings does scale linearly...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'requires GP to make prediction on each grid point.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b006",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "Table 1 held as a whole (rows b012/b013 lose exponents; table object t00 collapsed to one row). This row 'System size (atoms) / 1, 000, 000' matches the image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b007",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "Table 1 held as a whole (rows b012/b013 lose exponents; table object t00 collapsed to one row). This row 'CPU number / 256' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b008",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "Table 1 held as a whole (rows b012/b013 lose exponents; table object t00 collapsed to one row). This row 'Thermostat / NVT' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b009",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "Table 1 held as a whole (rows b012/b013 lose exponents; table object t00 collapsed to one row). This row 'Temperature (K) / 100' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b010",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "angstrom_glyph_split",
+    "ligature_or_spacing"
+   ],
+   "table_ref": "Table 1",
+   "basis": "Table 1 held as a whole (rows b012/b013 lose exponents; table object t00 collapsed to one row). This row 'BOP cutoff (A-ring) / 6.0' matches apart from angstrom split and missing space."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b011",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "angstrom_glyph_split",
+    "ligature_or_spacing"
+   ],
+   "table_ref": "Table 1",
+   "basis": "Table 1 held as a whole (rows b012/b013 lose exponents; table object t00 collapsed to one row). This row 'MGP cutoff (A-ring) / 7.2' matches apart from angstrom split and missing space."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b012",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "exponent_lost",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "Image shows ~ 2.3 x 10^6 with raised 6 (300 dpi); text has '2.3 x 106' with the exponent flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b013",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "exponent_lost",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "Image shows ~ 5.0 x 10^5 with raised 5 (300 dpi); text has '5.0 x 105' with the exponent flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b014",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Table caption 'TABLE 1. Performance in LAMMPS' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'The cost of the MGP force field implemented in LAMMPS (force-only)...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'that of empirical interatomic BOP force field...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'interatomic distances within the local environment...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Line matches; 'cutoff radius' rendered 'cutoffradius'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": null,
+   "basis": "'(7.2 A-ring)' and '(6 A-ring)' verified at 300 dpi; rendered with split angstrom glyph and 'cutoffradius'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'slower by a factor of 4 ~ 7 approximately' tilde present, verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'our test of 1 million atoms in Table 1' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'LAMMPS as a function of the system size is shown in Fig.5b...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'dependence depends on the number of pairs and triplets...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'scaling factor for the 2D honeycomb lattice structure...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'because each atom in the 3D liquid has more neighbors...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "'the same cutoffradius.' matches apart from ligature spacing."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'The hierarchical active learning scheme adopted here...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "'improve the force field. However, it must be noted...' matches; embedded line break."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p015:b029",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'the system sizes that can be tackled with a DFT calculation. In fact, DFT calculations' matches; continues on next page."
+  }
+ ]
+}

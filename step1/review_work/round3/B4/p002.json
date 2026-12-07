@@ -1,0 +1,204 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 2,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p002.png",
+  "printed_page": "2",
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 1 bar chart of STY for ZnZrOx and 11 metal promoters (Cu tallest ~0.57, Pd ~0.52, grey dashed baseline ~0.25) spanning bottom of page; Fig. 1 caption split across left and right columns below it; 'Results and discussion' heading at bottom of left column.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Content segments follow reading order (b000 -> b001 -> b002 -> b003 -> caption b012 -> b013); Fig. 1 y-axis tick segments (ro 2-8) are interleaved between the columns but are excluded figure text.",
+   "Superscript citation '6,9' that ends b002 ('promoter for ZnZrOx^6,9') was split off and begins b003 as '6,9. The striking...'; no words lost.",
+   "b001 merges the section heading 'Results and discussion' and subheading 'Impact of promoters on performance and catalyst architecture' with the first body lines.",
+   "Fig. 1 caption is split: b012 (left column, caption_candidate) and b013 (right column, labelled body_candidate).",
+   "Only control-char segment on page is b011 (Fig. 1 y-axis label, '<0x02>' for exponent minus); excluded figure text, no approved segment affected."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p002-01.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p002-02.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p002-03.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p002-04.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p002-05.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p002-06.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p002-07.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_f5e538c35463:p002:b013"
+    ],
+    "finding": "b013 is the continuation of the Fig. 1 caption (right column below figure: 'methanol STY of the unpromoted ZnZrOx catalyst... Reaction conditions...'), labelled body_candidate; should be caption, joined with b012."
+   },
+   {
+    "kind": "heading_merged_into_body",
+    "segments": [
+     "doc_f5e538c35463:p002:b001"
+    ],
+    "finding": "Section heading 'Results and discussion' and subheading 'Impact of promoters on performance and catalyst architecture' are merged into the body paragraph segment; they should be separate heading segments."
+   },
+   {
+    "kind": "citation_split_across_segments",
+    "segments": [
+     "doc_f5e538c35463:p002:b002",
+     "doc_f5e538c35463:p002:b003"
+    ],
+    "finding": "Superscript citation '6,9' belonging to the last word of b002 ('ZnZrOx') is placed at the start of b003."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p002:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Left column intro paragraphs match crops: '(M = Pd, Pt, and Cu)', '20–40 mol% of Cu', 'Cu- ZnO-ZrO2', '0.5 mol% Re, Co, ... Cu'; citations (10–16, 6–9, 19–21) glued to words."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Text matches crop: section heading 'Results and discussion' + subheading + first lines '...synthesized by flame spray pyrolysis (FSP, Supplementary Table 1)...'; headings merged into body segment (proposed correction)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 y-axis tick '0.6'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 y-axis tick '0.5'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 rotated y-axis label 'STY / gMeOH h−1 gcat−1'; exponent minus stored as control char <0x02> (unreadable). Figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 y-axis tick '0.4'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 y-axis tick '0.3'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 y-axis tick '0.2'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 y-axis tick '0.1'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Right column matches 300-dpi crop: 'T = 573 K, P = 5 MPa, GHSV = 24,000 cm3 h−1 gcat−1, H2/CO2 = 4', 'STY = 0.25 gMeOH h−1 gcat−1', 'ca. 120%, STY = 0.55'; all minus signs in exponents present. Trailing citation 6,9 moved to b003."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop: 'SMeOH (ca. 90%)', 'XCO2 levels (ca. 9%', 'ca. 100 m2 gcat−1' with minus, '20 h', t-ZrO2/m-ZrO2; starts with orphan citation '6,9.' from preceding b002 (no text lost)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 x-axis category labels ZnZrOx, Re, Co, ... Pd, Cu plus y tick '0.0'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b012",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 1 caption first part matches crop: 'Comparative performance of metal-promoted ZnZrOx catalysts', '0.5 mol% of metal, M'; continues in b013."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p002:b013",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 1 caption continuation (right column) matches crop: '20 h on stream', 'T = 573 K, P = 5 MPa, H2/CO2 = 4, GHSV = 24,000 cm3 h−1 gcat−1' with minus signs; mislabelled body_candidate."
+  }
+ ]
+}

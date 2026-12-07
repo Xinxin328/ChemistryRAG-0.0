@@ -1,0 +1,168 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 38,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p038.png",
+  "printed_page": 8,
+  "layout": "single_column",
+  "visual_anchor": "Only one 11-line prose paragraph in the top third of the page (continuation 'ergies as additional training labels ...'), the rest of the page blank; printed '8' bottom centre.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Continuation of the Supplementary Figure 1 discussion from p037 (word 'en-/ergies' split across pages); SI prose, not references.",
+   "No control characters in any segment on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p038-01.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p038:b000",
+     "doc_3806d3c18816:p038:b001",
+     "doc_3806d3c18816:p038:b002",
+     "doc_3806d3c18816:p038:b003",
+     "doc_3806d3c18816:p038:b004",
+     "doc_3806d3c18816:p038:b005",
+     "doc_3806d3c18816:p038:b006",
+     "doc_3806d3c18816:p038:b007",
+     "doc_3806d3c18816:p038:b008",
+     "doc_3806d3c18816:p038:b009",
+     "doc_3806d3c18816:p038:b010"
+    ],
+    "finding": "SI discussion prose labelled references_candidate."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p038:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'ergies as additional training labels resolves this issue and renders accurate lattice constant' matches crop; continuation of 'en-' from p037:b052."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p038:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'and bulk modulus, as shown by MGPe−label, while the phonon spectrum becomes somewhat' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p038:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'less accurate due to the slight degradation of force accuracy. This is an indication that the' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p038:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'GP BFF performance is determined by the choice of training data labels, likely due to the' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p038:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'limited descriptive power of the 2+3 body interaction model. We note that, given the com-' matches; '2+3' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p038:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'putational speed approaching classical force fields, our model can describe well the forces' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p038:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'and hence dynamics in different phases, but careful selection of the training labels is needed' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p038:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'if high accuracy is desired in multiple properties related to absolute energies and their sec-' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p038:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'ond derivatives. A separate effort is underway focused on developing kernels with higher' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p038:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'descriptive power to expand the capability of MGP models to capture multiple structural' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p038:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'and dynamical properties.' matches."
+  }
+ ]
+}

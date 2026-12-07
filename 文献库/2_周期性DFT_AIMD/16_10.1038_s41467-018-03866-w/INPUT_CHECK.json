@@ -1,0 +1,288 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/periodic_dft_aimd/10.1038_s41467-018-03866-w",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "other": 8591,
+  "script": 2796,
+  "paper_input": 541,
+  "output": 899,
+  "figure_data": 314,
+  "doc": 501
+ },
+ "files_checked": 3337,
+ "software_repos": [],
+ "problems": [
+  "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/diamond/epw/meshes/kgen.py: Python syntax error line 8",
+  "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/PP/tools/sum_states.py: Python syntax error line 63",
+  "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0/PP/tools/sum_states.py: Python syntax error line 63",
+  "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0/lapack-3.2/TESTING/nep.in: nep.in has no 'type' line",
+  "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0/lapack-3.2/TESTING/nep.in: no train.xyz anywhere in the package",
+  "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0/PP_check/tools/sum_states.py: Python syntax error line 63"
+ ],
+ "inputs_sample": [
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/COUPLE/tests/scf.pw.in",
+   "kind": "paper_input",
+   "size": 347,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/COUPLE/tests/metal.pw.in",
+   "kind": "paper_input",
+   "size": 741,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/COUPLE/tests/h2o-mt-blyp.cp.in",
+   "kind": "paper_input",
+   "size": 1025,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/install/make_blas.inc.in",
+   "kind": "paper_input",
+   "size": 1086
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/install/make_wannier90.sys.in",
+   "kind": "paper_input",
+   "size": 192
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/install/make.sys.in",
+   "kind": "paper_input",
+   "size": 4949
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/install/make_lapack.inc.in",
+   "kind": "paper_input",
+   "size": 2477
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/install/configure.msg.in",
+   "kind": "paper_input",
+   "size": 840
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/pb/woSOC/epw/epw.in",
+   "kind": "paper_input",
+   "size": 2458
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/pb/woSOC/epw/nscf.in",
+   "kind": "paper_input",
+   "size": 11772,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/pb/woSOC/epw/scf.in",
+   "kind": "paper_input",
+   "size": 536,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/pb/woSOC/phonons/ph.in",
+   "kind": "paper_input",
+   "size": 170
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/pb/woSOC/phonons/scf.in",
+   "kind": "paper_input",
+   "size": 541,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/pb/wSOC/epw/epw.in",
+   "kind": "paper_input",
+   "size": 2355
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/pb/wSOC/epw/nscf.in",
+   "kind": "paper_input",
+   "size": 14843,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/pb/wSOC/epw/scf.in",
+   "kind": "paper_input",
+   "size": 573,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/pb/wSOC/phonons/ph.in",
+   "kind": "paper_input",
+   "size": 170
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/pb/wSOC/phonons/scf.in",
+   "kind": "paper_input",
+   "size": 573,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/gan/epw/epw.in",
+   "kind": "paper_input",
+   "size": 2308
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/gan/epw/nscf.in",
+   "kind": "paper_input",
+   "size": 13014,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/gan/epw/scf.in",
+   "kind": "paper_input",
+   "size": 713,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/gan/phonons/ph.in",
+   "kind": "paper_input",
+   "size": 214
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/gan/phonons/scf.in",
+   "kind": "paper_input",
+   "size": 692,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/diamond/epw/epw.in",
+   "kind": "paper_input",
+   "size": 1772
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/diamond/epw/epw3.in",
+   "kind": "paper_input",
+   "size": 1963
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/Doc/user_guide.out",
+   "kind": "output",
+   "size": 1903
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/Doc/plumed_quick_ref.out",
+   "kind": "output",
+   "size": 1052
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/Doc/plumed_quick_ref.log",
+   "kind": "output",
+   "size": 21970
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/Doc/user_guide.log",
+   "kind": "output",
+   "size": 15680
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/Doc/developer_man.log",
+   "kind": "output",
+   "size": 19459
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/Doc/brillouin_zones.log",
+   "kind": "output",
+   "size": 20007
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/Doc/user_guide/images.log",
+   "kind": "output",
+   "size": 5548
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/Doc/constraints_HOWTO.log",
+   "kind": "output",
+   "size": 10015
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/Doc/developer_man/images.log",
+   "kind": "output",
+   "size": 7495
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/Doc/developer_man.out",
+   "kind": "output",
+   "size": 3294
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/diamond/epw/out.ref/epw.out",
+   "kind": "output",
+   "size": 1013275
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/diamond/epw/out.ref/nscf.out",
+   "kind": "output",
+   "size": 6199
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/diamond/epw/out.ref/epw2.out",
+   "kind": "output",
+   "size": 169589
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/diamond/epw/out.ref/scf.out",
+   "kind": "output",
+   "size": 10110
+  },
+  {
+   "path": "data/10.24435_materialscloud_fp-p7/EPW-code.zip!/EPW-code/code/espresso-5.4.0-ref/EPW/examples/diamond/phonons/Ref/scf.out",
+   "kind": "output",
+   "size": 20761
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.24435_materialscloud_fp-p7/EPW-code.zip",
+   1539814317
+  ],
+  [
+   "data/10.24435_materialscloud_fp-p7/files_description.md",
+   248
+  ],
+  [
+   "meta.json",
+   1627
+  ],
+  [
+   "paper.pdf",
+   1456999
+  ],
+  [
+   "si/41467_2018_3866_MOESM1_ESM.pdf",
+   2673880
+  ],
+  [
+   "si/41467_2018_3866_MOESM2_ESM.pdf",
+   1023840
+  ]
+ ]
+}

@@ -1,0 +1,72 @@
+basis that allows for systematic multipole expansion of the geometry
+to match the complexity of the modeled system.
+This requires to generalize the concept of invariant continuous
+convolutions12 to the SO(3)-group of rotations. A message function
+performing an SO(3) convolution can be written as36,42
+mLM
+ij
+=
+X
+l1l2m1m2
+Cm1m2M
+l1l2L
+ϕl1l2LðrijÞY m1
+l1 ð^rijÞf l2m2
+j
+,
+ð3Þ
+where Cm1m2M
+l1l2L
+are the Clebsch-Gordan coefﬁcients, Y m
+l is a spherical
+harmonic of degree l and order m, the function ϕl1l2 : R7!RF
+modulates the radial part and f l2m2
+j
+2 RF is an atomic feature vec-
+tor. Thus, performing a single convolution scales as Oðl6
+max × FÞ,
+where lmax is the largest degree in the network Fig. 1b and Fig. 2).
+Here we propose two conceptual changes to Eq. (3) that we will
+denote as Euclidean self-attention: (1) We separate the message
+into an invariant and an equivariant part and (2) replace the SO(3)
+convolution by an attention function on its invariant output. To do
+so, we start by initializing atomic features f ½t = 0
+i
+2 RF and Euclidean
+variables (EV) x½t = 0
+i,LM 2 R from the atomic types and the atomic
+neighborhoods, respectively. Collecting all orders and degrees for
+the EV in a single vector, gives ðlmax + 1Þ2 dimensional representa-
+tions xi that transform equivariant under rotation and lmax
+(“Methods” section IV A).
+1.
+The message for the invariant components is expressed as
+mij = αijf j,
+ð4Þ
+whereas the equivariant parts propagate as
+mijLM = αij,LY M
+L ð^rijÞ,
+ð5Þ
+Fig. 1 | Results overview. a Illustration of an invariant convolution. b Illustration of
+an SO(3) convolution. c Illustration of the Euclidean attention mechanism that
+underlies the SO3KRATES transformer. We decompose the representation of mole-
+cular structure into high dimensional invariant features and equivariant Euclidean
+variables (EV), which interact via self-attention. d The combination of simulation
+stability and computational efﬁciency of SO3KRATES enables the analysis of a broad
+set of properties (power spectra, folding dynamics, minima analysis, radius of
+gyration) on different simulation timescales.
+Fig. 2 | Learning on invariants. SO(3) convolutions are constructed as triplet
+tensor products in the spherical harmonics basis, which is performed F times along
+the feature dimension F. We replace SO(3) convolutions by a parametrized ﬁlter
+function on the invariants (red blocks), which effectively reduces the tripled tensor
+product to taking the partial (per-degree) trace of a simple tensor product. Colored
+volumes correspond to the non-zero entries in the Clebsch-Gordan coefﬁcients
+Cm1m2M
+l1l2L
+, which mask the tensor products, l denotes the degree and Y m
+l is the
+spherical harmonics function.
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+3

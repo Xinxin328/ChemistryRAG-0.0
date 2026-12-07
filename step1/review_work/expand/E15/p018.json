@@ -1,0 +1,54 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 18,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p018.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 18,
+  "layout": "single_column",
+  "visual_anchor": "b000—b012 为 x=72.0—540.0 的整宽正文条块，b012 止于 x=135.7 为段末短行；b013、b014、b015 依次为 y=411.7、455.4、488.9 处、行宽分别止于 291.4/202.3/318.8 的三级标题行；b016 起恢复整宽正文；b024 为版心底居中窄块 (300.1—311.9, y=740.5—752.5)，即印出页码。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页有三级标题：b013“4 Results and discussion”、b014“4.1 Pyrite (FeS2)”、b015“4.1.1 Challenging theoretical description”。",
+   "b017 空间群“Pa¯3”的上划线以 U+00AF 保存，a 写为 5.418 ˚A（Å 字形拆分）。",
+   "b018 提到“Figure 1”但本页无图段，图应在下一页。",
+   "b024 文本“18”为印出页码，按 page_artifact 排除。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {"kind": "role_misclassified_heading", "segments": ["doc_7ed5f0ce8489:p018:b013", "doc_7ed5f0ce8489:p018:b014", "doc_7ed5f0ce8489:p018:b015"], "finding": "三级节标题均被 corpus 标为 body_candidate，应按 heading 记录。"}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_7ed5f0ce8489:p018:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“applying perturbations of α = [−0.05, 0.05] eV to the manifold of interest”中扰动区间 [−0.05, 0.05] eV 的负号、方括号与单位逐字保留；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“recording the non-interacting and interacting responses of the orbital occupations. To”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“the calculations of FeS2 and”中 FeS2 为 FeS_2 的扁平写法；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“β-MnO2 are conducted in a 2 × 2 × 2 supercell containing 96 atoms.”中超胞尺寸 2 × 2 × 2 与原子数 96 逐字完整，β 符号保留。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“DFPT and LR-cDFT are equivalent by construction, and therefore yield the same Hubbard”术语完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“parameters when applied to identical systems.51 As the orbital response depends on the”中引文号 51 粘在句点后；正文完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“system’s electronic structure, calculated Hubbard parameters may vary significantly when”完整，撇号保留；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“transitioning from a PBE/PBEsol ground state to a PBE/PBEsol+U one. Therefore, to”中泛函名与“+U”记号完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b008", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“achieve self-consistency of the computed U values, we employ an iterative procedure that”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b009", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“structural optimizations and subsequent perturbative calculations.30,52,117 This”中三个引文号粘在句点后；正文完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b010", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“procedure is repeated until the difference between the input and output parameters falls”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b011", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“below the predefined threshold of ∼0.1 eV. The resulting Hubbard parameters are reported”中阈值“∼0.1 eV”的约等号、数值、单位均保留。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b012", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“in Section 4.”为段末短句，bbox 止于 135.7；文本完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b013", "decision": "approved", "content_kind": "heading", "defects": [], "caveats": [], "table_ref": null, "basis": "“4 / Results and discussion”为第 4 节标题，编号 4 与标题文字完整，行宽止于 291.4 且与上下正文有较大垂直间距。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b014", "decision": "approved", "content_kind": "heading", "defects": [], "caveats": [], "table_ref": null, "basis": "“4.1 / Pyrite (FeS2)”为小节标题，编号 4.1 与 FeS2 完整；bbox 止于 202.3，符合标题短行。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b015", "decision": "approved", "content_kind": "heading", "defects": [], "caveats": [], "table_ref": null, "basis": "“4.1.1 / Challenging theoretical description”为三级标题，编号 4.1.1 与文字完整；bbox 止于 318.8。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b016", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“Under normal conditions, pyrite is the stable polymorph of FeS2 and crystallizes in the cubic”中 FeS2 下标压平；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b017", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["angstrom_glyph_split", "superscript_citation_merged"], "table_ref": null, "basis": "“space group Pa¯3 with an experimental lattice parameter a = 5.418 ˚A.118”中空间群上划线以 U+00AF 保留、a=5.418 与 Å（写作“˚A”）逐字，引文号 118 粘在句点后。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b018", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“ture, … consists of S2 dimers octahedrally coordinating Fe2+ ions, which”承接 b017 的“struc-”，S2、Fe2+ 上下标扁平但电荷与化学计量完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b019", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "sub_superscript_flattened"], "table_ref": null, "basis": "“form a fcc sublattice.119 At 0 K, the compound is diamagnetic (S = 0) due to the preferred”中 S = 0 与 0 K 完整，引文号 119 粘连。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b020", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“Pyrite’s natural abundance, optical band gap of ∼0.95 eV,”带隙值 0.95 eV 与约等号逐字完整；Fe2+ 记法保留。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b021", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“and large optical absorption coefficient make it an appealing material for photovoltaic appli-”行末保留连字符，与 b022“cations”续成 applications。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b022", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“cations. Nevertheless, despite theoretical predictions suggesting an open circuit voltage of”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b023", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“∼0.71 V based on the Shockley-Queisser equations, experimental results have consistently”中电压 0.71 V 与约等号完整，Shockley-Queisser 人名逐字。"},
+  {"segment_id": "doc_7ed5f0ce8489:p018:b024", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "文本仅为“18”，bbox (300.1,740.5)—(311.9,752.5) 为版心底居中窄块，即印出页码。"}
+ ]
+}

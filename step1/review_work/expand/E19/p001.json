@@ -1,0 +1,398 @@
+{
+ "page": {
+  "doc_id": "doc_b7cf3959b951",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_b7cf3959b951-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏为窄栏 x=41.5–161.8（b038/b039/b032/b033/b034/b035/b036）；标题 b000 与摘要 b003–b023 位于 x=172.9–552.8 的主栏；下半页 b024/b025 在 x=42.5–292.0、b026 在 x=303.3–552.8，两栏分界清晰。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "左侧窄栏（x≈41.5–161.8）全为期刊元数据：刊名、EDGE ARTICLE、Cite this、RSC 版面费、Received/Accepted、DOI、rsc.li 链接，按版式剔除。",
+   "页面上未印出页码，故 printed_page 记为 null；'Cite this: Chem. Sci., 2024, 15, 5294' 中的 5294 是卷页码，不是 folio。",
+   "ro 按 y 坐标带扫描，左栏元数据 b032/b033/b034/b035/b036 夹在摘要正文流中间，主栏阅读需跳读；各块自身完整。",
+   "b026 位于右栏而 b024 标题与 b025 首段位于左栏底部；b027–b031 为单位地址、ESI 与共同贡献脚注，排在 b026 之前。",
+   "b026 中 'fi' 连字丢失（'many elds'），并有 'coor- dinatively'、'deco- rated' 行末连字符保留；'Mg(II)2(dobpdc)' 下标 2 被摊平。",
+   "全文化学式与单位上下标被摊平成行内数字（H2、CO2、Mg(II)2、mol−1 等），按 sub_superscript_flattened 处理。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "supplement",
+    "pointer": "https://doi.org/10.1039/d3sc05612k",
+    "segment_id": "doc_b7cf3959b951:p001:b030"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b038",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为期刊名 'Chemical / Science'，bbox (41.5,31.7,127.2,73.6) 位于页面左上角、正文主栏（x≥172.9）之外，属期刊页眉标识。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b039",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅 'EDGE ARTICLE'，bbox (51.5,96.0,161.8,111.9) 在左上窄栏，是栏目类型标签，不含知识内容。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "标题逐字为 'Machine learning potential for modelling H2 / adsorption/diffusion in MOFs with open metal sites†'，H2 的下标 2 被摊平但含义无歧义；bbox 172.9–518.7 位于主栏顶部。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b032",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Cite this: Chem. Sci., 2024, 15, 5294' 是期刊生成的引用戳，bbox x=42.5–155.7 在左侧元数据窄栏，非正文。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "作者行 'Shanping Liu,‡a Romain Dupuis,‡ab Dong Fan,‡a Salma Benzaria,c Mickaele Bonneau,c' 姓名逐字完整；上标标记与逗号粘连（'Benzaria,c'），属原排版粘连。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b033",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'All publication charges for this article have been paid for by the Royal Society of Chemistry' 是出版方费用说明，bbox 在左栏元数据区，非知识内容。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b002",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "作者行 'Prashant Bhatt, / c Mohamed Eddaoudi / *c and Guillaume Maurin / *a'，姓名与通讯标记齐全，单位上标字母混入行内是原排版。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "摘要首句逐字为 'Metal–organic frameworks (MOFs) incorporating open metal sites (OMS) have been identified as promising'，缩写与用词完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "句中 'CO2 capture, natural gas' 逐字可读；'societally relevant-adsorption' 处连字符与空格位置异常，词形仍可辨。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'H2 storage' 与 'OMS and the guest molecules' 逐字出现，两行合并成一段但句意完整，无符号缺损。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'H2 binding energy'、'adsorbed hydrogen densities' 逐字可读，数字与单位无改动。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'thermodynamics' 与 'critical bottleneck' 拼写完整，句子无截断。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'generic classical force fields (FFs)' 逐字出现，缩写 FFs 未丢字符。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'OMS and any guest molecules, in particular H2' 逐字可读，无正负号或符号缺失。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'computational-assisted identification of MOFs containing OMS' 逐字可读，句末完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'standard high-throughput screening approach' 与 'generic FFs is not applicable' 逐字可读，两行合并处无文本缺失。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'as a proof-of-concept, the soc-MOF-1d' 逐字出现，材料编号 soc-MOF-1d 完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'potential platform for H2 adsorption' 逐字可读，无符号丢失。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Al-soc-MOF-1d' 与 'machine learning potential (MLP)' 逐字出现，材料名与缩写完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'ab initio molecular dynamics (AIMD) simulations' 逐字可读，缩写 AIMD 完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'H2 binding modes' 与 'temperature' 逐字出现，句末完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "数值 'from 10 K to 80 K' 与方法名 'MLP-Grand Canonical Monte Carlo' 逐字保留，无数字或单位改动。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'H2 sorption isotherm of Al-soc-MOF-1d at 77 K' 与 '(GCMC)' 逐字出现，两行合并处内容完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'kinetics of H2 in this MOF' 逐字可读，句末句号齐全。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'the first MLP able to describe accurately' 与 'H2 / guest molecule' 逐字可读，两行合并无缺失。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b034",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Received 20th October 2023 / Accepted 5th March 2024' 是投审稿日期行，bbox 在左栏元数据区，属出版信息。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'highly polarizable nature' 与 'systematic accurate' 逐字可读，无字符缺损。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'in silico assessment of MOFs containing OMS for H2 adsorption' 逐字可读，无符号改动。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b035",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'DOI: 10.1039/d3sc05612k' 是期刊 DOI 戳，bbox (42.5,516.5,127.6,523.7) 位于左栏元数据带，非索引内容（同等信息已在资源指针登记）。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'capture of diverse molecules.' 句末完整，无截断。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b036",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'rsc.li/chemical-science' 是期刊网址条，位于左栏底部元数据区，属页脚信息。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b024",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单行标题 'Introduction'，bbox (42.5,562.7,122.6,576.6) 位于左栏顶部，字符完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Metal–organic frameworks (MOFs) constructed from metal ions/metal clusters' 逐字可读，句子在页末续到 b026，本块自身完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b027",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'aUMR 5253, CNRS, ENSCM, Institute Charles Gerhardt Montpellier, University of Montpellier, Montpellier 34293, France. E-mail: ...' 是作者单位与邮箱脚注，属出版信息。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b028",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'bLMGC, Univ. Montpellier, CNRS, Montpellier, France' 是单位脚注行，非知识内容。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b029",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'cDivision of Physical Science and Engineering, ... KAUST ... E-mail: mohamed.eddaoudi@kaust.edu.sa' 是单位与邮箱脚注，属出版信息。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b030",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'† Electronic supplementary information (ESI) available. See DOI: https://doi.org/10.1039/d3sc05612k' 是 ESI 可用性脚注，按出版说明剔除；指向地址已登记为 supplement 资源指针。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b031",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'‡ These authors contributed equally to this work.' 是共同贡献声明脚注，属出版信息。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p001:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "段落正文逐字可读，含 'gas capture/storage'、'Mg(II)2(dobpdc)'、'coordinatively unsaturated sites (CUS)'；行末连字符保留为 'coor- dinatively'、'deco- rated'，'fi' 连字丢失（'many elds'），下标 2 被摊平。"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 7,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p007.png",
+  "printed_page": 6,
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 4 full-width schematic of three square/rhombic cells with purple corner and red edge spheres and arrows 'lower T, fixed cell' / 'fixed T, flexible cell'; Fig. 5 contour plot (s1 vs s2, R-O/O-T/T-C legend) left column; boxed Table 1 left column middle; Eq. (1) at bottom of left column",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Block-level order is correct (Fig.4 caption, Fig.5 caption, Table 1, left column text, Eq.1, right column), but the Eq.1 fragments are ordered by vertical position (sum sign, numerator, LHS, denominator, number, second line), not in equation order.",
+   "Eq.1 left-hand side b001: the minus before NkBT that is printed on the page is stored as control character 0x02 in the text layer (unreadable sign); the summation signs are extracted as letter 'P' (b002, b003).",
+   "Table 1 (b010-b013) has no table_id and role body_candidate in pilot_v3 (unflagged table), but the four rows are clean one-row-per-segment and every value incl. the plus-minus signs matches the 300-dpi crop: approved as a whole.",
+   "b008 prints '−4.0 Å at 400 K' with a minus sign on the page itself (author typesetting); the text reproduces it faithfully.",
+   "b000 contains 'BaTiO34 × 4 × 4 cell': on the page the subscript 3 is directly followed by '4' with no space."
+  ],
+  "tables": [
+   {"table_ref": "Table 1", "segments": ["doc_feaec166d7fc:p007:b010", "doc_feaec166d7fc:p007:b011", "doc_feaec166d7fc:p007:b012", "doc_feaec166d7fc:p007:b013"], "complete": true, "structure_ok": true, "values_match_image": true, "note": "Header 'phase transition / Tc(K) / R2' + rows T-C 182.4 ± 0.7 / 0.99, O-T 91.4 ± 0.5 / 0.99, R-O 18.6 ± 0.4 / 0.97; one segment per row, three cells per row, ± and decimals verified at 300 dpi. Tc and R2 sub/superscripts flattened. Caption b009 separate."}
+  ],
+  "formulas": [
+   {"label": "Eq.1", "segments": ["doc_feaec166d7fc:p007:b002", "doc_feaec166d7fc:p007:b003", "doc_feaec166d7fc:p007:b001", "doc_feaec166d7fc:p007:b004", "doc_feaec166d7fc:p007:b006", "doc_feaec166d7fc:p007:b005"], "defects": ["formula_not_transcribed", "minus_sign_lost", "math_glyph_unresolved", "sign_or_symbol_lost"], "note": "Two-line display equation (Delta G^{k,k'}(T) = −N kB T ln of a ratio of sums; Delta mu = Delta G / N), split into six fragments. Minus before NkBT stored as control char 0x02; summation signs extracted as 'P'; ð/Þ/¼ math-font substitution; prime extracted as '0'."}
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p007-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p007-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p007-03.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p007-04.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p007-05.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p007-06.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p007-07.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p007-08.png"
+  ],
+  "proposed_corrections": [
+   {"kind": "unflagged_formula", "segments": ["doc_feaec166d7fc:p007:b001", "doc_feaec166d7fc:p007:b002", "doc_feaec166d7fc:p007:b003", "doc_feaec166d7fc:p007:b004", "doc_feaec166d7fc:p007:b005", "doc_feaec166d7fc:p007:b006"], "finding": "Eq.1 display equation split into six body_candidate fragments; only b001 is flagged. All six should be formula fragments of Eq.1."},
+   {"kind": "sign_loss_in_formula", "segments": ["doc_feaec166d7fc:p007:b001"], "finding": "Page shows '−NkBT ln' on the right-hand side of Eq.1; the text layer holds control character 0x02 in place of the minus, so the sign is unreadable in text."},
+   {"kind": "unflagged_table", "segments": ["doc_feaec166d7fc:p007:b010", "doc_feaec166d7fc:p007:b011", "doc_feaec166d7fc:p007:b012", "doc_feaec166d7fc:p007:b013"], "finding": "Table 1 rows have role body_candidate and no table_id; they should be linked as Table 1 content (header + 3 rows). Caption b009 is correctly caption_candidate."}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p007:b017", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "Lone printed page number '6' top-left."},
+  {"segment_id": "doc_feaec166d7fc:p007:b014", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 4 caption 'Schematic of the ferroelectric transition. 2D sketch ... starting from a perfect cubic configuration.' matches crop word for word."},
+  {"segment_id": "doc_feaec166d7fc:p007:b015", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"], "table_ref": null, "basis": "Fig. 5 caption matches crop: 'Phases of BaTiO3 in CV space', 's = (s1, s2)' with plain parentheses and flattened subscripts, 'R-O-T-C clusters'."},
+  {"segment_id": "doc_feaec166d7fc:p007:b009", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Table 1 caption matches crop: 'T-C, O-T, and R-O transition at ambient pressure', 'R2' (R squared flattened), 'Δμ(T)', 'Fig. 6'."},
+  {"segment_id": "doc_feaec166d7fc:p007:b010", "decision": "approved", "content_kind": "table_content", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": "Table 1", "basis": "Table 1 header row 'phase transition / Tc(K) / R2' matches crop; unit K in header present; subscript c and superscript 2 flattened."},
+  {"segment_id": "doc_feaec166d7fc:p007:b011", "decision": "approved", "content_kind": "table_content", "defects": [], "caveats": [], "table_ref": "Table 1", "basis": "Row 'T-C / 182.4 ± 0.7 / 0.99' matches 300-dpi crop exactly, ± retained."},
+  {"segment_id": "doc_feaec166d7fc:p007:b012", "decision": "approved", "content_kind": "table_content", "defects": [], "caveats": [], "table_ref": "Table 1", "basis": "Row 'O-T / 91.4 ± 0.5 / 0.99' matches 300-dpi crop exactly, ± retained."},
+  {"segment_id": "doc_feaec166d7fc:p007:b013", "decision": "approved", "content_kind": "table_content", "defects": [], "caveats": [], "table_ref": "Table 1", "basis": "Row 'R-O / 18.6 ± 0.4 / 0.97' matches 300-dpi crop exactly, ± retained."},
+  {"segment_id": "doc_feaec166d7fc:p007:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["glyph_map:ð=(,Þ=)", "inline_math_garbled", "sub_superscript_flattened", "line_end_hyphen_retained", "ligature_or_spacing"], "table_ref": null, "basis": "Text matches crop: '5 × 5 × 5', '1.6 ns', 'between 10 and 250 K', 'never find more than two phases'. Inline symbols ΔG^{k,k'}(T), (k,k'), Δμ^{k,k'}(T) appear as 'ΔGk;k0ðTÞ', 'ðk; k0Þ' (comma as ';', prime as '0'); no sign or number lost, claim does not depend on them. No control characters. 'BaTiO34 × 4 × 4' reflects subscript 3 printed directly before 4."},
+  {"segment_id": "doc_feaec166d7fc:p007:b002", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "sign_or_symbol_lost"], "caveats": [], "table_ref": null, "basis": "Eq.1 fragment: lone 'P' is the numerator summation sign of the ln ratio, extracted as letter P."},
+  {"segment_id": "doc_feaec166d7fc:p007:b003", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "sign_or_symbol_lost", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq.1 fragment 'tPkðtÞwðtÞ / P': numerator sum index t, P_k(t)w(t), then the denominator summation sign extracted as 'P'; ð/Þ substitution."},
+  {"segment_id": "doc_feaec166d7fc:p007:b001", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "minus_sign_lost", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq.1 LHS 'ΔGk;k0ðTÞ ¼ <0x02>NkBT ln': page shows '= −NkBT ln'; minus stored as control char 0x02 (unreadable), ¼ for =, prime as '0'."},
+  {"segment_id": "doc_feaec166d7fc:p007:b004", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq.1 denominator fragment 'tPk0 ðtÞwðtÞ' (sum over t of P_k'(t)w(t)); prime extracted as '0', ð/Þ substitution."},
+  {"segment_id": "doc_feaec166d7fc:p007:b006", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Equation number '(1)' belonging to the two-line display Eq.1."},
+  {"segment_id": "doc_feaec166d7fc:p007:b005", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq.1 second line 'Δμk;k0ðTÞ ¼ ΔGk;k0 ðTÞ / N' (Δμ = ΔG/N); fraction flattened, ð/Þ/¼ substitution, prime as '0'."},
+  {"segment_id": "doc_feaec166d7fc:p007:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Matches crop: 'where N = 320 is the number of atoms, w(t) is the weight of the t-th structure, Pk(t) is the probability...'; plain ASCII parentheses and '=' here."},
+  {"segment_id": "doc_feaec166d7fc:p007:b008", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing", "author_text_quirk"], "table_ref": null, "basis": "Right column matches crops: experimental 393 K (T-C), 278 K (O-T), 183 K (R-O); 'p = −2 GPa' minus retained (U+2212); '82 K', '0.7% at 250 K', '2.1%', '≈200 GPa', '4.012 Å'; '−4.0 Å at 400 K' minus is printed on the page; 'BaTiO395' is formula + citation 95 merged; 'Åat' space lost."}
+ ]
+}

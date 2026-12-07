@@ -1,0 +1,51 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 14,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p014.png",
+  "printed_page": 13,
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 13 full width top (a: 2x2x2 perovskite cell with black/cyan dipole arrows; b: Delta E(eV) vs frame index 0-30, DFT vs GAP, two paths); Fig. 14 oxygen octahedron sketch with P-tilde_i and Q-tilde_i^an arrows in left column",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Running header 'L. Gigli et al.' and footer have no segments.",
+   "Overbarred direction <-1-1-1> (printed as <111> with overline) is rendered 'h111i' in the text layer, losing the overline; plain <111> is rendered '〈111〉'. In b004 and b002 the two distinct states therefore read as the same direction.",
+   "Space group 'Pm3̄m' (overbar on 3) is rendered 'Pm3m' in b002.",
+   "Inline q-point (0, 0, 1/4) in b000 is rendered 'ð0; 0; 1' + newline + '4Þ' (fraction bar lost).",
+   "Prose minus signs in b002 (zBa = −0.0004, zO = −0.01872) are present as real minus characters, confirmed at 300 dpi.",
+   "Subsection headings 'Validation with local dipole rotations' and 'Physically-inspired order parameters' are merged into body segments b002 and b003."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p014-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p014-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p014-03.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p014-04.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p014-05.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p014-06.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p014-07.png"
+  ],
+  "proposed_corrections": [
+   {"kind": "overbar_lost", "segments": ["doc_feaec166d7fc:p014:b004", "doc_feaec166d7fc:p014:b002"], "finding": "Overlined direction <-1-1-1> rendered as 'h111i' (overline dropped) and Pm3̄m as 'Pm3m'; the negative-direction meaning is lost and the text reads as if both path endpoints were <111>."},
+   {"kind": "inline_fraction_lost", "segments": ["doc_feaec166d7fc:p014:b000"], "finding": "q-point (0, 0, 1/4) rendered as 'ð0; 0; 1' newline '4Þ'; the fraction 1/4 is not recoverable as a value."},
+   {"kind": "control_char_in_prose", "segments": ["doc_feaec166d7fc:p014:b003"], "finding": "Inline equivariant feature with tensor-product symbol stored as <0x04>."},
+   {"kind": "heading_merged_into_body", "segments": ["doc_feaec166d7fc:p014:b002", "doc_feaec166d7fc:p014:b003"], "finding": "Subsection headings are the first tokens of body segments."},
+   {"kind": "page_number_role", "segments": ["doc_feaec166d7fc:p014:b007"], "finding": "Lone printed page number '13' labelled body_candidate."}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "Supplementary Fig. 10 (DFT phonon dispersion with LO-TO splitting)", "segment_id": "doc_feaec166d7fc:p014:b000"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p014:b007", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "Lone printed page number '13' at top right under the npj logo."},
+  {"segment_id": "doc_feaec166d7fc:p014:b004", "decision": "hold", "content_kind": "caption", "defects": ["sign_or_symbol_lost"], "caveats": [], "table_ref": null, "basis": "Fig. 13 caption: crop shows the paths connect '⟨111⟩ and ⟨1̄1̄1̄⟩' (second with overline); text gives '〈111〉and h111i', overline lost, so the two endpoint states read as the same direction."},
+  {"segment_id": "doc_feaec166d7fc:p014:b005", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["glyph_map:ð=(,Þ=)", "inline_math_garbled", "sub_superscript_flattened"], "table_ref": null, "basis": "Fig. 14 caption matches crop (i-th Ti-center, enclosing oxygen cage, CV as scalar product summed over Ti-centers); vector names P̃_i(A), Q̃_i^an(A) rendered '~PiðAÞ' and '~Q / an / i ðAÞ', notation only."},
+  {"segment_id": "doc_feaec166d7fc:p014:b000", "decision": "hold", "content_kind": "body_text", "defects": ["digits_or_units_wrong"], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "ligature_or_spacing"], "table_ref": null, "basis": "Most of the paragraph matches (Quantum ESPRESSO, Supplementary Fig. 10, refs 136/137, 2 × 2 × 2 training structures, 4 × 4 × 4 cell, Γ-X and Γ-L), but the example q-point '(0, 0, 1/4)' in the crop is rendered 'ð0; 0; 1' + '4Þ' with the fraction bar lost, so the value is wrong as text."},
+  {"segment_id": "doc_feaec166d7fc:p014:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Continuation sentence matches image: LO-TO splitting, T-C transition, 'ref. 138', BaTiO3."},
+  {"segment_id": "doc_feaec166d7fc:p014:b002", "decision": "hold", "content_kind": "body_text", "defects": ["sign_or_symbol_lost"], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "ligature_or_spacing"], "table_ref": null, "basis": "Numbers verified at 300 dpi (2 × 2 × 2 supercell, 8 Å, 0.082 Å, R3m (160), zBa = −0.0004, zTi = 0.51116, xO = 0.48823, zO = −0.01872, 18%), but the overlined ⟨1̄1̄1̄⟩ is rendered 'h111i' (twice) and Pm3̄m as 'Pm3m', losing the overbars that carry the meaning."},
+  {"segment_id": "doc_feaec166d7fc:p014:b003", "decision": "hold", "content_kind": "body_text", "defects": ["math_glyph_unresolved"], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Heading 'Physically-inspired order parameters' plus paragraph; 's = (s1, s2)' and polarization P match, but inline feature <an|A; rho_i^(tensor nu); alpha> stored as 'hanjA; ρ<0x04>ν / i ; αi' with a control char."}
+ ]
+}

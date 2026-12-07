@@ -1,0 +1,80 @@
+{
+ "page": {
+  "doc_id": "doc_a3ea5a9695dd",
+  "pdf_page": 4,
+  "image": "step1/pilot_v3/review_images/doc_a3ea5a9695dd-p004.png",
+  "printed_page": 4,
+  "layout": "two_column",
+  "visual_anchor": "Text-only page: bold run-in headings 'Electronic interactions are unlikely' (left column, upper third) and 'Understanding how adsorption affects selectivity' (right column, upper fifth); no figures or tables",
+  "reading_order_ok": true,
+  "page_findings": [
+   "All signed energies verified at 300 dpi and preserved in text: '+1.2 and –2.53 kcal/mol' (page itself prints an en dash before 2.53), '−62.7 and −61.6 kcal/mol', '−52.8 kcal/mol', '20–35 kcal/mol'.",
+   "Author typos printed on the page: 'Suplementary Fig. 17' (b001) and 'Supplementary Tabless 17 and 18' (b003).",
+   "Running header/footer (page 4) not segmented."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p004-01.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p004-02.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p004-03.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p004-04.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p004-05.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p004-06.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_a3ea5a9695dd:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop: '(~20%)', MOF-74(Co)/MOF-74(Ni), MIL-101-NH2(Al), MIL-101(Cr), zeolite-Y, Supplementary Table 8; two-reasons paragraph complete."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "Signs and numbers verified at 300 dpi: +1.2 and –2.53 kcal/mol, 3.5 kcal/mol, 20–35, −62.7, −61.6, −52.8 kcal/mol, 29%, 50% at 9%, 67% at 22%, 70% Co; citations 34,35 / 15,36–38 / 39 / 40 glued; 'Suplementary' printed on page."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p004:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop: P-MOFs, 'Fig. 1b', 'steps D and E', conclusion on linear aldehyde; complete continuation paragraph."
+  },
+  {
+   "segment_id": "doc_a3ea5a9695dd:p004:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "Matches crops: 30 bar and 100 °C, 'average occupancy higher than 50%', refs 41-53 glued, three effects (1)-(3); 'Tabless 17 and 18' is printed on the page."
+  }
+ ]
+}

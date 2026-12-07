@@ -1,0 +1,12 @@
+ergies as additional training labels resolves this issue and renders accurate lattice constant
+and bulk modulus, as shown by MGPe−label, while the phonon spectrum becomes somewhat
+less accurate due to the slight degradation of force accuracy. This is an indication that the
+GP BFF performance is determined by the choice of training data labels, likely due to the
+limited descriptive power of the 2+3 body interaction model. We note that, given the com-
+putational speed approaching classical force ﬁelds, our model can describe well the forces
+and hence dynamics in diﬀerent phases, but careful selection of the training labels is needed
+if high accuracy is desired in multiple properties related to absolute energies and their sec-
+ond derivatives. A separate eﬀort is underway focused on developing kernels with higher
+descriptive power to expand the capability of MGP models to capture multiple structural
+and dynamical properties.
+8

@@ -1,0 +1,60 @@
+when predicting atomic properties for distorted structures. To
+confirm the robustness of ShiftML2 toward distorted
+structures, we evaluated the error against DFT-computed 1H
+shieldings for up to 50 snapshots taken every 100 fs from MD
+simulations of the crystal structures of cocaine, AZD5718 and
+form 4 of AZD8329. We found that the average RMSEs along
+the MD trajectories were only slightly above the RMSEs
+obtained for the relaxed structures (0.58 ppm against 0.55 ppm
+RMSE for AZD5718, 0.50 ppm against 0.45 ppm RMSE for
+form 4 of AZD8329, and 0.49 ppm against 0.42 ppm RMSE for
+cocaine, see Supplementary Figure S9).
+This is a key improvement compared to the previous
+ShiftML version because it allows accurate predictions of
+chemical shifts beyond relaxed structures and yields a better
+description of shifts in (PI)MD snapshots, and for
+intermediate structures during structural optimization.
+The ability of the model to generalize to distorted structures
+is key in many applications of NMR crystallography. In
+particular, it allows accurate computation of chemical shifts on
+structures that are geometry optimized with different levels of
+theories (e.g., force fields or DFTB), which is important for the
+accurate description of shifts in MD simulations of materials.14
+It also enables more confident on-the-fly computations of
+chemical shifts of intermediate structures during the
+optimization of crystal structures in chemical-shift driven
+structure determination protocols, resulting in a potentially
+more powerful driving force toward the experimental
+structure.38
+Figure 4 shows the prediction error for different types of
+protons in the test set. The two most common proton types
+H−C(sp3) and H−C(aromatic), making up 90% of the test
+set, yielded chemical shift RMSEs below 0.5 ppm. All other
+proton types displayed chemical shift RMSEs below 0.9 ppm,
+with the exception of alkyne protons, for which the RMSE was
+found to be 5.3 ppm. Such a high error is explained by the
+presence of only two alkyne protons identified in the final
+training data. Interestingly, we find that protons attached to
+nitrogens in charged groups display a lower error compared to
+their neutral counterparts. Molecular salts were found to
+display comparable shift RMSEs to neutral compounds. H-
+bonded protons yielded a chemical shift RMSE of 0.79 ppm.
+Experimental Benchmark Set and Polymorphs. We
+evaluate the accuracy of the model with respect to
+experimental 1H chemical shifts using a benchmark set of 13
+molecular crystals made up of cocaine, form 4 of AZD8329,
+theophylline, uracil, naproxen, the co-crystal of 3,5-dimethy-
+limidazole, 4,5-dimethylimidazole, AZD5718, furosemide,
+flutamide, the co-crystal of indomethacin and nicotinamide,
+flufenamic acid, the potassium salt of penicillin G, and
+phenylphosphonic acid.14,26,36,62−65 Figure 5A compares the
+Figure 2. (A) Comparison of DFT-computed 1H shieldings and ShiftML2 predictions on the test set. (B) Histogram of the of prediction error
+between ShiftML2 predictions and DFT-computed shieldings for 1H environments. Comparison of 1H (C) chemical shift RMSE and (D) average
+prediction uncertainties on test structures containing (blue) or lacking (red) a given element. Comparison of DFT-computed 1H shieldings and
+ShiftML2 predictions on (E) relaxed and (F) MD structures in the test set. Black lines in (A, E, and F) show perfect correlations.
+The Journal of Physical Chemistry C
+pubs.acs.org/JPCC
+Article
+https://doi.org/10.1021/acs.jpcc.2c03854
+J. Phys. Chem. C 2022, 126, 16710−16720
+16714

@@ -1,0 +1,62 @@
+{
+ "page": {
+  "doc_id": "doc_777432b5efaa",
+  "pdf_page": 13,
+  "image": "step1/corpus_v1/review_images/doc_777432b5efaa-p013.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000 bbox=(39.7,49.1,295.0,742.5) 整栏为参考文献；右栏 x 306.1—561.4 分三段：b001 (49.1—421.2) 参考文献、b002 (432.6—539.0) 'Acknowledgements'、b003 (550.4—742.5) 'Author contributions'，三段首尾相衔。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "参考文献续列：左栏编号 76—95，右栏编号 96—109 后接致谢与作者贡献。",
+   "b002 中 'Sportsof' 缺空格；b001 的文献 96 写作 'Attas of Zeolite Frawework Types'，文献 97 中 'Databaseofzeolitestructureshttp://' 词间空格全部丢失，这两处都在参考文献条目内。",
+   "Acknowledgements 与 Author contributions 按手册属 back_matter，不入索引。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_777432b5efaa:p013:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏整栏 (39.7,49.1,295.0,742.5) 为编号 76—95 的文献条目，首条 '76. Borgmans, S., Rogge, S. M., Vanduyfhuys, L. & Van Speybroeck, V.'，含 'J. Chem. Theory Comput. 19, 9032–9048 (2023)' 等卷页年信息。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p013:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏上部 (306.1,49.1,561.5,421.2) 为编号 96—109 的文献条目，末条为 'BIOVIA, Dassault Systèmes, Materials Studio, Version 22.1'；含 'www.iza-structure.org/databases/' 与卷页年信息。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p013:b002",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏中部 (306.1,432.6,561.3,539.0) 以 'Acknowledgements' 开头，逐字含 'CUCAM'、'CZ.02.1.01/0.0/0.0/15_003/0000417'、'PRIMUS/20/SCI/004'、'23-07616S'、'e-INFRA CZ project (ID:90254)'、'UNCE/SCI/014'，是资助致谢。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p013:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏下部 (306.1,550.4,561.3,742.5) 以 'Author contributions' 开头，逐段列出 A.E./M.Š./I.S./P.N./C.J.H./L.G. 的分工与 'acquired funding'、'supervised the work'，是作者贡献声明。"
+  }
+ ]
+}

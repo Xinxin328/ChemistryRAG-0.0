@@ -1,0 +1,439 @@
+{
+ "page": {
+  "doc_id": "doc_db88ead959ff",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_db88ead959ff-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000—b005 起点 x=43.6、右界 291.7（左栏，y=50.3-739.9）；b006—b026 起点 x=303.6、右界 551.7（右栏，y=49.3-739.2）；公式块 b004 (133.6-291.7)、b008/b009 (406.1-551.7)、b011/b012 (377.6-551.7)、b015/b016 (382.4-551.7)、b019-b025 (350.1-551.7) 均缩进到所在栏右侧，符合居中公式的排版",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页进入 Methods：左栏为 Methods/材料选择/电子结构计算，右栏为能带求解、COHP 与热电输运计算。",
+   "b002 逐字印出软件名 'QUANTUM ESPRESSO' 与赝势文件 'pbe-mt.UPF'、cutoff '120 Rydberg'、'6 × 6 × 6 k-mesh'，但未印版本号，故未登记 software_versions。",
+   "五个编号公式被拆成多个片段：b004（式1）；b008+b009（式2）；b011+b012（式3）；b015+b016（式4）；b019—b025（式5），全部按 hold/formula 处理；其中 b004/b012/b016/b022/b023/b024 含控制字符（<0x01>—<0x05>）。",
+   "b013 与 b017 是正文段落，但行内含控制字符（b013 指数中的 <0x04>，b017 的 c<0x02>iα），不能批准。",
+   "b000 承接上一页 b002 末句；b026 末句在页末截断，续文在下一页。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (1) coupling matrix linear-in-q",
+    "segments": [
+     "doc_db88ead959ff:p007:b004"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "公式含 <0x01> 连片与 <0x03>，括号、取模与正比号不可恢复，无法转写。"
+   },
+   {
+    "label": "Eq. (2) crystal wavefunction",
+    "segments": [
+     "doc_db88ead959ff:p007:b008",
+     "doc_db88ead959ff:p007:b009"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "被拆成 'ψ ¼ / X' 与 'iα / ciαφiα / ð2Þ' 两段，求和结构不可恢复。"
+   },
+   {
+    "label": "Eq. (3) Bloch summation",
+    "segments": [
+     "doc_db88ead959ff:p007:b011",
+     "doc_db88ead959ff:p007:b012"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "b011 含 '1ffiffiffiffi / N / p' 形式的根号碎片，b012 含 <0x04>/<0x05> 控制字符。"
+   },
+   {
+    "label": "Eq. (4) COHP",
+    "segments": [
+     "doc_db88ead959ff:p007:b015",
+     "doc_db88ead959ff:p007:b016"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "b016 含 c<0x02>iα 与竖线替换 'j^Hj'，无法转写。"
+   },
+   {
+    "label": "Eq. (5) scattering rate",
+    "segments": [
+     "doc_db88ead959ff:p007:b019",
+     "doc_db88ead959ff:p007:b020",
+     "doc_db88ead959ff:p007:b021",
+     "doc_db88ead959ff:p007:b022",
+     "doc_db88ead959ff:p007:b023",
+     "doc_db88ead959ff:p007:b024",
+     "doc_db88ead959ff:p007:b025"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "公式被拆成七段，含 <0x01>—<0x05> 控制字符与 'X' 求和碎片，δ 函数内的正负号不可恢复。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": [
+     "doc_db88ead959ff:p007:b004",
+     "doc_db88ead959ff:p007:b008",
+     "doc_db88ead959ff:p007:b019"
+    ],
+    "finding": "五个编号公式的全部片段（b004、b008/b009、b011/b012、b015/b016、b019—b025）都被 corpus 标为 body_candidate，其中 b004/b022/b023/b024 还带 fragmented_formula_table_or_figure 与控制字符，应单独立案为公式段。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_db88ead959ff:p007:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "承接上一页 'The vanishing bonding (anti-bonding) orbital interactions...' 续为 'according to which they should have acoustic-phonon-limited electron transport.'；段落完整至 '...microelectronic and optoelectronic applications.'，无控制字符；bbox 43.6-291.7、y=50.3-164.4 位于左栏顶部。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Material selection 段逐字可读，含 'rA = (0,0,0)a, rB = (1/4,1/4,1/4)a, and rC = (1/2,1/2,1/2)a'、'B=Co or Ni'、'rare elements (Ru, Os, Rh, Ir, Pd, Pt, Ag, and Au)'、'adding up to 14 compositions'、'15 half-Heusler compounds'；位点下标被压平但数字齐全；bbox 43.6-291.7、y=176.7-339.0。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "含 'QUANTUM ESPRESSO package35'、'Perdew, Burke, and Ernzerhof36'、'pbe-mt.UPF'、'cutoff energy of 120 Rydberg and a 6 × 6 × 6 k-mesh'、'Supplementary Table 1/8'、'Supplementary Fig. 10' 等可逐字核对处，无控制字符；bbox 43.6-291.7、y=351.7-545.9。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "小标题 'Deformation potential.' 后的转折段完整，末句 'vanishes with the phonon wave vector q in a linear fashion:' 以冒号引出公式；bbox 43.6-291.3、y=558.6-583.5 紧贴公式 b004 之上。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (1) 片段：'hψkj∂qVjψkþqi' 后接两行 '<0x01><0x01><0x01>' 连片与 '<0x03> Ξq'、编号 'ð1Þ'；控制字符占据括号/取模/正比号位置，无法转写。bbox 133.6-291.7, y=583.2-601.2。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "公式后的正文完整：'The proportionality factor Ξ is defined as the acoustic deformation potential.'，含 'Bardeen and Shockley26'、'T2 representation of group Td'、'LO-TO splitting'，无控制字符；bbox 43.6-291.7、y=612.7-739.9 为左栏下部。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "承接左栏末句 'with group' 续为 'D2d, T2 reduces to B2 + E.'，随后 'For small wave vectors we found that a linear behavior fits well...' 完整，含 'Fig. 1d'；无控制字符；bbox 303.6-551.7、y=49.3-108.1 位于右栏顶部。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Symmetry analysis 段完整，含 'small group is D2d while for L-point it is C3v'、'representations27'、'(or LCAOs)'，末句 'one writes the crystal wavefunction as superpositions of atomic orbitals:' 引出公式；bbox 303.6-551.7、y=120.8-213.4。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:¼=="
+   ],
+   "table_ref": null,
+   "basis": "式 (2) 的左半：'ψ ¼ / X'，求和号以 'X' 表示，公式被拆开。bbox 406.1-431.6, y=212.6-227.1。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (2) 的右半：'iα / ciαφiα / ð2Þ'，求和下标与编号混排，结构不可恢复。bbox 424.1-551.7, y=219.7-235.0。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "公式 (2) 的说明行完整：'where φ represents each atomic orbital ϕ summed into its Bloch form...'，'iand α' 为丢空格（语义可辨），'indices i and α' 无缺字；bbox 303.6-551.7、y=244.0-268.9。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (3) 的左半：'φiα rð Þ ¼ / 1ffiffiffiffi / N / p / X'，根号被拆成 'ffiffiffiffi' 碎片。bbox 377.6-429.0, y=270.8-291.8。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (3) 的右半：'Ri / eik<0x04>Riϕiαðr <0x05> RiÞ / ð3Þ'，指数点号与减号为控制字符 <0x04>/<0x05>。bbox 421.2-551.7, y=276.6-294.1。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b013",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "段落含 'eik<0x04>Ri'（指数中的点号存为控制字符 <0x04>）与 'Ĥ - 〈φiα|Ĥ|φjβ〉'，控制字符使该处符号不可读；其余 'Supplementary Note 4 and Supplementary Table 9–11' 可读；bbox 303.6-551.7、y=303.9-396.1。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "COHP 小节引言完整，含 'crystal orbital overlap population (COHP)'、'each orbital pair30'、'Eqs. 2 and 3'，末句 'the COHP can be defined as:' 引出公式；bbox 303.6-551.7、y=408.9-450.6。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:¼=="
+   ],
+   "table_ref": null,
+   "basis": "式 (4) 的左半：'COHP ¼ / X'，求和号以 'X' 表示。bbox 382.4-423.5, y=449.8-464.9。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (4) 的右半：'iα;jβ / c<0x02> / iαcjβhφiαj^Hjφjβi / ð4Þ'，含控制字符 <0x02> 与竖线替换 'j'。bbox 413.3-551.7, y=455.3-472.6。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b017",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段落叙述可读（'pCOHP (p means ‘‘projected’’)'、'Supplementary Note 5'），但 'The product c<0x02> / iαcjβ characterizes...' 含控制字符 <0x02>（共轭星号），符号不可读；bbox 303.6-551.7、y=481.9-575.5。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "热电输运小节引言完整，含 'Fermi’s Golden rule31'、小标题 'Thermoelectric transport calculation.'，末句以逗号引出公式；无控制字符；bbox 303.6-551.6、y=588.2-621.5。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b019",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:¼=="
+   ],
+   "table_ref": null,
+   "basis": "式 (5) 片段：'1 / τkn / ¼ / π / m0Nq'，为左边速率表达式的拆散部分。bbox 365.2-401.7, y=625.5-644.9。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b020",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (5) 的求和号碎片：单独一段 'X'。bbox 403.5-414.3, y=623.5-631.0。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b021",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (5) 的求和外下标：'m;qλ'，脱离上下文的公式片段。bbox 403.4-414.4, y=640.6-646.2。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b022",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (5) 的耦合矩阵因子：'1 / ωqλ / hψknj∂qλVjψkþqmi' 加两行 '<0x01><0x01><0x01>' 与末行 '2'，竖线与括号为控制字符/替换。bbox 415.6-489.6, y=622.0-644.9。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b023",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (5) 中段：'´ / nqλ þ fkþqm / <0x04> / <0x05> / δ Ekn <0x05> Ekþqm þ <0x02>hωqλ / <0x04> / <0x05> / h'，δ 函数内减号与括号为控制字符。bbox 363.3-490.1, y=644.0-661.6。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b024",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (5) 末段：'þ nqλ þ 1 <0x05> fkþqm / ... δ Ekn <0x05> Ekþqm <0x05> <0x02>hωqλ / ...i'，含成对的 <0x04>/<0x05> 控制字符。bbox 350.1-490.1, y=660.3-677.9。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b025",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (5) 的编号 'ð5Þ'，独立成段，孤立公式编号行。bbox 542.3-551.7, y=648.9-656.8。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p007:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "公式 (5) 的符号说明完整：'the band indices (n, m, λ)'、'm0 is the unit cell mass, Nq is the number of points for the phonon mesh'、'Fermi-Dirac'、'Bose-Einstein'，无控制字符；bbox 303.6-551.7、y=688.9-739.2。"
+  }
+ ]
+}

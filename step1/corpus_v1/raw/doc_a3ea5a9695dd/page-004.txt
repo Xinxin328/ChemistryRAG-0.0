@@ -1,0 +1,132 @@
+it lowers dramatically conversion and adsorbs a little Co amount
+(~20%), MOF-74(Co) and MOF-74(Ni) are reactive towards syngas
+and did not increase branched selectivity. MIL-101-NH2(Al), MIL-
+101(Cr) (Supplementary Fig. 3 and Supplementary Table 1) and
+zeolite-Y were also tested, but they gave almost no conversion and
+killed the catalytic activity (Supplementary Table 8).
+There are two possible reasons why this selectivity enhance-
+ment is observed by adding certain MOFs to homogeneous
+catalysis: (1) either there is a bond between the Co complex and
+the MOF leading to a coordinative interaction, which conse-
+quently changes the reactivity of the active site, or (2) the
+micropores of the MOFs alter the kinetics and energetics along
+the reaction pathway.
+Electronic interactions are unlikely. We performed a set of
+computational and experimental studies to investigate what could
+be the cause of the selectivity change. Co2(CO)8 forms the active
+pre-catalyst HCo(CO)4 in the presence of syngas (Fig. 1, step A)
+and upon decoordination of one carbonyl group the active catalyst
+HCo(CO)3 (Fig. 1, step B) is formed. We modelled interaction
+energies of both species within the pores of MOF with UMCM-1
+and MOF-74(Zn) topologies with density functional level of theory
+(DFT) (Supplementary Information). The interaction energies
+between HCo(CO)4 and the MOFs with UMCM-1 (Supplementary
+Figs. 11 and 12) and MOF-74 (Supplementary Fig. 13) topologies
+are between +1.2 and –2.53 kcal/mol (Supplementary Table 14)
+and therefore in the range of van der Waals interactions and not of
+a coordination bond. When inside the pores of the MOF, the for-
+mation of a MOF–Co(H)(CO)3 system can be envisioned, though
+(Supplementary Table 15). The stabilization energy of unfunctio-
+nalized UMCM-1–Co(H)(CO)3 is 3.5 kcal/mol (Supplementary
+Fig. 14) and therefore negligible to form a coordinative bond. The
+functionalized UMCM-1-NH2 (Supplementary Fig. 15) and MOF-
+74(Zn) (Supplementary Fig. 16) stabilize the unsaturated complex
+HCo(CO)3 with 20–35 kcal/mol stabilization energy. Such energies
+are signiﬁcantly lower than the binding energy between CO–Co(H)
+(CO)3 (−62.7 and −61.6 kcal/mol for the axial and equatorial CO,
+respectively) and 1-hexene–Co(H)CO3 (−52.8 kcal/mol), which are
+formed under reaction conditions. The DFT energies above suggest
+that it is unlikely that a coordinative bond between the unsaturated
+cobalt complex and the MOF is formed under catalytic conditions.
+This is supported by analysing the interaction of the pre-catalyst
+Co2(CO)8 with the MOFs by infrared spectroscopy of impregnated
+Co@MOFs (Supplementary Fig. 9). The inactivity of MIL-101 and
+zeolite-Y might be explained by an electronic interaction between
+the metal open sites in the MOF and the Co catalyst. The detri-
+mental effect of Al/amines and of Cr to the activity in Co-catalysed
+hydroformylation is described in the literature34,35.
+Further evidence that no electronic interaction is responsible for
+the selectivity change was provided by preparing MOFs that feature
+strong coordinative bonds with Co such as phosphine MOFs (P-
+MOFs)15,36–38. Such phosphine solid ligands can coordinate Co as
+supported by the literature39 and by our DFT P–Co binding
+energies (Supplementary Table 15 and Suplementary Fig. 17).
+MixUMCM-1-PPh2 (29%) was synthesized (Supplementary Fig. 1)
+and further tested in catalysis. The pre-formed HCo(CO)3(Mix-
+UMCM-1-PPh2) complex40 formed 50% branched aldehydes at 9%
+conversion showing that the P–Co bond does not yield branched
+selectivity. The addition of such P-MOF to the hydroformylation of
+1-hexene showed no signiﬁcant change to the previous results
+obtained by other UMCM-1 derivatives giving 67% branched
+selectivity at 22% conversion (Supplementary Table 8), while
+adsorbing 70% Co, three times the molar amount of phosphino
+groups in the MOF. In this case, the catalyst that gives high
+selectivity is mostly not bound to the MOF. The evidence coming
+from simulation and experiments with P-MOFs strongly suggests
+that the cause of the branched selectivity is not likely coming from a
+coordinative interaction between the Co catalyst and the MOF
+materials. This is also intuitively supported by the mechanism of
+Co-catalysed hydroformylation (Fig. 1b). Since the formation of the
+linear aldehyde is kinetically driven, any coordinative interaction
+between the catalyst and the support increases the steric hindrance
+around the cobalt (Fig. 1, steps D and E) and favours the formation
+of the linear aldehyde.
+Understanding how adsorption affects selectivity. The appli-
+cation of MOFs closest to industrial scale is gas storage. The
+reason why MOFs are so successful in storing gaseous molecules
+within their pores is because the surface interaction between the
+material and the gas makes the packing between the molecules
+more efﬁcient in the MOF micropores than in the gas phase41.
+This principle can be applied to catalysis as well. In fact, many
+groups have claimed that adsorption effects can play a role in the
+enhanced activity of catalytic reactions within the pores of MOFs
+due to conﬁnement42, a phenomenon that is known in zeolite
+catalysis43,44. To study the afﬁnity of the reactants and products
+with the different MOFs, we set up a series of Monte Carlo
+simulations where the homogeneous liquid solution is compared
+to the mixture inside the pores of the crystal.
+For each simulation, two periodic boxes, a cubic empty one and
+another reproducing the bulk crystal, were saturated with 1-hexene
+molecules at 30 bar and 100 °C. The number of 1-hexene molecules
+inside the pores of the frameworks was computed using grand
+canonical Monte Carlo simulations (Supplementary Table 16).
+Reactants and products (CO, linear heptanal and 1) were added at
+inﬁnite solution in the solvent, as one molecule per box45–50.
+During the simulation, all molecules were allowed to move
+according to the detailed balance at the imposed temperature, but
+also to swap between the two simulation boxes: the pore volume of
+the crystal and the homogeneous system (Supplementary Informa-
+tion)51. We could measure the afﬁnity of the reactants and product
+with the MOF: an average occupancy higher than 50%, for a
+reactive component conﬁned in the framework’s pores shows that it
+is more stable in the pores than in the homogeneous phase. The
+smaller this probability, the more stable the component will be in
+the homogeneous solvent. Table 2 shows the probability related to
+each MOF and component and the ratio of the 1-hexene density
+inside the pores52 and in the homogeneous phase.
+The MOF conﬁnement can affect the reaction in three ways: (1)
+an increase in the solvent density inside the pores, (2) a higher
+afﬁnity with the products compared to the homogeneous phase
+(Supplementary Tabless 17 and 18) and (3) a lower afﬁnity with the
+gas reactants. Our calculations suggest that the ﬁrst two effects are
+due to the stronger interactions of the solvent and the aldehydes
+with the framework, while the third observation is caused by the
+formation of less interstices in the conﬁned MOF phase, which
+cannot be ﬁlled with small gas molecules. One can also note that
+both the linear and branched products have a similar afﬁnity with
+the framework in all MOFs. This evidence excludes that the
+branched selectivity is due to a relative stabilization of the different
+products in the pores, as observed in similar systems53.
+The Monte Carlo simulations point out that the concentration
+of the reactants within the MOF micropores is different than that
+in the homogeneous phase. We can achieve higher 1-hexene
+concentration within the pores of the MOF than under neat 1-
+hexene homogeneous conditions, which is remarkable. This is in
+line with gas storage ﬁndings and allows to access reaction
+conditions that are not usually achievable in homogeneous
+catalysis. Since the MOFs that increase branched selectivity
+adsorb most of the Co complex (see above), it is safe to assume
+ARTICLE
+NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-020-14828-6
+4
+NATURE COMMUNICATIONS |  (2020) 11:1059 | https://doi.org/10.1038/s41467-020-14828-6 | www.nature.com/naturecommunications

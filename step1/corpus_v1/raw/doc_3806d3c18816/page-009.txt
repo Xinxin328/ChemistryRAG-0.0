@@ -1,0 +1,19 @@
+simulation cell.
+a
+b
+c
+FIG. 3. Uncertainty and accuracy in the Bayesian active learning. a. Uncertainty of the force
+predictions in the whole MD trajectory decreases in three iterations. b. Mean absolute errors
+(MAE) of MGP forces against DFT in three iterations, validated on atomic structures of diﬀerent
+phases. c. Upper: A snapshot of 2048 atoms from MD simulation at 500K, colored by MGP
+uncertainty. The outlined area has highest predicted uncertainty, since it contains a defect and a
+compact region not known to the ﬁrst MGP model. Lower-left: Zoomed-in structure of the region
+of high uncertainty, colored by atomic heights (z-coordinate) to show the bilayer structure of the
+defect.
+Lower-right: The same snapshot colored by coordination number, which shows strong
+correlation with the uncertainty measure.
+We continue with our hierarchical active learning scheme to reﬁne the force ﬁeld, but
+retaining the training data from the previous smaller MD run. We now increase the number
+of atoms in the simulation, which allows us to explore additional atomic conﬁgurations and
+improve the quality of the model. Since the system becomes larger and more computationally
+9

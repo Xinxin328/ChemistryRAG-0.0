@@ -1,0 +1,154 @@
+F
+inding new and useful materials is a difﬁcult task. Because
+the number of possible material combinations in the real
+world
+is
+astronomically
+large1,
+methods
+for
+material
+exploration
+depending
+only
+on
+computer
+simulations
+are
+required to search through a vast number of candidate materials
+within a feasible amount of time.
+One approach to the problem of material exploration is a
+quantum chemical simulation, such as a density functional theory
+(DFT)-based method, because many properties of materials stem
+from atomistic-level phenomena. However, quantum chemical
+calculations generally require enormous computational resources,
+limiting the practical use of this method in material discovery for
+two reasons. First, phenomena of interest in real-world applica-
+tions often involve temporal and spatial scales vastly exceeding
+the limitations of quantum calculations, which are usually several
+hundreds of atoms at a sub-nanosecond scale. Second, many
+simulations are required to explore the conﬁgurational space
+during computational material discovery.
+To address these challenges, several alternate computational
+models have been developed to directly estimate the potential energy
+surface of an atomic structure. For example, conventional methods
+called empirical potentials, which model the interaction between
+atoms as a combination of analytic functions, have been developed
+with some success, including for simple pairwise models2, metals3,4,
+covalent bonds5, and reactive phenomena6,7. More recently, some
+machine learning-based approaches have been proposed, including
+Gaussian processes8–10 and support vector machines11.
+In recent years, neural network potentials (NNPs) have rapidly
+gained attention owing to the high expressive power of neural
+networks (NNs) combined with the availability of large-scale
+datasets. As datasets and models evolve, the scope of NNP
+applications has gradually expanded. As a benchmark for mole-
+cular systems, the QM9 dataset12,13, which covers possible pat-
+terns of small molecules, has been widely used. Initially, NNPs for
+organic molecules have focused on H, C, N, and O, which are the
+major elements in organic molecules. In subsequent studies,
+NNPs have been extended to include elements such as S, F, and
+Cl14,15. For NNPs targeting crystal structures16,17, the Materials
+Project18, a large-scale materials database based on DFT calcu-
+lations, is often used as a benchmark dataset. The Open Catalyst
+Project, which targets molecular adsorption in catalytic reactions,
+has constructed a massive surface adsorption structure dataset
+known as the Open Catalyst 2020 (OC20) dataset19,20. In this
+way, the area covered by NNPs has gradually expanded.
+However, signiﬁcant challenges remain in the application of
+NNPs to computational material discovery. One unsolved issue is
+how to achieve the generalization needed to accurately assess the
+properties of unknown structures. All previously proposed data-
+sets were generated based on known structures, and thus models
+trained using such datasets are only applicable to a limited con-
+ﬁgurational space. For example, the Open Catalyst Project have
+clearly stated that previous datasets are inappropriate for their
+adsorption task. By deﬁning the system to be simulated in
+advance, the local conﬁguration of atoms and combinations of
+elements to be generated can be reduced, thus signiﬁcantly
+decreasing the difﬁculty in creating the model. However, as a
+disadvantage of this approach, it is necessary to recreate the
+NNPs and datasets for each structure of interest.
+In contrast to the tasks described in previous datasets, simu-
+lations of unknown or hypothetical materials are quite common
+in the process of material exploration. Thus, limiting the target
+domain to existing materials is undesirable. This is where a major
+gap exists between the requirements for current NNPs and
+material exploration. This gap is analogous to the difference
+between speciﬁc object recognition and general object recognition
+in computer vision.
+It was recently demonstrated that the NN losses in various
+tasks follow a power law well based on the size of the dataset and
+the number of NN parameters when applying a suitable model,
+regardless of the target domain21,22. Thus, NNs can achieve a
+high accuracy even with datasets having high diversity. This result
+indicated that there is a way to overcome this challenging task
+through the use of a sufﬁcient dataset and architecture.
+We applied the above concept to the development of an NNP.
+Instead of collecting realistic, known stable structures, we
+aggressively gathered a dataset containing unstable structures to
+improve the robustness and generalization ability of the model.
+The dataset includes structures with irregular substitutions of
+elements in a variety of crystal systems and molecular structures,
+disordered structures in which a variety of different elements exist
+simultaneously, and structures in which the temperature and
+density are varied. The NNP architecture was also designed under
+the premise of this highly diverse dataset. The architecture should
+treat many elements without a combinatorial explosion. In
+addition, it can utilize higher-order geometric features and handle
+the necessary invariances.
+In this study, we created a universal NNP, called PreFerred
+Potential (PFP), which is capable of handling any combination of
+45 elements selected from the periodic table. We conducted
+simulations using PFP for a variety of systems, including (i)
+lithium diffusion in LiFeSO4F, (ii) molecular adsorption in metal-
+organic frameworks, (iii) a Cu–Au alloy order–disorder transi-
+tion, and (iv) material discovery for a Fischer–Tropsch catalyst.
+All results demonstrated that PFP produces a quantitatively
+excellent performance. All results were reproduced using a single
+model in which no prior information regarding these four types
+of systems was applied as a prerequisite for training.
+Results
+Lithium diffusion. The ﬁrst example application is lithium dif-
+fusion in lithium-ion batteries. Lithium-ion batteries are used in
+various applications, such as portable electronic devices and
+electric vehicles. The demand for lithium-ion batteries has been
+increasing in recent decades, and new battery materials have been
+explored. One of the essential properties of lithium-ion batteries
+is their charge–discharge rate. Faster lithium diffusion, that is, a
+lower activation energy of lithium diffusion, leads to faster charge
+and discharge rates. DFT calculations have been widely applied to
+lithium-ion battery materials23,24, and the activation energies of
+lithium
+diffusion
+have
+also
+been
+calculated
+for
+various
+materials25,26. An activation energy calculation requires accurate
+transition state estimations, as well as the initial and ﬁnal states.
+The transition state is a ﬁrst-order saddle point in the reaction
+pathway between the initial and ﬁnal states. To correctly obtain
+the structure and energy of the transition state, a smooth and
+reproducible potential is required, even near the ﬁrst-order saddle
+point, which is far from the geometrically optimized structures
+and harmonic vibration. The nudged elastic band (NEB)
+method27 is one of the most widely used methods for obtaining
+the reaction path, and an improved version of this method,
+climbing-image NEB (CI-NEB)28, can be used to obtain the
+transition state.
+The tavorite-structured LiFeSO4F (P1) is a cathode material for
+lithium-ion batteries with a high voltage of 3.6 V29. According to
+existing DFT calculations, this material shows a one-dimensional
+diffusion, that is, the low activation energy of lithium diffusion in
+only a single direction30. We calculated the activation energy of
+lithium diffusion in LiFeSO4F using the CI-NEB method using
+PFP and compared the results with those of the existing DFT
+calculations. It is noted that neither the crystal structure of
+LiFeSO4F nor that of FeSO4F are included in the dataset.
+ARTICLE
+NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-022-30687-9
+2
+NATURE COMMUNICATIONS |  (2022) 13:2991 | https://doi.org/10.1038/s41467-022-30687-9 | www.nature.com/naturecommunications

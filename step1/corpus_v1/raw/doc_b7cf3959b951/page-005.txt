@@ -1,0 +1,59 @@
+be captured at 3.5 and 4.2 Å corresponding to the interactions
+between H2 and the two other Al atoms present in the same
+oxo-centered trimer as well as additional peaks within the 5 to
+7 Å range assigned to the interactions between H2 and the Al
+atoms present in the neighboring oxo-centered trimers. The
+contribution in the range of 8.5–9.5 Å is associated with the
+distance between H2 and the most distant oxo-centered trimer
+in the periodic unit cell. This overall observation demonstrates
+unambiguously that the trained MLP successfully captures the
+quantum-derived structuring of H2 in the MOF pores as shown
+by an excellent reproduction of all RDF peak positions, widths
+and heights for the Al-OMS/H2 pair. Complementary MLP-MD
+simulations were performed to examine the transferability of
+MLP to a wider temperature range from 10 K to 80 K. Exami-
+nations of the energy evolution of the MD runs over the MD
+trajectories show that the integrity of the MOF framework is
+maintained and the Al-soc-MOF-1d and H2 interactions are
+well described within the overall temperature range (Fig. S3†).
+Analysis of the RDF plotted for the Al-OMS/H2 pair at diﬀerent
+temperatures (Fig. 3c) shows that the intensity of the rst main
+peak decreases as the temperature increases accompanied by
+a tiny shitowards longer separating distance. This observa-
+tion is in line with a faster mobility of H2 within the MOF pores
+as temperature increases. This highlights that at lower
+temperature H2 molecules are much more localized next to the
+Al-OMS, which are the primary adsorption sites of this MOF. At
+higher temperature H2 molecules become more mobile and
+tend to distribute at longer distance to the Al-OMS. This
+behavior is in line with a relatively moderate binding energy
+(−7.1 kJ mol−1) that prevents to maintain a strong coordina-
+tion of H2 towards the OMS once the thermal vibration
+increases. Furthermore, static analysis of the adsorption
+positions of H2 molecules validates the reliability of our MLP
+in accurately describing the H2 adsorption properties at
+various temperatures. This conrms the MLP's ability to
+capture the temperature-dependent behavior of H2 within the
+MOF system.
+This structural analysis highlights that the derived MLP
+achieves an accurate description of the overall H2@Al-soc-MOF-
+1d interactions in a wide temperature range since it enables the
+temperature-dependent location of the guest to be nely
+captured in this MOF. Beyond this observation, the derivation
+of such a robust MLP paves the way towards the exploration of
+such complex host/guest systems at a longer timer scale (ns vs.
+ps scale) and lower computational cost (>1000 times faster)
+compared to AIMD simulations (cf. Fig. S4†). This is of key
+Fig. 3
+MLP-MD validation/prediction for H2@Al-soc-MOF-1d. (a) Energy ﬂuctuation (up) and corresponding representative snapshots (bottom)
+of the MLP-MD for 24H2@Al-soc-MOF-1d at 10 K. H2 molecules are depicted in green spheres, the color code for the rest of the MOF atoms is
+the same as in Fig. 2. (b) Radial distribution functions (RDFs) calculated for the Al-OMS/H2 pair by MLP-MD (light-blue) and AIMD (red) both
+performed at 10 K. The dashed line, located at approximately 2.7 Å, corresponds to the equilibrium Al–H2 distance obtained in the DFT-geometry
+optimized structure (0 K). The inset delivers an illustration of these preferential interactions between H2 and the Al-OMS site. (c) RDFs calculated
+for the Al-OMS/H2 pair by MLP-MD simulations conducted at various temperatures (55, 66, 77, and 80 K, respectively). (d) Arrhenius plot of the
+self-diﬀusion for H2 simulated by MLP-MD simulations (see Fig. S5† for the associated MLP-MD simulated mean-squared displacements (MSD)
+plotted as a function of time).
+5298 | Chem. Sci., 2024, 15, 5294–5302
+© 2024 The Author(s). Published by the Royal Society of Chemistry
+Chemical Science
+Edge Article

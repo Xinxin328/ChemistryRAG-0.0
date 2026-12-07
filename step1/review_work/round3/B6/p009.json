@@ -1,0 +1,62 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 9,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p009.png",
+  "printed_page": 8,
+  "layout": "two_column_with_column_figure",
+  "visual_anchor": "Fig. 7 top of left column: (a) dielectric constant vs T(K) with O/T/C region labels and x10^3 axis, legend εr (cubic), ε⊥ (tetra), ε∥ (tetra), εα (ortho); (b) log-scale Curie-Weiss fits with legend C-W fit (4x4x4)/(5x5x5) and εr for 4x4x4/5x5x5/6x6x6 cells; Eq. (4) left column, Eq. (5) and three-line Eq. (6) right column",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 7 internal text (axis labels, legends) not present as segments.",
+   "Eq.4 (b001, b002): angle brackets stored as control chars 0x06/0x07; ε∞ rendered as 'ε1' (infinity lost).",
+   "Eq.5 (b005): minus in T − Tc,ε stored as 0x02; ε_{T→∞} rendered as 'εT!1' (arrow and infinity lost).",
+   "Eq.6 (b007-b009): minus signs in −iω, e^{−iωt}, (εr − 1), (1 − iω...) stored as 0x02; dot product as 0x03; integral sign as 'R', ∞ as '1'.",
+   "b003 (prose): '⟨MαMβ⟩ − ⟨Mα⟩⟨Mβ⟩' has the minus stored as 0x02 and brackets as 0x06/0x07: prose definition unreadable, held.",
+   "b010 (prose definition of normalized autocorrelation C̃MM(t)) has the dot product stored as 0x03: held.",
+   "Fig. 7 caption on the page lacks a closing parenthesis after '(see Table 1' (author quirk, reproduced faithfully)."
+  ],
+  "tables": [],
+  "formulas": [
+   {"label": "Eq.4", "segments": ["doc_feaec166d7fc:p009:b001", "doc_feaec166d7fc:p009:b002"], "defects": ["formula_not_transcribed", "math_glyph_unresolved", "sign_or_symbol_lost"], "note": "εr = 1 + ⟨M²⟩/(3ε0VkBT) + ε∞ with number (4). ¼/þ substitution; angle brackets as 0x06/0x07; ε∞ extracted as 'ε1'."},
+   {"label": "Eq.5", "segments": ["doc_feaec166d7fc:p009:b005"], "defects": ["formula_not_transcribed", "minus_sign_lost", "math_glyph_unresolved", "sign_or_symbol_lost"], "note": "εr = C/(T − Tc,ε) + ε_{T→∞} with number (5). Minus stored as 0x02; '→∞' extracted as '!1'."},
+   {"label": "Eq.6", "segments": ["doc_feaec166d7fc:p009:b007", "doc_feaec166d7fc:p009:b008", "doc_feaec166d7fc:p009:b009"], "defects": ["formula_not_transcribed", "minus_sign_lost", "math_glyph_unresolved", "sign_or_symbol_lost"], "note": "Three-line χ(ω) equation with number (6). All minus signs stored as 0x02, dot product as 0x03, brackets as 0x06-0x08; integral sign as 'R', ∞ as '1', tilde as separate '~'."}
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p009-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p009-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p009-03.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p009-04.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p009-05.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p009-06.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p009-07.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p009-08.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p009-09.png"
+  ],
+  "proposed_corrections": [
+   {"kind": "unflagged_formula", "segments": ["doc_feaec166d7fc:p009:b002"], "finding": "Second fragment of Eq.4 ('3ε0VkBT þ ε1 / (4)') has no quality flag; it is a formula fragment and 'ε1' is ε∞ with the infinity sign lost."},
+   {"kind": "sign_loss_in_formula", "segments": ["doc_feaec166d7fc:p009:b005", "doc_feaec166d7fc:p009:b008", "doc_feaec166d7fc:p009:b009"], "finding": "Eq.5 and Eq.6 minus signs are stored as control char 0x02 (T − Tc,ε; −iω; e^{−iωt}; εr − 1; 1 − iω); ∞ extracted as '1' and → as '!'."},
+   {"kind": "sign_loss_in_prose", "segments": ["doc_feaec166d7fc:p009:b003"], "finding": "Prose 'replacing ⟨M²⟩ with ⟨MαMβ⟩ − ⟨Mα⟩⟨Mβ⟩': minus stored as 0x02, brackets as 0x06/0x07; also '⟨M⟩ = 0' rendered as 'M / h / i ¼ 0'."},
+   {"kind": "symbol_loss_in_prose", "segments": ["doc_feaec166d7fc:p009:b010"], "finding": "Definition line 'where C̃MM(t) = (1/⟨M²⟩)⟨M(0)·M(t)⟩': dot product stored as 0x03, brackets as 'h'/'i', fraction flattened."}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p009:b014", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "Lone printed page number '8' top-left."},
+  {"segment_id": "doc_feaec166d7fc:p009:b012", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["line_end_hyphen_retained", "ligature_or_spacing", "sub_superscript_flattened", "author_text_quirk"], "table_ref": null, "basis": "Fig. 7 caption matches 300-dpi crop: '4 × 4 × 4 supercell', 'Curie–Weiss law Equation (5)', 'Tc,ε', 'Supplementary Note 6'; missing ')' after '(see Table 1' is on the page. No control characters."},
+  {"segment_id": "doc_feaec166d7fc:p009:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "'fluctuations of the system's total dipole96. In the cubic phase:' matches crop; citation 96 merged."},
+  {"segment_id": "doc_feaec166d7fc:p009:b001", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq.4 first fragment 'εr ¼ 1 þ / M2 / <0x06> / <0x07>': angle brackets around M² stored as control chars; ¼/þ substitution."},
+  {"segment_id": "doc_feaec166d7fc:p009:b002", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "sign_or_symbol_lost"], "caveats": [], "table_ref": null, "basis": "Eq.4 second fragment '3ε0VkBT þ ε1 / (4)': page shows '+ ε∞' but text has 'ε1' (infinity sign lost); denominator and number (4)."},
+  {"segment_id": "doc_feaec166d7fc:p009:b003", "decision": "hold", "content_kind": "body_text", "defects": ["minus_sign_lost", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Prose matches crop otherwise ('range of 5 to 6', 'refs 17,99,100', 'εr,αβ'), but 'replacing ⟨M²⟩ with ⟨MαMβ⟩ − ⟨Mα⟩⟨Mβ⟩' has the printed minus stored as control char 0x02 and brackets as 0x06/0x07; '⟨M⟩ = 0' split as 'M / h / i ¼ 0'."},
+  {"segment_id": "doc_feaec166d7fc:p009:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "ligature_or_spacing"], "table_ref": null, "basis": "Right column top matches crop: 'ref. 100', 'crystals2,102', 'parallel (ε∥) and perpendicular (ε⊥)', 'Curie–Weiss law103:'. No control characters; 'ε∥seen' space lost."},
+  {"segment_id": "doc_feaec166d7fc:p009:b005", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "minus_sign_lost", "math_glyph_unresolved", "sign_or_symbol_lost"], "caveats": [], "table_ref": null, "basis": "Eq.5 'εr ¼ / C / T <0x02> Tc;ε / þ εT!1 / (5)': page shows T − Tc,ε (minus stored as 0x02) and ε_{T→∞} (rendered 'T!1')."},
+  {"segment_id": "doc_feaec166d7fc:p009:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing"], "table_ref": null, "basis": "All fit values match crops: 'Tc, C−T = 182.4 K', 'εT→∞= 90 ± 18, Tc,ε = (167.4 ± 2.3) K, C = (57100 ± 3600) K', 'about 15 K lower', '99 ± 18, (171 ± 6) K, (62200 ± 2500) K', '95% confidence', 'factor of about 2'; minus (U+2212), arrow and ∞ intact, no control characters."},
+  {"segment_id": "doc_feaec166d7fc:p009:b007", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq.6 line 1 'χðωÞ ¼ / 1 / 3ε0VkBT / M2 / <0x06> / <0x07> / <0x08>': bracket glyphs as control chars, prefactor fraction flattened."},
+  {"segment_id": "doc_feaec166d7fc:p009:b008", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "minus_sign_lost", "math_glyph_unresolved", "sign_or_symbol_lost"], "caveats": [], "table_ref": null, "basis": "Eq.6 line 2: page shows '− iω ∫0^∞ ⟨M(τ)·M(t+τ)⟩e^{−iωt}dt'; both minus signs are 0x02, the dot is 0x03, integral as 'R', ∞ as '1'."},
+  {"segment_id": "doc_feaec166d7fc:p009:b009", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "minus_sign_lost", "math_glyph_unresolved", "sign_or_symbol_lost"], "caveats": [], "table_ref": null, "basis": "Eq.6 line 3 with number (6): page shows '= (εr − 1)(1 − iω ∫0^∞ C̃MM(t)e^{−iωt}dt)'; three minus signs are 0x02, integral as 'R', ∞ as '1'."},
+  {"segment_id": "doc_feaec166d7fc:p009:b010", "decision": "hold", "content_kind": "body_text", "defects": ["sign_or_symbol_lost", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Definition line 'where C̃MM(t) = 1/⟨M²⟩ ⟨M(0)·M(t)⟩ is the normalized dipole–dipole': dot product stored as control char 0x03, brackets as 'h'/'i', fraction flattened."},
+  {"segment_id": "doc_feaec166d7fc:p009:b011", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing"], "table_ref": null, "basis": "Matches crop: 'static dielectric constant computed from Equation (4)', '6 × 6 × 6 supercell trajectory at 250 K', 'Equation (6), in Fig. 8', 'soft-mode (TO1)', 'observations25,101,102'. No control characters despite fragmented flag."}
+ ]
+}

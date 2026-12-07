@@ -1,0 +1,18 @@
+{
+  "software": "VASP",
+  "version": "wiki",
+  "base_url": "https://www.vasp.at/wiki/index.php/",
+  "source": "VASP Wiki (version-agnostic; pages state version notes inline)",
+  "licence": "GNU Free Documentation License 1.2 unless otherwise noted (site footer)",
+  "terms_url": "https://www.vasp.at/wiki/index.php/Main_Page",
+  "pages": [
+    {"page_id": "000_Main_Page", "url": "https://www.vasp.at/wiki/index.php/Main_Page", "note": "wiki entry point and category index"},
+    {"page_id": "010_ENCUT", "url": "https://www.vasp.at/wiki/index.php/ENCUT", "note": "plane-wave cutoff"},
+    {"page_id": "020_KPOINTS", "url": "https://www.vasp.at/wiki/index.php/KPOINTS", "note": "k-point file format"},
+    {"page_id": "030_ISMEAR", "url": "https://www.vasp.at/wiki/index.php/ISMEAR", "note": "smearing method, with SIGMA"},
+    {"page_id": "040_EDIFF", "url": "https://www.vasp.at/wiki/index.php/EDIFF", "note": "electronic convergence criterion"},
+    {"page_id": "050_PREC", "url": "https://www.vasp.at/wiki/index.php/PREC", "note": "precision preset"},
+    {"page_id": "060_IBRION", "url": "https://www.vasp.at/wiki/index.php/IBRION", "note": "ionic relaxation algorithm"},
+    {"page_id": "070_NSW", "url": "https://www.vasp.at/wiki/index.php/NSW", "note": "number of ionic steps"}
+  ]
+}

@@ -1,0 +1,78 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "Fig. 7 图注占 y 276.3—364.2 的横贯带：b003 左半（x 39.7—294.8）、b004 右半（x 306.1—561.4）；正文 b000 占左栏 x 39.7—294.9、y 391.6—742.7，b001（y 391.8—517.8）与 b002（y 530.6—742.7）上下排列于右栏 x 306.1—561.4。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 7 图注被分栏拆成 b003（左栏，止于 \"b Rg calculated from simulations with unmodified Martini 3\"）与 b004（右栏，续 \"(blue) and Martini 3...\"）。",
+   "b000 中 \"whilethe\" 缺空格；b000 与 b001 都有 justified 排版造成的一词一行（\"sequence / variation / (rPearson = –0.1 ± 0.5) ...\"）。",
+   "b001 的负相关系数写作 \"rPearson = –0.1 ± 0.5\"，负号为 en dash 字形，符号本身未丢失。",
+   "b002 末句 \"...than the atomistic simulations are to each other,\" 悬置，续到下一页。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Source Data file",
+    "segment_id": "doc_0b7f41f5a422:p008:b004"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p008:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Fig. 7 图注左半逐字完整：\"Fig. 7 | Radii of gyration of mTurq-mNeon and hnRNPA1LCD variants.\"；数值可读：\"λPW = 1.10\"、\"λPP = 0.88\"、\"0, 8, 16, 24, 32, or 48 GS repeats\"、\"Atsas AUTORG\"；\"plot- / ted\" 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing", "sub_superscript_flattened", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "左栏长段完整；相关系数逐字可读：\"rPearson = 0.6 ± 0.6\"、\"rPearson = 0.9 ± 0.1 for both λPW = 1.10 and λPP= 0.88\"（± 保留）；\"whilethe\" 缺空格、\"λPP=\" 后空格不均；蛋白名 \"mTurq-GSX-mNeon\"、\"hnRNPA1\" 完整，行末连字符 \"cal- / culated\" 保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p008:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Fig. 7 图注右半完整，止于 \"Source data are provided as a Source Data file.\"；参数可读：\"λPP = 0.92\"、\"λPP = 0.88\"、\"wild-type hnRNPA1LCD\"、\"9999 resamples\"；句子无断词。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p008:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["ligature_or_spacing", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "右栏短段完整；相关系数逐字可读：\"rPearson = –0.1 ± 0.5\"（负号以 en dash 字形呈现，未丢失）、\"rPearson = 0.7 ± 0.3\"、\"rPearson = 0.9 ± 0.2\"；\"sequence / variation / (rPearson = ...) / while / simulations\" 一词一行为排版拆行，词序未乱。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p008:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏长段完整并含小标题 \"Comparison with high-resolution ensembles\"；软件名与参数逐字可读：\"Amber03ws\"、\"Amber99SB-disp\"、\"λPP = 0.88\"、\"RMSD\"、\"(Table 1)\"、\"α-synuclein\"；\"higher / resolution / models. / First, / we / compared / our\" 一词一行为排版拆行，行末连字符 \"mod- / ification\"、\"Mar- / tini\" 保留。"
+  }
+ ]
+}

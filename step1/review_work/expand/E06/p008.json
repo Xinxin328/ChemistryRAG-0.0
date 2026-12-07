@@ -1,0 +1,88 @@
+{
+ "page": {
+  "doc_id": "doc_2a0fe3065ac8",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_2a0fe3065ac8-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 (x 39.7-294.9, y 49.1-207.2)、b001 (y 220.0-464.2)、b002 (y 477.0-742.7) 依次占满左栏；右栏 b003 (x 306.1-561.4, y 49.0-432.1, ro=3) 与 b004 (y 444.9-742.7, ro=4) 上下相接。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "双栏纯正文页，先左栏（b000→b001→b002）后右栏（b003→b004），ro 与栏位一致。",
+   "b002 末句 'Although the frequencies ... do not require such simulation lengths,' 跨栏接到 b003 首句 'we chose them...'。",
+   "正文引用 '(Table 3)' 与 SGDML 对比，但本页无 Table 3 单元格 segment，tables.jsonl 为空。",
+   "b001 起始 'Generalization to larger peptides'、b002 'Power spectra'、b004 'Potential energy surface topology' 均为小节标题，与正文同块。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2a0fe3065ac8:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏首段 'requires simulation durations at the same order of magnitude ... can be found in the “Methods” section.'；逐字含 '100 ns'、'300 K'、'0.5 fs'、'200M force evaluations'、'5 days'、'A100 GPU'、'Ac-Ala3-NHMe'，化学式下标扁平化。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p008:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "小节标题 'Generalization to larger peptides' 及正文 '...1k training points of a small peptide (42 atoms) ... peptides (151 atoms)...' 至 '...dashed line in Fig. 5c).'；'42 atoms'、'151 atoms'、'Ala15'、'section II D' 逐字齐备，保留 'length- scales' 行尾连字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p008:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "小节标题 'Power spectra' 及正文 '...For the largest structure with 370 atoms, 5M MD steps with SO3KRATES takes 20 h simulation time ( ~15 ms per step)...' 至 '...do not require such simulation lengths,'；'370 atoms'、'5M'、'20 h'、'15 ms'、'600 to 8k'、'1 kcal mol−1 Å−1' 逐字齐备。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p008:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏上段 'we chose them to illustrate computational feasibility ...' 至 '...obtained for Ac-Ala3-NHMe (Supplementary Fig. 2).'；逐字含 '500 cm−1 and 1500 cm−1'、'~900 cm−1'、'~3000 cm−1'、'12.979 eV'、'930 K'、'500 K'，指数 −1 与引文号已扁平化。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p008:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "小节标题 'Potential energy surface topology' 及正文 '...we explore 10k minima for two small bio-molecules, which requires ~30M FF evaluations ... in ~2 days ... up to a few thousands of steps.'；'10k'、'~30M'、'~2 days'、'algorithm46' 逐字齐备，'steps.At' 缺空格、若干词间为两端对齐大间隔。"
+  }
+ ]
+}

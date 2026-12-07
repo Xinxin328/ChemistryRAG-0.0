@@ -1,0 +1,289 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "figure_and_caption_then_two_column",
+  "visual_anchor": "本页第一个 segment 是整宽图注 b001，bbox x=54.0-562.3、y=319.9-370.8；y=319.9 以上无任何 segment，是未产出文本的整幅图区域。其下 b002-b014 落在左栏 x=54.0-299.1，b015-b019 落在右栏 x=317.0-562.1，两栏自 y=392.9 排至页底 y≈724。公式 (19) 的碎片 b005-b011 散布在左栏 x=111.1-299.1、y=640.1-677.3，横向左右错落。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "页面无印刷页码；上部为整幅图（无文本 segment），其下是整宽图注 FIG. 2（b001），再下为双栏正文。",
+   "公式 (19) 的片段 ro 为 4、5、7、8、9、10（缺 ro=6），且横纵次序错乱；积分号与上下限未被任何 segment 捕获。",
+   "b012 的正文句子在行内平均式处被切断，⟨ 被解码成 'D'，余段 '∂λ / E / uλ' 落在 b013、b014，随后正文续在 b015。",
+   "b002 开头 'other miniprotein can have...' 承接 p007 b006 页底 'shown[63] that'。",
+   "b019 止于 'calculate the free energy of TIP4P'，句子未完结，续至 p009。",
+   "图注 b001 把 RMSD 印成 'Cα-RSMD'（原文如此）。",
+   "本页无表格。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (19)",
+    "segments": [
+     "doc_13b0ef8e9a95:p008:b005",
+     "doc_13b0ef8e9a95:p008:b006",
+     "doc_13b0ef8e9a95:p008:b007",
+     "doc_13b0ef8e9a95:p008:b008",
+     "doc_13b0ef8e9a95:p008:b009",
+     "doc_13b0ef8e9a95:p008:b011"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "∆F0→1 的积分式，积分号与上下限均未捕获；b006 的 '1 / Z' 是字形错位残片。"
+   },
+   {
+    "label": "Eq. (20)",
+    "segments": [
+     "doc_13b0ef8e9a95:p008:b016"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "线性插值 'uλ(x) = u0(x) + λ∆u(x)'，带编号 (20)。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p008:b003",
+     "doc_13b0ef8e9a95:p008:b018"
+    ],
+    "finding": "小节标题 'C. Thermodynamic Integration' 与 'Example: TIP4P Water to Lennard-Jones' 被解析为 body_candidate，应为 heading。"
+   },
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p008:b005",
+     "doc_13b0ef8e9a95:p008:b006",
+     "doc_13b0ef8e9a95:p008:b007",
+     "doc_13b0ef8e9a95:p008:b008",
+     "doc_13b0ef8e9a95:p008:b009",
+     "doc_13b0ef8e9a95:p008:b011",
+     "doc_13b0ef8e9a95:p008:b013",
+     "doc_13b0ef8e9a95:p008:b016"
+    ],
+    "finding": "公式 (19)(20) 的 8 个片段均被解析为 body_candidate，应为 formula。"
+   },
+   {
+    "kind": "symbol_glyph_loss",
+    "segments": [
+     "doc_13b0ef8e9a95:p008:b006",
+     "doc_13b0ef8e9a95:p008:b012",
+     "doc_13b0ef8e9a95:p008:b013"
+    ],
+    "finding": "公式 (19) 的积分号未捕获，行内平均式的角括号 ⟨、⟩ 被解码成 'D'、'E'，符号不可恢复。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b001",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "图注逐字含 'FIG. 2. Multithermal-multibaric simulation of chignolin'、'(a) Sampled target distribution in the CV space of potential energy and volume'、'(b) Relative effective sample size'、'40 walkers'、'Cα-RSMD'；'RSMD' 为原文如此（author_text_quirk），bbox 横跨整宽 x=54.0-562.3、ro=0。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "左栏首段逐字含 'other miniprotein can have a non-trivial phase diagram'、'unfolding both at low temperature and at high pressure'；开头承接 p007 页底，行末连字符（pres-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b003",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "小节标题文本为 'C. / Thermodynamic Integration'（解析在序号后断行），bbox x=100.3-252.8、y=449.1-458.1 处于左栏，ro=2。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'thermodynamic integration[64]'、'free energy F0 = −log Z0'、'free energy F1'、'∆F0→1 = F1 −F0'、'0 < λ < 1'、'following integral'；减号 U+2212 与箭头 → 在文本中，行末连字符（inter-、integra-）保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (19) 的左段 '∆F0→1 ='（bbox x=111.1-152.7、y=653.3-664.7），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (19) 的残片 '1 / Z'（bbox x=155.5-164.7、y=640.1-656.8），字形与积分号/角括号不对应，无法解析。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (19) 的积分下限 '0'（bbox x=156.3-160.2、y=670.4-677.3），单独成段，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (19) 的被积式 '∂uλ(x)'（bbox x=167.1-206.3、y=646.4-657.3），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (19) 的微分形式 '∂λ'（bbox x=185.2-196.9、y=660.1-670.1），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (19) 的收尾 'uλ / dλ . / (19)'（bbox x=215.0-299.1、y=653.3-673.2），编号 (19) 在段尾，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b012",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "段落逐字含 'Typically individual simulations are run using uλ(x) / for different values of λ and the ensemble average'，随后 'D / ∂uλ(x)' 中的 'D' 是未解析的角括号字形；句子在公式处被切断，余段落在 b013/b014。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "行内平均式的残段 '∂λ / E'（bbox x=69.1-93.6、y=705.8-722.5），'E' 是未解析的右角括号字形，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b014",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "段落以公式尾 'uλ' 开头（承接 b013 的 'E'），后接 'is estimated for each of them. / Then the'；句子被截断，'Then the' 续至 b015，块内文本不完整。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏上段逐字含 'integration in Eq. (19) can be carried out numerically'、'trapezoid rule or a Gaussian quadrature'、'intermediate states uλ(x) is via a linear interpolation'；承接 b014 的 'Then the'，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (20) 'uλ(x) = u0(x) + λ∆u(x) , / (20)'（bbox x=382.6-562.1、y=449.0-459.8），独立公式段，不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏段落逐字含 'where ∆u(x) ≡u1(x) −u0(x)'、'∂uλ/∂λ = ∆u'、'N{λ} λ-points in the interval 0 < λ < 1'、'Eqs. (10) and (11)'、'expansion CVs ∆uλ = λ∆u'；减号 U+2212 在文本中，行末连字符（perform-、si-、simu-、ap-）保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b018",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "子标题文本逐字为 'Example: TIP4P Water to Lennard-Jones'，bbox x=354.6-524.5、y=677.3-686.3 处于右栏，ro=17，单行完整。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p008:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "右栏末段逐字含 'thermodynamic integration formalism'、'calculate the free energy of TIP4P'；句子在页底未完，续至 p009，无控制字符。"
+  }
+ ]
+}

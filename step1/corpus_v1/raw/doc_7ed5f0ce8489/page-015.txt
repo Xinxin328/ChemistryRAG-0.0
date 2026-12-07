@@ -1,0 +1,94 @@
+can define an orbital-resolved Hubbard matrix of size 2 × 2 that reads
+
+
+
+
+Ut2g,t2g
+Ueg,t2g
+Ut2g,eg
+Ueg,eg
+
+
+
+=
+
+
+
+
+(χ0)t2g,t2g
+(χ0)eg,t2g
+(χ0)t2g,eg
+(χ0)eg,eg
+
+
+
+
+−1
+−
+
+
+
+
+(χ)t2g,t2g
+(χ)eg,t2g
+(χ)t2g,eg
+(χ)eg,eg
+
+
+
+
+−1
+,
+(15)
+where the indices represent the response in occupations of manifold a to perturbation of
+manifold b, (χ)a,b = ∆Λa
+∆αb , for instance (χ)eg,t2g =
+∆Λeg
+∆αt2g . Pickett et al. showed that the orbital-
+resolved matrix elements of Eq. (15) are related to the shell-averaged Hubbard parameter U
+through a sum rule.27 A slightly adapted form of this rule that accounts for the role of the
+non-interacting response reads2
+U
+=
+
+
+X
+a,b=t2g,eg
+(χ0)a,b
+
+
+−1
+−
+
+
+X
+a,b=t2g,eg
+(χ)a,b
+
+
+−1
+.
+(16)
+The lesson to learn from Eq. (16) lies in the off-diagonal values of χ, whose physical
+implication consists in intra-shell screening (in this example eg ↔t2g). Since the sign of
+these off-diagonal values is normally opposite to that of the diagonal ones 3, they diminish
+the contribution of the term P
+ab(χ)a,b, which may substantially increase U values upon
+computation of the inverse. Note that χ0 is not affected by this, because the off-diagonal
+elements of the unscreened response are zero by definition (except for numerical noise). In
+the extreme scenario where perturbations are exclusively screened within the same shell, the
+sum over the off-diagonal elements equals the trace of χ, causing det(χ) to approach zero,
+leading to U →∞. Consequently, if the current definition of the response matrices is used
+to compute orbital-resolved U parameters, the determinant required for the full inversion
+2Pickett et al. define the d shell-averaged Hubbard parameter (in their
+notation) as Udd
+=
+hP
+a,b=t2g,eg(χ)a,b
+i−1
+, whereas in this work we use the definition of Eq. (16) due to the non-interacting
+(bare) response.
+3This results from a physical necessity: if a perturbation to the potential of a manifold a causes the
+occupation of a to increase, the electrons must be borrowed from another manifold, whose orbital occupation
+will naturally decrease, since the global charge is kept constant in LR-cDFT.
+15

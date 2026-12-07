@@ -1,0 +1,155 @@
+transpose of the APT of atom i, Pi
+37,43 (not to be confused with the
+polarization P, Eq. (6)), with elements
+∂Mζ
+∂riξ
+ ½PT
+i ξζ:
+ð3Þ
+In our approach, we train two ML models, one for the potential energy
+(Epot(rN)) and one for the APT (Pi) and use the corresponding forces,
+Eq. (2), to carry out MD simulations in the presence of an external
+electric ﬁeld. We emphasise that both quantities are trained without an
+external ﬁeld present, in contrast to the schemes
+suggested
+before38–40,42.
+We
+use a
+committee44
+of
+2nd
+generation
+high-
+dimensional Neural Network potentials24,26 (c-NNP) to model Epot(rN)
+and an E(3)-equivariant graph neural network to model the APT
+(APTNN) as recently introduced by one of us37. For details of the force
+implementation, we refer to the Methods section. In the following, the
+combined c-NNP and APTNN model for the electronic potential
+energy, including the ﬁeld term, Epot(rN) −E ⋅M(rN), is simply referred
+to as “perturbed neural network potential” (PNNP).
+PNNP MD simulations give access to a number of important
+dielectric properties of solids, liquids and ionic solutions. The time
+derivative of the total dipole moment can be obtained by summing all
+APTs multiplied by the respective velocities of the nuclei, viξ
+37
+_M  d M
+dt =
+X
+i,ξ
+∂M
+∂riξ
+viξ:
+ð4Þ
+Thus, ﬁeld-dependent IR spectra can be readily obtained from the
+autocorrelation function of _M sampled along PNNP trajectories (see
+Eq. (9) below). Time-integration gives the total dipole moment of the
+cell,
+MðtÞ = Mðt0Þ +
+Z t
+t0
+d t0 _Mðt0Þ,
+ð5Þ
+and the polarization P,
+PðtÞ = MðtÞ
+V
+,
+ð6Þ
+where V is the volume of the simulation box. In passing, we refer to the
+modern theory of polarization in solids47, where _MðtÞ=V is the transient
+current density that, when integrated over time, gives the itinerant
+dipole moment. The polarization in Eq. (6) is of major importance,
+allowing for the calculation of relevant dielectric properties including
+the dielectric constant (or relative permittivity, see Eq. (7) below),
+capacitance and ionic conductivity.
+Validation of PNNP
+We demonstrate our approach by simulation of pure liquid water at
+room temperature for different electric ﬁeld strengths ranging from
+about 0.002 to 0.2 V Å−1. Details on the training of the c-NNP and
+APTNN for liquid water are given in the Methods section. Initialising a
+trajectory from an equilibrated water conﬁguration at zero centre of
+mass momentum and running PNNP MD at an intermediate ﬁeld
+strength of 0.0129 V Å−1, we obtain a drift in the conserved total energy
+of −2.2 × 10−9 Hartree atom−1 ps−1 and a mean magnitude of the con-
+served centre of mass momentum of 8.4 × 10−9 au, see Supplementary
+Fig. S1 A and B, respectively. Similar values are obtained for simulations
+at all other applied electric ﬁeld strengths, and they are also typical for
+simulations
+without
+a
+ﬁeld,
+attesting
+to
+the
+correct
+force
+implementation.
+Next, weassess the quality of the PNNP by validating the predicted
+forces along the trajectories against an unseen test set. At each ﬁeld
+strength, 101 conﬁgurations are equidistantly extracted from 100 ps
+PNNP trajectories. Then the total force on each atom is computed
+using DFT reference calculations at the same ﬁeld strength and com-
+pared to the total force from PNNP (data shown in Fig. 1A for an
+exemplary ﬁeld strength of 0.0129 V Å−1). We then decompose the DFT
+reference force into unperturbed and electric ﬁeld-induced contribu-
+tions by performing an additional DFT calculation on the same con-
+ﬁgurations but without the external electric ﬁeld. The difference
+between the forces with and without the ﬁeld isolates the ﬁeld-induced
+forces. This allows us to separately validate the unperturbed c-NNP
+force contribution, ﬁrst term on the right-hand side of Eq. (2), with the
+unperturbed DFT contribution (Fig. 1B) and the electric ﬁeld-induced
+APTNN contribution, second term on the right-hand side of Eq. (2),
+with the ﬁeld-induced DFT contribution (Fig. 1C). Evidently, we obtain
+a strong correlation between PNNP and DFT for the total forces and for
+the unperturbed and ﬁeld-induced contributions.
+The root-mean-square-error (RMSE) in the atomic forces as a
+function of ﬁeld strength is shown in Fig. 1D. The total force RMSEs are
+on the order of 90 meV Å−1 and thus in line with previously published
+high-dimensional NNPs and c-NNPs on various systems44,48–50, yet
+somewhat larger than most recently reported values (see Discussion).
+Remarkably, we ﬁnd that the RMSE for the unperturbed contribution
+remains almost constant at about 90 meV Å−1 even at ﬁeld strengths up
+to 0.2057 V Å−1, although the training set is only composed of unper-
+turbed, i.e., zero-ﬁeld equilibrium conﬁgurations of liquid water. The
+ﬁeld-induced force contributions are about two orders of magnitude
+smaller than the unperturbed contribution, and so are their RMSEs.
+Notably, the ﬁeld-induced force RMSE increases in proportion with the
+ﬁeld strength from 8.6 × 10−2 meV Å−1 at 0.0026 V Å−1 to 9.05 meV Å−1 at
+the largest simulated ﬁeld of 0.2057 V Å−1. Dividing the RMSE by the
+range of ﬁeld-induced forces one obtains 1.1% error at 0.0129 V Å−1 and
+1.2% error at 0.2057 V Å−1. Alternatively, dividing the RMSE by the root-
+mean-square of the reference DFT forces, as is commonly done in the
+literature50 (see also Supplementary Note 4), we obtain a relative RMSE
+for the ﬁeld-induced contribution of ≈8.2% up to a ﬁeld strength of
+about 0.02 V Å−1 and 9.8% at 0.2057 V Å−1 (Fig. 1E). Hence, the relative
+force error on both error metrics exhibits remarkably constancy across
+the range of ﬁeld strengths investigated.
+Lastly, we validate the calculation of the total dipole moment
+along the PNNP MD trajectories as obtained by integration of the
+time derivative of the dipole moment according to Eq. (5). We ﬁnd
+that the dipole moment tracks the reference dipole moments
+obtained from explicit DFT calculations very well for about 10–100
+ps depending on the ﬁeld strength (see Supplementary Fig. S1C).
+However, at longer times, deviations become larger due to the
+accumulation of errors when integrating over the ﬁnite time steps,
+even though _MðtÞ is accurately reproduced. This problem is addres-
+sed here by calculating reference DFT dipole moments along PNNP
+MD trajectories in periodic intervals and integrating the time deri-
+vative of the dipole moment obtained from APTNN only from one
+DFT reference value to the next. Using this integration procedure, we
+calculated the mean dipole moment averaged over the 100 ps PNNP
+MD trajectories, 〈M(t)〉, as a function of the time interval between
+two DFT reference values. The relative errors with respect to the
+reference DFT mean dipole moments averaged over the same 100 ps
+PNNP MD trajectories (calculated using a sampling frequency of 1
+ps−1) are shown in Fig. 1F. We ﬁnd that the error decreases rapidly, to
+below 5% for spacing between two DFT reference dipole moments of
+10 ps, for all ﬁeld strengths. This integration procedure with a spa-
+cing of 10 ps is used for the total dipole moments reported in this
+work. Hence, in practice, only a very small number of additional DFT
+calculations are necessary to accurately calculate the dipole moment
+along the PNNP MD trajectories at a resolution that is only limited by
+the MD time step.
+Article
+https://doi.org/10.1038/s41467-024-52491-3
+Nature Communications|   (2024) 15:8192 
+3

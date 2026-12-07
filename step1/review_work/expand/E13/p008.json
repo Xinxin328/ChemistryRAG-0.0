@@ -1,0 +1,184 @@
+{
+ "page": {
+  "doc_id": "doc_777432b5efaa",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_777432b5efaa-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 x 39.7—294.9：b003 表注 (39.7,47.4,291.5,67.3) 在最上，b004 (98.8,77.0,261.5,84.0) 与 b005 (98.8,90.7,292.0,97.7) 为两级表头，b006—b009 四行数据 y 101.7/113.8/125.9/138.0、x 42.5—288；b000 (39.7,162.3,294.9,484.5) 与 b001 (39.7,497.6,294.9,741.6) 上下相衔。右栏 b002 (306.1,49.0,561.4,742.7) 占满整栏。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Table 3 位于左栏顶部：表注 b003、两级表头 b004/b005、数据行 TS1/I/TS2/FS（b006—b009），tables.jsonl 没有本表条目，整表 hold。",
+   "b004 把 'SCAN+D3(BJ) / ωB97X-D3(BJ)' 两个方法名并成一条，b005 再把 'NNP/DFT/ΔNNP/DFT' 四级列头压成一条，列对应关系无法由文本层确定。",
+   "b000 以 '5 kJ mol−1 error)' 开头，续接第 7 页 b001 的 '(about'。",
+   "b001 顶部并入标题 'Accelerating rare event sampling using baseline model representations.'。",
+   "b002 写 'Al-O2(H)'，与本页表注的 'Al-O(H)'、第 7 页的 'Al–O(H)' 写法不同，文本层无法判定是否为原文。"
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 3",
+    "segments": [
+     "doc_777432b5efaa:p008:b004",
+     "doc_777432b5efaa:p008:b005",
+     "doc_777432b5efaa:p008:b006",
+     "doc_777432b5efaa:p008:b007",
+     "doc_777432b5efaa:p008:b008",
+     "doc_777432b5efaa:p008:b009"
+    ],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "表注称 'Relative energies ΔE [kJ mol−1] of the Al-O(H) bond dissociation in FAU at the (Δ)NNP and DFT level'；单元格文本齐全但无 tables.jsonl 行列结构，两级表头与 4 列数值的对应关系和行序（TS1、I、TS2、FS）均无法确认。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "table_not_approved",
+    "segments": [
+     "doc_777432b5efaa:p008:b004",
+     "doc_777432b5efaa:p008:b009"
+    ],
+    "finding": "Table 3 的 6 个单元格/表头 segment 标为 body_candidate，应标 table_content 并整表 hold。"
+   },
+   {
+    "kind": "missed_heading",
+    "segments": [
+     "doc_777432b5efaa:p008:b001"
+    ],
+    "finding": "标题 'Accelerating rare event sampling using baseline model representations.' 被并进正文 segment。"
+   },
+   {
+    "kind": "notation_inconsistency",
+    "segments": [
+     "doc_777432b5efaa:p008:b002"
+    ],
+    "finding": "正文写 'Al-O2(H) bond dissociation'，同页表注与第 7 页写 'Al-O(H)'/'Al–O(H)'；化学式写法不一致，无法由文本层判定正确写法。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_777432b5efaa:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏中部 (39.7,162.3,294.9,484.5) 逐字含 '5 kJ mol−1 error)'、'up to 8 kJ mol−1'、'within 7 kJ/mol'、'see Table 3'、'Supplementary Table 6'、'Fig. 3h, i'、'protonic zeolites80'；'stillprovides' 为词间空格丢失，行末 'high- level'、'single- point' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p008:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏下部 (39.7,497.6,294.9,741.6) 顶部为标题 'Accelerating rare event sampling using baseline model repre- sentations.'，正文逐字含 'temperature effects15,16,18'、'ML-CVs'、'variational autoencoder'；行末 'acti- vated'、'auto- matically' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p008:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏整栏 (306.1,49.0,561.4,742.7) 逐字含 'Al-O2(H)'、'FAU with Si/Al = 47'、'approx. 110 ± 10 kJ mol−1 at 300 K'、'(84 kJ mol−1, see Table 2)'、'up to 20 kJ mol−1 from 0 K'、'80 kJ mol−1'；'±' 与负号均逐字保留，行末 'general- ization'、'transfer- ability' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p008:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "表注 (39.7,47.4,291.5,67.3) 逐字为 'Table 3 | Relative energies ΔE [kJ mol−1] of the Al-O(H) bond dissociation in FAU at the (Δ)NNP and DFT level'，单位与 Δ 符号完整。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p008:b004",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "首级列头 'SCAN+D3(BJ) / ωB97X-D3(BJ)' 位于 (98.8,77.0,261.5,84.0)，两个方法名各应跨两列，文本层无列坐标可确认跨距。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p008:b005",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "二级列头 'NNP / DFT / ΔNNP / DFT' 位于 (98.8,90.7,292.0,97.7)，4 个标签与上一行 2 个方法名的对应关系无法确认。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p008:b006",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "行文本 'TS1 / 77 / 79 / 93 / 85' 把行标签与 4 个数值并成一条，tables.jsonl 无结构可核。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p008:b007",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "行文本 'I / 63 / 63 / 68 / 60'，行标签与数值的列归属无法由文本层确认。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p008:b008",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "行文本 'TS2 / 66 / 69 / 74 / 68'，行标签与数值的列归属无法由文本层确认。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p008:b009",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "行文本 'FS / 47 / 40 / 48 / 47'，行标签与数值的列归属无法由文本层确认。"
+  }
+ ]
+}

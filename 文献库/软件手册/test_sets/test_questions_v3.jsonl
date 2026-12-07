@@ -1,0 +1,8 @@
+{"qid":"alias-01","software":"CP2K","query":"CP2K 平面波截断能默认值是多少？","expected_section":"cp2k-2023.1:MGRID/CUTOFF"}
+{"qid":"alias-02","software":"VASP","query":"VASP 截断能默认值是多少？","expected_section":"vasp-wiki:ENCUT"}
+{"qid":"alias-03","software":"GROMACS","query":"GROMACS 时间步默认值是多少？","expected_section":"gromacs-2024.5:dt"}
+{"qid":"alias-04","software":"GROMACS","query":"GROMACS 控温怎么设置？","expected_section":"gromacs-2024.5:tcoupl"}
+{"qid":"alias-05","software":"GROMACS","query":"GROMACS 控压怎么设置？","expected_section":"gromacs-2024.5:pcoupl"}
+{"qid":"alias-06","software":"Quantum ESPRESSO","query":"QE 收敛阈值默认值是多少？","expected_section":"quantum espresso-7.4:conv_thr"}
+{"qid":"alias-07","software":"LAMMPS","query":"LAMMPS 结构优化怎么设置？","expected_section":"lammps-stable:minimize"}
+{"qid":"alias-08","software":"LAMMPS","query":"LAMMPS 长程静电怎么设置？","expected_section":"lammps-stable:kspace_style"}

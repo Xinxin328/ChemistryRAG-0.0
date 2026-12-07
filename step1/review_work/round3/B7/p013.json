@@ -1,0 +1,54 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 13,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p013.png",
+  "printed_page": 12,
+  "layout": "two_column_with_figures_top",
+  "visual_anchor": "Fig. 11 learning curves (a Energy/Force RMSE log-log, b Dipole RMSE with x ticks 5-640) top left; Fig. 12 phonon dispersions (a Rhombohedral, b Cubic, GAP vs 'DFT w/o LOTO', DOS panel) top right; Eq.(15) left column above 'Training the ML model for BaTiO3'",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Running header 'L. Gigli et al.' and footer have no segments.",
+   "b006 merges the Fig. 11 caption (left column) and the Fig. 12 caption (right column) into one segment with a full-width bbox; each caption's text is complete and in order.",
+   "Fig. 12 caption reads '4 × 4 × 4 q-mesh for. a The 5-atom ...' on the page itself.",
+   "Round-2 correction C-08 confirmed: the Quantum ESPRESSO / PBEsol / AiiDA sentence is in p013:b003.",
+   "Subsection headings 'Training the ML model for BaTiO3' and 'Phonon dispersions' are merged into body segments b003 and b005.",
+   "No software version numbers are printed on this page (Quantum ESPRESSO, AiiDA, i-PI, ASE, phonopy cited without versions)."
+  ],
+  "tables": [],
+  "formulas": [
+   {"label": "Eq.15", "segments": ["doc_feaec166d7fc:p013:b001", "doc_feaec166d7fc:p013:b002"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "Tensor kernel k_alpha alpha'(A_i, A'_i') = sum_q <A; rho^(tensor 2); alpha|q><q|A'; rho^(tensor 2); alpha'>; tensor-product symbol stored as <0x04>; b001 unflagged."}
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p013-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p013-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p013-03.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p013-04.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p013-05.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p013-06.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p013-07.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p013-08.png"
+  ],
+  "proposed_corrections": [
+   {"kind": "captions_merged_across_columns", "segments": ["doc_feaec166d7fc:p013:b006"], "finding": "Fig. 11 caption (left column) and Fig. 12 caption (right column) parsed as one segment; should be two caption segments."},
+   {"kind": "unflagged_formula", "segments": ["doc_feaec166d7fc:p013:b001"], "finding": "Left fragment of Eq.(15) carries no quality flag."},
+   {"kind": "heading_merged_into_body", "segments": ["doc_feaec166d7fc:p013:b003", "doc_feaec166d7fc:p013:b005"], "finding": "Subsection headings 'Training the ML model for BaTiO3' and 'Phonon dispersions' are the first tokens of body segments."},
+   {"kind": "page_number_role", "segments": ["doc_feaec166d7fc:p013:b008"], "finding": "Lone printed page number '12' labelled body_candidate."}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "Supplementary Note 2 (DFT details)", "segment_id": "doc_feaec166d7fc:p013:b003"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p013:b008", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "Lone printed page number '12' top left under the npj logo."},
+  {"segment_id": "doc_feaec166d7fc:p013:b006", "decision": "hold", "content_kind": "caption", "defects": ["text_extra_or_interleaved"], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"], "table_ref": null, "basis": "Two captions from different columns merged into one segment (Fig. 11 left: 1200 training / 258 validation / 640 / 200; Fig. 12 right: (ω > 0), 4 × 4 × 4 q-mesh, ref. 146, LO-TO). Wording and numbers match the crops, but the merged cross-column block must be split before indexing."},
+  {"segment_id": "doc_feaec166d7fc:p013:b000", "decision": "hold", "content_kind": "body_text", "defects": ["math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Sentence tail 'symmetry-adapted features <q|A; rho_i^(tensor 2); alpha>' continuing from PDF 12; tensor-product symbol stored as control char <0x04>."},
+  {"segment_id": "doc_feaec166d7fc:p013:b001", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Left fragment 'kαα0ðAi; A0 / i0Þ ¼ / X' of display Eq.(15); primes as 0, sum as X; unflagged."},
+  {"segment_id": "doc_feaec166d7fc:p013:b002", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Right fragment of Eq.(15) with two <0x04> control chars and equation number (15)."},
+  {"segment_id": "doc_feaec166d7fc:p013:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing", "line_end_hyphen_retained"], "table_ref": null, "basis": "Checked at 300 dpi: FPS 250 environments (Ba, Ti) and 500 (O), radial cutoff '5.5 Å' (text '5.5 Åaround', spacing), '≈4.0 Å', Quantum ESPRESSO127,128, PBEsol129, AiiDA130–132, Supplementary Note 2, N0 = 518, i-PI133, 'up to 500 ps', 1458 structures all match."},
+  {"segment_id": "doc_feaec166d7fc:p013:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Checked at 300 dpi: 518 + 100 (NVT REMD) + 840 (210 per phase, NpT REMD), 1200 training / 258 validation, '6 meV per formula unit', NT,pol = 840, 200 withheld, Nmax,pol = 640, 3%, '0.013 a0 per atom', '0.07 a0 per unit-cell' all match."},
+  {"segment_id": "doc_feaec166d7fc:p013:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "ligature_or_spacing"], "table_ref": null, "basis": "Heading 'Phonon dispersions' plus paragraph match crop: Fig. 12, '4 × 4 × 4q-mesh' (as printed), 5-atom cubic and rhombohedral ground state, ASE134, phonopy135."}
+ ]
+}

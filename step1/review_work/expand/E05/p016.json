@@ -1,0 +1,44 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 16,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p016.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "只有两个 segment：b001 的 bbox 为 x=54.0–299.2、b002 的 bbox 为 x=317.0–562.2，二者 y 范围均为 55.0–723.0，正好分成左右两栏整列。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页整页为参考文献续列：[12]–[32] 在左栏 b001，[32]–[49] 在右栏 b002。",
+   "b001 首条接续 p015 末尾的 '[12] M. Bonomi and M. Parrinello, Enhanced Sampling in the'。",
+   "无正文、表格或公式内容，两个 segment 均按 references 排除。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p016:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏整列为参考文献条目，逐字含 '[13] M. Nava'、'[24] A. Barducci'、'[32] J. K¨astner, Umbrella sampling' 与 arXiv 编号 'arXiv:0910.4914'；按 references 排除。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p016:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏整列为参考文献条目，逐字含 '[33] C. Vega'、'[40] P. M. Piaggi'、'[49] B. K. Radak' 与 'acs.jctc.0c00106'；按 references 排除。"
+  }
+ ]
+}

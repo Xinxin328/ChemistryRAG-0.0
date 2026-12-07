@@ -1,0 +1,53 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 18,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p018.png",
+  "printed_page": 17,
+  "layout": "two_column",
+  "visual_anchor": "Refs 135-146 top left then ACKNOWLEDGEMENTS; right column AUTHOR CONTRIBUTIONS, COMPETING INTERESTS, ADDITIONAL INFORMATION and the CC BY badge next to the Open Access paragraph; lower half of the page blank",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Final page: refs 135-146 and back matter only; no knowledge-content body text.",
+   "Ref. 144 is the Materials Cloud Archive record for this paper (2022.88, doi 10.24435/materialscloud:9g-k6); ref. 145 TENSOAP repository github.com/dilkins/TENSOAP. These are the targets of the Data/Code availability statements on PDF 15.",
+   "b012 is flagged fragmented_formula_table_or_figure only because of the CC BY badge image; the text is an ordinary licence paragraph.",
+   "Supplementary information pointer (b008) and CC BY 4.0 licence (b012) recorded below."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p018-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p018-02.png"
+  ],
+  "proposed_corrections": [
+   {"kind": "spurious_quality_flag", "segments": ["doc_feaec166d7fc:p018:b012"], "finding": "Open Access licence paragraph flagged fragmented_formula_table_or_figure; it is plain text next to the CC BY badge."},
+   {"kind": "page_number_role", "segments": ["doc_feaec166d7fc:p018:b015"], "finding": "Lone printed page number '17' labelled back_matter_candidate."}
+  ],
+  "software_versions": [],
+  "license_statements": [
+   {"text": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License ... To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.", "segment_id": "doc_feaec166d7fc:p018:b012"}
+  ],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "https://doi.org/10.1038/s41524-022-00845-0", "segment_id": "doc_feaec166d7fc:p018:b008"},
+   {"kind": "data", "pointer": "Materials Cloud Archive 2022.88, https://doi.org/10.24435/materialscloud:9g-k6 (ref. 144)", "segment_id": "doc_feaec166d7fc:p018:b000"},
+   {"kind": "code", "pointer": "TENSOAP repository https://github.com/dilkins/TENSOAP (ref. 145)", "segment_id": "doc_feaec166d7fc:p018:b000"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p018:b000", "decision": "excluded", "content_kind": "references", "defects": [], "caveats": [], "table_ref": null, "basis": "Bibliography entries 135 (Togo & Tanaka 2015) to 146 (Hinuma et al. 2017), incl. ref. 144 Materials Cloud DOI, matching the image."},
+  {"segment_id": "doc_feaec166d7fc:p018:b001", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Heading 'ACKNOWLEDGEMENTS'."},
+  {"segment_id": "doc_feaec166d7fc:p018:b002", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Acknowledgements and funding paragraph (SAIT, MARVEL NCCR 51NF40-182892, MaX 824143, CSCS mr0 and s1073), matching crop."},
+  {"segment_id": "doc_feaec166d7fc:p018:b015", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "Lone printed page number '17' at top right."},
+  {"segment_id": "doc_feaec166d7fc:p018:b003", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Heading 'AUTHOR CONTRIBUTIONS'."},
+  {"segment_id": "doc_feaec166d7fc:p018:b004", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Author contributions paragraph (G.P., N.M., M.C. supervised; M.K. DFT), back matter."},
+  {"segment_id": "doc_feaec166d7fc:p018:b005", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Heading 'COMPETING INTERESTS'."},
+  {"segment_id": "doc_feaec166d7fc:p018:b006", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "'The authors declare no competing interests.'"},
+  {"segment_id": "doc_feaec166d7fc:p018:b007", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Heading 'ADDITIONAL INFORMATION'."},
+  {"segment_id": "doc_feaec166d7fc:p018:b008", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Publisher supplementary-information boilerplate with DOI https://doi.org/10.1038/s41524-022-00845-0 (verified in crop); pointer recorded in resource_pointers."},
+  {"segment_id": "doc_feaec166d7fc:p018:b009", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Correspondence line (Lorenzo Gigli)."},
+  {"segment_id": "doc_feaec166d7fc:p018:b010", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Reprints and permission boilerplate (nature.com/reprints)."},
+  {"segment_id": "doc_feaec166d7fc:p018:b011", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Springer Nature publisher's note on jurisdictional claims."},
+  {"segment_id": "doc_feaec166d7fc:p018:b012", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Open Access CC BY 4.0 licence paragraph, matching crop; licence recorded in license_statements."},
+  {"segment_id": "doc_feaec166d7fc:p018:b013", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Copyright line '© The Author(s) 2022'."}
+ ]
+}

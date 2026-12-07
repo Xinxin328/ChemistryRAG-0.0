@@ -1,0 +1,144 @@
+database (see Fig. 1 and Supplementary Figs. 1–2) as well as a con-
+sistently good performance of the NNPs in a battery of generalization
+and transferability tests considering multiple unseen zeolitic frame-
+works, various water loadings, and Si/Al ratios, indicates that these
+potentials are indeed able to capture large portions of the conﬁgura-
+tional and chemical space ranging from dense silica and alumina
+polymorphs, through water-containing BAS zeolites of varying Si/Al
+ratios, to bulk water and water gas-phase clusters. In addition, gen-
+eralization tests showed hitherto unseen chemical species and pro-
+cesses, including a collective hydrolysis mechanism at the surface of a
+zeolite nanosheet. Finally, we show that the learned representations of
+the NNP baseline models can be used for data-efﬁcient learning of
+higher (hybrid) DFT level corrections (Δ-learning)33 for speciﬁc use
+cases, in addition to developing machine-learned collective variables
+for the acceleration of rare event sampling34.
+Results
+Database generation and training of the general BAS
+zeolite NNPs
+One of the challenges in training general NNPs for a material class is
+creating a training database that captures relevant parts of the con-
+ﬁguration
+and
+chemical
+space.
+The
+computational
+procedure
+employed in this work is summarized in Fig. 1a. The bulk of the data-
+base is derived from 500 short (10 ps) ab initio molecular dynamics
+(AIMD) trajectories (at PBE + D3(BJ) level)35–37 using a set of BAS zeolite
+models. This structure set contains 150 zeolites constructed using ten
+topologies (three existing and seven hypothetical) with varying Si/Al
+ratios (~1–32, only with Löwenstein pairs) and water loadings (from 0
+to ~1.1 g cm−3) at three temperatures ranging from 1200 K to 3600 K
+(see Supplementary Table 1). The seven hypothetical zeolite frame-
+works were selected from a siliceous zeolite database38 by Farthest
+Point Sampling (FPS)39,40 using the smooth overlap of atomic positions
+(SOAP)41 kernel as metric to obtain conﬁgurations with structurally
+distinct atomic environments (see “Methods” section and Supple-
+mentary methods). We also added three existing zeolites with different
+framework densities (14.9–20.5 Si nm−3) and a low-density, two-
+dimensional silica bilayer to further diversify the initial conﬁgura-
+tions in terms of atomic density and structure (see Supplementary
+methods). The chosen structures cover a broad range of zeolite ring
+topologies from 3-membered rings all the way 14-membered rings and
+are available under: https://doi.org/10.5281/zenodo.10361794. The
+AIMD simulations were performed on a wide temperature range (see
+above) to sample low- and high-energy parts of the PES which is a
+standard procedure to sample reactive, rare events in an unbiased way
+(see “Methods” section and Supplementary Methods)38,42–44. During
+these high-temperature AIMD simulations a number of distinct bond-
+breaking events were observed, such as Si–O/Al–O bond hydrolysis,
+generation of hydroxonium/hydroxide species or generation of other
+defective species with increased Al/Si coordination.
+In addition, nine AIMD runs were performed for bulk water at
+three
+densities
+(0.9–1.1 g cm−3)
+and
+at
+three
+temperatures
+(300–900 K). All AIMD trajectories were then subsampled by SOAP-
+FPS. We also subsampled (using SOAP-FPS) AIMD trajectories of zeolite
+CHA taken from our previous works on non-Löwenstein pairs (Al-O-Al)
+with various water loadings (0, 1, 15 water molecules)45 and biased
+AIMD runs of Si-O(H) and Al-O(H) bond cleavage mechanisms15. These
+structures were used for SCAN+D3(BJ)46 single-point (SP) calculations
+to create the bulk of the training database. We note that the enhanced
+sampling AIMD runs make up only a small portion of our dataset, as
+our aim was to allow for unbiased exploration of the phase space,
+allowing for the “discovery" of a priori unknown reactive mechanisms
+in such complex environments. However, the inclusion of the biased
+AIMD runs in the dataset is important and computationally efﬁcient
+when generating training data for system-speciﬁc/reaction-speciﬁc
+MLPs47–49. To systematically sample states close to the equilibrium
+structures, lattice deformations (see Supplementary Methods and
+Methods section) were applied to the optimized structures of the BAS
+zeolite models mentioned above, and these structures were then used
+for SCAN+D3(BJ) single-point (SP) calculations. Finally, to further
+diversify the database, the same lattice deformations were used for
+alumina and ice polymorphs as well as water clusters50 (see “Methods”
+section).
+The resulting database contains 248,439 structures which is much
+larger compared to datasets used typically to train MLPs for speciﬁc
+systems/reactions (e.g., those with ﬁxed chemical composition)30,31 yet
+much smaller than databases (e.g., OC22)26 that aim to span the whole
+periodic table containing millions of DFT data points. We trained (an
+ensemble of six) SchNet-based potentials using a well-tested setup of
+hyperparameters38,48,51 which provides the best performance also
+herein (see Supplementary Fig. 3 and “Methods” section for details on
+hyperparameter testing). The trained NNPs achieve an average test
+root mean square errors (RMSE) of 5.3 meV atom−1 and 186 meV Å−1 for
+energies and forces, respectively (see Supplementary Table 2). These
+errors are similar to other reactive (rotationally invariant) MLPs42,44,52
+and about the same as for our previously developed silica NNPs38. Note
+also that such errors are not larger than the errors between two dif-
+ferent “ﬂavors" of the (meta)GGA exchange-correlation DFT func-
+tionals (see, e.g., Supplementary Table 4 in ref. 38 comparing the
+energy and force errors of PBE and SCAN functionals). This indicates
+that the trained NNPs are expected to retain the (meta)GGA DFT level
+of accuracy. With the adoption of the new generation of rotationally
+equivariant NNPs one can expect the training errors to drop few-
+fold53–55, getting the trained NNPs closer to a speciﬁc reference level
+used for their training, i.e., the SCAN-D3(BJ) level herein. Nevertheless,
+the performance tests of the herein-trained NNPs for reactive events
+and various near-equilibrium properties in this work (see below) show
+that these errors do not compromise the value of the potentials for
+application to zeolite problems, retaining the intended (meta)GGA
+DFT quality.
+Figure 1 b provides a low-dimensional representation of the
+training database. It shows a t-distributed stochastic neighbor
+embedding (t-SNE)56 plot of the averaged SchNet representation vec-
+tors (see Supplementary methods) to visualize the structural and
+chemical diversity of the training database, ranging from water-free
+alumina and silica systems through various water-loaded BAS zeolites
+to bulk water and small clusters. The t-SNE components of the aver-
+aged SchNet representations change smoothly with the chemical
+composition of the structures as well as with their total energy (see
+Supplementary Fig. 2). In addition, all generalization tests (see below)
+lie within the generated interpolation grid of the database and cover a
+wide range of application cases for zeolite modeling.
+Generalization tests and exploration of conﬁguration space
+To properly test the generalization abilities of the trained NNPs, we
+employed a series of simulations for systems outside of the training
+domain (OOD or generalization tests), i.e., including: (i) MD simula-
+tions at ambient conditions that probe the performance of NNPs for
+close-to-equilibrium structures and (ii) high-temperature MD simula-
+tions (supplemented by nudged-elastic band (NEB) transition path
+searches) to assess the NNP quality for highly activated, reactive events
+(see “Methods” section). In these MD simulations, the NNP forces were
+used to propagate the systems in time and DFT single-point (SP) cal-
+culations were carried out for conﬁgurations uniformly sampled from
+the MD trajectory. In addition, we have carried out further validations
+(most of them of OOD nature), in which we have driven the calcula-
+tions (biased and equilibrium MD as well as geometry optimization)
+using both the DFT and NNP forces and compared their performance
+on an equal footing for multiple properties (densities, lattice para-
+meters, adsorption energies, free energy proﬁles, etc.) - we defer fur-
+ther discussion of these validations to the sections “Sampling
+Article
+https://doi.org/10.1038/s41467-024-48609-2
+Nature Communications|   (2024) 15:4215 
+3

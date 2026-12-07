@@ -1,0 +1,1112 @@
+{"node_id": "software:alphafold", "kind": "software", "name": "AlphaFold"}
+{"node_id": "result:inter-residue distances", "kind": "result", "name": "inter-residue distances"}
+{"node_id": "system:alphafold pipeline", "kind": "system", "name": "AlphaFold pipeline"}
+{"node_id": "method:distance map", "kind": "method", "name": "distance map"}
+{"node_id": "method:alphafold-metainference", "kind": "method", "name": "AlphaFold-Metainference"}
+{"node_id": "result:saxs-derived distance distributions", "kind": "result", "name": "SAXS-derived distance distributions"}
+{"node_id": "system:disordered proteins", "kind": "system", "name": "disordered proteins"}
+{"node_id": "result:distance maps", "kind": "result", "name": "Distance maps"}
+{"node_id": "method:molecular simulations", "kind": "method", "name": "molecular simulations"}
+{"node_id": "method:metainference framework", "kind": "method", "name": "metainference framework"}
+{"node_id": "result:alphafold-predicted distances", "kind": "result", "name": "AlphaFold-predicted distances"}
+{"node_id": "software:alphafold1", "kind": "software", "name": "AlphaFold1"}
+{"node_id": "method:distogram head", "kind": "method", "name": "distogram head"}
+{"node_id": "software:mmseqs251", "kind": "software", "name": "MMseqs251"}
+{"node_id": "system:bfd/mgnify3", "kind": "system", "name": "BFD/MGnify3"}
+{"node_id": "system:uniclust3052", "kind": "system", "name": "Uniclust3052"}
+{"node_id": "software:model 1.1.1 of alphafold", "kind": "software", "name": "Model 1.1.1 of AlphaFold"}
+{"node_id": "method:md simulations", "kind": "method", "name": "MD simulations"}
+{"node_id": "software:plumed", "kind": "software", "name": "PLUMED"}
+{"node_id": "software:alphafold-idp", "kind": "software", "name": "AlphaFold-IDP"}
+{"node_id": "software:alphafold-metainference-tutorial", "kind": "software", "name": "AlphaFold-MetaInference-Tutorial"}
+{"node_id": "method:increased protein- water interactions", "kind": "method", "name": "increased protein- water interactions"}
+{"node_id": "method:decreased protein- protein interactions", "kind": "method", "name": "decreased protein- protein interactions"}
+{"node_id": "result:lower affinity for other molecules", "kind": "result", "name": "lower affinity for other molecules"}
+{"node_id": "result:affinity to the same extent", "kind": "result", "name": "affinity to the same extent"}
+{"node_id": "method:rescaling the lennard-jones interaction parameters", "kind": "method", "name": "rescaling the Lennard-Jones interaction parameters"}
+{"node_id": "result:affinity of proteins for different biomolecules", "kind": "result", "name": "affinity of proteins for different biomolecules"}
+{"node_id": "method:these two force field modifications", "kind": "method", "name": "these two force field modifications"}
+{"node_id": "system:systems in which proteins interact with other classes of molecules that are not protein or water", "kind": "system", "name": "systems in which proteins interact with other classes of molecules that are not protein or water"}
+{"node_id": "threshold:λpp=0.88", "kind": "threshold", "name": "λPP=0.88"}
+{"node_id": "method:force field", "kind": "method", "name": "force field"}
+{"node_id": "system:idps", "kind": "system", "name": "IDPs"}
+{"node_id": "system:multidomain proteins", "kind": "system", "name": "multidomain proteins"}
+{"node_id": "system:proteins in solution", "kind": "system", "name": "proteins in solution"}
+{"node_id": "system:15 multidomain proteins", "kind": "system", "name": "15 multidomain proteins"}
+{"node_id": "system:mybp-cmthb-c2", "kind": "system", "name": "MyBP-CMTHB-C2"}
+{"node_id": "system:ubq2", "kind": "system", "name": "Ubq2"}
+{"node_id": "system:ubq3", "kind": "system", "name": "Ubq3"}
+{"node_id": "system:ubq4", "kind": "system", "name": "Ubq4"}
+{"node_id": "method:martini 3 force field", "kind": "method", "name": "Martini 3 force field"}
+{"node_id": "system:ubi- quitin", "kind": "system", "name": "ubi- quitin"}
+{"node_id": "system:villin hp36", "kind": "system", "name": "villin HP36"}
+{"node_id": "system:fuslcd", "kind": "system", "name": "FUSLCD"}
+{"node_id": "system:α-synuclein", "kind": "system", "name": "α-synuclein"}
+{"node_id": "system:htau40", "kind": "system", "name": "hTau40"}
+{"node_id": "system:p15paf", "kind": "system", "name": "p15PAF"}
+{"node_id": "system:ubiquitin", "kind": "system", "name": "ubiquitin"}
+{"node_id": "method:lennard-jones potential", "kind": "method", "name": "Lennard-Jones potential"}
+{"node_id": "threshold:λpp = 0.88", "kind": "threshold", "name": "λPP = 0.88"}
+{"node_id": "method:com distance", "kind": "method", "name": "COM distance"}
+{"node_id": "software:gromacs", "kind": "software", "name": "Gromacs"}
+{"node_id": "method:free energy profile", "kind": "method", "name": "free energy profile"}
+{"node_id": "result:association constant, ka", "kind": "result", "name": "association constant, Ka"}
+{"node_id": "result:δg0", "kind": "result", "name": "ΔG0"}
+{"node_id": "result:pearson correlations with experimental transfer free energies", "kind": "result", "name": "Pearson correlations with experimental transfer free energies"}
+{"node_id": "software:pearsonr function in scipy stats", "kind": "software", "name": "pearsonr function in SciPy stats"}
+{"node_id": "result:standard errors", "kind": "result", "name": "standard errors"}
+{"node_id": "software:bootstrap function in scipy stats", "kind": "software", "name": "bootstrap function in SciPy stats"}
+{"node_id": "software:scipy stats", "kind": "software", "name": "SciPy stats"}
+{"node_id": "threshold:resamples=9999", "kind": "threshold", "name": "resamples=9999"}
+{"node_id": "system:transmembrane domains of two protein dimers from the rtk family", "kind": "system", "name": "transmembrane domains of two protein dimers from the RTK family"}
+{"node_id": "result:saxs profiles", "kind": "result", "name": "SAXS profiles"}
+{"node_id": "software:pepsi-saxs100", "kind": "software", "name": "Pepsi-SAXS100"}
+{"node_id": "method:least-squares regression", "kind": "method", "name": "least-squares regression"}
+{"node_id": "software:scikit-learn102", "kind": "software", "name": "Scikit-learn102"}
+{"node_id": "method:bayesian indirect fourier transform algorithm (bift)", "kind": "method", "name": "Bayesian Indirect Fourier Transform algorithm (BIFT)"}
+{"node_id": "result:more consistent error estimate", "kind": "result", "name": "more consistent error estimate"}
+{"node_id": "system:two copies of the fuslcd", "kind": "system", "name": "two copies of the FUSLCD"}
+{"node_id": "method:10 replica simulations", "kind": "method", "name": "10 replica simulations"}
+{"node_id": "result:χ2 r", "kind": "result", "name": "χ2 r"}
+{"node_id": "software:martini 3", "kind": "software", "name": "Martini 3"}
+{"node_id": "software:code and scripts used for this paper", "kind": "software", "name": "Code and scripts used for this paper"}
+{"node_id": "software:https://github.com/kull-centre/_2023_thomasen_martini", "kind": "software", "name": "https://github.com/KULL-Centre/_2023_Thomasen_Martini"}
+{"node_id": "software:https://doi.org/10.5281/zenodo.11545138", "kind": "software", "name": "https://doi.org/10.5281/zenodo.11545138"}
+{"node_id": "method:target ensembles", "kind": "method", "name": "target ensembles"}
+{"node_id": "method:multiple sub-ensembles", "kind": "method", "name": "multiple sub-ensembles"}
+{"node_id": "method:expanded ensembles", "kind": "method", "name": "expanded ensembles"}
+{"node_id": "software:opes（即时概率增强采样）", "kind": "software", "name": "OPES（即时概率增强采样）"}
+{"node_id": "method:metadynamics", "kind": "method", "name": "metadynamics"}
+{"node_id": "method:collective-variables-based methods", "kind": "method", "name": "collective-variables-based methods"}
+{"node_id": "method:opes", "kind": "method", "name": "OPES"}
+{"node_id": "method:metadynamics-like sampling", "kind": "method", "name": "metadynamics-like sampling"}
+{"node_id": "method:multicanonical", "kind": "method", "name": "multicanonical"}
+{"node_id": "method:multithermal-multibaric", "kind": "method", "name": "multithermal-multibaric"}
+{"node_id": "method:thermodynamic integration", "kind": "method", "name": "thermodynamic integration"}
+{"node_id": "method:enhanced sampling based on an order parameter", "kind": "method", "name": "enhanced sampling based on an order parameter"}
+{"node_id": "method:expanded ensemble target distributions", "kind": "method", "name": "expanded ensemble target distributions"}
+{"node_id": "method:non-weighted expanded targets", "kind": "method", "name": "non-weighted expanded targets"}
+{"node_id": "method:simulation at λ = 0", "kind": "method", "name": "simulation at λ = 0"}
+{"node_id": "method:opes scheme", "kind": "method", "name": "OPES scheme"}
+{"node_id": "threshold:λ=0", "kind": "threshold", "name": "λ=0"}
+{"node_id": "system:reference system u0", "kind": "system", "name": "reference system u0"}
+{"node_id": "result:dimensionless free energy difference", "kind": "result", "name": "dimensionless free energy difference"}
+{"node_id": "method:iterative opes scheme", "kind": "method", "name": "Iterative OPES Scheme"}
+{"node_id": "method:reweighting", "kind": "method", "name": "reweighting"}
+{"node_id": "result:free energy difference ∆f(λ)", "kind": "result", "name": "free energy difference ∆F(λ)"}
+{"node_id": "system:reference unbiased system u0", "kind": "system", "name": "reference unbiased system u0"}
+{"node_id": "system:biased ensemble", "kind": "system", "name": "biased ensemble"}
+{"node_id": "method:iterative scheme", "kind": "method", "name": "iterative scheme"}
+{"node_id": "method:biased simulation", "kind": "method", "name": "biased simulation"}
+{"node_id": "method:on-the-fly reweighting", "kind": "method", "name": "on-the-fly reweighting"}
+{"node_id": "result:estimate of the free energy difference", "kind": "result", "name": "estimate of the free energy difference"}
+{"node_id": "result:reweighted estimate ∆fn(λ)", "kind": "result", "name": "reweighted estimate ∆Fn(λ)"}
+{"node_id": "method:bias vn(x)", "kind": "method", "name": "bias vn(x)"}
+{"node_id": "result:free energy estimate at the nth step", "kind": "result", "name": "free energy estimate at the nth step"}
+{"node_id": "method:procedure", "kind": "method", "name": "procedure"}
+{"node_id": "system:replicas of the system", "kind": "system", "name": "replicas of the system"}
+{"node_id": "method:opes self-consistent procedure", "kind": "method", "name": "OPES self-consistent procedure"}
+{"node_id": "system:expanded en- sembles", "kind": "system", "name": "expanded en- sembles"}
+{"node_id": "method:bias potential", "kind": "method", "name": "bias potential"}
+{"node_id": "method:umbrella sampling reweighting", "kind": "method", "name": "umbrella sampling reweighting"}
+{"node_id": "method:reweighting equation", "kind": "method", "name": "reweighting equation"}
+{"node_id": "method:expanded ensemble", "kind": "method", "name": "expanded ensemble"}
+{"node_id": "system:reduced potential", "kind": "system", "name": "reduced potential"}
+{"node_id": "method:linearly expanded ensembles", "kind": "method", "name": "linearly expanded ensembles"}
+{"node_id": "method:expansion cvs", "kind": "method", "name": "expansion CVs"}
+{"node_id": "method:multicanonical ensemble", "kind": "method", "name": "multicanonical ensemble"}
+{"node_id": "method:linearly expanded ensemble", "kind": "method", "name": "linearly expanded ensemble"}
+{"node_id": "method:canonical simulation", "kind": "method", "name": "canonical simulation"}
+{"node_id": "method:multicanonical linearly expanded ensemble", "kind": "method", "name": "multicanonical linearly expanded ensemble"}
+{"node_id": "method:bias v = v(∆u)", "kind": "method", "name": "bias v = v(∆u)"}
+{"node_id": "result:free energy along λ, ∆f(λ)", "kind": "result", "name": "free energy along λ, ∆F(λ)"}
+{"node_id": "method:our method", "kind": "method", "name": "our method"}
+{"node_id": "result:free energy as a function of temperature, ∆f(β)", "kind": "result", "name": "free energy as a function of temperature, ∆F(β)"}
+{"node_id": "system:temperature- expanded ensemble", "kind": "system", "name": "temperature- expanded ensemble"}
+{"node_id": "method:multicanonical run", "kind": "method", "name": "multicanonical run"}
+{"node_id": "method:well-tempered run biasing the two dihedral angles", "kind": "method", "name": "well-tempered run biasing the two dihedral angles"}
+{"node_id": "system:target distribution", "kind": "system", "name": "target distribution"}
+{"node_id": "method:bias", "kind": "method", "name": "bias"}
+{"node_id": "method:natural cvs", "kind": "method", "name": "natural CVs"}
+{"node_id": "result:∆f(β, p)", "kind": "result", "name": "∆F(β, p)"}
+{"node_id": "method:short unbiased simulation", "kind": "method", "name": "short unbiased simulation"}
+{"node_id": "system:target", "kind": "system", "name": "target"}
+{"node_id": "result:configurational space", "kind": "result", "name": "configurational space"}
+{"node_id": "result:convergence", "kind": "result", "name": "convergence"}
+{"node_id": "system:miniprotein", "kind": "system", "name": "miniprotein"}
+{"node_id": "result:non-trivial phase diagram", "kind": "result", "name": "non-trivial phase diagram"}
+{"node_id": "method:intermediate states uλ(x)", "kind": "method", "name": "intermediate states uλ(x)"}
+{"node_id": "method:linear interpolation", "kind": "method", "name": "linear interpolation"}
+{"node_id": "system:tip4p", "kind": "system", "name": "TIP4P"}
+{"node_id": "method:thermodynamic integration formalism", "kind": "method", "name": "thermodynamic integration formalism"}
+{"node_id": "result:free energy", "kind": "result", "name": "free energy"}
+{"node_id": "method:∆u(x)", "kind": "method", "name": "∆U(x)"}
+{"node_id": "method:ulj(x)", "kind": "method", "name": "ULJ(x)"}
+{"node_id": "method:ut ip 4p (x)", "kind": "method", "name": "UT IP 4P (x)"}
+{"node_id": "method:uniform umbrellas", "kind": "method", "name": "uniform umbrellas"}
+{"node_id": "result:bias", "kind": "result", "name": "bias"}
+{"node_id": "method:multiumbrella", "kind": "method", "name": "multiumbrella"}
+{"node_id": "result:∆fliq→bcc(t, p)", "kind": "result", "name": "∆Fliq→bcc(T, p)"}
+{"node_id": "result:free energy surface", "kind": "result", "name": "free energy surface"}
+{"node_id": "method:cv", "kind": "method", "name": "CV"}
+{"node_id": "result:error bars", "kind": "result", "name": "error bars"}
+{"node_id": "method:weighted block average", "kind": "method", "name": "weighted block average"}
+{"node_id": "method:multithermal-multibaric simulation", "kind": "method", "name": "multithermal-multibaric simulation"}
+{"node_id": "result:quickly converge", "kind": "result", "name": "quickly converge"}
+{"node_id": "method:generalized ensemble", "kind": "method", "name": "generalized ensemble"}
+{"node_id": "method:expanded target distribution p{λ}(x)", "kind": "method", "name": "expanded target distribution p{λ}(x)"}
+{"node_id": "method:well-tempered target", "kind": "method", "name": "well-tempered target"}
+{"node_id": "method:uniform one", "kind": "method", "name": "uniform one"}
+{"node_id": "result:higher neff/n ratio", "kind": "result", "name": "higher neff/n ratio"}
+{"node_id": "result:ergodic sampling", "kind": "result", "name": "ergodic sampling"}
+{"node_id": "method:general framework", "kind": "method", "name": "general framework"}
+{"node_id": "method:enhanced sampling", "kind": "method", "name": "enhanced sampling"}
+{"node_id": "result:temperature-related fluctuations", "kind": "result", "name": "temperature-related fluctuations"}
+{"node_id": "software:opes", "kind": "software", "name": "OPES"}
+{"node_id": "software:plumed enhanced sampling library", "kind": "software", "name": "PLUMED enhanced sampling library"}
+{"node_id": "software:plumed-nest", "kind": "software", "name": "PLUMED-NEST"}
+{"node_id": "software:materials cloud archive", "kind": "software", "name": "Materials Cloud Archive"}
+{"node_id": "method:molecular dynamics", "kind": "method", "name": "molecular dynamics"}
+{"node_id": "result:uncertainty of a given estimate", "kind": "result", "name": "uncertainty of a given estimate"}
+{"node_id": "result:total estimate", "kind": "result", "name": "total estimate"}
+{"node_id": "method:block average procedure", "kind": "method", "name": "block average procedure"}
+{"node_id": "result:unbiased variance between the blocks", "kind": "result", "name": "unbiased variance between the blocks"}
+{"node_id": "result:weighted variance", "kind": "result", "name": "weighted variance"}
+{"node_id": "result:plateau in the error estimate", "kind": "result", "name": "plateau in the error estimate"}
+{"node_id": "system:so3krates", "kind": "system", "name": "SO3KRATES"}
+{"node_id": "method:sparse equivariant representations", "kind": "method", "name": "sparse equivariant representations"}
+{"node_id": "method:self-attention mechanism", "kind": "method", "name": "self-attention mechanism"}
+{"node_id": "result:balance between the conflicting demands of stability and the emergence of new minimum-energy conformations beyond the training data", "kind": "result", "name": "balance between the conflicting demands of stability and the emergence of new minimum-energy conformations beyond the training data"}
+{"node_id": "method:atomistic modeling", "kind": "method", "name": "Atomistic modeling"}
+{"node_id": "method:long-timescale molecular dynamics (md) simulations", "kind": "method", "name": "long-timescale molecular dynamics (MD) simulations"}
+{"node_id": "method:mechanistic force fields (ff)", "kind": "method", "name": "mechanistic force fields (FF)"}
+{"node_id": "method:ab initio electronic structure calculations", "kind": "method", "name": "ab initio electronic structure calculations"}
+{"node_id": "method:machine learning (ml) potentials", "kind": "method", "name": "machine learning (ML) potentials"}
+{"node_id": "method:euclidean self-attention mechanism", "kind": "method", "name": "Euclidean self-attention mechanism"}
+{"node_id": "method:sparse representation for the molecular geometry", "kind": "method", "name": "sparse representation for the molecular geometry"}
+{"node_id": "method:so3krates mpnns", "kind": "method", "name": "SO3KRATES MPNNs"}
+{"node_id": "method:upd", "kind": "method", "name": "UPD"}
+{"node_id": "method:aggregated messages", "kind": "method", "name": "aggregated messages"}
+{"node_id": "method:messages", "kind": "method", "name": "messages"}
+{"node_id": "method:invariant inputs", "kind": "method", "name": "invariant inputs"}
+{"node_id": "method:systematic multipole expansion", "kind": "method", "name": "systematic multipole expansion"}
+{"node_id": "method:message function", "kind": "method", "name": "message function"}
+{"node_id": "system:our approach", "kind": "system", "name": "our approach"}
+{"node_id": "method:atom-wise representations", "kind": "method", "name": "atom-wise representations"}
+{"node_id": "method:a priori separation of both interaction spaces", "kind": "method", "name": "a priori separation of both interaction spaces"}
+{"node_id": "method:overall message calculation", "kind": "method", "name": "overall message calculation"}
+{"node_id": "result:oðl2 max + fþ", "kind": "result", "name": "Oðl2 max + FÞ"}
+{"node_id": "method:euclidean self-attention framework", "kind": "method", "name": "Euclidean self-attention framework"}
+{"node_id": "software:so3krates", "kind": "software", "name": "SO3KRATES"}
+{"node_id": "result:high computational speed and accurate observables from md trajectories can be reconciled", "kind": "result", "name": "high computational speed and accurate observables from MD trajectories can be reconciled"}
+{"node_id": "result:data efficiency", "kind": "result", "name": "data efficiency"}
+{"node_id": "method:long-timescale md simulations", "kind": "method", "name": "Long-timescale MD simulations"}
+{"node_id": "system:molecular systems", "kind": "system", "name": "molecular systems"}
+{"node_id": "method:per-atom feature representations", "kind": "method", "name": "Per-atom feature representations"}
+{"node_id": "method:embedding function", "kind": "method", "name": "embedding function"}
+{"node_id": "method:euclidean variables (ev)", "kind": "method", "name": "Euclidean variables (EV)"}
+{"node_id": "result:equivariant per-atom representation", "kind": "result", "name": "equivariant per-atom representation"}
+{"node_id": "method:so(3) convolution invariants", "kind": "method", "name": "SO(3) Convolution Invariants"}
+{"node_id": "result:convolution output", "kind": "result", "name": "convolution output"}
+{"node_id": "method:llmax l = 0xij,l!0", "kind": "method", "name": "Llmax l = 0xij,l!0"}
+{"node_id": "method:per-degree traces", "kind": "method", "name": "per-degree traces"}
+{"node_id": "result:oðl2 maxþ", "kind": "result", "name": "Oðl2 maxÞ"}
+{"node_id": "method:euclidean transformer block (ectblock)", "kind": "method", "name": "Euclidean transformer block (ECTBLOCK)"}
+{"node_id": "method:euclidean self-attention", "kind": "method", "name": "Euclidean self-attention"}
+{"node_id": "method:euclidean attention block", "kind": "method", "name": "Euclidean attention block"}
+{"node_id": "result:attended features", "kind": "result", "name": "attended features"}
+{"node_id": "method:attention coefficients", "kind": "method", "name": "attention coefficients"}
+{"node_id": "method:equivariant attention operation", "kind": "method", "name": "equivariant attention operation"}
+{"node_id": "method:contraction function", "kind": "method", "name": "contraction function"}
+{"node_id": "result:f-dimensional filter vector", "kind": "result", "name": "F-dimensional filter vector"}
+{"node_id": "method:interaction block (iblock)", "kind": "method", "name": "Interaction Block (IBLOCK)"}
+{"node_id": "method:singled layered mlp", "kind": "method", "name": "singled layered MLP"}
+{"node_id": "result:instability", "kind": "result", "name": "instability"}
+{"node_id": "method:simulations", "kind": "method", "name": "simulations"}
+{"node_id": "software:adam90 optimizer", "kind": "software", "name": "ADAM90 optimizer"}
+{"node_id": "threshold:η = 10−3", "kind": "threshold", "name": "η = 10−3"}
+{"node_id": "threshold:β = 0.99", "kind": "threshold", "name": "β = 0.99"}
+{"node_id": "system:all presented models", "kind": "system", "name": "All presented models"}
+{"node_id": "threshold:bs=1", "kind": "threshold", "name": "Bs=1"}
+{"node_id": "threshold:bs=10", "kind": "threshold", "name": "Bs=10"}
+{"node_id": "result:less than 12 h", "kind": "result", "name": "less than 12 h"}
+{"node_id": "software:nvidia a100 gpu", "kind": "software", "name": "NVIDIA A100 GPU"}
+{"node_id": "threshold:311 k parameters", "kind": "threshold", "name": "311 k parameters"}
+{"node_id": "method:model training", "kind": "method", "name": "model training"}
+{"node_id": "system:md17", "kind": "system", "name": "MD17"}
+{"node_id": "system:md22", "kind": "system", "name": "MD22"}
+{"node_id": "method:stability experiments", "kind": "method", "name": "stability experiments"}
+{"node_id": "system:li3po4", "kind": "system", "name": "Li3PO4"}
+{"node_id": "system:chignolin", "kind": "system", "name": "Chignolin"}
+{"node_id": "method:electric fields", "kind": "method", "name": "electric fields"}
+{"node_id": "result:selectivities in catalysis", "kind": "result", "name": "selectivities in catalysis"}
+{"node_id": "method:perturbed neural network potential (pnnp)", "kind": "method", "name": "Perturbed Neural Network Potential (PNNP)"}
+{"node_id": "system:atomistic system", "kind": "system", "name": "atomistic system"}
+{"node_id": "result:field-dependent ir spectra", "kind": "result", "name": "field-dependent IR spectra"}
+{"node_id": "method:autocorrelation function of _m", "kind": "method", "name": "autocorrelation function of _M"}
+{"node_id": "method:pnnp trajectories", "kind": "method", "name": "PNNP trajectories"}
+{"node_id": "method:time-integration", "kind": "method", "name": "Time-integration"}
+{"node_id": "result:total dipole moment of the cell", "kind": "result", "name": "total dipole moment of the cell"}
+{"node_id": "method:polarization in eq. (6)", "kind": "method", "name": "polarization in Eq. (6)"}
+{"node_id": "result:dielectric constant", "kind": "result", "name": "dielectric constant"}
+{"node_id": "result:capacitance", "kind": "result", "name": "capacitance"}
+{"node_id": "result:ionic conductivity", "kind": "result", "name": "ionic conductivity"}
+{"node_id": "method:pnnp", "kind": "method", "name": "PNNP"}
+{"node_id": "method:aimd", "kind": "method", "name": "AIMD"}
+{"node_id": "threshold:τ=6.6 ps−1", "kind": "threshold", "name": "τ=6.6 ps−1"}
+{"node_id": "result:r2 = 0.99", "kind": "result", "name": "R2 = 0.99"}
+{"node_id": "result:60∘", "kind": "result", "name": "60∘"}
+{"node_id": "result:61∘", "kind": "result", "name": "61∘"}
+{"node_id": "method:pnnp md", "kind": "method", "name": "PNNP MD"}
+{"node_id": "result:dipolar response dynamics", "kind": "result", "name": "dipolar response dynamics"}
+{"node_id": "result:electric field- dependent ir spectra", "kind": "result", "name": "electric field- dependent IR spectra"}
+{"node_id": "method:electronic structure calculations", "kind": "method", "name": "Electronic structure calculations"}
+{"node_id": "software:cp2k78 version 2023.1", "kind": "software", "name": "cp2k78 version 2023.1"}
+{"node_id": "software:quickstep module79", "kind": "software", "name": "quickstep module79"}
+{"node_id": "method:rpbe functional", "kind": "method", "name": "RPBE functional"}
+{"node_id": "software:libxc package80", "kind": "software", "name": "libxc package80"}
+{"node_id": "method:d3 dispersion corrections81", "kind": "method", "name": "D3 dispersion corrections81"}
+{"node_id": "method:mixed gaussian orbital/plane wave (gpw) basis set82", "kind": "method", "name": "mixed Gaussian orbital/plane wave (GPW) basis set82"}
+{"node_id": "software:pnnp", "kind": "software", "name": "PNNP"}
+{"node_id": "method:acoustic sum rule", "kind": "method", "name": "acoustic sum rule"}
+{"node_id": "result:charge conservation", "kind": "result", "name": "charge conservation"}
+{"node_id": "method:calculating the sum of every component divided by the number of atoms", "kind": "method", "name": "calculating the sum of every component divided by the number of atoms"}
+{"node_id": "method:distributing any small excess evenly across all atoms in the system", "kind": "method", "name": "distributing any small excess evenly across all atoms in the system"}
+{"node_id": "result:source figure data", "kind": "result", "name": "source figure data"}
+{"node_id": "result:supplementary data", "kind": "result", "name": "supplementary data"}
+{"node_id": "software:figshare", "kind": "software", "name": "figshare"}
+{"node_id": "system:field simulations", "kind": "system", "name": "field simulations"}
+{"node_id": "software:cp2k-2023.1", "kind": "software", "name": "cp2k-2023.1"}
+{"node_id": "method:atomic polar tensor neural network", "kind": "method", "name": "atomic polar tensor neural network"}
+{"node_id": "software:n2p2", "kind": "software", "name": "n2p2"}
+{"node_id": "method:committee neural networks", "kind": "method", "name": "committee neural networks"}
+{"node_id": "system:apo structures", "kind": "system", "name": "apo structures"}
+{"node_id": "system:complex structures", "kind": "system", "name": "complex structures"}
+{"node_id": "result:active site changes only little upon ligand binding and from one enzyme to another", "kind": "result", "name": "active site changes only little upon ligand binding and from one enzyme to another"}
+{"node_id": "system:psalg7c", "kind": "system", "name": "PsAlg7C"}
+{"node_id": "system:pentam", "kind": "system", "name": "PentaM"}
+{"node_id": "method:neutron diffraction", "kind": "method", "name": "neutron diffraction"}
+{"node_id": "threshold:resolution=2.15 å", "kind": "threshold", "name": "resolution=2.15 Å"}
+{"node_id": "system:psalg7a-y223f", "kind": "system", "name": "PsAlg7A-Y223F"}
+{"node_id": "system:hexam", "kind": "system", "name": "HexaM"}
+{"node_id": "method:molecular dynamics (md) simula- tions", "kind": "method", "name": "molecular dynamics (MD) simula- tions"}
+{"node_id": "system:psalg7a", "kind": "system", "name": "PsAlg7A"}
+{"node_id": "system:pl7", "kind": "system", "name": "PL7"}
+{"node_id": "result:concerted (one-step) reaction", "kind": "result", "name": "concerted (one-step) reaction"}
+{"node_id": "result:concerted but asynchronous reaction", "kind": "result", "name": "concerted but asynchronous reaction"}
+{"node_id": "software:autoproc63", "kind": "software", "name": "autoPROC63"}
+{"node_id": "software:edna64", "kind": "software", "name": "EDNA64"}
+{"node_id": "system:p1", "kind": "system", "name": "P1"}
+{"node_id": "system:p1211", "kind": "system", "name": "P1211"}
+{"node_id": "system:p212121", "kind": "system", "name": "P212121"}
+{"node_id": "system:c121", "kind": "system", "name": "C121"}
+{"node_id": "software:pymol v. 2.5.4 (schrödinger)", "kind": "software", "name": "PyMOL v. 2.5.4 (Schrödinger)"}
+{"node_id": "system:hydrogen bonds", "kind": "system", "name": "hydrogen bonds"}
+{"node_id": "method:dft", "kind": "method", "name": "DFT"}
+{"node_id": "method:force mapping", "kind": "method", "name": "force mapping"}
+{"node_id": "method:accelerated bayesian active learning with mapped gaussian processes", "kind": "method", "name": "Accelerated Bayesian Active Learning with Mapped Gaussian Processes"}
+{"node_id": "method:md simulation", "kind": "method", "name": "MD simulation"}
+{"node_id": "method:gp regression model", "kind": "method", "name": "GP regression model"}
+{"node_id": "method:first principles calculation", "kind": "method", "name": "first principles calculation"}
+{"node_id": "result:accurate estimate of the forces", "kind": "result", "name": "accurate estimate of the forces"}
+{"node_id": "result:uncertainties of the predictions", "kind": "result", "name": "uncertainties of the predictions"}
+{"node_id": "method:bal", "kind": "method", "name": "BAL"}
+{"node_id": "method:gp model", "kind": "method", "name": "GP model"}
+{"node_id": "method:automatic training of models for atomic forces", "kind": "method", "name": "automatic training of models for atomic forces"}
+{"node_id": "result:accuracy increases with time", "kind": "result", "name": "accuracy increases with time"}
+{"node_id": "method:mapped on-the-fly workflow", "kind": "method", "name": "mapped on-the-fly workflow"}
+{"node_id": "system:stanene", "kind": "system", "name": "stanene"}
+{"node_id": "method:accurate potential", "kind": "method", "name": "accurate potential"}
+{"node_id": "method:mgp method", "kind": "method", "name": "MGP method"}
+{"node_id": "result:2d melting process", "kind": "result", "name": "2D melting process"}
+{"node_id": "result:transformation processes", "kind": "result", "name": "transformation processes"}
+{"node_id": "method:mgp bff", "kind": "method", "name": "MGP BFF"}
+{"node_id": "method:bal loop", "kind": "method", "name": "BAL loop"}
+{"node_id": "result:force field for stanene", "kind": "result", "name": "force field for stanene"}
+{"node_id": "method:mgp model", "kind": "method", "name": "MGP model"}
+{"node_id": "software:ovito", "kind": "software", "name": "OVITO"}
+{"node_id": "method:hierarchical active learning scheme", "kind": "method", "name": "hierarchical active learning scheme"}
+{"node_id": "method:mgp", "kind": "method", "name": "MGP"}
+{"node_id": "method:batching approach", "kind": "method", "name": "batching approach"}
+{"node_id": "result:mapped uncertainties", "kind": "result", "name": "mapped uncertainties"}
+{"node_id": "system:crystal", "kind": "system", "name": "crystal"}
+{"node_id": "system:transition state", "kind": "system", "name": "transition state"}
+{"node_id": "system:disordered phase", "kind": "system", "name": "disordered phase"}
+{"node_id": "method:dft calculations", "kind": "method", "name": "DFT calculations"}
+{"node_id": "method:gp", "kind": "method", "name": "GP"}
+{"node_id": "method:bff", "kind": "method", "name": "BFF"}
+{"node_id": "result:phase transition begins with the appearance of defects and the consequent nucleation and growth of the disordered phase that eventually transforms the structure", "kind": "result", "name": "phase transition begins with the appearance of defects and the consequent nucleation and growth of the disordered phase that eventually transforms the structure"}
+{"node_id": "result:nucleation and growth of the disordered phase", "kind": "result", "name": "nucleation and growth of the disordered phase"}
+{"node_id": "threshold:temperature=below 200k", "kind": "threshold", "name": "temperature=below 200K"}
+{"node_id": "threshold:temperature=above 500k", "kind": "threshold", "name": "temperature=above 500K"}
+{"node_id": "software:mgp bff", "kind": "software", "name": "MGP BFF"}
+{"node_id": "software:mgp", "kind": "software", "name": "MGP"}
+{"node_id": "method:bffs", "kind": "method", "name": "BFFs"}
+{"node_id": "threshold:md frame size=2048 atoms", "kind": "threshold", "name": "MD frame size=2048 atoms"}
+{"node_id": "system:bff", "kind": "system", "name": "BFF"}
+{"node_id": "system:atomic configuration", "kind": "system", "name": "atomic configuration"}
+{"node_id": "system:single species case", "kind": "system", "name": "single species case"}
+{"node_id": "system:multi-component case", "kind": "system", "name": "multi-component case"}
+{"node_id": "method:supplementary method 1", "kind": "method", "name": "Supplementary Method 1"}
+{"node_id": "method:equivariant force-force kernel function", "kind": "method", "name": "equivariant force-force kernel function"}
+{"node_id": "method:n-body energy kernel function", "kind": "method", "name": "n-body energy kernel function"}
+{"node_id": "method:quadratic cutoff function", "kind": "method", "name": "quadratic cutoff function"}
+{"node_id": "method:mapped force field", "kind": "method", "name": "Mapped Force Field"}
+{"node_id": "method:n-body atomic treatment", "kind": "method", "name": "n-body atomic treatment"}
+{"node_id": "result:final prediction", "kind": "result", "name": "final prediction"}
+{"node_id": "method:kernel definition (eq.6)", "kind": "method", "name": "kernel definition (Eq.6)"}
+{"node_id": "result:force prediction", "kind": "result", "name": "force prediction"}
+{"node_id": "result:variance", "kind": "result", "name": "variance"}
+{"node_id": "method:prediction", "kind": "method", "name": "prediction"}
+{"node_id": "result:force of local environ- ment ρ", "kind": "result", "name": "force of local environ- ment ρ"}
+{"node_id": "method:mapped variance field", "kind": "method", "name": "Mapped Variance Field"}
+{"node_id": "method:bayesian active learning", "kind": "method", "name": "Bayesian active learning"}
+{"node_id": "method:efficient evaluation of the variance", "kind": "method", "name": "efficient evaluation of the variance"}
+{"node_id": "method:accurate yet efficient approximate mapping field for the variance", "kind": "method", "name": "accurate yet efficient approximate mapping field for the variance"}
+{"node_id": "method:mapping of the variance weight field", "kind": "method", "name": "mapping of the variance weight field"}
+{"node_id": "method:variance prediction", "kind": "method", "name": "variance prediction"}
+{"node_id": "method:dimension reduction approach", "kind": "method", "name": "dimension reduction approach"}
+{"node_id": "result:the cost of variance prediction depends only on the rank of our dimension reduction approach, and is independent of the training data set size", "kind": "result", "name": "the cost of variance prediction depends only on the rank of our dimension reduction approach, and is independent of the training data set size"}
+{"node_id": "method:3nt spline functions", "kind": "method", "name": "3NT spline functions"}
+{"node_id": "system:3nt components", "kind": "system", "name": "3NT components"}
+{"node_id": "result:number of spline functions needed grows with the training set size", "kind": "result", "name": "number of spline functions needed grows with the training set size"}
+{"node_id": "method:mapping of ψ(n) s", "kind": "method", "name": "mapping of ψ(n) s"}
+{"node_id": "method:pca", "kind": "method", "name": "PCA"}
+{"node_id": "method:singular value decomposition (svd)", "kind": "method", "name": "singular value decomposition (SVD)"}
+{"node_id": "method:dimensionality reduction", "kind": "method", "name": "dimensionality reduction"}
+{"node_id": "result:low-rank approximation", "kind": "result", "name": "low-rank approximation"}
+{"node_id": "method:spline interpolation", "kind": "method", "name": "spline interpolation"}
+{"node_id": "result:convergence of the accuracy of mapped forces and uncertainty", "kind": "result", "name": "convergence of the accuracy of mapped forces and uncertainty"}
+{"node_id": "system:materials cloud archive", "kind": "system", "name": "Materials Cloud Archive"}
+{"node_id": "method:mapped bayesian active learning", "kind": "method", "name": "mapped Bayesian active learning"}
+{"node_id": "software:flare", "kind": "software", "name": "FLARE"}
+{"node_id": "software:stanene_flare", "kind": "software", "name": "Stanene_FLARE"}
+{"node_id": "method:stanene force field", "kind": "method", "name": "stanene force field"}
+{"node_id": "method:bfgs algorithm", "kind": "method", "name": "BFGS algorithm"}
+{"node_id": "method:1-d and 3-d cubic spline functions", "kind": "method", "name": "1-D and 3-D cubic spline functions"}
+{"node_id": "software:interpolation.py", "kind": "software", "name": "interpolation.py"}
+{"node_id": "result:videos of the phase transformation process", "kind": "result", "name": "videos of the phase transformation process"}
+{"node_id": "method:original gp", "kind": "method", "name": "original GP"}
+{"node_id": "method:present mapping scheme for both forces and uncertainties", "kind": "method", "name": "present mapping scheme for both forces and uncertainties"}
+{"node_id": "result:prediction cost scales linearly with respect to the training data set size", "kind": "result", "name": "prediction cost scales linearly with respect to the training data set size"}
+{"node_id": "result:constant scaling of computational cost at prediction", "kind": "result", "name": "constant scaling of computational cost at prediction"}
+{"node_id": "result:eliminated the main computational bottleneck of the full gp model", "kind": "result", "name": "eliminated the main computational bottleneck of the full GP model"}
+{"node_id": "method:linear or nonlinear transformations", "kind": "method", "name": "linear or nonlinear transformations"}
+{"node_id": "method:nonlinear dimensionality reduction", "kind": "method", "name": "nonlinear dimensionality reduction"}
+{"node_id": "method:deep neural networks (nns)", "kind": "method", "name": "deep neural networks (NNs)"}
+{"node_id": "result:parametric embeddings", "kind": "result", "name": "parametric embeddings"}
+{"node_id": "system:molecular system", "kind": "system", "name": "molecular system"}
+{"node_id": "method:md or monte carlo simulations", "kind": "method", "name": "MD or Monte Carlo simulations"}
+{"node_id": "method:cv-based enhanced sampling methods", "kind": "method", "name": "CV-based enhanced sampling methods"}
+{"node_id": "method:cvs", "kind": "method", "name": "CVs"}
+{"node_id": "method:external bias potential v(s(r))", "kind": "method", "name": "external bias potential V(s(R))"}
+{"node_id": "result:biased distribution", "kind": "result", "name": "biased distribution"}
+{"node_id": "method:cv-based methods", "kind": "method", "name": "CV-based methods"}
+{"node_id": "method:wt-metad", "kind": "method", "name": "WT-MetaD"}
+{"node_id": "method:mrse", "kind": "method", "name": "MRSE"}
+{"node_id": "method:cv- based enhanced sampling approach", "kind": "method", "name": "CV- based enhanced sampling approach"}
+{"node_id": "system:cvs", "kind": "system", "name": "CVs"}
+{"node_id": "result:well-tempered distribution", "kind": "result", "name": "well-tempered distribution"}
+{"node_id": "method:loss function", "kind": "method", "name": "loss function"}
+{"node_id": "method:pairwise probability distributions", "kind": "method", "name": "pairwise probability distributions"}
+{"node_id": "method:reweighted gaussian kernel", "kind": "method", "name": "reweighted Gaussian kernel"}
+{"node_id": "method:enhanced sampling simulation", "kind": "method", "name": "enhanced sampling simulation"}
+{"node_id": "method:multiscale feature pairwise probability distribution m", "kind": "method", "name": "multiscale feature pairwise probability distribution M"}
+{"node_id": "method:reweighted feature probability distribution", "kind": "method", "name": "Reweighted Feature Probability Distribution"}
+{"node_id": "result:hv(xi)", "kind": "result", "name": "HV(xi)"}
+{"node_id": "method:r(xi, xj)", "kind": "method", "name": "r(xi, xj)"}
+{"node_id": "system:unbiased simulation", "kind": "system", "name": "unbiased simulation"}
+{"node_id": "threshold:r(xi, xj) ≡1", "kind": "threshold", "name": "r(xi, xj) ≡1"}
+{"node_id": "result:correction term hv(xi) vanishes", "kind": "result", "name": "correction term HV(xi) vanishes"}
+{"node_id": "method:sne", "kind": "method", "name": "SNE"}
+{"node_id": "result:crowding problem", "kind": "result", "name": "crowding problem"}
+{"node_id": "system:metastable states", "kind": "system", "name": "metastable states"}
+{"node_id": "method:training procedure", "kind": "method", "name": "training procedure"}
+{"node_id": "method:kl divergence", "kind": "method", "name": "KL divergence"}
+{"node_id": "method:loss function l", "kind": "method", "name": "loss function L"}
+{"node_id": "method:parametric embedding function fθ(x)", "kind": "method", "name": "parametric embedding function fθ(x)"}
+{"node_id": "method:deep nn", "kind": "method", "name": "deep NN"}
+{"node_id": "method:parametric nn embedding function", "kind": "method", "name": "parametric NN embedding function"}
+{"node_id": "method:mrse method", "kind": "method", "name": "MRSE method"}
+{"node_id": "method:weight-tempered random sampling landmark selection method", "kind": "method", "name": "weight-tempered random sampling landmark selection method"}
+{"node_id": "software:lowlearner", "kind": "software", "name": "LowLearner"}
+{"node_id": "software:enhanced sampling plugin", "kind": "software", "name": "enhanced sampling plugin"}
+{"node_id": "system:zenodo", "kind": "system", "name": "Zenodo"}
+{"node_id": "system:plumed nest", "kind": "system", "name": "PLUMED NEST"}
+{"node_id": "software:libtorch", "kind": "software", "name": "LibTorch"}
+{"node_id": "system:alanine dipeptide (ace-ala-nme) simulations", "kind": "system", "name": "alanine dipeptide (Ace-Ala-Nme) simulations"}
+{"node_id": "software:gromacs 2019.2", "kind": "software", "name": "GROMACS 2019.2"}
+{"node_id": "software:plumed plugin", "kind": "software", "name": "PLUMED plugin"}
+{"node_id": "method:embeddings", "kind": "method", "name": "embeddings"}
+{"node_id": "result:21 distances", "kind": "result", "name": "21 distances"}
+{"node_id": "system:alanine tetrapeptide (ace-ala3-nme)", "kind": "system", "name": "alanine tetrapeptide (Ace-Ala3-Nme)"}
+{"node_id": "method:reweighted feature pairwise probability distribution", "kind": "method", "name": "reweighted feature pairwise probability distribution"}
+{"node_id": "result:visual quality of the embeddings", "kind": "result", "name": "visual quality of the embeddings"}
+{"node_id": "system:complex systems", "kind": "system", "name": "complex systems"}
+{"node_id": "result:distances between metastable states", "kind": "result", "name": "distances between metastable states"}
+{"node_id": "system:biased simulation", "kind": "system", "name": "biased simulation"}
+{"node_id": "system:zeolites", "kind": "system", "name": "zeolites"}
+{"node_id": "system:microporous aluminosilicates", "kind": "system", "name": "microporous aluminosilicates"}
+{"node_id": "method:thermal energy storage", "kind": "method", "name": "thermal energy storage"}
+{"node_id": "method:gas separation", "kind": "method", "name": "gas separation"}
+{"node_id": "method:water purification", "kind": "method", "name": "water purification"}
+{"node_id": "method:heterogeneous catalysis", "kind": "method", "name": "heterogeneous catalysis"}
+{"node_id": "method:reactive global neural network potentials (nnp)", "kind": "method", "name": "reactive global neural network potentials (NNP)"}
+{"node_id": "system:bas zeolites", "kind": "system", "name": "BAS zeolites"}
+{"node_id": "method:general nnp model", "kind": "method", "name": "general NNP model"}
+{"node_id": "system:water-loaded bas zeolitic systems", "kind": "system", "name": "water-loaded BAS zeolitic systems"}
+{"node_id": "method:metagga dft", "kind": "method", "name": "metaGGA DFT"}
+{"node_id": "result:several orders of magnitude speedup", "kind": "result", "name": "several orders of magnitude speedup"}
+{"node_id": "method:baseline nnp model", "kind": "method", "name": "baseline NNP model"}
+{"node_id": "system:industrial application", "kind": "system", "name": "industrial application"}
+{"node_id": "system:data-efficient rotationally equivariant nnp architectures", "kind": "system", "name": "data-efficient rotationally equivariant NNP architectures"}
+{"node_id": "system:clusters", "kind": "system", "name": "clusters"}
+{"node_id": "method:constant volume conditions", "kind": "method", "name": "constant volume conditions"}
+{"node_id": "method:unit cell", "kind": "method", "name": "unit cell"}
+{"node_id": "method:210 lattice deformations", "kind": "method", "name": "210 lattice deformations"}
+{"node_id": "threshold:distance=1 nm", "kind": "threshold", "name": "distance=1 nm"}
+{"node_id": "system:ice ii", "kind": "system", "name": "Ice II"}
+{"node_id": "system:ice ih", "kind": "system", "name": "Ice Ih"}
+{"node_id": "method:nnp level simulations", "kind": "method", "name": "NNP level simulations"}
+{"node_id": "software:schnetpack107", "kind": "software", "name": "SchNetPack107"}
+{"node_id": "method:neural network potentials (nnp and δnnp model)", "kind": "method", "name": "Neural Network Potentials (NNP and ΔNNP model)"}
+{"node_id": "method:nnp", "kind": "method", "name": "NNP"}
+{"node_id": "method:δnnp model", "kind": "method", "name": "ΔNNP model"}
+{"node_id": "method:reaxff", "kind": "method", "name": "ReaxFF"}
+{"node_id": "method:scan+d3(bj)", "kind": "method", "name": "SCAN+D3(BJ)"}
+{"node_id": "method:ωb97x-d3(bj)", "kind": "method", "name": "ωB97X-D3(BJ)"}
+{"node_id": "software:zenodo repository", "kind": "software", "name": "Zenodo repository"}
+{"node_id": "software:python package", "kind": "software", "name": "python package"}
+{"node_id": "method:variational autoencoders", "kind": "method", "name": "variational autoencoders"}
+{"node_id": "software:modified plumed library", "kind": "software", "name": "modified PLUMED library"}
+{"node_id": "method:ml- based collective variables", "kind": "method", "name": "ML- based collective variables"}
+{"node_id": "system:charge-transfer insulators", "kind": "system", "name": "charge-transfer insulators"}
+{"node_id": "system:transition-metal (tm) complexes", "kind": "system", "name": "transition-metal (TM) complexes"}
+{"node_id": "method:critical analysis", "kind": "method", "name": "critical analysis"}
+{"node_id": "method:shell-averaged hubbard u corrections", "kind": "method", "name": "shell-averaged Hubbard U corrections"}
+{"node_id": "method:correction of all magnetic quantum orbitals within a given shell", "kind": "method", "name": "correction of all magnetic quantum orbitals within a given shell"}
+{"node_id": "method:same scalar u parameter", "kind": "method", "name": "same scalar U parameter"}
+{"node_id": "result:simplistic approximation", "kind": "result", "name": "simplistic approximation"}
+{"node_id": "method:dft+u calculations", "kind": "method", "name": "DFT+U calculations"}
+{"node_id": "method:shell-averaged ap- proximation", "kind": "method", "name": "shell-averaged ap- proximation"}
+{"node_id": "method:dft+u energy functional", "kind": "method", "name": "DFT+U energy functional"}
+{"node_id": "method:lr-cdft approach", "kind": "method", "name": "LR-cDFT approach"}
+{"node_id": "method:generalized, orbital-resolved forms", "kind": "method", "name": "generalized, orbital-resolved forms"}
+{"node_id": "method:orbital-resolved (on-site) hubbard u", "kind": "method", "name": "orbital-resolved (on-site) Hubbard U"}
+{"node_id": "method:hubbard corrections", "kind": "method", "name": "Hubbard corrections"}
+{"node_id": "threshold:u i i = 0", "kind": "threshold", "name": "U I i = 0"}
+{"node_id": "method:projector function", "kind": "method", "name": "projector function"}
+{"node_id": "system:target manifold", "kind": "system", "name": "target manifold"}
+{"node_id": "result:occupation eigenvalues λiσ i", "kind": "result", "name": "occupation eigenvalues λIσ i"}
+{"node_id": "result:corrective hubbard energy", "kind": "result", "name": "corrective Hubbard energy"}
+{"node_id": "method:lr-cdft", "kind": "method", "name": "LR-cDFT"}
+{"node_id": "result:values around 0.2 v", "kind": "result", "name": "values around 0.2 V"}
+{"node_id": "method:accurate quantum-mechanical description", "kind": "method", "name": "accurate quantum-mechanical description"}
+{"node_id": "system:pyrite’s ground state", "kind": "system", "name": "pyrite’s ground state"}
+{"node_id": "threshold:u = 2.0 ev", "kind": "threshold", "name": "U = 2.0 eV"}
+{"node_id": "method:paw projectors", "kind": "method", "name": "PAW projectors"}
+{"node_id": "method:shell-averaged u corrections", "kind": "method", "name": "shell-averaged U corrections"}
+{"node_id": "result:equilibrium properties", "kind": "result", "name": "equilibrium properties"}
+{"node_id": "method:dft+u", "kind": "method", "name": "DFT+U"}
+{"node_id": "result:band gaps", "kind": "result", "name": "band gaps"}
+{"node_id": "method:uncorrected functional", "kind": "method", "name": "uncorrected functional"}
+{"node_id": "method:hubbard manifold", "kind": "method", "name": "Hubbard manifold"}
+{"node_id": "method:orbital-resolved dft+u approach", "kind": "method", "name": "orbital-resolved DFT+U approach"}
+{"node_id": "system:ls states", "kind": "system", "name": "LS states"}
+{"node_id": "result:adiabatic spin energy differences", "kind": "result", "name": "adiabatic spin energy differences"}
+{"node_id": "result:mean absolute error (mae)", "kind": "result", "name": "mean absolute error (MAE)"}
+{"node_id": "method:different corrections", "kind": "method", "name": "different corrections"}
+{"node_id": "method:orbital-resolved u", "kind": "method", "name": "orbital-resolved U"}
+{"node_id": "method:shell-averaged approach", "kind": "method", "name": "shell-averaged approach"}
+{"node_id": "result:good performance", "kind": "result", "name": "good performance"}
+{"node_id": "method:explicit approach", "kind": "method", "name": "explicit approach"}
+{"node_id": "method:here-presented scheme", "kind": "method", "name": "here-presented scheme"}
+{"node_id": "method:intra-manifold screening effects", "kind": "method", "name": "intra-manifold screening effects"}
+{"node_id": "system:first manifold", "kind": "system", "name": "first manifold"}
+{"node_id": "system:t2g orbitals", "kind": "system", "name": "t2g orbitals"}
+{"node_id": "system:localized mn-d states", "kind": "system", "name": "localized Mn-d states"}
+{"node_id": "result:mn-o underbinding", "kind": "result", "name": "Mn-O underbinding"}
+{"node_id": "method:applying corrections to the mn-eg states", "kind": "method", "name": "applying corrections to the Mn-eg states"}
+{"node_id": "system:mn-eg states", "kind": "system", "name": "Mn-eg states"}
+{"node_id": "result:neither required nor useful", "kind": "result", "name": "neither required nor useful"}
+{"node_id": "method:orbital-resolved dft+u+v", "kind": "method", "name": "orbital-resolved DFT+U+V"}
+{"node_id": "method:shell-averaged form of u", "kind": "method", "name": "shell-averaged form of U"}
+{"node_id": "result:orbital-resolved inter-site v parameters", "kind": "result", "name": "orbital-resolved inter-site V parameters"}
+{"node_id": "method:generalized lr-cdft approach", "kind": "method", "name": "generalized LR-cDFT approach"}
+{"node_id": "method:simplified approach", "kind": "method", "name": "simplified approach"}
+{"node_id": "method:hubbard v correction", "kind": "method", "name": "Hubbard V correction"}
+{"node_id": "method:hund’s j corrections", "kind": "method", "name": "Hund’s J corrections"}
+{"node_id": "method:unlike-spin terms", "kind": "method", "name": "unlike-spin terms"}
+{"node_id": "result:fractional spin error", "kind": "result", "name": "fractional spin error"}
+{"node_id": "system:systems characterized by significant magnetic coupling", "kind": "system", "name": "systems characterized by significant magnetic coupling"}
+{"node_id": "method:orbital-resolved formulation", "kind": "method", "name": "orbital-resolved formulation"}
+{"node_id": "method:atomic-like orbitals", "kind": "method", "name": "atomic-like orbitals"}
+{"node_id": "method:hubbard projectors", "kind": "method", "name": "Hubbard projectors"}
+{"node_id": "method:orbital-resolved approach", "kind": "method", "name": "orbital-resolved approach"}
+{"node_id": "result:ad-hoc solution", "kind": "result", "name": "ad-hoc solution"}
+{"node_id": "method:on-site corrections", "kind": "method", "name": "on-site corrections"}
+{"node_id": "system:covalently bonded systems", "kind": "system", "name": "covalently bonded systems"}
+{"node_id": "system:pyrite", "kind": "system", "name": "pyrite"}
+{"node_id": "result:shifts of vbm and cbm ks eigenvalues", "kind": "result", "name": "Shifts of VBM and CBM KS eigenvalues"}
+{"node_id": "software:pfp", "kind": "software", "name": "PFP"}
+{"node_id": "result:lithium diffusion in lifeso4f", "kind": "result", "name": "lithium diffusion in LiFeSO4F"}
+{"node_id": "result:molecular adsorption in metal-organic frameworks", "kind": "result", "name": "molecular adsorption in metal-organic frameworks"}
+{"node_id": "result:order–disorder transition of cu-au alloys", "kind": "result", "name": "order–disorder transition of Cu-Au alloys"}
+{"node_id": "result:material discovery for a fischer–tropsch catalyst", "kind": "result", "name": "material discovery for a Fischer–Tropsch catalyst"}
+{"node_id": "system:metal-organic framework", "kind": "system", "name": "metal-organic framework"}
+{"node_id": "method:pfp", "kind": "method", "name": "PFP"}
+{"node_id": "system:btc", "kind": "system", "name": "BTC"}
+{"node_id": "system:copper-oxide node", "kind": "system", "name": "copper-oxide node"}
+{"node_id": "result:mean binding energy of a water molecule", "kind": "result", "name": "mean binding energy of a water molecule"}
+{"node_id": "system:cuau3", "kind": "system", "name": "CuAu3"}
+{"node_id": "system:cuau", "kind": "system", "name": "CuAu"}
+{"node_id": "system:cu3au", "kind": "system", "name": "Cu3Au"}
+{"node_id": "result:transition temperatures", "kind": "result", "name": "transition temperatures"}
+{"node_id": "threshold:transition temperature=440–480 k", "kind": "threshold", "name": "transition temperature=440–480 K"}
+{"node_id": "threshold:transition temperature=670–700 k", "kind": "threshold", "name": "transition temperature=670–700 K"}
+{"node_id": "threshold:transition temperature=660–670 k", "kind": "threshold", "name": "transition temperature=660–670 K"}
+{"node_id": "result:energy of the system", "kind": "result", "name": "energy of the system"}
+{"node_id": "result:atomic forces", "kind": "result", "name": "atomic forces"}
+{"node_id": "result:atomic charges", "kind": "result", "name": "atomic charges"}
+{"node_id": "system:pfp", "kind": "system", "name": "PFP"}
+{"node_id": "system:teanet60", "kind": "system", "name": "TeaNet60"}
+{"node_id": "system:pfp dataset", "kind": "system", "name": "PFP dataset"}
+{"node_id": "software:teanet architecture", "kind": "software", "name": "TeaNet architecture"}
+{"node_id": "method:morse-style two-body potential term", "kind": "method", "name": "Morse-style two-body potential term"}
+{"node_id": "result:short-range repulsion effect", "kind": "result", "name": "short-range repulsion effect"}
+{"node_id": "method:calculation mode", "kind": "method", "name": "calculation mode"}
+{"node_id": "result:total energy", "kind": "result", "name": "total energy"}
+{"node_id": "method:charge equilibrium method", "kind": "method", "name": "charge equilibrium method"}
+{"node_id": "method:gnn", "kind": "method", "name": "GNN"}
+{"node_id": "result:output charges", "kind": "result", "name": "output charges"}
+{"node_id": "result:learned properties", "kind": "result", "name": "learned properties"}
+{"node_id": "system:micropores of mofs", "kind": "system", "name": "micropores of MOFs"}
+{"node_id": "method:co-catalysed hydroformylation of olefins without directing groups", "kind": "method", "name": "Co-catalysed hydroformylation of olefins without directing groups"}
+{"node_id": "result:high branched selectivity", "kind": "result", "name": "high branched selectivity"}
+{"node_id": "system:p-mofs", "kind": "system", "name": "P-MOFs"}
+{"node_id": "system:co catalyst", "kind": "system", "name": "Co catalyst"}
+{"node_id": "system:mof materials", "kind": "system", "name": "MOF materials"}
+{"node_id": "method:co-catalysed hydroformylation", "kind": "method", "name": "Co-catalysed hydroformylation"}
+{"node_id": "result:branched selectivity", "kind": "result", "name": "branched selectivity"}
+{"node_id": "result:linear aldehyde", "kind": "result", "name": "linear aldehyde"}
+{"node_id": "system:branched-selective hydroformylation", "kind": "system", "name": "branched-selective hydroformylation"}
+{"node_id": "method:published kinetic laws", "kind": "method", "name": "published kinetic laws"}
+{"node_id": "method:substrate scope", "kind": "method", "name": "Substrate scope"}
+{"node_id": "method:screening", "kind": "method", "name": "screening"}
+{"node_id": "method:factor z", "kind": "method", "name": "factor Z"}
+{"node_id": "method:monte carlo simulations", "kind": "method", "name": "Monte Carlo simulations"}
+{"node_id": "system:metal–organic frameworks (mofs)", "kind": "system", "name": "Metal–organic frameworks (MOFs)"}
+{"node_id": "system:open metal sites (oms)", "kind": "system", "name": "open metal sites (OMS)"}
+{"node_id": "method:sorbents", "kind": "method", "name": "sorbents"}
+{"node_id": "method:co2 capture", "kind": "method", "name": "CO2 capture"}
+{"node_id": "system:natural gas", "kind": "system", "name": "natural gas"}
+{"node_id": "system:mof", "kind": "system", "name": "MOF"}
+{"node_id": "result:effective capture even under low gas pressure", "kind": "result", "name": "effective capture even under low gas pressure"}
+{"node_id": "system:oms in mofs", "kind": "system", "name": "OMS in MOFs"}
+{"node_id": "result:h2 binding energy", "kind": "result", "name": "H2 binding energy"}
+{"node_id": "result:high adsorbed hydrogen densities", "kind": "result", "name": "high adsorbed hydrogen densities"}
+{"node_id": "result:large usable hydrogen capacities", "kind": "result", "name": "large usable hydrogen capacities"}
+{"node_id": "system:h2", "kind": "system", "name": "H2"}
+{"node_id": "system:mofs", "kind": "system", "name": "MOFs"}
+{"node_id": "method:generic classical force fields (ffs)", "kind": "method", "name": "generic classical force fields (FFs)"}
+{"node_id": "system:oms", "kind": "system", "name": "OMS"}
+{"node_id": "method:standard high-throughput screening approach", "kind": "method", "name": "standard high-throughput screening approach"}
+{"node_id": "method:generic ffs", "kind": "method", "name": "generic FFs"}
+{"node_id": "method:novel ffs", "kind": "method", "name": "novel FFs"}
+{"node_id": "system:soc-mof-1d", "kind": "system", "name": "soc-MOF-1d"}
+{"node_id": "system:al-soc-mof-1d", "kind": "system", "name": "Al-soc-MOF-1d"}
+{"node_id": "method:machine learning potential (mlp)", "kind": "method", "name": "machine learning potential (MLP)"}
+{"node_id": "result:benchmark material", "kind": "result", "name": "benchmark material"}
+{"node_id": "method:ab initio molecular dynamics (aimd)", "kind": "method", "name": "ab initio molecular dynamics (AIMD)"}
+{"node_id": "method:mlp", "kind": "method", "name": "MLP"}
+{"node_id": "result:h2 binding modes", "kind": "result", "name": "H2 binding modes"}
+{"node_id": "system:h2 in the mof pores", "kind": "system", "name": "H2 in the MOF pores"}
+{"node_id": "method:mlp-grand canonical monte carlo", "kind": "method", "name": "MLP-Grand Canonical Monte Carlo"}
+{"node_id": "threshold:温度=10 k to 80 k", "kind": "threshold", "name": "温度=10 K to 80 K"}
+{"node_id": "result:dependence distribution of h2 in the mof pores", "kind": "result", "name": "dependence distribution of H2 in the MOF pores"}
+{"node_id": "method:molecular dynamics (md) simulations", "kind": "method", "name": "molecular dynamics (MD) simulations"}
+{"node_id": "result:kinetics of h2", "kind": "result", "name": "kinetics of H2"}
+{"node_id": "system:this mof", "kind": "system", "name": "this MOF"}
+{"node_id": "system:h2 guest molecule", "kind": "system", "name": "H2 guest molecule"}
+{"node_id": "system:mofs containing oms", "kind": "system", "name": "MOFs containing OMS"}
+{"node_id": "method:efficient in silico assessment", "kind": "method", "name": "efficient in silico assessment"}
+{"node_id": "result:h2 adsorption", "kind": "result", "name": "H2 adsorption"}
+{"node_id": "system:coordinatively unsaturated sites (cus)", "kind": "system", "name": "coordinatively unsaturated sites (CUS)"}
+{"node_id": "system:mg(ii)2(dobpdc)", "kind": "system", "name": "Mg(II)2(dobpdc)"}
+{"node_id": "system:mg-oms", "kind": "system", "name": "Mg-OMS"}
+{"node_id": "method:h2 storage", "kind": "method", "name": "H2 storage"}
+{"node_id": "method:high pressure and/or cryogenic temperatures", "kind": "method", "name": "high pressure and/or cryogenic temperatures"}
+{"node_id": "software:martini 3λ", "kind": "software", "name": "Martini 3λ"}
+{"node_id": "threshold:pp=0.88", "kind": "threshold", "name": "PP=0.88"}
+{"node_id": "software:ao3ws", "kind": "software", "name": "AO3ws"}
+{"node_id": "software:a99sb-disp", "kind": "software", "name": "A99SB-disp"}
+{"node_id": "result:0.043", "kind": "result", "name": "0.043"}
+{"node_id": "result:0.049", "kind": "result", "name": "0.049"}
+{"node_id": "result:0.065", "kind": "result", "name": "0.065"}
+{"node_id": "method:martini simulations", "kind": "method", "name": "Martini simulations"}
+{"node_id": "system:hnrnpa1 ensembles", "kind": "system", "name": "hnRNPA1 ensembles"}
+{"node_id": "method:a99sb-disp", "kind": "method", "name": "A99SB-disp"}
+{"node_id": "result:0.0", "kind": "result", "name": "0.0"}
+{"node_id": "method:opes target bias", "kind": "method", "name": "OPES target bias"}
+{"node_id": "system:expanded ensembles", "kind": "system", "name": "expanded ensembles"}
+{"node_id": "method:expansion collective variables", "kind": "method", "name": "expansion collective variables"}
+{"node_id": "result:free energy differences", "kind": "result", "name": "free energy differences"}
+{"node_id": "method:target biases", "kind": "method", "name": "target biases"}
+{"node_id": "system:multibaric", "kind": "system", "name": "Multibaric"}
+{"node_id": "method:v( x)", "kind": "method", "name": "V( x)"}
+{"node_id": "method:expansion collective variables δ u λ(x)", "kind": "method", "name": "expansion collective variables Δ u λ(x)"}
+{"node_id": "result:free energy differences δ f(λ)", "kind": "result", "name": "free energy differences Δ F(λ)"}
+{"node_id": "system:multithermal-multibaric", "kind": "system", "name": "Multithermal-Multibaric"}
+{"node_id": "software:schnet9", "kind": "software", "name": "SCHNET9"}
+{"node_id": "result:o(n× n× 1× f)", "kind": "result", "name": "O(n× N× 1× F)"}
+{"node_id": "system:painn37", "kind": "system", "name": "PAINN37"}
+{"node_id": "result:o(n× n×4× f)", "kind": "result", "name": "O(n× N×4× F)"}
+{"node_id": "threshold:l=1", "kind": "threshold", "name": "l=1"}
+{"node_id": "system:spookynet24", "kind": "system", "name": "SPOOKYNET24"}
+{"node_id": "result:o(n× n×(l +1)2× f)", "kind": "result", "name": "O(n× N×(l +1)2× F)"}
+{"node_id": "threshold:l=2", "kind": "threshold", "name": "l=2"}
+{"node_id": "result:o(n× n×((l +1)2+f))", "kind": "result", "name": "O(n× N×((l +1)2+F))"}
+{"node_id": "system:periodic systems", "kind": "system", "name": "periodic systems"}
+{"node_id": "threshold:n train=10k", "kind": "threshold", "name": "n train=10k"}
+{"node_id": "result:e mae[mevatom]: 0.2", "kind": "result", "name": "E MAE[meVatom]: 0.2"}
+{"node_id": "result:f mae[meva]: 28.2", "kind": "result", "name": "F MAE[meVA]: 28.2"}
+{"node_id": "result:μ sstep· atom: 23.593*", "kind": "result", "name": "μ sstep· atom: 23.593*"}
+{"node_id": "system:ac-ala3-nhme", "kind": "system", "name": "Ac-Ala3-NHMe"}
+{"node_id": "system:dha", "kind": "system", "name": "DHA"}
+{"node_id": "system:stachyose", "kind": "system", "name": "Stachyose"}
+{"node_id": "system:at-at", "kind": "system", "name": "AT-AT"}
+{"node_id": "system:at-at-cg-cg", "kind": "system", "name": "AT-AT-CG-CG"}
+{"node_id": "system:buckyball catcher600", "kind": "system", "name": "Buckyball catcher600"}
+{"node_id": "system:double walled nanotube 800", "kind": "system", "name": "Double walled nanotube 800"}
+{"node_id": "method:sgdml", "kind": "method", "name": "sGDML"}
+{"node_id": "method:forces", "kind": "method", "name": "Forces"}
+{"node_id": "result:0.79", "kind": "result", "name": "0.79"}
+{"node_id": "result:0.75", "kind": "result", "name": "0.75"}
+{"node_id": "result:0.68", "kind": "result", "name": "0.68"}
+{"node_id": "result:0.69", "kind": "result", "name": "0.69"}
+{"node_id": "result:0.70", "kind": "result", "name": "0.70"}
+{"node_id": "result:0.52", "kind": "result", "name": "0.52"}
+{"node_id": "result:0.244", "kind": "result", "name": "0.244"}
+{"node_id": "result:0.242", "kind": "result", "name": "0.242"}
+{"node_id": "result:0.435", "kind": "result", "name": "0.435"}
+{"node_id": "result:0.216", "kind": "result", "name": "0.216"}
+{"node_id": "result:0.332", "kind": "result", "name": "0.332"}
+{"node_id": "result:0.237", "kind": "result", "name": "0.237"}
+{"node_id": "result:0.993", "kind": "result", "name": "0.993"}
+{"node_id": "result:0.727", "kind": "result", "name": "0.727"}
+{"node_id": "threshold:training points=1k", "kind": "threshold", "name": "training points=1k"}
+{"node_id": "software:lammps", "kind": "software", "name": "LAMMPS"}
+{"node_id": "threshold:system size (atoms)=1000000 atoms", "kind": "threshold", "name": "System size (atoms)=1000000 atoms"}
+{"node_id": "threshold:cpu number=256", "kind": "threshold", "name": "CPU number=256"}
+{"node_id": "method:thermostat", "kind": "method", "name": "Thermostat"}
+{"node_id": "method:nvt", "kind": "method", "name": "NVT"}
+{"node_id": "result:performance", "kind": "result", "name": "Performance"}
+{"node_id": "threshold:temperature=100 k", "kind": "threshold", "name": "Temperature=100 K"}
+{"node_id": "threshold:bop cutoff=6.0 å", "kind": "threshold", "name": "BOP cutoff=6.0 Å"}
+{"node_id": "threshold:mgp cutoff=7.2 å", "kind": "threshold", "name": "MGP cutoff=7.2 Å"}
+{"node_id": "result:bop speed", "kind": "result", "name": "BOP speed"}
+{"node_id": "result:5.0×105", "kind": "result", "name": "5.0×105"}
+{"node_id": "method:kernel: 2-body", "kind": "method", "name": "Kernel: 2-body"}
+{"node_id": "threshold:cutoff=7.2å", "kind": "threshold", "name": "Cutoff=7.2Å"}
+{"node_id": "threshold:initial hyps=0.2", "kind": "threshold", "name": "Initial Hyps=0.2"}
+{"node_id": "threshold:initial hyps=1.0", "kind": "threshold", "name": "Initial Hyps=1.0"}
+{"node_id": "threshold:initial hyps=0.05", "kind": "threshold", "name": "Initial Hyps=0.05"}
+{"node_id": "threshold:optimized hyps=3.27 e-2", "kind": "threshold", "name": "Optimized Hyps=3.27 e-2"}
+{"node_id": "threshold:optimized hyps=0.518", "kind": "threshold", "name": "Optimized Hyps=0.518"}
+{"node_id": "threshold:optimized hyps=0.140", "kind": "threshold", "name": "Optimized Hyps=0.140"}
+{"node_id": "threshold:cutoff=7.2 å", "kind": "threshold", "name": "Cutoff=7.2 Å"}
+{"node_id": "threshold:initial hyps=1.0e-4", "kind": "threshold", "name": "Initial Hyps=1.0e-4"}
+{"node_id": "result:optimized hyps=3.75 e-5", "kind": "result", "name": "Optimized Hyps=3.75 e-5"}
+{"node_id": "result:optimized hyps=0.691", "kind": "result", "name": "Optimized Hyps=0.691"}
+{"node_id": "result:optimized hyps=0.140", "kind": "result", "name": "Optimized Hyps=0.140"}
+{"node_id": "system:3-body", "kind": "system", "name": "3-body"}
+{"node_id": "threshold:grid number=128× 128× 128", "kind": "threshold", "name": "grid number=128× 128× 128"}
+{"node_id": "threshold:lower bound=2.35 å, 2.35 å, 0 rad", "kind": "threshold", "name": "lower bound=2.35 Å, 2.35 Å, 0 rad"}
+{"node_id": "threshold:upper bound=7.2 å, 7.2 å, π rad", "kind": "threshold", "name": "upper bound=7.2 Å, 7.2 Å, π rad"}
+{"node_id": "method:force prediction", "kind": "method", "name": "force prediction"}
+{"node_id": "system:crystal: i", "kind": "system", "name": "Crystal: I"}
+{"node_id": "system:crystal: ii", "kind": "system", "name": "Crystal: II"}
+{"node_id": "system:transition: i", "kind": "system", "name": "Transition: I"}
+{"node_id": "system:transition: ii", "kind": "system", "name": "Transition: II"}
+{"node_id": "system:molten: i", "kind": "system", "name": "Molten: I"}
+{"node_id": "system:molten: ii", "kind": "system", "name": "Molten: II"}
+{"node_id": "system:müller-brown", "kind": "system", "name": "Müller-Brown"}
+{"node_id": "system:alanine dipeptide", "kind": "system", "name": "alanine dipeptide"}
+{"node_id": "system:alanine tetrapeptide", "kind": "system", "name": "alanine tetrapeptide"}
+{"node_id": "method:x and y", "kind": "method", "name": "x and y"}
+{"node_id": "method:heavy atom distances", "kind": "method", "name": "heavy atom distances"}
+{"node_id": "method:dihedral angles (cos/sin)", "kind": "method", "name": "dihedral angles (cos/sin)"}
+{"node_id": "method:adam (amsgrad)", "kind": "method", "name": "Adam (AMSGrad)"}
+{"node_id": "threshold:n=2000", "kind": "threshold", "name": "N=2000"}
+{"node_id": "threshold:n=4000", "kind": "threshold", "name": "N=4000"}
+{"node_id": "threshold:n b=500", "kind": "threshold", "name": "N b=500"}
+{"node_id": "threshold:training iterations=100", "kind": "threshold", "name": "training iterations=100"}
+{"node_id": "threshold:η=10-3", "kind": "threshold", "name": "η=10-3"}
+{"node_id": "threshold:leaky parameter=0.2", "kind": "threshold", "name": "leaky parameter=0.2"}
+{"node_id": "threshold:p=0.1", "kind": "threshold", "name": "p=0.1"}
+{"node_id": "threshold:weight decay=10-4", "kind": "threshold", "name": "weight decay=10-4"}
+{"node_id": "threshold:β1=0.9", "kind": "threshold", "name": "β1=0.9"}
+{"node_id": "threshold:β2=0.999", "kind": "threshold", "name": "β2=0.999"}
+{"node_id": "system:si(oh) 4+96h 2o", "kind": "system", "name": "Si(OH) 4+96H 2O"}
+{"node_id": "result:energy: 4.1", "kind": "result", "name": "Energy: 4.1"}
+{"node_id": "result:forces: 0.12", "kind": "result", "name": "Forces: 0.12"}
+{"node_id": "system:cha", "kind": "system", "name": "CHA"}
+{"node_id": "system:fau", "kind": "system", "name": "FAU"}
+{"node_id": "method:δnnp", "kind": "method", "name": "ΔNNP"}
+{"node_id": "result:relative energies δ e [kj mol-1]", "kind": "result", "name": "Relative energies Δ E [kJ mol-1]"}
+{"node_id": "method:al-o(h) bond dissociation", "kind": "method", "name": "Al-O(H) bond dissociation"}
+{"node_id": "method:(δ)nnp", "kind": "method", "name": "(Δ)NNP"}
+{"node_id": "result:63", "kind": "result", "name": "63"}
+{"node_id": "result:68", "kind": "result", "name": "68"}
+{"node_id": "result:60", "kind": "result", "name": "60"}
+{"node_id": "system:ts2", "kind": "system", "name": "TS2"}
+{"node_id": "result:δe=66 kj mol-1", "kind": "result", "name": "ΔE=66 kJ mol-1"}
+{"node_id": "result:δe=69 kj mol-1", "kind": "result", "name": "ΔE=69 kJ mol-1"}
+{"node_id": "result:δe=74 kj mol-1", "kind": "result", "name": "ΔE=74 kJ mol-1"}
+{"node_id": "result:δe=68 kj mol-1", "kind": "result", "name": "ΔE=68 kJ mol-1"}
+{"node_id": "system:fes 2", "kind": "system", "name": "FeS 2"}
+{"node_id": "method:pbe+u", "kind": "method", "name": "PBE+U"}
+{"node_id": "threshold:u = 3.0 ev", "kind": "threshold", "name": "U = 3.0 eV"}
+{"node_id": "result:hubbard energies e u", "kind": "result", "name": "Hubbard energies E U"}
+{"node_id": "method:hubbard-corrected pbe calculations", "kind": "method", "name": "Hubbard-corrected PBE calculations"}
+{"node_id": "method:pbe", "kind": "method", "name": "PBE"}
+{"node_id": "method:pbe+u+v", "kind": "method", "name": "PBE+U+V"}
+{"node_id": "result:equilibrium lattice parameter a", "kind": "result", "name": "equilibrium lattice parameter a"}
+{"node_id": "result:s–s bond length d s-s", "kind": "result", "name": "S–S bond length d S-S"}
+{"node_id": "result:band gap e g", "kind": "result", "name": "band gap E g"}
+{"node_id": "result:on-site parameters", "kind": "result", "name": "on-site parameters"}
+{"node_id": "method:t 2g manifold", "kind": "method", "name": "t 2g manifold"}
+{"node_id": "method:t 2g+e g manifold", "kind": "method", "name": "t 2g+e g manifold"}
+{"node_id": "system:[fe(ph 3) 6]2+", "kind": "system", "name": "[Fe(PH 3) 6]2+"}
+{"node_id": "threshold:u t 2g ls=4.13 ev", "kind": "threshold", "name": "U t 2g LS=4.13 eV"}
+{"node_id": "threshold:uls=2.29 ev", "kind": "threshold", "name": "ULS=2.29 eV"}
+{"node_id": "threshold:u e g hs=2.12 ev", "kind": "threshold", "name": "U e g HS=2.12 eV"}
+{"node_id": "threshold:uls=6.88 ev", "kind": "threshold", "name": "ULS=6.88 eV"}
+{"node_id": "threshold:uhs=4.78 ev", "kind": "threshold", "name": "UHS=4.78 eV"}
+{"node_id": "system:[fe(co) 6]2+", "kind": "system", "name": "[Fe(CO) 6]2+"}
+{"node_id": "threshold:u t 2g ls=4.63 ev", "kind": "threshold", "name": "U t 2g LS=4.63 eV"}
+{"node_id": "threshold:uls=1.92 ev", "kind": "threshold", "name": "ULS=1.92 eV"}
+{"node_id": "threshold:u e g hs=1.89 ev", "kind": "threshold", "name": "U e g HS=1.89 eV"}
+{"node_id": "threshold:uls=7.16 ev", "kind": "threshold", "name": "ULS=7.16 eV"}
+{"node_id": "threshold:uhs=5.43 ev", "kind": "threshold", "name": "UHS=5.43 eV"}
+{"node_id": "system:[fe(cnh) 6]2+", "kind": "system", "name": "[Fe(CNH) 6]2+"}
+{"node_id": "threshold:u_t2g_ls=4.64 ev", "kind": "threshold", "name": "U_t2g_LS=4.64 eV"}
+{"node_id": "threshold:u_ls=2.13 ev", "kind": "threshold", "name": "U_LS=2.13 eV"}
+{"node_id": "threshold:u_eg_hs=1.72 ev", "kind": "threshold", "name": "U_eg_HS=1.72 eV"}
+{"node_id": "threshold:u_ls=7.43 ev", "kind": "threshold", "name": "U_LS=7.43 eV"}
+{"node_id": "threshold:u_hs=5.79 ev", "kind": "threshold", "name": "U_HS=5.79 eV"}
+{"node_id": "system:lifeso 4f", "kind": "system", "name": "LiFeSO 4F"}
+{"node_id": "system:feso 4f", "kind": "system", "name": "FeSO 4F"}
+{"node_id": "result:activation energies for lithium diffusion", "kind": "result", "name": "Activation energies for lithium diffusion"}
+{"node_id": "system:lifeso4f", "kind": "system", "name": "LiFeSO4F"}
+{"node_id": "system:feso4f", "kind": "system", "name": "FeSO4F"}
+{"node_id": "method:pfp (md)", "kind": "method", "name": "PFP (MD)"}
+{"node_id": "result:activation energy=0.202 ev", "kind": "result", "name": "Activation energy=0.202 eV"}
+{"node_id": "software:materials project18", "kind": "software", "name": "Materials Project18"}
+{"node_id": "method:u–j parameters", "kind": "method", "name": "U–J parameters"}
+{"node_id": "software:nomad54", "kind": "software", "name": "NOMAD54"}
+{"node_id": "result:systems: ✓", "kind": "result", "name": "Systems: ✓"}
+{"node_id": "result:structures: ✓", "kind": "result", "name": "Structures: ✓"}
+{"node_id": "result:# of: unlimited", "kind": "result", "name": "# of: Unlimited"}
+{"node_id": "result:# of: >5×107", "kind": "result", "name": "# of: >5×107"}
+{"node_id": "software:aflow", "kind": "software", "name": "AFLOW"}
+{"node_id": "system:md1758", "kind": "system", "name": "MD1758"}
+{"node_id": "system:s n2 reactions", "kind": "system", "name": "S N2 reactions"}
+{"node_id": "software:materials project", "kind": "software", "name": "Materials Project"}
+{"node_id": "system:water51", "kind": "system", "name": "water51"}
+{"node_id": "system:oc2019", "kind": "system", "name": "OC2019"}
+{"node_id": "result:56(*3)", "kind": "result", "name": "56(*3)"}
+{"node_id": "result:1× 108", "kind": "result", "name": "1× 108"}
+{"node_id": "system:pfp molecular", "kind": "system", "name": "PFP molecular"}
+{"node_id": "result:9", "kind": "result", "name": "9"}
+{"node_id": "result:6×106", "kind": "result", "name": "6×106"}
+{"node_id": "system:cu", "kind": "system", "name": "Cu"}
+{"node_id": "threshold:u-j(v)=3.25 ev", "kind": "threshold", "name": "U-J(V)=3.25 eV"}
+{"node_id": "threshold:u-j(cr)=3.7 ev", "kind": "threshold", "name": "U-J(Cr)=3.7 eV"}
+{"node_id": "threshold:u-j(mn)=3.9 ev", "kind": "threshold", "name": "U-J(Mn)=3.9 eV"}
+{"node_id": "threshold:u-j(fe)=5.3 ev", "kind": "threshold", "name": "U-J(Fe)=5.3 eV"}
+{"node_id": "threshold:u-j(co)=3.32 ev", "kind": "threshold", "name": "U-J(Co)=3.32 eV"}
+{"node_id": "threshold:u-j(ni)=6.2 ev", "kind": "threshold", "name": "U-J(Ni)=6.2 eV"}
+{"node_id": "threshold:u-j(mo)=4.38 ev", "kind": "threshold", "name": "U-J(Mo)=4.38 eV"}
+{"node_id": "threshold:u-j(w)=6.2 ev", "kind": "threshold", "name": "U-J(W)=6.2 eV"}
+{"node_id": "system:umcm-1", "kind": "system", "name": "UMCM-1"}
+{"node_id": "result:conversion (%)b: 32", "kind": "result", "name": "Conversion (%)b: 32"}
+{"node_id": "result:b/lc: 60:40", "kind": "result", "name": "B/Lc: 60:40"}
+{"node_id": "system:mixumcm-1-nh 2(28%)", "kind": "system", "name": "MixUMCM-1-NH 2(28%)"}
+{"node_id": "result:conversion (%)b: 24", "kind": "result", "name": "Conversion (%)b: 24"}
+{"node_id": "result:b/lc: 76:24", "kind": "result", "name": "B/Lc: 76:24"}
+{"node_id": "system:mof-74(zn)", "kind": "system", "name": "MOF-74(Zn)"}
+{"node_id": "result:conversion (%)b: 25", "kind": "result", "name": "Conversion (%)b: 25"}
+{"node_id": "result:b/lc: 85:15", "kind": "result", "name": "B/Lc: 85:15"}
+{"node_id": "system:umcm-1-nh 2", "kind": "system", "name": "UMCM-1-NH 2"}
+{"node_id": "method:percentage occupancy (%occup.)", "kind": "method", "name": "percentage occupancy (%occup.)"}
+{"node_id": "result:1.04±0.01", "kind": "result", "name": "1.04±0.01"}
+{"node_id": "result:39.1±0.1", "kind": "result", "name": "39.1±0.1"}
+{"node_id": "result:40.8±0.5", "kind": "result", "name": "40.8±0.5"}
+{"node_id": "result:affinity", "kind": "result", "name": "Affinity"}
+{"node_id": "result:percentage occupancy (%occup.)", "kind": "result", "name": "percentage occupancy (%occup.)"}
+{"node_id": "result:1.14±0.01", "kind": "result", "name": "1.14±0.01"}
+{"node_id": "result:22.4±0.7", "kind": "result", "name": "22.4±0.7"}
+{"node_id": "result:21.9± 1.4", "kind": "result", "name": "21.9± 1.4"}
+{"node_id": "system:co-catalysed hydroformylation of olefins without directing groups with mof additives", "kind": "system", "name": "Co-catalysed hydroformylation of olefins without directing groups with MOF additives"}
+{"node_id": "method:homogeneously catalysed reaction", "kind": "method", "name": "homogeneously catalysed reaction"}
+{"node_id": "result:conversion", "kind": "result", "name": "conversion"}
+{"node_id": "method:gc-fid", "kind": "method", "name": "GC-FID"}
+{"node_id": "result:oxo products yield", "kind": "result", "name": "Oxo products yield"}
+{"node_id": "system:mof additives", "kind": "system", "name": "MOF additives"}
+{"node_id": "software:shiftml1", "kind": "software", "name": "ShiftML1"}
+{"node_id": "software:shiftml2", "kind": "software", "name": "ShiftML2"}
+{"node_id": "method:dft-computed shieldings", "kind": "method", "name": "DFT-Computed Shieldings"}
+{"node_id": "result:rmse", "kind": "result", "name": "RMSE"}
+{"node_id": "result:mae", "kind": "result", "name": "MAE"}
+{"node_id": "result:r2", "kind": "result", "name": "R2"}
+{"node_id": "result:rmse [ppm]: 4.53", "kind": "result", "name": "RMSE [ppm]: 4.53"}
+{"node_id": "result:mae [ppm]: 3.12", "kind": "result", "name": "MAE [ppm]: 3.12"}
+{"node_id": "result:r2: 0.99", "kind": "result", "name": "R2: 0.99"}
+{"node_id": "result:rmse [ppm]: 15.02", "kind": "result", "name": "RMSE [ppm]: 15.02"}
+{"node_id": "result:mae [ppm]: 9.99", "kind": "result", "name": "MAE [ppm]: 9.99"}
+{"node_id": "result:r2: 0.98", "kind": "result", "name": "R2: 0.98"}
+{"node_id": "result:rmse [ppm]: 57.53", "kind": "result", "name": "RMSE [ppm]: 57.53"}
+{"node_id": "result:mae [ppm]: 35.12", "kind": "result", "name": "MAE [ppm]: 35.12"}
+{"node_id": "result:r2: 0.87", "kind": "result", "name": "R2: 0.87"}
+{"node_id": "result:training set size: 18509", "kind": "result", "name": "training set size: 18509"}
+{"node_id": "result:test set size: 1470", "kind": "result", "name": "test set size: 1470"}
+{"node_id": "system:35cl", "kind": "system", "name": "35Cl"}
+{"node_id": "result:rmse [ppm]: 23.58", "kind": "result", "name": "RMSE [ppm]: 23.58"}
+{"node_id": "result:mae [ppm]: 17.02", "kind": "result", "name": "MAE [ppm]: 17.02"}
+{"node_id": "result:r2: 0.97", "kind": "result", "name": "R2: 0.97"}
+{"node_id": "system:23na", "kind": "system", "name": "23Na"}
+{"node_id": "result:rmse [ppm]: 5.77", "kind": "result", "name": "RMSE [ppm]: 5.77"}
+{"node_id": "result:mae [ppm]: 4.58", "kind": "result", "name": "MAE [ppm]: 4.58"}
+{"node_id": "result:r2: 0.57", "kind": "result", "name": "R2: 0.57"}
+{"node_id": "result:rmse=13.01 ppm", "kind": "result", "name": "RMSE=13.01 ppm"}
+{"node_id": "result:mae=10.77 ppm", "kind": "result", "name": "MAE=10.77 ppm"}
+{"node_id": "result:r2=0.99", "kind": "result", "name": "R2=0.99"}
+{"node_id": "system:t-c", "kind": "system", "name": "T-C"}
+{"node_id": "system:o-t", "kind": "system", "name": "O-T"}
+{"node_id": "system:r-o", "kind": "system", "name": "R-O"}
+{"node_id": "threshold:tc=182.4±0.7 k", "kind": "threshold", "name": "Tc=182.4±0.7 K"}
+{"node_id": "method:best linear fits", "kind": "method", "name": "best linear fits"}
+{"node_id": "threshold:t c(k): 18.6±0.4", "kind": "threshold", "name": "T c(K): 18.6±0.4"}
+{"node_id": "method:aimd simulations", "kind": "method", "name": "AIMD simulations"}
+{"node_id": "result:dft-derived binding energy", "kind": "result", "name": "DFT-derived binding energy"}
+{"node_id": "result:−7.1 kj mol−1", "kind": "result", "name": "−7.1 kJ mol−1"}
+{"node_id": "software:deepmd-kit", "kind": "software", "name": "DeepMD-kit"}
+{"node_id": "method:mlps", "kind": "method", "name": "MLPs"}
+{"node_id": "method:quantum calculations", "kind": "method", "name": "quantum calculations"}
+{"node_id": "system:filter nns", "kind": "system", "name": "filter NNs"}
+{"node_id": "system:fitting nns", "kind": "system", "name": "fitting NNs"}
+{"node_id": "method:mlp potential", "kind": "method", "name": "MLP potential"}
+{"node_id": "software:mlp-gcmc simulation scripts", "kind": "software", "name": "MLP-GCMC simulation scripts"}
+{"node_id": "software:shiftml", "kind": "software", "name": "ShiftML"}
+{"node_id": "method:gipaw dft data", "kind": "method", "name": "GIPAW DFT data"}
+{"node_id": "result:chemical shifts", "kind": "result", "name": "chemical shifts"}
+{"node_id": "method:uncertainty estimation", "kind": "method", "name": "Uncertainty estimation"}
+{"node_id": "method:resampling approach", "kind": "method", "name": "resampling approach"}
+{"node_id": "method:krr models", "kind": "method", "name": "KRR models"}
+{"node_id": "threshold:m=32", "kind": "threshold", "name": "M=32"}
+{"node_id": "system:model", "kind": "system", "name": "model"}
+{"node_id": "result:training structures", "kind": "result", "name": "training structures"}
+{"node_id": "method:fps", "kind": "method", "name": "FPS"}
+{"node_id": "method:kernel model framework", "kind": "method", "name": "kernel model framework"}
+{"node_id": "result:linear time and memory", "kind": "result", "name": "linear time and memory"}
+{"node_id": "method:machine learning model", "kind": "method", "name": "machine learning model"}
+{"node_id": "method:iterative, batched fps", "kind": "method", "name": "iterative, batched FPS"}
+{"node_id": "result:predictions of chemical shifts", "kind": "result", "name": "predictions of chemical shifts"}
+{"node_id": "system:selected 1h training environments", "kind": "system", "name": "selected 1H training environments"}
+{"node_id": "result:outliers", "kind": "result", "name": "outliers"}
+{"node_id": "method:scheme described in the methods section", "kind": "method", "name": "scheme described in the Methods section"}
+{"node_id": "method:gipaw dft", "kind": "method", "name": "GIPAW DFT"}
+{"node_id": "result:resulting predictions", "kind": "result", "name": "resulting predictions"}
+{"node_id": "method:symmetry-protected orbital interactions", "kind": "method", "name": "symmetry-protected orbital interactions"}
+{"node_id": "method:electron–acoustic phonon interactions", "kind": "method", "name": "electron–acoustic phonon interactions"}
+{"node_id": "result:high mobility", "kind": "result", "name": "high mobility"}
+{"node_id": "result:high-mobility regime", "kind": "result", "name": "high-mobility regime"}
+{"node_id": "system:half-heuslers", "kind": "system", "name": "half-Heuslers"}
+{"node_id": "result:large power factors", "kind": "result", "name": "large power factors"}
+{"node_id": "method:crystal orbital analysis", "kind": "method", "name": "Crystal orbital analysis"}
+{"node_id": "result:pronounced distinction", "kind": "result", "name": "pronounced distinction"}
+{"node_id": "method:deformation potential", "kind": "method", "name": "deformation potential"}
+{"node_id": "method:acoustic deformation potential", "kind": "method", "name": "acoustic deformation potential"}
+{"node_id": "method:epi", "kind": "method", "name": "EPI"}
+{"node_id": "result:electron transport", "kind": "result", "name": "electron transport"}
+{"node_id": "system:half-heusler materials", "kind": "system", "name": "half-Heusler materials"}
+{"node_id": "system:optical phonons at q = 0", "kind": "system", "name": "optical phonons at q = 0"}
+{"node_id": "method:cohp", "kind": "method", "name": "COHP"}
+{"node_id": "method:tight-binding model", "kind": "method", "name": "tight-binding model"}
+{"node_id": "method:first principles simulation", "kind": "method", "name": "first principles simulation"}
+{"node_id": "system:electron transport", "kind": "system", "name": "electron transport"}
+{"node_id": "method:scattering rate calculation", "kind": "method", "name": "scattering rate calculation"}
+{"node_id": "result:thermal conductivity", "kind": "result", "name": "thermal conductivity"}
+{"node_id": "result:thermoelectric efficiency", "kind": "result", "name": "thermoelectric efficiency"}
+{"node_id": "system:n-type and p-type samples", "kind": "system", "name": "n-type and p-type samples"}
+{"node_id": "result:~30 µw cm−1 k−2 and ~40 µw cm−1 k−2", "kind": "result", "name": "~30 µW cm−1 K−2 and ~40 µW cm−1 K−2"}
+{"node_id": "result:equilibrium constant", "kind": "result", "name": "equilibrium constant"}
+{"node_id": "result:free energy difference", "kind": "result", "name": "free energy difference"}
+{"node_id": "result:number of configurations accessible", "kind": "result", "name": "number of configurations accessible"}
+{"node_id": "method:g(s)", "kind": "method", "name": "G(s)"}
+{"node_id": "result:probability", "kind": "result", "name": "probability"}
+{"node_id": "result:relative free energies", "kind": "result", "name": "relative free energies"}
+{"node_id": "result:sums of the probabilities", "kind": "result", "name": "sums of the probabilities"}
+{"node_id": "method:computational analysis", "kind": "method", "name": "computational analysis"}
+{"node_id": "system:wpd-loop", "kind": "system", "name": "WPD-loop"}
+{"node_id": "system:ptp1b", "kind": "system", "name": "PTP1B"}
+{"node_id": "system:yoph", "kind": "system", "name": "YopH"}
+{"node_id": "system:m20 loop", "kind": "system", "name": "M20 loop"}
+{"node_id": "system:ecdhfr", "kind": "system", "name": "EcDHFR"}
+{"node_id": "method:path-collective variable", "kind": "method", "name": "path-collective variable"}
+{"node_id": "result:rate constants", "kind": "result", "name": "rate constants"}
+{"node_id": "method:conventional molecular dynamics", "kind": "method", "name": "Conventional molecular dynamics"}
+{"node_id": "method:nvt simulations", "kind": "method", "name": "NVT simulations"}
+{"node_id": "result:thermodynamic ensembles with the loop in closed and open states", "kind": "result", "name": "thermodynamic ensembles with the loop in closed and open states"}
+{"node_id": "method:integration of the pmf along the reaction coordinate (s)", "kind": "method", "name": "integration of the PMF along the reaction coordinate (s)"}
+{"node_id": "result:equilibrium constant between the open and closed forms of the loop", "kind": "result", "name": "equilibrium constant between the open and closed forms of the loop"}
+{"node_id": "result:tst rate constant", "kind": "result", "name": "TST rate constant"}
+{"node_id": "method:equilibrium flux", "kind": "method", "name": "equilibrium flux"}
+{"node_id": "system:dividing surface", "kind": "system", "name": "dividing surface"}
+{"node_id": "method:path-collective variable s39", "kind": "method", "name": "path-collective variable s39"}
+{"node_id": "result:0.917", "kind": "result", "name": "0.917"}
+{"node_id": "result:1.032", "kind": "result", "name": "1.032"}
+{"node_id": "result:reaction and activation free energies", "kind": "result", "name": "reaction and activation free energies"}
+{"node_id": "method:transmission coefficient", "kind": "method", "name": "transmission coefficient"}
+{"node_id": "result:activation free energy", "kind": "result", "name": "activation free energy"}
+{"node_id": "method:gh equation", "kind": "method", "name": "GH equation"}
+{"node_id": "result:transmission coefficient", "kind": "result", "name": "transmission coefficient"}
+{"node_id": "software:zenodo database", "kind": "software", "name": "Zenodo database"}
+{"node_id": "method:adaptive string method", "kind": "method", "name": "adaptive string method"}
+{"node_id": "software:codes for data analysis and representation", "kind": "software", "name": "Codes for data analysis and representation"}
+{"node_id": "system:cu- znzrox", "kind": "system", "name": "Cu- ZnZrOx"}
+{"node_id": "result:not governed by a different mechanism", "kind": "result", "name": "not governed by a different mechanism"}
+{"node_id": "system:cu-zrox", "kind": "system", "name": "Cu-ZrOx"}
+{"node_id": "result:strong signal attributed to gas-phase co6,31", "kind": "result", "name": "strong signal attributed to gas-phase CO6,31"}
+{"node_id": "result:tendency to promote this undesired product", "kind": "result", "name": "tendency to promote this undesired product"}
+{"node_id": "result:lower smeoh", "kind": "result", "name": "lower SMeOH"}
+{"node_id": "system:znzrox", "kind": "system", "name": "ZnZrOx"}
+{"node_id": "system:cu-znzrox", "kind": "system", "name": "Cu-ZnZrOx"}
+{"node_id": "result:more effective in accelerating the formation of these key reaction intermediates", "kind": "result", "name": "more effective in accelerating the formation of these key reaction intermediates"}
+{"node_id": "system:stable low-nuclearity metal clusters", "kind": "system", "name": "stable low-nuclearity metal clusters"}
+{"node_id": "system:heterogeneous catalytic materials", "kind": "system", "name": "heterogeneous catalytic materials"}
+{"node_id": "threshold:heating rate=5 k min−1", "kind": "threshold", "name": "heating rate=5 K min−1"}
+{"node_id": "threshold:t=573 k", "kind": "threshold", "name": "T=573 K"}
+{"node_id": "threshold:p=1.5 mpa", "kind": "threshold", "name": "P=1.5 MPa"}
+{"node_id": "threshold:dwell time=30 min", "kind": "threshold", "name": "dwell time=30 min"}
+{"node_id": "threshold:ft=15 cm3", "kind": "threshold", "name": "FT=15 cm3"}
+{"node_id": "method:cooling down to room temperature in he", "kind": "method", "name": "cooling down to room temperature in He"}
+{"node_id": "system:temperature reaction chamber with znse windows", "kind": "system", "name": "temperature reaction chamber with ZnSe windows"}
+{"node_id": "system:praying mantis diffuse reflection attachment", "kind": "system", "name": "Praying Mantis diffuse reflection attachment"}
+{"node_id": "result:unknown effluent molar flow of compound i (nout i )", "kind": "result", "name": "unknown effluent molar flow of compound i (nout i )"}
+{"node_id": "method:eq. (2)", "kind": "method", "name": "Eq. (2)"}
+{"node_id": "method:average of 5 points around the expected analyte concentration", "kind": "method", "name": "average of 5 points around the expected analyte concentration"}
+{"node_id": "result:integrated area determined for the peak of compound i", "kind": "result", "name": "integrated area determined for the peak of compound i"}
+{"node_id": "result:known molar flow at the reactor inlet", "kind": "result", "name": "known molar flow at the reactor inlet"}
+{"node_id": "result:conversion (xi)", "kind": "result", "name": "Conversion (Xi)"}
+{"node_id": "result:selectivity (si)", "kind": "result", "name": "selectivity (Si)"}
+{"node_id": "result:methanol production rate (rmeoh)", "kind": "result", "name": "methanol production rate (rMeOH)"}
+{"node_id": "method:eqs. (3–5)", "kind": "method", "name": "Eqs. (3–5)"}
+{"node_id": "result:methanol space-time yield (sty)", "kind": "result", "name": "methanol space-time yield (STY)"}
+{"node_id": "result:carbon balance", "kind": "result", "name": "carbon balance"}
+{"node_id": "result:data presented in the main figures of the manuscript", "kind": "result", "name": "Data presented in the main figures of the manuscript"}
+{"node_id": "method:dft simulations", "kind": "method", "name": "DFT simulations"}
+{"node_id": "software:iochem-bd repository", "kind": "software", "name": "ioChem-BD repository"}
+{"node_id": "result:supplementary information", "kind": "result", "name": "Supplementary Information"}
+{"node_id": "system:lipids", "kind": "system", "name": "Lipids"}
+{"node_id": "system:g protein-coupled receptors (gpcrs)", "kind": "system", "name": "G protein-coupled receptors (GPCRs)"}
+{"node_id": "system:lipid gpcrs", "kind": "system", "name": "lipid GPCRs"}
+{"node_id": "result:bone and vasculature development", "kind": "result", "name": "bone and vasculature development"}
+{"node_id": "result:modulation of nociception", "kind": "result", "name": "modulation of nociception"}
+{"node_id": "result:immunomodulation", "kind": "result", "name": "immunomodulation"}
+{"node_id": "result:synaptic plasticity", "kind": "result", "name": "synaptic plasticity"}
+{"node_id": "result:metabolic homeostasis", "kind": "result", "name": "metabolic homeostasis"}
+{"node_id": "system:propionate", "kind": "system", "name": "propionate"}
+{"node_id": "system:scfa ligands", "kind": "system", "name": "SCFA ligands"}
+{"node_id": "system:receptor", "kind": "system", "name": "receptor"}
+{"node_id": "method:mutagenesis", "kind": "method", "name": "mutagenesis"}
+{"node_id": "method:structural study of tug-1375", "kind": "method", "name": "structural study of TUG-1375"}
+{"node_id": "result:salt bridge with the functionally important arginine residue, r2557.35", "kind": "result", "name": "salt bridge with the functionally important arginine residue, R2557.35"}
+{"node_id": "result:glpg0974-bound structure", "kind": "result", "name": "GLPG0974-bound structure"}
+{"node_id": "result:carboxyl group does not form a strong direct interaction with any residue in the receptor", "kind": "result", "name": "carboxyl group does not form a strong direct interaction with any residue in the receptor"}
+{"node_id": "result:transient interaction with r2557.35 via water molecules", "kind": "result", "name": "transient interaction with R2557.35 via water molecules"}
+{"node_id": "system:ffa2", "kind": "system", "name": "FFA2"}
+{"node_id": "result:ffa2 structures", "kind": "result", "name": "FFA2 structures"}
+{"node_id": "result:receptor activation and inactivation processes", "kind": "result", "name": "receptor activation and inactivation processes"}
+{"node_id": "system:na+ binding site", "kind": "system", "name": "Na+ binding site"}
+{"node_id": "result:collapse of the na+ binding site", "kind": "result", "name": "collapse of the Na+ binding site"}
+{"node_id": "result:interaction losses between tms 2, 3, 6, and 7", "kind": "result", "name": "interaction losses between TMs 2, 3, 6, and 7"}
+{"node_id": "system:tug-1375–bound ffa2 structure", "kind": "system", "name": "TUG-1375–bound FFA2 structure"}
+{"node_id": "system:ffa1", "kind": "system", "name": "FFA1"}
+{"node_id": "result:relationships between binding pocket shape, lipid- binding mode, pore opening location, and lipid chain length pre- ference", "kind": "result", "name": "relationships between binding pocket shape, lipid- binding mode, pore opening location, and lipid chain length pre- ference"}
+{"node_id": "system:gpr34", "kind": "system", "name": "GPR34"}
+{"node_id": "system:p2ry10", "kind": "system", "name": "P2RY10"}
+{"node_id": "system:gpr174", "kind": "system", "name": "GPR174"}
+{"node_id": "system:pafr", "kind": "system", "name": "PAFR"}
+{"node_id": "system:gpr183", "kind": "system", "name": "GPR183"}
+{"node_id": "system:gpr55", "kind": "system", "name": "GPR55"}
+{"node_id": "system:dp2", "kind": "system", "name": "DP2"}
+{"node_id": "system:gpr132", "kind": "system", "name": "GPR132"}
+{"node_id": "system:mrgprx4", "kind": "system", "name": "MRGPRX4"}
+{"node_id": "result:pockets extending toward the lipid bilayer", "kind": "result", "name": "pockets extending toward the lipid bilayer"}
+{"node_id": "result:more complex architectures", "kind": "result", "name": "more complex architectures"}
+{"node_id": "result:ligand entry sites at the lipid bilayer–solvent boundary or multiple entry points", "kind": "result", "name": "ligand entry sites at the lipid bilayer–solvent boundary or multiple entry points"}
+{"node_id": "system:4-cmtb", "kind": "system", "name": "4-CMTB"}
+{"node_id": "system:mips521", "kind": "system", "name": "MIPS521"}
+{"node_id": "result:further significant conformational changes in allosteric site 2", "kind": "result", "name": "further significant conformational changes in allosteric site 2"}
+{"node_id": "threshold:nacl=100 mm", "kind": "threshold", "name": "NaCl=100 mM"}
+{"node_id": "threshold:hepes–naoh=20 mm", "kind": "threshold", "name": "HEPES–NaOH=20 mM"}
+{"node_id": "threshold:ph=7.5", "kind": "threshold", "name": "pH=7.5"}
+{"node_id": "threshold:concentration=100 mg/ml", "kind": "threshold", "name": "concentration=100 mg/mL"}
+{"node_id": "result:monomeric fractions", "kind": "result", "name": "monomeric fractions"}
+{"node_id": "method:cryo-em data acquisition and image processing", "kind": "method", "name": "Cryo-EM data acquisition and image processing"}
+{"node_id": "system:krios g3i microscope", "kind": "system", "name": "Krios G3i microscope"}
+{"node_id": "system:gatan bioquantum energy filter", "kind": "system", "name": "Gatan BioQuantum energy filter"}
+{"node_id": "method:statistical analyses", "kind": "method", "name": "statistical analyses"}
+{"node_id": "software:graphpad prism 10 (ver 10.1.0)", "kind": "software", "name": "GraphPad Prism 10 (Ver 10.1.0)"}
+{"node_id": "method:multiple comparison analysis", "kind": "method", "name": "multiple comparison analysis"}
+{"node_id": "method:one-way anova followed by the dun- nett’s test", "kind": "method", "name": "one-way ANOVA followed by the Dun- nett’s test"}
+{"node_id": "software:zenodo", "kind": "software", "name": "Zenodo"}
+{"node_id": "result:entry 14853893", "kind": "result", "name": "entry 14853893"}
+{"node_id": "result:entry 14885834", "kind": "result", "name": "entry 14885834"}
+{"node_id": "result:simulation data for propionate-bound ffa2 and glpg0974-bound ffa2-bril", "kind": "result", "name": "simulation data for propionate-bound FFA2 and GLPG0974-bound FFA2-BRIL"}
+{"node_id": "system:propionate-bound ffa2", "kind": "system", "name": "propionate-bound FFA2"}
+{"node_id": "system:glpg0974-bound ffa2-bril", "kind": "system", "name": "GLPG0974-bound FFA2-BRIL"}
+{"node_id": "result:source data", "kind": "result", "name": "Source data"}
+{"node_id": "method:interpolymer hf-zipping technique", "kind": "method", "name": "interpolymer HF-zipping technique"}
+{"node_id": "result:rings with nonbenzenoid topology in a periodic arrangement", "kind": "result", "name": "rings with nonbenzenoid topology in a periodic arrangement"}
+{"node_id": "system:carbon allotropes", "kind": "system", "name": "carbon allotropes"}
+{"node_id": "method:on-surface approach", "kind": "method", "name": "on-surface approach"}
+{"node_id": "method:solution-based reactions", "kind": "method", "name": "solution-based reactions"}
+{"node_id": "method:hf-zipping reaction", "kind": "method", "name": "HF-zipping reaction"}
+{"node_id": "system:metal-oxide surfaces", "kind": "system", "name": "metal-oxide surfaces"}
+{"node_id": "system:metallic substrate", "kind": "system", "name": "metallic substrate"}
+{"node_id": "method:transfer to other substrates or media", "kind": "method", "name": "transfer to other substrates or media"}
+{"node_id": "result:potential for applications", "kind": "result", "name": "potential for applications"}
+{"node_id": "method:tpd experiments", "kind": "method", "name": "TPD experiments"}
+{"node_id": "method:integrated machine learning (ml) framework", "kind": "method", "name": "integrated machine learning (ML) framework"}
+{"node_id": "method:interatomic ml potential", "kind": "method", "name": "interatomic ML potential"}
+{"node_id": "method:vector ml model for the polarization", "kind": "method", "name": "vector ML model for the polarization"}
+{"node_id": "method:md", "kind": "method", "name": "MD"}
+{"node_id": "system:high-temperature cubic phase", "kind": "system", "name": "high-temperature cubic phase"}
+{"node_id": "result:collection of local minima arranged at the vertices of a cube", "kind": "result", "name": "collection of local minima arranged at the vertices of a cube"}
+{"node_id": "method:md trajectories", "kind": "method", "name": "MD trajectories"}
+{"node_id": "result:diffusion of the polarization vector across the minima", "kind": "result", "name": "diffusion of the polarization vector across the minima"}
+{"node_id": "result:eight local ti minima equally probable", "kind": "result", "name": "eight local Ti minima equally probable"}
+{"node_id": "result:〈p〉= 0", "kind": "result", "name": "〈P〉= 0"}
+{"node_id": "method:ambient-pressure simulations", "kind": "method", "name": "ambient-pressure simulations"}
+{"node_id": "system:4 × 4 × 4 cell", "kind": "system", "name": "4 × 4 × 4 cell"}
+{"node_id": "method:restricted cubic geometry", "kind": "method", "name": "restricted cubic geometry"}
+{"node_id": "threshold:t=20–250 k", "kind": "threshold", "name": "T=20–250 K"}
+{"node_id": "result:structural distortions", "kind": "result", "name": "structural distortions"}
+{"node_id": "threshold:n=320", "kind": "threshold", "name": "N=320"}
+{"node_id": "method:ml models", "kind": "method", "name": "ML models"}
+{"node_id": "method:symmetry-adapted features", "kind": "method", "name": "symmetry-adapted features"}
+{"node_id": "method:family of features", "kind": "method", "name": "family of features"}
+{"node_id": "system:batio3 structure", "kind": "system", "name": "BaTiO3 structure"}
+{"node_id": "method:order parameter", "kind": "method", "name": "order parameter"}
+{"node_id": "system:r-o-t-c phases", "kind": "system", "name": "R-O-T-C phases"}
+{"node_id": "software:librascal124", "kind": "software", "name": "librascal124"}
+{"node_id": "method:gaussian approximation potential (gap)", "kind": "method", "name": "Gaussian approximation potential (GAP)"}
+{"node_id": "method:linear regression", "kind": "method", "name": "linear regression"}
+{"node_id": "system:dipole moment surface", "kind": "system", "name": "dipole moment surface"}
+{"node_id": "method:sa-gpr", "kind": "method", "name": "SA-GPR"}
+{"node_id": "method:scalar product", "kind": "method", "name": "scalar product"}
+{"node_id": "result:set of invariants", "kind": "result", "name": "set of invariants"}
+{"node_id": "result:numerical data supporting the results", "kind": "result", "name": "numerical data supporting the results"}

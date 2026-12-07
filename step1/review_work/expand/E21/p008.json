@@ -1,0 +1,363 @@
+{
+ "page": {
+  "doc_id": "doc_db88ead959ff",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_db88ead959ff-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000—b018 起点 x=43.6、右界 291.7（y=51.3-739.2）；右栏 b019—b022 起点 x=303.6、右界 551.7（y=47.1-713.7）；三个编号公式居中于左栏：式(6) 片段 x=120.5-291.7 y=205.1-231.3、式(7) x=102.5-291.7 y=243.6-269.7、式(8) x=118.5-291.7 y=506.1-528.8；参考文献 b022 占满右栏 303.6-551.7、y=163.0-713.7",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页为 Methods 续页：左栏为 Wannier/EPW 插值与输运公式，右栏起为样品制备、数据可用性、收稿日期与参考文献。",
+   "三个编号公式被拆成碎片：式(6) 为 b001/b002/b003/b004/b005/b006，式(7) 为 b007/b008/b009/b010/b011，式(8) 为 b013/b014/b015/b016，全部按 hold/formula 处理；其中 b004/b005/b009/b010/b015 含控制字符（<0x02>/<0x05>/<0x06>/<0x07>）。",
+   "b020 为 'Data availability' 声明，按知识内容记 body_text，并登记 resource_pointer。",
+   "b021 'Received: 8 September 2017 Accepted: 16 March 2018' 为出版流程行，按 back_matter 排除。",
+   "参考文献从本页右栏 b022 起（1—29 条），跨页续表。",
+   "b018/b019 为同一句的跨栏续接（'...with the maximal' / 'values for the n-type and p-type samples...'），阅读顺序正常。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (6) electrical conductivity",
+    "segments": [
+     "doc_db88ead959ff:p008:b001",
+     "doc_db88ead959ff:p008:b002",
+     "doc_db88ead959ff:p008:b003",
+     "doc_db88ead959ff:p008:b004",
+     "doc_db88ead959ff:p008:b005",
+     "doc_db88ead959ff:p008:b006"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "公式被拆成六段，'σ ¼ / e2'、'3ΩNk'、'X'、'kn / v2 / knτkn <0x05> ∂fkn / ∂E' 与 '<0x06>/<0x07>' 括号对；控制字符使求和与括号结构不可恢复。"
+   },
+   {
+    "label": "Eq. (7) Seebeck coefficient",
+    "segments": [
+     "doc_db88ead959ff:p008:b007",
+     "doc_db88ead959ff:p008:b008",
+     "doc_db88ead959ff:p008:b009",
+     "doc_db88ead959ff:p008:b010",
+     "doc_db88ead959ff:p008:b011"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "含 'S ¼ / e / 3σΩNkT'、'X'、'kn / ðEkn <0x05> μÞv2 / knτkn <0x05> ∂fkn / ∂E' 与 '<0x06>/<0x07>'，减号与括号为控制字符。"
+   },
+   {
+    "label": "Eq. (8) phonon thermal conductivity",
+    "segments": [
+     "doc_db88ead959ff:p008:b013",
+     "doc_db88ead959ff:p008:b014",
+     "doc_db88ead959ff:p008:b015",
+     "doc_db88ead959ff:p008:b016"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "含 'κph ¼ / 1 / 3ΩNq'、'X'、'qλ / v2 / qλτqλ<0x02>hωqλ' 与 '∂nqλ / ∂T / ð8Þ'，ħ 的位置被控制字符 <0x02> 占据。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": [
+     "doc_db88ead959ff:p008:b001",
+     "doc_db88ead959ff:p008:b007",
+     "doc_db88ead959ff:p008:b013"
+    ],
+    "finding": "三个编号公式共 15 个碎片段（b001—b006、b007—b011、b013—b016）全部被 corpus 标为 body_candidate，应单独立案为公式段。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "available from the corresponding authors on reasonable request",
+    "segment_id": "doc_db88ead959ff:p008:b020"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_db88ead959ff:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "段落自 'requires the knowledge of EPI on very fine electron and phonon meshes...' 至 'derived from the Boltzmann transport equation31:'；含 'EPW package38'、'6 × 6 × 6 q-mesh'、'- ∂qλV'、'Supplementary Fig. 11'、'Supplementary Table 2' 等可逐字核对处，无控制字符；bbox 43.6-291.6、y=51.3-203.2 位于左栏上部。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:¼=="
+   ],
+   "table_ref": null,
+   "basis": "式 (6) 左端：'σ ¼ / e2'，仅存公式头与分子，其余分散在 b002—b005。bbox 120.5-145.8, y=210.0-223.2。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (6) 的分母碎片：单独一段 '3ΩNk'。bbox 134.4-151.5, y=220.8-230.0。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (6) 的求和号碎片：单独一段 'X'。bbox 153.4-164.1, y=208.6-216.1。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (6) 的被求和项：'kn / v2 / knτkn <0x05> ∂fkn / ∂E'，减号位置为控制字符 <0x05>。bbox 156.0-208.7, y=210.6-231.3。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (6) 的括号对：整段只有 '<0x06> / <0x07>' 两个控制字符，括号形式不可读。bbox 184.9-214.7, y=205.1-212.6。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (6) 的编号 'ð6Þ'，独立成段。bbox 282.3-291.7, y=216.5-224.4。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:¼=="
+   ],
+   "table_ref": null,
+   "basis": "式 (7) 左端：'S ¼ / e / 3σΩNkT'，分母碎片。bbox 102.5-142.0, y=249.5-268.4。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (7) 的求和号碎片：单独一段 'X'。bbox 143.8-154.5, y=247.0-254.5。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (7) 的被求和项：'kn / ðEkn <0x05> μÞv2 / knτkn <0x05> ∂fkn / ∂E'，两处减号均为控制字符 <0x05>。bbox 146.3-226.8, y=249.0-269.7。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (7) 的括号对：整段只有 '<0x06> / <0x07>' 两个控制字符。bbox 203.0-232.7, y=243.6-251.1。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (7) 的编号 'ð7Þ'，独立成段。bbox 282.3-291.7, y=255.0-263.0。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "公式后的说明与热导率计算段完整：'where e is the electronic charge, Ω is the unit cell volume, Nk is the number of points for the electron mesh'、'power factor σS2'、'Brooks-Herring model42'、'Supplementary Fig. 13/14'、'supercell (2 × 2 × 2 conventional unit cells, 96 atoms)'、'τqλ'，无控制字符；bbox 43.6-291.7、y=289.3-500.5。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:¼=="
+   ],
+   "table_ref": null,
+   "basis": "式 (8) 左端：'κph ¼ / 1 / 3ΩNq'，分母碎片。bbox 118.5-155.2, y=508.6-527.5。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b014",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (8) 的求和号碎片：单独一段 'X'。bbox 156.9-167.7, y=506.1-513.6。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (8) 的被求和项：'qλ / v2 / qλτqλ<0x02>hωqλ'，ħ 所在位置为控制字符 <0x02>。bbox 159.6-201.6, y=512.2-528.8。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (8) 的偏导因子与编号：'∂nqλ / ∂T / ð8Þ'，脱离剩余公式部分。bbox 203.3-291.7, y=507.2-526.3。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "式 (8) 的说明段完整：'where ħ is the reduced Planck constant and vqλ is the phonon group velocity.'，含 'past first principles simulations43'、'Supplementary Table 3'、'Supplementary Note 1'，无控制字符；bbox 43.6-291.7、y=549.7-616.9。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "材料制备段逐字可读，含化学式 'ZrCo0.9 / Ni0.1Bi'、'ZrCoBi0.8Sn0.2'（下标压平但数字齐全）、纯度 'Zr 99.2%, Co 99.8%, Bi 99.999%, Sn 99.8%, and Ni 99.7%, Alfa Aesar'、'SPEX 8000 M Mixer/Mill'、'900 °C for 5 min under 50 MPa'、'ZEM-3, ULVAC'；bbox 43.6-291.6、y=629.7-739.2。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "承接左栏 b018 末句 'with the maximal' 续为 'values for the n-type and p-type samples reaching ~30 µW cm−1 K−2 and ~40 µW cm−1 K−2, respectively.'，数值与单位逐字可读；跨栏断词 'µW / cm−1' 仅换行；bbox 303.6-550.2、y=47.1-65.8 位于右栏顶部。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "数据可用性声明逐字为 'Data availability. The data that support the findings of this study are available from the corresponding authors on reasonable request.'，属知识内容（数据可用性），文本完整无控制字符；bbox 303.6-546.1、y=78.4-94.9。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b021",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'Received: 8 September 2017 Accepted: 16 March 2018'，是出版流程行，不属知识内容；bbox 303.6-501.8、y=108.7-117.7 位于数据可用性与参考文献之间。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p008:b022",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 以 'References' 起，逐条为 '1. Rode, D. L. Electron transport in InSb, As, and InP. Phys. Rev. B 3, 3287–3299 (1971).' 等编号文献条目（本页至第 29 条），是参考文献列表；bbox 303.6-551.7、y=163.0-713.7 占满右栏。"
+  }
+ ]
+}

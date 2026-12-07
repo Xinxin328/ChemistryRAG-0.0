@@ -1,0 +1,160 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 14,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p014.png",
+  "printed_page": 14,
+  "layout": "single_column_with_figure",
+  "visual_anchor": "Fig. 5 fills most of the page: panel a log-scale bar chart Time (s x procs / atom) for DFT, GP, MGP python, MGP-F python, MGP-F LAMMPS, BOP LAMMPS; panel b log-log computational cost vs Number of atoms with green/blue triangles and dashed linear references",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 5 axis tick labels (10^5 ... 10^-5, 10^2 ... 10^6), legends and bar labels have no segments; only panel letters a/b are segmented (b001, b002).",
+   "Fig. 5 caption split over b003 (caption_candidate) and b004-b007 (body_candidate).",
+   "Printed page number '14' has no segment."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p014-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p014-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p014-03.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "content_role",
+    "segments": [
+     "doc_3806d3c18816:p014:b004",
+     "doc_3806d3c18816:p014:b005",
+     "doc_3806d3c18816:p014:b006",
+     "doc_3806d3c18816:p014:b007"
+    ],
+    "finding": "Continuation lines of the Fig. 5 caption labelled body_candidate; they belong to caption b003."
+   },
+   {
+    "kind": "content_role",
+    "segments": [
+     "doc_3806d3c18816:p014:b001",
+     "doc_3806d3c18816:p014:b002"
+    ],
+    "finding": "Fig. 5 panel letters labelled body_candidate; should be figure text."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p014:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'radius, we measure the same per atom computational cost for both system sizes.' matches (italics dropped)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p014:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Panel letter 'a' of Fig. 5."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p014:b001",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Panel letter 'b' of Fig. 5."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p014:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Caption 'FIG. 5. Computational cost and scaling. a. The comparison of prediction time (s ×' with multiplication sign verified at 300 dpi; embedded line breaks."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p014:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 caption continuation (body_candidate in pilot_v3); 'processors/atom) between DFT, full GP, MGP (Python, with force and uncertainty), MGP-F' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p014:b005",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 5 caption continuation (body_candidate in pilot_v3); '(Python, with force only), MGP (LAMMPS, with force only), BOP (LAMMPS). b. The scal-' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p014:b006",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 caption continuation (body_candidate in pilot_v3); 'ing of MGP in LAMMPS with respect to different system sizes...Green: 2D' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p014:b007",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 caption continuation (body_candidate in pilot_v3); 'honeycomb lattice. Blue: 3D dense liquid.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p014:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'It is important to highlight the acceleration of the MGP...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p014:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'(100 and' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p014:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'400 training data) in Fig.5' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p014:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'and MGP (with uncertainty, fixed rank) are independent of the training set size. In the' matches; continues on next page."
+  }
+ ]
+}

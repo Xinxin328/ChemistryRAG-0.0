@@ -1,0 +1,136 @@
+although the calculated protonation probabilities were 40% and
+28–31%, respectively, as these Arg residues are exposed to the bulk
+water region. The resulting protonation pattern consists of protonated
+D55, D269, E68, E166, and E182; deprotonated K79; and standard
+protonation states for other titratable residues (i.e., deprotonated Asp
+and Glu, protonated Arg and Lys, and neutral His with a proton on the
+epsilon nitrogen). The calculated protonation probability of K652.60
+was 35% for the pose1-bound structure and 95% for the pose2-bound
+structure, respectively. Because K652.60 forms the binding pocket of
+GLPG0974, the protonation state of K652.60 might affect the binding
+mode of GLPG0974. Therefore, we conducted MD simulations with
+both deprotonated and protonated K652.60.
+The FFA2 assembly was embedded in a lipid bilayer consisting of
+269
+POPC
+molecules
+using
+CHARMM-GUI85,
+and
+soaked
+in
+23,660–23,662 TIP3P water models. 44 sodium and 60–61 chloride ions
+were added to neutralize the system with an ionic strength of 100 mM
+using the VMD plugins74 (version 1.9.2). After structural optimization
+with position restraints on heavy atoms of the FFA2 assembly, the sys-
+tem was heated from 0.1 to 300 K over 5.5 ps with a time step of 0.1 fs,
+equilibrated at 300 K for 1 ns with a time step of 0.5 fs, and annealed
+from 300 to 0 K over 5.5 ps with a time step of 0.1 fs. The positional
+restraints on heavy atoms of side chains were released, and the same
+procedure was repeated. Positional restraints on any atoms were
+released, and the system was heated from 0.1 K to 300 K over 5.5 ps with
+a time step of 0.1 fs and equilibrated at 300 K for 1 ns with a time step of
+0.5 fs. Finally, a production run was conducted for 500 ns at 300 K and
+1 bar with a time step of 1.5 fs. Three independent MD simulations were
+conducted for each GLPG0974 pose and K652.60 protonation state. All
+MD simulations were conducted using the MD engine NAMD86 (version
+2.13). For MD simulations with a time step of 1.5 fs, the SHAKE algorithm
+for hydrogen constraints was employed87. For temperature and pres-
+sure control, the Langevin thermostat and piston were used88. To
+quantify the conformation of GLPG0974, we calculated the RMSD of
+non-hydrogen GLPG0974 atoms with respect to the cryo-EM model
+after aligning on all protein backbone atoms.
+TGFα shedding assay
+Ligand-induced FFA receptor activation was measured by the TGFα
+shedding assay89, with minor modiﬁcations. HEK293A cells (Thermo
+Fisher) were seeded in a 6 cm culture dish (Greiner Bio-One) at a
+concentration of 2 × 105 cells/mL (4 mL per dish hereafter) in DMEM
+(Nissui Pharmaceutical) supplemented with 5% (v/v) FBS (Gibco), glu-
+tamine, penicillin, and streptomycin (complete DMEM), one day
+before transfection. The transfection solution was prepared by com-
+bining 10 μL of 1 mg/mL polyethylenimine Max solution (Polysciences)
+and a plasmid mixture consisting of 400 ng ssHA-Flag-FFA receptor,
+1 μg alkaline phosphatase (AP)-tagged TGFα (AP-TGFα; human codon-
+optimized), and 600 ng empty pCAGGS plasmid. For evaluation of the
+ligand-induced response of FFA3, 200 ng of Gαq/i1 was transfected,
+along with plasmids encoding GPCR and AP-TGFα. Note that the full-
+length human GPCR constructs were inserted into the pCAGGS
+expression vector with an N-terminal fusion of the hemagglutinin-
+derived signal sequence (ssHA), Flag epitope tag, and a ﬂexible linker
+(MKTIIALSYIFCLVFADYKDDDDKGGSGGGGSGGSSSGGG; the Flag epi-
+tope tag is underlined). One day after incubation, the transfected cells
+were harvested by trypsinization, neutralized with the complete
+DMEM, washed once with Hank’s Balanced Salt Solution (HBSS) con-
+taining 5 mM HEPES–NaOH (pH 7.4), and resuspended in 12 mL of the
+HEPES-containing HBSS. The cell suspension was seeded into a 96-well
+plate (Greiner Bio-One) at a volume of 90 μL (per well hereafter) and
+incubated for 30 min in a CO2 incubator. Test agonists diluted in 0.01%
+(w/v) BSA- and the HEPES-containing HBSS (at 10 × concentration) or
+vehicle were added at a volume of 10 μL, and the plate was incubated
+for 1 h. After centrifugation, conditioned media (80 µL) were trans-
+ferred to an empty 96-well plate. AP reaction solution (10 mM p-
+nitrophenyl phosphate (p-NPP), 120 mM Tris–HCl (pH 9.5), 40 mM
+NaCl, and 10 mM MgCl2) was dispensed into the cell culture plates and
+the conditioned media plate at a volume of 80 μL each. Absorbance at
+405 nm was measured before and after 1 h incubation at room tem-
+perature using a microplate reader (SpectraMax340PC384, Molecular
+Devices). Unless otherwise noted, vehicle-treated AP-TGFα release
+signal was set as a baseline. AP-TGFα release signals were ﬁtted by the
+“Nonlinear Regression: Variable slope (four parameter)” in the Prism 10
+tool with a constraint of the absolute Hill Slope values less than 2. For
+each experiment, the parameters Span (= Top – Bottom) and pEC50 of
+individual receptor mutants were normalized to those of the wild-type
+receptor performed in parallel, and the resulting Emax and pEC50 values
+were used to calculate the ligand response of the mutants.
+Flow cytometry
+Cellular surface expression of the GPCR constructs was measured
+with ﬂow cytometry90. Plasmid transfection for the ssHA-Flag-GPCR
+and the AP-TGFα reporter was performed according to the same
+procedure as described in the TGFα shedding assay section. One day
+after transfection, the cells were collected by adding 200 μL of
+0.53 mM EDTA-containing Dulbecco’s PBS (D-PBS), followed by
+200 μL of 5 mM HEPES–NaOH (pH 7.4)-containing HBSS. The cell
+suspension was transferred to a 96-well V-bottom plate in duplicate
+and ﬂuorescently labeled with an anti-Flag epitope (DYKDDDDK) tag
+monoclonal antibody (Clone 1E6, FujiFilm Wako Pure Chemicals, cat.
+no. 012-22384; 10 μg/mL diluted in 2% goat serum- and 2 mM EDTA-
+containing D-PBS (blocking buffer)) and a goat anti-mouse IgG sec-
+ondary antibody conjugated with Alexa Fluor 488 (Thermo Fisher
+Scientiﬁc, cat. no. A11001; 10 μg /mL diluted in the blocking buffer).
+After washing with D-PBS, the cells were resuspended in 200 μL of
+2 mM EDTA-containing D-PBS and ﬁltered through a 40-μm ﬁlter. The
+ﬂuorescent intensity of single cells was quantiﬁed by an EC800 ﬂow
+cytometer equipped with a 488 nm laser (Sony). The ﬂuorescent
+signal derived from Alexa Fluor 488 was recorded in an FL1 channel,
+and the ﬂow cytometry data were analyzed with the FlowJo software
+(FlowJo). Live cells were gated with a forward scatter (FS-Peak-Lin)
+cutoff at the 390 setting, with a gain value of 1.7. Values of mean
+ﬂuorescence intensity (MFI) from ~ 20,000 cells per sample were
+used for analysis. For each experiment, we normalized an MFI value
+of the mutants by that of WT performed in parallel and denoted
+relative levels.
+Statistical analysis
+For the functional analysis, statistical analyses were performed using
+the GraphPad Prism 10 (Ver 10.1.0) software (GraphPad), and the
+methods are described in the legends of the ﬁgures. The representa-
+tion of symbols and error bars is described in the legends. Symbols are
+mean values of indicated numbers of independent experiments.
+Unless otherwise noted, error bars and shaded areas denote SEM. For
+multiple comparison analysis, one-way ANOVA followed by the Dun-
+nett’s test was used.
+Reporting summary
+Further information on research design is available in the Nature
+Portfolio Reporting Summary linked to this article.
+Data availability
+The raw images of TUG-1375/4-CMTB-bound FFA2–Gi complex and
+GLPG0974-bound FFA2-BRIL before motion correction have been
+deposited in the Electron Microscopy Public Image Archive under
+accession EMPIAR-12493 [10.6019/EMPIAR-12493]. The cryo-EM den-
+sity map and atomic coordinates for TUG-1375/4-CMTB-bound
+FFA2–Gi complex and GLPG0974-bound FFA2-BRIL have been depos-
+ited in the Electron Microscopy DataBank: EMD-39003 and EMD-
+39004, and PDB under accessions: 8Y6W and 8Y6Y, respectively. The
+Article
+https://doi.org/10.1038/s41467-025-57983-4
+Nature Communications|   (2025) 16:2809 
+13

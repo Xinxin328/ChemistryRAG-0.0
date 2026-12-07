@@ -1,0 +1,369 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 35,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p035.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 35,
+  "layout": "single_column",
+  "visual_anchor": "b000-b011 为 x=72.0-540.0 的单栏正文行（b003、b011 止于 x<423 为段末），b004 x0=89.6 为段落首行缩进；b012 的 bbox=(72.0,364.0,540.0,448.2) 高 84.2 pt、占六行，是横跨整栏宽的表格注块；b013/b014/b015 的 bbox 挤在 y=463.2-491.0 一条带内、横向分成 x≈153.5-354.5 与 x≈323.7-504.8 两段重叠的区带，是表头；b016-b021 为 x=84.6-510.5、y=501.1-617.7 的六条横带（行距约 19 pt），是表 5 的六个数据行；b022 bbox=(454.9,607.5,525.7,623.8) 落在最后一列位置并向右越出数据行右缘；b023-b025 回到单栏正文，b025 为页末两行脚注。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "表 5 占据本页中段：表头被拆成 b013/b014/b015 三块且横向互相重叠，六个数据行 b016-b021 各为一条长带，Eg 行的最右列溢出成 b022。",
+   "tables.jsonl（7 条记录，页 20/22/31/33/37）没有 pdf_page=35 的条目，表 5 无行列结构数据，整表 hold。",
+   "b016-b021 行末的 '4.40141'、'2.88141'、'55.79141'、'0.26,135' 及 b022 的 '1.50,137 2.0138' 都是数值与引文号粘连，无法从文本层拆开。",
+   "b024 行中出现孤立的脚注标记 ' 6'，对应页末脚注 b025（以 '6Here' 开头）。",
+   "页底孤立页码 35（b026）。"
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 5",
+    "segments": [
+     "doc_7ed5f0ce8489:p035:b013",
+     "doc_7ed5f0ce8489:p035:b014",
+     "doc_7ed5f0ce8489:p035:b015",
+     "doc_7ed5f0ce8489:p035:b016",
+     "doc_7ed5f0ce8489:p035:b017",
+     "doc_7ed5f0ce8489:p035:b018",
+     "doc_7ed5f0ce8489:p035:b019",
+     "doc_7ed5f0ce8489:p035:b020",
+     "doc_7ed5f0ce8489:p035:b021",
+     "doc_7ed5f0ce8489:p035:b022"
+    ],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 无本页条目；表头三块 bbox 互相重叠、列数无法对齐，Eg 行最右列另立 b022，且多个单元格数值与引文号粘连。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "missing_table_structure",
+    "segments": [
+     "doc_7ed5f0ce8489:p035:b013",
+     "doc_7ed5f0ce8489:p035:b014",
+     "doc_7ed5f0ce8489:p035:b015",
+     "doc_7ed5f0ce8489:p035:b016",
+     "doc_7ed5f0ce8489:p035:b017",
+     "doc_7ed5f0ce8489:p035:b018",
+     "doc_7ed5f0ce8489:p035:b019",
+     "doc_7ed5f0ce8489:p035:b020",
+     "doc_7ed5f0ce8489:p035:b021",
+     "doc_7ed5f0ce8489:p035:b022"
+    ],
+    "finding": "表 5 的表头与数据行在 corpus_v1 里只是 body_candidate 块，tables.jsonl 未收录；表头块 bbox 重叠、Eg 行溢出成独立块，需补结构后才能入库。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'orbital-resolved Umm′ and Jmm′ matrices' 与行末 'summation re-'，撇号符号 ′ 保留、断词连字符保留；bbox=(72.0,74.1,540.0,87.5)、ro=0。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'lations involving Slater integrals of atomic Hartree-Fock calculations.80 This approach thus'，与 b000 拼合为 'relations'，引文号 80 粘连；bbox 高 16.3 pt、ro=1。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'differs from the here-presented scheme, which does not rely on model systems like the free'，'here-presented' 连字符完整；bbox 宽 468.0 pt、ro=2。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为整句 'atom and includes intra-manifold screening effects, such as t2g ↔eg.'，双向箭头 '↔' 与句号保留，t2g/eg 下标拍平；bbox=(72.0,146.2,422.0,159.9) 为段末行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'The wide range of band gap values reported in both the theoretical and experimental'，bbox x0=89.6 为段落首行缩进；ro=4。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'literature underscores the pressing need for a more profound understanding of the insulat-'，行末 'insulat-' 断词保留；bbox 宽 468.0 pt、ro=5。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'ing behavior of β-MnO2. Considering the charge-transfer nature of the band gap and the'，与 b005 拼合为 'insulating'，β-MnO2 下标拍平；bbox 高 12.8 pt、ro=6。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'coexistence of relatively localized and strongly hybridized states in both the Mn-d shell and'，轨道标签 Mn-d 保留；bbox 宽 468.0 pt、ro=7。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'the O-p shell, orbital-resolved DFT+U calculations offer a promising starting point. In the'，句读完整；bbox 宽 468.0 pt、ro=8。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'interest of comparability, our calculations are carried out using a setup equivalent to that of'，句子未截断；bbox 宽 468.1 pt、ro=9。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'Ref. 54, imposing the A1-AFM ordering in a 2 × 2 × 2 supercell containing 48 atoms and'，两个乘号 '×' 与原子数 48 齐全；bbox 高 12.1 pt、ro=10。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为整句 'considering once again different Hubbard manifolds.'，bbox=(72.0,337.6,338.8,349.6) 行短符合段末，ro=11。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b012",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 以 'Table 5:' 起头，逐字含 'A1-AFM β-MnO2'、'PBEsol+U+V'、'inter-site'、'Ref.54'、'OAO projectors'；'parameteri- / zations' 为行末断词保留，上下标拍平；bbox=(72.0,364.0,540.0,448.2) 横跨整栏宽。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b014",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 5",
+   "basis": "text 为 '(Ref. 54) / +U Mn+V Mn−O'，bbox=(323.7,463.2,465.5,491.0) 与 b013 的右缘（x=354.5）在 x 向重叠 30.8 pt，列归属无法确定；tables.jsonl 无本页条目。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b013",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 5",
+   "basis": "flags=fragmented_formula_table_or_figure，text 为 'PBEsol / +U Mn / t2g / +U Mn / t2g + U O / pz / +U Mn' 共 7 段，bbox=(153.5,463.4,354.5,486.7) 与其他表头块重叠；无结构数据可核。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b015",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 5",
+   "basis": "text 为 '(Ref. 54) / Expt.'，bbox=(388.7,471.4,504.8,491.0) 与 b014 同在一条带内，表头末两列的归属只能靠 y 坐标猜。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b016",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 5",
+   "basis": "text 为 'U1 (eV) / — / 1.59 / 1.64 / 6.34 / 6.76 / —'，整行合并为一块，行内单元格只靠 ' / ' 分隔；tables.jsonl 无本页条目。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b017",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 5",
+   "basis": "text 为 'U2/V (eV) / — / — / 4.62 / — / (0.99, 1.10) / —'，单元格内含括号与逗号组成的双值 '(0.99, 1.10)'，列归属无法确认。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b018",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "superscript_citation_merged",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": "Table 5",
+   "basis": "text 为 'a (˚A) / 4.37 / 4.37 / 4.38 / 4.40 / 4.39 / 4.40141'，末格数值与引文号粘连成 '4.40141'，Å 拆成 '˚A'；行内列界无法核。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b019",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "superscript_citation_merged",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": "Table 5",
+   "basis": "text 为 'c (˚A) / 2.83 / 2.86 / 2.88 / 2.94 / 2.92 / 2.88141'，末格 '2.88141' 数值与引文号粘连，Å 拆成 '˚A'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b020",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": "Table 5",
+   "basis": "text 为 'V0 (˚A3) / 54.68 / 54.64 / 55.26 / 57.07 / 56.35 / 55.79141'，末格 '55.79141' 粘连，单位 '˚A3' 同时有 Å 拆分与上标 3 拍平。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b021",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": "Table 5",
+   "basis": "text 为 'Eg (eV) / 0.00 / 0.00 / 1.01 / 0.02 / 0.32 / 0.26,135'，末格为 '0.26,135'，且该行末列还有 b022 的另两个值，单元格边界混乱。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b022",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": "Table 5",
+   "basis": "text 为 '1.50,137 2.0138'，bbox=(454.9,607.5,525.7,623.8) 落在最后一列且右缘越出其他行（x=507.6），是 Eg 行末列的溢出块，两个值各带粘连引文号。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'The first manifold solely considers the t2g orbitals in order to single out the impact of'，bbox x0=89.6 为段落首行缩进，t2g 下标拍平；ro=23。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'the localized Mn-d states. 6 As shown in Table 5, this correction only marginally influences'，脚注标记 6 与正文之间留一空格、表号 Table 5 完整；bbox 高 16.3 pt、ro=24。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为页末脚注 '6Here, we use the t2g irreducible representation in spite of the actual D4h site symmetry of Mn4+ and / therefore neglect the small energetic splitting between the A1g, B1g and B2g representations.'，对称群与不可约表示标签齐全、下标拍平；bbox=(72.0,695.7,540.0,723.5) 两行块、位于正文之下。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p035:b026",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '35'，bbox=(300.1,740.5,311.9,752.5) 位于页底居中页脚位置，是孤立页码。"
+  }
+ ]
+}

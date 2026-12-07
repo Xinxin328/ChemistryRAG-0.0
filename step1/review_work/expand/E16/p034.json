@@ -1,0 +1,325 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 34,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p034.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 34,
+  "layout": "single_column",
+  "visual_anchor": "b000 的 bbox=(72.0,72.7,490.4,88.3) 高 15.6 pt、止于 x=490.4，是页首的节标题行；b001 起全部 bbox 为 x=72.0-540.0 的单栏正文，每行高约 12-17 pt、行距约 24 pt；b007、b010、b013、b024 等行止于 x<540 为段末；b008 x0=89.6 为段落首行缩进；b027 位于页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页无公式、无表格、无图；整页为 4.3 节开头的连贯正文。",
+   "'w¨ustite'（b003）与 'Czy˙zyk'（b026）的上标符（ü 的两点、Ż 的点）被排到字母之后，属字形/间距问题，含义无歧义。",
+   "多处引文号粘连：b005 的 .133、b009 的 .134、b015 的 .135,136、b016 的 )137、b017 的 .138、b019 的 ).139、b021 的 .54,139、b023 的 .54、b024 的 states54 与 ,140、b025 的 obtained83。",
+   "β-MnO2、TN、P42/mnm 的下标均拍平。",
+   "页底孤立页码 34（b027）。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 '4.3 / The importance of correcting ligand states in β-MnO2'，编号 4.3 与希腊字母 β 保留、MnO2 的下标 2 拍平；bbox 高 15.6 pt、独占页首一行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'Unlike in TM sulfides, partially filled d shells of TM oxides are a frequent target for on-site'，'on-site' 连字符完整；bbox=(72.0,106.2,540.0,118.2)、ro=1。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'see the discussion e.g. in Ref. 73'，文献号 73 完整、括号成对；bbox 宽 468.0 pt、ro=2。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'the prototypical w¨ustite (FeO)' 与 'so-called'，'w¨ustite' 的两点排在 u 之后；化学式 FeO 完整；bbox 宽 468.0 pt、ro=3。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'charge-transfer insulators, often involving highly oxidized and/or heavy TM species, exhibit'，'charge-transfer' 连字符与 'and/or' 斜杠保留；bbox 宽 468.1 pt、ro=4。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'O-2p →d band gaps.133' 与 'electrons localized on O-2p orbitals'，箭头 '→' 与 O-2p 轨道标签保留，引文号 133 粘连；bbox 高 16.3 pt、ro=5。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'complexity to the definition of the Hubbard manifold for DFT+U calculations, as studied'，'DFT+U' 完整；bbox 宽 468.0 pt、ro=6。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为整句 'below for the case of β-MnO2.'，β 与下标拍平情况已登记；bbox=(72.0,249.7,226.8,262.6) 行短符合段末。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'rutile structure (space group P42/mnm), β-MnO2 displays a complex'，空间群 P42/mnm 的斜杠保留、下标 2 拍平；bbox x0=89.6 为段落首行缩进。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'antiferromagnetic (AFM) ordering below TN = 92 K.134'，温度数值 92 K 与括号完整，TN 下标拍平、引文号 134 粘连；bbox 高 18.1 pt、ro=9。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'collinear arrangement of the Mn4+ ions along'，电荷态 4+ 拍平为平排字符；bbox 高 17.0 pt、ro=10。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 '[001], referred to as A1-AFM.69 Considerable uncertainty surrounds the electronic properties'，晶向 [001] 方括号保留、引文号 69 粘连；bbox 高 16.3 pt、ro=11。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'of β-MnO2. Sato et al. measured a large electrical resistivity at 0.3 K, suggesting insulating'，数值 0.3 K 与 'Sato et al.' 完整；bbox 高 12.9 pt、ro=12。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'behavior.134 However, the magnitude of the band gap has not been yet determined with uni-'，引文号 134 粘连、行末 'uni-' 断词；bbox 高 16.3 pt、ro=13。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'versally accepted accuracy. Mid-twentieth-century works reported narrow band gaps around'，与 b013 拼合为 'universally'；bbox 宽 468.0 pt、ro=14。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 '0.26 −0.28 eV,135,136' 与行末 'much larger val-'，数值 0.26、0.28 与单位 eV 齐全，引文号粘连、断词保留；bbox 高 16.3 pt、ro=15。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'ues ranging from 1.5 eV (nanocacti and nanorods)137 to 2.0 eV for β-MnO2 nanostructures'，两个数值 1.5、2.0 eV 完整，引文号 137 粘连；bbox 高 18.1 pt、ro=16。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'grown on fluorine-doped tin oxide.138 These results align with a reported hybrid functional'，引文号 138 粘连、'fluorine-doped' 连字符完整；bbox 高 16.3 pt、ro=17。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'DFT (PBE0) value of 1.5 eV, but not with a prediction of the closely related HSE03 func-'，数值 1.5 eV 与 PBE0、HSE03 名称完整，行末 'func-' 断词；bbox 高 11.9 pt、ro=18。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'tional (0.6 eV).139 Previous works employing the shell-averaged DFT+U approach suggest'，数值 0.6 eV 完整、引文号 139 粘连；bbox 高 16.3 pt、ro=19。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'that a band gap is not opened unless the Mn-d states are corrected using U values larger'，'Mn-d' 轨道标签保留；bbox 宽 468.0 pt、ro=20。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'than 6 eV.54,139 In general, the calculated properties are sensitive to the choice of projector'，数值 6 eV 与两个引文号齐全；bbox 高 16.3 pt、ro=21。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'functions. For instance, NAO projectors stabilize a ferromagnetic ordering, whereas OAO'，缩写 NAO、OAO 完整；bbox 宽 468.1 pt、ro=22。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'projectors favor the expected A1-AFM ordering.54 Only by adding inter-site V between'，引文号 54 粘连、'inter-site' 连字符完整；bbox 高 16.3 pt、ro=23。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'Mn-d and O-p states54 or Hund’s J corrections,140 small gaps ranging from 0.25 to 0.32 eV'，两个引文号粘连，撇号用 ’；数值 0.25、0.32 eV 完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'emerge. A band gap of 0.8 eV was also obtained83 with the anisotropic DFT+U+J approach'，数值 0.8 eV 与 'DFT+U+J' 完整，引文号 83 粘连；bbox 高 16.3 pt、ro=25。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'of Czy˙zyk and Sawatzky. In this method, shell-averaged Hubbard U and J corrections are'，'Czy˙zyk' 的点符排在 z 之后；bbox 高 12.0 pt、ro=26，句子续至下页。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p034:b027",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '34'，bbox=(300.1,740.5,311.9,752.5) 位于页底居中页脚位置，是孤立页码。"
+  }
+ ]
+}

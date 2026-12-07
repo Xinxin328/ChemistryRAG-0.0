@@ -1,0 +1,113 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "figure_and_caption_then_two_column",
+  "visual_anchor": "本页第一个 segment 是 b001，bbox x=54.0-562.1、y=271.7-292.1，横跨整宽；b002 bbox 同样整宽、y=291.7-326.6 紧随其下，二者构成整宽跨栏块。y=271.7 以上无任何 segment，是未产出文本的整幅图区域。其下 b003/b004/b005 落在左栏 x=54.0-299.1（y=351.0-723.7），b006 落在右栏 x=317.0-562.1（y=351.0-723.7）。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页面无印刷页码；上部为整幅图（无文本 segment 产出），其下是中国际宽图注 b001+b002，再下为双栏正文。",
+   "b001 与 b002 是同一图注 FIG. 1 的两段：b001 止于 'at T = T0 = 300 K,'（逗号），b002 承接权重式后依次描述 (b)、(c) 子图。",
+   "图注 b002 内含行内式 'wk(β) = e−(β−β0)Uk+v(k)/k−1'，上标压平；图内小字（坐标轴、图例）未产出独立 segment，故无 figure_text 可排除。",
+   "b003 开头 'choice.' 承接 p006 b022 页底 'which come as a natural CVs'，属跨页续句。",
+   "b006 的 text 有空格合并：'dual-cutoffon'（cutoff on）、'neffis plotted'（neff is）。",
+   "b006 止于 'it has been recently shown[63] that'，句子未完结，续至 p008。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p007:b002"
+    ],
+    "finding": "FIG. 1 图注的续段 b002 被解析为 body_candidate，应为 caption（与 b001 本属同一图注）。"
+   },
+   {
+    "kind": "spacing_merge",
+    "segments": [
+     "doc_13b0ef8e9a95:p007:b006"
+    ],
+    "finding": "b006 出现 'cutoffon' 与 'neffis' 两处词间空格丢失，属解析合并，非文本更正。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p007:b001",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注首段逐字含 'FIG. 1.'、'Alanine dipeptide in the multicanonical ensemble'、'Tmin = 300 K, Tmax = 1000 K'、'(a) Explored configurations as a function of the dihedral angles'；bbox 横跨整宽 x=54.0-562.1，ro=0。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p007:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "图注续段逐字含 'wk(β) = e / −(β−β0)Uk+v(k) / k−1'、'φ = 0'、'isothermal simulation at 300 K'、'(b) Free energy difference between the two basins ∆FAB'、'(c) Reweighted free energy surface'；上标压平，减号 U+2212 在文本中，bbox 与 b001 同宽接排。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p007:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏上段逐字含 'intermediate temperatures β and pressures p'、'short unbiased simulation'、'pressure term p is multiplied by β in Eq. 18'、'choice of β0 and p0 is completely free'；行末连字符（temper-、tem-、mat-、con-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p007:b004",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "子标题文本逐字为 'Example: Chignolin'，bbox x=136.7-216.4、y=539.1-548.1 处于左栏，ro=3，单行完整。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p007:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏末段逐字含 'chignolin (CLN025)'、'CHARMM22* force field[57] and TIP3P water (about 2800 molecules)'、'Tmin = 270 K to Tmax = 800 K'、'pmin = 1 bar to pmax = 4000 bar'、'T0 = 500 K'、'p0 = 2000 bar'、'92 steps in temperature and 26 in pressure'、'N{β,p} = 2392 points'；数字与单位完整，行末连字符（simula-、temper-）保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p007:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "右栏整段逐字含 '91 (β, p)-points are discarded'、'40 multiple walkers'、'300 ns'、'GROMACS patched with PLUMED'、'Fig. 2a'、'Cα-RMSD'、'NMR structure[60]'、'RMSD goes below 0.1 nm'、'above 0.4 nm'、'Ref. 61'、'block analysis described in Appendix A'、'Ref. 62'、'shown[63]'；出现 'cutoffon'、'neffis' 两处空格合并，行末连字符（dis-、mul-、experimen-）保留。"
+  }
+ ]
+}

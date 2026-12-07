@@ -1,0 +1,114 @@
+{
+ "page": {
+  "doc_id": "doc_fc5c14ec43a2",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_fc5c14ec43a2-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "three_column_with_two_column_header",
+  "visual_anchor": "b006 sits at the top left, bbox (36.9,21.4)-(85.6,28.8); the title block b000 spans x36.9-277.2 (two column widths) at y50.9-99.2; the abstract b002 spans x36.8-379.1 at y153.9-339.8, i.e. across the first two columns; three body columns start near y278 at x36.9 (b003, width 164 pt), x214.9 (b004, width 164 pt) and x393.1 (b005, width 164 pt) and run to y716; b009 is a 10.7 pt-wide strip at x563.7-574.4 on the right edge, flagged rotated_text.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Reading order is not monotone with the column layout: b004 (middle column, x214.9-379.2) is ro=4 while b003 (left column, x36.9-201.1) is ro=5; b008 (left-column footnote, ro=6) and b005 (right column, ro=7) follow.",
+   "Block boundary defect: b002 ends with a stray 'T' on its last line and b003 begins 'he synthesis of fullerenes'; the letter is carried by the abstract block and missing from the body block.",
+   "No formula or table segments on this page; tables.jsonl has no entry for this document.",
+   "No segment covers the strip below y=716 or the area right of x=557 except the rotated download stamp b009."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "block_boundary_error",
+    "segments": ["doc_fc5c14ec43a2:p001:b002", "doc_fc5c14ec43a2:p001:b003"],
+    "finding": "b002 ends '...nonbenzenoid carbon allotropes.' followed by an isolated 'T'; b003 begins 'he synthesis of fullerenes (1), carbon'. The 'T' belongs at the head of b003, so b002 carries a foreign character and b003 loses the first letter of its first word."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_fc5c14ec43a2:p001:b006",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Journal section label at bbox (36.9,21.4)-(85.6,28.8), above the title block b000 and outside the body columns; text is the single word 'RESEARCH', masthead matter with no article content."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Title block bbox (36.9,50.9)-(277.2,99.2), spanning two column widths. Text reads 'NANOMATERIALS' and 'Biphenylene network: A nonbenzenoid carbon allotrope' verbatim; the title string recurs identically in p006 b000, so it is self-consistent at text layer."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": ["glyph_map:#=ˇ (caron placed before its base letter)"],
+   "table_ref": null,
+   "basis": "Byline at ro=2, bbox (36.8,112.1)-(337.1,142.7): ten author names with superscripts 1,2,3 and a dagger on 'Qitang Fan1†' and 'Linghao Yan2†'. Names 'Ondˇrej Krejˇcí' carry U+02C7 (háček) displaced in front of the base letter; the same two names appear as 'Ond#ej Krej#í' on p006 b001, so the mapping is #/ˇ = caron and no letter or digit is lost."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p001:b002",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": ["text_extra_or_interleaved"],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Abstract bbox (36.8,153.9)-(379.1,339.8), spanning the first two columns. Abstract wording runs '...nonbenzenoid carbon allotropes.' and then the block carries an isolated 'T' on its own final line; that 'T' is the first letter of the paragraph continued in b003 as 'he synthesis of fullerenes'. 'sp2' appears flattened from the superscript."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p001:b003",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": ["text_missing"],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "reading_order_page_level"],
+   "table_ref": null,
+   "basis": "Left body column bbox (36.9,278.4)-(201.1,632.3) begins 'he synthesis of fullerenes (1), carbon', so the first word is truncated: the leading 'T' is absent here and sits at the end of b002. Rest of the block is intact ('sp, sp2, and sp3', 'pen- taheptite (7)', '(9–13)'); line-end hyphens are retained."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p001:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "reading_order_page_level"],
+   "table_ref": null,
+   "basis": "Middle column bbox (214.9,278.4)-(379.2,716.0), ro=4 although it lies to the right of b003 (ro=5); the block itself is complete and continuous. Verbatim strings: 'phagraphene (24)', 'TTBP', 'Au(111)', 'DHTP', 'poly(2,5-difluoro-para-phenylene) (PFPP)', 'C-C coupling by HF-zipping (28–31)'. Line-end hyphens retained ('phag- raphene', 'de- brominative')."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p001:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "reading_order_page_level"],
+   "table_ref": null,
+   "basis": "Right column bbox (393.1,48.3)-(557.3,716.0). Numeric and unit content is present verbatim: '8.8 ± 0.2 Å', 'widths of 12 and 18 carbon atoms', '2.4 (±0.3):1', '300 K', '500 K', '680 K', '700 K', 'F1s (686.8 eV)', 'Br3p3/2 (183.5 eV)', '1:3:3:2'. 'Br3p3/2', 'C1s', 'F1s' are flattened subscripts; line-end hyphens retained ('scan- ning', 'anneal- ing')."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p001:b008",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "Affiliation footnote at the foot of the left column, bbox (36.9,651.8)-(198.6,715.7): '35032 Marburg, Germany', 'FI-00076 Aalto, Finland', '920-1192 Kanazawa, Japan', the dagger note '†These authors contributed equally to this work.' and both corresponding emails are verbatim; 'Kakuma- machi' keeps its line-end hyphen."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p001:b009",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Narrow strip bbox (563.7,235.3)-(574.4,520.6) on the right edge, quality flag rotated_text; text 'Downloaded from https://www.science.org at Xiamen University on September 24, 2026' is a download stamp, not article content."
+  }
+ ]
+}

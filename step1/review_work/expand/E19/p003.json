@@ -1,0 +1,135 @@
+{
+ "page": {
+  "doc_id": "doc_b7cf3959b951",
+  "pdf_page": 3,
+  "image": "step1/corpus_v1/review_images/doc_b7cf3959b951-p003.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000–b003 在左栏 x=42.5–292.0（y 49–514），b004–b007 在右栏 x=303.3–552.8；b008 图注 bbox 横跨 42.5–552.8 位于页底 y=689.4–727.4，是唯一全宽块。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "ro 先左栏 b000→b003，再右栏 b004→b007，最后页底全宽图注 b008，符合两栏加通栏图注的版式。",
+   "b007 的 content_role 为 caption_candidate，但文本是正文段落（'Fig. 1 illustrates the overall workflow ...'），真实图注是 b008。",
+   "右侧栏正文止于 y≈515，图注起于 y≈689，中间约 174 pt 的空白区无任何文本 segment，应为 Fig. 1 图像区（图内文字未入文本层）。",
+   "全页系统性丢失 fi/fl 连字：'eld/elds'、'rst'、'congurations'、'ngerprinting'、'conﬁgura-'；含义可恢复。",
+   "页面上未印出页码，printed_page 为 null。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudged",
+    "segments": [
+     "doc_b7cf3959b951:p003:b007"
+    ],
+    "finding": "b007 content_role=caption_candidate，但其文本是正文段落而非图注；应作 body_text，图注为 b008。"
+   },
+   {
+    "kind": "sign_or_symbol_lost",
+    "segments": [
+     "doc_b7cf3959b951:p003:b001"
+    ],
+    "finding": "配体名中 '3,30,5,50-azobenzenetetracarboxylate' 的位次标记呈现为数字 0，上标撇号类符号在文本层不可辨，化学命名记号无法确认。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_b7cf3959b951:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "方法名逐字可读：'Feynman–Hibbs variational approach'、'H2@MOF systems'、引用号 45,46 与 47,48、49–52 齐全；fi 连字丢失使 'force elds' 缺 f+i，属系统性字形丢失。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p003:b001",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "sign_or_symbol_lost"
+   ],
+   "caveats": [
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "数值 '432 atoms and 10 178 Å3'、'6-connected'、'4-connected'、'Fig. 1a' 可读，但配体名呈现为 '3,30,5,50-azobenzenetetracarboxylate'，位次上标撇号被数字 0 代替，符号在文本层无法确认，原样入索引会带出错误的化学位次。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p003:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'In- and Fe-versions' 与 'H2 adsorption.53,54' 逐字可读，两端对齐行的空隙被拆为 '/' token，未丢词。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p003:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "数值与名称逐字保留：'spanning from 10 K to 80 K'、'MLP-Grand Canonical Monte Carlo (GCMC)'、'at 77 K'、'Al-soc-MOF-1d'；fi 连字丢失（'rst'、'congurations'），块在页末 'of' 处续到右栏 b004。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p003:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'importance to further develop advanced MOF sorbents for efficient H2 storage.' 承接左栏 b003 的断句，句子完整，无字符缺损。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p003:b005",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "一级标题 'Results and discussion'，bbox (303.3,87.7,448.0,101.6) 位于右栏顶部，字体行高大于正文。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p003:b006",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "二级标题 'Overall computational strategy'，单行完整，bbox 行高 (8.9 pt) 小于一级标题，位于 b005 之下。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p003:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "正文段落，数值逐字保留：'from 8 to 134 molecules per unit cell, i.e. from 0.31 wt% to 5.25 wt%'、'time step of 0.5 fs'、'21k + data points'、'DeepMD-kit'、'Fig. 1a/b/c'；fi 连字丢失（'ngerprinting'、'congura-'）。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p003:b008",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注文本完整：'Fig. 1 Workflow devised for the derivation and validation of a machine learning potential for H2@Al-soc-MOF-1d ...'，分项 (a)–(e) 齐全，无截断或乱码。"
+  }
+ ]
+}

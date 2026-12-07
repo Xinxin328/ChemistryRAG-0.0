@@ -1,0 +1,164 @@
+{
+ "page": {
+  "doc_id": "doc_2a0fe3065ac8",
+  "pdf_page": 9,
+  "image": "step1/corpus_v1/review_images/doc_2a0fe3065ac8-p009.png",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b001—b005 的 bbox 横向覆盖 x≈42.5—530，宽于单栏，ro=1—5 自 y=68.0 递增到 y=164.8，构成表格区；b006 bbox=(39.7,171.1,561.2,185.5) 为全宽正文行；y=185.5 至 y=590.7 之间无任何 segment（图为无文字区）；b007 bbox=(39.7,590.7,294.9,707.3) 与 b008 bbox=(306.1,590.8,561.3,697.3) 左右并列，ro=7、8 先左后右，构成图注的两栏排版。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Table 3 的表格文本被切成 b001—b005 五个块，块内以 ' / ' 连接的数值序列没有列分隔信息，表头（分子名、SGDML/SO3KRATES、Energy/Forces）与数据行混在同一块里。",
+   "doc_2a0fe3065ac8/tables.jsonl 为空文件（0 字节），本页表格没有任何行列结构可依据，整表只能 hold。",
+   "Table 3 跨页：本页只给出 MD22 的 7 个体系与两组 SO3KRATES 结果，续表可能在上一页或本页之外。",
+   "b007 与 b008 是同一 Fig. 6 图注的左右栏续段；b007 末尾 'for the training' 由 b008 的 'conformations (upper, blue)' 接续。"
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 3",
+    "segments": [
+     "doc_2a0fe3065ac8:p009:b001",
+     "doc_2a0fe3065ac8:p009:b002",
+     "doc_2a0fe3065ac8:p009:b003",
+     "doc_2a0fe3065ac8:p009:b004",
+     "doc_2a0fe3065ac8:p009:b005"
+    ],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 为空，无行列定义；dump 里表头与数据行合并在同一 segment，数值只用 ' / ' 串联，无法确定每个数值落在哪一列。整表 hold。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "table_not_detected",
+    "segments": [
+     "doc_2a0fe3065ac8:p009:b001",
+     "doc_2a0fe3065ac8:p009:b002",
+     "doc_2a0fe3065ac8:p009:b003",
+     "doc_2a0fe3065ac8:p009:b004",
+     "doc_2a0fe3065ac8:p009:b005"
+    ],
+    "finding": "Table 3 的五个单元格块在 corpus_v1 里 role 全是 body_candidate、tables=-，tables.jsonl 无对应条目；需要有表格结构的解析才能入索引。"
+   },
+   {
+    "kind": "role_misjudged",
+    "segments": [
+     "doc_2a0fe3065ac8:p009:b008"
+    ],
+    "finding": "b008 是 Fig. 6 图注右栏的续段（接 b007 的 'for the training'），role 却被标为 body_candidate。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [],
+  "review_mode": "text_layer_only"
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2a0fe3065ac8:p009:b000",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "文本逐字为 'Table 3 | Performance on MD22'，稿件内表号与标题齐全，bbox 高仅 8.9 pt、位于表格区上方 ro=0，符合表注位置。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p009:b001",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken",
+    "table_incomplete"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "该块把 7 个体系名（Ac-Ala3-NHMe、DHA、Stachyose、AT-AT、AT-AT-CG-CG、Buckyball catcher、Double walled nanotube）与 '# training points' 行的 6k/8k/8k/3k/2k/600/800 混在同一行用 ' / ' 串联；tables.jsonl 无行列定义，无法判定哪一数值属于哪一列。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p009:b002",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken",
+    "table_incomplete"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "文本为 'SGDML / Energy / Forces' 后接 14 个数值（0.39、0.79、1.29、0.75、4.00、0.68、0.72、0.69、1.42、0.70、1.17、0.68、4.00、0.52），表头与数据行同块；tables.jsonl 为空，列归属无从判定，不能整表批准。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p009:b003",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken",
+    "table_incomplete"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "文本为 'SO3KRATES / Energy / Forces' 后接 14 个数值（0.337、0.244、0.379、0.242、0.442、0.435、0.178、0.216、0.345、0.332、0.381、0.237、0.993、0.727），与 b002 同样缺列分隔与行列结构。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p009:b004",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken",
+    "table_incomplete"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "文本为 '# training points / 1k / 1k / 1k / 1k / 1k / 1k / 1k'，行标签与 7 个 '1k' 同块串接；tables.jsonl 无对应条目，无法确认该行在表中的列范围。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p009:b005",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken",
+    "table_incomplete"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "文本为 'SO3KRATES / Energy / Forces' 后接 14 个数值（0.270、0.417、0.338、0.363、0.571、0.623、0.237、0.310、0.387、0.404、0.343、0.224、1.171、0.761），结构同 b002/b003，缺列归属。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p009:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字给出 'mean absolute errors (MAEs)'、'MD22 benchmark'、'constant number of 1k training points'，单位写作 'kcal mol−1' 与 '1 kcal mol−1 Å−1'，负号 U+2212 与 Å 字符均在，仅上标被压平。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p009:b007",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "图注逐字含 'Fig. 6 | Power spectra and potential energy surface exploration via minima hopping'，数值 '10k minima'、'20 M molecular dynamics steps'、'~10 M PES evaluations' 齐全；行末 'mole- cular' 保留连字符，'anNVE' 缺一个空格，属排版差异。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p009:b008",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "承接 b007 的图注续段，逐字含 'conformations (upper, blue)'、'two of the six backbone angles in Ac-Ala3-NHMe'、'ψ −ϕ space'、'A–D in (d)'，符号 U+2212 与 U+03C8/U+03D5 均在；化学式 Ac-Ala3-NHMe 的上标被压平但含义无歧义。"
+  }
+ ]
+}

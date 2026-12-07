@@ -1,0 +1,46 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 19,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p019.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 19,
+  "layout": "single_column",
+  "visual_anchor": "本页第一个文本块 b000 直到 y=241.4 才出现，其上方 y≈72—240 无任何 segment，为 Figure 1 的图形区域；b000 为 x=72.0—540.1、y=241.4—282.2 的全宽图注；b001—b017 为 x=72.0—540.0 的整宽正文（b003 左端 89.6 为段首缩进）；b017 在 y=686.8—711.5 为密集脚注行；b018 为版心底居中窄块 (300.1—311.9, y=740.5—752.5)，即印出页码。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Figure 1 的图形占页首 y≈72—240，页内无图内文字 segment；b000 是其图注（“Figure 1: The experimental crystal structure of pyrite (FeS2)…”）。",
+   "图注中“octrahedrally”为原文拼写（author_text_quirk），另有“90◦”角标符号。",
+   "b017 是脚注 5，说明 Fe 在黄铁矿中的点群为 Th 而非 Oh，故三重简并表示应写作 tg 而非 t2g。",
+   "b018 文本“19”为印出页码，按 page_artifact 排除。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_7ed5f0ce8489:p019:b000", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["author_text_quirk", "sub_superscript_flattened"], "table_ref": null, "basis": "图注“Figure 1: The experimental crystal structure of pyrite (FeS2)… angles different from 90◦.”中 FeS2 与 90◦ 完整，“octrahedrally”是原文拼写怪处（应为 octahedrally，非识别错误）；三行以“/”分隔，end bbox 全宽。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“fallen short, typically measuring values around 0.2 V.120 This discrepancy is among several”承接上页“experimental results have consistently”；电压 0.2 V 与引文号 120 完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“reasons motivating an accurate quantum-mechanical description of pyrite’s ground state.”为段末完整句，bbox 止于 527.3；无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“In early DFT studies, the LDA functional demonstrated exceptional accuracy in predict-”左端 89.6 为段首缩进，行末“predict-”与 b004“ing”续成 predicting。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“ing the equilibrium volume, band gap, and relative energy levels of the S-3p bands compared”中 S-3p 术语完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“to the valence band maximum (VBM).119,121 PBE111 and AM05122 provide a qualitatively”中 VBM、PBE、AM05 泛函名与引文号 119,121/111/122 均粘连但完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“underestimate the band gap by about 0.5 eV and 0.75 eV, respectively.120”两个带隙差 0.5 eV、0.75 eV 逐字完整，引文号 120 粘连。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“the dominant eg contributions in the conduction band (Figure 2) indicate”中 eg 为 e_g 扁平写法；左端 76.4 略内缩，文本无缺失。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b008", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“Mott-Hubbard insulation. However, a more detailed analysis of the electronic band struc-”行末“struc-”与 b009“ture”续词，Mott-Hubbard 人名完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b009", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“ture (Figure 3) reveals that the conduction band minimum (CBM), located at the Γ point,”中 CBM 与 Γ 符号完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b010", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“is composed of a d-p σ* hybrid orbital with dominant S-3pz contributions.”中 σ* 星号与 d-p、S-3pz 完整，3pz 下标扁平但含义明确。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b011", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“holds the key to understanding why numerous electronic structure methods, including more”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b012", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“advanced approaches, face challenges in improving the prediction of the band gap beyond”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b013", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "line_end_hyphen_retained"], "table_ref": null, "basis": "“the capabilities of PBE. For instance, when employing G0W0, the small PBE band gap di-”中 G0W0 为 G_0W_0 扁平写法，行末“di-”与 b014“minishes”续词。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b014", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“minishes further.124 In contrast, hybrid functionals such as PBE0,125 HSE06,126 DSH,127 and”中泛函名 PBE0/HSE06/DSH 与引文号 124—127 逐字完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b015", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“M06128 overestimate its value by more than 1 eV.129 Previous PBE+U studies focused on”中 M06 与引文号 128 粘连、1 eV 与 129 完整；文本无遗漏。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b016", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“correcting the Fe-d shell using shell-averaged Hubbard parameters. For example, Sun et al.”完整，Fe-d 术语保留；bbox 止于 677.0。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b017", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "sub_superscript_flattened"], "table_ref": null, "basis": "脚注 5“5The point group symmetry of Fe in pyrite is Th rather than Oh; … named tg instead of t2g.123”中脚注号 5 与“The”粘连，Th/Oh/tg/t2g 下标压平但文字与句意完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p019:b018", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "文本仅为“19”，bbox (300.1,740.5)—(311.9,752.5) 为版心底居中窄块，即印出页码。"}
+ ]
+}

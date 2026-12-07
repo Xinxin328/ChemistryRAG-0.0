@@ -1,0 +1,367 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 14,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p014.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b001–b007 的 bbox 均为 x=54.0–299.1（b001 y=54.3–283.1 至 b007 y=667.9–723.7），右栏 b008–b024 均为 x=317.0–562.1（b008 起于 y=54.3）；公式碎片 b009、b011–b013、b015、b017–b019、b021–b023 的 bbox 落在右栏内、宽度从 23.3 pt 到 245.1 pt 不等。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b002 为 'DATA AVAILABILITY STATEMENT' 小标题，b003 为数据/代码可用性正文（PLUMED-NEST 与 Materials Cloud），按知识内容处理。",
+   "b004 'ACKNOWLEDGMENTS' 与 b005 致谢段落按 back_matter 排除。",
+   "b006 起为 'Appendix A: Weighted Block Average'；Eq. (A1)—(A5) 被拆成大量单行碎片（b009、b011–b013、b015、b017–b019、b021–b023），其中 b022 含控制字符 <0x10>/<0x11>。",
+   "公式碎片在 ro 中的顺序与分子/分母位置不完全一致（b012→b013→b011；b018→b017；b022→b021）。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (A1)",
+    "segments": [
+     "doc_13b0ef8e9a95:p014:b009"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "加权平均式 '⟨O⟩≈ˆO = ΣOkwk / Σwk , (A1)'，求和上下标被压平为 'Pn k=1'，公式不转写。"
+   },
+   {
+    "label": "Eq. (A2)",
+    "segments": [
+     "doc_13b0ef8e9a95:p014:b012",
+     "doc_13b0ef8e9a95:p014:b013",
+     "doc_13b0ef8e9a95:p014:b011"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "Wi 的求和式被拆成 b012（求和上限）、b013（求和下限与 wk、(A2)）、b011（'Wi ='），三块顺序在 ro 中不连续。"
+   },
+   {
+    "label": "Eq. (A3)",
+    "segments": [
+     "doc_13b0ef8e9a95:p014:b015"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "块的加权平均式，分式被压平成两行 'PM i=1 Wi ˆOi / PM i=1 Wi'，公式不转写。"
+   },
+   {
+    "label": "Eq. (A4)",
+    "segments": [
+     "doc_13b0ef8e9a95:p014:b017",
+     "doc_13b0ef8e9a95:p014:b018",
+     "doc_13b0ef8e9a95:p014:b019"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "加权方差式被拆成 b017（σ2O 与 Meff/(Meff−1)）、b018（分子求和）、b019（分母求和与 (A4)）。"
+   },
+   {
+    "label": "Eq. (A5)",
+    "segments": [
+     "doc_13b0ef8e9a95:p014:b022",
+     "doc_13b0ef8e9a95:p014:b021",
+     "doc_13b0ef8e9a95:p014:b023"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Meff 的表达式，拆成 b022（含控制字符 <0x10>/<0x11> 的大括号）、b021（'Meff='）、b023（求和式与 (A5)）。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudged",
+    "segments": [
+     "doc_13b0ef8e9a95:p014:b009",
+     "doc_13b0ef8e9a95:p014:b011",
+     "doc_13b0ef8e9a95:p014:b012",
+     "doc_13b0ef8e9a95:p014:b013",
+     "doc_13b0ef8e9a95:p014:b015",
+     "doc_13b0ef8e9a95:p014:b017",
+     "doc_13b0ef8e9a95:p014:b018",
+     "doc_13b0ef8e9a95:p014:b019",
+     "doc_13b0ef8e9a95:p014:b021",
+     "doc_13b0ef8e9a95:p014:b022",
+     "doc_13b0ef8e9a95:p014:b023"
+    ],
+    "finding": "Eq. (A1)—(A5) 的碎片全部标为 body_candidate，实为公式与公式编号，应整段按 formula 处理。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "code",
+    "pointer": "PLUMED-NEST www.plumed-nest.org plumID:20.022 (input files and post-processing scripts)",
+    "segment_id": "doc_13b0ef8e9a95:p014:b003"
+   },
+   {
+    "kind": "data",
+    "pointer": "Materials Cloud Archive www.materialscloud.org materialscloud:2020.81 (simulation trajectories)",
+    "segment_id": "doc_13b0ef8e9a95:p014:b003"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "左栏正文逐字保留 'ptg(x)'、'expanded ensembles'、'Sec. VI A' 与 'λ' 状态权重描述；无控制字符，仅行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b002",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "bbox 宽 180.5 pt（86.3–266.8）、居中于左栏；文本为全大写小标题 'DATA AVAILABILITY STATEMENT'，无数学符号。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "数据/代码可用性正文，逐字保留 'PLUMED enhanced sampling library[56]'、'www.plumed-nest.org plumID:20.022'、'www.materialscloud.org materialscloud:2020.81' 与 'OPES'；无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "居中标题 'ACKNOWLEDGMENTS'，属致谢区标题，按 back_matter 排除。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "致谢与资助段落，逐字含 'NCCR MARVEL'、'ERC-2014-AdG-670227/VARMET'、'ETH Zurich' 与 'CSCS'，按 back_matter 排除。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b006",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "bbox 宽 178.1 pt（87.5–265.6）、居中于左栏；文本为附录标题 'Appendix A: Weighted Block Average'，无数学符号。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "附录正文逐字保留 'block averaging[79]' 与 'square root of the variance divided by the number of samples'；'It is well know that' 为原文措辞，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "右栏正文逐字保留 'effective sample size'、'Ref 52' 与 'O = O(x)'；无控制字符，仅行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 '⟨O⟩≈ˆO = Pn k=1 Okwk Pn k=1 wk , (A1)'，≈ 为 U+2248、分式与求和上下标全部压平，无法转写，按公式 hold。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "正文逐字保留 'Eq. (12)'、'M sub-sets or blocks'、'n/M' 与 'ith block'；无控制字符，无符号缺失。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立碎片 'i(n/M) / X'，是 Eq. (A2) 求和号的上限，单独成段无法确定公式结构，按公式 hold。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "碎片 'k=(i−1)(n/M) / wk . / (A2)'，含 U+2212 减号但求和与分式结构被拆散，公式无法转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "仅 'Wi =' 三个字符，是 Eq. (A2) 的等式左端，单独成段无内容可判，按公式碎片 hold。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "正文两句 'In this way the total estimate can be obtained as the weighted average of the blocks,'，无数学符号、无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 'ˆO = PM i=1 Wi ˆOi PM i=1 Wi . (A3)'，分式与求和被压平为多行，公式无法转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "正文 'Then according to the usual block average procedure ... weighted variance:'，无控制字符、无符号缺失。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b018",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Eq. (A4) 的分子行 'PM i=1 Wi( ˆOi −ˆO)2'，含 U+2212 减号与上标 2，但分式结构被拆散，按公式 hold。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b017",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "碎片 'σ2 / O = / Meff / Meff−1'（σ 为 U+03C3，减号为 U+2212），是 Eq. (A4) 左端与系数，单独无法确证公式结构。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b019",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Eq. (A4) 的分母行 'PM i=1 Wi , (A4)'，求和与编号混排，公式无法转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "正文 'where instead of the total number of blocks M, we use the effective block size Meff< M:'，M_eff 下标压平但含义无歧义，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b022",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "碎片 '<0x10>PM i=1 Wi <0x11>2'，含控制字符 0x10/0x11 作为未映射的大括号，公式无法转写且符号不可读。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b021",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "仅 'Meff='，是 Eq. (A5) 的等式左端，单独成段无内容可判，按公式碎片 hold。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b023",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "碎片 'PM i=1 W 2 i , (A5)'，求和与 W_i^2 被压平为多行，公式无法转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p014:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字保留 'Eq. (13)'、'σO/√Meff'（√ 为 U+221A）与 'plateau in the error estimate'；'Meffcan' 为空格丢失的粘连，无控制字符。"
+  }
+ ]
+}

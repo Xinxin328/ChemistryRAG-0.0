@@ -1,0 +1,109 @@
+saturation, oxidation status, and polar group composition. Different
+lipid ligands are recognized by speciﬁc receptor groups, with FFA
+receptors being a particularly interesting group as they are the only
+receptors that respond to lipids with markedly different chain lengths.
+In humans, there are four FFA receptors (FFA1-FFA4); FFA1 and FFA4
+speciﬁcally recognize long-chain fatty acids (LCFAs) with aliphatic tails
+of more than 14 carbons, whereas FFA2 and FFA3 are responsive to
+short-chain fatty acids (SCFAs) with aliphatic tails of 2–6 carbons.
+Among these FFA receptors, FFA2 has emerged as a pivotal GPCR
+with profound physiological signiﬁcance. Expressed across various cell
+types, including immune cells, adipose tissue, intestinal epithelial and
+endocrine cells, and pancreatic β-cells, FFA2 plays a crucial role in
+regulating immune function2, lipid metabolism3,4, and the secretion of
+glucagon-like peptide 1 (GLP-1) and insulin through the activation of
+the Gi or Gq pathways5–7. Consequently, disruption of FFA2 signaling
+has been implicated in several inﬂammatory and metabolic diseases
+such as ulcerative colitis, obesity, and diabetes, leading to the devel-
+opment of numerous non-lipid synthetic agonists and antagonists
+targeting FFA28. For example, one of the most recently synthesized
+and reported FFA2 agonists is TUG-13759. This FFA2-selective orthos-
+teric agonist exhibits higher potency, enhanced water solubility, and
+improved chemical stability compared to SCFAs9, and induces migra-
+tion of neutrophils, and inhibits lipolysis in adipocytes9. Another
+notable compound is 4-CMTB, also known as phenylacetamide 1 or
+AMG7703, which was the ﬁrst described FFA2-selective synthetic
+activator and has been used to explore the physiology and patho-
+physiology of FFA28,10, 4-CMTB has attracted attention due to its
+unique pharmacological properties – it functions as both an allosteric
+agonist as well as a positive allosteric modulator (PAM)11,12 – and its
+beneﬁcial effects on allergic asthma13 and dermatitis14. Among several
+FFA2 antagonists, GLPG0974 is the best characterized one and has
+various
+biological
+effects,
+including
+inhibition
+of
+neutrophil
+chemotaxis15,16. Importantly, GLPG0974 went to a clinical trial, and its
+effectiveness and safety have been established in a phase 2 trial for
+treating ulcerative colitis17. However, despite the development of
+numerous FFA2-selective agonists and antagonists, the precise
+mechanisms by which these compounds interact with and activate or
+inactivate FFA2 remain elusive.
+Here, we determine the cryo-electron microscopic (cryo-EM)
+structures of the human FFA2–Gi signaling complex simultaneously
+bound to TUG-1375 and 4-CMTB, as well as inactive FFA2 bound to
+GLPG0974. Combined with computational and molecular pharmaco-
+logical analyses, the structural information provides important
+mechanistic insights into SCFA selection and receptor activation/
+inactivation
+by
+orthosteric
+agonists,
+allosteric
+agonists,
+and
+antagonists.
+Results
+Structure determination of FFA2 in the active and inactive states
+To improve the expression level of human FFA2, we truncated the
+C-terminal ﬁve residues after S325 (Supplementary Fig. 1a, b). For the
+structural studies of the active FFA2–Gi signaling complex bound to
+TUG-1375 and 4-CMTB, we expressed the truncated FFA2 construct in
+HEK293S cells and puriﬁed it in the presence of the orthosteric agonist
+TUG-1375 and the allosteric agonist 4-CMTB. Concurrently, we
+expressed and puriﬁed a wild-type (WT) human Gi heterotrimer
+(Gαi1β1γ2) and the single-chain variable fragment scFv16, as described
+previously18,19. We then incubated the puriﬁed receptor with the Gi
+heterotrimer and scFv16 and further puriﬁed the reconstructed com-
+plex by gel-ﬁltration chromatography (Supplementary Fig. 1c). The
+prepared complex was vitriﬁed, imaged using a Titan Krios cryo-
+electron microscope, and the structure was determined at a nominal
+resolution of 3.19 Å (Fig. 1a, b and Supplementary Fig. 1d–h). The
+relatively high-resolution density map allowed for the accurate mod-
+eling of most residues of FFA2, the Gi heterotrimer, and the TUG-1375
+and 4-CMTB ligands (Fig. 1a, b and Supplementary Fig. 1i–m), whereas
+45 residues at the helix 8, the C-terminus (R281-S325), and 10 residues
+in the extracellular loop 2 (ECL2, T152-E161) of the receptor were not
+resolved, suggesting their highly dynamic properties.
+To facilitate the determination of the antagonist-bound FFA2
+structure through cryo-EM analysis, we generated the chimeric FFA2-
+BRIL protein by inserting cytochrome b562 RIL (BRIL) into the intra-
+cellular loop 3 (ICL3) of FFA220 (Supplementary Fig. 2a). We then
+puriﬁed FFA2-BRIL in the presence of the antagonist GLPG0974 and
+coupled it with the anti-BRIL antibody BAG221. The resulting complex
+was further puriﬁed by gel-ﬁltration chromatography (Supplementary
+Fig. 2b), vitriﬁed, imaged, and the structure was determined at a
+nominal resolution of 3.36 Å (Fig. 1c, d and Supplementary Fig. 2c–g).
+The density map allowed for the tracing of residues 4-291 of the
+receptor, except for seven residues in ECL2 (N151-R157) and three in
+ICL3 (Q209-L211), with additional density suitably positioned for the
+antagonist GLPG0974 (Fig. 1c, d and Supplementary Fig. 2h–j). We note
+that the density of the helix 8 of the receptor appears stronger in this
+structure compared to that in the FFA2–Gi complex, allowing for the
+modeling of the region (Supplementary Fig. 2h).
+Recognition of orthosteric agonists by FFA2
+Chemically, TUG-1375 is composed of carboxyl, thiazolidine, 2-chlor-
+ophenyl, benzoyl, and dimethylisoxazole groups (Fig. 2a) and selec-
+tively activates FFA2 with sub-micromolar afﬁnity9. In the structure of
+the FFA2–Gi complex, TUG-1375 occupies an extracellular orthosteric
+pocket and interacts with several residues from transmembrane heli-
+ces (TMs) 3–7 (Fig. 2b–d). The carboxyl group of TUG-1375 forms a salt
+Fig. 1 | Overall structures of FFA2 in the active and inactive states. a, b Cryo-EM density map (a) and model (b) of the FFA2–Gi1 complex bound to TUG-1375 and
+4-CMTB. c, d Cryo-EM density map (c) and model (d) of FFA2-BRIL bound to GLPG0974.
+Article
+https://doi.org/10.1038/s41467-025-57983-4
+Nature Communications|   (2025) 16:2809 
+2

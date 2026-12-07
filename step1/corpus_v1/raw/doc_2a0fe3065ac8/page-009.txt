@@ -1,0 +1,105 @@
+Table 3 | Performance on MD22
+Ac-Ala3-NHMe
+DHA
+Stachyose
+AT-AT
+AT-AT-CG-CG
+Buckyball catcher
+Double walled
+nanotube
+# training points
+6k
+8k
+8k
+3k
+2k
+600
+800
+SGDML
+Energy
+Forces
+0.39
+0.79
+1.29
+0.75
+4.00
+0.68
+0.72
+0.69
+1.42
+0.70
+1.17
+0.68
+4.00
+0.52
+SO3KRATES
+Energy
+Forces
+0.337
+0.244
+0.379
+0.242
+0.442
+0.435
+0.178
+0.216
+0.345
+0.332
+0.381
+0.237
+0.993
+0.727
+# training points
+1k
+1k
+1k
+1k
+1k
+1k
+1k
+SO3KRATES
+Energy
+Forces
+0.270
+0.417
+0.338
+0.363
+0.571
+0.623
+0.237
+0.310
+0.387
+0.404
+0.343
+0.224
+1.171
+0.761
+We report mean absolute errors (MAEs) for the recently introduced MD22 benchmark and compare it to the SGDML results. Additionally, we report results for a constant number of 1k training points.
+Units for energy and forces are kcal mol−1 and 1 kcal mol−1 Å−1.
+Fig. 6 | Power spectra and potential energy surface exploration via minima
+hopping. a Power spectra for the buckyball catcher (upper panel) and the double
+walled nanotube (lower panel) computed as the Fourier transform of the velocity
+auto-correlation function. For the nanotube, the structure is shown from the side
+and from the front. b Power spectrum for DHA from anNVE at the zero point energy
+(ZPE) (light blue) and 500 K (dark blue), as well as the frequencies from harmonic
+approximation (red dashed lines). c Results of a minima search for DHA. We ran the
+simulation until 10k minima had been visited, which corresponds to 20 M mole-
+cular dynamics steps for the escape trials and to ~10 M PES evaluations for the
+structure relaxations, afterwards. Next to it minima with the largest energy (top),
+the lowest energy (bottom) and an example minimum with an intermediate energy
+value (middle) are depicted. d Ramachandran density plots for the training
+conformations (upper, blue) and of the visited minima during minima hopping
+(lower, green) for two of the six backbone angles in Ac-Ala3-NHMe. Yellow dots
+correspond to the actually visited minima. Parts of the visited minima have not
+been in the training data, hinting towards the capability of the model to ﬁnd minima
+beyond the training data. e Ac-Ala3-NHMe structure with backbone angles as inset.
+f Relative energies for four minima, which have been selected from the regions in
+ψ −ϕ space visited most frequently during minima hopping (A–D in (d)). SO3KRATES
+energies are compared to a DFT single point calculation and to the conformation
+obtained from a full DFT relaxation starting from the minima obtained from
+SO3KRATES. g Location in the Ramachandran plot of the minima obtained with
+SO3KRATES and the relaxed DFT minima.
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+9

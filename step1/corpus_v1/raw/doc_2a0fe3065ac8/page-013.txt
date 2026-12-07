@@ -1,0 +1,150 @@
+around 1k optimizer steps on average. The initial velocities are drawn
+from the Maxwell-Boltzmann distribution at temperature T0, which are
+re-scaled afterwards such that the systems temperature matches T0
+exactly. Since the structure is in a (local) minima at initialization, the
+equipartition principle will result in an MD which has temperature T0/2
+on average. After the MD escape run the newly proposed minima is
+compared to the current minima as well as to all the minima that have
+been visited before (history). Minima are compared based on their
+RMSD. To remove translations, we compare the coordinates relative to
+the center of mass. Also, since structures might differ by a global
+rotation only, we minimize the RMSD over SO(3), following the algo-
+rithm described in section 7.1.9 Rotations (p. 246–250) in89. If
+RMSD≤10−1 between two minima, they are considered to be identical. If
+the newly proposed minima is not the current minima (i.e., it is either
+completely new or in the history), the new minima is accepted if the
+energy difference is below a certain threshold Ediff.
+For the initial temperature we chose T0 = 1000 K and for Ediff = 2
+eV. Both quantities are dynamically adjusted during runtime, where we
+stick to the default parameters46. The development of T0 along the
+number of performed escape runs shows initial temperatures ranging
+from ~300 K up to ~1300 K (Supplementary Fig. 9b). To estimate the
+transition states for the connectivity graph, the largest potential
+energy observed between two connected minima is taken for its
+energy (Supplementary Fig. 9b).
+Network and training
+All SO3KRATES models use a feature dimension of F = 132, h = 4 heads in
+the invariant MP update and rcut = 5 Å. The number of MP updates and
+the degrees in the EV vary between experiments. For the comparison
+of invariant and equivariant model we use degrees l = {0} and
+l = {0, 1, 2, 3}, T = 3 and EV initialization following Eq. (11). The invariant
+degree is explicitly included, in order to exclude the possibility that
+stability issues might come from the inclusion of degree l = 0. The
+number of network parameters of the invariant model is 386k and of
+the equivariant model is 311k, such that the better stability is not be
+related to a larger parameter capacity but truly to the degree of geo-
+metric information. Due to the use of as many heads as degrees in the
+MP update for the EV, increasing the number of degrees results in a
+slightly smaller parameter number for the equivariant model. Per
+molecule 10,500 conformations are drawn of which 500 are used for
+validation. For the invariant and equivariant model, two models are
+trained on training data sets which are drawn with different random
+seeds. The model for Li4PO3 uses T = 2, l = {1, 2, 3} and initializes the EV
+to all zeros. For training, 11k samples are drawn randomly from the full
+data set of which 1k are used for validation, following53.
+All other models use degrees l = {1, 2, 3} in the EV, T = 3 and initi-
+alize the EV according to Eq. (11). For the MD17 stability experiments,
+10,000 conformations are randomly selected of which 9500 are used
+for training and 500 for validation. For the MD22 benchmark a varying
+number of training samples plus 500 validation samples or 1000
+training samples plus 500 validation samples are drawn randomly. The
+models trained on 1000 samples are used for the calculation of the
+spectra, for the minima hopping experiments and for the radius of
+gyration analysis.
+All models are trained on a combined loss of energy and forces
+L = ð1  βÞ  ðE  ~EÞ
+2 + β
+3N
+X
+n
+k = 1
+X
+i2ðx,y,zÞ
+ðFi
+k  ~F
+i
+kÞ
+2
+,
+ð29Þ
+where ~E and ~F are the ground truth and E and F are the predictions of
+the model. We use the ADAM90 optimizer with an initial learning rate
+(LR) of η = 10−3 and a trade-off parameter of β = 0.99. The LR is
+decreased by a factor of 0.7 every 100k training steps using
+exponential LR decay. Training is stopped after 1M steps. The batch
+sizes Bs for training depends on the number of training points ntrain,
+where we use Bs = 1 if ntrain≤1000 and Bs = 10 if ntrain≥1000. All
+presented models can be trained in less than 12 h on a single NVIDIA
+A100 GPU.
+Training step time
+The total training time can strongly vary depending on selection of
+hyperparameters such as batch size or the number of epochs until
+convergence of the loss, which itself depends on the number of data
+points, the learning rate and the optimizer that is used. To make a
+comparison as fair as possible it thus makes sense to report the time
+per gradient update when comparing MLFF models.
+In ref. 91, the training time consumption has been compared for
+different state-of-the-art models, where e.g., PAINN37 takes ~10 ms,
+VISNET91 takes ~50 ms and NEQUIP36 or ALLEGRO53 take
+~200 ms for
+Chignolin (166 atoms). When training on Chignolin we achieve a
+training time consumption of
+~8 ms measured on an A100GPU.
+The training times reported in91 are measured on a V100 GPU, which
+is a factor 1.6–3.4 slower than an A100, depending on the data
+modality and architecture. Thus, our runtime comparison has an
+uncertainty of the same factor, but can illustrate an order of mag-
+nitude faster training step speed compared to models such as NEQUIP
+or ALLEGRO.
+The gradient step time depends on the inference speed of the
+model as well as on the number of parameters in the model. As already
+shown SO3KRATES outperforms other equivariant models that are
+competitive in stability and accuracy in the terms of inference speed.
+Further, SO3KRATES has only 311 k parameters which is lightweight
+compared to other equivariant models as ALLEGRO or NEQUIP. Thus, our
+measured runtimes for training are also in line with our expectation
+from theoretical considerations.
+Reporting summary
+Further information on research design is available in the Nature
+Portfolio Reporting Summary linked to this article.
+Code availability
+The code for SO3KRATES is available at https://doi.org/10.5281/zenodo.
+1147365392, which contains interfaces for model training and running
+MD simulations on GPU.
+Data availability
+MD17 data for stability experiments and MD22 data are freely available
+from http://sgdml.org/#datasets. The Li3PO4 data can be downloaded
+from
+https://archive.materialscloud.org/record/2022.128
+and
+the
+Chignolin data can be found at https://github.com/microsoft/AI2BMD/
+tree/ViSNet/chignolin_data. Source data are provided in this paper.
+References
+1.
+Tuckerman, M. E. Ab initio molecular dynamics: basic concepts,
+current trends and novel applications. J. Phys. Condens. Matter 14,
+R1297 (2002).
+2.
+Behler, J. & Parrinello, M. Generalized neural-network representa-
+tion of high-dimensional potential-energy surfaces. Phys. Rev. Lett.
+98, 146401 (2007).
+3.
+Bartók, A. P., Payne, M. C., Kondor, R. & Csányi, G. Gaussian
+approximation potentials: the accuracy of quantum mechanics,
+without the electrons. Phys. Rev. Lett. 104, 136403 (2010).
+4.
+Behler, J. Atom-centered symmetry functions for constructing high-
+dimensional neural network potentials. J. Chem. Phys. 134,
+074106 (2011).
+5.
+Rupp, M., Tkatchenko, A., Müller, K.-R. & Von Lilienfeld, O. A. Fast
+and accurate modeling of molecular atomization energies with
+machine learning. Phys. Rev. Lett. 108, 058301 (2012).
+6.
+Bartók, A. P., Kondor, R. & Csányi, G. On representing chemical
+environments. Phys. Rev. B 87, 184115 (2013).
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+13

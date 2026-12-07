@@ -1,0 +1,418 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 43,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p043.png",
+  "printed_page": 13,
+  "layout": "single_column_with_full_width_figure",
+  "visual_anchor": "Supplementary Figure 4: single line plot 'Speed-up of Prediction' with a steep red 'Force only' line reaching ~1900 and a nearly flat blue 'Force & Uncertainty' line, x-axis 'Training Set Size (# of atoms)' 0-300; 3-line caption; prose paragraph below; printed '13'.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Supplementary Figure 4 (MGP vs GP prediction speed-up) with caption and SI discussion; round-2 exclusion as references was wrong.",
+   "Spurious table candidate p043:t00 detected over the plot legend.",
+   "Caption numbers verified: '2 orders of magnitude', '300 training data', '3 orders of magnitude'.",
+   "No control characters on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p043-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p043-02.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p043:b000",
+     "doc_3806d3c18816:p043:b014",
+     "doc_3806d3c18816:p043:b015",
+     "doc_3806d3c18816:p043:b016",
+     "doc_3806d3c18816:p043:b017",
+     "doc_3806d3c18816:p043:b018",
+     "doc_3806d3c18816:p043:b019",
+     "doc_3806d3c18816:p043:b020",
+     "doc_3806d3c18816:p043:b021",
+     "doc_3806d3c18816:p043:b022",
+     "doc_3806d3c18816:p043:b023",
+     "doc_3806d3c18816:p043:b024",
+     "doc_3806d3c18816:p043:b025",
+     "doc_3806d3c18816:p043:b026",
+     "doc_3806d3c18816:p043:b027",
+     "doc_3806d3c18816:p043:b028",
+     "doc_3806d3c18816:p043:b029",
+     "doc_3806d3c18816:p043:b030",
+     "doc_3806d3c18816:p043:b031"
+    ],
+    "finding": "Supplementary Figure 4 heading, caption and SI prose labelled references_candidate."
+   },
+   {
+    "kind": "spurious_table",
+    "segments": [
+     "doc_3806d3c18816:p043:b013"
+    ],
+    "finding": "Table candidate p043:t00 is the plot of Supplementary Figure 4."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p043:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Bold subheading 'Supplementary Figure 4: Performance' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('Speed-up of Prediction'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('2000'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('Force & Uncertainty / Force only'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('1750'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('Speed-up of MGP over GP'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('1500'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('1250'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('1000'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('750'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('500'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('250'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('0'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b001",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 4 plot area ('0 / 50 / 100 / 150 / 200 / 250 / 300 / Traini'): title / tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b014",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Caption line 'FIG. 4: Speed-up of MGP compared to GP grows linearly w.r.t. the training size.' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b015",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Caption line 'Prediction of both force and uncertainty reaches 2 orders of magnitude of acceleration' matches; '2' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b016",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Caption line 'when GP has 300 training data, while force-only prediction is 3 orders of magnitude faster.' matches; 300 and 3 verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'Since the original GP is a non-parametric method, it depends on the training data set' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'completely, thus its prediction cost scales linearly with respect to the training data set' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'size. After the force field is trained and mapped, MGP is obtained as a parametric model,' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'whose basis is a group of cubic spline functions, and can be directly employed independent' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'of the original GP regression model as well as training data set, thus reaches constant' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'scaling of computational cost at prediction. The major computational bottleneck in the' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "'prediction of the current scheme lies in two parts. One is the construction of the local' matches; internal line break inserted after 'parts.'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'atomic environment, which requires calculating interatomic distances and identifying all n-' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'atom subsets. The other is the calculation of the first term in the variance formulation, the' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'self-kernel function k_αα(ρ, ρ) which scales quadratically'; text 'kαα(ρ, ρ)' with subscript flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'in ρ, while the second term, the vectorized spline function φ-hat (bold), scales linearly'; hat detached as 'ˆφ'; claim intact."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'situation is different in the original GP, where the construction of atomic environment and' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b029",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'the evaluation of the self-kernel are negligible compared to the evaluation of the kernel' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b030",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'vector. In this way the present mapping scheme for both forces and uncertainties eliminated' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p043:b031",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'the main computational bottleneck of the full GP model.' matches."
+  }
+ ]
+}

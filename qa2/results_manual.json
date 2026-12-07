@@ -1,0 +1,539 @@
+{
+ "overall": {
+  "n": 47,
+  "hit1": 0.9574468085106383,
+  "hit3": 1.0,
+  "hitk": 1.0,
+  "routes": {
+   "manual": 32,
+   "hybrid_intent": 10,
+   "hybrid_matched": 5
+  },
+  "paper_questions": 20,
+  "paper_with_manual_in_topk": 0.05,
+  "paper_manual_item_share": 0.01
+ },
+ "by_software": {
+  "CP2K": {
+   "n": 10,
+   "hit1": 10,
+   "hit3": 10,
+   "hitk": 10
+  },
+  "VASP": {
+   "n": 6,
+   "hit1": 6,
+   "hit3": 6,
+   "hitk": 6
+  },
+  "LAMMPS": {
+   "n": 5,
+   "hit1": 5,
+   "hit3": 5,
+   "hitk": 5
+  },
+  "GROMACS": {
+   "n": 6,
+   "hit1": 6,
+   "hit3": 6,
+   "hitk": 6
+  },
+  "PLUMED": {
+   "n": 1,
+   "hit1": 1,
+   "hit3": 1,
+   "hitk": 1
+  },
+  "Quantum ESPRESSO": {
+   "n": 4,
+   "hit1": 4,
+   "hit3": 4,
+   "hitk": 4
+  },
+  "NAMD": {
+   "n": 2,
+   "hit1": 2,
+   "hit3": 2,
+   "hitk": 2
+  },
+  "OpenMolcas": {
+   "n": 3,
+   "hit1": 2,
+   "hit3": 3,
+   "hitk": 3
+  },
+  "GPAW": {
+   "n": 1,
+   "hit1": 1,
+   "hit3": 1,
+   "hitk": 1
+  },
+  "Psi4": {
+   "n": 1,
+   "hit1": 1,
+   "hit3": 1,
+   "hitk": 1
+  },
+  "Phonopy": {
+   "n": 1,
+   "hit1": 1,
+   "hit3": 1,
+   "hitk": 1
+  },
+  "AiiDA": {
+   "n": 1,
+   "hit1": 1,
+   "hit3": 1,
+   "hitk": 1
+  },
+  "GPUMD": {
+   "n": 1,
+   "hit1": 1,
+   "hit3": 1,
+   "hitk": 1
+  },
+  "AMBER": {
+   "n": 2,
+   "hit1": 2,
+   "hit3": 2,
+   "hitk": 2
+  },
+  "Multiwfn": {
+   "n": 2,
+   "hit1": 1,
+   "hit3": 2,
+   "hitk": 2
+  },
+  "FHI-aims": {
+   "n": 1,
+   "hit1": 1,
+   "hit3": 1,
+   "hitk": 1
+  }
+ },
+ "items": [
+  {
+   "item_id": "q2m_0001",
+   "software": "CP2K",
+   "question": "CP2K 平面波截断能 CUTOFF 的默认值是多少，单位是什么？",
+   "expected": "cp2k_2023_1_MGRID_CUTOFF",
+   "rank": 1,
+   "route": "manual",
+   "top1": "cp2k_2023_1_MGRID_CUTOFF"
+  },
+  {
+   "item_id": "q2m_0002",
+   "software": "CP2K",
+   "question": "CP2K 的 REL_CUTOFF 默认取多少？",
+   "expected": "cp2k_2023_1_MGRID_REL_CUTOFF",
+   "rank": 1,
+   "route": "manual",
+   "top1": "cp2k_2023_1_MGRID_REL_CUTOFF"
+  },
+  {
+   "item_id": "q2m_0003",
+   "software": "CP2K",
+   "question": "CP2K 的 SCF 默认最多迭代多少次？",
+   "expected": "cp2k_2023_1_SCF_MAX_SCF",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top1": "cp2k_2023_1_SCF_MAX_SCF"
+  },
+  {
+   "item_id": "q2m_0004",
+   "software": "CP2K",
+   "question": "CP2K 中 EPS_SCF 的默认收敛阈值是多少？",
+   "expected": "cp2k_2023_1_SCF_EPS_SCF",
+   "rank": 1,
+   "route": "manual",
+   "top1": "cp2k_2023_1_SCF_EPS_SCF"
+  },
+  {
+   "item_id": "q2m_0005",
+   "software": "CP2K",
+   "question": "CP2K 的 OT 方法默认使用哪种最小化算法？",
+   "expected": "cp2k_2023_1_OT_MINIMIZER",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top1": "cp2k_2023_1_OT_MINIMIZER"
+  },
+  {
+   "item_id": "q2m_0006",
+   "software": "CP2K",
+   "question": "CP2K 里 Broyden 混合参数 BROYDEN_BETA 的默认值是多少？",
+   "expected": "cp2k_2023_1_OT_BROYDEN_BETA",
+   "rank": 1,
+   "route": "manual",
+   "top1": "cp2k_2023_1_OT_BROYDEN_BETA"
+  },
+  {
+   "item_id": "q2m_0007",
+   "software": "CP2K",
+   "question": "CP2K 初始波函数的猜测方式 SCF_GUESS 默认是什么？",
+   "expected": "cp2k_2023_1_SCF_SCF_GUESS",
+   "rank": 1,
+   "route": "manual",
+   "top1": "cp2k_2023_1_SCF_SCF_GUESS"
+  },
+  {
+   "item_id": "q2m_0008",
+   "software": "CP2K",
+   "question": "CP2K 的 KPOINTS SCHEME 关键字可以选哪些值？",
+   "expected": "cp2k_2023_1_KPOINTS_SCHEME",
+   "rank": 1,
+   "route": "manual",
+   "top1": "cp2k_2023_1_KPOINTS_SCHEME"
+  },
+  {
+   "item_id": "q2m_0009",
+   "software": "VASP",
+   "question": "VASP 的 ENCUT 默认值是什么？",
+   "expected": "vasp_wiki_ENCUT",
+   "rank": 1,
+   "route": "manual",
+   "top1": "vasp_wiki_ENCUT"
+  },
+  {
+   "item_id": "q2m_0010",
+   "software": "VASP",
+   "question": "VASP 的 ISMEAR 默认值是多少？",
+   "expected": "vasp_wiki_ISMEAR",
+   "rank": 1,
+   "route": "manual",
+   "top1": "vasp_wiki_ISMEAR"
+  },
+  {
+   "item_id": "q2m_0011",
+   "software": "VASP",
+   "question": "VASP 的 EDIFF 默认电子步收敛标准是多少？",
+   "expected": "vasp_wiki_EDIFF",
+   "rank": 1,
+   "route": "manual",
+   "top1": "vasp_wiki_EDIFF"
+  },
+  {
+   "item_id": "q2m_0012",
+   "software": "VASP",
+   "question": "VASP 做结构优化时 IBRION 应该怎么选？",
+   "expected": "vasp_wiki_IBRION",
+   "rank": 1,
+   "route": "hybrid_matched",
+   "top1": "vasp_wiki_IBRION"
+  },
+  {
+   "item_id": "q2m_0013",
+   "software": "VASP",
+   "question": "What does NSW control in VASP and what is its default value?",
+   "expected": "vasp_wiki_NSW",
+   "rank": 1,
+   "route": "manual",
+   "top1": "vasp_wiki_NSW"
+  },
+  {
+   "item_id": "q2m_0014",
+   "software": "CP2K",
+   "question": "What is the default plane-wave cutoff in CP2K?",
+   "expected": "cp2k_2023_1_MGRID_CUTOFF",
+   "rank": 1,
+   "route": "manual",
+   "top1": "cp2k_2023_1_MGRID_CUTOFF"
+  },
+  {
+   "item_id": "q2m_0015",
+   "software": "LAMMPS",
+   "question": "LAMMPS 的 units 命令支持哪些单位制？",
+   "expected": "lammps_stable_units",
+   "rank": 1,
+   "route": "manual",
+   "top1": "lammps_stable_units"
+  },
+  {
+   "item_id": "q2m_0016",
+   "software": "LAMMPS",
+   "question": "LAMMPS 的 fix_nh 用的是什么恒温器/恒压器？",
+   "expected": "lammps_stable_fix_nh",
+   "rank": 1,
+   "route": "hybrid_matched",
+   "top1": "lammps_stable_fix_nh"
+  },
+  {
+   "item_id": "q2m_0017",
+   "software": "LAMMPS",
+   "question": "LAMMPS 的 kspace_style pppm 精度怎么控制？",
+   "expected": "lammps_stable_kspace_style",
+   "rank": 1,
+   "route": "hybrid_matched",
+   "top1": "lammps_stable_kspace_style"
+  },
+  {
+   "item_id": "q2m_0018",
+   "software": "GROMACS",
+   "question": "GROMACS 的 dt 默认值是多少？",
+   "expected": "gromacs_2024_5_dt",
+   "rank": 1,
+   "route": "manual",
+   "top1": "gromacs_2024_5_dt"
+  },
+  {
+   "item_id": "q2m_0019",
+   "software": "GROMACS",
+   "question": "GROMACS 的 nsteps 默认值是多少？",
+   "expected": "gromacs_2024_5_nsteps",
+   "rank": 1,
+   "route": "manual",
+   "top1": "gromacs_2024_5_nsteps"
+  },
+  {
+   "item_id": "q2m_0020",
+   "software": "GROMACS",
+   "question": "GROMACS 的 coulombtype 有哪些可选值？",
+   "expected": "gromacs_2024_5_coulombtype",
+   "rank": 1,
+   "route": "manual",
+   "top1": "gromacs_2024_5_coulombtype"
+  },
+  {
+   "item_id": "q2m_0021",
+   "software": "PLUMED",
+   "question": "PLUMED 的 METAD 偏置怎么设置？",
+   "expected": "plumed_2_9_METAD",
+   "rank": 1,
+   "route": "manual",
+   "top1": "plumed_2_9_METAD"
+  },
+  {
+   "item_id": "q2m_0022",
+   "software": "Quantum ESPRESSO",
+   "question": "Quantum ESPRESSO 的 ecutwfc 默认值是多少？",
+   "expected": "quantum_espresso_7_4_ecutwfc",
+   "rank": 1,
+   "route": "manual",
+   "top1": "quantum_espresso_7_4_ecutwfc"
+  },
+  {
+   "item_id": "q2m_0023",
+   "software": "Quantum ESPRESSO",
+   "question": "Quantum ESPRESSO 的 conv_thr 默认值是多少？",
+   "expected": "quantum_espresso_7_4_conv_thr",
+   "rank": 1,
+   "route": "manual",
+   "top1": "quantum_espresso_7_4_conv_thr"
+  },
+  {
+   "item_id": "q2m_0024",
+   "software": "Quantum ESPRESSO",
+   "question": "Quantum ESPRESSO 的 mixing_beta 默认值是多少？",
+   "expected": "quantum_espresso_7_4_mixing_beta",
+   "rank": 1,
+   "route": "manual",
+   "top1": "quantum_espresso_7_4_mixing_beta"
+  },
+  {
+   "item_id": "q2m_0025",
+   "software": "CP2K",
+   "question": "CP2K 平面波截断能默认值是多少？",
+   "expected": "cp2k_2023_1_MGRID_CUTOFF",
+   "rank": 1,
+   "route": "manual",
+   "top1": "cp2k_2023_1_MGRID_CUTOFF"
+  },
+  {
+   "item_id": "q2m_0026",
+   "software": "VASP",
+   "question": "VASP 截断能默认值是多少？",
+   "expected": "vasp_wiki_ENCUT",
+   "rank": 1,
+   "route": "manual",
+   "top1": "vasp_wiki_ENCUT"
+  },
+  {
+   "item_id": "q2m_0027",
+   "software": "GROMACS",
+   "question": "GROMACS 时间步默认值是多少？",
+   "expected": "gromacs_2024_5_dt",
+   "rank": 1,
+   "route": "manual",
+   "top1": "gromacs_2024_5_dt"
+  },
+  {
+   "item_id": "q2m_0028",
+   "software": "GROMACS",
+   "question": "GROMACS 控温怎么设置？",
+   "expected": "gromacs_2024_5_tcoupl",
+   "rank": 1,
+   "route": "manual",
+   "top1": "gromacs_2024_5_tcoupl"
+  },
+  {
+   "item_id": "q2m_0029",
+   "software": "GROMACS",
+   "question": "GROMACS 控压怎么设置？",
+   "expected": "gromacs_2024_5_pcoupl",
+   "rank": 1,
+   "route": "manual",
+   "top1": "gromacs_2024_5_pcoupl"
+  },
+  {
+   "item_id": "q2m_0030",
+   "software": "Quantum ESPRESSO",
+   "question": "QE 收敛阈值默认值是多少？",
+   "expected": "quantum_espresso_7_4_conv_thr",
+   "rank": 1,
+   "route": "manual",
+   "top1": "quantum_espresso_7_4_conv_thr"
+  },
+  {
+   "item_id": "q2m_0031",
+   "software": "LAMMPS",
+   "question": "LAMMPS 结构优化怎么设置？",
+   "expected": "lammps_stable_minimize",
+   "rank": 1,
+   "route": "manual",
+   "top1": "lammps_stable_minimize"
+  },
+  {
+   "item_id": "q2m_0032",
+   "software": "LAMMPS",
+   "question": "LAMMPS 长程静电怎么设置？",
+   "expected": "lammps_stable_kspace_style",
+   "rank": 1,
+   "route": "manual",
+   "top1": "lammps_stable_kspace_style"
+  },
+  {
+   "item_id": "q2m_0033",
+   "software": "NAMD",
+   "question": "NAMD 中 outputEnergies 的默认值是多少？",
+   "expected": "namd_2_14_outputEnergies",
+   "rank": 1,
+   "route": "manual",
+   "top1": "namd_2_14_outputEnergies"
+  },
+  {
+   "item_id": "q2m_0034",
+   "software": "NAMD",
+   "question": "NAMD 的 restartfreq 参数控制什么？",
+   "expected": "namd_2_14_restartfreq",
+   "rank": 1,
+   "route": "hybrid_matched",
+   "top1": "namd_2_14_restartfreq"
+  },
+  {
+   "item_id": "q2m_0035",
+   "software": "OpenMolcas",
+   "question": "OpenMolcas 的 SCF 程序需要哪些输入文件？",
+   "expected": "openmolcas_26_10_Input_files",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top1": "openmolcas_26_10_Input_files"
+  },
+  {
+   "item_id": "q2m_0036",
+   "software": "OpenMolcas",
+   "question": "OpenMolcas CASPT2 的 IPEA shift 默认值是多少？",
+   "expected": "openmolcas_26_10_Keywords",
+   "rank": 1,
+   "route": "manual",
+   "top1": "openmolcas_26_10_Keywords"
+  },
+  {
+   "item_id": "q2m_0037",
+   "software": "OpenMolcas",
+   "question": "OpenMolcas Gateway 的输入怎么设置？",
+   "expected": "openmolcas_26_10_Input_050_gateway",
+   "rank": 2,
+   "route": "manual",
+   "top1": "openmolcas_26_10_Input_030_rasscf"
+  },
+  {
+   "item_id": "q2m_0038",
+   "software": "GPAW",
+   "question": "GPAW 计算不收敛时可以从哪些方面调整？",
+   "expected": "gpaw_wiki_GPAW_convergence",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top1": "gpaw_wiki_GPAW_convergence"
+  },
+  {
+   "item_id": "q2m_0039",
+   "software": "Psi4",
+   "question": "Psi4 的 SCF 收敛阈值怎么设置？",
+   "expected": "psi4_master_Convergence_Stabilization",
+   "rank": 1,
+   "route": "manual",
+   "top1": "psi4_master_Convergence_Stabilization"
+  },
+  {
+   "item_id": "q2m_0040",
+   "software": "Phonopy",
+   "question": "Phonopy 里 k 点网格 mesh 怎么设置？",
+   "expected": "phonopy_latest___mp",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top1": "phonopy_latest___mp"
+  },
+  {
+   "item_id": "q2m_0041",
+   "software": "AiiDA",
+   "question": "AiiDA 提交计算任务怎么设置？",
+   "expected": "aiida_latest_How_to_submit_a_calculation",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top1": "aiida_latest_How_to_submit_a_calculation"
+  },
+  {
+   "item_id": "q2m_0042",
+   "software": "GPUMD",
+   "question": "GPUMD 的 nvt_ber 怎么设置？",
+   "expected": "gpumd_latest_nvt_ber",
+   "rank": 1,
+   "route": "manual",
+   "top1": "gpumd_latest_nvt_ber"
+  },
+  {
+   "item_id": "q2m_0043",
+   "software": "AMBER",
+   "question": "AMBER 的 GB/SA 输入参数怎么设置？",
+   "expected": "amber_25_GB_SA_input_parameters",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top1": "amber_25_GB_SA_input_parameters"
+  },
+  {
+   "item_id": "q2m_0044",
+   "software": "AMBER",
+   "question": "AMBER 里 pbsa 在 sander 中怎么用？",
+   "expected": "amber_25_pbsa_in_sander_and_NAB",
+   "rank": 1,
+   "route": "hybrid_matched",
+   "top1": "amber_25_pbsa_in_sander_and_NAB"
+  },
+  {
+   "item_id": "q2m_0045",
+   "software": "Multiwfn",
+   "question": "Multiwfn 的 RESP 电荷怎么设置？",
+   "expected": "multiwfn_2026_11_3_9_16_Restrained_ElectroStatic_Potential__RESP__atomic_charge__18_",
+   "rank": 2,
+   "route": "hybrid_intent",
+   "top1": "multiwfn_2026_11_4_7_7_Illustration_of_deriving_RESP_charges_and_normal_ESP_fitting_charges_with_extra_constraints"
+  },
+  {
+   "item_id": "q2m_0046",
+   "software": "Multiwfn",
+   "question": "Multiwfn 里 ESP 拟合原子电荷怎么设置？",
+   "expected": "multiwfn_2026_11_3_9_11_Merz_Kollmann__MK__ESP_fitting_atomic_charge__13_",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top1": "multiwfn_2026_11_3_9_11_Merz_Kollmann__MK__ESP_fitting_atomic_charge__13_"
+  },
+  {
+   "item_id": "q2m_0047",
+   "software": "FHI-aims",
+   "question": "FHI-aims 的 control.in 和 geometry.in 是做什么的？",
+   "expected": "fhi_aims_2026_10_2_1_The_mandatory_input_files__control_in_and_geometry_in",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top1": "fhi_aims_2026_10_2_1_The_mandatory_input_files__control_in_and_geometry_in"
+  }
+ ]
+}

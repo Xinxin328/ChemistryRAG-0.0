@@ -1,0 +1,13 @@
+x-axis of Fig.2b. Smaller mean absolute error (MAE) between MGP uncertainties and GP
+uncertainties is indicated by darker color in Fig.2b, while for small grid numbers 2 × 2 × 2
+and 4 × 4 × 4 the full rank is small, thus there are no testing data from higher ranks, as
+shown in the slash line area.
+From the convergence plot Fig.2, we observe that the mapping with a relatively small
+grid number of 32×32×32 and only ∼10% full rank can reach a mean absolute error below
+the level of 1 meV · ˚A
+−1. Larger number of grid points increases the accuracy since the
+interpolation mesh becomes ﬁner. In addition, given a grid number the accuracy saturates
+after the rank exceeds a value much smaller than the full rank, which implies the information
+in the kernel matrix can be extracted with a low-rank approximation, therefore, justiﬁes our
+mapping approach of the uncertainty prediction.
+10

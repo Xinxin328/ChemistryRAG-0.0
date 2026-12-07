@@ -1,0 +1,273 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/classical_md/10.1038_s41467-025-56572-9",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "other": 1587,
+  "figure_data": 1011,
+  "doc": 991,
+  "dataset": 486,
+  "script": 1549,
+  "paper_input": 165,
+  "output": 693,
+  "code": 53
+ },
+ "files_checked": 2193,
+ "software_repos": [
+  "data/github/vendruscolo-lab__OpenMM-Plumed-MPI.zip!/OpenMM-Plumed-MPI-HEAD",
+  "data/github/vendruscolo-lab__OpenMM-Plumed-MPI.zip!/OpenMM-Plumed-MPI-HEAD/platforms/cuda",
+  "data/github/vendruscolo-lab__OpenMM-Plumed-MPI.zip!/OpenMM-Plumed-MPI-HEAD/platforms/cuda/tests",
+  "data/github/vendruscolo-lab__OpenMM-Plumed-MPI.zip!/OpenMM-Plumed-MPI-HEAD/platforms/opencl",
+  "data/github/vendruscolo-lab__OpenMM-Plumed-MPI.zip!/OpenMM-Plumed-MPI-HEAD/platforms/opencl/tests"
+ ],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/AF_DATA/plumed_Rg.dat",
+   "kind": "paper_input",
+   "size": 211
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/plumed_analysis.dat",
+   "kind": "paper_input",
+   "size": 512
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/plumed_multi_16A_rest.dat",
+   "kind": "paper_input",
+   "size": 1478
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/plumed_Rg.dat",
+   "kind": "paper_input",
+   "size": 178
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/plumed.dat",
+   "kind": "paper_input",
+   "size": 1474
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/plumed_analysis.dat",
+   "kind": "paper_input",
+   "size": 512
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/plumed_multi_16A_rest.dat",
+   "kind": "paper_input",
+   "size": 1474
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/AN16/prep/backmap_h/plumed_analysis.dat",
+   "kind": "paper_input",
+   "size": 512
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/AN16/prep/backmap_h/plumed_multi_16A_rest.dat",
+   "kind": "paper_input",
+   "size": 1251
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/AN16/prep/plumed_analysis.dat",
+   "kind": "paper_input",
+   "size": 512
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/AN16/prep/plumed_multi_16A_rest.dat",
+   "kind": "paper_input",
+   "size": 1251
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/ANAC046/AF_DATA/plumed_Rg.dat",
+   "kind": "paper_input",
+   "size": 218
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/ANAC046/prep/backmap_h/em.mdp",
+   "kind": "paper_input",
+   "size": 11647
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/ANAC046/prep/backmap_h/mdout.mdp",
+   "kind": "paper_input",
+   "size": 10363
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/ANAC046/prep/backmap_h/plumed_analysis.dat",
+   "kind": "paper_input",
+   "size": 554
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/ANAC046/prep/backmap_h/plumed_multi_16A_rest.dat",
+   "kind": "paper_input",
+   "size": 1917
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/ANAC046/prep/backmap_h/plumed_Rg.dat",
+   "kind": "paper_input",
+   "size": 177
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/ANAC046/prep/backmap_h/posre.itp",
+   "kind": "paper_input",
+   "size": 39395
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/ANAC046/prep/backmap_h/topol.top",
+   "kind": "paper_input",
+   "size": 704543
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/ANAC046/prep/plumed.dat",
+   "kind": "paper_input",
+   "size": 1917
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/ANAC046/prep/plumed_analysis.dat",
+   "kind": "paper_input",
+   "size": 554
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/ANAC046/prep/plumed_multi_16A_rest.dat",
+   "kind": "paper_input",
+   "size": 1917
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/asyn/AF_DATA/plumed_Rg.dat",
+   "kind": "paper_input",
+   "size": 215
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/asyn/prep/backmap_h/plumed_analysis.dat",
+   "kind": "paper_input",
+   "size": 502
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/asyn/prep/backmap_h/plumed_multi_16A_rest.dat",
+   "kind": "paper_input",
+   "size": 1230
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/AF_DATA/A1_bfbaa_distmat/alphafold2_ptm_model_3_seed_000_prob_distributions.npy",
+   "kind": "dataset",
+   "size": 2402560
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/AF_DATA/A1_bfbaa_unrelaxed_rank_001_alphafold2_ptm_model_3_seed_000.pdb",
+   "kind": "dataset",
+   "size": 75249
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/A1_bfbaa_unrelaxed_rank_001_alphafold2_ptm_model_3_seed_000.pdb",
+   "kind": "dataset",
+   "size": 75249
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/alphafold2_ptm_model_3_seed_000_prob_distributions.npy",
+   "kind": "dataset",
+   "size": 2402560
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/A1_bfbaa_unrelaxed_rank_001_alphafold2_ptm_model_3_seed_000.pdb",
+   "kind": "dataset",
+   "size": 75249
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/alphafold2_ptm_model_3_seed_000_prob_distributions.npy",
+   "kind": "dataset",
+   "size": 2402560
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/cat_trjcat.xtc",
+   "kind": "output",
+   "size": 1377340
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/input_af.pdb",
+   "kind": "dataset",
+   "size": 11150
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/input_af_5dcd.pdb",
+   "kind": "dataset",
+   "size": 11146004
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/input_af_5dcdcg.pdb",
+   "kind": "dataset",
+   "size": 11146004
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/input_afcg.pdb",
+   "kind": "dataset",
+   "size": 11150
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/nosolv_0.xtc",
+   "kind": "output",
+   "size": 230244
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/nosolv_1.xtc",
+   "kind": "output",
+   "size": 230096
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/nosolv_2.xtc",
+   "kind": "output",
+   "size": 230084
+  },
+  {
+   "path": "data/10.5281_zenodo.14712644/IDPs.zip!/IDPs/A1/prep/backmap_h/nosolv_3.xtc",
+   "kind": "output",
+   "size": 229920
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.5281_zenodo.14712644/IDPs.zip",
+   2065777607
+  ],
+  [
+   "data/10.5281_zenodo.14712644/PDPs.zip",
+   4310115562
+  ],
+  [
+   "data/github/vendruscolo-lab__AlphaFold-IDP.zip",
+   33613375
+  ],
+  [
+   "data/github/vendruscolo-lab__AlphaFold-MetaInference-Tutorial.zip",
+   10974586
+  ],
+  [
+   "data/github/vendruscolo-lab__OpenMM-Plumed-MPI.zip",
+   20131938
+  ],
+  [
+   "meta.json",
+   2196
+  ],
+  [
+   "paper.pdf",
+   1993953
+  ],
+  [
+   "si/41467_2025_56572_MOESM1_ESM.pdf",
+   15128183
+  ],
+  [
+   "si/41467_2025_56572_MOESM2_ESM.pdf",
+   72649
+  ],
+  [
+   "si/41467_2025_56572_MOESM3_ESM.pdf",
+   750379
+  ],
+  [
+   "si/41467_2025_56572_MOESM4_ESM.xlsx",
+   19566234
+  ]
+ ]
+}

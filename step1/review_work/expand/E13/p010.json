@@ -1,0 +1,118 @@
+{
+ "page": {
+  "doc_id": "doc_777432b5efaa",
+  "pdf_page": 10,
+  "image": "step1/corpus_v1/review_images/doc_777432b5efaa-p010.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 x 39.7—294.9：b000 (49.1—592.7) 与 b001 (605.4—744.0) 上下相衔；右栏 x 306.1—561.4：b002 (47.3—164.4)、b003 (177.2—635.6)、b004 (648.4—742.7) 三段自上而下排列。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b001 顶部并入标题 'Δ-learning'，b004 顶部并入 'Computational details'。",
+   "b000 中 'Si/ / Al = 95'、'Si/ / Al = 11' 的斜线被换行拆开，'rate and the Gaussian width' 等词被逐词断行。",
+   "b003 的 '2.10−4' 教学速率与同段 '10−4'、'2.2 Å' 并列，乘号或小数点无法辨认，按行内数学记 caveat，不阻断该段结论。",
+   "b004 逐字给出软件版本 'VASP, version 5.4.4'，已登记。",
+   "b001 末词为 '(column)'、b004 末词为 'NNP training'，均为分页截断。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "missed_heading",
+    "segments": [
+     "doc_777432b5efaa:p010:b001",
+     "doc_777432b5efaa:p010:b004"
+    ],
+    "finding": "标题 'Δ-learning' 与 'Computational details' 被并进正文 segment。"
+   },
+   {
+    "kind": "inline_math_ambiguous",
+    "segments": [
+     "doc_777432b5efaa:p010:b003"
+    ],
+    "finding": "学习率写作 '2.10−4'，与同段的 '10−4' 并列，乘号或小数点不可辨，需核对页面原文。"
+   }
+  ],
+  "software_versions": [
+   {
+    "software": "VASP",
+    "version": "5.4.4",
+    "segment_id": "doc_777432b5efaa:p010:b004",
+    "quote": "(VASP, version 5.4.4)"
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "iza-structure.org/databases",
+    "segment_id": "doc_777432b5efaa:p010:b000"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_777432b5efaa:p010:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏长块 (39.7,49.1,294.9,592.7) 逐字含 'MFI(Si/ Al = 95)'、'(T1-T12)'、'O1–O4'、'2.7 kJ mol−1'、'50 and 0.02 Å'、'60 ps'、'approx. 110 ps'、'0.04 Å'、'(12 T-site unit cell)'、'Si/ Al = 11'、'iza-structure.org/databases'；行末 'experi- mental'、'calcu- lations' 连字符保留，'Si/' 与 'Al' 间的换行使斜线前后断开。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p010:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏下部 (39.7,605.4,294.9,744.0) 顶部为标题 'Δ-learning'，正文逐字含 'Δ-learning approach33'、'ωB97X-D3(BJ)'、'500 extracted configurations'、'Euclidean distance'；行末 'ωB97X- D3(BJ)' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p010:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏上部 (306.1,47.3,561.4,164.4) 逐字含 '250 randomly chosen structures'、'150 training points'、'O1–O4'、'O2–O3'，行内式 'ΔEi = wTxi + bi' 的下标 i 与上标 T 被压平，含义无歧义。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p010:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "inline_math_garbled",
+    "ligature_or_spacing",
+    "line_end_hyphen_retained"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏中部 (306.1,177.2,561.4,635.6) 逐字含 '3500 data points'、'40 epochs with a learning rate of 10−4'、'30 representation elements'、'200 representation elements'、'1,800,000 steps'、'60 epochs'、'2.10−4'、'1,500,000 timesteps'、'0.5 fs'、'2.2 Å'、'PLUMED package75,99'；'thatmay' 缺空格，'2.10−4' 的乘号/小数点不可辨但不影响本节方法描述。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p010:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏下部 (306.1,648.4,561.4,742.7) 顶部为标题 'Computational details'，逐字含 'Vienna Ab initio Simulation Package100–103 (VASP, version 5.4.4)'、'energy cutoff of 400 eV'、'800 eV'、'0.1 Å−1'、'ReaxFF58 ... GULP106'；版本号与单位完整。"
+  }
+ ]
+}

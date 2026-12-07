@@ -1,0 +1,1808 @@
+{
+  "width": 612.0,
+  "height": 792.0,
+  "blocks": [
+    {
+      "source_block_index": 0,
+      "bbox": [
+        71.88984680175781,
+        72.84463500976562,
+        538.3976440429688,
+        84.81741333007812
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            72.84463500976562,
+            538.3976440429688,
+            84.81741333007812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "mechanism, the variance of the posterior prediction distribution, which can be used to keep",
+              "bbox": [
+                71.88984680175781,
+                72.84463500976562,
+                538.3976440429688,
+                84.81741333007812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                81.81524658203125
+              ]
+            }
+          ],
+          "text": "mechanism, the variance of the posterior prediction distribution, which can be used to keep"
+        }
+      ],
+      "raw_text": "mechanism, the variance of the posterior prediction distribution, which can be used to keep"
+    },
+    {
+      "source_block_index": 1,
+      "bbox": [
+        71.88984680175781,
+        93.77548217773438,
+        538.4215087890625,
+        105.74826049804688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            93.77548217773438,
+            538.4215087890625,
+            105.74826049804688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "track of the error on forces during a molecular dynamics (MD) run. For instance, Jinnouchi",
+              "bbox": [
+                71.88984680175781,
+                93.77548217773438,
+                538.4215087890625,
+                105.74826049804688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                102.74609375
+              ]
+            }
+          ],
+          "text": "track of the error on forces during a molecular dynamics (MD) run. For instance, Jinnouchi"
+        }
+      ],
+      "raw_text": "track of the error on forces during a molecular dynamics (MD) run. For instance, Jinnouchi"
+    },
+    {
+      "source_block_index": 2,
+      "bbox": [
+        71.88984680175781,
+        114.70730590820312,
+        538.4052734375,
+        126.68008422851562
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            114.70730590820312,
+            538.4052734375,
+            126.68008422851562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "et al.",
+              "bbox": [
+                71.88984680175781,
+                114.70730590820312,
+                97.84481811523438,
+                126.68008422851562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMTI12",
+              "flags": 6,
+              "origin": [
+                71.88984680175781,
+                123.67791748046875
+              ]
+            },
+            {
+              "text": " [32, 33] used high-dimensional SOAP descriptors with Bayesian linear regression [19].",
+              "bbox": [
+                97.84481811523438,
+                114.70730590820312,
+                538.4052734375,
+                126.68008422851562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                97.84481811523438,
+                123.67791748046875
+              ]
+            }
+          ],
+          "text": "et al. [32, 33] used high-dimensional SOAP descriptors with Bayesian linear regression [19]."
+        }
+      ],
+      "raw_text": "et al. [32, 33] used high-dimensional SOAP descriptors with Bayesian linear regression [19]."
+    },
+    {
+      "source_block_index": 3,
+      "bbox": [
+        71.88984680175781,
+        135.63815307617188,
+        538.4217529296875,
+        147.61093139648438
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            135.63815307617188,
+            538.4217529296875,
+            147.61093139648438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Gaussian Process (GP) regression [18, 19, 34–36] is a Bayesian method that has been shown",
+              "bbox": [
+                71.88984680175781,
+                135.63815307617188,
+                538.4217529296875,
+                147.61093139648438
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                144.6087646484375
+              ]
+            }
+          ],
+          "text": "Gaussian Process (GP) regression [18, 19, 34–36] is a Bayesian method that has been shown"
+        }
+      ],
+      "raw_text": "Gaussian Process (GP) regression [18, 19, 34–36] is a Bayesian method that has been shown"
+    },
+    {
+      "source_block_index": 4,
+      "bbox": [
+        71.88984680175781,
+        156.56997680664062,
+        538.3633422851562,
+        168.54275512695312
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            156.56997680664062,
+            538.3633422851562,
+            168.54275512695312
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "to learn accurate forces with relatively small training data sets. Bartok",
+              "bbox": [
+                71.88984680175781,
+                156.56997680664062,
+                454.15765380859375,
+                168.54275512695312
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                165.54058837890625
+              ]
+            },
+            {
+              "text": " et al.",
+              "bbox": [
+                454.15765380859375,
+                156.56997680664062,
+                486.6955261230469,
+                168.54275512695312
+              ],
+              "size": 11.960819244384766,
+              "font": "CMTI12",
+              "flags": 6,
+              "origin": [
+                454.15765380859375,
+                165.54058837890625
+              ]
+            },
+            {
+              "text": " [21] used",
+              "bbox": [
+                486.6955261230469,
+                156.56997680664062,
+                538.3633422851562,
+                168.54275512695312
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                486.6955261230469,
+                165.54058837890625
+              ]
+            }
+          ],
+          "text": "to learn accurate forces with relatively small training data sets. Bartok et al. [21] used"
+        }
+      ],
+      "raw_text": "to learn accurate forces with relatively small training data sets. Bartok et al. [21] used"
+    },
+    {
+      "source_block_index": 5,
+      "bbox": [
+        71.88987731933594,
+        177.50082397460938,
+        538.4217529296875,
+        189.47360229492188
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            177.50082397460938,
+            538.4217529296875,
+            189.47360229492188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "GP uncertainty with the GAP/SOAP framework to obtain only qualitative estimates of the",
+              "bbox": [
+                71.88987731933594,
+                177.50082397460938,
+                538.4217529296875,
+                189.47360229492188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                186.471435546875
+              ]
+            }
+          ],
+          "text": "GP uncertainty with the GAP/SOAP framework to obtain only qualitative estimates of the"
+        }
+      ],
+      "raw_text": "GP uncertainty with the GAP/SOAP framework to obtain only qualitative estimates of the"
+    },
+    {
+      "source_block_index": 6,
+      "bbox": [
+        71.88987731933594,
+        198.43270874023438,
+        538.374755859375,
+        210.40548706054688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            198.43270874023438,
+            538.374755859375,
+            210.40548706054688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "force ﬁeld’s accuracy. Recently Vandermause",
+              "bbox": [
+                71.88987731933594,
+                198.43270874023438,
+                301.573486328125,
+                210.40548706054688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                207.4033203125
+              ]
+            },
+            {
+              "text": " et al.",
+              "bbox": [
+                301.573486328125,
+                198.43270874023438,
+                331.130859375,
+                210.40548706054688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMTI12",
+              "flags": 6,
+              "origin": [
+                301.573486328125,
+                207.4033203125
+              ]
+            },
+            {
+              "text": " [16] demonstrated a GP-based Bayesian",
+              "bbox": [
+                331.130859375,
+                198.43270874023438,
+                538.374755859375,
+                210.40548706054688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                331.130859375,
+                207.4033203125
+              ]
+            }
+          ],
+          "text": "force ﬁeld’s accuracy. Recently Vandermause et al. [16] demonstrated a GP-based Bayesian"
+        }
+      ],
+      "raw_text": "force ﬁeld’s accuracy. Recently Vandermause et al. [16] demonstrated a GP-based Bayesian"
+    },
+    {
+      "source_block_index": 7,
+      "bbox": [
+        71.88987731933594,
+        219.36355590820312,
+        538.40966796875,
+        231.33633422851562
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            219.36355590820312,
+            538.40966796875,
+            231.33633422851562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "active learning (BAL) scheme in the FLARE framework, utilizing rigorously principled and",
+              "bbox": [
+                71.88987731933594,
+                219.36355590820312,
+                538.40966796875,
+                231.33633422851562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                228.33416748046875
+              ]
+            }
+          ],
+          "text": "active learning (BAL) scheme in the FLARE framework, utilizing rigorously principled and"
+        }
+      ],
+      "raw_text": "active learning (BAL) scheme in the FLARE framework, utilizing rigorously principled and"
+    },
+    {
+      "source_block_index": 8,
+      "bbox": [
+        71.88987731933594,
+        240.29537963867188,
+        538.4575805664062,
+        252.26815795898438
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            240.29537963867188,
+            538.4575805664062,
+            252.26815795898438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "quantitatively calibrated uncertainty, applying it to a variety of multi-component materials.",
+              "bbox": [
+                71.88987731933594,
+                240.29537963867188,
+                538.4575805664062,
+                252.26815795898438
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                249.2659912109375
+              ]
+            }
+          ],
+          "text": "quantitatively calibrated uncertainty, applying it to a variety of multi-component materials."
+        }
+      ],
+      "raw_text": "quantitatively calibrated uncertainty, applying it to a variety of multi-component materials."
+    },
+    {
+      "source_block_index": 9,
+      "bbox": [
+        86.84090423583984,
+        262.7218933105469,
+        538.3975830078125,
+        274.6946716308594
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.84090423583984,
+            262.7218933105469,
+            538.3975830078125,
+            274.6946716308594
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "In the most common form, however, GP models require using the whole training data",
+              "bbox": [
+                86.84090423583984,
+                262.7218933105469,
+                538.3975830078125,
+                274.6946716308594
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.84090423583984,
+                271.6925048828125
+              ]
+            }
+          ],
+          "text": "In the most common form, however, GP models require using the whole training data"
+        }
+      ],
+      "raw_text": "In the most common form, however, GP models require using the whole training data"
+    },
+    {
+      "source_block_index": 10,
+      "bbox": [
+        71.88987731933594,
+        283.6527404785156,
+        538.43359375,
+        295.6255187988281
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            283.6527404785156,
+            538.43359375,
+            295.6255187988281
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "set for prediction of both the force and uncertainty, meaning that the computational cost of",
+              "bbox": [
+                71.88987731933594,
+                283.6527404785156,
+                538.43359375,
+                295.6255187988281
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                292.62335205078125
+              ]
+            }
+          ],
+          "text": "set for prediction of both the force and uncertainty, meaning that the computational cost of"
+        }
+      ],
+      "raw_text": "set for prediction of both the force and uncertainty, meaning that the computational cost of"
+    },
+    {
+      "source_block_index": 11,
+      "bbox": [
+        71.88987731933594,
+        304.5845642089844,
+        538.4096069335938,
+        316.5573425292969
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            304.5845642089844,
+            538.4096069335938,
+            316.5573425292969
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "prediction grows linearly with the size of the training set, and so accuracy increases together",
+              "bbox": [
+                71.88987731933594,
+                304.5845642089844,
+                538.4096069335938,
+                316.5573425292969
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                313.55517578125
+              ]
+            }
+          ],
+          "text": "prediction grows linearly with the size of the training set, and so accuracy increases together"
+        }
+      ],
+      "raw_text": "prediction grows linearly with the size of the training set, and so accuracy increases together"
+    },
+    {
+      "source_block_index": 12,
+      "bbox": [
+        71.88987731933594,
+        324.1656188964844,
+        538.3807983398438,
+        337.48919677734375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            324.1656188964844,
+            538.3807983398438,
+            337.48919677734375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "with computational cost. In complex multi-component structures, more than",
+              "bbox": [
+                71.88987731933594,
+                325.51641845703125,
+                457.90142822265625,
+                337.48919677734375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                334.4870300292969
+              ]
+            },
+            {
+              "text": " O",
+              "bbox": [
+                457.90142822265625,
+                325.51641845703125,
+                469.4721374511719,
+                337.47723388671875
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                457.90142822265625,
+                334.4870300292969
+              ]
+            },
+            {
+              "text": "(10",
+              "bbox": [
+                469.8008117675781,
+                325.51641845703125,
+                486.0794982910156,
+                337.48919677734375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                469.8008117675781,
+                334.4870300292969
+              ]
+            },
+            {
+              "text": "2",
+              "bbox": [
+                486.0664367675781,
+                324.1656188964844,
+                490.300537109375,
+                332.13946533203125
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 5,
+              "origin": [
+                486.0664367675781,
+                330.14599609375
+              ]
+            },
+            {
+              "text": ") training",
+              "bbox": [
+                490.8006591796875,
+                325.51641845703125,
+                538.3807983398438,
+                337.48919677734375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                490.8006591796875,
+                334.4870300292969
+              ]
+            }
+          ],
+          "text": "with computational cost. In complex multi-component structures, more than O(102) training"
+        }
+      ],
+      "raw_text": "with computational cost. In complex multi-component structures, more than O(102) training"
+    },
+    {
+      "source_block_index": 13,
+      "bbox": [
+        71.88987731933594,
+        345.097412109375,
+        538.40966796875,
+        358.4200134277344
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            345.097412109375,
+            538.40966796875,
+            358.4200134277344
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structures or",
+              "bbox": [
+                71.88987731933594,
+                346.4472351074219,
+                137.07635498046875,
+                358.4200134277344
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                355.4178466796875
+              ]
+            },
+            {
+              "text": " O",
+              "bbox": [
+                137.07635498046875,
+                346.4472351074219,
+                149.89501953125,
+                358.4080505371094
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                137.07635498046875,
+                355.4178466796875
+              ]
+            },
+            {
+              "text": "(10",
+              "bbox": [
+                150.2246856689453,
+                346.4472351074219,
+                166.50335693359375,
+                358.4200134277344
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                150.2246856689453,
+                355.4178466796875
+              ]
+            },
+            {
+              "text": "3",
+              "bbox": [
+                166.49032592773438,
+                345.097412109375,
+                170.7244415283203,
+                353.0712585449219
+              ],
+              "size": 7.973846435546875,
+              "font": "CMR8",
+              "flags": 5,
+              "origin": [
+                166.49032592773438,
+                351.0777893066406
+              ]
+            },
+            {
+              "text": ") local environments are typically required to construct an accurate GP",
+              "bbox": [
+                171.2245330810547,
+                346.4472351074219,
+                538.40966796875,
+                358.4200134277344
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                171.2245330810547,
+                355.4178466796875
+              ]
+            }
+          ],
+          "text": "structures or O(103) local environments are typically required to construct an accurate GP"
+        }
+      ],
+      "raw_text": "structures or O(103) local environments are typically required to construct an accurate GP"
+    },
+    {
+      "source_block_index": 14,
+      "bbox": [
+        71.8898696899414,
+        367.3790588378906,
+        538.3856811523438,
+        379.3518371582031
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.8898696899414,
+            367.3790588378906,
+            538.3856811523438,
+            379.3518371582031
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "model, which makes predictions slow [37, 38]. Because of the linear scaling of GP, the on-",
+              "bbox": [
+                71.8898696899414,
+                367.3790588378906,
+                538.3856811523438,
+                379.3518371582031
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.8898696899414,
+                376.34967041015625
+              ]
+            }
+          ],
+          "text": "model, which makes predictions slow [37, 38]. Because of the linear scaling of GP, the on-"
+        }
+      ],
+      "raw_text": "model, which makes predictions slow [37, 38]. Because of the linear scaling of GP, the on-"
+    },
+    {
+      "source_block_index": 15,
+      "bbox": [
+        71.8898696899414,
+        388.30987548828125,
+        538.3975830078125,
+        400.28265380859375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.8898696899414,
+            388.30987548828125,
+            538.3975830078125,
+            400.28265380859375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the-ﬂy training becomes slower as more data are collected. This precludes the active learning",
+              "bbox": [
+                71.8898696899414,
+                388.30987548828125,
+                538.3975830078125,
+                400.28265380859375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.8898696899414,
+                397.2804870605469
+              ]
+            }
+          ],
+          "text": "the-ﬂy training becomes slower as more data are collected. This precludes the active learning"
+        }
+      ],
+      "raw_text": "the-ﬂy training becomes slower as more data are collected. This precludes the active learning"
+    },
+    {
+      "source_block_index": 16,
+      "bbox": [
+        71.8898696899414,
+        409.2417297363281,
+        538.3496704101562,
+        421.2145080566406
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.8898696899414,
+            409.2417297363281,
+            538.3496704101562,
+            421.2145080566406
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "of GP on larger system sizes which may be needed due to ﬁnite size eﬀects, as well as longer",
+              "bbox": [
+                71.8898696899414,
+                409.2417297363281,
+                538.3496704101562,
+                421.2145080566406
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.8898696899414,
+                418.21234130859375
+              ]
+            }
+          ],
+          "text": "of GP on larger system sizes which may be needed due to ﬁnite size eﬀects, as well as longer"
+        }
+      ],
+      "raw_text": "of GP on larger system sizes which may be needed due to ﬁnite size eﬀects, as well as longer"
+    },
+    {
+      "source_block_index": 17,
+      "bbox": [
+        71.8898696899414,
+        430.17254638671875,
+        538.3856811523438,
+        442.14532470703125
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.8898696899414,
+            430.17254638671875,
+            538.3856811523438,
+            442.14532470703125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "time scales needed to explore phase space more thoroughly. To accelerate the on-the-ﬂy",
+              "bbox": [
+                71.8898696899414,
+                430.17254638671875,
+                538.3856811523438,
+                442.14532470703125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.8898696899414,
+                439.1431579589844
+              ]
+            }
+          ],
+          "text": "time scales needed to explore phase space more thoroughly. To accelerate the on-the-ﬂy"
+        }
+      ],
+      "raw_text": "time scales needed to explore phase space more thoroughly. To accelerate the on-the-ﬂy"
+    },
+    {
+      "source_block_index": 18,
+      "bbox": [
+        71.8898696899414,
+        451.1043701171875,
+        538.4337158203125,
+        463.0771484375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.8898696899414,
+            451.1043701171875,
+            538.4337158203125,
+            463.0771484375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "training, fast and lossless mappings as approximations of both the force and uncertainty are",
+              "bbox": [
+                71.8898696899414,
+                451.1043701171875,
+                538.4337158203125,
+                463.0771484375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.8898696899414,
+                460.0749816894531
+              ]
+            }
+          ],
+          "text": "training, fast and lossless mappings as approximations of both the force and uncertainty are"
+        }
+      ],
+      "raw_text": "training, fast and lossless mappings as approximations of both the force and uncertainty are"
+    },
+    {
+      "source_block_index": 19,
+      "bbox": [
+        71.8898696899414,
+        472.0351867675781,
+        538.3857421875,
+        484.0079650878906
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.8898696899414,
+            472.0351867675781,
+            538.3857421875,
+            484.0079650878906
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "desired, such that the mappings can replace GP to make predictions during the Bayesian",
+              "bbox": [
+                71.8898696899414,
+                472.0351867675781,
+                538.3857421875,
+                484.0079650878906
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.8898696899414,
+                481.00579833984375
+              ]
+            }
+          ],
+          "text": "desired, such that the mappings can replace GP to make predictions during the Bayesian"
+        }
+      ],
+      "raw_text": "desired, such that the mappings can replace GP to make predictions during the Bayesian"
+    },
+    {
+      "source_block_index": 20,
+      "bbox": [
+        71.8898696899414,
+        492.967041015625,
+        149.98207092285156,
+        504.9398193359375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.8898696899414,
+            492.967041015625,
+            149.98207092285156,
+            504.9398193359375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "active learning.",
+              "bbox": [
+                71.8898696899414,
+                492.967041015625,
+                149.98207092285156,
+                504.9398193359375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.8898696899414,
+                501.9376525878906
+              ]
+            }
+          ],
+          "text": "active learning."
+        }
+      ],
+      "raw_text": "active learning."
+    },
+    {
+      "source_block_index": 21,
+      "bbox": [
+        86.84089660644531,
+        515.3934936523438,
+        538.3660278320312,
+        527.3662719726562
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.84089660644531,
+            515.3934936523438,
+            538.3660278320312,
+            527.3662719726562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "The force mapping has been addressed by Glielmo",
+              "bbox": [
+                86.84089660644531,
+                515.3934936523438,
+                346.6537780761719,
+                527.3662719726562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.84089660644531,
+                524.3641357421875
+              ]
+            },
+            {
+              "text": " et al.",
+              "bbox": [
+                346.6537780761719,
+                515.3934936523438,
+                376.9171142578125,
+                527.3662719726562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMTI12",
+              "flags": 6,
+              "origin": [
+                346.6537780761719,
+                524.3641357421875
+              ]
+            },
+            {
+              "text": "[34–36] and Vandermause",
+              "bbox": [
+                376.9111633300781,
+                515.3934936523438,
+                508.1333923339844,
+                527.3662719726562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                376.9111633300781,
+                524.3641357421875
+              ]
+            },
+            {
+              "text": " et al.",
+              "bbox": [
+                508.1333923339844,
+                515.3934936523438,
+                538.3660278320312,
+                527.3662719726562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMTI12",
+              "flags": 6,
+              "origin": [
+                508.1333923339844,
+                524.3641357421875
+              ]
+            }
+          ],
+          "text": "The force mapping has been addressed by Glielmo et al.[34–36] and Vandermause et al."
+        }
+      ],
+      "raw_text": "The force mapping has been addressed by Glielmo et al.[34–36] and Vandermause et al."
+    },
+    {
+      "source_block_index": 22,
+      "bbox": [
+        71.88987731933594,
+        536.3243408203125,
+        538.3648681640625,
+        548.297119140625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            536.3243408203125,
+            538.3648681640625,
+            548.297119140625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "[16]. They noted that, for a suitable choice of the",
+              "bbox": [
+                71.88987731933594,
+                536.3243408203125,
+                329.81298828125,
+                548.297119140625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                545.2949829101562
+              ]
+            },
+            {
+              "text": " n",
+              "bbox": [
+                329.81298828125,
+                536.3243408203125,
+                341.0421142578125,
+                548.2852172851562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                329.81298828125,
+                545.2949829101562
+              ]
+            },
+            {
+              "text": "-body kernel function, it is possible to",
+              "bbox": [
+                341.0353088378906,
+                536.3243408203125,
+                538.3648681640625,
+                548.297119140625
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                341.0353088378906,
+                545.2949829101562
+              ]
+            }
+          ],
+          "text": "[16]. They noted that, for a suitable choice of the n-body kernel function, it is possible to"
+        }
+      ],
+      "raw_text": "[16]. They noted that, for a suitable choice of the n-body kernel function, it is possible to"
+    },
+    {
+      "source_block_index": 23,
+      "bbox": [
+        71.88987731933594,
+        557.2561645507812,
+        538.3977661132812,
+        569.2289428710938
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            557.2561645507812,
+            538.3977661132812,
+            569.2289428710938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "decompose GP force/energy prediction into a summation of low-dimensional functions of",
+              "bbox": [
+                71.88987731933594,
+                557.2561645507812,
+                538.3977661132812,
+                569.2289428710938
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                566.226806640625
+              ]
+            }
+          ],
+          "text": "decompose GP force/energy prediction into a summation of low-dimensional functions of"
+        }
+      ],
+      "raw_text": "decompose GP force/energy prediction into a summation of low-dimensional functions of"
+    },
+    {
+      "source_block_index": 24,
+      "bbox": [
+        71.88987731933594,
+        578.1880493164062,
+        538.3612670898438,
+        590.1608276367188
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            578.1880493164062,
+            538.3612670898438,
+            590.1608276367188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "atomic positions. As a result, one can construct a parametric mapping of the",
+              "bbox": [
+                71.88987731933594,
+                578.1880493164062,
+                464.1568908691406,
+                590.1608276367188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                587.15869140625
+              ]
+            },
+            {
+              "text": " n",
+              "bbox": [
+                464.1568908691406,
+                578.1880493164062,
+                474.6398620605469,
+                590.14892578125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                464.1568908691406,
+                587.15869140625
+              ]
+            },
+            {
+              "text": "-body kernel",
+              "bbox": [
+                474.6340637207031,
+                578.1880493164062,
+                538.3612670898438,
+                590.1608276367188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                474.6340637207031,
+                587.15869140625
+              ]
+            }
+          ],
+          "text": "atomic positions. As a result, one can construct a parametric mapping of the n-body kernel"
+        }
+      ],
+      "raw_text": "atomic positions. As a result, one can construct a parametric mapping of the n-body kernel"
+    },
+    {
+      "source_block_index": 25,
+      "bbox": [
+        71.88987731933594,
+        599.1188354492188,
+        538.3978881835938,
+        611.0916137695312
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            599.1188354492188,
+            538.3978881835938,
+            611.0916137695312
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "function combined with a ﬁxed training set. This approach reaches a constant scaling, which",
+              "bbox": [
+                71.88987731933594,
+                599.1188354492188,
+                538.3978881835938,
+                611.0916137695312
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                608.0894775390625
+              ]
+            }
+          ],
+          "text": "function combined with a ﬁxed training set. This approach reaches a constant scaling, which"
+        }
+      ],
+      "raw_text": "function combined with a ﬁxed training set. This approach reaches a constant scaling, which"
+    },
+    {
+      "source_block_index": 26,
+      "bbox": [
+        71.88987731933594,
+        620.0507202148438,
+        538.373779296875,
+        632.0234985351562
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            620.0507202148438,
+            538.373779296875,
+            632.0234985351562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "increases the speed of the GP model without accuracy loss. We also present the formalism",
+              "bbox": [
+                71.88987731933594,
+                620.0507202148438,
+                538.373779296875,
+                632.0234985351562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                629.0213623046875
+              ]
+            }
+          ],
+          "text": "increases the speed of the GP model without accuracy loss. We also present the formalism"
+        }
+      ],
+      "raw_text": "increases the speed of the GP model without accuracy loss. We also present the formalism"
+    },
+    {
+      "source_block_index": 27,
+      "bbox": [
+        71.88987731933594,
+        640.9815063476562,
+        300.9124450683594,
+        652.9542846679688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            640.9815063476562,
+            300.9124450683594,
+            652.9542846679688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "of the force mapping in the",
+              "bbox": [
+                71.88987731933594,
+                640.9815063476562,
+                211.78366088867188,
+                652.9542846679688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                649.9521484375
+              ]
+            },
+            {
+              "text": " Methods",
+              "bbox": [
+                211.78366088867188,
+                640.9815063476562,
+                257.5672302246094,
+                652.9542846679688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMTI12",
+              "flags": 6,
+              "origin": [
+                211.78366088867188,
+                649.9521484375
+              ]
+            },
+            {
+              "text": " section.",
+              "bbox": [
+                257.5672302246094,
+                640.9815063476562,
+                300.9124450683594,
+                652.9542846679688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                257.5672302246094,
+                649.9521484375
+              ]
+            }
+          ],
+          "text": "of the force mapping in the Methods section."
+        }
+      ],
+      "raw_text": "of the force mapping in the Methods section."
+    },
+    {
+      "source_block_index": 28,
+      "bbox": [
+        86.84090423583984,
+        663.4080810546875,
+        538.4097900390625,
+        675.380859375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.84090423583984,
+            663.4080810546875,
+            538.4097900390625,
+            675.380859375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Since the uncertainty plays a central role in the on-the-ﬂy training [16] and also suﬀers",
+              "bbox": [
+                86.84090423583984,
+                663.4080810546875,
+                538.4097900390625,
+                675.380859375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.84090423583984,
+                672.3787231445312
+              ]
+            }
+          ],
+          "text": "Since the uncertainty plays a central role in the on-the-ﬂy training [16] and also suﬀers"
+        }
+      ],
+      "raw_text": "Since the uncertainty plays a central role in the on-the-ﬂy training [16] and also suﬀers"
+    },
+    {
+      "source_block_index": 29,
+      "bbox": [
+        71.88987731933594,
+        684.3399047851562,
+        538.397705078125,
+        696.3126831054688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            684.3399047851562,
+            538.397705078125,
+            696.3126831054688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "from the linear-scaling complexity with respect to the training set size, it is desirable to",
+              "bbox": [
+                71.88987731933594,
+                684.3399047851562,
+                538.397705078125,
+                696.3126831054688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                693.310546875
+              ]
+            }
+          ],
+          "text": "from the linear-scaling complexity with respect to the training set size, it is desirable to"
+        }
+      ],
+      "raw_text": "from the linear-scaling complexity with respect to the training set size, it is desirable to"
+    },
+    {
+      "source_block_index": 30,
+      "bbox": [
+        71.88987731933594,
+        705.270751953125,
+        538.4217529296875,
+        717.2435302734375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            705.270751953125,
+            410.1300354003906,
+            717.2435302734375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "have a similar mapping of the uncertainty as that of the force.",
+              "bbox": [
+                71.88987731933594,
+                705.270751953125,
+                410.1300354003906,
+                717.2435302734375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                714.2413940429688
+              ]
+            }
+          ],
+          "text": "have a similar mapping of the uncertainty as that of the force."
+        },
+        {
+          "bbox": [
+            420.32061767578125,
+            705.270751953125,
+            538.4217529296875,
+            717.2435302734375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "However, this was not",
+              "bbox": [
+                420.32061767578125,
+                705.270751953125,
+                538.4217529296875,
+                717.2435302734375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                420.32061767578125,
+                714.2413940429688
+              ]
+            }
+          ],
+          "text": "However, this was not"
+        }
+      ],
+      "raw_text": "have a similar mapping of the uncertainty as that of the force.\nHowever, this was not"
+    },
+    {
+      "source_block_index": 31,
+      "bbox": [
+        71.88987731933594,
+        726.2025756835938,
+        538.4217529296875,
+        738.1753540039062
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88987731933594,
+            726.2025756835938,
+            538.4217529296875,
+            738.1753540039062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "attempted in [16, 34–36], since the mathematical form of the predictive variance results in",
+              "bbox": [
+                71.88987731933594,
+                726.2025756835938,
+                538.4217529296875,
+                738.1753540039062
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88987731933594,
+                735.1732177734375
+              ]
+            }
+          ],
+          "text": "attempted in [16, 34–36], since the mathematical form of the predictive variance results in"
+        }
+      ],
+      "raw_text": "attempted in [16, 34–36], since the mathematical form of the predictive variance results in"
+    },
+    {
+      "source_block_index": 32,
+      "bbox": [
+        296.3412780761719,
+        756.1046142578125,
+        302.20208740234375,
+        768.077392578125
+      ],
+      "lines": [
+        {
+          "bbox": [
+            296.3412780761719,
+            756.1046142578125,
+            302.20208740234375,
+            768.077392578125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "3",
+              "bbox": [
+                296.3412780761719,
+                756.1046142578125,
+                302.20208740234375,
+                768.077392578125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                296.3412780761719,
+                765.0752563476562
+              ]
+            }
+          ],
+          "text": "3"
+        }
+      ],
+      "raw_text": "3"
+    }
+  ]
+}

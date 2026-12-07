@@ -1,0 +1,56 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 20,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p020.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 20,
+  "layout": "single_column",
+  "visual_anchor": "页首 y≈80—254 的块群（b008、b006、b007、b005、b004、b003、b002、b001、b000）x 范围 187.5—415.6，含竖排块 b007（高 108.2—200.6），构成 Figure 2 的图形区；b009 为 x=72.0—540.1、y=267.6—324.7 的全宽图注；b010—b024 为 x=72.0—540.0 整宽正文，b015 止于 197.3 为段末短行，b016 为标题行（止于 387.5）；b025 为版心底居中窄块 (300.1—311.9, y=740.5—752.5)，即印出页码。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页首为 Figure 2（PDOS 图）：b001—b008 是图内刻度与图例文字，b007 为竖排 y 轴标题（flags=rotated_text），全部按 figure_text 排除。",
+   "corpus 的 table candidate doc_7ed5f0ce8489:p020:t00 覆盖图例区，tables.jsonl 中 status=unverified_detection、只有 2 行且多格为 null，实为图例而非表格，故不作表格处理。",
+   "b009 为 Figure 2 图注（“tg contributions5 … eg contributions … FeS6”）。",
+   "b025 文本“20”为印出页码，按 page_artifact 排除。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {"kind": "false_table_detection", "segments": ["doc_7ed5f0ce8489:p020:b008"], "finding": "t00“表格”实为图例（“Fe-tg / Fe-eg / S-(s+p)”），tables.jsonl 仅为 unverified_detection；不应作为表格入索引。"},
+   {"kind": "role_misclassified_figure_text", "segments": ["doc_7ed5f0ce8489:p020:b000", "doc_7ed5f0ce8489:p020:b001", "doc_7ed5f0ce8489:p020:b002", "doc_7ed5f0ce8489:p020:b003", "doc_7ed5f0ce8489:p020:b004", "doc_7ed5f0ce8489:p020:b005", "doc_7ed5f0ce8489:p020:b006", "doc_7ed5f0ce8489:p020:b007"], "finding": "图内刻度与坐标轴文字被 corpus 标为 body_candidate，应按 figure_text 排除。"}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_7ed5f0ce8489:p020:b008", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“Fe-tg / Fe-eg / S-(s+p)”是 Figure 2 的图例词，bbox x=390.5—415.6 位于图区右上；corpus 的 t00 检测仅 2 行且 null，不是真实表格。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b006", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "文本“25”位于 (200.4,87.8)—(208.8,96.8)，是图区左侧竖列的第一个刻度标签，属图内文字。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b007", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“PDOS (states/eV/cell)”bbox 高 108.2—200.6、宽仅 11.1，flags=rotated_text，是竖排的 y 轴标题。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b005", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "文本“20”位于 y=116.0—125.0 的刻度列（x 同 b006），是 y 轴刻度标签。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b004", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "文本“15”位于 y=144.3—153.2 的刻度列，是 y 轴刻度标签。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b003", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "文本“10”位于 y=172.5—181.4 的刻度列，是 y 轴刻度标签。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b002", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "文本“5”位于 y=200.7—209.6 的刻度列（x=204.6），是 y 轴刻度标签。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b001", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "文本“0”位于 y=228.9—237.8 的刻度列底部，是 y 轴原点刻度标签。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b000", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“-5 / -4 / -3 / -2 / -1 / 0 / 1 / 2 / 3 / E / EVBM (eV)”是 x 轴刻度与轴标题（含 E_VBM），bbox y=233.3—254.2 横跨图宽，属图内文字。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b009", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing"], "table_ref": null, "basis": "图注“Figure 2: Stacked projected density of states (PDOS) … The small tg contributions5 … FeS6 octahedra.”中 tg/eg/FeS6 下标压平，引文号 5 粘在“contributions”后，三行以“/”合并；图注文字与图内 b008 图例（Fe-tg/Fe-eg）一致。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b010", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“applied U = 2.0 eV (with PAW projectors),120 whereas Schena et al. used a combination”承接上页“Sun et al.”；U=2.0 eV 与引文号 120 完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b011", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“of U = 3.0 eV with J = 1.0 eV (Muffin-Tin sphere projectors).124 Notably, no set of ab”中 U=3.0 eV、J=1.0 eV 数值单位完整，引文号 124 粘连。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b012", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["ligature_or_spacing"], "table_ref": null, "basis": "“initio computed Hubbard parameters has been published for this material to date, to the”与 b011 的“ab”续成 ab initio（跨块空格），文本其余完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b013", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“best of our knowledge. The rationale behind the use of empirical parameters likely lies in”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b014", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“a pronounced influence of shell-averaged U corrections on the equilibrium properties, as we”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b015", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“demonstrate hereinafter.”为段末短句，bbox 止于 197.3；文本完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b016", "decision": "approved", "content_kind": "heading", "defects": [], "caveats": [], "table_ref": null, "basis": "“4.1.2 / Double impact of shell-averaged U corrections”为三级标题，编号与文字完整，bbox 止于 387.5 且与上下文垂直间距较大。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b017", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“We perform PBE+U calculations incorporating empirical on-site Hubbard U corrections”完整，PBE+U 记法保留；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b018", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“ranging from 1.0 to 5.0 eV and analyze their impact on the estimated band gap and on”中 U 范围 1.0—5.0 eV 数值单位逐字完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b019", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“the crystal structure. / To differentiate between a band gap broadening caused by struc-”句界清楚，行末“struc-”与 b020“tural”续词。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b020", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“tural changes and one resulting directly from the influence of U on the electronic structure,”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b021", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“we perform the calculations under three different constrained conditions. Initially, we re-”行末“re-”与 b022“tain”续成 retain；正文完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b022", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“tain the PBE ionic structure, keeping the cell vectors and ionic positions fixed (setup 1).”中“(setup 1)”条件标记完整；正文完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b023", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“Subsequently, we perform another set of calculations with ionic position relaxations while”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b024", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“maintaining a constant cell volume (setup 2). Lastly, we conduct full optimization, allow-”中“(setup 2)”完整，行末“allow-”与下页“ing”续词。"},
+  {"segment_id": "doc_7ed5f0ce8489:p020:b025", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "文本仅为“20”，bbox (300.1,740.5)—(311.9,752.5) 为版心底居中窄块，即印出页码。"}
+ ]
+}

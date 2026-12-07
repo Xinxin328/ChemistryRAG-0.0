@@ -1,0 +1,51 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 8,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p008.png",
+  "printed_page": 7,
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 6 full width top: three red/orange scatter panels a-c (s1 vs s2) above three blue chemical-potential-vs-T(K) line plots d-f, panel f with two magnified insets and orange triangles; Eq. (2) with large angle brackets at bottom of left column; Eq. (3) top of right column",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 6 internal text (axis labels, ticks, legends) not present as segments.",
+   "Eq.2 (b001 + bracket fragment b002) contains control characters 0x02-0x05: 0x02 stands for the minus signs (before kBT and inside exp(-...) and between E_GAP and E_DFT); 0x03/0x04/0x05 in b002 are the large bracket glyphs. Signs unreadable in text.",
+   "b003 (sentence after Eq.2) contains 'Ek GAP <0x02> Ek DFT' where the page shows E^k_GAP − E^k_DFT: minus unreadable; held.",
+   "Eq.3 (b005) is an unflagged-as-formula display equation (flag fragmented_formula_table_or_figure only); held as formula.",
+   "Fig. 6 caption cites PAMM ref. 139 (merged superscript)."
+  ],
+  "tables": [],
+  "formulas": [
+   {"label": "Eq.2", "segments": ["doc_feaec166d7fc:p008:b001", "doc_feaec166d7fc:p008:b002"], "defects": ["formula_not_transcribed", "minus_sign_lost", "math_glyph_unresolved"], "note": "Delta G^k_FEP(T) = −kBT ln < exp( −(E^k_GAP − E^k_DFT)/kBT ) >; three minus signs stored as control char 0x02, bracket glyphs as 0x02-0x05 in b002, plus equation number (2) in b002; ð/Þ/¼ substitution; sub/superscripts split onto separate lines."},
+   {"label": "Eq.3", "segments": ["doc_feaec166d7fc:p008:b005"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "mu^k_FEP = (G^k_GAP + Delta G^k_FEP)/N, ; with number (3). Text 'μk / FEP ¼ Gk / GAP þ ΔGk / FEP / N / ; / (3)' uses ¼ for = and þ for +; fraction and sub/superscripts flattened. No control characters."}
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p008-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p008-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p008-03.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p008-04.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p008-05.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p008-06.png"
+  ],
+  "proposed_corrections": [
+   {"kind": "sign_loss_in_formula", "segments": ["doc_feaec166d7fc:p008:b001", "doc_feaec166d7fc:p008:b002"], "finding": "Eq.2: the page shows −kBT ln and exp(−(...)) and E_GAP − E_DFT; all three minus signs are control char 0x02 in the text layer. Brackets are 0x02-0x05 in b002."},
+   {"kind": "sign_loss_in_prose", "segments": ["doc_feaec166d7fc:p008:b003"], "finding": "Body sentence after Eq.2: page shows 'E^k_GAP − E^k_DFT the deviation between GAP and DFT total energies'; minus stored as control char 0x02, so the prose definition is unreadable in text."},
+   {"kind": "unflagged_formula", "segments": ["doc_feaec166d7fc:p008:b005"], "finding": "Eq.3 display equation is body_candidate with no formula role; should be a formula segment."}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p008:b010", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "Lone printed page number '7' top right."},
+  {"segment_id": "doc_feaec166d7fc:p008:b008", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["superscript_citation_merged", "sub_superscript_flattened"], "table_ref": null, "basis": "Fig. 6 caption matches 300-dpi crop: '(s1, s2) plane', 'PAMM)139', '[0, 1] interval', 'panels a–c / d–f', '50 reference ... (170 K) and above (194 K)', '6× magnified insets'. No control characters."},
+  {"segment_id": "doc_feaec166d7fc:p008:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"], "table_ref": null, "basis": "Left column matches crops: 'small set of 1458 self-consistent energy calculations', 'approximations30–33', '50 tetragonal and cubic structures just below (170 K) and above (194 K)'; ends 'Gk of phase k = T, C:' (superscript k flattened, '=' plain)."},
+  {"segment_id": "doc_feaec166d7fc:p008:b002", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq.2 fragment '<0x02> / <0x03> / <0x04> / <0x05> / (2)': the large bracket glyphs stored as control characters plus the equation number (2)."},
+  {"segment_id": "doc_feaec166d7fc:p008:b001", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "minus_sign_lost", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq.2 body 'ΔGk / FEPðTÞ ¼ <0x02>kBT ln / exp <0x02> Ek / GAP <0x02> Ek / DFT / kBT': page shows three minus signs (−kBT, exp(−, E_GAP − E_DFT), all stored as 0x02; ð/Þ/¼ substitution."},
+  {"segment_id": "doc_feaec166d7fc:p008:b003", "decision": "hold", "content_kind": "body_text", "defects": ["minus_sign_lost", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Sentence after Eq.2: page shows 'E^k_GAP − E^k_DFT the deviation between GAP and DFT total energies'; text has 'Ek / GAP <0x02> Ek / DFT', minus is a control char (unreadable). Rest ('〈⋅〉 represent the average over the test set') matches."},
+  {"segment_id": "doc_feaec166d7fc:p008:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "'energies can then be translated into a correction on the chemical potential differences as follows:' matches crop exactly."},
+  {"segment_id": "doc_feaec166d7fc:p008:b005", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Display Eq.3 mu^k_FEP = (G^k_GAP + ΔG^k_FEP)/N with number (3); text uses ¼ and þ, fraction and indices flattened onto separate lines."},
+  {"segment_id": "doc_feaec166d7fc:p008:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"], "table_ref": null, "basis": "Matches crop: 'Equation (2) represents an average of Boltzmann factors', 'Panel (f) of Fig. 6', '(compared to kBT)', 'prediction of Δμ'; 'one order of magnitude smaller'. No control characters."},
+  {"segment_id": "doc_feaec166d7fc:p008:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "sub_superscript_flattened"], "table_ref": null, "basis": "Subheading 'Dielectric response of BaTiO3' plus paragraph match crop: 'ref. 96', 'polarization97,98', 'well defined only modulo the quantum of polarization'; ends '...computed directly from the'."}
+ ]
+}

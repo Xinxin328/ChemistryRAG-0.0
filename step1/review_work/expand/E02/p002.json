@@ -1,0 +1,186 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 2,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p002.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "正文 b000 占左栏 x 39.7—295.0、y 48.2—560.6；b001/b002 占右栏 x 306.1—561.4、y 49.0—562.0；Fig. 1 的标签块（b003—b014）全部落在 y 584.7—689.9 的横贯两栏带内，bbox 短小且分散在栏内不同 x；图注 b015 起于左栏 y 699.1，延续段 b016 在右栏同一 y 带、x 306.1—553.1。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 自上一页续排，句首为 \"interactions between protein and water beads by ~ 10%\"。",
+   "b002 开头混入 \"Results\" 节标题与 \"Analysis of an expanded set of multidomain proteins\" 小标题，与正文同段，未单列 heading。",
+   "Fig. 1 图内的栏目标签、行标签与面板说明文字（b003—b014）被拆成 12 个独立 segment，均在图注 b015/b016 之上。",
+   "Fig. 1 图注被分栏拆成 b015（左栏，句末悬于 \"and\"）与 b016（右栏，续到 \"reported7,24.\"）。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_0b7f41f5a422:p002:b016"],
+    "finding": "b016 是 Fig. 1 图注的右栏续段（句首 \"multidomain proteins and specific membrane interactions...\"），content_role 却为 body_candidate；审查按图注处理。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "左栏整栏正文连贯；数值与术语逐字可读：\"by ~ 10%7\"、\"hnRNPA1\"、\"hisSUMO-hnRNPA1\"、\"membranes19–23\"、\"Martini 3\"；多处行末连字符保留（\"his- / SUMO\"、\"reprodu- / cing\"），且 \"The extent / to / which / our\" 一类词间被拆成单独行，属 spacing 问题，词序未乱。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏顶部短段完整，承接左栏句：\"include 15 proteins for which SAXS data...\"；数值逐字可读：\"five-times larger\"、\"10%\"、\"12%\"、\"SAXS and PRE\"；行末连字符仅 \"interac- / tions\" 一处。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing", "sub_superscript_flattened", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏正文完整，含节标题 \"Results\" 与小标题；行内数学逐字可读：\"rescaling ϵ in the Lennard-Jones potential ... by a factor λPW = 1.10\"（下标 PW 压平、数值 1.10 完整）、\"1.10\" 再次出现；化学名 \"MyBP-CC5-C6-C7\"、\"mTurq-GSX-mNeon\" 的上标编号压平；\"conforma- / tionalensembles\" 行末连字符吞掉空格。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 \"Protein-water interactions\" 是 Fig. 1 示意图的栏目标签，bbox 仅 85×7.5 pt、位于 y 584.7 的图带内，属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"Unmodified Martini 3\" 为 Fig. 1 三栏之一的标签，bbox 小且与 b005/b008 同处 y 584.7 一行的图带，属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"Protein-protein interactions\" 为 Fig. 1 栏目标签，bbox 89.5×7.5 pt 位于 y 584.7 图带，属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"Solution\" 是 Fig. 1 内的行标签（bbox 22.5×5.6 pt，y 598），属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"Solution\" 为 Fig. 1 左栏行标签（y 598，与 b004/b007 同一行），属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"Solution\" 为 Fig. 1 右栏行标签（y 598，与 b004/b010 同一行），属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"Membrane\" 是 Fig. 1 内的行标签（y 643.6，与 b006/b009 同一行），属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"Membrane\" 为 Fig. 1 左栏行标签（y 643.6），属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"Membrane\" 为 Fig. 1 右栏行标签（y 643.6），属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "三行面板说明 \"Multidomain proteins and IDPs expand / Improved agreement with SAXS and PREs / Lowered affinity for membranes\" 是 Fig. 1 图内标注，bbox 142×30 pt 位于 y 659.9 图带，属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "三行面板说明 \"Multidomain proteins and IDPs too compact / Poor agreement with SAXS and PREs / Proteins bind specifically to membrane\" 是 Fig. 1 图内标注，bbox 位于 y 659.9 图带，属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "三行面板说明 \"Multidomain proteins and IDPs expand / Improved agreement with SAXS and PREs / Retained affinity for membranes\" 是 Fig. 1 图内标注，bbox 位于 y 659.9 图带，属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b015",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "图注开头逐字可读：\"Fig. 1 | Expected effects of proposed force field modifications. Schematic overview showing the expected effects of rescaling protein-water and protein-protein interactions in Martini 3.\"；句子在左栏末端悬于 \"Overestimated compactness of soluble IDPs and\"，续段见 b016；\"over- / view\" 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p002:b016",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏续段 \"multidomain proteins and specific membrane interactions for peripheral membrane proteins have previously been reported7,24.\" 与 b015 拼成完整图注句；引文号粘在 \"reported\" 后，行末连字符 \"mem- / brane\" 保留。"
+  }
+ ]
+}

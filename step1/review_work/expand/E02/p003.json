@@ -1,0 +1,213 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 3,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p003.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "Fig. 2 的蛋白名称标签块 b004—b018 分布在 y 49.2—188.8、x 81.0—537.3 的图区网格内，ro=0—14；图注 b019 横跨全宽 x 39.7—561.3、ro=15；正文 b000/b001 占左栏 x 39.7—294.9、y 295.4—742.7，b002/b003 占右栏 x 306.1—561.4、y 295.3—742.7。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 自上一页续排，句首为 \"the / simulations.\"，衔接 p002 末句 \"...calculated SAXS intensities from\"。",
+   "Fig. 2 的 15 个蛋白名称标签被拆成 b004—b018 共 15 个独立 segment，全部位于图注 b019 之上。",
+   "b001 开头混入 \"Rescaling protein-protein interactions\" 节标题，与正文同段。",
+   "b002 的 content_role 标为 caption_candidate，但内容是上一段正文的右栏续句（\"Table 1-2). This analysis confirmed...\"），不是图注。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_0b7f41f5a422:p003:b002"],
+    "finding": "b002 标为 caption_candidate，实为正文段落的右栏续段（承接 b001 末句 \"...Supplementary Fig. 4-5 and Supplementary\"）。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "蛋白名标签 \"mTurq-GS₈-mNeon\"，bbox 仅 68×7.4 pt，位于 Fig. 2 图区（y 49.3），属图内标注。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"TIA1\" 是 Fig. 2 左上角结构图的标签（bbox 16×7.4 pt，y 49.2），属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"MyBP-C (MTHB-C2)\" 是 Fig. 2 中的结构标签（bbox 位于 y 49.5 图区），属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"mTurq-GS₃₂-mNeon\" 标签位于 Fig. 2 图区 y 49.3，属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"Ubq₃\" 标签 bbox 17.6×7.3 pt、位于 y 49.5 图区，属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"mTurq-GS₁₆-mNeon\" 标签位于 Fig. 2 图区第二行（y 115.5），属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"Gal-3\" 标签 bbox 19.5×7.3 pt（y 116.9），属 Fig. 2 图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"hnRNPA1\" 标签（y 117.0，bbox 33.6×7.3 pt），属 Fig. 2 图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"mTurq-GS₄₈-mNeon\" 标签位于 Fig. 2 图区（y 115.5），属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"Ubq₄\" 标签（y 115.5，bbox 17.7×7.3 pt），属 Fig. 2 图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"mTurq-GS₂₄-mNeon\" 标签位于 Fig. 2 图区第三行（y 181.4），属图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"mTurq-mNeon\" 标签（y 181.3，bbox 51.7×7.3 pt），属 Fig. 2 图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"hisSUMO-hnRNPA1\" 标签（y 181.5，bbox 69.1×7.3 pt），属 Fig. 2 图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"MyBP-C (C5-C6-C7)\" 标签（y 181.5，bbox 70.5×7.3 pt），属 Fig. 2 图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "\"Ubq₂\" 标签（y 181.5，bbox 17.7×7.3 pt），属 Fig. 2 图内文字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b019",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注逐字完整：\"Fig. 2 | Starting structures for simulations of multidomain proteins. Starting structures of multidomain proteins used for Martini simulations. See the Methods section for a description of the source of the structures and how they were assembled.\"；无缺字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "左栏顶部正文完整；数值逐字可读：\"across the 15 proteins\"、\"λPW = 1.10\"、\"reduced χ2, χ2r\"、\"MyBP-CMTHB-C2\"；开头 \"the / simulations. / We / found / that, / on / average\" 每词单独成行但词序未乱，属 spacing 问题；\"interac- / tions\" 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "左栏长段完整，含节标题 \"Rescaling protein-protein interactions\"；参数逐字可读：\"λPP = 0.88\"、\"λPW = 1.10\"、\"λPW = 1.107\" 引文号粘在 1.10 后；\"α-synuclein\" 的 α 保留；行末连字符 \"experi- / mental\"、\"improve- / ment\" 保留，下标 PP/PW 与 Rg 压平。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏续段完整，承接 b001 末句；句首 \"Table 1-2). This analysis confirmed that the two rescaling approaches...\" 到 \"...for IDPs and multidomain proteins in solution.\" 语义完整；\"com- / parison\" 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p003:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏长段完整，含 \"Protein self-association in solution\" 小标题；实验数值逐个可读：\"Kd of 4.9 ± 0.3 mM\"、\"Kd > 1.5 mM\"（± 与 > 均在）、\"λPP = 0.88\"、\"λPW = 1.107\"；蛋白名 \"ubiquitin\"、\"villin HP36\"、\"α-synuclein\"、\"hTau40\"、\"p15PAF\" 完整；行末连字符 \"tran- / sient\"、\"indi- / cation\" 保留。"
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/multiscale/10.1021_acs.jpca.1c02869",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "script": 129,
+  "model": 216,
+  "output": 180,
+  "paper_input": 222,
+  "other": 504,
+  "doc": 33,
+  "figure_data": 106
+ },
+ "files_checked": 531,
+ "software_repos": [],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-off-01/plumed.calc-nn.dat",
+   "kind": "paper_input",
+   "size": 4880
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-off-01/fes/plumed-fes-kde.dat",
+   "kind": "paper_input",
+   "size": 375
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-off-01/plumed.gen-nn.dat",
+   "kind": "paper_input",
+   "size": 5146
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-on-01/plumed.calc-nn.dat",
+   "kind": "paper_input",
+   "size": 4880
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-on-01/fes/plumed-fes-kde.dat",
+   "kind": "paper_input",
+   "size": 380
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-on-01/plumed.gen-nn.dat",
+   "kind": "paper_input",
+   "size": 5121
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/plumed.fix-time.dat",
+   "kind": "paper_input",
+   "size": 2862
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/wtfps-reweighting-off-01/plumed.gen-nn.dat",
+   "kind": "paper_input",
+   "size": 5142
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/wtfps-reweighting-off-01/plumed.calc-nn.dat",
+   "kind": "paper_input",
+   "size": 4880
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/wtfps-reweighting-off-01/fes/plumed-fes-kde.dat",
+   "kind": "paper_input",
+   "size": 388
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/wtfps-reweighting-on-01/plumed.gen-nn.dat",
+   "kind": "paper_input",
+   "size": 5117
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/wtfps-reweighting-on-01/plumed.calc-nn.dat",
+   "kind": "paper_input",
+   "size": 4880
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/wtfps-reweighting-on-01/fes/plumed-fes-kde.dat",
+   "kind": "paper_input",
+   "size": 388
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-pt/reweighting-off-seed-333-01/plumed.calc-nn.dat",
+   "kind": "paper_input",
+   "size": 4584
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-pt/reweighting-off-seed-333-01/fes/plumed-fes-kde.dat",
+   "kind": "paper_input",
+   "size": 388
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-pt/reweighting-off-seed-333-01/plumed.gen-nn.dat",
+   "kind": "paper_input",
+   "size": 4699
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-pt/reweighting-off-seed-111-01/plumed.gen-nn.dat",
+   "kind": "paper_input",
+   "size": 4699
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-pt/reweighting-off-seed-111-01/plumed.calc-nn.dat",
+   "kind": "paper_input",
+   "size": 4584
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-pt/reweighting-off-seed-111-01/fes/plumed-fes-ang-kde.dat",
+   "kind": "paper_input",
+   "size": 377
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-pt/reweighting-off-seed-111-01/fes/plumed-fes-disc.dat",
+   "kind": "paper_input",
+   "size": 358
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-pt/reweighting-off-seed-111-01/fes/plumed-fes-cv2-disc.dat",
+   "kind": "paper_input",
+   "size": 348
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-pt/reweighting-off-seed-111-01/fes/plumed-fes-cv1-disc.dat",
+   "kind": "paper_input",
+   "size": 344
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-pt/reweighting-off-seed-111-01/fes/plumed-fes-cv2-kde.dat",
+   "kind": "paper_input",
+   "size": 362
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-pt/reweighting-off-seed-111-01/fes/plumed-fes-cv1-kde.dat",
+   "kind": "paper_input",
+   "size": 359
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-pt/reweighting-off-seed-111-01/fes/plumed-fes-kde.dat",
+   "kind": "paper_input",
+   "size": 372
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-off-01/optimizer-1.pt",
+   "kind": "model",
+   "size": 15224861
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-off-01/plumed.out",
+   "kind": "output",
+   "size": 36086
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-off-01/network-1.pt",
+   "kind": "model",
+   "size": 5073909
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-off-01/landmark.pt",
+   "kind": "model",
+   "size": 25
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-off-01/training.pt",
+   "kind": "model",
+   "size": 2311
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-off-01/log.pt",
+   "kind": "model",
+   "size": 86321942
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-off-01/weights.pt",
+   "kind": "model",
+   "size": 131527
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/features.out",
+   "kind": "output",
+   "size": 12886
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-on-01/optimizer-1.pt",
+   "kind": "model",
+   "size": 15224861
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-on-01/plumed.out",
+   "kind": "output",
+   "size": 36074
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-on-01/network-1.pt",
+   "kind": "model",
+   "size": 5073909
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-on-01/training.pt",
+   "kind": "model",
+   "size": 2311
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-on-01/log.pt",
+   "kind": "model",
+   "size": 86320964
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-on-01/weights.pt",
+   "kind": "model",
+   "size": 131527
+  },
+  {
+   "path": "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip!/MRSE-Data-arXiv-2007.06377/MRSE-ala1/MRSE-ala1-vacuum-wtm-bf10/reweighting-on-01/landmark.pt",
+   "kind": "model",
+   "size": 25
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.5281_zenodo.4756093/MRSE-Data-arXiv:2007.06377.zip",
+   5625565474
+  ],
+  [
+   "meta.json",
+   1862
+  ],
+  [
+   "paper.pdf",
+   3787277
+  ],
+  [
+   "si/jp1c02869_si_001.pdf",
+   3776229
+  ]
+ ]
+}

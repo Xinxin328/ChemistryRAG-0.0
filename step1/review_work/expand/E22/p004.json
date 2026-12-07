@@ -1,0 +1,80 @@
+{
+ "page": {
+  "doc_id": "doc_e4345168e5cb",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_e4345168e5cb-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "页面 y≈401 以上无 segment（图 3 区域）；图注同样跨栏：b004 左栏 y=401.4—468.2、b005 右栏 y=401.3—468.2；正文左栏 b000（y=498.9—571.3）与 b001（y=584.0—742.7），右栏 b002（y=498.7—635.6）与 b003（y=634.6—742.7）。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "图 3 图注跨栏拆分：b004 结尾 'statistical uncertainty'，右栏 b005 以 '(95% confidence interval); c Projection...' 接续。",
+   "本页出现自由能垒 '~12 kcal·mol−1' 与过渡态记号 s‡（双剑号），文本层符号完好。",
+   "b000 开句 'carbonyl group and the carboxyl oxygen atoms' 承接第 3 页末句 'to prevent repulsion between the'。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_e4345168e5cb:p004:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["reading_order_page_level", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "图注前半段逐字含 'Free energy landscape for the WPD-loop closed-to-open conformational change in PTP1B'、'Umbrella Sampling'、'PDB 6B90'，图（a）（b）说明齐全；'tran-'/'sition' 连字符保留，续文见 b005。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "正文句完整，逐字含 'carboxyl oxygen atoms of Asp181'、'significant conformational rearrangement'，无控制字符；'simula-'/'tions'、'con-'/'formational' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "含小节标题与正文，逐字有 'Adaptive String Method (ASM)36'、'Minimum Free Energy Path (MFEP)'、'ψ181, ϕ182'、'Asp181Cγ-Arg221Cζ (d1)'、'Asp181Cγ-Arg112Cζ (d2)'，符号与编号完整，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p004:b005",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["reading_order_page_level", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "图注后半段逐字给（c）（d）说明，含 'Transition State'、'ψ181, ϕ182'、'Asp181Cγ-Arg221Cζ (d1)' 与 'Asp181Cγ-Arg112Cζ (d2)'，文本完整，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p004:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏上半段逐字含 'Potential of Mean Force (PMF) along the path-CV (G(s))'、'average RMSD'、'Supplementary Movie 1' 与 '~12 kcal·mol−1'，能量单位与 −1 指数以 U+2212 保留；'demon-'/'strate' 连字符保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p004:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏下半段逐字含过渡态条件 'closed (s < s‡)' 与 'open (s > s‡)'，不等号与双剑号完整；'G(s)' 记号保留，句意完整，无控制字符。"
+  }
+ ]
+}

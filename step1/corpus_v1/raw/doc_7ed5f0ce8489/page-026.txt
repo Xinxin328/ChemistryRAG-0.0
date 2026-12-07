@@ -1,0 +1,65 @@
+of χ0 and χ (represented by the line slopes in Figure 5) into Eq. (16), one obtains
+U
+=
+
+
+X
+
+
+
+
+−0.4608
+0.0001
+0.0001
+−0.4131
+
+
+
+
+
+
+−1
+−
+
+
+X
+
+
+
+
+−0.2266
+0.1843
+0.1843
+−0.2592
+
+
+
+
+
+
+−1
+=
+(−0.8737)−1 −(−0.1172)−1 = −1.144 −(−8.532) = 7.388 eV,
+(17)
+where the first and second matrix represent the unscreened and the screened responses,
+respectively. Note the almost perfect agreement between this LR-cDFT Hubbard parameter
+(U = 7.39 eV) and the one derived from DFPT (U = 7.37 eV); the minor discrepancies
+are due to numerical noise.
+The individual matrix elements of Eq. (17) reveal that the
+apparent overestimation of the shell-averaged Hubbard parameter primarily stems from the
+suppression of intra-shell screening that occurs due to the simultaneous perturbation of the
+tg and the eg manifolds. While the individual screened responses of the tg and eg orbitals are
+substantial (χtg,tg = −0.2266 eV−1 and χeg,eg = −0.2592 eV−1), the overall response of the d
+shell is massively reduced by the off-diagonal elements of χ (both 0.1843 eV−1). Inversion of
+this apparently small screened response of the d shell (−0.1172 eV−1) yields χ−1 = −8.532 eV,
+which is what ultimately fuels the overestimation of the shell-averaged Hubbard parameter.
+It should be noted that this shell-averaged U parameter also encompasses, to a certain
+extent, the response of the S-3p orbitals, because the eg eigenstates likely contain substantial
+S-3p contributions. With these insights in mind, it becomes pertinent to investigate whether
+the orbital-resolved approach to Hubbard U can offer improvements over the unsatisfactory
+performance of shell-averaged PBE+U.
+4.1.4
+Application of the orbital-resolved U
+Employing the orbital-resolved LR-cDFT methodology detailed in Section 2.3, we proceed to
+compute individual Hubbard parameters for the tg and eg orbitals of FeS2. Prior to inverting
+26

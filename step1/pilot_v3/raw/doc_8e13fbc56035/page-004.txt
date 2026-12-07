@@ -1,0 +1,163 @@
+metal(M)-oxide nodes bridged by a DOBDC ligand (DOBDC =
+2,5-dioxido-1,4-benzenedicarboxylate)37. It is one of the early
+generations of MOFs, and its unique structure and properties
+have been well-studied38. There are different versions of MOF-74
+with Ni, Co, Mg, and Zn, as well as of their combinations as the
+metals. The metal node is normally coordinated with water
+molecules because of the hydrothermal synthesis. The sample
+needs to be dehydrated by annealing at 200 °C to remove the
+water molecules and create open metal sites. These sites can be
+the locations for the adsorption of various small molecules and
+may act as metal centers for catalytic reactions. Another well-
+known example of MOFs with open metal sites is Cu-BTC
+(Cu3(BTC)2, where BTC = benzene-1,3,5-tricarboxylate)39. Cu-
+BTC contains a copper-oxide node linked by BTC. These copper
+nodes can be activated by removing the chemisorbed molecules.
+These systems are a good test ground for the ﬁdelity of PFP for
+molecular adsorption in nanoporous materials.
+The mean binding energy of a water molecule is given by
+ΔE ¼ E MOF þ NH2O ´ H2O
+
+
+=NH2O
+þE MOF
+ð
+Þ=NH2O þ E H2O
+
+
+;
+ð1Þ
+where EðMOF þ NH2O ´ H2OÞ, E MOF
+ð
+Þ, and E H2O
+
+
+are the total
+energies of the fully hydrated, dehydrated, and isolated water
+molecules, respectively. In addition, NH2O is the number of water
+molecules in the system, which is 18 for all cases. Based on this
+deﬁnition, the more stable the compound, the more positive ΔE.
+Figure 2b displays the mean binding energies of water
+molecules in the selected MOFs with open-metal centers. The
+agreement between our predictions and those found in the
+literature is quite impressive. The largest deviation is in the case
+of Mg, where the error is more than 10%, whereas all other cases
+remain within a few percent points on average. For MOF-74
+series, the agreement is better with PFP+D3. This is consistent
+with the fact that the literature reports use vdw-DF as the DFT
+functional. Conversely, in the case of Cu-BTC, the result is nearly
+identical to that of PFP. However, this reference uses PBE
+functional only, and there is no dispersion correction applied.
+Therefore, this is also consistent with our observation. Most
+importantly, PFP correctly predicts the trend in the binding
+energy of water molecules in a quantitative fashion.
+It should be emphasized that neither the MOFs nor the metal-
+organic complexes examined in this section are explicitly
+provided in the training dataset for creating the PFP. Therefore,
+PFP learned to correctly predict the interaction between the metal
+centers and water molecules in such structures from the energies
+and forces of isolated molecules and periodic solids.
+Cu–Au alloy order–disorder transition. Some precious metal
+alloys are well known for their catalytic activity, and extensive
+experimental and theoretical studies have been conducted. For
+example, gold–copper alloys are well-studied catalysts for the
+oxidation of CO and selected alcohol40–42.
+Local microscopic structures and atomic arrangements are
+essential for the performance of the catalyst. The Cu–Au alloy is a
+particularly interesting example because it is fully miscible over a
+wide
+composition
+range
+and
+exhibits
+an
+order-disorder
+transition43. The critical temperature is known to depend on
+the composition of the alloy and has been well-studied in the
+literature44.
+To demonstrate the applicability of PFP, we conducted
+Metropolis Monte Carlo (MC) simulations to investigate the
+transition temperature between ordered and disordered phases at
+various compositions of Cu–Au alloy. The calculations were
+applied at three different compositions: CuAu3, CuAu, and
+Cu3Au for their well-deﬁned ordered structures. Each unit cell
+was expanded to 4 × 4 × 4 unit cells and used as the starting
+geometry. The details of MC moves are shown in Supplementary
+Note 16.
+The characterization of the resulting structures from MC
+simulations is summarized in Fig. 3. The computed order
+parameters show a clear transition from ordered to disordered
+phases. Perfectly ordered structures at low temperatures have
+well-deﬁned order parameters and can be seen as a single point.
+By contrast, as the temperature increases, disturbances appear,
+and the plot becomes dispersed. The calculated transition
+temperatures are 300–400 K for CuAu3, 800–900 K for CuAu,
+and 600–700 K for Cu3Au. These trends are consistent with the
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+0.7
+0.8
+0.9
+1.0
+Cu-BTC
+MOF-74-Mg MOF-74-Co MOF-74-Ni MOF-74-Zn
+Binding energy (eV)
+PFP
+PFP+D3
+Ref
+-4
+-2
+0
+2
+4
+6
+8
+MOF-5
+Cu-BTC
+ZIF-90
+MIL-53-Al
+MOF-74-Mg
+MOF-74-Co
+MOF-74-Ni
+MOF-74-Zn
+Relave volumetric error (%)
+PFP
+PFP+D3
+(a)
+(b)
+Fig. 2 Validations of MOF structures created by PFP. a Relative error
+between optimized unit cell and experimentally determined cell volumes.
+b Mean binding energies of H2O molecules in selected MOFs with open
+metal sites with PFP, PFP+D3, and reference values. All reference values
+are obtained from DFT calculations.
+Table 1 Activation energies for lithium diffusion through
+LiFeSO4F at the dilution limit (i.e., through FeSO4F).
+Method
+Activation energy (eV)
+[111]
+[101]
+[100]
+DFT30
+0.208
+0.700
+0.976
+PFP (NEB)
+0.214
+0.677
+1.015
+PFP (MD)
+0.202
+–
+–
+Note that DFT values are calculated without Hubbard U corrections32, although our datasets
+were calculated based on the corrections. The tests conducted by Muller et al. indicate that the
+corrections do not signiﬁcantly affect the predicted activation energies30.
+ARTICLE
+NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-022-30687-9
+4
+NATURE COMMUNICATIONS |  (2022) 13:2991 | https://doi.org/10.1038/s41467-022-30687-9 | www.nature.com/naturecommunications

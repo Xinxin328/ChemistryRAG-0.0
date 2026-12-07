@@ -1,0 +1,565 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 26,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p026.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 26,
+  "layout": "single_column",
+  "visual_anchor": "b000 的 bbox=(72.0,74.6,492.6,88.4)、ro=0 为页首整栏正文行；ro=1-22 的 bbox 全落在 y=106.5-165.2 一条带内，横向分成 x≈155.8-287.1 与 x≈287.1-481.1 两组，各组内又有左括号（x≈155.8/287.1）、内容（x≈183.0/358.7）、右括号（x≈473.2）三列；b023 bbox=(136.7,181.5,540.0,198.5) 为整栏宽的公式行；b024-b039 为单栏正文（72.0-540.0，b035 首行 x0=89.6 缩进）；b040 标题行止于 x=328.0；b043 bbox 位于页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "式 (16) 的矩阵被拆成 b002-b022 共 21 个碎片段（括号字形段 text 无可见字符，矩阵元散在 b005/b006/b016/b017），b023 是式 (17) 一整行；全部按 formula 处理，不做组装或转写。",
+   "ro=1-22 的顺序是括号、矩阵元、上标交错，并非按式子的阅读序；正文流 b000 -> b023 -> b024-b043 单调。",
+   "正文中的 'eV−1'、'χ−1'、'χtg,tg'、'χ0'、'FeS2' 均为下标/上标拍平，负号本身保留。",
+   "页底孤立页码 26（b043）。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (16)",
+    "segments": [
+     "doc_7ed5f0ce8489:p026:b001",
+     "doc_7ed5f0ce8489:p026:b002",
+     "doc_7ed5f0ce8489:p026:b003",
+     "doc_7ed5f0ce8489:p026:b004",
+     "doc_7ed5f0ce8489:p026:b005",
+     "doc_7ed5f0ce8489:p026:b006",
+     "doc_7ed5f0ce8489:p026:b007",
+     "doc_7ed5f0ce8489:p026:b008",
+     "doc_7ed5f0ce8489:p026:b009",
+     "doc_7ed5f0ce8489:p026:b010",
+     "doc_7ed5f0ce8489:p026:b011",
+     "doc_7ed5f0ce8489:p026:b012",
+     "doc_7ed5f0ce8489:p026:b013",
+     "doc_7ed5f0ce8489:p026:b014",
+     "doc_7ed5f0ce8489:p026:b015",
+     "doc_7ed5f0ce8489:p026:b016",
+     "doc_7ed5f0ce8489:p026:b017",
+     "doc_7ed5f0ce8489:p026:b018",
+     "doc_7ed5f0ce8489:p026:b019",
+     "doc_7ed5f0ce8489:p026:b020",
+     "doc_7ed5f0ce8489:p026:b021",
+     "doc_7ed5f0ce8489:p026:b022"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "text_missing"
+    ],
+    "note": "两个 2x2 矩阵的括号段 text 无可见字符，矩阵元与上标 −1 分散在多个块；文本层无法组装成可读式子。"
+   },
+   {
+    "label": "Eq. (17)",
+    "segments": [
+     "doc_7ed5f0ce8489:p026:b023"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "整行含 −1 上标与多处负号，文本层不做转写。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "formula_underlabelled",
+    "segments": [
+     "doc_7ed5f0ce8489:p026:b001",
+     "doc_7ed5f0ce8489:p026:b002",
+     "doc_7ed5f0ce8489:p026:b003",
+     "doc_7ed5f0ce8489:p026:b004",
+     "doc_7ed5f0ce8489:p026:b005",
+     "doc_7ed5f0ce8489:p026:b006",
+     "doc_7ed5f0ce8489:p026:b007",
+     "doc_7ed5f0ce8489:p026:b008",
+     "doc_7ed5f0ce8489:p026:b009",
+     "doc_7ed5f0ce8489:p026:b010",
+     "doc_7ed5f0ce8489:p026:b011",
+     "doc_7ed5f0ce8489:p026:b012",
+     "doc_7ed5f0ce8489:p026:b013",
+     "doc_7ed5f0ce8489:p026:b014",
+     "doc_7ed5f0ce8489:p026:b015",
+     "doc_7ed5f0ce8489:p026:b016",
+     "doc_7ed5f0ce8489:p026:b017",
+     "doc_7ed5f0ce8489:p026:b018",
+     "doc_7ed5f0ce8489:p026:b019",
+     "doc_7ed5f0ce8489:p026:b020",
+     "doc_7ed5f0ce8489:p026:b021",
+     "doc_7ed5f0ce8489:p026:b022"
+    ],
+    "finding": "corpus_v1 把这些矩阵碎片标为 body_candidate，quality_flags 只有 b005/b016 带 fragmented_formula_table_or_figure；式 (16) 整体是一个被碎片化的块级公式，应整体标为 formula。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 逐字含 'χ0 and χ'、'Eq. (16)'、'Figure 5'；χ 的下标 0 拍平为平排数字，句式以 'of' 开头承接上页；bbox=(72.0,74.6,492.6,88.4)、ro=0。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b022",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text='−1'，bbox=(481.1,106.5,492.0,114.6) 高仅 8.1 pt，是右上角的上标块，属式 (16) 的矩阵片段；独立公式不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text='−1'，bbox=(305.5,106.5,316.3,114.6)，与 b022 同高、横向相距 175.6 pt，为上标片段；独立公式不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b020",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 不含可见字符（dump 只见空白），bbox=(473.2,111.8,481.1,123.8) 宽 7.9 pt、高 12.0 pt，位于右矩阵右边界，是括号字形段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b018",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 不含可见字符，bbox=(462.7,111.8,473.2,123.8)，紧邻 b020 左侧、同高，属矩阵括号字形段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 不含可见字符，bbox=(358.7,111.8,369.1,123.8)，位于右矩阵内容块 b016（x 358.7-458.1）的左缘，为左括号字形。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 不含可见字符，bbox=(331.4,111.8,339.4,123.8)，位于左矩阵内容块 b005（x 183.0-282.4）右侧，属矩阵括号字形段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 不含可见字符，bbox=(297.5,111.8,305.5,123.8)，位于 x≈287-305 的括号列，属式 (16) 的矩阵片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 不含可见字符，bbox=(287.1,111.8,297.5,123.8)，与 b009 同高相邻构成矩阵括线，属公式片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 不含可见字符，bbox=(183.0,111.8,193.5,123.8)，位于左矩阵内容块 b005（x 183.0-282.4）左缘，为左括号字形。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 不含可见字符，bbox=(155.8,111.8,163.8,123.8)，为最左侧矩阵的括线块，属式 (16) 片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "flags=fragmented_formula_table_or_figure，text=' /  /  −0.2266 / 0.1843'，bbox=(358.7,122.0,458.1,159.6) 含两个数值行，是右矩阵的矩阵元块。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "flags=fragmented_formula_table_or_figure，text=' /  /  −0.4608 / 0.0001'，bbox=(183.0,122.0,282.4,159.6)，与 b016 同形，是左矩阵的矩阵元块。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b014",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 ' / X'，bbox=(331.4,131.7,356.7,159.6) 高 27.9 pt，夹在矩阵括线与内容之间，属公式内的标记块。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 ' / X'，bbox=(155.8,131.7,181.0,159.6)，与 b014 结构相同但位于左矩阵一侧，属公式片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b021",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 不含可见字符，bbox=(473.2,132.9,481.1,159.6) 高 26.7 pt，为右矩阵右括线的下半段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b019",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 不含可见字符，bbox=(462.7,132.9,473.2,159.6)，与 b021 同高构成右矩阵括线列，属公式片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 不含可见字符，bbox=(297.5,132.9,305.5,159.6)，为 x≈297-305 括线列的下半段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 不含可见字符，bbox=(287.1,132.9,297.5,159.6)，与 b010 相邻构成括线，属式 (16) 片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '−'，bbox=(319.5,134.3,328.8,146.2) 宽 9.3 pt、高 11.9 pt，是矩阵之间的独立减号块，属公式片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'U / ='，bbox=(117.5,134.4,145.8,146.4) 位于矩阵块最左侧，是式 (16) 的左边项与等号；独立公式不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b017",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text='0.1843 / −0.2592'，bbox=(373.8,153.0,462.7,165.2)，是右矩阵最下两行元素（与 b016 的 0.1843 重复出现），属公式片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text='0.0001 / −0.4131'，bbox=(198.1,153.0,287.1,165.2)，是左矩阵最下两行元素，属式 (16) 片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b023",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 '= / (−0.8737)−1 −(−0.1172)−1 = −1.144 −(−8.532) = 7.388 eV, / (17)'，含 −1 上标与多处负号，是编号式 (17) 的整行；不转写。bbox=(136.7,181.5,540.0,198.5) 为整栏宽公式行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为完整句 'where the first and second matrix represent the unscreened and the screened responses,'，与 b023 的矩阵语境衔接；bbox 宽 468.0 pt、ro=24。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 逐字含 'LR-cDFT Hubbard parameter'，'respectively.' 收束前句；bbox 宽 468.0 pt、ro=25。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 逐字含两组数值 '(U = 7.39 eV)' 与 '(U = 7.37 eV)' 及 'DFPT'，数值与单位 eV 齐全；bbox 宽 468.0 pt、ro=26。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'are due to numerical noise.' 与 'The individual matrix elements of Eq. (17) reveal that the' 两行，句号与式号 (17) 完整；bbox 宽 468.0 pt、ro=27。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为完整行 'apparent overestimation of the shell-averaged Hubbard parameter primarily stems from the'，'shell-averaged' 拼写完整；bbox 宽 468.1 pt、ro=28。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b029",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'suppression of intra-shell screening that occurs due to the simultaneous perturbation of the'，'intra-shell' 连字符完整、无截断；bbox 宽 468.0 pt、ro=29。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b030",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'tg and the eg manifolds. While the individual screened responses of the tg and eg orbitals are'，句号与词序完整；bbox 宽 468.0 pt、ro=30。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b031",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 逐字含 'χtg,tg = −0.2266 eV−1' 与 'χeg,eg = −0.2592 eV−1'，负号保留、−1 拍平为上标尺寸的平排字符；bbox 宽 468.0 pt、ro=31。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b032",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'off-diagonal elements of χ (both 0.1843 eV−1)'，数值与 b016 中的 0.1843 逐字相同，负号无丢失；bbox 宽 468.0 pt、ro=32。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b033",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 '(−0.1172 eV−1)' 与 'χ−1 = −8.532 eV'，与 b023 中的 −0.1172、−8.532 逐字一致，负号均在；bbox 宽 468.0 pt、ro=33。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b034",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为完整句 'which is what ultimately fuels the overestimation of the shell-averaged Hubbard parameter.'，带句号；bbox 宽 468.0 pt、ro=34。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b035",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'It should be noted that this shell-averaged U parameter also encompasses, to a certain'，bbox=(89.6,493.2,540.0,505.2) 的 x0 缩进表明是新段落首行；ro=35。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b036",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 逐字含 'S-3p orbitals' 与 'eg eigenstates'，'S-3p' 的连字符与数字 3 保留；bbox 宽 468.0 pt、ro=36。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b037",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'S-3p contributions. With these insights in mind, it becomes pertinent to investigate whether'，句块完整；bbox 宽 468.0 pt、ro=37。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b038",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'the orbital-resolved approach to Hubbard U can offer improvements over the unsatisfactory'，'orbital-resolved' 拼写完整；bbox 宽 468.0 pt、ro=38。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b039",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text='performance of shell-averaged PBE+U.'，段末句带句号，'PBE+U' 的加号保留；bbox=(72.0,588.9,273.3,600.8) 行短，符合段落末行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b040",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 '4.1.4 / Application of the orbital-resolved U'，编号 4.1.4 与标题文字齐全；bbox 高 11.9 pt、行止于 x=328.0，位于段落末行与下一段首行之间，为节标题。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b041",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 逐字含 'Section 2.3' 与 'orbital-resolved LR-cDFT'；bbox 宽 468.1 pt、ro=41，为新节正文首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b042",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 逐字含 'Hubbard parameters for the tg and eg orbitals of FeS2'，FeS2 的下标 2 拍平为平排数字；bbox 宽 468.0 pt、ro=42。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p026:b043",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '26'，bbox=(300.1,740.5,311.9,752.5) 位于页底居中页脚位置，是孤立页码。"
+  }
+ ]
+}

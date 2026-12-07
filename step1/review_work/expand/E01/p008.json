@@ -1,0 +1,49 @@
+{
+ "page": {
+  "doc_id": "doc_04a51f65cf76",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_04a51f65cf76-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "本页只有两个 segment：b000 (39.7—294.9, y=49.1—742.5) 与 b001 (306.1—561.4, y=49.1—742.5)，两者上边同为 y=49.1、下边同为 y=742.5，各占一整栏、纵向贯穿整页版心，x 区间不重叠（294.9 < 306.1），中间留 11.2 pt 栏缝；页面上没有任何图注带、图区空带或独立页码块。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页是参考文献列表的续页：左栏 b000 收第 10—30 条，右栏 b001 收第 31—53 条，两条目编号在栏内连续递增，ro=0→1 即栏序读取顺序，未见跨栏错序。",
+   "右栏末条为第 53 条（Tesei & Lindorff-Larsen, Open Res. Europe 2, 94 (2022)），与第 7 页第 1—9 条首尾相接，参考文献表在本页结束。",
+   "条目文本中的卷页数字（如 \"Nature 596, 583–589\"、\"Science 314, 130–133\"）逐字完整，行末连字符被保留（\"Con-cordance\"、\"metainfer-ence\" 等）。",
+   "本页无表格候选、无公式、无控制字符、无可用性声明与软件版本号。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_04a51f65cf76:p008:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "整栏都是从 \"10.\" 起的文献条目，逐字含条目编号与卷页 \"Proteins 90, 1873–1885 (2022)\"、\"J. Am. Chem. Soc. 143, 19306–19310 (2021)\"、\"Nucleic Acids Res. 49, D404–D411 (2021)\"，编号从 10 连续排到 30（末条 \"Pesce, F. et al. … Biophys. J. 122, 310–321 (2023).\"）；bbox 贯穿左栏全高 (39.7—294.9, y=49.1—742.5)，属参考文献列表。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p008:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "整栏从 \"31.\" 起，逐字含 \"Neumann, M. et al. Ubiquitinated TDP-43 … Science 314, 130–133 (2006)\"、\"Steinegger, M. & Söding, J. MMseqs2 … Nat. Biotechnol. 35, 1026–1028 (2017)\"、\"Tesei, G. & Lindorff-Larsen, K. … Open Res. Europe 2, 94 (2022)\"，编号自 31 连续排到 53；bbox 贯穿右栏全高 (306.1—561.4, y=49.1—742.5)，属参考文献列表。"
+  }
+ ]
+}

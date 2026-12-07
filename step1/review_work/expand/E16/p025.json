@@ -1,0 +1,269 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 25,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p025.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 25,
+  "layout": "single_column",
+  "visual_anchor": "b000 的 bbox=(72.0,74.6,524.4,87.5)、ro=0，是页首整栏正文行；ro=1-15（b001-b015）的 bbox 集中在 x≈191-226 与 x≈393-422 两个窄条带，属图 5 内部刻度/标签；b016 图注 bbox=(72.0,452.1,540.1,507.4) 横跨整栏宽、ro=16；b017-b023 为单栏正文（x 72.0-540.0，其中 b017 首行 x0=89.6 为段落缩进）；b024 bbox=(300.1,740.5,311.9,752.5) 位于页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 承接上页句子（以 'nonmagnetic ground state' 开头），正文块自身完整。",
+   "ro=1-15（b001-b015）是图 5 的纵轴刻度、横轴刻度与旋转轴标题，按块而非按行排列，故 ro 序不等于阅读序；正文流 b000 -> b016 -> b017-b023 单调。",
+   "晶格场标签在文本层写作 'tg' 与 'eg'，不带任何下标数字（b007、b019、b021、b022、b023）；文本层无法判定是否丢失了下标。",
+   "页底孤立页码 25（b024），与 pdf_page 相同。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "possible_subscript_loss",
+    "segments": [
+     "doc_7ed5f0ce8489:p025:b019",
+     "doc_7ed5f0ce8489:p025:b021",
+     "doc_7ed5f0ce8489:p025:b022",
+     "doc_7ed5f0ce8489:p025:b023"
+    ],
+    "finding": "文本层的轨道标签为 'tg' 与 'eg'，中间没有下标字符；若页面标签带下标，则该下标未被解析出。待跨页核对同一标签的写法后再定。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 逐字含 'fixing the total magnetization to 0.0 µB'，数值 0.0 与单位 µB 齐全；bbox=(72.0,74.6,524.4,87.5) 为页首整栏行、ro=0，为承接上页的正文句。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'a b / tg to tg / eg to eg / eg to tg / tg to eg / d to d'，bbox=(393.1,106.0,416.2,168.2) 为宽 23.1 pt、高 62.2 pt 的窄高条块，flags=fragmented_formula_table_or_figure，属图 5 的面板标签区而非正文。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.04'，bbox=(209.5,115.7,226.4,125.9) 宽 16.9 pt，与 b004/b003/b002/b001 同列纵向排列（y=115.7/144.9/174.0/203.1/232.3），是图 5 上方面板的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "flags=rotated_text，text='( 0)a / ( 0)a, unpert.'，bbox=(191.3,139.3,204.5,218.0) 宽 13.2 pt、高 78.7 pt，是图区旋转的纵轴标题。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.02'，bbox=(209.5,144.9,226.4,155.0)，与 b005/b003/b002/b001 同一 x 列、y 等间距递增，为纵轴刻度值。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.00'，bbox=(209.5,174.0,226.4,184.2)，位于 b004 与 b002 之间的同一刻度列，为纵轴零刻度标签。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-0.02'，bbox=(206.6,203.1,226.4,213.3) 左缘较 b003 更靠左，符负刻度标签补齐宽度的排版特征，为纵轴刻度值。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b001",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-0.04'，bbox=(206.6,232.3,226.4,242.5)，为该纵轴刻度列最下一项，属图 5 坐标轴文字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.010'，bbox=(204.7,284.1,226.4,294.3)，与 b013/b012/b011/b010 同一 x 列、y 间距约 26 pt，为下方面板纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.005'，bbox=(204.7,310.2,226.4,320.4)，处在该纵轴刻度列自顶第二项，属图 5 坐标轴文字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "flags=rotated_text，text='a / a, unpert.'，bbox=(191.0,314.2,199.6,365.0) 宽 8.6 pt、高 50.8 pt，为下方面板的旋转纵轴标题。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.000'，bbox=(204.7,336.3,226.4,346.4)，位于 b013 与 b011 之间，为该纵轴的零刻度标签。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-0.005'，bbox=(201.8,362.3,226.4,372.5) 左缘外扩以容纳负号，属图 5 纵轴刻度文字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-0.010'，bbox=(201.8,388.4,226.4,398.6)，为该纵轴刻度列最下一项。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 '-0.05 / 0.00 / 0.05'，bbox=(228.3,416.5,422.4,426.7) 为高 10.2 pt、宽 194.1 pt 的横向条块，横向排布三个刻度，是图 5 的横轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text='b (eV)'，bbox=(315.3,426.0,342.1,439.2) 紧接 b008 下方居中，为图 5 横轴标题（含单位 eV）。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b016",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "图注以 'Figure 5:' 起头，逐字含 'λ'、'α'、'FeS2'、'LR-cDFT'、'PBE'；'FeS2' 的下标 2 拍平为平排数字，含义无歧义。bbox=(72.0,452.1,540.1,507.4) 横跨整栏宽、ro=16，位置在图块之下、正文之上。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 逐字为 'The reason for this significant overestimation of the shell-averaged Hubbard U param-'，行末连字符保留（param- 后接下块 eter）；bbox=(89.6,535.3,540.0,547.3)，x0 缩进为段落首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 逐字为 'eter can be understood from Figure 5, which shows the response of orbital occupancies to'，与 b017 的 'param-' 拼合完整；bbox 宽 468.0 pt、ro=18 紧接 b017。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 逐字含 'entire 3d-shell' 与 'tg and eg'，数字 3 在 '3d-shell' 中保留、句末句号完整；轨道标签无下标字符，已在 page_findings 登记。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为完整句块 'This information cannot be extracted from shell-averaged LR-cDFT, but can be recovered'，'shell-averaged' 与 'LR-cDFT' 拼写完整，bbox 宽 468.0 pt、ro=20。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 逐字为 'by adopting the orbital-resolved approach. The substantial opposing responses of eg occu-'，行末 'occu-' 连字符保留，下块接 'pations'；bbox 宽 468.0 pt、ro=21。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'pations to perturbations of tg and vice versa (depicted by dashed lines in the bottom panel)'，与 b021 的 'occu-' 拼合完整，括号闭合、'vice versa' 拼写完整；bbox 宽 468.0 pt、ro=22。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'suggest the presence of a robust intra-shell tg ↔eg screening channel. Inserting the values'，含双向箭头符号 '↔' 且未丢失、句号完整；bbox 宽 468.1 pt、ro=23。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p025:b024",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '25'，bbox=(300.1,740.5,311.9,752.5) 位于页面底部居中的页脚位置，是孤立页码，无正文内容。"
+  }
+ ]
+}

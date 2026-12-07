@@ -1,0 +1,313 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 32,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p032.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 32,
+  "layout": "single_column",
+  "visual_anchor": "b000 的 bbox=(72.0,72.8,540.0,99.2) 高 26.4 pt，是占两行的表题块；b001 表头 bbox=(225.3,117.7,442.0,133.8)、b002 数据行 bbox=(158.9,143.7,426.5,155.7) 分别是一条横带，二者 y 相距 26 pt；b003 起 bbox 回到 x=72.0-540.0 的单栏正文，b011 标题行止于 x=341.2；b018 x0=89.6 为段落首行缩进；b025 位于页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "表 4 只有表头 b001 与一行数据 b002（MAE (eV) / 1.07 / 1.94 / 0.27 / 0.57），表头首格 'PBE76' 是数值与引文号 76 粘连。",
+   "tables.jsonl（7 条记录）没有 pdf_page=32 的条目，表 4 无行列结构数据，整表 hold。",
+   "b011 是 4.2.2 节标题；b022-b024 的 Edev、Etot 下标拍平，'0.1e−' 的上标负号与 e 挤在一起。",
+   "页底孤立页码 32（b025）。"
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 4",
+    "segments": [
+     "doc_7ed5f0ce8489:p032:b001",
+     "doc_7ed5f0ce8489:p032:b002"
+    ],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 无本页条目；表头 4 段与数据行 5 段（含行首 MAE (eV)）无法对齐，列归属只能凭 ' / ' 猜测。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "missing_table_structure",
+    "segments": [
+     "doc_7ed5f0ce8489:p032:b001",
+     "doc_7ed5f0ce8489:p032:b002"
+    ],
+    "finding": "表 4 的两行在 corpus_v1 里只是 body_candidate 块，tables.jsonl 未收录，需补结构后才能入库。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b000",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 以 'Table 4:' 起头，逐字含 'Mean absolute error (MAE)'、'∆EH−L'、'CASPT2/CC reference value from Ref. 76'；bbox=(72.0,72.8,540.0,99.2) 横跨整栏宽、位于表上方。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b001",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 4",
+   "basis": "text 为表头 'PBE76 / +U / +Ut2g or +Ueg / +Ut2g+Ueg'，共 4 段而数据行 5 段；首格 'PBE76' 的引文号 76 粘连；tables.jsonl 无本页条目。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b002",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 4",
+   "basis": "text 为 'MAE (eV) / 1.07 / 1.94 / 0.27 / 0.57'，整行合并为一个块、5 段与表头 4 段不对应；无 tables.jsonl 行列可核。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'strong-field complexes (manifold I) eliminates the primary cause of spuriously large Hubbard'，括号闭合、拼写完整；bbox=(72.0,184.2,540.0,196.1)、ro=3。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'energies. Again, the exclusion of eg orbitals can be justified with the inadequate represen-'，行末 'represen-' 断词保留；bbox 高 13.7 pt、ro=4。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'tation of their strongly hybridized character by atomic orbital projectors.' 与下一行 'Second, even'，与 b004 拼合为 'representation'；bbox 高 11.9 pt、ro=5。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'when the eg orbitals are included (manifold II), independently computed Ueg parameters'，括号闭合、Ueg 下标拍平；bbox 高 14.7 pt、ro=6。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'are significantly smaller than Ut2g or shell-averaged U parameters owing to the explicit in-'，行末 'in-' 断词，Ut2g 下标拍平；bbox 高 14.8 pt、ro=7。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'corporation of intra-shell screening. For instance, in [Fe(CO)6]2+ U LS / eg = 1.92 eV compared'，数值 1.92 eV 与单位齐全；bbox 高 20.9 pt、ro=8。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'to U LS = 7.16 eV'，数值 7.16 与 b008 的 1.92 并存、单位 eV 完整；bbox 高 16.3 pt、ro=9。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为整句 'non-ideal Hubbard projectors.'，'non-ideal' 连字符保留、句号完整；bbox=(72.0,351.5,226.2,363.5) 行短符合段末。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b011",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 '4.2.2 / Piece-wise linearity of the total energy'，三级编号 4.2.2 与标题完整，'Piece-wise' 连字符保留；bbox 止于 x=341.2 的单行块。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'As mentioned earlier, the use of on-site Hubbard U corrections in (semi-)local DFT is moti-'，括号与连字符保留，行末 'moti-' 断词；bbox=(72.0,423.8,540.0,435.7)。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'vated by the mitigation of SIE, which have been linked to the spurious global deviation from'，与 b012 拼合为 'motivated'，缩写 SIE 完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'PWL of the total energy with respect to fractional addition or removal of electronic charge q'，缩写 PWL 与符号 q 保留；bbox=(72.0,471.6,539.6,483.5)、ro=14。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'to the entire system.12,15,132 However, a study by Zhao et al. indicates that (shell-averaged)'，三个引文号 12,15,132 粘在句号后，括号成对；bbox 高 16.3 pt、ro=15。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'U corrections to TM d shells might be unfit for this purpose for a wide range of TM/ligand'，'TM/ligand' 斜杠保留；bbox 宽 468.0 pt、ro=16。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'combinations when the Hubbard U parameters are derived from LR-cDFT.15'，引文号 15 粘在句号后；bbox=(72.0,542.1,467.6,555.3) 为段末行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'Thus, to directly benchmark the performance of orbital-resolved DFT+U, we explicitly'，bbox x0=89.6 为段落首行缩进，逗号完整；ro=18。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'following the approach presented in Ref. 15. For our anal-'，文献号 15 完整，行末 'anal-' 断词；bbox 高 12.0 pt、ro=19。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'ysis, we chose the strongest ligand complex [Fe(CNH)6]q+ and perform several fixed-charge'，与 b019 拼合为 'analysis'，配合物式的下标 6 与上标 q+ 拍平；bbox 高 17.9 pt、ro=20。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'calculations where the total charge is varied between q = 2 and q = 3 in increments of'，两个 q 值与数字 2、3 齐全；bbox 宽 468.0 pt、ro=21。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 '0.1e−. A useful metric to assess a functional’s deviation from PWL is given by Edev, which'，0.1 与负号保留，Edev 的下标拍平；bbox 高 14.2 pt、ro=22。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'is computed by subtracting the DFT total energy of a fractional charge calculation from'，句子未截断；bbox 宽 468.1 pt、ro=23。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'the linear interpolation between the energies of the integer-charge endpoints Etot(q = 2) and'，括号闭合、Etot 下标拍平，句子续至下页；bbox 高 12.8 pt、ro=24。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p032:b025",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '32'，bbox=(300.1,740.5,311.9,752.5) 位于页底居中页脚位置，是孤立页码。"
+  }
+ ]
+}

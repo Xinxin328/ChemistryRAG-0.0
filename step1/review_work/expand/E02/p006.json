@@ -1,0 +1,79 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "Fig. 5 图注占 y 375.7—483.0 的横贯带：b003 左半（x 39.7—294.9）、b004 右半（x 306.1—561.3）；正文 b000 占左栏 x 39.7—294.9、y 509.6—742.7，b001（y 509.6—592.7）与 b002（y 605.5—742.7）上下排列于右栏 x 306.1—561.4。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 5 图注被分栏拆成 b003（左栏，止于 \"...FUS LCD should transiently self-\"）与 b004（右栏，续 \"associate based on PRE data33.\"）。",
+   "b000 自上一页续排，句首 \"molecule partitioning may have a much larger effect...\"；句末 \"measurements of vapour\" 由右栏 b001 开头 \"pressure show that...\" 续接。",
+   "b002 末句 \"...for different biomolecules, we\" 悬置，续到下一页。",
+   "b001 中 \"maybe necessary\" 为页面自带的拼写/空格异常。",
+   "b004 末尾的 \"Source data are provided as a Source Data file.\" 是数据可用性语句，并在图注块内。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Source Data file",
+    "segment_id": "doc_0b7f41f5a422:p006:b004"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p006:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "Fig. 5 图注左半逐字完整：\"Fig. 5 | Protein self-association in solution. a Fraction bound calculated from MD simulations...\"；数值可读：\"λPW = 1.10\"、\"λPP = 0.88\"、\"Kd = 4.9 mM\"、\"Kd > 1.5 mM\"、\"10 replica\"；\"inter- / actions\"、\"condi- / tions\" 行末连字符保留，引文号 37/38/39/34,35 粘于句末词。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p006:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "左栏正文完整；肽名与参数逐字可读：\"Phe-Phe, Tyr-Phe, Tyr-Tyr, Lys-Asp, and Arg-Asp\"、\"λPP = 0.88\"、\"λPW = 1.1042\"、\"Supplementary Fig. 10\"、\"Coulomb and Lennard-Jones\"；行末连字符 \"protein- / protein\"、\"analyses\" 处的 \"analy- / ses\" 保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p006:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Fig. 5 图注右半（面板 b、c 说明）完整，止于 \"Source data are provided as a Source Data file.\"；数值可读：\"1.5 times the inter-quartile range\"、\"residues 16, 86, and 142\"、\"10 replica\"、\"τc\"、\"χ2r\"；无行末断词缺失。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p006:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "author_text_quirk", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏短段完整（\"pressure show that benzene-phenol interactions are stronger than benzene-benzene interactions45\" 到 \"...tally measured affinities.\"）；肽名与行末断词保留，\"rebalan- / cing\"；\"maybe necessary\" 连写为页面自带异常，按 author_text_quirk 登记。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p006:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏末段完整并含小标题 \"Protein-membrane interactions\"；句子 \"...we\" 与 bbox 一起止于栏底，续到次页；\"protein- / water\"、\"protein- / protein\" 行末连字符保留，论断可读。"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "software": "GROMACS",
+  "version": "2024.5",
+  "base_url": "https://manual.gromacs.org/2024.5/",
+  "source": "GROMACS 2024.5 manual; mdp options are split per option, algorithms pages are one section",
+  "licence": "LGPL-2.1 for the code; the manual pages state no separate licence",
+  "terms_url": "https://www.gromacs.org/",
+  "pages": [
+    {"page_id": "010_mdp_options", "url": "https://manual.gromacs.org/2024.5/user-guide/mdp-options.html", "split": "dt", "note": "all run-control options: nsteps, dt, coulombtype, vdwtype, tcoupl, pcoupl, constraints"},
+    {"page_id": "020_molecular_dynamics", "url": "https://manual.gromacs.org/2024.5/reference-manual/algorithms/molecular-dynamics.html", "split": "page", "keyword": "molecular-dynamics", "section_path": ["GROMACS", "reference", "algorithms", "molecular dynamics"], "note": "integrators and algorithms"},
+    {"page_id": "030_nonbonded", "url": "https://manual.gromacs.org/2024.5/reference-manual/functions/nonbonded-interactions.html", "split": "page", "keyword": "nonbonded-interactions", "section_path": ["GROMACS", "reference", "functions", "non-bonded interactions"], "note": "cutoffs, PME, dispersion correction"},
+    {"page_id": "040_free_energy", "url": "https://manual.gromacs.org/2024.5/reference-manual/functions/free-energy-interactions.html", "split": "page", "keyword": "free-energy-interactions", "section_path": ["GROMACS", "reference", "functions", "free energy"], "note": "free-energy perturbation, soft-core"},
+    {"page_id": "050_terminology", "url": "https://manual.gromacs.org/2024.5/user-guide/terminology.html", "split": "page", "keyword": "terminology", "section_path": ["GROMACS", "user guide", "terminology"], "note": "topology/run definitions"}
+  ]
+}

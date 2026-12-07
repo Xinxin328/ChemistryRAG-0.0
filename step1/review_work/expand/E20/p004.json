@@ -1,0 +1,88 @@
+{
+ "page": {
+  "doc_id": "doc_d23e7f8ece71",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_d23e7f8ece71-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 的 bbox 为 x=51.5—291.5、y=60.2—136.2，b004 的 bbox 为 x=51.5—291.5、y=546.2—645.2，两者之间 y=136.2—546.2 无 segment；b001/b002 同属 x=51.5—291.5 左栏下半，b003 为 x=315.4—555.5、y=60.2—755.1 的整栏高 bbox，ro=5。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b005 为页眉 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，ro=0，bbox y=39.4—49.4。",
+   "左栏 y=136.2—546.2 之间没有 segment，对应图 1 的版面区域；正文句 'Figure 1A shows the first and last FPS iterations on typical' 在 b000 结束，由图注 b004 之后的 b001 'batches.' 接续。",
+   "b004 是图 1 的图注（(A)(B)(C) 三个面板描述），ro=2 却排在 b001 之前，属图版插入造成的分句，非解析漏段。",
+   "b002 的 content_role 为 caption_candidate，但文本 'Figure 1B, C highlights the outliers... In total, 145 1H environ-' 是正文叙述，且在下栏断词处截断，由右栏 b003 'ments were considered as outliers' 接续，属角色判错。",
+   "b003 提到 'Table 1 summarizes the results'，但本页无表格段，tables.jsonl 在本页也无条目。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_d23e7f8ece71:p004:b002"],
+    "finding": "b002 被标为 caption_candidate，实际是正文段落 'Figure 1B, C highlights the outliers among the selected 1H training environments...'，应改为 body_candidate；该段还在 '145 1H environ-' 处被栏末截断。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_d23e7f8ece71:p004:b005",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，是期刊页眉，bbox y=39.4—49.4 位于版心之上。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "逐字含 'complexity with respect to the training set size for inference'、'reduce the amount of training data'、'Figure 1A shows the first and last FPS iterations on typical'，词句完整；末句在 'on typical' 处因图版插入而中断，由 b001 的 'batches.' 接续。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p004:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "图注逐字含 'Figure 1. (A) First (blue) and last (red) FPS selection step for a batch of up to 50,000 1H environments'、'(B) Comparison of DFT-computed 1H shieldings'、'(C) Comparison of the absolute error'、'5-fold cross-validation'，面板标号与数值齐全；'FPS- / selected' 行末连字符保留，'1H' 的上标压平。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "逐字含 'selecting 30,000 of the 50,000 environments in an initial batch'、'we obtained 67,535 1H environments'，数值逐字完整，句意连贯。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p004:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "正文段逐字含 'Figure 1B, C highlights the outliers among the selected 1H training environments'、'In total, 145 1H environ-'，'1H' 上标压平但无歧义；段落在栏末 'environ-' 处截断，由右栏 b003 的 'ments were considered as outliers' 接续。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p004:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "右栏整栏正文逐字含 'Among the final 1H training environments, 86% were from distorted structures and 14% from relaxed structures'、'RMSE of 0.52 ppm and an R2 coefficient of 0.97'、'95% of the predictions having an error below 1 ppm'、'0.48 ppm'、'0.53 ppm'、'226 structures containing Na, 65 containing Mg'、'145 structures containing Ca, 176 containing K'、'above 20 ppm'、'0.47 ppm RMSE compared to 0.49 ppm'、'0.47 ppm RMSE compared to 0.51 ppm'、'0.53 ppm RMSE for ShiftML2 compared to 0.98 ppm for ShiftML1'，数值与单位齐全；R2、1H 的上标压平但无歧义。"
+  }
+ ]
+}

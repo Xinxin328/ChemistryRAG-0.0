@@ -1,0 +1,207 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 12,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p012.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b001（x=54.0–299.1，y=54.3–456.3）、公式碎片 b002/b004/b003（x=74.7–299.1，y=468–494）与 b005（x=54.0–299.1，y=505.8–723.7）；右栏 b006（x=317.0–562.1，y=54.3–87.1）、b007（x=364.7–514.4）及其后 b008–b013（x=317.0–562.1）。ro 按左栏自上而下、再右栏自上而下编号。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b002、b004 含控制字符 <0x12>、<0x13>（数学字体的大括号/分隔符未映射），永远不能批准。",
+   "Eq. (26) 被拆成 b002（分子行）、b004（右括号+逗号+编号）、b003（分母行），且 ro 顺序为 b002→b004→b003，公式内部碎片顺序与分子/分母关系不一致。",
+   "b008 末尾与 b009 开头把一个显示公式 'p{λ}(x) = 1/N{λ} Σλ Pλ(x)' 拆开，求和号在文本层呈现为孤立的 'P'，结构无法确认。",
+   "b001 给出仿真参数 '250 atoms at T0 = 400 K and p0 = 0.5 GPa (5 kbar)'、'4 × 8 × 26 = 832' 与温度/压力范围 350–450 K、0–1 GPa。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (26)",
+    "segments": [
+     "doc_13b0ef8e9a95:p012:b002",
+     "doc_13b0ef8e9a95:p012:b003",
+     "doc_13b0ef8e9a95:p012:b004"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "b002 为 '∆Fliq→bcc(T, p) = −log <0x12>⟨χs∈[0.5,1]⟩T,p'，b003 为分母 '⟨χs∈[0,0.5]⟩T,p'，b004 为 '<0x13> , (26)'；控制字符 0x12/0x13 的内存含义无法确定。"
+   },
+   {
+    "label": "target distribution restated near Sec. VII",
+    "segments": [
+     "doc_13b0ef8e9a95:p012:b008",
+     "doc_13b0ef8e9a95:p012:b009"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "显示公式 'p{λ}(x) = 1/N{λ} Σλ Pλ(x)' 跨 b008/b009，求和号在文本层只余一个 'P'。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudged",
+    "segments": [
+     "doc_13b0ef8e9a95:p012:b002",
+     "doc_13b0ef8e9a95:p012:b003",
+     "doc_13b0ef8e9a95:p012:b004"
+    ],
+    "finding": "三个 segment 的 content_role 为 body_candidate，实为 Eq. (26) 的公式，且含控制字符，应整段按 formula 处理。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏正文逐字保留 '250 atoms at T0 = 400 K and p0 = 0.5 GPa (5 kbar)'、'4 × 8 × 26 = 832'（乘号为 U+00D7）、'350 K to 450 K'、'0 GPa to 1 GPa (10 kbar)' 与 'smin = 0 (liquid) and smax = 1 (solid)'；无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式分子行 '∆Fliq→bcc(T, p) = −log <0x12>⟨χs∈[0.5,1]⟩T,p'，含控制字符 0x12 作为未映射数学符号，公式无法转写且符号不可读。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "仅 '<0x13> , (26)'，含控制字符 0x13（未映射的分隔符），是 Eq. (26) 的收尾与编号，公式无法转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "代数式 '⟨χs∈[0,0.5]⟩T,p' 为 Eq. (26) 的分母行，单独成段且下标压平，公式结构无法确认，按不转写处理。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏正文解释 'χ is a characteristic function' 与 '⟨·⟩T,p is the ensemble average'，逐字保留 '∆Fliq→bcc(T, p) = 0'、'F(s)' 与 'Fig. 7b'，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "右栏顶部三行，首词 'makes' 接续 b005 末尾 'and this'；逐字保留 'multithermal-multibaric simulation' 与 'first order phase transition'，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b007",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "bbox 宽 149.7 pt（364.7–514.4）、居中于右栏；文本为全大写分节标题 'VII. ABOUT THE OPTIMAL TARGET DISTRIBUTION'，无数学符号。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b008",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "前四行为正文，但末行起出现显示公式碎片 'p{λ}(x) = 1 N{λ} P'，分子/求和号跨段拆分、求和号只剩 'P'，公式未转写，原样入索引会带出残缺公式。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b009",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "首词为公式残尾 'λ Pλ(x).'（接续 b008 的 'P'），其后才是正文 'It is reasonable to wonder if this is an optimal target'；公式碎片未转写，原样入索引不安全。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字保留 'p{λ}(x), Eq. (3)' 与 'a give range of the parameter λ'（原文如此），无控制字符，仅行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字保留引文 '[22, 23, 39]'、'[26]'、'Refs. 30, 43'、'Ref. 77' 与 'Sec. V A'，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字保留 '∆λ range'（∆ 为 U+2206）、'Eq. (3)'、'λ-points' 与 'effective sample size'，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p012:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字保留 '∆λ range'、'λ-states'、'Ref. 3' 与 'neff/n ratio'（n_eff 下标压平），无控制字符、无符号丢失。"
+  }
+ ]
+}

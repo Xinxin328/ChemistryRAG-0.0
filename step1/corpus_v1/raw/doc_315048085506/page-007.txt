@@ -1,0 +1,151 @@
+hydrogen(deuterium) of Y220 is disordered prior to substrate binding
+but become ordered, and likely engages in hydrogen bonding, in the
+product complexes (Fig. 6). Conversely, H124 holds only one proton
+(i.e., it is a neutral residue) in both the substrate-free structure and the
+product complex (Fig. 6a, b). This strongly suggests that Y220 is the
+catalytic base that abstracts a proton from the saccharide at the +1
+subsite during catalysis. Remarkably, in silico replacement of F223 to
+Tyr in PsAlg7A-Y223F-HexaM shows a clear short distance between the
+Tyr oxygen atom and the H5 atom of the saccharide at the +1 subsite
+(Supplementary Fig. 14), supporting a role of the Tyr as general base in
+catalysis. Given that the expected pKa for tyrosine in solution is ~1033,
+we hypothesize that the microenvironment surrounding this residue is
+inﬂuencing its ionization, thereby lowering its pKa. This is supported
+by various enzymatic studies documented in the literature where tyr-
+osine is deprotonated due to the presence of nearby residues. Exam-
+ples include short-chain dehydrogenase/reductase (SDR) enzymes34,
+C4
+epimerases35,
+and
+UDP-apiose/UDP-xylose synthase36,
+where
+neighbouring positively charged residues contribute to the decreased
+pKa. Another example is alanine racemase, in which the connection to a
+histidine, which is itself linked to arginine, is known to reduce the pKa
+of the catalytic tyrosine37. Upon examining the surrounding residues of
+Y220, we identiﬁed a nearby arginine (R76 in Fig. 6a–c), which we
+suspect is responsible for the lowered pKa. Notably, this arginine (R82
+in PsAlgA) is conserved within the PL7 family and its mutations result in
+the loss of lyase activity. Even though this has been explained in terms
+of substrate binding21, we suggest that these mutations could also
+potentially affect the ionization state of the catalytic base residue.
+While in the neutral form, H124 cannot act as a proton donor, thus
+it cannot be the catalytic acid. This is consistent with the syn-elimina-
+tion mechanism (Fig. 1b), in which tyrosine is expected to be the only
+catalytic residue. The present high-resolution X-ray crystal structures
+indicate that the active site histidine (PsAlg7C: H124 and PsAlg7A:
+H129) forms a hydrogen bond with the 2-OH of the M saccharide at
+subsite +1 (Supplementary Figs. 10 and 12), suggesting that it is in the
+Nδ tautomeric form. Together with the results obtained for PsAlg7C-
+H124N, our results suggest that H124 is essential for the productive
+binding of the substrate but does not participate in the catalytic
+reaction.
+Product complexes
+The structures of PsAlg7A and C and their mutants in complex with
+DiM
+and
+TriM
+oligosaccharides
+provide
+insight
+on
+relevant
+enzyme–substrate interactions after glycosidic bond cleavage. The
+structures show that the substrate spans subsites −3, −2, and −1, except
+for PsAlg7C-Y220F in complex with TriM (Supplementary Fig. 7). This
+may explain why a build-up of DiM and TriM is observed by time-
+resolved NMR spectroscopy (Fig. 2 and Supplementary Figs. 3–6). We,
+therefore, speculate that these structures mimic the enzyme state after
+leaving group departure, prior to a processive movement of the sub-
+strate in the active site groove. Similar to what was observed for
+PsAlg7A in complex with the TetraM, PentaM, and HexaM products
+(Fig. 3a and Supplementary Fig. 7), the M moieties of DiM and TriM at
+subsite −1 are often found in both α and β conﬁgurations (Supple-
+mentary Figs. 10A and 7). Y223 (PsAlg7A) and Y220 (PsAlg7C) are both
+within hydrogen bonding distance from the O1 atom of the M sugar at
+subsite −1. The observed α and β conﬁgurations may reﬂect that tyr-
+osine residues Tyr223 and Tyr220 are not protonated in all molecules
+within
+the
+crystals,
+as
+found
+in
+the
+neutron
+structure
+of
+PsAlg7C (Fig. 6).
+Conformation of the substrate β-mannurosyl unit at the +1
+subsite
+The structure of PsAlg7A-Y223F soaked with HexaM (PDB ID 7NCZ) was
+used as the initial template for the molecular dynamics (MD) simula-
+tions. In the simulations, the F223 residue was substituted for a
+tyrosine residue to reconstruct the native enzyme (Supplementary
+Movie 1). The solution structure Michaelis–Menten complex (MC) was
+built using Amber 2020 tools (see details in “Methods”). The complex
+was subsequently minimized and equilibrated for 750 ns (Supple-
+mentary Fig. 15). The simulations show that the enzyme–substrate
+complex remains stable in a catalytically productive conﬁguration,
+with H129 and Y223 sandwiching the +1 saccharide, which adopts a 4C1
+conformation. The negatively charged oxygen of the putative catalytic
+base, Y223, is close to R82, forming a salt-bridge interaction. The O
+atom of Y223 is also very close to the H atom at C5, ready for proton
+abstraction.
+To further conﬁrm the conformation of the +1 saccharide, we
+computed its conformational free energy landscape (FEL) using QM/
+MM metadynamics38. This approach has been previously used with
+success to elucidate substrate conformations in other CAZymes39. The
+use of a QM description of the substrate is necessary to exclude any
+bias due to the classical force ﬁeld, which often favors chair
+conformations39,40. The conformational FEL of the +1 subsite M moiety
+in PsAlg7A (Supplementary Fig. 16) conﬁrmed that 4C1 is the most
+stable conformation (the global minimum of the FEL). Remarkably,
+there is a particularly low-energy region that extends towards
+2SO, which is precisely the conformation of the transition state (TS) of
+the reaction, as described below. Therefore, as previously observed for
+glycosidases39, the active site of PsAlg7A is optimized to precisely
+stabilize the substrate in conformations that are relevant for catalysis.
+Reaction mechanism
+One representative snapshot from the classical MD simulations was
+selected (Supplementary Fig. 15) as the starting point to initiate QM/
+MM MD simulations of the reaction mechanism. A large QM region (112
+atoms) was taken to include part of the substrate and the sidechains of
+the main residues interacting with the +1 saccharide (Y223, R82, K219,
+and Q127) (Supplementary Fig. 17). The simulations were performed
+with the CP2K program41,42, using Density Functional Theory (DFT) at
+the QM region and the Amber-based force ﬁelds at the MM region (see
+more details in the Methods section). The system was equilibrated for
+7 ps at QM/MM MD level before starting the simulation of the reaction
+mechanism.
+The chemical reaction (Supplementary Movie 2) was modeled
+using the OPES enhanced sampling method43,44, which provides a very
+efﬁcient exploration of complex energy landscapes, as shown in recent
+applications to chemical reactions45. Two collective variables (CVs)
+were used to drive the system from reactants to products (see Fig. 7a
+for CVs deﬁnition). The ﬁrst CV was taken as the distance (d) of the
+scissile glycosidic bond [CV1 = d(O4-C4), where O4 refers to the O’
+atom]. The second CV was taken as a combination of the distances
+involved in the possible motion of the catalytic proton (H5) [CV2 =
+d(C5-H5) – d(H5-OTyr223) – d(O4-H5)]. Therefore, CV1 accounts for the
+cleavage of the glycosidic bond, while CV2 accounts for proton
+transfer events. Using these CVs, the QM/MM OPES simulation suc-
+cessfully drove the reactants towards the products of the reaction, i.e.,
+TriM and unsaturated (ManA)4. The computed reaction-free energy
+landscape (FEL) (Fig. 7b) shows two well-deﬁned reactants and pro-
+ducts minima, with the latter being lower in energy, separated by a
+distinct transition state (TS). Therefore, the reaction is concerted and
+exothermic. The computed reaction-free energy barrier for PsAlg7A
+(16.5 kcal·mol−1) is in very good agreement with the experimental value
+estimated from the reaction rate13 (17.3 kcal·mol−1), which reinforces
+the mechanism obtained.
+Analysis of the molecular changes along the minimum energy
+pathway (Fig. 7c, d) shows that the reaction begins by a slight reposi-
+tioning of R82 (state 1 in Fig. 8), which detaches from Y223 and
+approaches the endocyclic O5 atom of the +1 saccharide. This motion,
+although small, induces a distortion of the +1 saccharide from the
+relaxed 4C1 chair to a skew-boat 2SO conformation, enabling close
+Article
+https://doi.org/10.1038/s41467-025-56754-5
+Nature Communications|   (2025) 16:2670 
+7

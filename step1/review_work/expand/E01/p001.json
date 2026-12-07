@@ -1,0 +1,130 @@
+{
+ "page": {
+  "doc_id": "doc_04a51f65cf76",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_04a51f65cf76-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "full_width_header_then_two_column",
+  "visual_anchor": "b000 的 bbox 横跨整版宽度 (39.7—561.3)、ro=0，是全宽页眉条；b001 作者行 (217.3—530.3, y=204.6—230.7) 与 b005/b006 两条日期行 (x=39.7 起, y=209.3—237.6) 并排于同一水平带、ro 依次为 1/2/3；b002 摘要 (217.3—561.3, y=257.7—435.1) 只占右半栏宽，左侧余白处为 b007 (51.9—119.7)；y=466.7—689.2 区间 b003 (39.7—294.9) 与 b004 (306.1—561.4) 左右分栏起始于同一 y 值；b008 再次横跨整版宽度 (39.7—561.4, y=712.0—742.4) 收尾。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "ro 从 0 到 8 单调递增，正文两栏 b003/b004 的 bbox 上边同为 y=466.7、左右不重叠 (294.9 < 306.1)，栏内先后由 ro=6、ro=7 给出，未见跨栏合并。",
+   "b000 把期刊栏目词 \"Article\"、文章 DOI 与标题合并成一个 segment，标题无法作为干净 heading 入索引。",
+   "受 Received/Accepted 日期行、\"Check for updates\" 链接条与单位/邮箱脚注均为出版方前/后置材料，非知识内容。",
+   "本页无表格候选、无独立公式段、无控制字符，quality_flags 只在 b002/b003/b004 标了 ambiguous_line_end_hyphen，这三段文本中对应位置确实保留了行末连字符。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_04a51f65cf76:p001:b000"
+    ],
+    "finding": "一个 segment 同时承载出版方栏目词 \"Article\"、文章 DOI \"https://doi.org/10.1038/s41467-025-56572-9\" 和标题 \"AlphaFold prediction of structural ensembles of disordered proteins\"；标题入索引前需要拆段，现按 heading 判 hold。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_04a51f65cf76:p001:b000",
+   "decision": "hold",
+   "content_kind": "heading",
+   "defects": [
+    "text_extra_or_interleaved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "段内逐字给出 \"/ https://doi.org/10.1038/s41467-025-56572-9 /\" 与标题 \"/ AlphaFold prediction of structural / ensembles of disordered proteins\"，即出版方栏目词与 DOI 被并入标题同一段，标题无法单独取用。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "段内四个人名齐全（\"Z. Faidon Brotzakis\"、\"Shengyu Zhang1,3\"、\"Mhd Hussein Murtada\"、\"Michele Vendruscolo\"），上标单位号被压平为紧跟姓名的 1,2,3 数字；b001 的 bbox 横向 217.3—530.3，落在右半栏宽度内，与左侧日期行不重叠。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p001:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "全文即 \"Received: 6 March 2023\" 一行，日期与月名完整；bbox 起点 x=39.7、宽仅 95.8，是左栏页边的收稿日期行，属出版方时间戳。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p001:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "全文即 \"Accepted: 23 January 2025\" 一行；bbox (39.7—147.2, y=229.1—237.6) 与 b005 竖排相接、同在左栏页边，属出版方时间戳。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p001:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "摘要文本自 \"Deep learning methods of predicting protein structures\" 起至 \"trained on the large structural databases available for folded proteins.\" 止，逐字含方法名 \"AlphaFold-Metainference\" 与 \"repre-\"、\"mole-\"、\"proper-\" 三个保留的行末连字符；b002 bbox 217.3—561.3 且 y 覆盖 257.7—435.1，为右半栏单栏摘要块，无与左栏粘合迹象。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p001:b007",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "只有 \"Check for updates\" 四个词，bbox 为 (51.9—119.7, y=269.4—277.4) 的窄条，横向完全落在摘要块左侧的栏边空白区、与 b002 不相交，属出版方更新链接，非正文。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p001:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "左栏引言自 \"The application of deep learning methods to the protein folding pro-\" 到 \"We base this approach on the observation that\" 句未完处截断（下接 b004），逐字含引文号粘写的 \"sequences1–5\"、\"complexes5–7\"、\"proteins8–16\"、\"proteins17–20\"、\"disorder21,22\"、\"simulations9\"、\"distribution17,19,23,24\" 及 \"AlphaFold\"、\"PAE\" 术语；bbox 39.7—294.9 为左栏整栏宽。b003 结尾以 \"that\" 收尾、b004 以 \"AlphaFold can predict\" 起，两段 ro 相邻且同在上边 y=466.7，跨栏断句接续一致。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p001:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "右栏接续 b003 的 \"that\" 起句，逐字含 \"Protein Data Bank (PDB)25\"、\"small-angle X-ray scattering (SAXS) data18\"、\"reported26,27\"、\"constructed1\"、\"alphaFold\" 等引文号粘写形式与 \"distogram\" 术语；bbox 306.1—561.4 为右栏整栏宽，与 b003 的右边界 294.9 之间留 11.2 pt 栏缝，无交错。段末 \"There are many well-\" 为保留的行末连字符，下接次页。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p001:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "段内含单位 1—3 全文、\"16672 Vari, Greece\" 邮编地、\"These authors contributed equally\" 贡献声明与 \"e-mail: mv245@cam.ac.uk\"，均为出版方单位/联系脚注；bbox 39.7—561.4 横跨整版、y=712.0—742.4 位于正文块之下的页脚带。"
+  }
+ ]
+}

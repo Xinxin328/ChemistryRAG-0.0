@@ -1,0 +1,155 @@
+{
+ "page": {
+  "doc_id": "doc_04a51f65cf76",
+  "pdf_page": 2,
+  "image": "step1/corpus_v1/review_images/doc_04a51f65cf76-p002.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column_with_figure_band_at_top",
+  "visual_anchor": "y=95—317 之间没有任何 segment，首个块 b006 起于 y=317.7；b006 (39.7—294.9) 与 b007 (306.1—561.3) 上边同为 y≈317.6、横跨左右两栏、纵向都止于 y=374.4，是同一水平带内的左右两块；其下 b000—b002 占据左栏 (39.7—294.9, y=402.5—742.7)，b003—b005 占据右栏 (306.1—561.4, y=402.5—742.7)，两栏上边同为 y=402.5、右栏左界 306.1 与左栏右界 294.9 不重叠。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "ro 0—3 依次为左栏自顶向下 (b006→b000→b001→b002)，ro 4—7 依次为右栏自顶向下 (b007→b003→b004→b005)，栏内 y 单调递减，属正常栏序读取；b002 以 \"and\" 收尾、b003 以 \"paramagnetic relaxation enhancement\" 起句，跨栏接续可由 ro=3→5 复原。",
+   "Fig. 1 的整条图注被从栏缝切成左右两半：左半 b006 在 \"21.84 Å,\" 处以逗号截断，右半 b007 以 \"so the blue lines stop at this value\" 起句；两半互补，索引时须按 b006→b007 拼接，单独取一半会得到残句（已登记为 proposed_correction）。",
+   "版面 y=95—317 为无文本带（由图注位置与 bbox 空白推出的图区），图注提到的面板 A–L 与曲线颜色说明在正文段里没有对应的 figure_text 段，本页 figure_text 计数为 0。",
+   "b001 把 \"Results\" 节标题与 \"AlphaFold predicts accurate inter-residue distances\" 小标题并入正文段首，b004 段首也是排入式小标题 \"Distance maps derived from molecular simulations.\"。",
+   "b003 逐字含 PDB 条目 1UBQ 的 DOI 链接；b005 逐字印出模型名 \"CALVADOS-2 (C2)\"。",
+   "本页无表格候选、无控制字符。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "block_split",
+    "segments": [
+     "doc_04a51f65cf76:p002:b006",
+     "doc_04a51f65cf76:p002:b007"
+    ],
+    "finding": "一条 Fig. 1 图注按栏被切成两段：b006 止于 \"The cut-off distance in the AlphaFold predictions is 21.84 Å,\"，b007 以 \"so the blue lines stop at this value.\" 续写，两段必须先拼接才能得到完整图注。"
+   },
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_04a51f65cf76:p002:b001"
+    ],
+    "finding": "节标题 \"Results\" 与小标题 \"AlphaFold predicts accurate inter-residue distances\" 被并入正文段首，标题段未被单独切出。"
+   }
+  ],
+  "software_versions": [
+   {
+    "software": "CALVADOS",
+    "version": "2",
+    "segment_id": "doc_04a51f65cf76:p002:b005",
+    "quote": "coarse-grained simulations using CALVADOS-2 (C2)"
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "https://doi.org/10.2210/pdb1UBQ/pdb",
+    "segment_id": "doc_04a51f65cf76:p002:b003"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_04a51f65cf76:p002:b006",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "图注左半自 \"Fig. 1 | Comparison of inter-residue distance distributions obtained by SAXS and predicted by AlphaFold for highly disordered proteins.\" 起，逐字含 \"21.84 Å\" 与引文号粘写的 \"available36\"，块内文本与 bbox (39.7—294.9, y=317.7—374.4) 所覆盖的左栏文字一致；句末以逗号收尾是因为图注在栏缝处被切断，续文在右栏 b007，属页级块切分，不由本段引入。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p002:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "自 \"established ways to reconstruct a structural ensemble from a dis-\" 承接第 1 页末句，段内逐字含 \"distances24,28,29\"、\"approach28\"、\"proteins30\"、\"(ALS)31\"、\"type 3)32\"、\"prion protein33\" 等引文号粘写形式，以及专名 \"TDP-43\"、\"ataxin-3\"、\"Machado–Joseph\"、\"Creutzfeldt–Jakob\"；b000 的 bbox y=402.5—571.3 紧接 b006 图注之下、宽 255.2，为左栏整栏宽。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段首两级标题 \"Results\" / \"AlphaFold predicts accurate inter-residue distances\" 之后接正文，逐字含交叉引用 \"(Fig. 1 and Supplementary Fig. 1)\"、\"native states1\" 与保留连字符 \"dis-\"；bbox (39.7—294.9, y=582.5—678.5) 续在 b000 之下、栏位一致，正文段自身完整（以 \"prediction of structured native states1.\" 收尾）。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "逐字含 \"challenging24\"、\"(FRET)\" 与行末保留连字符 \"dis-\"，段末停在 \"such as fluorescence resonance energy transfer (FRET) and\"，续文 b003 首词为 \"paramagnetic\"，跨栏接续对得上；bbox 止于 y=742.7，是左栏底部块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p002:b007",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level",
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "图注右半以 \"so the blue lines stop at this value.\" 起句（主语指 b006 末尾的 21.84 Å 截断距离），逐字含面板字母串 \"ANAC046 (A)\" 至 \"α-synuclein (K)\" 与独立的 \"L\" 及其 \"(ubiquitin)\" 说明；\"Kullback–Leibler divergence (DKL)\" 的下标压平为 DKL 但语义无歧义。首句缺主语、\"distance distributions The proteins shown are:\" 处缺句末点号，都是栏缝切分与标点层面的问题，未涉及数字或符号丢失。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p002:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "承接 b002 的 \"and\"，逐字含 \"ensembles35–37\"、\"PDB:1UBQ [https://doi.org/10.2210/pdb1UBQ/pdb]\"、\"distances up to about 22 Å\"、\"previously38\"、\"DKL (0.037)\"、\"DKL range: 0.008–0.096\"，数值与单位完整；bbox 306.1—561.4、上边与 b000 同高 y=402.5，为右栏顶部块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p002:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "排入式小标题 \"Distance maps derived from molecular simulations.\" 之后接 \"For further validation, we analysed recently reported structural ensembles of Aβ39\"，引文号粘在 Aβ 上；bbox (306.1—561.3, y=638.0—657.0) 仅两行高，句末无标点、续文 b005 以 \"and α-synuclein40\" 起，接续一致。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p002:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "承接 b004 的 \"Aβ39\"，逐字含 \"α-synuclein40\"、\"CALVADOS-2 (C2)\"、\"(Supplementary Fig. 1A, B)\"、\"1C–M\"、\"distances up to about 22 Å\"，软件名与版本号完整；bbox 306.1—561.3、下边 y=742.7 与左栏 b002 齐平，为右栏底部块。"
+  }
+ ]
+}

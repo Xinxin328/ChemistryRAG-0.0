@@ -1,0 +1,86 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 11,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p011.png",
+  "printed_page": 10,
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 9 two-panel plot (a: delta-mu vs T(K) with red T/C line at p = -2 GPa; b: a_cub vs time with <a> = 16.12 / 16.01 Angstrom legend) full width top; Fig. 10 stacked spectra with temperature colour bar 250-500 K in right column; METHODS heading bottom right",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Running header 'L. Gigli et al.' and footer have no segments.",
+   "b002 merges the 'METHODS' section heading into the first Methods paragraph.",
+   "Fig. 9 and Fig. 10 axis/legend text has no segments."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p011-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p011-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p011-03.png"
+  ],
+  "proposed_corrections": [
+   {"kind": "heading_merged_into_body", "segments": ["doc_feaec166d7fc:p011:b002"], "finding": "Section heading 'METHODS' is the first token of the body segment rather than a separate heading segment."},
+   {"kind": "page_number_role", "segments": ["doc_feaec166d7fc:p011:b006"], "finding": "Lone printed page number '10' labelled body_candidate."}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_feaec166d7fc:p011:b006",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone printed page number '10' at top left under the npj logo."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p011:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Fig. 9 caption checked at 300 dpi: 'p = −2 GPa' (minus present), 'Tc = (264 ± 1) K', '(182.4 ± 0.7) K', '250 K', '0.7%', '82 K' all match."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p011:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Left-column body matches image: 'factor of 3 or 4', 'ref. 70', 'BaxSr1−xTiyZr1−yO3' with minus signs present (crop), SrTiO3/KTaO3, refs 115/29/116/91,117; hyphens like 'ferro- electric' retained."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p011:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 10 caption matches crop: '4 × 4 × 4 supercell', cubic phase, vertically offset spectra, 'ref. 25'."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p011:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["reading_order_page_level"],
+   "table_ref": null,
+   "basis": "Two-line end of the conclusion ('materials, as well as the discovery and design of new candidate compounds ...') below Fig. 10 caption, continuing b000; text matches."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p011:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'METHODS' heading and first three lines ('symmetry-adapted features used to train the ML models') match the crop; heading merged into segment (noted in page findings)."
+  }
+ ]
+}

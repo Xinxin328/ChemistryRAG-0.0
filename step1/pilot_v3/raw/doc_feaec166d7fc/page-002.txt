@@ -1,0 +1,117 @@
+ARTICLE
+OPEN
+Thermodynamics and dielectric response of BaTiO3 by
+data-driven modeling
+Lorenzo Gigli
+1✉, Max Veit
+1, Michele Kotiuga
+2, Giovanni Pizzi
+2, Nicola Marzari
+2 and Michele Ceriotti
+1
+Modeling ferroelectric materials from ﬁrst principles is one of the successes of density-functional theory and the driver of much
+development effort, requiring an accurate description of the electronic processes and the thermodynamic equilibrium that drive
+the spontaneous symmetry breaking and the emergence of macroscopic polarization. We demonstrate the development and
+application of an integrated machine learning model that describes on the same footing structural, energetic, and functional
+properties of barium titanate (BaTiO3), a prototypical ferroelectric. The model uses ab initio calculations as a reference and achieves
+accurate yet inexpensive predictions of energy and polarization on time and length scales that are not accessible to direct ab initio
+modeling. These predictions allow us to assess the microscopic mechanism of the ferroelectric transition. The presence of an order-
+disorder transition for the Ti off-centered states is the main driver of the ferroelectric transition, even though the coupling between
+symmetry breaking and cell distortions determines the presence of intermediate, partly-ordered phases. Moreover, we thoroughly
+probe the static and dynamical behavior of BaTiO3 across its phase diagram without the need to introduce a coarse-grained
+description of the ferroelectric transition. Finally, we apply the polarization model to calculate the dielectric response properties of
+the material in a full ab initio manner, again reproducing the correct qualitative experimental behavior.
+npj Computational Materials  (2022) 8:209 ; https://doi.org/10.1038/s41524-022-00845-0
+INTRODUCTION
+Ferroelectric materials possess a spontaneous electric polarization
+that can be switched with an external electric ﬁeld. The discovery
+of ferroelectricity in barium titanate (BaTiO3), the prototypical
+ferroelectric perovskite, changed the general understanding and
+perception of ferroelectrics due in large part to its relatively
+simple
+crystal
+structure1.
+At
+low
+temperatures,
+BaTiO3
+is
+rhombohedral with polarization along the 〈111〉direction; at
+higher temperatures, it undergoes three phase transitions, ﬁrst to
+an orthorhombic phase with the polarization along the 〈110〉
+direction
+at
+183 K,
+then
+to
+a
+tetragonal
+phase
+with
+the
+polarization along 〈100〉at 278 K, and ﬁnally, at 393 K, to a cubic,
+paraelectric phase2. It has been long understood that the
+spontaneous polarization is a result of the titanium atom off-
+centering within the enclosing oxygen octahedron, but the
+detailed microscopic nature of the ferroelectric transition has
+been the subject of intense, ongoing research with a variety of
+experimental and theoretical techniques. The ferroelectric transi-
+tions were ﬁrst described with a displacive model in which the Ti-
+displacements are driven by a transverse phonon instability3.
+Almost concurrently, an order-disorder model was proposed to
+explain the origin of the Ti-displacements along any one of the
+eight local 〈111〉directions in the cubic phase, as driven by the
+pseudo Jahn-Teller effect 4, showing how these displacements
+order at lower temperatures in different ferroelectric phases5,6.
+These models capture some of the phenomena experimentally
+observed in characterizing BaTiO3, such as phonon softening at
+the transition temperatures7,8 —consistent with the displacive
+model—and diffuse X-ray scattering in all phases except the
+rhombohedral one9–11—consistent with the order-disorder model
+—leading also to approaches combining the two models12–14. In
+this context, simulations – especially from ﬁrst principles—can
+offer a precious microscopic understanding of the nature of the
+phase transitions.
+A computer simulation of the ferroelectric phase transition of
+any given material requires three key ingredients: ﬁrst, a model of
+the potential energy surface (PES) that describes the energetic
+response to atomic and structural distortions, second, the free-
+energy surface (FES) sampled at the relevant, ﬁnite-temperature
+thermodynamic conditions, and third, the polarization of individual
+conﬁgurations that determines, through averaging over samples,
+the macroscopic polarization.
+Density-functional theory (DFT) calculations have long been
+used to explore the PES of BaTiO3 as well as the soft phonons and
+their strong dependence on pressure15–18. Further DFT investiga-
+tions
+have
+found
+that
+Ti-displacements
+along
+local
+〈111〉
+directions can result in dynamically stable structures19–21. The
+phase transitions and rhombohedral-orthorhombic-tetragonal-
+cubic (R-O-T-C) phase sequence of BaTiO3 has been extensively
+studied and reproduced using effective Hamiltonians solved using
+both Monte-Carlo22,23 and molecular dynamics (MD)24–26; further-
+more, similar studies have been carried out on other perovskite
+systems27, including solid solutions28. Despite their successes,
+effective models rely on the choice of an explicit parametrization
+of the Hamiltonian; therefore, in order to conﬁdently make ﬁrst-
+principles-accurate predictions of the thermodynamics, it is
+desirable to use an unbiased, agnostic approach without any
+prior assumption in the form of the PES.
+To this aim, we introduce an integrated machine learning (ML)
+framework allowing us to carry out MD without the need to
+compromise on simulation size and time scales. This framework,
+based on a combination of an interatomic ML potential and a
+vector ML model for the polarization, is used to simultaneously
+predict the total energy, atomic forces, and polarization of a
+1Laboratory of Computational Science and Modeling (COSMO), Institute of Materials, École Polytechnique Fédérale de Lausanne, CH-1015 Lausanne, Switzerland. 2Theory and
+Simulation of Materials (THEOS) and National Centre for Computational Design and Discovery of Novel Materials (MARVEL), École Polytechnique Fédérale de Lausanne, CH-1015
+Lausanne, Switzerland. ✉email: lorenzo.gigli@epﬂ.ch
+www.nature.com/npjcompumats
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences
+1234567890():,;

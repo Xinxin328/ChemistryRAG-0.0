@@ -1,0 +1,18 @@
+{
+  "software": "NAMD",
+  "version": "2.14",
+  "base_url": "http://www.ks.uiuc.edu/Research/namd/2.14/ug/",
+  "source": "NAMD 2.14 User's Guide (LaTeX2HTML, one chapter per node); sections cut at h2/h3",
+  "licence": "User's Guide copyright University of Illinois; internal research use only, redistribution needs permission",
+  "terms_url": "https://www.ks.uiuc.edu/Research/namd/",
+  "pages": [
+    {"page_id": "010_node9", "url": "http://www.ks.uiuc.edu/Research/namd/2.14/ug/node9.html", "split": "headings", "note": "NAMD configuration file structure"},
+    {"page_id": "020_node10", "url": "http://www.ks.uiuc.edu/Research/namd/2.14/ug/node10.html", "split": "headings", "note": "input and output files"},
+    {"page_id": "030_node12", "url": "http://www.ks.uiuc.edu/Research/namd/2.14/ug/node12.html", "split": "li", "note": "configuration parameters (timestep, temperature, PME, constraints); one section per <li><b><tt> parameter"},
+    {"page_id": "040_node13", "url": "http://www.ks.uiuc.edu/Research/namd/2.14/ug/node13.html", "split": "headings", "note": "AMBER file and force field support"},
+    {"page_id": "050_node14", "url": "http://www.ks.uiuc.edu/Research/namd/2.14/ug/node14.html", "split": "headings", "note": "GROMACS file support"},
+    {"page_id": "060_node15", "url": "http://www.ks.uiuc.edu/Research/namd/2.14/ug/node15.html", "split": "headings", "note": "PSF structure files"},
+    {"page_id": "070_node17", "url": "http://www.ks.uiuc.edu/Research/namd/2.14/ug/node17.html", "split": "headings", "note": "ordinary usage"},
+    {"page_id": "080_node18", "url": "http://www.ks.uiuc.edu/Research/namd/2.14/ug/node18.html", "split": "headings", "note": "BPTI example"}
+  ]
+}

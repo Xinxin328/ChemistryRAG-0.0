@@ -1,0 +1,179 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/classical_md/10.1038_s41467-024-46723-9",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "doc": 30,
+  "other": 188,
+  "figure_data": 423,
+  "code": 24,
+  "script": 53,
+  "paper_input": 6,
+  "output": 16,
+  "dataset": 51
+ },
+ "files_checked": 110,
+ "software_repos": [
+  "data/10.5281_zenodo.10670371/kzinovjev/string-amber-AmberTools23.zip!/kzinovjev-string-amber-5304485/lapack",
+  "data/10.5281_zenodo.10670371/kzinovjev/string-amber-AmberTools23.zip!/kzinovjev-string-amber-5304485/sander",
+  "data/github/kzinovjev__string-amber.zip!/string-amber-HEAD/lapack",
+  "data/github/kzinovjev__string-amber.zip!/string-amber-HEAD/sander"
+ ],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/10.5281_zenodo.10670371/kzinovjev/string-amber-AmberTools23.zip!/kzinovjev-string-amber-5304485/tutorial/data/string/in.sh",
+   "kind": "paper_input",
+   "size": 862,
+   "info": {
+    "refs": []
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/prepare/closed/tleap/tleap.in",
+   "kind": "paper_input",
+   "size": 233
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/prepare/open/tleap/tleap.in",
+   "kind": "paper_input",
+   "size": 225
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/YOPH/prepare/closed/tleap/tleap.in",
+   "kind": "paper_input",
+   "size": 233
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/YOPH/prepare/open/tleap/tleap.in",
+   "kind": "paper_input",
+   "size": 225
+  },
+  {
+   "path": "data/github/kzinovjev__string-amber.zip!/string-amber-HEAD/tutorial/data/string/in.sh",
+   "kind": "paper_input",
+   "size": 862,
+   "info": {
+    "refs": []
+   }
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.5281_zenodo.10670371/kzinovjev/string-amber-AmberTools23.zip!/kzinovjev-string-amber-5304485/tutorial/data/system/prod.nc",
+   "kind": "output",
+   "size": 847608
+  },
+  {
+   "path": "data/10.5281_zenodo.10670371/kzinovjev/string-amber-AmberTools23.zip!/kzinovjev-string-amber-5304485/tutorial/data/system/react.nc",
+   "kind": "output",
+   "size": 847608
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/clean_pdb/4Y14.pdb",
+   "kind": "dataset",
+   "size": 485757
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/clean_pdb/4Y14_aligned.pdb",
+   "kind": "dataset",
+   "size": 437113
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/clean_pdb/4Y14_aligned_only297-301.pdb",
+   "kind": "dataset",
+   "size": 3321
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/clean_pdb/6B90.pdb",
+   "kind": "dataset",
+   "size": 503577
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/clean_pdb/6B90_A.pdb",
+   "kind": "dataset",
+   "size": 410751
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/clean_pdb/6B90_B.pdb",
+   "kind": "dataset",
+   "size": 378998
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/clean_pdb/6B90_B_with_missing_from_A.pdb",
+   "kind": "dataset",
+   "size": 406863
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/clean_pdb/closed_raw.pdb",
+   "kind": "dataset",
+   "size": 410349
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/clean_pdb/open_raw.pdb",
+   "kind": "dataset",
+   "size": 406380
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/prepare/closed/closed.pdb",
+   "kind": "dataset",
+   "size": 5197868
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/prepare/closed/pdb4amber_reduce/input.pdb",
+   "kind": "dataset",
+   "size": 410346
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/prepare/closed/pdb4amber_reduce/pdb4amber.out",
+   "kind": "output",
+   "size": 706
+  },
+  {
+   "path": "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip!/emedio-loop-dynamics-941e3be/system_setup/PTP1B/prepare/closed/pdb4amber_reduce/pdb4amber.pdb",
+   "kind": "dataset",
+   "size": 218893
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.5281_zenodo.10670371/kzinovjev/string-amber-AmberTools23.zip",
+   62949376
+  ],
+  [
+   "data/10.5281_zenodo.10670397/emedio/loop-dynamics-NatComm.zip",
+   209783075
+  ],
+  [
+   "data/github/kzinovjev__string-amber.zip",
+   62947599
+  ],
+  [
+   "meta.json",
+   2048
+  ],
+  [
+   "paper.pdf",
+   1536102
+  ],
+  [
+   "si/41467_2024_46723_MOESM1_ESM.pdf",
+   5321796
+  ],
+  [
+   "si/41467_2024_46723_MOESM2_ESM.pdf",
+   143812
+  ],
+  [
+   "si/41467_2024_46723_MOESM3_ESM.mov",
+   180567617
+  ],
+  [
+   "si/41467_2024_46723_MOESM4_ESM.pdf",
+   270009
+  ],
+  [
+   "si/41467_2024_46723_MOESM5_ESM.pdf",
+   118960
+  ]
+ ]
+}

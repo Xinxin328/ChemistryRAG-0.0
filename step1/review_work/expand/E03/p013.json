@@ -1,0 +1,265 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 13,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p013.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "两栏：左栏 b000-b010 的 bbox x=39.7-294.9、ro=0-10；右栏 b011-b022 的 bbox x=306.1-561.4、ro=11-22。公式 (7) 的碎片 b004(x=121.3-145.4)、b005(x=146.8-158.6)、b006(x=151.1-154.3)、b007(x=166.4-202.6)、b008(x=159.9-294.8) 同处 y≈591-621；公式 (8) 的 b012-b018 同处 x=361-561、y≈195-226。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "公式 (7) 被拆成 b004/b005/b006/b007/b008 五块，公式 (8) 被拆成 b012-b018 七块，ro 顺序与横向 x 位置不一致，属块内顺序异常。",
+   "两处公式尾块均为 '!2 / ð7Þ' 与 '!2 / ð8Þ'，平方符号被存成 '!2'，字形不可辨。",
+   "b010 小节标题 'PRE calulcations' 拼写异常（calculations），且 'FUSLCD,hnRNPA2LCD' 缺空格。",
+   "b000 逐字印出 'Gromacs 2021.5'（无引文号），可反证 p012 的 'GROMACS 2021.569' 为 2021.5 与引文号 69 粘连。",
+   "本页无表格，tables.jsonl 为空文件。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "(6)",
+    "segments": ["doc_0b7f41f5a422:p013:b001"],
+    "defects": ["formula_not_transcribed"],
+    "note": "'PMF = PMFWHAM + RT ln rð Þ / ð6Þ'，PMF 的熵校正式，含 ðÞ 字形替换，不转写。"
+   },
+   {
+    "label": "(7)",
+    "segments": ["doc_0b7f41f5a422:p013:b004", "doc_0b7f41f5a422:p013:b005", "doc_0b7f41f5a422:p013:b006", "doc_0b7f41f5a422:p013:b007", "doc_0b7f41f5a422:p013:b008"],
+    "defects": ["math_glyph_unresolved", "text_extra_or_interleaved"],
+    "note": "χ2/r 公式碎成五块：'χ2 / r = 1 / m'、'X / m'、单字母 'q'、'Icalc / q <0x01> Iexp / q / σexp / q' 与 '!2 / ð7Þ'；含控制字符、'!2' 乱码与孤立字母块。"
+   },
+   {
+    "label": "(8)",
+    "segments": ["doc_0b7f41f5a422:p013:b012", "doc_0b7f41f5a422:p013:b013", "doc_0b7f41f5a422:p013:b014", "doc_0b7f41f5a422:p013:b015", "doc_0b7f41f5a422:p013:b016", "doc_0b7f41f5a422:p013:b017", "doc_0b7f41f5a422:p013:b018"],
+    "defects": ["math_glyph_unresolved", "text_extra_or_interleaved"],
+    "note": "PRE 的 χ2/r 公式碎成七块：'χ2 / r = / 1 / NlabelsNres'、'X / Nlabels'、'X / Nres'、单字母 'j'、单字母 'i'、'Y exp / ij <0x01> Y calc / ij / σexp / ij' 与 '!2 / ð8Þ'。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "formula_not_flagged",
+    "segments": ["doc_0b7f41f5a422:p013:b001", "doc_0b7f41f5a422:p013:b004", "doc_0b7f41f5a422:p013:b005", "doc_0b7f41f5a422:p013:b006", "doc_0b7f41f5a422:p013:b008", "doc_0b7f41f5a422:p013:b012", "doc_0b7f41f5a422:p013:b013", "doc_0b7f41f5a422:p013:b014", "doc_0b7f41f5a422:p013:b015", "doc_0b7f41f5a422:p013:b016", "doc_0b7f41f5a422:p013:b018"],
+    "finding": "公式 (6)(7)(8) 的 11 个碎片被标为 body_candidate 且多数无任何公式标记，仅 b007/b017 带 unmapped_glyph_or_control，应整体改标为公式段。"
+   },
+   {
+    "kind": "symbol_lost",
+    "segments": ["doc_0b7f41f5a422:p013:b008", "doc_0b7f41f5a422:p013:b018"],
+    "finding": "公式 (7)(8) 的平方闭合符号在文本层被存成 '!2'，属符号丢失/替换，需回原文确认。"
+   }
+  ],
+  "software_versions": [
+   {
+    "software": "Gromacs",
+    "version": "2021.5",
+    "segment_id": "doc_0b7f41f5a422:p013:b000",
+    "quote": "Simulations were performed with Gromacs 2021.5."
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "code",
+    "pointer": "https://github.com/fpesceKU/BLOCKING",
+    "segment_id": "doc_0b7f41f5a422:p013:b020"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "跨膜二聚体方法段，逐字含 'λPW = 1.10'、'λPP = 0.88'、'Gromacs 2021.5'、'PDB 2K1L97'、'PDB 2M0B98'、'400 DLPC lipids'、'0.5 M NaCl'、'0.15 M NaCl'、'50 ns'、'1000 kJ/(mol nm2)'、'0.05 nm/ns'、'0.6 nm – 3.4 nm'、'0.2 nm'、'400 kJ/(mol nm2)'、'303 K'、'1 bar'、'10 μs'、'20 fs'、'WHAM tool99'，数值与单位齐全。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "table_ref": null,
+   "basis": "公式 (6) 'PMF = PMFWHAM + RT ln rð Þ / ð6Þ'，为独立公式段，不转写；ðÞ 为括号字形替换。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "公式 (6) 的说明段：'the standard deviation of 4 profiles calculated from 2 μs blocks, where the first 2 μs were discarded'、'rCOM = 3.4 nm'、'ΔG values were estimated from the minimum of zero aligned PMFs'，数字与符号完整。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "SAXS calculations 小节，逐字含 '20,000 evenly distributed frames'、'Pepsi-SAXS100'、'δρ'、'the displaced solvent (r0)'、'Scikit-learn102'、'χ2 / r'、'Icalc'、'Iexp'，软件名、希腊字母与数字齐全。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "table_ref": null,
+   "basis": "公式 (7) 尾块 '!2 / ð7Þ'，平方/括号符号被存成 '!2' 与 ðÞ，无法转写。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "table_ref": null,
+   "basis": "公式 (7) 被求和项 'Icalc / q <0x01> Iexp / q / σexp / q'，含控制字符 <0x01>，flags 标 unmapped_glyph_or_control、fragmented_formula_table_or_figure。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "table_ref": null,
+   "basis": "公式 (7) 的孤立碎片 'X / m'（求和记号与下标），属公式一部分，不能独立入索引。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "table_ref": null,
+   "basis": "公式 (7) 左端 'χ2 / r = 1 / m'，χ2/r 分式碎片，不转写。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "table_ref": null,
+   "basis": "公式 (7) 的孤立单字母 'q'（被求和量的索引），仍属公式碎片。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "公式 (7) 的符号说明：'where σexp is the error of the experimental SAXS intensity and m is the number of measured SAXS intensities.'，并含 'Bayesian Indirect Fourier Transform algorithm (BIFT)' 与 'proteins103,104'，文本完整。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "ligature_or_spacing", "author_text_quirk"],
+   "table_ref": null,
+   "basis": "PRE 小节开头，逐字含 'DEER-PREdict software105'、'α-synuclein'、'FUSLCD,hnRNPA2LCD'、'OPN'、'hTau40'、'Supplementary Table 5'；标题拼作 'PRE calulcations'，'FUSLCD,hnRNPA2LCD' 之间缺空格。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "逐字含 'MTSL spin-label106'、'τt, of 100 ps'、'τc, of 4 ns108'、'transverse relaxation rate ... of 10 s−1'、'INEPT time ... 10 ms109'、'τc from 1 – 20 ns in steps of 1 ns'、'1 ns, 8 ns, and 9 ns'、'λPW = 1.10'、'λPP = 0.88'，数值与 τ 符号齐全；'χ2 / r' 分式两端由空格拆开。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b018",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "table_ref": null,
+   "basis": "公式 (8) 尾块 '!2 / ð8Þ'，平方符号存成 '!2'，括号为 ðÞ 字形，无法转写。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b017",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "table_ref": null,
+   "basis": "公式 (8) 被求和项 'Y exp / ij <0x01> Y calc / ij / σexp / ij'，含控制字符 <0x01>，无法转写。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "table_ref": null,
+   "basis": "公式 (8) 碎片 'X / Nlabels'（求和记号与下标），属公式一部分。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "table_ref": null,
+   "basis": "公式 (8) 碎片 'X / Nres'（求和记号与下标），属公式一部分。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "table_ref": null,
+   "basis": "公式 (8) 左端 'χ2 / r = / 1 / NlabelsNres'，分式碎片，不转写。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b014",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "table_ref": null,
+   "basis": "公式 (8) 的孤立单字母 'j'（自旋标记索引），仍属公式碎片。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "table_ref": null,
+   "basis": "公式 (8) 的孤立单字母 'i'（残基索引），仍属公式碎片。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "公式 (8) 的符号说明：'where Nlabels and Nres are the number of spin-labels and residues, Y exp / ij and Y calc / ij are the experimental and calculated PRE rates ...'，符号以上下标分行形式保留，无缺字；'the χ2 / r was calculated as an average over the 10 replica simulations' 中 10 与含义完整。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Radii of gyration 小节，逐字含 'Gromacs gyrate69'、'block-error analysis73' 与完整 URL 'https://github.com/fpesceKU/BLOCKING'、'ATSAS AUTORG with default settings110'、'hnRNPA1LCD variants'、'Bremer et al.54'、'9999 resamples90'。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "PCA 小节，逐字含 'λPW = 1.10'、'λPP = 0.88'、'λPW-BB = 1.22'、'PyEMMA111'、'every 5th backbone bead'、'jensenshannon function in SciPy90'、'Jensen-Shannon divergence'，数值与软件名齐全；'beads / to / compare / our / unmodified' 为两端对齐逐词空格。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p013:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "Comparison with atomistic ensembles 小节，逐字含 'a 20 μs simulation with the Amber03ws force field'、'a 73 μs simulation with the Amber99SB-disp force field'、'Robustelli et al.58'，力场名与时长完整。"
+  }
+ ]
+}

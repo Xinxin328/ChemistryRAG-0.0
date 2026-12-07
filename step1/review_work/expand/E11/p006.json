@@ -1,0 +1,54 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000-b004 的 bbox 为 x 60.5-300.5，右栏 b005-b011 的 bbox 为 x 324.5-564.5；b006（y=144.7-157.0）与 b010（y=670.5-684.9）是仅 12-14 点高的窄行，夹在上下正文段之间。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "第 6 页无印出页码，页眉重复 b012。",
+   "3.1.1 中 Müller-Brown 势 U(x,y) 的公式被并入 b003 段尾，以 '= ∑ / U x y / A e / ...' 形式碎片化。",
+   "指数普遍被压平：'2 × 107'、'4 × 106'、'104 samples'、'5002'、'[−5,5]2'、'[−π,π]2'、'nm2'、'2 × 10−4'。",
+   "软件与版本：PLUMED 2.7.0-dev（b000）、GROMACS 2019.2（b005/b010）、LibTorch 的 git commit 89d6e88（b001）。",
+   "代码/数据指针：Zenodo DOI 10.5281/zenodo.4756093、PLUMED NEST plumID:21.023 与 URL（b001）。",
+   "b009 引用 Supporting Information Section S9；'Müller' 的 ü 为分解形式（u+组合分音符）。"
+  ],
+  "tables": [],
+  "formulas": [
+   {"label": "Müller-Brown 势 U(x,y)（未编号，嵌在 b003 段尾）", "segments": ["doc_618654a6094b:p006:b003"], "defects": ["formula_not_transcribed"], "note": "U(x,y)=Σ_j A_j exp[p_j(x,y)] 的公式与 'where pj(x,y) = aj(x −x0,j)2' 混在正文段尾，求和与上下标均为碎片，无法转写。"}
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {"kind": "formula_unlabeled", "segments": ["doc_618654a6094b:p006:b003"], "finding": "未编号的势能公式被并入正文段且无 fragmented_formula 标记，按正文解析后公式符号顺序错乱。"}
+  ],
+  "software_versions": [
+   {"software": "PLUMED", "version": "2.7.0-dev", "segment_id": "doc_618654a6094b:p006:b000", "quote": "in a / development version (2.7.0-dev) of the open-source PLUMED9,60"},
+   {"software": "LibTorch", "version": "git commit 89d6e88", "segment_id": "doc_618654a6094b:p006:b001", "quote": "The LibTorch82 library / (PyTorch C++ API, git commit 89d6e88 used to obtain the / results in this paper)"},
+   {"software": "GROMACS", "version": "2019.2", "segment_id": "doc_618654a6094b:p006:b005", "quote": "simulations using the GROMACS 2019.2 code86"}
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "code", "pointer": "Zenodo DOI: 10.5281/zenodo.4756093", "segment_id": "doc_618654a6094b:p006:b001"},
+   {"kind": "code", "pointer": "PLUMED NEST plumID:21.023, https://www.plumed-nest.org/eggs/21/023/", "segment_id": "doc_618654a6094b:p006:b001"},
+   {"kind": "supplement", "pointer": "Supporting Information, Section S9（特征方差筛选）", "segment_id": "doc_618654a6094b:p006:b009"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_618654a6094b:p006:b012", "decision": "excluded", "content_kind": "front_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "文本为 'The Journal of Physical Chemistry A / pubs.acs.org/JPCA / Article'，期刊页眉，bbox y=47.9-57.9。"},
+  {"segment_id": "doc_618654a6094b:p006:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "左栏正文：'In Section 4.2, we will show / examples of this issue.' 与 '2.4. Implementation.' 小标题完整；'development version (2.7.0-dev) of the open-source PLUMED9,60' 中的版本号 2.7.0-dev 逐字可读。"},
+  {"segment_id": "doc_618654a6094b:p006:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "'Zenodo81 (DOI: 10.5281/zenodo.4756093)'、'plumID:21.023 at https://www. / plumed-nest.org/eggs/21/023/' 与 'PyTorch C++ API, git commit 89d6e88' 逐字完整（URL 在行末换行处断开）。"},
+  {"segment_id": "doc_618654a6094b:p006:b002", "decision": "approved", "content_kind": "heading", "defects": [], "caveats": [], "table_ref": null, "basis": "一级小标题逐字为 '3. COMPUTATIONAL DETAILS'，bbox 宽 136.2 点、y=301.3-311.8。"},
+  {"segment_id": "doc_618654a6094b:p006:b003", "decision": "hold", "content_kind": "body_text", "defects": ["text_extra_or_interleaved"], "caveats": [], "table_ref": null, "basis": "前部正文 '3.1. Model Systems.'、'3.1.1. Müller-Brown Potential.' 与 'the two-dimensional Müller-Brown / potential,84' 完整，但段尾混入公式碎片 '= ∑ / U x y / A e / ( , ) / j / j / p x y / ( , ) / j / , where pj(x,y) = aj(x −x0,j)2'，符号顺序被打散。"},
+  {"segment_id": "doc_618654a6094b:p006:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "参数值逐字为 'A = (−40, −20, −34, 3)'、'a = (−1, −1, 6.5, / 0.7)'、'c = (−10, −10, −6.5, −0.7)'、'x0 = (1, 0, / −0.5, −1)'、'y0 = (0, 0.5, 1.5, 1)'，负号齐全；'2 × 107 steps'、'4 × 106'、'104 samples'、'5002 over the domain [−5,5]2' 的指数被压平但数字未丢。"},
+  {"segment_id": "doc_618654a6094b:p006:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "右栏首段：'= 2 to select 2000 landmarks'、'features (k = 2), while the number of output CVs is also 2 (d = / 2)' 与 'GROMACS 2019.2 code86' 的版本号逐字可读。"},
+  {"segment_id": "doc_618654a6094b:p006:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "单句 'patched with a development version of the PLUMED plugin.9,60'，与 b005 末句衔接完整。"},
+  {"segment_id": "doc_618654a6094b:p006:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"], "table_ref": null, "basis": "flags=ambiguous_line_end_hyphen 对应 'non- / bonded'；'Amber99-SB force field87'、'LINCS.89'、'300−800 K (300.0, 416.0, 576.9, / and 800.0 K)' 逐字可读；'8 × 104 and 1 × 105' 与 '5002 over the domain [−π,π]2' 指数压平。"},
+  {"segment_id": "doc_618654a6094b:p006:b008", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "'We select 4000 landmarks'、'21 heavy atoms pairwise / distances as input features (k = 21)'、'all 45 heavy-atom pairwise distances' 与 'a variance below 2 × 10−4' 逐字可读，'nm2' 上标压平。"},
+  {"segment_id": "doc_618654a6094b:p006:b009", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "'(see Section S9 in Supporting / Information)'、'removes 24 distances and leaves / 21 distances' 与 '3.1.3. Alanine Tetrapeptide.' 完整，nm2 上标压平。"},
+  {"segment_id": "doc_618654a6094b:p006:b010", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "单行 'GROMACS 2019.2 code86 and a development version of the'，句子延续到 b011，版本号 2019.2 与引文 86 完整。"},
+  {"segment_id": "doc_618654a6094b:p006:b011", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "'PLUMED plugin.9,60 We use the same MD setup and parameters as / for alanine dipeptide system'、'see Section 3.1.2 for further details.' 与温度串 '(300.0, 356.4, 424.3, 502.6, 596.9, 708.9, / 842.0, and 1000.0 K)' 逐字完整。"}
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 11,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p011.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b006 页眉 bbox 60.5—557.5、ro=0；右栏 b004 的 bbox 为 x 324.5—564.5、y 68.5—763.5，纵贯整页且 ro=6，排在左栏全部块之后；左栏块 b000（y 68.5—133.5）、b001（y 134.8—153.7）、b002（y 155.0—264.0）、b005（y 485.7—564.7）、b003（y 576.7—763.5）的 x 均为 60.0/60.5—300.5。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "左栏 y=264.0—485.7 之间没有任何 segment bbox，而 b005 是左栏宽的 Figure 11 图注，此处应为图区；该图未抽出任何 figure_text 文本。",
+   "b001 是被打散的公式片段（∫、ΔF、−β、log、积分域记号按单行逐符号切开），并混入正文残句 'where the integra-'。",
+   "b002 以 'tion domains' 开头，接的是 b001 末尾的 'integra-'，属跨 segment 断词。",
+   "b004 中夹杂小节标题 '4.3. Alanine Tetrapeptide.'，未单独成段。",
+   "本页无表格；doc 的 tables.jsonl 只有 p001 一条记录。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "free energy difference ΔF(A,B) between metastable states",
+    "segments": ["doc_618654a6094b:p011:b001"],
+    "defects": ["formula_not_transcribed", "text_extra_or_interleaved"],
+    "note": "公式本体被逐符号打散并与正文残句 'where the integra-' 混在同一段，符号顺序不可还原；文本层无法转写，整段 hold。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "heading_not_separated",
+    "segments": ["doc_618654a6094b:p011:b004"],
+    "finding": "小节标题 '4.3. Alanine Tetrapeptide.' 嵌在正文段 b004 中部，宜拆为独立 heading 段。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_618654a6094b:p011:b006",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'The Journal of Physical Chemistry A / pubs.acs.org/JPCA / Article'，期刊页眉三段式标签，bbox 在页顶 y=47.9—57.9 且整页宽，非知识内容。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p011:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏正文以 'the metastable states. Thus, we can conclude...' 承接上页，含 'see eq 9'、'reweighted feature pairwise probability distribution' 等逐字可读内容，无控制字符，末尾 'metastable states as' 自然引出 b001 公式。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p011:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "text_extra_or_interleaved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "该段文本为 '∫ / ∫ / Δ / = −β / β / β / − / − / ( / ) / F / s / s / log / d e ...' 逐符号拆散的公式碎片，符号与积分上下限顺序已乱，且尾部粘有正文 'where the integra-'；flags 标 fragmented_formula_table_or_figure。文本层无法转写，整段 hold。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p011:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "正文续接公式后的 'tion domains are the regions in CV space corresponding to the states A and B'，含 'F(Φ,Ψ) FES from the PT simulation'、'Figure 11' 等逐字可读细节；首词 'tion' 是 b001 末尾 'integra-' 的断词余下部分，登记为断词 caveat。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p011:b005",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Figure 11 图注完整：'alanine dipeptide in vacuum at 300 K'、'F(Φ,Ψ) FES obtained from the PT simulation at 300 K'、'red crosses / blue dots / green plus symbols' 均逐字可读，无控制字符或符号丢失。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p011:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "正文含 'within a 0.1 kBT difference'、'bias factors larger than 3'、'Tribello and Gasparotto.75,76' 等可核细节，无控制字符；'high- / dimensional'、'histogram- / ming' 行末连字符保留，引文号 75,76 粘在作者名后。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p011:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "author_text_quirk"],
+   "table_ref": null,
+   "basis": "右栏整段正文：'Figure 12'、'panel b'、'4.3. Alanine Tetrapeptide'、'bias factor γ = 5'、'Φ ≡(Φ1, Φ2, Φ3)'、'51,53,97−101' 均逐字可读，无控制字符；'WT- / MetaD'、'land- / marks'、'not- / reweighted' 行末连字符保留，引文区间用 U+2212 横线。"
+  }
+ ]
+}

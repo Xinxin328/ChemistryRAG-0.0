@@ -1,0 +1,2740 @@
+{
+  "width": 625.4359741210938,
+  "height": 818.3619995117188,
+  "blocks": [
+    {
+      "source_block_index": 0,
+      "bbox": [
+        60.49129867553711,
+        556.3035888671875,
+        300.5047302246094,
+        763.5416870117188
+      ],
+      "lines": [
+        {
+          "bbox": [
+            60.49129867553711,
+            556.3035888671875,
+            300.4557189941406,
+            566.3037109375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "distribution that progressively goes from a distribution closer to",
+              "bbox": [
+                60.49129867553711,
+                556.3035888671875,
+                300.4557189941406,
+                566.3037109375
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49129867553711,
+                563.470703125
+              ]
+            }
+          ],
+          "text": "distribution that progressively goes from a distribution closer to"
+        },
+        {
+          "bbox": [
+            60.49129867553711,
+            567.0927734375,
+            300.4927062988281,
+            577.9258422851562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the equilibrium one to more",
+              "bbox": [
+                60.49129867553711,
+                567.9257202148438,
+                167.4623565673828,
+                577.9258422851562
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49129867553711,
+                575.0928344726562
+              ]
+            },
+            {
+              "text": " ﬂ",
+              "bbox": [
+                167.4623565673828,
+                567.0927734375,
+                174.58944702148438,
+                577.0928344726562
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11+fb",
+              "flags": 4,
+              "origin": [
+                167.4623565673828,
+                575.0928344726562
+              ]
+            },
+            {
+              "text": "atter distribution as we increase",
+              "bbox": [
+                174.61544799804688,
+                567.9257202148438,
+                294.0916748046875,
+                577.9258422851562
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                174.61544799804688,
+                575.0928344726562
+              ]
+            },
+            {
+              "text": " γ",
+              "bbox": [
+                294.0916748046875,
+                567.0927734375,
+                300.4927062988281,
+                577.0928344726562
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOTdd3b7348.I+03",
+              "flags": 4,
+              "origin": [
+                294.0916748046875,
+                575.0928344726562
+              ]
+            }
+          ],
+          "text": "the equilibrium one to more ﬂatter distribution as we increase γ"
+        },
+        {
+          "bbox": [
+            60.4923095703125,
+            579.5478515625,
+            300.5047302246094,
+            589.5479736328125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "(see",
+              "bbox": [
+                60.4923095703125,
+                579.5478515625,
+                76.39247131347656,
+                589.5479736328125
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.4923095703125,
+                586.7149658203125
+              ]
+            },
+            {
+              "text": " eq 5",
+              "bbox": [
+                76.39247131347656,
+                579.5478515625,
+                95.07365417480469,
+                589.5479736328125
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                76.39247131347656,
+                586.7149658203125
+              ]
+            },
+            {
+              "text": "). In this way, we can test how the MRSE training and",
+              "bbox": [
+                95.07565307617188,
+                579.5478515625,
+                300.5047302246094,
+                589.5479736328125
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                95.07565307617188,
+                586.7149658203125
+              ]
+            }
+          ],
+          "text": "(see eq 5). In this way, we can test how the MRSE training and"
+        },
+        {
+          "bbox": [
+            60.49330520629883,
+            591.2269287109375,
+            300.4646911621094,
+            601.22705078125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "reweighting procedure works when handling simulation data",
+              "bbox": [
+                60.49330520629883,
+                591.2269287109375,
+                300.4646911621094,
+                601.22705078125
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49330520629883,
+                598.39404296875
+              ]
+            }
+          ],
+          "text": "reweighting procedure works when handling simulation data"
+        },
+        {
+          "bbox": [
+            60.49330520629883,
+            602.01611328125,
+            221.92391967773438,
+            612.8491821289062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "obtained under di",
+              "bbox": [
+                60.49330520629883,
+                602.8490600585938,
+                128.78900146484375,
+                612.8491821289062
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49330520629883,
+                610.0161743164062
+              ]
+            },
+            {
+              "text": "ﬀ",
+              "bbox": [
+                128.80899047851562,
+                602.01611328125,
+                133.8990478515625,
+                612.0161743164062
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11+fb",
+              "flags": 4,
+              "origin": [
+                128.80899047851562,
+                610.0161743164062
+              ]
+            },
+            {
+              "text": "erent biasing strengths.",
+              "bbox": [
+                133.85504150390625,
+                602.8490600585938,
+                221.92391967773438,
+                612.8491821289062
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                133.85504150390625,
+                610.0161743164062
+              ]
+            }
+          ],
+          "text": "obtained under diﬀerent biasing strengths."
+        },
+        {
+          "bbox": [
+            69.4513931274414,
+            614.1881713867188,
+            300.49371337890625,
+            624.1882934570312
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "For the WT-MetaD training data sets, we also investigate the",
+              "bbox": [
+                69.4513931274414,
+                614.1881713867188,
+                300.49371337890625,
+                624.1882934570312
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                69.4513931274414,
+                621.3552856445312
+              ]
+            }
+          ],
+          "text": "For the WT-MetaD training data sets, we also investigate the"
+        },
+        {
+          "bbox": [
+            60.49430465698242,
+            624.9773559570312,
+            300.4537658691406,
+            635.8104248046875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "e",
+              "bbox": [
+                60.49430465698242,
+                625.810302734375,
+                64.69434356689453,
+                635.8104248046875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49430465698242,
+                632.9774169921875
+              ]
+            },
+            {
+              "text": "ﬀ",
+              "bbox": [
+                64.68934631347656,
+                624.9773559570312,
+                69.7793960571289,
+                634.9774169921875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11+fb",
+              "flags": 4,
+              "origin": [
+                64.68934631347656,
+                632.9774169921875
+              ]
+            },
+            {
+              "text": "ect of not incorporating the weight into the training via a",
+              "bbox": [
+                69.79139709472656,
+                625.810302734375,
+                300.4537658691406,
+                635.8104248046875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                69.79139709472656,
+                632.9774169921875
+              ]
+            }
+          ],
+          "text": "eﬀect of not incorporating the weight into the training via a"
+        },
+        {
+          "bbox": [
+            60.49330520629883,
+            637.432373046875,
+            300.4847106933594,
+            647.4324951171875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "reweighted feature pairwise probability distribution (i.e., all",
+              "bbox": [
+                60.49330520629883,
+                637.432373046875,
+                300.4847106933594,
+                647.4324951171875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49330520629883,
+                644.5994873046875
+              ]
+            }
+          ],
+          "text": "reweighted feature pairwise probability distribution (i.e., all"
+        },
+        {
+          "bbox": [
+            60.49330520629883,
+            649.1115112304688,
+            300.45770263671875,
+            659.1116333007812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "weights equal to unity in",
+              "bbox": [
+                60.49330520629883,
+                649.1115112304688,
+                157.50628662109375,
+                659.1116333007812
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49330520629883,
+                656.2786254882812
+              ]
+            },
+            {
+              "text": " eq 9",
+              "bbox": [
+                157.50628662109375,
+                649.1115112304688,
+                178.01651000976562,
+                659.1116333007812
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                157.50628662109375,
+                656.2786254882812
+              ]
+            },
+            {
+              "text": "). In this case, only the weight-",
+              "bbox": [
+                178.01849365234375,
+                649.1115112304688,
+                300.45770263671875,
+                659.1116333007812
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                178.01849365234375,
+                656.2786254882812
+              ]
+            }
+          ],
+          "text": "weights equal to unity in eq 9). In this case, only the weight-"
+        },
+        {
+          "bbox": [
+            60.493309020996094,
+            660.733642578125,
+            300.4857482910156,
+            670.7337646484375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "tempered random sampling landmark selection takes the",
+              "bbox": [
+                60.493309020996094,
+                660.733642578125,
+                300.4857482910156,
+                670.7337646484375
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.493309020996094,
+                667.9007568359375
+              ]
+            }
+          ],
+          "text": "tempered random sampling landmark selection takes the"
+        },
+        {
+          "bbox": [
+            60.493309020996094,
+            672.3557739257812,
+            300.48175048828125,
+            682.3558959960938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "weights into account. In the following, we refer to these WT-",
+              "bbox": [
+                60.493309020996094,
+                672.3557739257812,
+                300.48175048828125,
+                682.3558959960938
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.493309020996094,
+                679.5228881835938
+              ]
+            }
+          ],
+          "text": "weights into account. In the following, we refer to these WT-"
+        },
+        {
+          "bbox": [
+            60.493309020996094,
+            683.9779052734375,
+            298.34967041015625,
+            693.97802734375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "MetaD embeddings as without reweighting or not-reweighted.",
+              "bbox": [
+                60.493309020996094,
+                683.9779052734375,
+                298.34967041015625,
+                693.97802734375
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.493309020996094,
+                691.14501953125
+              ]
+            }
+          ],
+          "text": "MetaD embeddings as without reweighting or not-reweighted."
+        },
+        {
+          "bbox": [
+            69.45040130615234,
+            695.3170166015625,
+            300.4947509765625,
+            705.317138671875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "To be consistent and allow for a fair comparison between",
+              "bbox": [
+                69.45040130615234,
+                695.3170166015625,
+                300.4947509765625,
+                705.317138671875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                69.45040130615234,
+                702.484130859375
+              ]
+            }
+          ],
+          "text": "To be consistent and allow for a fair comparison between"
+        },
+        {
+          "bbox": [
+            60.49331283569336,
+            706.9390869140625,
+            300.4707946777344,
+            716.939208984375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "embeddings, we evaluate all the trained WT-MetaD embeddings",
+              "bbox": [
+                60.49331283569336,
+                706.9390869140625,
+                300.4707946777344,
+                716.939208984375
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49331283569336,
+                714.106201171875
+              ]
+            }
+          ],
+          "text": "embeddings, we evaluate all the trained WT-MetaD embeddings"
+        },
+        {
+          "bbox": [
+            60.49331283569336,
+            718.6182250976562,
+            300.479736328125,
+            728.6183471679688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "on the unbiased PT simulation data and use the resulting",
+              "bbox": [
+                60.49331283569336,
+                718.6182250976562,
+                300.479736328125,
+                728.6183471679688
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49331283569336,
+                725.7853393554688
+              ]
+            }
+          ],
+          "text": "on the unbiased PT simulation data and use the resulting"
+        },
+        {
+          "bbox": [
+            60.49331283569336,
+            730.2403564453125,
+            300.4697265625,
+            740.240478515625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "projections to perform analysis and generate FESs. This",
+              "bbox": [
+                60.49331283569336,
+                730.2403564453125,
+                300.4697265625,
+                740.240478515625
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49331283569336,
+                737.407470703125
+              ]
+            }
+          ],
+          "text": "projections to perform analysis and generate FESs. This"
+        },
+        {
+          "bbox": [
+            60.49331283569336,
+            741.8624267578125,
+            300.5036926269531,
+            751.862548828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "procedure is possible as both the unbiased PT and the biased",
+              "bbox": [
+                60.49331283569336,
+                741.8624267578125,
+                300.5036926269531,
+                751.862548828125
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49331283569336,
+                749.029541015625
+              ]
+            }
+          ],
+          "text": "procedure is possible as both the unbiased PT and the biased"
+        },
+        {
+          "bbox": [
+            60.49331283569336,
+            753.5415649414062,
+            300.50274658203125,
+            763.5416870117188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "WT-MetaD simulations sample all metastable states of alanine",
+              "bbox": [
+                60.49331283569336,
+                753.5415649414062,
+                300.50274658203125,
+                763.5416870117188
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49331283569336,
+                760.7086791992188
+              ]
+            }
+          ],
+          "text": "WT-MetaD simulations sample all metastable states of alanine"
+        }
+      ],
+      "raw_text": "distribution that progressively goes from a distribution closer to\nthe equilibrium one to more ﬂatter distribution as we increase γ\n(see eq 5). In this way, we can test how the MRSE training and\nreweighting procedure works when handling simulation data\nobtained under diﬀerent biasing strengths.\nFor the WT-MetaD training data sets, we also investigate the\neﬀect of not incorporating the weight into the training via a\nreweighted feature pairwise probability distribution (i.e., all\nweights equal to unity in eq 9). In this case, only the weight-\ntempered random sampling landmark selection takes the\nweights into account. In the following, we refer to these WT-\nMetaD embeddings as without reweighting or not-reweighted.\nTo be consistent and allow for a fair comparison between\nembeddings, we evaluate all the trained WT-MetaD embeddings\non the unbiased PT simulation data and use the resulting\nprojections to perform analysis and generate FESs. This\nprocedure is possible as both the unbiased PT and the biased\nWT-MetaD simulations sample all metastable states of alanine"
+    },
+    {
+      "source_block_index": 1,
+      "bbox": [
+        324.4569091796875,
+        556.3065795898438,
+        564.4993286132812,
+        763.544677734375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            324.4569396972656,
+            556.3065795898438,
+            564.473388671875,
+            566.3067016601562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "dipeptide (i.e., the WT-MetaD simulations do not sample",
+              "bbox": [
+                324.4569396972656,
+                556.3065795898438,
+                564.473388671875,
+                566.3067016601562
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569396972656,
+                563.4736938476562
+              ]
+            }
+          ],
+          "text": "dipeptide (i.e., the WT-MetaD simulations do not sample"
+        },
+        {
+          "bbox": [
+            324.4569396972656,
+            567.9287109375,
+            519.89501953125,
+            577.9288330078125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "metastable states that the PT simulation does not).",
+              "bbox": [
+                324.4569396972656,
+                567.9287109375,
+                519.89501953125,
+                577.9288330078125
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569396972656,
+                575.0958251953125
+              ]
+            }
+          ],
+          "text": "metastable states that the PT simulation does not)."
+        },
+        {
+          "bbox": [
+            333.4710388183594,
+            579.267822265625,
+            564.4562377929688,
+            589.2679443359375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "To establish that the MRSE embeddings correctly map the",
+              "bbox": [
+                333.4710388183594,
+                579.267822265625,
+                564.4562377929688,
+                589.2679443359375
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                333.4710388183594,
+                586.4349365234375
+              ]
+            }
+          ],
+          "text": "To establish that the MRSE embeddings correctly map the"
+        },
+        {
+          "bbox": [
+            324.4569396972656,
+            590.889892578125,
+            564.4523315429688,
+            600.8900146484375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "metastable states, we start by considering the clustering results in",
+              "bbox": [
+                324.4569396972656,
+                590.889892578125,
+                564.4523315429688,
+                600.8900146484375
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569396972656,
+                598.0570068359375
+              ]
+            }
+          ],
+          "text": "metastable states, we start by considering the clustering results in"
+        },
+        {
+          "bbox": [
+            324.4569396972656,
+            602.5120239257812,
+            564.4683227539062,
+            612.5121459960938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Figure 9",
+              "bbox": [
+                324.4569396972656,
+                602.5120239257812,
+                357.0532531738281,
+                612.5121459960938
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569396972656,
+                609.6791381835938
+              ]
+            },
+            {
+              "text": ". We can see that the PT embedding (second panel)",
+              "bbox": [
+                357.0552673339844,
+                602.5120239257812,
+                564.4683227539062,
+                612.5121459960938
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                357.0552673339844,
+                609.6791381835938
+              ]
+            }
+          ],
+          "text": "Figure 9. We can see that the PT embedding (second panel)"
+        },
+        {
+          "bbox": [
+            324.4569396972656,
+            614.191162109375,
+            564.4572143554688,
+            624.1912841796875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "preserves the topography of the FES and correctly maps all the",
+              "bbox": [
+                324.4569396972656,
+                614.191162109375,
+                564.4572143554688,
+                624.1912841796875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569396972656,
+                621.3582763671875
+              ]
+            }
+          ],
+          "text": "preserves the topography of the FES and correctly maps all the"
+        },
+        {
+          "bbox": [
+            324.4569396972656,
+            625.8132934570312,
+            564.4563598632812,
+            635.8134155273438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "important metastable states. We can say the same for the",
+              "bbox": [
+                324.4569396972656,
+                625.8132934570312,
+                564.4563598632812,
+                635.8134155273438
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569396972656,
+                632.9804077148438
+              ]
+            }
+          ],
+          "text": "important metastable states. We can say the same for the"
+        },
+        {
+          "bbox": [
+            324.4569396972656,
+            637.4354248046875,
+            564.4703979492188,
+            647.435546875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "reweighted (third panel) and not-reweighted (fourth panel)",
+              "bbox": [
+                324.4569396972656,
+                637.4354248046875,
+                564.4703979492188,
+                647.435546875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569396972656,
+                644.6025390625
+              ]
+            }
+          ],
+          "text": "reweighted (third panel) and not-reweighted (fourth panel)"
+        },
+        {
+          "bbox": [
+            324.4569396972656,
+            649.114501953125,
+            564.4683837890625,
+            659.1146240234375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "embeddings. Thus, the embeddings map both the local and",
+              "bbox": [
+                324.4569396972656,
+                649.114501953125,
+                564.4683837890625,
+                659.1146240234375
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569396972656,
+                656.2816162109375
+              ]
+            }
+          ],
+          "text": "embeddings. Thus, the embeddings map both the local and"
+        },
+        {
+          "bbox": [
+            324.4569396972656,
+            660.7366333007812,
+            564.4503784179688,
+            670.7367553710938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "global characteristics of the FES accurately. Next, we consider",
+              "bbox": [
+                324.4569396972656,
+                660.7366333007812,
+                564.4503784179688,
+                670.7367553710938
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569396972656,
+                667.9037475585938
+              ]
+            }
+          ],
+          "text": "global characteristics of the FES accurately. Next, we consider"
+        },
+        {
+          "bbox": [
+            324.4569396972656,
+            671.5258178710938,
+            523.2179565429688,
+            682.35888671875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the MRSE embeddings for the di",
+              "bbox": [
+                324.4569396972656,
+                672.3587646484375,
+                451.09027099609375,
+                682.35888671875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569396972656,
+                679.52587890625
+              ]
+            },
+            {
+              "text": "ﬀ",
+              "bbox": [
+                451.10919189453125,
+                671.5258178710938,
+                456.1992492675781,
+                681.52587890625
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11+fb",
+              "flags": 4,
+              "origin": [
+                451.10919189453125,
+                679.52587890625
+              ]
+            },
+            {
+              "text": "erent bias factors.",
+              "bbox": [
+                456.21124267578125,
+                672.3587646484375,
+                523.2179565429688,
+                682.35888671875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                456.21124267578125,
+                679.52587890625
+              ]
+            }
+          ],
+          "text": "the MRSE embeddings for the diﬀerent bias factors."
+        },
+        {
+          "bbox": [
+            333.47100830078125,
+            682.8649291992188,
+            564.4882202148438,
+            693.697998046875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "In",
+              "bbox": [
+                333.47100830078125,
+                683.6978759765625,
+                341.69110107421875,
+                693.697998046875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                333.47100830078125,
+                690.864990234375
+              ]
+            },
+            {
+              "text": " Figure 10",
+              "bbox": [
+                341.69110107421875,
+                683.6978759765625,
+                380.4654541015625,
+                693.697998046875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                341.69110107421875,
+                690.864990234375
+              ]
+            },
+            {
+              "text": ", we show the FESs for the di",
+              "bbox": [
+                380.469482421875,
+                683.6978759765625,
+                491.3976135253906,
+                693.697998046875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                380.469482421875,
+                690.864990234375
+              ]
+            },
+            {
+              "text": "ﬀ",
+              "bbox": [
+                491.4176025390625,
+                682.8649291992188,
+                496.5076599121094,
+                692.864990234375
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11+fb",
+              "flags": 4,
+              "origin": [
+                491.4176025390625,
+                690.864990234375
+              ]
+            },
+            {
+              "text": "erent embeddings",
+              "bbox": [
+                496.4636535644531,
+                683.6978759765625,
+                564.4882202148438,
+                693.697998046875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                496.4636535644531,
+                690.864990234375
+              ]
+            }
+          ],
+          "text": "In Figure 10, we show the FESs for the diﬀerent embeddings"
+        },
+        {
+          "bbox": [
+            324.4569091796875,
+            694.4869995117188,
+            564.455322265625,
+            705.320068359375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "along with the FES for the",
+              "bbox": [
+                324.4569091796875,
+                695.3199462890625,
+                429.46795654296875,
+                705.320068359375
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569091796875,
+                702.487060546875
+              ]
+            },
+            {
+              "text": " Φ",
+              "bbox": [
+                429.46795654296875,
+                694.4869995117188,
+                440.48406982421875,
+                704.487060546875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT8608a8d1+03",
+              "flags": 4,
+              "origin": [
+                429.46795654296875,
+                702.487060546875
+              ]
+            },
+            {
+              "text": " and",
+              "bbox": [
+                440.48406982421875,
+                695.3199462890625,
+                457.93927001953125,
+                705.320068359375
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                440.48406982421875,
+                702.487060546875
+              ]
+            },
+            {
+              "text": " Ψ",
+              "bbox": [
+                457.93927001953125,
+                694.4869995117188,
+                468.7743835449219,
+                704.487060546875
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT8608a8d1+03",
+              "flags": 4,
+              "origin": [
+                457.93927001953125,
+                702.487060546875
+              ]
+            },
+            {
+              "text": " dihedral angles. For the",
+              "bbox": [
+                468.7743835449219,
+                695.3199462890625,
+                564.455322265625,
+                705.320068359375
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                468.7743835449219,
+                702.487060546875
+              ]
+            }
+          ],
+          "text": "along with the FES for the Φ and Ψ dihedral angles. For the"
+        },
+        {
+          "bbox": [
+            324.4569091796875,
+            706.9420776367188,
+            564.4883422851562,
+            716.9421997070312
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "reweighted WT-MetaD embeddings (top row of panel c), we",
+              "bbox": [
+                324.4569091796875,
+                706.9420776367188,
+                564.4883422851562,
+                716.9421997070312
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569091796875,
+                714.1091918945312
+              ]
+            }
+          ],
+          "text": "reweighted WT-MetaD embeddings (top row of panel c), we"
+        },
+        {
+          "bbox": [
+            324.4569091796875,
+            718.6212158203125,
+            564.4702758789062,
+            728.621337890625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "can observe that all the embeddings are of consistent quality and",
+              "bbox": [
+                324.4569091796875,
+                718.6212158203125,
+                564.4702758789062,
+                728.621337890625
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569091796875,
+                725.788330078125
+              ]
+            }
+          ],
+          "text": "can observe that all the embeddings are of consistent quality and"
+        },
+        {
+          "bbox": [
+            324.4569091796875,
+            730.2433471679688,
+            564.4873657226562,
+            740.2434692382812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "exhibit a clear separation of the metastable states. In contrast, we",
+              "bbox": [
+                324.4569091796875,
+                730.2433471679688,
+                564.4873657226562,
+                740.2434692382812
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569091796875,
+                737.4104614257812
+              ]
+            }
+          ],
+          "text": "exhibit a clear separation of the metastable states. In contrast, we"
+        },
+        {
+          "bbox": [
+            324.4569091796875,
+            741.8654174804688,
+            564.4932861328125,
+            751.8655395507812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "can see that the not-reweighted WT-MetaD embeddings",
+              "bbox": [
+                324.4569091796875,
+                741.8654174804688,
+                564.4932861328125,
+                751.8655395507812
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569091796875,
+                749.0325317382812
+              ]
+            }
+          ],
+          "text": "can see that the not-reweighted WT-MetaD embeddings"
+        },
+        {
+          "bbox": [
+            324.4569091796875,
+            753.5445556640625,
+            564.4993286132812,
+            763.544677734375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "(bottom row of panel c) have a slightly worse separation of",
+              "bbox": [
+                324.4569091796875,
+                753.5445556640625,
+                564.4993286132812,
+                763.544677734375
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.4569091796875,
+                760.711669921875
+              ]
+            }
+          ],
+          "text": "(bottom row of panel c) have a slightly worse separation of"
+        }
+      ],
+      "raw_text": "dipeptide (i.e., the WT-MetaD simulations do not sample\nmetastable states that the PT simulation does not).\nTo establish that the MRSE embeddings correctly map the\nmetastable states, we start by considering the clustering results in\nFigure 9. We can see that the PT embedding (second panel)\npreserves the topography of the FES and correctly maps all the\nimportant metastable states. We can say the same for the\nreweighted (third panel) and not-reweighted (fourth panel)\nembeddings. Thus, the embeddings map both the local and\nglobal characteristics of the FES accurately. Next, we consider\nthe MRSE embeddings for the diﬀerent bias factors.\nIn Figure 10, we show the FESs for the diﬀerent embeddings\nalong with the FES for the Φ and Ψ dihedral angles. For the\nreweighted WT-MetaD embeddings (top row of panel c), we\ncan observe that all the embeddings are of consistent quality and\nexhibit a clear separation of the metastable states. In contrast, we\ncan see that the not-reweighted WT-MetaD embeddings\n(bottom row of panel c) have a slightly worse separation of"
+    },
+    {
+      "source_block_index": 2,
+      "bbox": [
+        60.49114990234375,
+        169.90858459472656,
+        564.49853515625,
+        229.6617431640625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            60.49129867553711,
+            169.90858459472656,
+            564.4964599609375,
+            179.65826416015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Figure 9.",
+              "bbox": [
+                60.49129867553711,
+                170.62742614746094,
+                92.26219940185547,
+                179.62742614746094
+              ],
+              "size": 9.0,
+              "font": "AdvOT51c1769e",
+              "flags": 4,
+              "origin": [
+                60.49129867553711,
+                177.10858154296875
+              ]
+            },
+            {
+              "text": " Results for alanine dipeptide in vacuum at 300 K. Clustering of the PT simulation data for the di",
+              "bbox": [
+                92.26219940185547,
+                170.65826416015625,
+                420.640625,
+                179.65826416015625
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                92.26219940185547,
+                177.10858154296875
+              ]
+            },
+            {
+              "text": "ﬀ",
+              "bbox": [
+                420.661376953125,
+                169.90858459472656,
+                425.24237060546875,
+                178.90858459472656
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11+fb",
+              "flags": 4,
+              "origin": [
+                420.661376953125,
+                177.10858154296875
+              ]
+            },
+            {
+              "text": "erent embeddings. The results show how",
+              "bbox": [
+                425.253173828125,
+                170.65826416015625,
+                564.4964599609375,
+                179.65826416015625
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                425.253173828125,
+                177.10858154296875
+              ]
+            }
+          ],
+          "text": "Figure 9. Results for alanine dipeptide in vacuum at 300 K. Clustering of the PT simulation data for the diﬀerent embeddings. The results show how"
+        },
+        {
+          "bbox": [
+            60.49127197265625,
+            179.88685607910156,
+            564.49853515625,
+            189.63653564453125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the embeddings map the metastable states. The data points are colored accordingly to their cluster. The",
+              "bbox": [
+                60.49127197265625,
+                180.63653564453125,
+                404.6727294921875,
+                189.63653564453125
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49127197265625,
+                187.08685302734375
+              ]
+            },
+            {
+              "text": " ﬁ",
+              "bbox": [
+                404.6727294921875,
+                179.88685607910156,
+                410.50396728515625,
+                188.88685607910156
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11+fb",
+              "flags": 4,
+              "origin": [
+                404.6727294921875,
+                187.08685302734375
+              ]
+            },
+            {
+              "text": "rst panel shows the metastable state clusters in",
+              "bbox": [
+                410.5129699707031,
+                180.63653564453125,
+                564.49853515625,
+                189.63653564453125
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                410.5129699707031,
+                187.08685302734375
+              ]
+            }
+          ],
+          "text": "the embeddings map the metastable states. The data points are colored accordingly to their cluster. The ﬁrst panel shows the metastable state clusters in"
+        },
+        {
+          "bbox": [
+            60.49127197265625,
+            189.9218292236328,
+            564.4569091796875,
+            199.6715087890625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the (",
+              "bbox": [
+                60.49127197265625,
+                190.6715087890625,
+                76.72186279296875,
+                199.6715087890625
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49127197265625,
+                197.121826171875
+              ]
+            },
+            {
+              "text": "Φ",
+              "bbox": [
+                76.70567321777344,
+                189.9218292236328,
+                83.57266998291016,
+                198.9218292236328
+              ],
+              "size": 9.0,
+              "font": "AdvOT8608a8d1+03",
+              "flags": 4,
+              "origin": [
+                76.70567321777344,
+                197.121826171875
+              ]
+            },
+            {
+              "text": ",",
+              "bbox": [
+                83.56547546386719,
+                190.6715087890625,
+                85.40147399902344,
+                199.6715087890625
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                83.56547546386719,
+                197.121826171875
+              ]
+            },
+            {
+              "text": " Ψ",
+              "bbox": [
+                85.40147399902344,
+                189.9218292236328,
+                93.85157775878906,
+                198.9218292236328
+              ],
+              "size": 9.0,
+              "font": "AdvOT8608a8d1+03",
+              "flags": 4,
+              "origin": [
+                85.40147399902344,
+                197.121826171875
+              ]
+            },
+            {
+              "text": ") space. The second panel shows the results for the PT embedding. The third and fourth panels show the results for a representative case of a",
+              "bbox": [
+                93.8272705078125,
+                190.6715087890625,
+                564.4569091796875,
+                199.6715087890625
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                93.8272705078125,
+                197.121826171875
+              ]
+            }
+          ],
+          "text": "the (Φ, Ψ) space. The second panel shows the results for the PT embedding. The third and fourth panels show the results for a representative case of a"
+        },
+        {
+          "bbox": [
+            60.49216842651367,
+            199.9001007080078,
+            564.4542846679688,
+            209.6497802734375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "WT-MetaD embedding (",
+              "bbox": [
+                60.49216842651367,
+                200.6497802734375,
+                145.7743682861328,
+                209.6497802734375
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49216842651367,
+                207.10009765625
+              ]
+            },
+            {
+              "text": "γ",
+              "bbox": [
+                145.8148651123047,
+                199.9001007080078,
+                149.50486755371094,
+                208.9001007080078
+              ],
+              "size": 9.0,
+              "font": "AdvOTdd3b7348.I+03",
+              "flags": 4,
+              "origin": [
+                145.8148651123047,
+                207.10009765625
+              ]
+            },
+            {
+              "text": " = 5), obtained with and without incorporating weights into the training via a reweighted feature probability distribution (see",
+              "bbox": [
+                149.50486755371094,
+                200.6497802734375,
+                564.4542846679688,
+                209.6497802734375
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                149.50486755371094,
+                207.10009765625
+              ]
+            }
+          ],
+          "text": "WT-MetaD embedding (γ = 5), obtained with and without incorporating weights into the training via a reweighted feature probability distribution (see"
+        },
+        {
+          "bbox": [
+            60.492164611816406,
+            206.65826416015625,
+            564.4732055664062,
+            219.68475341796875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "eq 9",
+              "bbox": [
+                60.492164611816406,
+                210.68475341796875,
+                74.86785888671875,
+                219.68475341796875
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.492164611816406,
+                217.13507080078125
+              ]
+            },
+            {
+              "text": "), respectively. For the details about clustering,",
+              "bbox": [
+                74.83546447753906,
+                210.68475341796875,
+                232.94471740722656,
+                219.68475341796875
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                74.83546447753906,
+                217.13507080078125
+              ]
+            },
+            {
+              "text": "96",
+              "bbox": [
+                232.9510955810547,
+                208.5478515625,
+                239.3769989013672,
+                214.91134643554688
+              ],
+              "size": 6.363489627838135,
+              "font": "AdvOT2e364b11",
+              "flags": 5,
+              "origin": [
+                232.9510955810547,
+                213.10858154296875
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                239.3769989013672,
+                206.65826416015625,
+                241.39830017089844,
+                215.65826416015625
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 5,
+              "origin": [
+                239.3769989013672,
+                213.10858154296875
+              ]
+            },
+            {
+              "text": "see Section S5 in the",
+              "bbox": [
+                241.39830017089844,
+                210.6834716796875,
+                311.2967529296875,
+                219.6834716796875
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                241.39830017089844,
+                217.1337890625
+              ]
+            },
+            {
+              "text": "Supporting Information",
+              "bbox": [
+                311.3004150390625,
+                210.6834716796875,
+                392.6288757324219,
+                219.6834716796875
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                311.3004150390625,
+                217.1337890625
+              ]
+            },
+            {
+              "text": ". The units for the MRSE embeddings are arbitrary",
+              "bbox": [
+                392.59832763671875,
+                210.6834716796875,
+                564.4732055664062,
+                219.6834716796875
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                392.59832763671875,
+                217.1337890625
+              ]
+            }
+          ],
+          "text": "eq 9), respectively. For the details about clustering,96 see Section S5 in theSupporting Information. The units for the MRSE embeddings are arbitrary"
+        },
+        {
+          "bbox": [
+            60.49114990234375,
+            220.6617431640625,
+            174.70294189453125,
+            229.6617431640625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "and only shown as a visual guide.",
+              "bbox": [
+                60.49114990234375,
+                220.6617431640625,
+                174.70294189453125,
+                229.6617431640625
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.49114990234375,
+                227.112060546875
+              ]
+            }
+          ],
+          "text": "and only shown as a visual guide."
+        }
+      ],
+      "raw_text": "Figure 9. Results for alanine dipeptide in vacuum at 300 K. Clustering of the PT simulation data for the diﬀerent embeddings. The results show how\nthe embeddings map the metastable states. The data points are colored accordingly to their cluster. The ﬁrst panel shows the metastable state clusters in\nthe (Φ, Ψ) space. The second panel shows the results for the PT embedding. The third and fourth panels show the results for a representative case of a\nWT-MetaD embedding (γ = 5), obtained with and without incorporating weights into the training via a reweighted feature probability distribution (see\neq 9), respectively. For the details about clustering,96 see Section S5 in theSupporting Information. The units for the MRSE embeddings are arbitrary\nand only shown as a visual guide."
+    },
+    {
+      "source_block_index": 3,
+      "bbox": [
+        60.490089416503906,
+        485.49981689453125,
+        564.4848022460938,
+        544.53515625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            60.49129867553711,
+            485.49981689453125,
+            564.4375,
+            494.5306701660156
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Figure 10.",
+              "bbox": [
+                60.49129867553711,
+                485.49981689453125,
+                97.30219268798828,
+                494.49981689453125
+              ],
+              "size": 9.0,
+              "font": "AdvOT51c1769e",
+              "flags": 4,
+              "origin": [
+                60.49129867553711,
+                491.9809875488281
+              ]
+            },
+            {
+              "text": " Results for alanine dipeptide in vacuum at 300 K. MRSE embeddings trained on unbiased and biased simulation data. (a) Free energy",
+              "bbox": [
+                97.30219268798828,
+                485.5306701660156,
+                564.4375,
+                494.5306701660156
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                97.30219268798828,
+                491.9809875488281
+              ]
+            }
+          ],
+          "text": "Figure 10. Results for alanine dipeptide in vacuum at 300 K. MRSE embeddings trained on unbiased and biased simulation data. (a) Free energy"
+        },
+        {
+          "bbox": [
+            60.491294860839844,
+            494.75927734375,
+            564.4848022460938,
+            506.3227844238281
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "landscape",
+              "bbox": [
+                60.491294860839844,
+                495.50897216796875,
+                93.79129028320312,
+                504.50897216796875
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.491294860839844,
+                501.95928955078125
+              ]
+            },
+            {
+              "text": " F",
+              "bbox": [
+                93.79129028320312,
+                495.490234375,
+                100.29649353027344,
+                504.490234375
+              ],
+              "size": 9.0,
+              "font": "AdvOT02ce3bbb.I",
+              "flags": 4,
+              "origin": [
+                93.79129028320312,
+                501.95928955078125
+              ]
+            },
+            {
+              "text": "(",
+              "bbox": [
+                100.28929138183594,
+                495.50897216796875,
+                103.93428802490234,
+                504.50897216796875
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                100.28929138183594,
+                501.95928955078125
+              ]
+            },
+            {
+              "text": "Φ",
+              "bbox": [
+                103.91719055175781,
+                494.75927734375,
+                110.78418731689453,
+                503.75927734375
+              ],
+              "size": 9.0,
+              "font": "AdvOT8608a8d1+03",
+              "flags": 4,
+              "origin": [
+                103.91719055175781,
+                501.95928955078125
+              ]
+            },
+            {
+              "text": ",",
+              "bbox": [
+                110.77699279785156,
+                495.50897216796875,
+                112.61299133300781,
+                504.50897216796875
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                110.77699279785156,
+                501.95928955078125
+              ]
+            },
+            {
+              "text": " Ψ",
+              "bbox": [
+                112.61299133300781,
+                494.75927734375,
+                121.2322998046875,
+                503.75927734375
+              ],
+              "size": 9.0,
+              "font": "AdvOT8608a8d1+03",
+              "flags": 4,
+              "origin": [
+                112.61299133300781,
+                501.95928955078125
+              ]
+            },
+            {
+              "text": ") from the PT simulation. The metastable states C7",
+              "bbox": [
+                121.26469421386719,
+                495.50897216796875,
+                295.6729431152344,
+                504.50897216796875
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                121.26469421386719,
+                501.95928955078125
+              ]
+            },
+            {
+              "text": "eq",
+              "bbox": [
+                295.7101135253906,
+                499.4514465332031,
+                301.19732666015625,
+                505.4813537597656
+              ],
+              "size": 6.029900074005127,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                295.7101135253906,
+                503.7731018066406
+              ]
+            },
+            {
+              "text": ", C5, and C7",
+              "bbox": [
+                301.20941162109375,
+                495.5085754394531,
+                343.86492919921875,
+                504.5085754394531
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                301.20941162109375,
+                501.9588928222656
+              ]
+            },
+            {
+              "text": "ax",
+              "bbox": [
+                343.89910888671875,
+                499.4514465332031,
+                348.7532043457031,
+                505.4813537597656
+              ],
+              "size": 6.029900074005127,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                343.89910888671875,
+                503.7731018066406
+              ]
+            },
+            {
+              "text": " are shown. (b) FES for the MRSE embedding trained using the",
+              "bbox": [
+                348.7532043457031,
+                495.5085754394531,
+                564.4848022460938,
+                506.3227844238281
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                348.7532043457031,
+                503.7731018066406
+              ]
+            }
+          ],
+          "text": "landscape F(Φ, Ψ) from the PT simulation. The metastable states C7eq, C5, and C7ax are shown. (b) FES for the MRSE embedding trained using the"
+        },
+        {
+          "bbox": [
+            60.490997314453125,
+            505.48687744140625,
+            564.4396362304688,
+            514.4868774414062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "PT simulation data. (c) FESs for the MRSE embeddings trained using the WT-MetaD simulation data. We show results obtained from the simulations",
+              "bbox": [
+                60.490997314453125,
+                505.48687744140625,
+                564.4396362304688,
+                514.4868774414062
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.490997314453125,
+                511.93719482421875
+              ]
+            }
+          ],
+          "text": "PT simulation data. (c) FESs for the MRSE embeddings trained using the WT-MetaD simulation data. We show results obtained from the simulations"
+        },
+        {
+          "bbox": [
+            60.490997314453125,
+            514.7721557617188,
+            564.4828491210938,
+            524.5218505859375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "using di",
+              "bbox": [
+                60.490997314453125,
+                515.5218505859375,
+                87.45860290527344,
+                524.5218505859375
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.490997314453125,
+                521.97216796875
+              ]
+            },
+            {
+              "text": "ﬀ",
+              "bbox": [
+                87.47659301757812,
+                514.7721557617188,
+                92.0575942993164,
+                523.7721557617188
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11+fb",
+              "flags": 4,
+              "origin": [
+                87.47659301757812,
+                521.97216796875
+              ]
+            },
+            {
+              "text": "erent bias factors",
+              "bbox": [
+                92.06838989257812,
+                515.5218505859375,
+                150.31008911132812,
+                524.5218505859375
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                92.06838989257812,
+                521.97216796875
+              ]
+            },
+            {
+              "text": " γ",
+              "bbox": [
+                150.31008911132812,
+                514.7721557617188,
+                156.30679321289062,
+                523.7721557617188
+              ],
+              "size": 9.0,
+              "font": "AdvOTdd3b7348.I+03",
+              "flags": 4,
+              "origin": [
+                150.31008911132812,
+                521.97216796875
+              ]
+            },
+            {
+              "text": ". We show WT-MetaD embeddings obtained with (top row) and without (bottom row) incorporating weights into the",
+              "bbox": [
+                156.3013916015625,
+                515.5218505859375,
+                564.4828491210938,
+                524.5218505859375
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                156.3013916015625,
+                521.97216796875
+              ]
+            }
+          ],
+          "text": "using diﬀerent bias factors γ. We show WT-MetaD embeddings obtained with (top row) and without (bottom row) incorporating weights into the"
+        },
+        {
+          "bbox": [
+            60.490089416503906,
+            525.5001831054688,
+            564.455810546875,
+            534.5001831054688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "training via a reweighted feature pairwise probability distribution (see",
+              "bbox": [
+                60.490089416503906,
+                525.5001831054688,
+                305.70855712890625,
+                534.5001831054688
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.490089416503906,
+                531.9505004882812
+              ]
+            },
+            {
+              "text": " eq 9",
+              "bbox": [
+                305.70855712890625,
+                525.5001831054688,
+                324.484375,
+                534.5001831054688
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                305.70855712890625,
+                531.9505004882812
+              ]
+            },
+            {
+              "text": "). We obtain all the FESs by calculating the embeddings on the PT",
+              "bbox": [
+                324.452880859375,
+                525.5001831054688,
+                564.455810546875,
+                534.5001831054688
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                324.452880859375,
+                531.9505004882812
+              ]
+            }
+          ],
+          "text": "training via a reweighted feature pairwise probability distribution (see eq 9). We obtain all the FESs by calculating the embeddings on the PT"
+        },
+        {
+          "bbox": [
+            60.490997314453125,
+            535.53515625,
+            554.5990600585938,
+            544.53515625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "simulation data and using KDE as described in",
+              "bbox": [
+                60.490997314453125,
+                535.53515625,
+                221.50733947753906,
+                544.53515625
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                60.490997314453125,
+                541.9854736328125
+              ]
+            },
+            {
+              "text": " Section 3.4",
+              "bbox": [
+                221.50733947753906,
+                535.53515625,
+                262.1764831542969,
+                544.53515625
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                221.50733947753906,
+                541.9854736328125
+              ]
+            },
+            {
+              "text": ". The units for the MRSE embeddings are arbitrary and only shown as a visual guide.",
+              "bbox": [
+                262.20440673828125,
+                535.53515625,
+                554.5990600585938,
+                544.53515625
+              ],
+              "size": 9.0,
+              "font": "AdvOT2e364b11",
+              "flags": 4,
+              "origin": [
+                262.20440673828125,
+                541.9854736328125
+              ]
+            }
+          ],
+          "text": "simulation data and using KDE as described in Section 3.4. The units for the MRSE embeddings are arbitrary and only shown as a visual guide."
+        }
+      ],
+      "raw_text": "Figure 10. Results for alanine dipeptide in vacuum at 300 K. MRSE embeddings trained on unbiased and biased simulation data. (a) Free energy\nlandscape F(Φ, Ψ) from the PT simulation. The metastable states C7eq, C5, and C7ax are shown. (b) FES for the MRSE embedding trained using the\nPT simulation data. (c) FESs for the MRSE embeddings trained using the WT-MetaD simulation data. We show results obtained from the simulations\nusing diﬀerent bias factors γ. We show WT-MetaD embeddings obtained with (top row) and without (bottom row) incorporating weights into the\ntraining via a reweighted feature pairwise probability distribution (see eq 9). We obtain all the FESs by calculating the embeddings on the PT\nsimulation data and using KDE as described in Section 3.4. The units for the MRSE embeddings are arbitrary and only shown as a visual guide."
+    },
+    {
+      "source_block_index": 4,
+      "bbox": [
+        60.49129867553711,
+        47.94655990600586,
+        557.485595703125,
+        57.946659088134766
+      ],
+      "lines": [
+        {
+          "bbox": [
+            60.49129867553711,
+            47.94655990600586,
+            216.4668731689453,
+            57.946659088134766
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "The Journal of Physical Chemistry A",
+              "bbox": [
+                60.49129867553711,
+                47.94655990600586,
+                216.4668731689453,
+                57.946659088134766
+              ],
+              "size": 10.000100135803223,
+              "font": "AdvOTce3d9a73",
+              "flags": 4,
+              "origin": [
+                60.49129867553711,
+                55.67242431640625
+              ]
+            }
+          ],
+          "text": "The Journal of Physical Chemistry A"
+        },
+        {
+          "bbox": [
+            340.72430419921875,
+            49.49187088012695,
+            404.77947998046875,
+            57.49177169799805
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "pubs.acs.org/JPCA",
+              "bbox": [
+                340.72430419921875,
+                49.49187088012695,
+                404.77947998046875,
+                57.49177169799805
+              ],
+              "size": 7.999899864196777,
+              "font": "AdvOTce3d9a73",
+              "flags": 4,
+              "origin": [
+                340.72430419921875,
+                55.67242431640625
+              ]
+            }
+          ],
+          "text": "pubs.acs.org/JPCA"
+        },
+        {
+          "bbox": [
+            535.973876953125,
+            49.49187088012695,
+            557.485595703125,
+            57.49177169799805
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Article",
+              "bbox": [
+                535.973876953125,
+                49.49187088012695,
+                557.485595703125,
+                57.49177169799805
+              ],
+              "size": 7.999899864196777,
+              "font": "AdvOT46dcae81",
+              "flags": 4,
+              "origin": [
+                535.973876953125,
+                55.67242431640625
+              ]
+            }
+          ],
+          "text": "Article"
+        }
+      ],
+      "raw_text": "The Journal of Physical Chemistry A\npubs.acs.org/JPCA\nArticle"
+    },
+    {
+      "source_block_index": 5,
+      "bbox": [
+        462.2171936035156,
+        774.438232421875,
+        564.47705078125,
+        780.4383544921875
+      ],
+      "lines": [
+        {
+          "bbox": [
+            462.2171936035156,
+            774.438232421875,
+            564.47705078125,
+            780.4383544921875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "https://doi.org/10.1021/acs.jpca.1c02869",
+              "bbox": [
+                462.2171936035156,
+                774.438232421875,
+                564.47705078125,
+                780.4383544921875
+              ],
+              "size": 6.000100135803223,
+              "font": "AdvOT46dcae81",
+              "flags": 4,
+              "origin": [
+                462.2171936035156,
+                779.0737915039062
+              ]
+            }
+          ],
+          "text": "https://doi.org/10.1021/acs.jpca.1c02869"
+        }
+      ],
+      "raw_text": "https://doi.org/10.1021/acs.jpca.1c02869"
+    },
+    {
+      "source_block_index": 6,
+      "bbox": [
+        304.4408874511719,
+        773.279541015625,
+        564.4439086914062,
+        786.9580688476562
+      ],
+      "lines": [
+        {
+          "bbox": [
+            467.4894714355469,
+            780.7933959960938,
+            564.4439086914062,
+            786.9580688476562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "J. Phys. Chem. A",
+              "bbox": [
+                467.4894714355469,
+                780.9579467773438,
+                506.89813232421875,
+                786.9580688476562
+              ],
+              "size": 6.000100135803223,
+              "font": "AdvOT65f8a23b.I",
+              "flags": 4,
+              "origin": [
+                467.4894714355469,
+                785.593505859375
+              ]
+            },
+            {
+              "text": " 2021, 125, 6286",
+              "bbox": [
+                506.89813232421875,
+                780.9579467773438,
+                548.06005859375,
+                786.9580688476562
+              ],
+              "size": 6.000100135803223,
+              "font": "AdvOT46dcae81",
+              "flags": 4,
+              "origin": [
+                506.89813232421875,
+                785.593505859375
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                548.0498046875,
+                780.7933959960938,
+                552.1598510742188,
+                786.7935180664062
+              ],
+              "size": 6.000100135803223,
+              "font": "AdvOT8608a8d1+22",
+              "flags": 4,
+              "origin": [
+                548.0498046875,
+                785.593505859375
+              ]
+            },
+            {
+              "text": "6302",
+              "bbox": [
+                552.1316528320312,
+                780.9579467773438,
+                564.4439086914062,
+                786.9580688476562
+              ],
+              "size": 6.000100135803223,
+              "font": "AdvOT46dcae81",
+              "flags": 4,
+              "origin": [
+                552.1316528320312,
+                785.593505859375
+              ]
+            }
+          ],
+          "text": "J. Phys. Chem. A 2021, 125, 6286−6302"
+        },
+        {
+          "bbox": [
+            304.4408874511719,
+            773.279541015625,
+            320.5207214355469,
+            780.7794189453125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "6295",
+              "bbox": [
+                304.4408874511719,
+                773.279541015625,
+                320.5207214355469,
+                780.7794189453125
+              ],
+              "size": 7.499899864196777,
+              "font": "AdvOTce3d9a73",
+              "flags": 4,
+              "origin": [
+                304.4408874511719,
+                779.0737915039062
+              ]
+            }
+          ],
+          "text": "6295"
+        }
+      ],
+      "raw_text": "J. Phys. Chem. A 2021, 125, 6286−6302\n6295"
+    }
+  ]
+}

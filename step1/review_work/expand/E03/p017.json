@@ -1,0 +1,142 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 17,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p017.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "两栏后置内容：左栏 b000-b003 的 bbox x=39.7-294.9、ro=0-3（末块 b003 右边界 284.7）；右栏 b004-b010 的 bbox x=306.1-561.4、ro=4-10，各块 y 自 47.1 单调递增至 421.2。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页为文末材料：左栏参考文献 111-112、Acknowledgements、Author contributions、Competing interests；右栏 Additional information（补充材料 DOI）、Correspondence、Peer review information、Reprints、Publisher's note、Open Access 许可声明、版权行。",
+   "补充材料 DOI 逐字为 'https://doi.org/10.1038/s41467-024-50647-9'，可确认为该文 DOI。",
+   "许可声明为 CC BY-NC-ND 4.0，许可证 URL 被换行拆开（'http:// / creativecommons.org/licenses/by-nc-nd/4.0/'）。",
+   "本页无表格、无公式、无软件版本号。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [
+   {
+    "segment_id": "doc_0b7f41f5a422:p017:b009",
+    "statement": "Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.",
+    "url": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+   },
+   {
+    "segment_id": "doc_0b7f41f5a422:p017:b010",
+    "statement": "© The Author(s) 2024"
+   }
+  ],
+  "resource_pointers": [
+   {
+    "kind": "supplement",
+    "pointer": "https://doi.org/10.1038/s41467-024-50647-9",
+    "segment_id": "doc_0b7f41f5a422:p017:b004"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p017:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "参考文献末两条：'111. Scherer, M. K. et al. PyEMMA 2 ... J. Chem. Theory Comput. 11, 5525–5542 (2015).' 与 '112. Michaud, N. ... MDAnalysis ... J. Comput. Chem. 32, 2319–2327 (2011).'，属参考文献。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p017:b001",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "致谢段 'Acknowledgements'，含基金号 'NF18OC0032608'、'R155-2015-2666'、'NNF18OC0033950'、项目 's1176 and s1251'、'Grant agreement No. 803952'，属资助与致谢，不入索引。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p017:b002",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "作者贡献段 'Author contributions'（'F.E.T., S.V. and K.L.-L. conceived the overall study ...'），属作者贡献声明。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p017:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "利益冲突段 'Competing interests ... K.L.-L. holds stock options in and is a consultant for Peptone Ltd.'，属利益冲突声明。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p017:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "出版方信息 'Additional information / Supplementary information The online version contains supplementary material available at https://doi.org/10.1038/s41467-024-50647-9.'，属出版方说明（补充材料 DOI 已记入 resource_pointers）。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p017:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "通讯作者说明 'Correspondence and requests for materials should be addressed to F. Emil Thomasen, Stefano Vanni or Kresten Lindorff-Larsen.'，属出版方样板。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p017:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "同行评审说明 'Peer review information Nature Communications thanks Gül Zerze ...'，属出版方信息。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p017:b007",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "转载许可说明 'Reprints and permissions information is available at http://www.nature.com/reprints'，属出版方样板。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p017:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "出版方声明 'Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims ...'，属出版方样板。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p017:b009",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Open Access 许可声明（Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License），许可全文与 URL 'http://creativecommons.org/licenses/by-nc-nd/4.0/' 已记入 license_statements；属出版方样板，不入索引。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p017:b010",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "版权行 '© The Author(s) 2024'，属出版方样板。"
+  }
+ ]
+}

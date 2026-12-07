@@ -1,0 +1,77 @@
+{
+ "page": {
+  "doc_id": "doc_e4345168e5cb",
+  "pdf_page": 2,
+  "image": "step1/corpus_v1/review_images/doc_e4345168e5cb-p002.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 bbox x=39.7—294.9、y 从 49 起占据左栏上部，b001/b002 bbox x=306.1—561.4 在右栏且 b002 向下延伸到 y=517.8；图注被拆成 b003（左栏底部 y=699.2—736.1）与 b004（右栏底部 y=699.1—726.1），两段同一图注跨栏排布。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "图 1 的图注被拆到两个 segment：b003 在左栏底部结尾于 '...open (red) and closed (blue)'，b004 在右栏底部以 'states with Arg112 and Arg221 respectively.' 接续，两段合起来才是完整图注。",
+   "b000 中 'a dozen residues (117–188)' 的跨度（72）与 'a dozen' 自相矛盾，文本层无法区分是页面原文笔误还是数字差异，已在 proposed_corrections 登记待复核。",
+   "正文续页无页眉页码，b000 首句 'the latter have so far remained elusive' 承接第 1 页末句。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "digit_span_suspect",
+    "segments": ["doc_e4345168e5cb:p002:b000"],
+    "finding": "b000 写 'a dozen residues (117–188)'，残基跨度 72 与 '一打' 不符，且与 WPD-loop 约十数个残基的描述冲突；需人工确认页面原文是 117 还是 177。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_e4345168e5cb:p002:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "正文字母与数字逐字完整：'Cys215'、'Asp181'、'Trp179-Pro180-Asp181'、'Arg112'、'Arg221'、'Ω-loop' 均在，无控制字符；行末 'con-'/'formational'、'sug-'/'gested' 等连字符保留。'a dozen residues (117–188)' 的数值跨度异常已写入 page_findings，不修改文本。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p002:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["reading_order_page_level"],
+   "table_ref": null,
+   "basis": "图注首半段逐字含 'Open and closed states of the WPD-loop in PTP1B'、'PDB structure 6B90'、'Asp181'，无控制字符；句末在 segment 边界中断，续文见 b004，非内容缺失。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "速率常数数值逐字为 '22 and 890 s−1'，kclosed/kopen 下标压平但词义明确，'s−1' 的负号存为 U+2212 且指数意义保留；段末 'deter-'/'mined' 连字符保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "右栏主体逐字含 'equilibrium constant of 40'、'about 50 times'、'Grote–Hynes theory33'、'Phe182'，数值与专名完整；开篇 'respectively, resulting in...' 衔接 b001 末句，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p002:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["reading_order_page_level"],
+   "table_ref": null,
+   "basis": "图注后半段逐字含 'Arg112 and Arg221'、'dihedral angles Φ182 and Ψ181'、'residues 181 and 182'，希腊字母与数值保留，无控制字符；与 b003 拼接后为完整图注。"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+5
+free parameter of the method is the stride between the
+iterations. This should be set so that consecutive steps
+are not too correlated, as it is the case for the on-the-ﬂy
+Gaussians deposition in metadynamics.
+It is possible to parallelize the procedure using mul-
+tiple replicas of the system, as done in multiple walk-
+ers metadynamics[47], where each replica shares the
+same bias and all contribute to the ensemble average in
+Eq. (11). At variance with replica exchange, the number
+of parallel simulations does not have to be equal to the
+number N{λ} of λ-points that deﬁne the target.
+Finally we notice that one could consider expressing
+the free energy ∆F(λ) via a cumulant expansion[48, 49].
+This generally provides a very good estimate close to the
+reference λ = 0, but can be very inaccurate when the
+range is broad, requiring a great number of terms in the
+expansion. Furthermore we found it can introduce arti-
+ﬁcial barriers that might stop the system from visiting
+all the relevant conﬁgurations, thus making the OPES
+self-consistent procedure much less eﬃcient.
+B.
+Reweighting
+Until now we have seen how to sample expanded en-
+sembles by applying a bias potential.
+We now need a
+reweighting procedure in order to retrieve statistics at
+any desired value of λ. To this eﬀect one can use standard
+umbrella sampling reweighting[6]. Given any observable
+O = O(x) that is a function of the atomic coordinates,
+we can calculate its average in the ensemble λ via the
+following reweighting equation:
+⟨O⟩uλ = ⟨Oe−∆uλ+v⟩u0+v
+⟨e−∆uλ+v⟩u0+v
+≈
+Pn
+k Okwk(λ)
+Pn
+k wk(λ)
+,
+(12)
+where Ok ≡O(xk) and the weight wk(λ) is deﬁned as
+wk(λ) ≡e−∆u(k)
+λ +v(k)
+k−1.
+This equation assumes that the applied bias is static or
+quasi-static, meaning that it is updated in an adiabatic
+fashion. It is thus good practice to discard an initial tran-
+sient of the simulation, where the bias changes quickly,
+and not use it for reweighting. Determining the exact
+length to be discarded might not be intuitive, however
+OPES generally assigns a very low weight to this initial
+transient, and thus the result will not be signiﬁcantly
+aﬀected by this choice[3].
+A useful diagnostic tool when performing reweighting
+is the so-called eﬀective sample size, deﬁned as the num-
+ber of sampled points n times the ratio between the vari-
+ance of an observable in the unbiased ensemble and its
+variance in the reweighted ensemble[50].
+For practical
+purposes we will use not this deﬁnition, but rather the
+popular estimator[51] deﬁned as:
+neﬀ(λ) = [P
+k wk(λ)]2
+P
+k w2
+k(λ) ,
+(13)
+where wk(λ) are the importance sampling weights. In-
+tuitively, the eﬀective sample size for a given λ will be
+smaller than the total number of samples, neﬀ(λ) <
+n.
+One should expect the eﬃciency to be roughly
+neﬀ(λ)/n ∝1/N{λ}, given a minimal choice of λ-points
+that properly covers the target range. Plotting neﬀ/n as
+a function of λ can be a good diagnostic tool to monitor
+the consistency of the iterative procedure.
+Finally we notice that the estimate of uncertainties
+requires some extra care in case of weighted samples[52].
+In the Appendix A we describe in detail the weighted
+block averaging procedure we adopt, and show how the
+eﬀective sample size plays a role.
+V.
+LINEARLY EXPANDED ENSEMBLES
+An important type of expanded ensemble is the one
+obtained by linearly perturbing the reduced potential of
+the system, uλ(x) = u0(x)+λ∆u(x). It is deﬁned by the
+following expansion CVs
+∆uλ(x) = λ∆u(x) .
+(14)
+Various diﬀerent ensembles can be obtained in this
+way, such as the multicanonical ensemble and the multi-
+baric ensemble, but also alchemical transformations, and
+others.
+Recently an interesting “multiforce” ensemble
+that falls in this category has been proposed[53]. We will
+present in detail some of these ensembles in the following
+sections.
+It can be useful to group together these linearly ex-
+panded ensembles because they share some interesting
+properties. In particular for these ensembles we can pro-
+pose a simple automatic way to chose the λ-points that
+deﬁne the target p{λ}(x). The idea is to have the λ-points
+uniformly distributed in the ∆λ interval with a spacing
+∆λ/N{λ} estimated from the eﬀective sample size as a
+function of λ, neﬀ(λ). In practice what we do is to run
+a short unbiased simulation of n steps at λ = 0 and use
+a root ﬁnding algorithm to determine the points λ+ > 0
+and λ−< 0 such that neﬀ(λ±)/n ≈0.5. Then one can
+use a total of N{λ} = ∆λ/(λ+ + λ−) equally spaced λ-
+points to deﬁne the target p{λ}(x).
+This heuristic way of choosing the λ-points is not opti-
+mal and more elaborate options have been explored in the
+replica exchange literature[54]. However, in our case this
+choice is less critical, since within our scheme one can
+increase N{λ} without the need to simulate additional
+replicas of the system. Thus this procedure provides an
+easy and automatic guess for linearly expanded ensem-
+bles that can be practically useful in many scenarios.
+A.
+Multicanonical Ensemble
+We start by considering as example of linearly ex-
+panded ensemble the case of the multicanonical ensem-
+ble, which is probably the one with the longest history.

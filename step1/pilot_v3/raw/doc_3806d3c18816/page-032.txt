@@ -1,0 +1,26 @@
+SUPPLEMENTARY METHODS
+Supplementary Method 1: Multi-Component Systems
+In the main text, we derived the mathematical formulation in the context of single com-
+ponent. We note that our GP and MGP are natural to extend to multiple components, by
+diﬀerentiating combinations of species. As described in the main text, the n-body kernel
+compares two n-atom subsets p ∈ρ(n)
+i , q ∈ρ(n)
+j . When there are multiple species in the sys-
+tem, we deﬁne the kernel function ˜k(n)(p, q) to be non-zero only when p and q have the same
+species in their corresponding atoms. To formulate rigorously, denote sp is the sequence of
+species of atom in p, we deﬁne the multi-component kernel as
+˜k(n)(p, q) = δsp,sq exp
+
+−d(n)(p, q)2
+2(l(n))2
+
+ϕ(n)
+cut(p, q) ,
+(1)
+Therefore, the mapped force and variance can be extended to multi-component system
+in the way that for each possible sp, we construct ˆf (n)(p) and ˆφ
+(n)(p) the same as the single-
+component system that is described in the main text. In prediction, the force and variance
+contributions from n-atom subsets in the testing atomic environment are predicted by the
+spline functions corresponding to their species.
+2

@@ -1,0 +1,108 @@
+{
+ "page": {
+  "doc_id": "doc_e4345168e5cb",
+  "pdf_page": 5,
+  "image": "step1/corpus_v1/review_images/doc_e4345168e5cb-p005.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 的 bbox 为 x=39.7—294.9、y=49.1—742.7，独占左栏整列；右栏 b001—b006 的 bbox 均 x=306.1—561.4，自上而下 y 依次为 48.2、187.9、275.6、311.4、484.6、509.6；两个公式段 b003、b005 的 bbox x 起点内缩到 390.2/392.6，宽度明显窄于右栏正文。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页有两个独立公式段：b003（式 1，1/kclosed=open 的关系）与 b005（式 2，κ 与 kTST 的关系），均按 hold/formula 处理。",
+   "b005 含控制字符 <0x02>（'κ<0x02>kTST'），下标符号不可读，标记 math_glyph_unresolved。",
+   "b000 中 'the Asp182-Phe182 peptide group' 左右残基编号相同、与前文一律写的 Asp181-Phe182 不符，已登记待复核；'experimental value is 4025' 中的 25 为文献号上标，与第 2 页 'equilibrium constant of 40' 一致。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "式 (1)",
+    "segments": ["doc_e4345168e5cb:p005:b003"],
+    "defects": ["formula_not_transcribed"],
+    "note": "文本为 '1/kclosed=open = 1/kdis + 1/kconf ð1Þ'，公式编号以 ð…Þ 字形对括起，属数学字体替换；公式内容未转写。"
+   },
+   {
+    "label": "式 (2)",
+    "segments": ["doc_e4345168e5cb:p005:b005"],
+    "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+    "note": "文本为 'kclose=open = κ<0x02>kTST / close=open ð2Þ'，κ 之后含控制字符 0x02，下标无法确定；未转写。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "residue_id_suspect",
+    "segments": ["doc_e4345168e5cb:p005:b000"],
+    "finding": "b000 中 'the Asp182-Phe182 peptide group' 两侧残基编号同为 182，且前文多处写作 Asp181-Phe182，疑为 Asp181 的数字差异，需人工复核页面原文。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_e4345168e5cb:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "正文逐字含 'equilibrium constant ... is 1.0'、'experimental value is 4025'（25 为上标文献号）、'2.3 kcal·mol−1'、'roughly within 2.0 kcal·mol−1'、'diffusion coefficient of 1.18·10−2 Å2·ns−1'、'800 ns'，指数与单位保留；'inte-'/'grated' 等连字符保留，无控制字符。'Asp182-Phe182' 编号疑点已写入 page_findings。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p005:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏首段以 'place in the millisecond/second timescale25' 承接左栏末句，逐字含 'residues 181–182'、'temperature-jump studies'，句意完整，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p005:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "含小节标题 'Evaluation of the rate constant and the impact of friction in loop motion' 与引言句，逐字有 '1/kdis'、'1/kconf'、'torsion of a single peptide bond'，段末以冒号引出式 (1)，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p005:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": ["glyph_map:ð=(,Þ=)"],
+   "table_ref": null,
+   "basis": "该段是独立公式（'1/kclosed=open = 1/kdis + 1/kconf ð1Þ'，编号 (1) 被写成 ð1Þ），公式结构未能转写，按手册一律 hold/formula；glyph 映射 ð=( 与 Þ=) 由编号行的括号位置可确定，但公式本身未转写。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p005:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "正文逐字含 'ns-μs timescale'、'ms-s timescale'、'Transition State Theory (TST)'、'transmission coefficient'、'ψ181, ϕ182'，时间尺度与记号完整；'conforma-'/'tional' 连字符保留，段末以冒号引出式 (2)，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p005:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "该段为独立公式段，文本 'kclose=open = κ<0x02>kTST / close=open ð2Þ' 含控制字符 <0x02>，κ 后的下标符号无法确定，属字形未解析；公式未转写。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p005:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏末段逐字含 'Kramers’ theory'、'Grote–Hynes (GH) approach'、'generalized Langevin equation'、'Table 1'、'Supplementary Table 6'、'2 kcal·mol−1'、'only one order of magnitude'，数值与软件/方法名完整；'time-'/'scales' 连字符保留，无控制字符。"
+  }
+ ]
+}

@@ -1,0 +1,827 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>How to run multi-step workflows &#8212; AiiDA 3.0.0.dev0 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/design-style.1e8bd061cd6da7fc9cf755528e8ffc24.min.css?v=0a3b3ea7" />
+    <link rel="stylesheet" type="text/css" href="../_static/aiida-custom.css?v=b8032fec" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../_static/documentation_options.js?v=afcbd73c"></script>
+    <script src="../_static/doctools.js?v=888ff710"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=4398fdc2"></script>
+    <script src="../_static/design-tabs.js?v=36754332"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'howto/run_workflows';</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="How to setup SSH connections" href="ssh.html" />
+    <link rel="prev" title="How to run shell commands" href="run_shell_commands.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <script async type="text/javascript" src="/_/static/javascript/readthedocs-addons.js"></script><meta name="readthedocs-project-slug" content="aiida-core" /><meta name="readthedocs-version-slug" content="latest" /><meta name="readthedocs-resolver-filename" content="/howto/run_workflows.html" /><meta name="readthedocs-http-status" content="200" /></head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../_static/logo_aiida_docs.png" class="logo__image only-light" alt="AiiDA 3.0.0.dev0 documentation - Home"/>
+    <script>document.write(`<img src="../_static/logo_aiida_docs.png" class="logo__image only-dark" alt="AiiDA 3.0.0.dev0 documentation - Home"/>`);</script>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../intro/index.html">
+    Introduction
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../installation/index.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="index.html">
+    How-To Guides
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../topics/index.html">
+    Topics
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../internals/index.html">
+    Internal architecture
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../reference/core_plugins.html">
+    Core plugins
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../reference/index.html">
+    Reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="http://aiida.net" title="AiiDA" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../_static/logo-aiida-gray.svg" class="icon-link-image" alt="AiiDA"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://aiida.discourse.group" title="Discourse" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-discourse fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Discourse</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.github.com/aiidateam/aiida-core" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.twitter.com/aiidateam" title="Twitter" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-x-twitter fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Twitter</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../intro/index.html">
+    Introduction
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../installation/index.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="index.html">
+    How-To Guides
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../topics/index.html">
+    Topics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../internals/index.html">
+    Internal architecture
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../reference/core_plugins.html">
+    Core plugins
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../reference/index.html">
+    Reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="http://aiida.net" title="AiiDA" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../_static/logo-aiida-gray.svg" class="icon-link-image" alt="AiiDA"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://aiida.discourse.group" title="Discourse" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-discourse fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Discourse</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.github.com/aiidateam/aiida-core" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.twitter.com/aiidateam" title="Twitter" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-x-twitter fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Twitter</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="interact.html">How to interact with AiiDA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="daemon.html">How to manage the daemon</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugins_install.html">How to install plugins</a></li>
+<li class="toctree-l1"><a class="reference internal" href="run_codes.html">How to run external codes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="run_shell_commands.html">How to run shell commands</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">How to run multi-step workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ssh.html">How to setup SSH connections</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugin_codes.html">How to write a plugin for an external code</a></li>
+<li class="toctree-l1"><a class="reference internal" href="write_workflows.html">How to write and extend workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="workchains_restart.html">How to write error-resistant workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="data.html">How to work with data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="query.html">How to find and query for data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="share_data.html">How to share data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="archive_profile.html">How to inspect an archive</a></li>
+<li class="toctree-l1"><a class="reference internal" href="visualising_graphs.html">How to visualize provenance</a></li>
+<li class="toctree-l1"><a class="reference internal" href="installation.html">How to manage your installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tune_performance.html">How to tune high-throughput performance</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugins_develop.html">How to package plugins</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cookbook.html">Cookbook</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tricks_real_world_runs.html">Real-world calculations: tips and tricks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="faq.html">Frequently Asked Questions</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="index.html" class="nav-link">How-To Guides</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page">How to run...</li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="how-to-run-multi-step-workflows">
+<span id="how-to-run-workflows"></span><h1>How to run multi-step workflows<a class="headerlink" href="#how-to-run-multi-step-workflows" title="Link to this heading">#</a></h1>
+<section id="launching-a-predefined-workflow">
+<h2>Launching a predefined workflow<a class="headerlink" href="#launching-a-predefined-workflow" title="Link to this heading">#</a></h2>
+<p>The first step to launching a predefined workflow is loading the work function or work chain class that defines the workflow you want to run.
+The recommended method for loading a workflow is using the <code class="docutils literal notranslate"><span class="pre">WorkflowFactory</span></code>, for example:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida.plugins</span><span class="w"> </span><span class="kn">import</span> <span class="n">WorkflowFactory</span>
+<span class="n">add_and_multiply</span> <span class="o">=</span> <span class="n">WorkflowFactory</span><span class="p">(</span><span class="s1">'core.arithmetic.add_multiply'</span><span class="p">)</span>
+<span class="n">MultiplyAddWorkChain</span> <span class="o">=</span> <span class="n">WorkflowFactory</span><span class="p">(</span><span class="s1">'core.arithmetic.multiply_add'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>This is essentially the same as importing the workflow from its respective module, but using the <code class="docutils literal notranslate"><span class="pre">WorkflowFactory</span></code> has the advantage that the so called <em>entry point</em> (e.g. <code class="docutils literal notranslate"><span class="pre">'core.arithmetic.multiply_add'</span></code>) will not change when the packages or plugins are reorganised.
+This means your code is less likely to break when updating AiiDA or the plugin that supplies the workflow.</p>
+<p>The list of installed plugins can be easily accessed via the verdi CLI:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>plugin<span class="w"> </span>list
+</pre></div>
+</div>
+<p>To see the list of workflow entry points, simply use:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>plugin<span class="w"> </span>list<span class="w"> </span>aiida.workflows
+</pre></div>
+</div>
+<p>By further specifying the entry point of the workflow, you can see its description, inputs, outputs and exit codes:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>plugin<span class="w"> </span>list<span class="w"> </span>aiida.workflows<span class="w"> </span>core.arithmetic.multiply_add
+</pre></div>
+</div>
+<section id="work-functions">
+<h3>Work functions<a class="headerlink" href="#work-functions" title="Link to this heading">#</a></h3>
+<p>Running a work function is as simple as calling a typical Python function: simply call it with the required input arguments:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida.plugins</span><span class="w"> </span><span class="kn">import</span> <span class="n">WorkflowFactory</span><span class="p">,</span> <span class="n">DataFactory</span>
+<span class="n">add_and_multiply</span> <span class="o">=</span> <span class="n">WorkflowFactory</span><span class="p">(</span><span class="s1">'core.arithmetic.add_multiply'</span><span class="p">)</span>
+<span class="n">Int</span> <span class="o">=</span> <span class="n">DataFactory</span><span class="p">(</span><span class="s1">'core.int'</span><span class="p">)</span>
+
+<span class="n">result</span> <span class="o">=</span> <span class="n">add_and_multiply</span><span class="p">(</span><span class="n">Int</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="n">Int</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="n">Int</span><span class="p">(</span><span class="mi">5</span><span class="p">))</span>
+</pre></div>
+</div>
+<p>Here, the <code class="docutils literal notranslate"><span class="pre">add_and_multiply</span></code> work function returns the output <code class="docutils literal notranslate"><span class="pre">Int</span></code> node and we assign it to the variable <code class="docutils literal notranslate"><span class="pre">result</span></code>.
+Note that the input arguments of a work function must be an instance of <code class="docutils literal notranslate"><span class="pre">Data</span></code> node, or any of its subclasses.
+Just calling the <code class="docutils literal notranslate"><span class="pre">add_and_multiply</span></code> function with regular integers will result in a <code class="docutils literal notranslate"><span class="pre">ValueError</span></code>, as these cannot be stored in the provenance graph.</p>
+<div class="versionadded">
+<p><span class="versionmodified added">New in version 2.1: </span>Function argument casting</p>
+<p>If a function argument is a Python base type (i.e. a value of type <code class="docutils literal notranslate"><span class="pre">bool</span></code>, <code class="docutils literal notranslate"><span class="pre">dict</span></code>, <code class="docutils literal notranslate"><span class="pre">Enum</span></code>, <code class="docutils literal notranslate"><span class="pre">float</span></code>, <code class="docutils literal notranslate"><span class="pre">int</span></code>, <code class="docutils literal notranslate"><span class="pre">list</span></code> or <code class="docutils literal notranslate"><span class="pre">str</span></code>), it can be passed straight away to the function, without first having to wrap it in the corresponding AiiDA data type.
+That is to say, you can run the example above also as:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">result</span> <span class="o">=</span> <span class="n">add_and_multiply</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>and AiiDA will recognize that the arguments are of type <code class="docutils literal notranslate"><span class="pre">int</span></code> and automatically wrap them in an <code class="docutils literal notranslate"><span class="pre">Int</span></code> node.
+The same goes for argument defaults; if the argument accepts a Python base type it can specify a default value for it.
+This will be automatically converted to the corresponding AiiDA data type when the function is called:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="nd">@calcfunction</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">add</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">10</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">a</span> <span class="o">+</span> <span class="n">b</span>
+
+<span class="n">add</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The result will be an <code class="docutils literal notranslate"><span class="pre">Int</span></code> node with the value <code class="docutils literal notranslate"><span class="pre">20</span></code>.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Although the example above shows the most straightforward way to run the <code class="docutils literal notranslate"><span class="pre">add_and_multiply</span></code> work function, there are several other ways of running processes that can return more than just the result.
+For example, the <code class="docutils literal notranslate"><span class="pre">run_get_node</span></code> function from the AiiDA engine returns both the result of the workflow and the work function node.
+See the <a class="reference internal" href="../topics/processes/usage.html#topics-processes-usage-launching"><span class="std std-ref">corresponding topics section for more details</span></a>.</p>
+</div>
+</section>
+<section id="work-chains">
+<h3>Work chains<a class="headerlink" href="#work-chains" title="Link to this heading">#</a></h3>
+<p>To launch a work chain, you can either use the <code class="docutils literal notranslate"><span class="pre">run</span></code> or <code class="docutils literal notranslate"><span class="pre">submit</span></code> functions.
+For either function, you need to provide the class of the work chain as the first argument, followed by the inputs as keyword arguments.
+When “running the work chain” (using the <code class="docutils literal notranslate"><span class="pre">run</span></code> function), it will be executed in the same system process as the interpreter in which it is launched:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida.engine</span><span class="w"> </span><span class="kn">import</span> <span class="n">run</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">aiida.plugins</span><span class="w"> </span><span class="kn">import</span> <span class="n">WorkflowFactory</span><span class="p">,</span> <span class="n">DataFactory</span>
+<span class="n">Int</span> <span class="o">=</span> <span class="n">DataFactory</span><span class="p">(</span><span class="s1">'core.int'</span><span class="p">)</span>
+<span class="n">MultiplyAddWorkChain</span> <span class="o">=</span> <span class="n">WorkflowFactory</span><span class="p">(</span><span class="s1">'core.arithmetic.multiply_add'</span><span class="p">)</span>
+
+<span class="n">add_code</span> <span class="o">=</span> <span class="n">load_code</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">'add'</span><span class="p">)</span>
+
+<span class="n">results</span> <span class="o">=</span> <span class="n">run</span><span class="p">(</span><span class="n">MultiplyAddWorkChain</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="n">Int</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="n">y</span><span class="o">=</span><span class="n">Int</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="n">z</span><span class="o">=</span><span class="n">Int</span><span class="p">(</span><span class="mi">5</span><span class="p">),</span> <span class="n">code</span><span class="o">=</span><span class="n">add_code</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Alternatively, you can first construct a dictionary of the inputs, and pass it to the <code class="docutils literal notranslate"><span class="pre">run</span></code> function by taking advantage of <a class="reference external" href="https://docs.python.org/3/tutorial/controlflow.html#unpacking-argument-lists">Python’s automatic keyword expansion</a>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">inputs</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'x'</span><span class="p">:</span> <span class="n">Int</span><span class="p">(</span><span class="mi">1</span><span class="p">),</span> <span class="s1">'y'</span><span class="p">:</span> <span class="n">Int</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="s1">'z'</span><span class="p">:</span> <span class="n">Int</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="s1">'code'</span><span class="p">:</span> <span class="n">add_code</span><span class="p">}</span>
+<span class="n">results</span> <span class="o">=</span> <span class="n">run</span><span class="p">(</span><span class="n">MultiplyAddWorkChain</span><span class="p">,</span> <span class="o">**</span><span class="n">inputs</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>This is particularly useful in case you have a workflow with a lot of inputs.
+In both cases, running the <code class="docutils literal notranslate"><span class="pre">MultiplyAddWorkChain</span></code> workflow returns the <strong>results</strong> of the workflow, i.e. a dictionary of the nodes that are produced as outputs, where the keys of the dictionary correspond to the labels of each respective output.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Similar to other processes, there are multiple functions for launching a work chain.
+See the section on <a class="reference internal" href="../topics/processes/usage.html#topics-processes-usage-launching"><span class="std std-ref">launching processes for more details</span></a>.</p>
+</div>
+<p>Since <em>running</em> a workflow will block the interpreter, you will have to wait until the workflow is finished before you get back control.
+Moreover, you won’t be able to turn your computer or even your terminal off until the workflow has fully terminated, and it is difficult to run multiple workflows in parallel.
+So, it is advisable to <em>submit</em> more complex or longer work chains to the daemon:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida.engine</span><span class="w"> </span><span class="kn">import</span> <span class="n">submit</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">aiida.plugins</span><span class="w"> </span><span class="kn">import</span> <span class="n">WorkflowFactory</span><span class="p">,</span> <span class="n">DataFactory</span>
+<span class="n">Int</span> <span class="o">=</span> <span class="n">DataFactory</span><span class="p">(</span><span class="s1">'core.int'</span><span class="p">)</span>
+<span class="n">MultiplyAddWorkChain</span> <span class="o">=</span> <span class="n">WorkflowFactory</span><span class="p">(</span><span class="s1">'core.arithmetic.multiply_add'</span><span class="p">)</span>
+
+<span class="n">add_code</span> <span class="o">=</span> <span class="n">load_code</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">'add'</span><span class="p">)</span>
+<span class="n">inputs</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'x'</span><span class="p">:</span> <span class="n">Int</span><span class="p">(</span><span class="mi">1</span><span class="p">),</span> <span class="s1">'y'</span><span class="p">:</span> <span class="n">Int</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="s1">'z'</span><span class="p">:</span> <span class="n">Int</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="s1">'code'</span><span class="p">:</span> <span class="n">add_code</span><span class="p">}</span>
+
+<span class="n">workchain_node</span> <span class="o">=</span> <span class="n">submit</span><span class="p">(</span><span class="n">MultiplyAddWorkChain</span><span class="p">,</span> <span class="o">**</span><span class="n">inputs</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Note that when using <code class="docutils literal notranslate"><span class="pre">submit</span></code> the work chain is not run in the local interpreter but is sent off to the daemon and you get back control instantly.
+This allows you to submit multiple work chains at the same time and the daemon will start working on them in parallel.
+Once the <code class="docutils literal notranslate"><span class="pre">submit</span></code> call returns, you will not get the result as with <code class="docutils literal notranslate"><span class="pre">run</span></code>, but you will get the <strong>node</strong> that represents the work chain.
+Submitting a work chain instead of directly running it not only makes it easier to execute multiple work chains in parallel, but also ensures that the progress of a workchain is not lost when you restart your computer.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>As of AiiDA v1.5.0, it is possible to submit both work <em>chains</em> and work <em>functions</em> to the daemon. Older versions only allow the submission of work <em>chains</em>, whereas work <em>functions</em> cannot be submitted to the daemon, and hence can only be <em>run</em>.</p>
+</div>
+<p>If you are unfamiliar with the inputs of a particular <code class="docutils literal notranslate"><span class="pre">WorkChain</span></code>, a convenient tool for setting up the work chain is the <a class="reference internal" href="../topics/processes/usage.html#topics-processes-usage-builder"><span class="std std-ref">process builder</span></a>.
+This can be obtained by using the <code class="docutils literal notranslate"><span class="pre">get_builder()</span></code> method, which is implemented for every <code class="docutils literal notranslate"><span class="pre">CalcJob</span></code> and <code class="docutils literal notranslate"><span class="pre">WorkChain</span></code>:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [1]: </span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida.plugins</span><span class="w"> </span><span class="kn">import</span> <span class="n">WorkflowFactory</span><span class="p">,</span> <span class="n">DataFactory</span>
+<span class="gp">   ...: </span><span class="n">Int</span> <span class="o">=</span> <span class="n">DataFactory</span><span class="p">(</span><span class="s1">'core.int'</span><span class="p">)</span>
+<span class="gp">   ...: </span><span class="n">MultiplyAddWorkChain</span> <span class="o">=</span> <span class="n">WorkflowFactory</span><span class="p">(</span><span class="s1">'core.arithmetic.multiply_add'</span><span class="p">)</span>
+<span class="gp">   ...: </span><span class="n">builder</span> <span class="o">=</span> <span class="n">MultiplyAddWorkChain</span><span class="o">.</span><span class="n">get_builder</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>To explore the inputs of the work chain, you can use tab autocompletion by typing <code class="docutils literal notranslate"><span class="pre">builder.</span></code> and then hitting <code class="docutils literal notranslate"><span class="pre">TAB</span></code>.
+If you want to get more details on a specific input, you can simply add a <code class="docutils literal notranslate"><span class="pre">?</span></code> and press enter:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [2]: </span>builder.x<span class="o">?</span>
+<span class="go">Type:        property</span>
+<span class="go">String form: &lt;property object at 0x119ad2dd0&gt;</span>
+<span class="go">Docstring:   {"name": "x", "required": "True", "valid_type": "&lt;class 'aiida.orm.nodes.data.int.Int'&gt;", "non_db": "False"}</span>
+</pre></div>
+</div>
+<p>Here you can see that the <code class="docutils literal notranslate"><span class="pre">x</span></code> input is required, needs to be of the <code class="docutils literal notranslate"><span class="pre">Int</span></code> type and is stored in the database (<code class="docutils literal notranslate"><span class="pre">&quot;non_db&quot;:</span> <span class="pre">&quot;False&quot;</span></code>).</p>
+<p>Using the builder, the inputs of the <code class="docutils literal notranslate"><span class="pre">WorkChain</span></code> can be provided one by one:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [3]: </span><span class="n">builder</span><span class="o">.</span><span class="n">code</span> <span class="o">=</span> <span class="n">load_code</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">'add'</span><span class="p">)</span>
+<span class="gp">   ...: </span><span class="n">builder</span><span class="o">.</span><span class="n">x</span> <span class="o">=</span> <span class="n">Int</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
+<span class="gp">   ...: </span><span class="n">builder</span><span class="o">.</span><span class="n">y</span> <span class="o">=</span> <span class="n">Int</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+<span class="gp">   ...: </span><span class="n">builder</span><span class="o">.</span><span class="n">z</span> <span class="o">=</span> <span class="n">Int</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Once the <em>required</em> inputs of the workflow have been provided to the builder, you can either run the work chain or submit it to the daemon:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [4]: </span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida.engine</span><span class="w"> </span><span class="kn">import</span> <span class="n">submit</span>
+<span class="gp">   ...: </span><span class="n">workchain_node</span> <span class="o">=</span> <span class="n">submit</span><span class="p">(</span><span class="n">builder</span><span class="p">)</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>For more detail on the process builder, see the <a class="reference internal" href="../topics/processes/usage.html#topics-processes-usage-builder"><span class="std std-ref">corresponding topics section</span></a>.</p>
+</div>
+<p>Now that you know how to run a pre-defined workflow, you may want to start <a class="reference internal" href="write_workflows.html#how-to-write-workflows"><span class="std std-ref">writing your own</span></a>.</p>
+<p>For a tutorial on using submission controllers to orchestrate high-throughput workloads, see also <a class="reference external" href="https://aiida.net/news/posts/2025-01-10-high-throughput.html">Setting up a high-throughput infrastructure with AiiDA</a>.</p>
+</section>
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="run_shell_commands.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">How to run shell commands</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="ssh.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">How to setup SSH connections</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav class="bd-toc-nav page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#launching-a-predefined-workflow">Launching a predefined workflow</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#work-functions">Work functions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#work-chains">Work chains</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+  
+  <div class="tocsection editthispage">
+    <a href="https://github.com/aiidateam/aiida-core/edit/main/docs/source/howto/run_workflows.rst">
+      <i class="fa-solid fa-pencil"></i>
+      
+      
+        
+          Edit on GitHub
+        
+      
+    </a>
+  </div>
+</div>
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="../_sources/howto/run_workflows.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+<footer class="footer mt-5 mt-md-0">
+  <div class="container">
+    <p>
+    Supported by the <a class="reference external" href="http://www.marvel-nccr.ch">MARVEL National Centre of Competence in Research</a>, the <a class="reference external" href="http://www.max-centre.eu">MaX European Centre of Excellence</a> and the <a class="reference external" href="https://www.materialscloud.org/swissuniversities">swissuniversities P-5 project “Materials Cloud”</a>.<br>
+    AiiDA is a <a class="reference external" href="https://www.numfocus.org">NumFOCUS</a> affiliated project.
+        </p>
+  </div>
+</footer>
+<script>
+var editPagePath = document.querySelector("div.tocsection.editthispage a").href;
+var pathSegments = editPagePath.split('/');
+if (pathSegments.includes('apidoc') == true ) {
+    var editPageButton = document.querySelector("div.tocsection.editthispage");
+    editPageButton.style.display = "none";
+      }
+</script>
+
+  </body>
+</html>

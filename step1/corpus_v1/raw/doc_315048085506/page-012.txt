@@ -1,0 +1,150 @@
+and 5000 steps of conjugate gradient minimization, with positional
+restraints applied to all atoms of the protein and the ligand. Subse-
+quently, the entire system was minimized with 15,000 steps of steepest
+descend and conjugate gradients (7500 each). The system was then
+gradually heated to 308 K in the NVT ensemble using the Berendsen
+thermostat, with a time constant of 1.0 ps for the coupling and
+50 kcal mol−1 Å−2 positional restraints applied to the heavy atoms of the
+protein and the substrate. The restraints were gradually decreased to
+5 kcal mol-1Å-2 over three 500 ps steps, followed by 1000 ps of NPT
+equilibration using the Berendsen thermostat and barostat to maintain
+the system at 308 K and 1 atm, ensuring density equilibration. Three
+replicas were run for 250 ns, taking 50 ns as equilibration and 200 ns as
+production (Supplementary ﬁg. 15). The SHAKE algorithm87 was used
+to constrain allbonds involving hydrogen atoms, and the time step was
+set to 2 fs. Production runs in the NPT ensemble were controlled by the
+Langevin thermostat and the Berendsen barostat.
+QM/MM MD simulations of the β-elimination reaction
+QM/MM MD simulations were employed to investigate the reaction
+mechanism in a less computationally demanding manner. This method
+involves partitioning the system into Quantum Mechanics (QM) and
+Molecular Mechanics (MM) fragments, where the QM region was
+treated using Born-Oppenheimer Density Functional Theory (DFT)
+based MD simulation, while the MM region was treated using force-
+ﬁeld strategy. A snapshot form the classical MD trajectory (Supple-
+mentary Fig. 15) was used as the starting point for the QM/MM MD
+simulations. A large QM region (112 atoms) was selected, including the
+sidechains of residues R82, Q127, K219 and Y223, the saccharide resi-
+dues at the +1 and −1 subsites and part of the ones at the +2 and
+−2 subsites (Supplementary Fig. 17). The QM region was enclosed in a
+cell of size 17.63 × 17.68 × 23.39 Å3, and the atoms at the QM-MM
+border were saturated with hydrogen atoms using the IMMOM
+approach88. CP2K v9.041,42 was used for the QM/MM MD simulations.
+The QM region was treated at the DFT (PBE) level, employing the dual
+basis set of Gaussian and plane-waves (GPW) formalism. The wave
+function was expanded using the Gaussian triple- ζ valence polarized
+(TZV2P) basis set, and the electron density was converged using the
+auxiliary plane wave basis set with a density cutoff of 330 Ry and GTH
+pseudopotentials89. After relaxation, the system was equilibrated for
+7 ps. Subsequently, the On-the-ﬂy Probability Enhanced Sampling
+(OPES) method43 in its exploratory variant (OPESE) was used to explore
+the Free Energy surface. All QM/MM MD simulations were performed
+in the NVT ensemble using a coupling constant of 10 fs and an inte-
+gration time step of 0.5 fs. Two CVs were used to activate the chemical
+reaction (Fig. 7): the ﬁrst CV (CV1) was taken as the distance of the
+scissile glycosidic bond (O4’–C4). The second CV (CV2) was taken as a
+linear combination of distances involving H5 during the reaction, with
+negative values indicating the absence of a bond and positive values
+indicating its presence in the reactant state. The time interval between
+two consecutive kernels was set to 50 fs. To ensure a better description
+of the transition state (TS) and prevent exploration of non-catalytic
+high-energy regions, we set the initial OPESE energy barrier to
+30 kcal mol−1. The simulation was stopped after two recrossing over
+the TS (Supplementary Fig. 19). The minimum energy path was
+determined using the MEPS software90, and the TS was further reﬁned
+using iso-committor analysis (Supplementary Fig. 20). Mulliken char-
+ges of the QM atoms were computed and averaged from the ﬁrst ﬁve
+conﬁgurations of each MD trajectory (nTS = 50), ensuring that the
+system remains at the TS. In the case of reactant and product states,
+charges were computed and averaged from unbiased QM/MM MD
+simulations (nR = 2000, nP = 2000). The MD trajectories generated in
+the simulations were analyzed using VMD91, and distances between
+atoms were calculated using the driver module of PLUMED92. Plots
+were generated using Matplotlib93, and ﬁgures of molecular structures
+were rendered using PyMOL (Shrödinger).
+QM/MM conformational analysis of the sugar at the +1 subsite
+To mitigate any potential bias inherent in the classical runs, we
+employed QM/MM metadynamics simulation to investigate the
+conformational landscape of the subsite +1 sugar of the ManAC7
+substrate within the enzyme (Supplementary Fig. 16). The simula-
+tion was initiated using the previously mentioned relaxed QM/MM
+structure (refer to the QM parameters provided above). Collective
+variables based on Cremer-Pople puckering coordinates, speciﬁ-
+cally qx, qy, and qz divided by the amplitude Q, were utilized.
+Gaussian biasing functions were employed, with a deposition pace
+of 60 MD steps (30 fs), and width of 0.05 Å, 0.05 Å and 0.03 Å for qx/
+Q, qy/Q and qz/Q, respectively. The height of the Gaussians varied
+from 0.4 kcal/mol at the beginning of the simulation to 0.1 kcal/mol
+at the end. A total of 6789 Gaussians were deposited, and the
+simulation was carried out for 203.65 ps. Coordinate ﬁles and other
+simulation data can be found in the Zenodo repository (https://doi.
+org/10.5281/zenodo.14536694).
+Structural analysis
+Structural alignments were obtained using PyMOL v. 2.5.4 (Schrö-
+dinger, LLC, New York; also used for rendering structural models).
+Electrostatic maps were obtained with the APBS-PDB2PQR software
+suite (https://server.poissonboltzmann.org/) using APBS v. 3.4.1 and
+PDB2PQR v. 3.6.194. Hydrophobicity plots were obtained using the
+color_h.py script in PyMOL v. 2.5.4 (Schrödinger) and colored
+according to the Eisenberg hydrophobicity scale95. ProBiS H2O
+was used to identify conserved water molecules96. LigPlot+ v.2.297
+and
+PyMOL
+v.
+2.5.4
+(Schrödinger)
+were
+used
+to
+analyze
+hydrogen bonds.
+Reporting summary
+Further information on research design is available in the Nature
+Portfolio Reporting Summary linked to this article.
+Data availability
+The X-Ray structures of PsAlg7A, PsAlg7A-hexaM, PsAlg7A-pentaM,
+PsAlg7A-tetraM, PsAlg7A-triM, PsAlg7A-diM, PsAlg7A-Y223F, PsAlg7A-
+Y223F-hexaM,
+PsAlg7A-Y223F-pentaM,
+PsAlg7A-Y223F-tetraM,
+PsAlg7A-Y223F-triM, PsAlg7A-Y223F-diM, PsAlg7C, PsAlg7C-hexaM,
+PsAlg7C-pentaM,
+PsAlg7C-tetraM,
+PsAlg7C-triM,
+PsAlg7C-diM,
+PsAlg7C-Y220F,
+PsAlg7C-Y220F-hexaM,
+PsAlg7C-Y220F-pentaM,
+PsAlg7C-Y220F-diM, PsAlg7C-H110N, PsAlg7C-H110N-hexaM, PsAlg7C-
+H110N-pentaM, PsAlg7C-H110N-tertaM and PsAlg7C-H110N-triM gen-
+erated in this study are deposited in the RCSB PDB with accession
+codes 6YWF, 7P25, 7ORY, 7P90, 7OOF, 7PBF, 7NL3, 7NCZ, 7NPP, 7NY3,
+7O6H, 7NM6, 8C3X, 8PC8, 8PC3, 8PCX, 8PED, 8PDT, 8C0M, 8BJO,
+8BXZ, 8P6O, 8RBI, 8QMJ, 8QIZ, 8QLI and 8R43, respectively. Joint X-ray
+and neutron diffraction structures of PsAlg7C and PsAlg7C-pentaM
+generated in this study are deposited in the RCSB PDB with accession
+codes 9G98 and 9G99, respectively. Data ﬁles of the classical MD
+simulation and QM/MM OPES simulations generated in this study are
+deposited
+in
+Zenodo
+[https://doi.org/10.5281/zenodo.14536694].
+Other data are available from the corresponding authors upon
+request. Source data are provided with this paper.
+References
+1.
+Aarstad, O. A., Tøndervik, A., Sletta, H. & Skjåk-Bræk, G. Alginate
+sequencing: an analysis of block distribution in alginates using
+speciﬁc alginate degrading enzymes. Biomacromolecules 13,
+106–116 (2012).
+2.
+Kloareg, B. & Quatrano, R. S. Structure of the cell walls of marine
+algae and ecophysiological functions of the matrix poly-
+saccharides. Oceanogr. Mar. Biol. Annu. Rev. 26, 259–315 (1988).
+3.
+Ertesvåg, H. Alginate-modifying enzymes: biological roles and
+biotechnological uses. Front. Microbiol. 6, 523 (2015).
+Article
+https://doi.org/10.1038/s41467-025-56754-5
+Nature Communications|   (2025) 16:2670 
+12

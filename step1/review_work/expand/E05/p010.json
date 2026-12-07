@@ -1,0 +1,83 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 10,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p010.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b001 的 bbox 横跨 54.0–562.2 全页宽度、ro=0；其后 b002（x=54.0–299.1）占左栏，b003（x=317.0–562.1）与 b005（x=317.0–562.1）占右栏，b004 居中于右栏内（x=382.4–496.7，宽 114.3 pt）。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b001 是 FIG. 4 的图注，bbox 横跨全页宽、ro=0，列于页面顶部；该图自身的坐标轴与图例文字未进入 segment 列表。",
+   "b002 首行接续 p009 末句（p009 末段以 '…both the bias v(s) and the free energy differences' 结尾），不是本页文本缺失。",
+   "两栏版式：左栏 b002，右栏依次为 b003、b004（小节标题）、b005。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "supplement",
+    "pointer": "supplemental material (simulation details and free-energy convergence comparison)",
+    "segment_id": "doc_13b0ef8e9a95:p010:b005"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p010:b001",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注以 'FIG. 4.' 起，逐字给出 'TIP4P water'、'single-simulation thermodynamic integration' 以及面板 (a)(b) 的描述；文本连贯，无控制字符，无符号或数字缺失。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p010:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字保留 '∆F(s) = −log⟨Gσ(s(x), s)⟩u0'、'∆s = smax −smin'（减号为 U+2212）、'K = 1/σ2[32]' 与 'metadynamics[67]'；无控制字符，减号未丢失，仅下标/上标被压平。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p010:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏顶部两行，逐字为 'similar but complementary way to Ref. 68' 与 'as in Ref. 69'，接续 b002 末尾 '…a Gaussian mixture in a'；文本完整、无数学符号。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p010:b004",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "bbox 宽 114.3 pt（382.4–496.7）、水平居中于右栏 (317–562) 内，文本为短语 'Example: Double-well Model'，无数学符号，按小节标题判。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p010:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字保留 'σ0 ≈0.18'（≈ 为 U+2248）、'Fig. 5a'、'Fig. 5b'、'∆Fn(s)' 与 'well-tempered OPES'；无控制字符，数字与符号齐全。"
+  }
+ ]
+}

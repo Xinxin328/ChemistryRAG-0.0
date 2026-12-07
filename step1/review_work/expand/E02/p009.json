@@ -1,0 +1,210 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 9,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p009.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 x 39.7—294.9 自上而下依次是 Table 1（标题 b004 y 48.3—77.2、表头 b005、四行 b006—b009、表注 b010 y 164.3—212.6）、Table 2（标题 b011 y 245.1—274.1、表头 b012、三行 b013—b015、表注 b016 y 340.5—388.9）与正文 b000（y 423.9—560.6）、b001（y 573.4—744.0）；右栏 x 306.1—561.4 为正文 b002（y 48.9—121.5）与 b003（y 132.7—745.0）。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页两个表格（Table 1、Table 2）在 tables.jsonl 中没有任何记录（该文件 0 字节），无法校验行列结构与单元格归属，两表整表 hold。",
+   "Table 1 表头 b005 的标签被拆成多行（\"Martini 3 / Martini 3 / λPP=0.88 / A03ws / A99SB-disp\"），第二列标签跨行分裂，列归属有歧义。",
+   "Table 2 表头 b012 同样把 \"Martini 3 λPP=0.88\" 拆成两行；表体看起来是含对角线的下三角对称矩阵，但不经 tables.jsonl 无法确认。",
+   "b000 自上一页续排，句首 \"suggesting that the agreement is within the expected variation between force fields.\"。",
+   "左栏 b001 末句 \"...as the PMF\" 由右栏 b002 开头 \"profiles becomes repulsive...\" 续接；b003（Discussion 段）末句 \"...and there are systematic\" 悬置，续到下一页。"
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 1",
+    "segments": ["doc_0b7f41f5a422:p009:b005", "doc_0b7f41f5a422:p009:b006", "doc_0b7f41f5a422:p009:b007", "doc_0b7f41f5a422:p009:b008", "doc_0b7f41f5a422:p009:b009"],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 无本表条目（文件为空），无法给出完整行列；表头标签跨行分裂，列归属不能由文本层确定。"
+   },
+   {
+    "table_ref": "Table 2",
+    "segments": ["doc_0b7f41f5a422:p009:b012", "doc_0b7f41f5a422:p009:b013", "doc_0b7f41f5a422:p009:b014", "doc_0b7f41f5a422:p009:b015"],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 无本表条目；表头 \"Martini 3 λPP=0.88\" 被拆成两行，行列数只能从 segment 文本猜测，不足以批准。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "table_not_recorded",
+    "segments": ["doc_0b7f41f5a422:p009:b005", "doc_0b7f41f5a422:p009:b009", "doc_0b7f41f5a422:p009:b012", "doc_0b7f41f5a422:p009:b015"],
+    "finding": "Table 1 与 Table 2 在 corpus_v1 中没有 table 记录（tables.jsonl 为空、这些 segment 的 table_ids 均为空），单元格被当作 body_candidate 拆出，表格结构缺失。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Protein Ensemble Database PED00212",
+    "segment_id": "doc_0b7f41f5a422:p009:b016"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "表题逐字完整：\"Table 1 | Jensen-Shannon divergence based on Cα RMSD between α-synuclein ensembles from Martini simulations and atomistic simulations\"，Cα 符号保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b005",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "文本为表头标签 \"Martini 3 / Martini 3 / λPP=0.88 / A03ws / A99SB-disp\"，第二列标签被拆成两行；tables.jsonl 无本表记录，列数与列归属不能由本段文本确定，整表不可批。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b006",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "首行数值 \"0.0 / 0.043 / 0.049 / 0.065\" 逐字可读，但同行标签 \"Martini 3\" 与表头两列同名（两列都叫 Martini 3），列归属只能靠 bbox 猜测；tables.jsonl 无记录，整表 hold。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b007",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "本行文本 \"Martini 3 / λPP=0.88 / 0.0 / 0.039 / 0.040\" 把行标签拆成两行，值个数与首行不同（3 个 vs 4 个）；无 tables.jsonl 行列定义可对齐，整表 hold。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b008",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "本行 \"A03ws / 0.0 / 0.048\" 数值可读，但缺列位置信息，且无法确认是下三角还是缺格；tables.jsonl 无记录，整表 hold。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b009",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 1",
+   "basis": "本行只有 \"A99SB-disp / 0.0\" 两个字段，与其它行的单元格数不一致；无 tables.jsonl 记录判断是否留空，整表 hold。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b010",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "Table 1 表注逐字完整，含数值与软件名：\"20 μs simulation with the Amber03ws force field and a 73 μs simulation with the Amber99SB-disp force field\"、\"Encore56,57\"、\"DRES\"、\"ln(2) (~0.69)\"；\"Amber99SB- / disp\" 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b011",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "表题逐字完整：\"Table 2 | Jensen-Shannon divergence based on Cα RMSD between hnRNPA1 ensembles from Martini simulations and an integrative atomistic model\"。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b012",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 2",
+   "basis": "表头 \"Martini 3 / Martini 3 / λPP=0.88 / Expt. ensemble\" 把第二列标签拆成两行，实际列数不能由本段确定；tables.jsonl 无本表记录，整表 hold。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b013",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 2",
+   "basis": "首行 \"Martini 3 / 0.0 / 0.030 / 0.087\" 数值逐字可读，但列归属缺少 tables.jsonl 定义，无法确认哪个值对应 λPP=0.88 与 Expt. ensemble，整表 hold。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b014",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 2",
+   "basis": "本行把行标签 \"Martini 3 λPP=0.88\" 与数值 \"0.0 / 0.077\" 混在同一段，单元格边界不可靠；无 tables.jsonl 记录，整表 hold。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b015",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "Table 2",
+   "basis": "末行只有 \"Expt. ensemble / 0.0\"，单元格数与其它行不同，是否留空无法确认；tables.jsonl 无记录，整表 hold。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b016",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "Table 2 表注逐字完整，含出处标识：\"Ritsch et al.60\"、\"DEER, PRE, and SAXS\"、\"Protein Ensemble Database PED00212\"、\"Encore56,57\"、\"ln(2) (~0.69)\"；\"calcu- / lated\" 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "左栏正文完整，承接上一页 \"...than the atomistic simulations are to each other,\"；参数与术语逐字可读：\"λPP = 0.88\"、\"DEER\"、\"Table 2\"、\"electron- / electron resonance\"；\"pro- / tein\" 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "左栏末段含小标题 \"Protein self-association in the membrane\"；蛋白名与数值逐字可读：\"EphA1\"、\"ErbB1\"、\"RTK\"、\"FRET\"、\"~4 kJ/mol\"、\"ΔG\"、\"λPP = 0.88\"、\"λPW = 1.10\"；行末连字符 \"trans- / membrane\"、\"tyr- / osine\" 保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏短段完整，承接左栏 \"...as the PMF\"：\"profiles becomes repulsive for both proteins (Fig. 8). ...\" 到 \"...transmembrane protein systems.\"；\"λPP = 0.88\"、\"λPW = 1.10\" 逐字可读。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p009:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing", "sub_superscript_flattened", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏 Discussion 长段完整，止于 \"...(χ2r > 1 in most cases), and there are systematic\"；数值与名称可读：\"10%\"、\"12%\"、\"15 multidomain proteins\"、\"AlphaFold2\"、\"4–1 mapping\"、\"χ2r > 1\"；\"respectto\" 缺空格；行末连字符 \"expan- / ded\"、\"sui- / table\" 保留。"
+  }
+ ]
+}

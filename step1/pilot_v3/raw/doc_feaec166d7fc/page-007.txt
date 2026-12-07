@@ -1,0 +1,127 @@
+constructed
+here,
+with
+a
+meaningful
+physical
+observable,
+namely the polarization magnitude, in a series of 5 × 5 × 5 fully
+ﬂexible trajectories.
+Based on 2D maps as the one shown in Fig. 5, it is possible to
+cluster the MD trajectories and compute directly the temperature-
+dependent FES by calculating the relative concentration of the
+R-O-T-C phases in sufﬁciently long MD runs so that many reversible
+transitions can be sampled. In practice, we never ﬁnd more than
+two phases explored at each temperature. Fully ﬂexible MD runs of
+a BaTiO34 × 4 × 4 cell, each with a total simulation time up to 1.6 ns,
+between 10 and 250 K, allow us to compute the relative Gibbs free
+energy ΔGk;k0ðTÞ of the phase pair ðk; k0Þ at temperature T and
+the corresponding chemical potential difference Δμk;k0ðTÞ using
+the following equations:
+ΔGk;k0ðTÞ ¼ NkBT ln
+P
+tPkðtÞwðtÞ
+P
+tPk0 ðtÞwðtÞ
+Δμk;k0ðTÞ ¼ ΔGk;k0 ðTÞ
+N
+(1)
+where N = 320 is the number of atoms, w(t) is the weight of the
+t-th structure, Pk(t) is the probability that the t-th structure belongs
+to the phase k, and kB is the Boltzmann constant. For the O-T and
+T-C transition, unbiased MD simulations are used, i.e., with
+w(t) = 1, for every t. In the case of the R-O transition, w(t)
+represents the weight of the t-th structure computed via the
+iterative trajectory reweighting (ITRE) technique92, which is used
+to remove the time-dependent bias in the distribution of the
+microstates introduced by metadynamics.
+The estimates of the critical temperatures at ambient pressure
+are computed by linear ﬁts of the relative chemical potentials Δμ
+proﬁles, see Equation (1) and are reported for each pair of phases
+in Table 1. We note that our computed temperatures differ
+signiﬁcantly from the experimentally observed transition tem-
+peratures, 393 K (T-C), 278 K (O-T), and 183 K (R-O)2. This under-
+estimation of the critical temperatures, stemming from an
+underestimation of the free-energy barriers between the phases,
+could
+come,
+in
+principle,
+from
+a
+variety
+of
+mechanisms,
+particularly the neglect of long-range electrostatics (and conse-
+quently of the LO-TO splitting in the training-set structures), as
+well as the presence of ﬁnite-size effects that could stabilize the
+high-temperature disordered phases in the MD. In fact, a
+signiﬁcant size dependence of the ﬁnite-temperature properties
+of another perovskite, PbTiO3, has been reported in a recent ML-
+driven study by ref. 93.
+However, previous work based on effective Hamiltonian models
+already pointed out this same underestimation of the critical
+temperatures and connected them to a shortcoming of the
+underlying exchange-correlation functionals22,26, which can be
+compensated by rescaling the potential energy surface or introdu-
+cing an artiﬁcial negative pressure.
+To conﬁrm that pressure can signiﬁcantly affect the transition
+temperature, in Fig. 9, we investigate the sensitivity of the Curie
+temperature to negative pressure (p = −2 GPa) within our ML
+framework. We observe a shift of the Curie temperature that is
+increased by a signiﬁcant 82 K with respect to the ambient
+pressure estimate via NST simulations, while a very small variation
+in the lattice constant of the MD supercell (0.7% at 250 K) is seen
+in NpT. We note that the corresponding change in the volume
+(2.1%) is within the variation of calculated volumes of cubic BaTiO3
+with different DFT exchange-correlation functionals20. Further-
+more, experimental data94 on the elastic properties of BaTiO3
+show that the bulk modulus of BaTiO3 is in the range of ≈200 GPa,
+implying that the action of relatively high pressure would result in
+a small change in the cell volumes while completely modifying the
+free-energy landscape. This effect induces the Curie temperature
+shift. We note in this respect that the PBEsol functional that
+we used to compute energies and atomic forces of the training-set
+structures, predicts a slightly underestimated lattice constant
+−4.0 Åat 400 K from Car-Parrinello MD20 as compared to the
+experimental value of 4.012 Åof cubic BaTiO395. This is a
+minuscule underestimation that is, however, not negligible in
+the calculation of these tiny free-energy barriers. Moreover, we
+also rule out that the main source of discrepancy with the
+experimental
+transition
+temperatures
+might
+arise
+from
+an
+incorrect prediction of thermal expansion (see Supplementary
+Fig. 11), as previously shown in ref. 23, where the underestimation
+Table 1.
+Critical temperatures of the T-C, O-T, and R-O transition at
+ambient pressure. R2 represents the coefﬁcient of determination of
+best linear ﬁts of Δμ(T) across the coexistence regions, as shown in
+Fig. 6.
+phase transition
+Tc(K)
+R2
+T-C
+182.4 ± 0.7
+0.99
+O-T
+91.4 ± 0.5
+0.99
+R-O
+18.6 ± 0.4
+0.97
+Fig. 4
+Schematic of the ferroelectric transition. 2D sketch of the sequence of events marking the onset of a ferroelectric state starting from a
+perfect cubic conﬁguration.
+Fig. 5
+Phases of BaTiO3 in CV space. 2D contour plots of the two-
+component CV s = (s1, s2) plane across fully ﬂexible MD trajectories,
+highlighting the presence of the R-O-T-C clusters.
+L. Gigli et al.
+6
+npj Computational Materials (2022)  209 
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences

@@ -1,0 +1,30 @@
+{
+ "page": {
+  "doc_id": "doc_8e13fbc56035",
+  "pdf_page": 11,
+  "image": "step1/pilot_v3/review_images/doc_8e13fbc56035-p011.png",
+  "printed_page": 11,
+  "layout": "single_column",
+  "visual_anchor": "Nearly blank page: CC BY badge icon beside the 'Open Access' licence paragraph top left, then '© The Author(s) 2022'; rest of page empty",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Licence statement: Creative Commons Attribution 4.0 International License, URL http://creativecommons.org/licenses/by/4.0/ (b000); copyright line '© The Author(s) 2022' (b001)."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p011-01.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [
+   {"text": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License ... To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.", "segment_id": "doc_8e13fbc56035:p011:b000"},
+   {"text": "© The Author(s) 2022", "segment_id": "doc_8e13fbc56035:p011:b001"}
+  ],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_8e13fbc56035:p011:b000", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Open Access licence boilerplate matches crop: 'Creative Commons Attribution 4.0 International License', URL creativecommons.org/licenses/by/4.0/. Recorded in license_statements."},
+  {"segment_id": "doc_8e13fbc56035:p011:b001", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Copyright line '© The Author(s) 2022'; recorded in license_statements."}
+ ]
+}

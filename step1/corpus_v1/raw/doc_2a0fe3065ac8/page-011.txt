@@ -1,0 +1,194 @@
+an active research ﬁeld that has not yet fully matured, potentially
+offering further paths for improvement.
+While our development makes stable extended simulation time-
+scales accessible using modern MLFF modeling paradigms, future
+work remains to be done in order to bring the applicability of MLFFs
+even closer to that of conventional classical FFs. Various encouraging
+avenues in that direction are currently emerging: In the current design,
+the EV are only deﬁned in terms of two-body interactions. Recent
+results suggest that accuracy can be further improved by incorporat-
+ing atomic cluster expansions into the MP step52,76–78. At the same time,
+this may help reduce the number of MP steps which in turn decreases
+the computational complexity of the model.
+Another yet open discussion is the appropriate treatment of global
+effects.
+Promising
+steps
+have
+been
+taken
+by
+using
+low-rank
+approximations24,79, trainable Ewald summation80 or by learning long-
+range corrections in a physically inspired way17,24,81–87. Approaches of the
+latter type are of particular importance when extrapolation to larger
+systems is required. Although equivariant models can improve the
+extrapolation capabilities for local interactions, this does not hold for
+interactions that go beyond the length scales present in the training
+data or beyond the effective cutoff of the model. Since the aforemen-
+tioned methods rely on local properties such as partial charges17,24,83,84,
+electronegativities85 or Hirshfeld volumes81,82 they can be seamlessly
+integrated into our method by learning a corresponding local
+descriptor in the invariant feature branch of the SO3KRATES architecture.
+Future work will, therefore, focus on the incorporation of many-
+body expansions, global effects, and long-range interactions into the
+EV formalism and aim to further increase computational efﬁciency to
+ultimately bridge MD timescales at high accuracy.
+Methods
+Features and Euclidean variables (EV)
+Per-atom feature representations are initialized based on the atomic
+number zi using an embedding function
+f i = f embðziÞ,
+ð10Þ
+which maps the atomic number into the F dimensional feature
+space f emb : N + 7!RF.
+For a given degree l and order m, the EV are deﬁned as
+xilm =
+1
+hN i
+X
+j2N ðiÞ
+ϕrcutðrijÞ  Y l
+mð^rijÞ,
+ð11Þ
+where the output of Y l
+mð^rijÞ is modulated with a distance dependent
+cutoff function which ensures a smooth PES when atoms leave or enter
+the cutoff sphere. Alternatively, the EV can be initialized with all zeros,
+such that they are “initialized" in the ﬁrst attention update (16). The
+aggregation is re-scaled by the average number of neighbors over the
+whole training data set hN i, which helps stabilize network training. By
+collecting all degrees and orders up to lmax within one vector
+xi = xi00,xi11, . . . ,xilmaxlmax
+h
+i
+,
+ð12Þ
+one obtains an equivariant per-atom representation of dimension
+ðlmax + 1Þ2 which transforms according to the corresponding Wigner-D
+matrices.
+SO(3) Convolution Invariants
+The convolution output for degree L and order M on the difference
+vector xij= xj −xi can be written as
+xLM
+ij
+=
+X
+l1l2m1m2
+Cm1m2M
+l1l2L
+xl1m1
+ij
+xl2m2
+ij
+ð13Þ
+where Cm1m2M
+l1l2L
+are the Clebsch-Gordan coefﬁcients. Considering the
+projection on the zeroth degree L = M = 0
+x00
+ij =
+X
+l1
+X
+m1
+Cm1m10
+l1l10
+xl1m1
+ij
+xl1m1
+ij
+|ﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄ{zﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄﬄ}
+Llmax
+l = 0 xij,l!0
+,
+ð14Þ
+one can make use of the fact that Cm1m2M
+l1l2L
+is valid for ∣l1 −l2∣≤L ≤l1 + l2
+and M = m1+ m2, which corresponds to having nonzero values along
+the diagonal only (Fig. 2). Thus, evaluating Llmax
+l = 0xij,l!0 requires to take
+per-degree traces of length (2l + 1) and can be computed efﬁciently
+in Oðl2
+maxÞ.
+Euclidean transformer block (ECTBLOCK) and Euclidean
+self-attention
+Given input features, EV and pairwise distance vectors the Euclidean
+attention block returns attended features and EV as
+f ATT
+i
+= f i +
+X
+j2N ðiÞ
+ϕrcutðrijÞ  αij  f j ,
+ð15Þ
+and
+xATT
+ilm = xilm +
+X
+j2N ðiÞ
+ϕrcutðrijÞ  αijl  Y m
+l ð^rijÞ,
+ð16Þ
+with a cosine cutoff function
+ϕrcutðrijÞ = 1
+2
+cos πrij
+rcut
+
+
++ 1
+
+
+,
+ð17Þ
+which guarantees that pairwise interactions (attention coefﬁcients)
+smoothly decay to zero when atoms enter or leave the cutoff radius
+rcut. Eqs. (15) and Eq. (16) from above involve attention coefﬁcients
+which are constructed from an equivariant attention operation (next
+paragraphs).
+Attention coefﬁcients are calculated as
+αij = α f i,f j,g1,...KðrijÞ,lmax
+l = 0xij,l!0
+
+
+,
+ð18Þ
+where xij  xj  xi 2 Rðlmax + 1Þ2
+is a relative, higher order geometric
+shift between neighborhoods. The function Llmax
+l = 0xij,l!0 contracts
+each degree in xij to the zeroth degree which results in lmax + 1 invariant
+scalars (Eq. (14)). The function g expands interatomic distances in K
+radial basis functions (RBFs)
+gkðrijÞ = exp γðexpðrijÞ  μkÞ2
+
+
+,
+ð19Þ
+where μk is the center of the k-th basis function and γ is a function of K
+and rcut
+17.
+Based on the output of the contraction function and the RBFs we
+construct an F-dimensional ﬁlter vector as
+w = MLP½F=4,FðuÞ + MLP½F,FðgÞ,
+ð20Þ
+where MLP½F1,...,FL denotes a multi layer perceptron network with L
+layers, layer dimension Fi and SILU non-linearity. The ﬁrst MLP acting on
+u has a reduced dimension in the ﬁrst hidden layer (since the
+dimension of u itself is only lmax + 1).
+Attention coefﬁcients are then calculated using dot-product
+attention as
+αij =
+1ﬃﬃﬃ
+F
+p
+qT
+i ðwij  kjÞ,
+ð21Þ
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+11

@@ -1,0 +1,146 @@
+requires simulation durations at the same order of magnitude to
+observe a converged distribution of the ROG. Thus, the MLFF must be
+robust enough to yield stable dynamics for hundreds of nanoseconds
+while being computationally efﬁcient at the same time.
+Here we showcase the potential of the proposed SO3KRATES model
+for such applications by using it to calculate a converged distribution
+of the ROG for Ac-Ala3-NHMe from 100 ns long MD simulations at
+300 K (Fig. 5b). With a time step of 0.5 fs such a simulation requires
+200M force evaluations. The SO3KRATES model enables us to perform
+such simulations within 5 days on a single A100 GPU. By analyzing the
+ROG distribution as a function of simulation time (different colors in
+Fig. 5b) we ﬁnd such timescales to be necessary for convergence. We
+ﬁnd characteristic peaks in the distribution, which correspond to the
+folded and unfolded conformation, respectively. Details on the MD
+simulation can be found in the “Methods” section.
+Generalization to larger peptides
+Generalization to larger structures and unknown conformations is an
+inevitable requirement for scaling MLFFs to realistic simulations in
+biochemistry. Here, we showcase that by only using 1k training points
+of a small peptide (42 atoms), SO3KRATES can generalize to much larger
+peptides (151 atoms) without the need of any additional training data.
+Despite the locality of the model, we observe folding into a helical
+structure, illustrating the extrapolation capabilities of the learned
+representations to larger structures.
+We use the same model as for the ROG experiment from section II
+D. As already illustrated, the obtained model is able to perform long
+and stable dynamics for the structure it has been trained on. To further
+increase the complexity of the task, we use the model without any
+modiﬁcation to investigate the dynamics of Ala15, starting from the
+extended structure (most left structure in Fig. 5c). Our analysis of
+the end-to-end distance between the carbonyl carbon of the ﬁrst
+residue and the last residue (green spheres in Fig. 5c) reveals that the
+peptide rapidly folds into the secondary, helical structure (most right
+structure in Fig. 5c). A comparison to the end-to-end distance in
+Ac-Ala3-NHMe (dashed horizontal line) reveals the generalization
+capabilities of SO3KRATES towards conformational changes on length-
+scales that go beyond the ones present in the training data (gray
+dashed line in Fig. 5c).
+Power spectra
+Power spectra of the atom velocities are an important tool to relate MD
+simulations to real world experimental data. They are calculated as the
+Fourier transform of the velocity auto-correlation function for systems
+ranging from small peptides up to host-guest systems and nanos-
+tructures. To achieve a correct description for such systems, the model
+must describe both covalent and non-covalent bonding correctly. For
+the largest structure with 370 atoms, 5M MD steps with SO3KRATES takes
+20 h simulation time ( ~15 ms per step).
+We train an individual model for each structure in the MD22 data
+set and compare it to the SGDML model (Table 3). A comparison of
+training time to other neural network architectures is given in the
+“Methods” section IV I. To that end, we decided to train the model on
+two different sets of training data sizes: (A) On structure depended
+sizes (600 to 8k) as reported in61, and (B) on structure independent
+sizes of 1k training points per structure. Since some settings might
+require accurate predictions when trained on a smaller number of
+training data points, we chose to include setting (B) into our analysis.
+The approximation accuracies achievable with SO3KRATES compare
+favorably to the ones that have been observed with the SGDML
+model35,61 (Table 3). Even for setting (B) the force errors on the test set
+are below 1 kcal mol−1 Å−1. We use the SO3KRATES FF to run 1 ns long MD
+simulations, from which we calculate the power spectra, enabling a
+comparison to experimental data from IR spectroscopy. Although the
+frequencies in these systems do not require such simulation lengths,
+we chose them to illustrate computational feasibility as well as simu-
+lation stability. We start by analyzing two supra-molecular structures in
+form of a host-guest system and a small nanomaterial. The former play
+an important role for a wide range of systems in chemistry and
+biology26,62, whereas the latter offer promises for the design of mate-
+rials with so far unprecedented properties63. Here, we investigate the
+applicability of the SO3KRATES FF to such structures on the example of
+the buckyball catcher and the double walled nanotube (Fig. 6a).
+For both systems under investigation, one ﬁnds notable peaks for
+C-C vibrations (500 cm−1 and 1500 cm−1), C-H bending ( ~900 cm−1) and
+for high frequency C-H stretching ( ~3000 cm−1). Both systems exhibit
+covalent and non-covalent interactions62,64, where e.g., van-der-Waals
+interactions hold the inner tube within the outer one. Although small in
+magnitude, we ﬁnd the MLFF to yield a correct description for both
+interaction classes, such that the largest degree of freedom for the
+double walled nanotube corresponds to the rotation of the tubes w. r.
+t. each other, in line with the ﬁndings from61.
+For DHA, we further analyze the evolution of the power spectrum
+with temperature and ﬁnd non-trivial shifts in the spectrum hinting
+towards the capability of the model to learn non-harmonic contribu-
+tions of the PES (6b). As pointed out in65, FFs that only rely on (learn)
+harmonic bond and angle approximations fail to predict changing
+population or temperature shifts in the middle to high frequency
+regime. To further showcase the anharmonicity of the spectra
+obtained with SO3KRATES, we ﬁrst identify the global minimum of DHA
+(using the minima hopping results from section II G). For the found
+conformation, we calculate harmonic frequencies as well as the zero
+point energy (ZPE) from harmonic approximation. The ZPE is
+12.979 eV, which corresponds to a temperature of roughly 930 K. We
+ﬁnd that our method yields stable dynamics, even though the simu-
+lation temperature is almost twice as high as the one used for gen-
+erating the training data (500 K). The emergence of non-trivial shifts
+between the spectra from the NVE (blue curve) with the harmonic
+frequencies (dashed red lines) illustrates the non-trivial anharmonicity
+that our proposed method is able to model. Similar results are
+obtained for Ac-Ala3-NHMe (Supplementary Fig. 2).
+Potential energy surface topology
+The accurate description of conformational changes remains one of the
+hardest challenges in molecular biophysics. Every conformation is
+associated with a local minimum on the PES, and the count of these
+minima
+increases
+exponentially
+with
+system
+size.
+This
+limits
+the applicability of ab-initio methods or computationally expensive
+MLFFs, since even the sampling of sub-regions of the PES involves the
+calculation
+of
+thousands
+to
+millions
+of
+equilibrium
+structures.
+Here, we explore 10k minima for two small bio-molecules, which
+requires
+~30M FF evaluations per simulation. This analysis would
+require more than a year with DFT and more than a month with previous
+equivariant architectures, whereas we are able to perform it in ~2 days.
+We employ the minima hopping algorithm46, which explores the
+PES based on short MD simulations (escapes) that are followed by
+structure relaxations. The MD temperature is determined dynamically,
+based on the history of minima already found. In that way low energy
+regions are explored and high energy (temperature) barriers can be
+crossed as soon as no new minima are found. This necessitates a fast
+MLFF, since each escape and structure relaxation process consists of
+up to a few thousands of steps.At the same time, the adaptive nature of
+the MD temperature, can result in temperatures larger than the
+training temperature (Supplementary Fig. 9a) which requires stability
+towards out-of-distribution geometries.
+We start by exploring the PES of DHA and analyze the minima that
+are visited during the optimization (Fig. 6c). We ﬁnd many minima
+close in energy that are associated with different foldings of the carbon
+chain due to van-der-Waals interactions. This is in contrast to the
+minimum energies found for other chainlike molecules such as
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+8

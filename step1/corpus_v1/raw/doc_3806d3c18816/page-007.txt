@@ -1,0 +1,36 @@
+properties. Stanene can be synthesized by molecular beam epitaxy [44] and has been shown
+to have topologically protected states in the band gap [45].
+Moreover, tri-layer stanene
+is a superconductor [46]. As a demonstration of our methodology, here we want to focus
+on the less studied aspects of thermodynamic stability and phase transition mechanisms of
+free standing stanene. We note that a substrate is currently always used in the growth of
+stanene monolayers, and the interaction between the monolayer and the substrate will be
+investigated in a future work. By studying the intrinsic thermodynamics properties of the
+free-standing stanene, we are able to examine its stability and decomposition timescales as
+a function of temperature, which are relevant for device engineering.
+Despite the intense interest, capability is still lacking for accurate modeling of thermo-
+dynamic properties and phase stability of stanene, and most other 2D materials, for which
+∼nm scale supercells are required. Such simulations are beyond the ability of DFT, and to
+the best of our knowledge, the only published classical force ﬁeld for stanene is a bond-order
+potential (BOP) [41]. Our focus is on developing an accurate potential to model the 2D
+melting process, which is a notoriously diﬃcult problem to tackle with existing classical force
+ﬁelds. In fact, describing the melting mechanism of a 2D material is a highly non-trivial
+problem, since it can be characterized by speciﬁc behaviors such as defect formation and
+nucleation. For example, the melting of graphene is thought to occur in a temperature range
+between 4000K and 6000K [47–49], and seems to be characterized by the formation of defects,
+while above 6000K the structure melts directly into a totally disordered conﬁguration. Since
+bulk tin melts at a much lower temperature (∼500K) than graphite (∼4300K), we expect
+that stanene will transform at a relatively low temperature. However, little is known about
+its melting mechanism and transition temperature. The MGP method is uniquely suited
+to describe the transformation processes, as it is scalable to large systems and capable of
+accurately describing any conﬁguration that is suﬃciently close to the training data.
+To train the force ﬁeld for stanene, we start by training the MGP BFF using the BAL
+loop on a small system size, and gradually increase the size of the simulation, iteratively
+improving upon the force ﬁeld developed for the smaller size.
+The DFT settings and the hyperparameters of GP are shown in Supplementary Table
+1.
+The parameters of MGP model are shown in Supplementary Table 2.
+The atomic
+conﬁgurations are plotted by OVITO [50].
+The ﬁrst iteration of training is started with a 4 × 4 × 1 supercell of stanene (32 atoms in
+7

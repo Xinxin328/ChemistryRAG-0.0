@@ -1,0 +1,14 @@
+{
+  "software": "GPUMD",
+  "version": "latest",
+  "base_url": "https://gpumd.org/gpumd/",
+  "source": "GPUMD documentation; ensemble and output parameter pages split at h2/h3",
+  "licence": "GPL-3.0 for GPUMD; documentation pages state no separate licence",
+  "terms_url": "https://gpumd.org/",
+  "pages": [
+    {"page_id": "010_input_files", "url": "https://gpumd.org/gpumd/input_files/index.html", "split": "headings", "note": "run.in, model.xyz, Nep input files"},
+    {"page_id": "020_ensemble", "url": "https://gpumd.org/gpumd/input_parameters/ensemble.html", "split": "headings", "note": "ensemble command"},
+    {"page_id": "030_ensemble_standard", "url": "https://gpumd.org/gpumd/input_parameters/ensemble_standard.html", "split": "headings", "note": "NVT/NPT standard ensembles"},
+    {"page_id": "040_dump_thermo", "url": "https://gpumd.org/gpumd/input_parameters/dump_thermo.html", "split": "headings", "note": "thermodynamic output"}
+  ]
+}

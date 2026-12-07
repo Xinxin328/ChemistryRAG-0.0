@@ -1,0 +1,612 @@
+{
+ "summary": {
+  "n": 30,
+  "numeric": {
+   "n": 30,
+   "verdicts": {
+    "correct": 25,
+    "wrong": 4,
+    "partial": 1
+   }
+  }
+ },
+ "items": [
+  {
+   "qa_id": "qa_dev_001",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_04a51f65cf76"
+   ],
+   "question": "In the AlphaFold-Metainference study, what cut-off distance limits the inter-residue distances predicted by AlphaFold?",
+   "verdict": "correct",
+   "detail": [
+    21.84,
+    4.0,
+    51.0,
+    65.0,
+    76.0,
+    2.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The cut-off distance is **21.84 Å**, so the AlphaFold-predicted inter-residue distance distributions stop at this value [seg:doc_04a51f65cf76:p002:b006,doc_04a51f65cf76:p002:b007]. AlphaFold’s distance bins cover **2.15625 to 21.84375 Å**, with the last bin also including distances longer than 21.84375 Å [seg:doc_04a51f65cf76:p005:b001].",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_002",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_04a51f65cf76"
+   ],
+   "question": "AlphaFold-Metainference 研究一共对多少个蛋白生成了结构系综（高度无序蛋白组与部分无序蛋白组之和）？",
+   "verdict": "correct",
+   "detail": [
+    11.0,
+    4.0,
+    51.0,
+    65.0,
+    76.0,
+    7.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "高度无序蛋白组为 11 个蛋白 [seg:doc_04a51f65cf76:p007:b007]，部分无序蛋白组为 6 个蛋白 [seg:doc_04a51f65cf76:p007:b007]，合计 17 个蛋白 [seg:doc_04a51f65cf76:p007:b007]。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_004",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_0b7f41f5a422"
+   ],
+   "question": "作者把 Martini 3 中所有蛋白珠之间的 Lennard-Jones 势阱深 ε 乘以统一因子 λ_PP 时，选出并与蛋白-水缩放（λ_PW = 1.10）效果相当的 λ_PP 值是多少？",
+   "verdict": "correct",
+   "detail": [
+    0.88,
+    1.1,
+    0.0,
+    7.0,
+    41.0,
+    5.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "作者选出的 λ_PP 值为 0.88，并指出该蛋白-蛋白缩放在改善与实验数据一致性方面与 λ_PW = 1.10 的蛋白-水缩放效果相当 [seg:doc_0b7f41f5a422:p003:b001]。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_005",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_0b7f41f5a422"
+   ],
+   "question": "The Methods state that production simulations were run for 100 μs with a 20 fs time step. How many MD integration steps does that correspond to?",
+   "verdict": "correct",
+   "detail": [
+    100.0,
+    20.0,
+    0.0,
+    7.0,
+    41.0,
+    5.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The stated 100 μs production run at a 20 fs time step [seg=doc_0b7f41f5a422:p012:b012] corresponds to **5,000,000,000 MD integration steps** (5 × 10⁹ steps).",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_010",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_2a0fe3065ac8"
+   ],
+   "question": "Methods 中所有 SO3KRATES 模型固定使用的截断半径 r_cut 是多少？",
+   "verdict": "wrong",
+   "detail": "refused",
+   "refused": true,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": null,
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_011",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_2a0fe3065ac8"
+   ],
+   "question": "In the minima-hopping exploration of the Ac-Ala3-NHMe potential energy surface, what was the largest observed energy difference between visited minima?",
+   "verdict": "correct",
+   "detail": [
+    0.57,
+    2.0,
+    0.0,
+    3065.0,
+    8.0,
+    10.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The largest observed energy difference between visited minima was 0.57 eV [seg:doc_2a0fe3065ac8:p010:b000].",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_013",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_2cfa1cc47f52"
+   ],
+   "question": "What plane-wave cutoff (and relative cutoff) was used for the reference DFT calculations in cp2k?",
+   "verdict": "correct",
+   "detail": [
+    2.0,
+    600.0,
+    20.0,
+    2.0,
+    1.0,
+    47.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The reference DFT calculations performed with cp2k used a plane-wave cutoff of 600 Ry and a relative cutoff of 20 Ry [seg:doc_2cfa1cc47f52:p009:b003][seg:doc_2cfa1cc47f52:p009:b002].",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_014",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_2cfa1cc47f52"
+   ],
+   "question": "对正向与反向电场扫描的加权平均数据做线性拟合，作者得到的液态水相对介电常数 ε_r 是多少？",
+   "verdict": "correct",
+   "detail": [
+    79.3,
+    2.2,
+    2.0,
+    0.99,
+    2.0,
+    1.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "作者对正向与反向电场扫描的加权平均数据做线性拟合，得到的液态水相对介电常数为 **ε_r = 79.3 ± 2.2**（R² = 0.99）[seg:doc_2cfa1cc47f52:p005:b005]。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_018",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_315048085506"
+   ],
+   "question": "In the QM/MM MD simulations of the beta-elimination reaction catalyzed by PsAlg7A, how many atoms were included in the QM region?",
+   "verdict": "partial",
+   "detail": [
+    112.0,
+    315048085506.0,
+    12.0,
+    1.0,
+    112.0,
+    315048085506.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "QM 区域包含 112 个原子 [seg:doc_315048085506:p012:b001]。同一结果也在结果部分报告为 112 个原子 [seg:doc_315048085506:p007:b004]。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_019",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_315048085506"
+   ],
+   "question": "At what resolution were the neutron diffraction structures of PsAlg7C, before and after soaking with PentaM, determined?",
+   "verdict": "correct",
+   "detail": [
+    7.0,
+    2.15,
+    315048085506.0,
+    6.0,
+    3.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The neutron diffraction structures of PsAlg7C before and after soaking with PentaM were determined at 2.15 Å resolution [seg:doc_315048085506:p006:b003].",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_021",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_618654a6094b"
+   ],
+   "question": "How many landmarks were selected as training data to generate the MRSE embeddings for the alanine dipeptide system?",
+   "verdict": "wrong",
+   "detail": "refused",
+   "refused": true,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": null,
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_022",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_618654a6094b"
+   ],
+   "question": "How long was the well-tempered metadynamics (WT-MetaD) simulation run for the alanine tetrapeptide system?",
+   "verdict": "wrong",
+   "detail": "refused",
+   "refused": true,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": null,
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_024",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_777432b5efaa"
+   ],
+   "question": "How many structures does the final SCAN+D3(BJ) training database for the general BAS zeolite neural network potentials contain?",
+   "verdict": "correct",
+   "detail": [
+    3.0,
+    248439.0,
+    777432.0,
+    5.0,
+    3.0,
+    2.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The final SCAN+D3(BJ) training database contains 248,439 structures [seg:doc_777432b5efaa:p003:b002].",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_025",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_777432b5efaa"
+   ],
+   "question": "What plane-wave energy cutoff was used for the DFT calculations performed at constant volume?",
+   "verdict": "correct",
+   "detail": [
+    400.0,
+    777432.0,
+    5.0,
+    10.0,
+    4.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The plane-wave energy cutoff used for DFT calculations at constant volume was 400 eV [seg:doc_777432b5efaa:p010:b004].",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_027",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_b7cf3959b951"
+   ],
+   "question": "What is the self-diffusion coefficient Ds of H2 in Al-soc-MOF-1d at 77 K?",
+   "verdict": "correct",
+   "detail": [
+    1.5000000000000002e-09,
+    -1.0,
+    77.0,
+    1.5,
+    10.0,
+    -9.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The self-diffusion coefficient \\(D_s\\) of H₂ in Al-soc-MOF-1d at 77 K is \\(1.5 \\times 10^{-9}\\ \\mathrm{m^2\\,s^{-1}}\\) [seg:doc_b7cf3959b951:p006:b001,doc_b7cf3959b951:p006:b002].",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_028",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_b7cf3959b951"
+   ],
+   "question": "What is the DFT-derived binding energy of H2 in Al-soc-MOF-1d?",
+   "verdict": "correct",
+   "detail": [
+    2.0,
+    -1.0,
+    -7.1,
+    -1.0,
+    2.0,
+    -1.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The DFT-derived H2 binding energy in Al-soc-MOF-1d is −7.1 kJ mol−1, based on the DFT-geometry optimized H2@Al-soc-MOF-1d structure at 0 K [seg:doc_b7cf3959b951:p004:b004,doc_b7cf3959b951:p004:b005].",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_030",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_7ed5f0ce8489"
+   ],
+   "question": "What kinetic-energy cutoff was used for the plane-wave expansion of the Kohn–Sham wavefunctions in the pyrite FeS2 and Fe(II) molecular-complex calculations?",
+   "verdict": "correct",
+   "detail": [
+    90.0,
+    1080.0,
+    7.0,
+    5.0,
+    0.0,
+    8489.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The plane-wave expansion of the Kohn–Sham wavefunctions used a kinetic-energy cutoff of 90 Ry for pyrite FeS₂ and the Fe(II) molecular complexes, with a charge-density cutoff of 1080 Ry [seg:doc_7ed5f0ce8489:p017:b003].",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_031",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_7ed5f0ce8489"
+   ],
+   "question": "Applying DFPT to the PBE ground state of FeS2 yields what Hubbard U value for FeS2?",
+   "verdict": "correct",
+   "detail": [
+    2.0,
+    7.37,
+    7.0,
+    5.0,
+    0.0,
+    8489.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "Applying DFPT to the PBE ground state of FeS2 yields a Hubbard U value of 7.37 eV [seg:doc_7ed5f0ce8489:p024:b017].",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_035",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_d23e7f8ece71"
+   ],
+   "question": "ShiftML2 对 13 个分子固体的 1H 化学位移预测值与该实验基准集比较，得到的 RMSE 是多少？",
+   "verdict": "correct",
+   "detail": [
+    2.0,
+    13.0,
+    1.0,
+    0.47,
+    230000000.0,
+    8.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "ShiftML2 对 13 个分子固体的 1H 化学位移预测值与该实验基准集比较，得到的 RMSE 为 0.47 ppm [seg:doc_d23e7f8ece71:p001:b004]。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_036",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_d23e7f8ece71"
+   ],
+   "question": "ShiftML2 在 AZD5718 晶体结构 MD 轨迹快照上相对 DFT 计算的 1H shielding 的平均 RMSE 是多少？",
+   "verdict": "correct",
+   "detail": [
+    5718.0,
+    2.0,
+    0.58,
+    230000000.0,
+    8.0,
+    71.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "AZD5718 晶体结构 MD 轨迹快照上，ShiftML2 相对 DFT 计算的 ¹H shielding 的平均 RMSE 为 **0.58 ppm** [seg:doc_d23e7f8ece71:p005:b000]。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_041",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_e4345168e5cb"
+   ],
+   "question": "在 apo 形式的 PTP1B 中，NMR 实验测得的 WPD-loop 关闭速率常数 kclosed 是多少？",
+   "verdict": "correct",
+   "detail": [
+    1.0,
+    22.0,
+    434516800000.0,
+    2.0,
+    1.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "在 apo 形式的 PTP1B 中，NMR 实验测得的 WPD-loop 关闭速率常数 k_closed 为 22 s⁻¹。[seg:doc_e4345168e5cb:p002:b001]",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_042",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_e4345168e5cb"
+   ],
+   "question": "在闭环形式的 PTP1B X 射线结构中，稳定 II 型 β-turn 的 Pro180 羰基 O 与 Gly183 NH 之间的 N–O 距离是多少？",
+   "verdict": "correct",
+   "detail": [
+    1.0,
+    180.0,
+    183.0,
+    2.68,
+    434516800000.0,
+    3.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "在闭环形式的 PTP1B X 射线结构中，Pro180 羰基 O 与 Gly183 NH 之间的 N–O 距离为 2.68 Å [seg:doc_e4345168e5cb:p003:b002]。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_044",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_f893717d17f7"
+   ],
+   "question": "At what accelerating voltage were the cryo-EM images of the FFA2–Gi and FFA2-BRIL complexes acquired?",
+   "verdict": "correct",
+   "detail": [
+    2.0,
+    300.0,
+    893717.0,
+    17.0,
+    7.0,
+    11.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "未找到支持证据：FFA2–Gi 的图像采集电压为 300 kV [seg:doc_f893717d17f7:p011:b007]，但证据中未给出 FFA2-BRIL 的加速电压；FFA2-BRIL 采集段落 [seg:doc_f893717d17f7:p011:b008] 在电压信息前截断。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_045",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_f893717d17f7"
+   ],
+   "question": "FFA2–Gi 复合物 cryo-EM 数据采集时，super-resolution 模式下的像素尺寸（pixel size）是多少？",
+   "verdict": "correct",
+   "detail": [
+    2.0,
+    0.83,
+    893717.0,
+    17.0,
+    7.0,
+    11.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "FFA2–Gi 复合物的 cryo-EM 数据在 super-resolution 模式下采集，像素尺寸为 0.83 Å [seg:doc_f893717d17f7:p011:b007]。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_052",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_f5e538c35463"
+   ],
+   "question": "在 ZnZrOx 体系的 DFT 计算中，用于扩展价电子的平面波基组动能截断能（kinetic cut-off energy）是多少？",
+   "verdict": "correct",
+   "detail": [
+    500.0,
+    Infinity,
+    35463.0,
+    12.0,
+    19.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "在 ZnZrOx 体系的 DFT 计算中，价电子由平面波基组扩展，其动能截断能为 500 eV [seg:doc_f5e538c35463:p012:b019]。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_053",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_f5e538c35463"
+   ],
+   "question": "在 Cu-ZnZrOx 的 DFT 模型中，单个 Cu 原子掺入纯 ZrO2（Cu@ZrOx）的相对能量 ΔE 是多少？",
+   "verdict": "correct",
+   "detail": [
+    1.86,
+    Infinity,
+    35463.0,
+    5.0,
+    1.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "Cu@ZrOx 的相对能量为 ΔE = 1.86 eV [seg=doc_f5e538c35463:p005:b001]。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_055",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_a3ea5a9695dd"
+   ],
+   "question": "均相 Co 催化 1-己烯氢甲酰化条件筛选中，最优反应温度是多少？",
+   "verdict": "correct",
+   "detail": [
+    100.0,
+    3.0,
+    5.0,
+    9695.0,
+    2.0,
+    3.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "最优反应温度为 100 °C [seg:doc_a3ea5a9695dd:p002:b003]。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_056",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_a3ea5a9695dd"
+   ],
+   "question": "In the homogeneous Co-catalysed hydroformylation of 1-hexene, what conversion was obtained at 19 bar syngas, the condition that gave 66% branched selectivity?",
+   "verdict": "correct",
+   "detail": [
+    19.0,
+    1.0,
+    15.0,
+    66.0,
+    3.0,
+    5.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "At 19 bar syngas, the homogeneous Co-catalysed hydroformylation of 1-hexene gave 15% conversion with 66% selectivity toward branched products [seg:doc_a3ea5a9695dd:p002:b003].",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_064",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_feaec166d7fc"
+   ],
+   "question": "按 Table 1，环境压力下 BaTiO3 四方—立方（T-C）相变的临界温度是多少 K？",
+   "verdict": "correct",
+   "detail": [
+    182.4,
+    166.0,
+    7.0,
+    9.0,
+    6.0,
+    182.4
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "环境压力下 BaTiO₃ 的四方—立方（T-C）相变临界温度为 182.4 K [seg:doc_feaec166d7fc:p009:b006]；环境压力估计给出为 (182.4 ± 0.7) K [seg:doc_feaec166d7fc:p011:b004]。",
+   "n_evidence": 10
+  },
+  {
+   "qa_id": "qa_dev_065",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_feaec166d7fc"
+   ],
+   "question": "What molecular-dynamics timestep was used in the ML-MD simulations of BaTiO3?",
+   "verdict": "wrong",
+   "detail": "refused",
+   "refused": true,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": null,
+   "n_evidence": 10
+  }
+ ]
+}

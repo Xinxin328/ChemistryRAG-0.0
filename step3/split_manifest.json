@@ -1,0 +1,30 @@
+{
+  "questions_file": "step3/questions.jsonl",
+  "questions_file_sha256": "841d0a46301f046f4f9968cb8d2e6f9007b8fc08f7f4f521070b88e8aa4c736d",
+  "test_set_sha256": "f996a1691406e9f9330a19de8dc89e497bb481eae3739e96fbada1b735f49502",
+  "test_set_size": 20,
+  "test_question_ids": [
+    "s3_test_001",
+    "s3_test_002",
+    "s3_test_003",
+    "s3_test_004",
+    "s3_test_005",
+    "s3_test_006",
+    "s3_test_007",
+    "s3_test_008",
+    "s3_test_009",
+    "s3_test_010",
+    "s3_test_011",
+    "s3_test_012",
+    "s3_test_013",
+    "s3_test_014",
+    "s3_test_015",
+    "s3_test_016",
+    "s3_test_017",
+    "s3_test_018",
+    "s3_test_019",
+    "s3_test_020"
+  ],
+  "frozen_on": "2026-11-13",
+  "rule": "Test rows are frozen for Step 3B/3C. If a test failure leads to a configuration change, the test set becomes development data and a new held-out test set must be authored."
+}

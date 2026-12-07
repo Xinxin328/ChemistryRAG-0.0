@@ -1,0 +1,136 @@
+position 6.48 proposed to contribute to activation in class A GPCRs—
+preventing direct interaction between the ligand and the toggle switch
+involved in receptor activation. Therefore, as observed in FFA2
+(Fig. 6a–h), receptors in this group would be activated not through
+direct ligand–toggle switch interaction but through more complex
+sequential conformational changes.
+Intriguingly, our comparative analysis reveals that 18 of the 30
+receptors possess signiﬁcantly deeper binding pockets compared to
+those in the polar-in group (Supplementary Fig. 8b). In the polar-out
+group, the hydrophobic carbon chain, rather than the hydrophilic
+head, binds deep within the pocket (Supplementary Fig. 8b), and the
+average distance between the ligand and the toggle switch is con-
+sistently shorter (4.6 ± 1.6 Å). Moreover, several studies37,38 suggest
+that GPCRs in this group, such as S1P1 and FFA4, are activated through
+direct interactions between the ligand and the toggle switch. Thus, the
+ligand recognition and receptor activation mechanisms may be sig-
+niﬁcantly different between the polar-in and polar-out groups. Overall,
+while further studies are clearly needed, our analysis highlights the key
+relationships between ligand entry, ligand recognition, and receptor
+activation mechanisms in lipid GPCRs.
+As shown in Fig. 6, our active and inactive FFA2 structures reveal
+the detailed conformational changes during the receptor activation
+process. To better contextualize the FFA2 activation mechanism, we
+compared its structures with three related Gi-coupled GPCRs in both
+their active and inactive states: μ-opioid receptor (μOR), cannabinoid
+receptor 1 (CB1), and GPR34. On the extracellular side, FFA2’s con-
+formations more closely resemble GPR34 than CB1 and μOR in both
+active and inactive states (Supplementary Fig. 9a–f). For example, in
+the active state, while TMs 1, 6, and 7 of FFA2 move inward compared
+to those of μOR and CB1 (Supplementary Fig. 9a, b, top right), these
+helices align well with those of GPR34—a ﬁnding consistent with FFA2’s
+closer phylogenetic relationship to GPR34 (Supplementary Fig. 9c, top
+right). On the intracellular side, while the four GPCR structures align
+well in their active states, their inactive states show notable differences
+(Supplementary Fig. 9d–f). In FFA2, the intracellular side of TM6
+adopts an outward position that appears primed for accommodation
+of the G protein, unlike μOR, CB1, and GPR34 (Supplementary
+Fig. 9d–f, bottom right). This suggests that TM7’s unique position in
+the inactive state may play a signiﬁcant role in preventing G protein
+binding and subsequent activation.
+Notably, recently developed protein prediction software such as
+AlphaFold2 and AlphaFold-Multistate (AF-Multistate)39,40 could not
+accurately predict FFA2’s unique activation process, including the
+outward movement of TM7. The AF-Multistate models, available from
+the GPCRdb database41, show consistent active-like conformations in
+the cytoplasmic regions of TMs 5 and 6 (Supplementary Fig. 10a), while
+their extracellular sides are markedly different from both active and
+inactive states (Supplementary Fig. 10b, c). Moreover, these models
+fail to capture TM7’s unique features in FFA2, where it positions closer
+to the receptor core in the inactive state and moves outward upon
+activation (Fig. 6a). Instead, in the AF-Multistate models, TM7’s posi-
+tion resembles other class A GPCRs, moving inward upon activation
+(Supplementary
+Fig.
+10a).
+These
+ﬁndings
+indicate
+that
+while
+AlphaFold2 and AF-Multistate are excellent programs for structure
+prediction, experimentally determined structures, particularly of the
+inactive state, are essential to reveal the precise activation pathway
+of FFA2.
+In Class A GPCRs, water molecules are reported to inﬂuence var-
+ious aspects of receptor function, including ligand binding, receptor
+activation, and G-protein coupling42–44. Our active and inactive struc-
+tures, combined with MD simulations, provide a unique opportunity to
+analyze water distribution in FFA2. Thus, we analyzed water clusters
+that stably bind within the receptor cavities in each state. As shown in
+Supplementary Fig. 11, we identiﬁed six distinct water clusters located
+in the receptor cavity. Five clusters appear in both active and inactive
+states (Supplementary Fig. 11a–e), while one cluster near residues
+N251.50, T522.47, and D552.50 appears unique to the active state (Supple-
+mentary Fig. 11f). Intriguingly, this site typically remains a conserved
+water-binding site in both active and inactive states across Class A
+GPCRs45. However, in FFA2, the unique position of TM7 in the inactive
+state causes F2737.53 to occupy this site, which becomes available for
+water molecules only after receptor activation and the accompanying
+conformational change in F2737.53. Thus, unlike other Class A GPCRs,
+this water cluster may speciﬁcally stabilize FFA2’s active state and
+facilitate G-protein binding.
+The binding site and working mechanism of GLPG0974 suggest
+several directions for future study. Although GLPG0974 is a clinical
+candidate antagonist, further development is clearly needed before it
+can be used for the treatment of human diseases17. One of the reasons
+why the improvement of GLPG0974 has lagged is that GLPG0974
+cannot inhibit FFA2 orthologs of common model animals such as mice
+and rats27. Our current study suggests that the steric clash between the
+benzothiophene-3-carbonyl group and R2.60 in mouse or rat FFA2 is one
+of the possible reasons for the species speciﬁcity of GLPG0974. Since a
+previous study showed that the benzothiophene-3-carbonyl group can
+be substituted with other chemical groups15, further modiﬁcation of
+GLPG0974, such as replacing the benzothiophene-3-carbonyl group
+with a smaller one, may overcome the issue of species speciﬁcity and
+accelerate in vivo studies of FFA2.
+Intriguingly, while allosteric site 1 is empty in our cryo-EM struc-
+ture of active FFA2, our MD simulations of propionate-bound
+FFA2 suggests that propionate can transiently bind to allosteric site 1
+(Supplementary Fig. 4a, 12a, 12b). In one of the 12 simulations, pro-
+pionate moves between the orthosteric site and allosteric site 1, sug-
+gesting that, for endogenous agonists, allosteric site 1 may be
+important for afﬁnity, efﬁcacy, or both. Designing compounds that
+target allosteric site 1 could lead to the development of novel mod-
+ulators that can ﬁnely regulate endogenous agonist efﬁcacy, afﬁnity,
+or both.
+Allosteric site 2 may have even higher potential for future drug
+candidate design. The large displacement of the cytoplasmic sides of
+TMs 6 and 7 upon receptor activation is commonly observed in class A
+GPCRs46. Thus, it is attractive to hypothesize that every GPCR has a
+state-dependent allosteric site 2 at the outer surface of TMs 6 and 7.
+Across druggable class A GPCRs, equivalent residues comprising
+allosteric site 2 exhibit low sequence homology (approximately 20-
+Fig. 6 | Activation and inactivation mechanisms ofFFA2. a Superimposed images
+of active (purple) and inactive (beige) FFA2. The dashed squares indicate the
+regions of the views in (b–g). The eye and arrow symbols indicate the angle of the
+views in (e–g). The black arrows indicate the conformational changes of the TM
+helices between the active and inactive states of FFA2. b–e Enlarged views of the
+active and inactive states of FFA2. b The rearrangement of the orthosteric binding
+site. c, d The shift of extracellular sides of TM6 (c) and TM7 (d). e Collapse of the
+sodium pocket. Black arrows indicate the downward shift of the transmembrane
+helices or conformational changes of the side chains. Hydrogen bonds are repre-
+sented as dashed black lines. f, g Top views of the active and inactive states of TM6
+(f) and TM7 (g). The black arrows indicate the rotation of the transmembrane
+helices. h A model of FFA2 activation induced by orthosteric agonists. The black
+arrows indicate the conformational change of the helices and key residue (N2306.43)
+between the inactive and active FFA2. i A model of FFA2 inactivation induced by the
+allosteric antagonist, GLPG0974. The red and green dashed circles indicate the
+orthosteric site and the allosteric site 1, respectively. j A model of FFA2 activation
+induced by the allosteric agonist, 4-CMTB. The straight black arrow and curved
+black arrows indicate the ligand access pathway and the ﬂexibility in TM6 and TM7
+of FFA2, respectively. The blue dashed circle indicates the allosteric site 2.
+Article
+https://doi.org/10.1038/s41467-025-57983-4
+Nature Communications|   (2025) 16:2809 
+9

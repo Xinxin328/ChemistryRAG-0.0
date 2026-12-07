@@ -1,0 +1,157 @@
+simulation also used in Ahmed et al.59. We also compared our unmo-
+diﬁed Martini 3 and λPP = 0.88 Martini 3 simulations of hnRNPA1 with an
+atomistic ensemble from Ritsch et al.60 (Protein Ensemble Database
+PED00212). We used the dimensionality reduction ensemble similarity
+(DRES) approach in Encore56,57 implemented in MDAnalysis112 to quan-
+tify the ensemble similarity based on Cα RMSD. We used the all-atom
+back-mapped versions of our Martini simulations (described above).
+For hnRNPA1, we used every 10th frame from our Martini simulations
+for a total of 4001 frames per simulation and all structures from the
+atomistic ensemble. Different constructs of hnRNPA1 were used for our
+simulations and the experimentally restrained ensemble60, so the
+Encore DRES calculations were only performed for residues 2-258,
+which are identical in both constructs17,60. For α-synuclein, we used
+every 10th frame from each simulation for a total of 4001 frames per
+Martini simulation, 2998 frames from the Amber03ws simulation, and
+2998 frames from the Amber99sb-disp simulation.
+Reporting summary
+Further information on research design is available in the Nature
+Portfolio Reporting Summary linked to this article.
+Data availability
+The data generated for this paper is available via https://github.com/
+KULL-Centre/_2023_Thomasen_Martini and a backup of this repository
+is available via https://doi.org/10.5281/zenodo.11545138. Simulation
+data for protein membrane simulations are available via https://
+zenodo.org/record/8154919. Simulation data for TM helices potential
+of mean force are available via https://zenodo.org/records/10949496.
+Simulation data for IDP self-association simulations, single-chain
+simulations of OPN and htau40, and side chain analogue simulations
+are available via https://doi.org/10.17894/ucph.80cbd22e-bb35-46ac-
+b14c-95ea92899608. Simulation data for all other simulations are
+available via https://zenodo.org/record/8010043. Force ﬁeld ﬁles for
+Martini 3 with interactions between protein beads rescaled by λPP =
+0.88 are available at https://github.com/KULL-Centre/_2023_
+Thomasen_Martini/tree/main/force_ﬁeld. PDB accession codes for
+protein structures used in this paper are available in Supplementary
+Table 11. Source data are provided with this paper.
+Code availability
+Code and scripts used for this paper are available via https://github.
+com/KULL-Centre/_2023_Thomasen_Martini and a backup of this
+repository is available via https://doi.org/10.5281/zenodo.11545138.
+References
+1.
+Thomasen, F. E. & Larsen, K. L. Conformational ensembles of
+intrinsically disordered proteins and ﬂexible multidomain pro-
+teins. Biochem. Soc. Trans. 50, 541–554 (2022).
+2.
+Bottaro, S. & Lindorff-Larsen, K. Biophysical experiments and
+biomolecular simulations: a perfect match? Science 361, 355 LP –
+360 (2018).
+3.
+Ingólfsson, H. I. et al. The power of coarse graining in biomolecular
+simulations. Wiley Interdiscip. Rev. Comput. Mol. Sci. 4,
+225–248 (2014).
+4.
+Marrink, S. J., Risselada, H. J., Yeﬁmov, S., Tieleman, D. P. & De
+Vries, A. H. The MARTINI force ﬁeld: coarse grained model for
+biomolecular simulations. J. Phys.Chem. B 111, 7812–7824 (2007).
+5.
+Monticelli, L. et al. The MARTINI coarse-grained force ﬁeld:
+extension to proteins. J. Chem. Theory Comput. 4, 819–834
+(2008).
+6.
+Souza, PauloC. T. et al. Martini 3: a general purpose force ﬁeld for
+coarse-grained molecular dynamics. Nat. Methods 18, 382–388
+(2021).
+7.
+Thomasen, F. E., Pesce, F., Roesgaard, MetteAhrensback, Tesei, G.
+& Lindorff-Larsen, K. Improving martini 3 for disordered and
+multidomain proteins. J. Chem. Theory Comput. 18, 2033–2041
+(2022).
+8.
+Stark, A. C., Andrews, C. T. & Elcock, A. H. Toward optimized
+potential functions for protein-protein interactions in aqueous
+solutions: osmotic second virial coefﬁcient calculations using the
+MARTINI coarse-grained force ﬁeld. J. Chem. Theory Comput. 9,
+10.1021/ct400008p (2013).
+9.
+Javanainen, M., Martinez-Seara, H. & Vattulainen, I. Excessive
+aggregation of membrane proteins in the martini model. PLoS
+ONE 12, e0187936 (2017).
+10.
+Berg, A., Kukharenko, O., Scheffner, M. & Peter, C. Towards a
+molecular basis of ubiquitin signaling: a dual-scale simulation
+study of ubiquitin dimers. PLoS Comput. Biol. 14, 1–14 (2018).
+11.
+Berg, A. & Peter, C. Simulating and analysing conﬁgurational
+landscapes of protein-protein contact formation. Interface Focus
+9, 20180062 (2019).
+12.
+Alessandri, R. et al. Pitfalls of the martini model. J. Chem. Theory
+Comput. 15, 5448–5460 (2019).
+13.
+Larsen, AndreasHaahr et al. Combining molecular dynamics
+simulations with small-angle X-ray and neutron scattering data to
+study multi-domain proteins in solution. PLoS Comput. Biol. 16,
+1–29 (2020).
+14.
+Benayad, Z., Von Bülow, S. ören, Stelzl, L. S. & Hummer, G.
+Simulation of FUS protein condensates with an adapted coarse-
+grained model. J. Chem. Theory Comput. 17, 525–537 (2021).
+15.
+Majumder, A. & Straub, J. E. Addressing the excessive aggregation
+of membrane proteins in the MARTINI model. J. Chemi. Theory
+Comput. 17, 2513–2521 (2021).
+16.
+Lamprakis, C. et al. Evaluating the efﬁciency of the martini force
+ﬁeld to study protein dimerization in aqueous and membrane
+environments. J. Chem. Theory Comput. 17, 3088–3102 (2021).
+17.
+Martin, E. W. et al. Interplay of folded domains and the disordered
+low-complexity domain in mediating hnRNPA1 phase separation.
+Nucleic Acids Res. 49, 2931–2945 (2021).
+18.
+Best, R. B., Zheng, W. & Mittal, J. Balanced protein-water interac-
+tions improve properties of disordered proteins and non-speciﬁc
+protein association. J. Chem. Theory Comput. 10,
+5113–5124 (2014).
+19.
+Kjaergaard, M. & Kragelund, B. B. Functions of intrinsic disorder in
+transmembrane proteins. Cell. Mol. Life Sci. 74, 3205–3224 (2017).
+20.
+Zeno, W. F. et al. Synergy between intrinsically disordered
+domains and structured proteins ampliﬁes membrane curvature
+sensing. Nat. Commun. 9, 4152 (2018).
+21.
+Das, T. & Eliezer, D. Membrane interactions of intrinsically dis-
+ordered proteins: the example of alpha-synuclein. Biochimica. et
+Biophysica. Acta (BBA) Proteins Proteom.1867, 879–889 (2019).
+22.
+Fakhree, MohammadA. A., Blum, C. & Claessens, MireilleM. A. E.
+Shaping membranes with disordered proteins. Arch. Biochem.
+Biophys. 677, 108163 (2019).
+23.
+Cornish, J., Chamberlain, S. G., Owen, D. & Mott, H. R. Intrinsically
+disordered proteins and membranes: a marriage of convenience
+for cell signalling? Biochem. Soc. Trans. 48, 2669–2689 (2020).
+24.
+Srinivasan, S., Zoni, V. & Vanni, S. Estimating the accuracy of the
+MARTINI model towards the investigation of peripheral protein-
+membrane interactions. Faraday Discuss. 232, 131–148 (2021).
+25.
+Srinivasan, S. et al. Conformational dynamics of lipid transfer
+domains provide a general framework to decode their functional
+mechanism. bioRxiv https://doi.org/10.1101/2023.04.11.
+536463 (2023).
+26.
+Sonntag, M. et al. Segmental, domain-selective perdeuteration
+and small-angle neutron scattering for structural analysis of multi-
+domain proteins. Angew. Chemie. Int. Ed. Engl. 56, 9322–9325
+(2017).
+27.
+Michie, K. A., Kwan, A. H., Tung, Chang-Shung, Guss, J. M. & Tre-
+whella, J. A highly conserved yet ﬂexible linker is part of a
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Nature Communications|   (2024) 15:6645 
+14

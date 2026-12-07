@@ -1,0 +1,29 @@
+{
+  "documents_checked": 5,
+  "segments_checked": 2021,
+  "pages_logged": 96,
+  "approved_for_index": 971,
+  "decisions": {
+    "approved_for_index": 971,
+    "excluded": 811,
+    "hold": 239
+  },
+  "resources_checked": 16,
+  "dev_questions_checked": 10,
+  "checks": [
+    "checksums: 5 pdfs",
+    "segments: 2021 across 5 docs; ids, clean offsets, bbox/layout match",
+    "coverage: 2021 decisions, 96 of 96 pages logged with page images",
+    "approved_for_index: 971, each with reviewer/date/page image, no defect, no control char; tables approved whole",
+    "supplement guard: no embedded-supplement segment excluded as references outside PDF 44",
+    "labels: 5 docs, doi and evidence pointers resolve; license_status agrees with page licence evidence",
+    "dev questions: 10, all is_final_test=false, all segments resolve",
+    "resources: 15 upstream rows, 16 recorded gaps (software manual gap recorded)",
+    "reviewer claims: no expert_confirmed or domain_expert record in the overlay"
+  ],
+  "warnings": [],
+  "errors": [],
+  "error_count": 0,
+  "passed": true,
+  "scope": "checksums, ids, page/block/bbox/clean-offset mapping, full-page review coverage, approval integrity, supplement guard, label/manifest agreement, dev-question isolation, resource-gap recording, reviewer-claim integrity; the scientific judgement itself is the reviewer's, not this script's"
+}

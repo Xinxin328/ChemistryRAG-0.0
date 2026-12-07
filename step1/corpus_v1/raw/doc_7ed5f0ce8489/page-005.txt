@@ -1,0 +1,28 @@
+the definition of the Hubbard manifold also involves choosing so-called Hubbard-projector
+functions that suitably represent the states to be corrected (details follow in Section 2.2).
+In fact, it has been shown that the choice of the projector function can have a stronger
+impact on the calculation than the numerical value of U, especially when orbital overlap is
+appreciable.45,54,55 Therefore, it is essential to choose a U value that is consistent with the
+projectors used (see appendix of Ref. 56).
+The significance of judiciously selecting the Hubbard manifold becomes particularly ev-
+ident in the context of optical properties. Although DFT is a total energy theory and KS
+orbitals have no direct physical meaning except for the highest occupied molecular orbital
+(HOMO), KS eigenvalues are commonly used as estimates for experimental quasiparticle
+energies. Unfortunately, uncorrected (semi-)local DFT functionals tend to severely under-
+estimate properties such as band gaps and ionization energies; a fact that has been linked
+to deviations from PWL.16,17,57 Thus, Koopmans-compliant functionals16,17,58 systematically
+improve spectral properties by imposing PWL on all orbitals in the system. For example,
+a recent study by Nguyen et al. found an average band gap error of only 0.22 eV for a test
+set of 30 semiconductors.59 Conversely, DFT+U can only achieve such improvements if the
+Hubbard manifold sufficiently overlaps with the frontier orbitals.15,45,60 This might explain
+why DFT+U has been successfully applied to many Mott-Hubbard insulators, while its pre-
+dictive capabilities are less reliable when applied to charge-transfer (CT) insulators. While
+in the former both the valence band maximum (VBM) and the conduction band minimum
+(CBM) primarily consist of localized TM d states, the frontier states of the latter possess
+significant ligand orbital character. In this case, the sole correction of TM d shells does not
+necessarily target all major sources of SIE. Additionally, the representation of the hybridized
+orbitals through atomic-like Hubbard projectors can be deceptive.
+Some authors have explored including ligand orbitals in the on-site Hubbard manifold,
+for example applying U corrections to oxygen and S-p shells of TM oxides, perovskites and
+sulfides.45,48,61–63 The extended DFT+U+V framework53 was adopted for scenarios where
+5

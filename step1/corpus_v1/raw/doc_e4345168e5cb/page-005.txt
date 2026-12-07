@@ -1,0 +1,137 @@
+With our reaction coordinate, the valley corresponding to the open
+form is signiﬁcantly wider than that of the closed conformation. This
+can be seen as an entropic contribution to the free energy because the
+closed state is more constrained than the open state. The equilibrium
+constant between open and closed states thus depends on the inte-
+grated probabilities over the s ranges deﬁning each state, as described
+in the “Methods” section. The value obtained for the equilibrium
+constant from our free energy proﬁle is 1.0, indicating that both states
+are equally probable. In contrast, the experimental value is 4025, which
+translates into a free energy difference of 2.3 kcal·mol−1, the open state
+being more stable than the closed state. The difference is within the
+uncertainty of our simulations (see Fig. 3a).
+Figure 3c, d represent the projection of the path on the antisym-
+metric combination of distances and torsional angles and the evolu-
+tion of the individual CVs along the MFEP, respectively. These ﬁgures
+show that the closed-to-open transition can be decomposed into three
+stages. This allows identifying the transition mechanism and the rate-
+limiting step. The ﬁrst and the third stages essentially correspond to a
+change in the distances describing the salt bridges between Asp181-
+Arg112 and Asp181-Arg221. In the transition from the closed-to-open
+state, the Asp181-Arg221 salt bridge must ﬁrst be broken, and ﬁnally, a
+new salt bridge, Asp181-Arg112, must be formed. These processes take
+place within each of the two free energy valleys, showing that these salt
+bridges can be formed or broken with small free energy changes,
+roughly within 2.0 kcal·mol−1. The disruption of the salt bridges is
+facilitated by the presence of water molecules that can efﬁciently
+shield the charge-charge interaction between Asp181 and the arginine,
+modulating the energy gain associated to this interaction. This can be
+seen in the evolution of the number of solvent molecules around the
+carboxylate group of Asp181, that shows a clear increase in the inter-
+mediate stages of the process (see Supplementary Fig. 3).
+The second stage of the closed-to-open transition is associated to
+the change in the ψ181 and ϕ182 torsional angles. These angles change
+concertedly, with the ﬁrst angle increasing and the second angle
+decreasing. This coordinated motion allows for the complete rotation
+of the Asp182-Phe182 peptide group (see Fig. 1). Once the Asp181-
+Arg221 interaction is broken, the peptide group can be rotated,
+resulting in the system transitioning to the open state. The open state
+is then stabilized by the formation of the new Asp181-Arg112 salt
+bridge. This second stage is responsible for the free energy barrier
+observed in Fig. 3a and, subsequently, for the rate of the process as
+discussed below.
+According to the picture obtained from our MFEP calculations,
+loop opening in PTP1B is a combination of two kinds of motions: the
+loop displacement and the loop backbone conformational rearrange-
+ment. The former occurs along a rugged free energy landscape with-
+out large energy barriers, while the latter is clearly activated. To
+conﬁrm this picture, we performed free molecular dynamic simula-
+tions initiated from conﬁgurations selected from the closed state and
+where we rotated the peptide group between residues 181 and 182,
+changing the ψ181 and ϕ182 angles from the closed state values to values
+corresponding to the open state (see SI for details). Then the system
+was evolved without any external bias and after 1 μs of simulation, 18 of
+the 20 trajectories resulted in a stable open loop conformation with a
+signiﬁcant displacement from the closed position (see Supplementary
+Fig. 4a). None of the trajectories reverted to a stable closed state,
+conﬁrming the existence of a signiﬁcant free energy barrier. Analysis of
+the loop displacement shows a linear increase of the mean squared
+Asp181Cα-Gly220Cα distance with time (see Supplementary Fig. 4b, c),
+corresponding to a diffusive displacement with a diffusion coefﬁcient
+of 1.18·10−2 Å2·ns−1. Considering that, according to the X-ray structures,
+the Asp181Cα-Gly220Cα distance must increase by 4.4 Å from the
+closed-to-open conformation, a purely diffusive loop motion should
+be completed in approximately 800 ns. However, the experimental
+rate constant shows that the PTP1B loop opening/closing process takes
+place in the millisecond/second timescale25, indicating the presence of
+a free energy barrier separating the closed and open states, in agree-
+ment with the proposed PMF. Our free MD simulations demonstrate
+that ﬂipping a single peptide group, the one between residues 181–182,
+is the key factor triggering the WPD-loop conformational change in
+PTP1B, and that the free energy barrier in between the closed and open
+states is largely associated with the rotation of this particular peptide
+group. Once this rotation is completed, the loop can diffusively evolve
+from the closed-to-open state. Note that temperature-jump studies on
+different enzymes have demonstrated that loop conformational
+changes can present a signiﬁcant activation barrier, in agreement with
+our picture23,24.
+Evaluation of the rate constant and the impact of friction in
+loop motion
+According to our previous description, the inverse rate constant for
+loop opening motion should be obtained by combining the inverse
+rates constants for the loop displacement (1/kdis) and for the con-
+formational change associated to the torsion of a single peptide bond
+(1/kconf):
+1
+kclosed=open
+=
+1
+kdis
++
+1
+kconf
+ð1Þ
+As discussed above, the displacement of the loop is a diffusive
+motion that takes place in the ns-μs timescale, while the conforma-
+tional change involves a large associated free energy barrier and takes
+place in the ms-s timescale. Therefore, we can focus on the latter
+contribution. Dihedral rotations in general and protein backbone
+conformational changes in particular, can be modeled as the passage
+over a one-dimensional free energy barrier subject to the friction
+exerted by the environment19,37,38. This friction results, in principle,
+from the coupling of solvent and protein degrees of freedom with the
+reaction coordinate, in this case essentially deﬁned by a combination
+of the ψ181, ϕ182 torsional angles (see TS crossing in Fig. 3c). We can
+thus express the rate constant as the product of two terms: one term
+associated with the free energy barrier that can be derived from
+Transition State Theory (TST) and a transmission coefﬁcient due to the
+friction:
+kclose=open = κkTST
+close=open
+ð2Þ
+The TST rate constant can be obtained from the free energy
+barrier along the path-collective variable s as described in the “Meth-
+ods” section39. In the context of protein conformational changes, the
+transmission coefﬁcient (κ) has been usually modeled with Kramers’
+theory, that considers that the progress along the reaction coordinate
+is delayed by frictional effects due to the coupling with other degrees
+of freedom40. A key assumption of this theory is that environmental
+dynamics are inﬁnitely faster than barrier-crossing dynamics, resulting
+in a full friction from all environmental coordinates. However, in the
+present situation, only part of the environment can respond on the
+timescale of barrier crossing, resulting in signiﬁcant deviations from
+the behavior expected by this theory33,41. In this study, we used the
+Grote–Hynes (GH) approach based on the generalized Langevin
+equation to include frequency-dependent frictional effects on the
+reaction rate constant, accounting for the different response time-
+scales of environmental degrees of freedom (see SI for details)33.
+The rate constants corresponding to the opening and closing
+processes are reported in Table 1. The information required for their
+calculation is provided in Supplementary Table 6. The calculated rate
+constants closely match the experimental values, with a maximum
+difference of only one order of magnitude. This can be translated into
+an error of only 2 kcal·mol−1 in the corresponding activation free
+Article
+https://doi.org/10.1038/s41467-024-46723-9
+Nature Communications|   (2024) 15:2490 
+5

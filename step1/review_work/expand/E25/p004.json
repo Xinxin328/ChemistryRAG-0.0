@@ -1,0 +1,169 @@
+{
+ "page": {
+  "doc_id": "doc_fc5c14ec43a2",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_fc5c14ec43a2-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "three_column_with_figure_inset",
+  "visual_anchor": "The Fig. 3 caption b007 occupies a narrow block x36.8-145.3, y48.3-380.6, while panel labels b008 ('A / B', x158.9-303.3) and b009-b013 (x297.2-303.6) run down the figure band to y376.3; body block b001 sits at x214.9-379.1, y447.9-508.8 and b000 at x36.9-201.0, y675.9-716.0; 'REFERENCES AND NOTES' b002 at x214.9-302.1, y520.4-526.3 with reference blocks b003 (x214.9-379.1, y530.1-715.7) and b004 (x393.1-557.2, y449.9-627.9); acknowledgments b005 at x393.1-557.2, y637.8-715.6; b016 is the rotated right-edge strip.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Reference list runs b003 (entries 1-21, middle column) then b004 (entries 22-38, right column); the heading is b002.",
+   "Reading order inversion: b001 (middle column, ro=8) precedes b000 (left column, ro=12), although the conclusion runs from b000's '...may represent superior' into b001's 'anode materials ...'.",
+   "Fig. 3 caption is set in a narrow left block x36.8-145.3; panel labels A-G are separate 5-6 pt-wide boxes along x297-303 and the 'A / B' pair at x158.9-303.3.",
+   "b005 (acknowledgments/funding) ends 'an Alexander von Humboldt Foundation', continued by p005 b000 'research fellowship for postdoctoral researchers'.",
+   "No formula or table segments on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "reading_order",
+    "segments": ["doc_fc5c14ec43a2:p004:b000", "doc_fc5c14ec43a2:p004:b001"],
+    "finding": "b001 (middle column, ro=8) is ordered before b000 (left column, ro=12), but the closing paragraph runs from b000's '...may represent superior' into b001's 'anode materials in lithium-ion batteries'."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Block bbox (158.9,49.9)-(303.3,59.9) holding 'A / B' on one short line; two panel letters inside the figure band at the top of the page."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b007",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "Caption bbox (36.8,48.3)-(145.3,380.6) in the narrow left block. Verbatim: 'Fig. 3. Electronic properties of BPRs with different widths. (A) Differential conductance (dI/dV) spectra ... The shaded regions denote the bandgaps ... (B to G) nc-AFM images, experimental and simulated dI/dV maps at the VB and CB onsets of the 6-BPR (B), 9-BPR (C), 12-BPR (D), 15-BPR (E), 18-BPR (F), and 21-BPR (G). ... All scale bars, 0.5 nm. ... All dI/dV spectra and maps were recorded with CO-functionalized tips.' Line-end hyphens retained ('simu- lated', 'sub- stituents', 'CO- functionalized')."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'C' in a 6.1x10 pt bbox (297.2,127.8)-(303.3,137.8); panel label on the right edge of the figure band."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'D' in a 6.3x10 pt bbox (297.2,189.8)-(303.5,199.8); panel label on the right edge of the figure band."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b016",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Rotated strip bbox (563.7,235.3)-(574.4,520.6), quality flag rotated_text; text is the 'Downloaded from https://www.science.org at Xiamen University on September 24, 2026' watermark."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'E' in a 5.3x10 pt bbox (297.2,246.2)-(302.5,256.2); panel label on the right edge of the figure band."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'F' in a 5.0x10 pt bbox (297.2,307.6)-(302.2,317.6); panel label on the right edge of the figure band."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'G' in a 6.4x10 pt bbox (297.2,366.3)-(303.6,376.3); panel label at the bottom right of the figure band."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "reading_order_page_level"],
+   "table_ref": null,
+   "basis": "Middle column block bbox (214.9,447.9)-(379.1,508.8). Opens 'anode materials in lithium-ion batteries because of their predicted larger lithium storage capacity relative to graphene (38)'; continues '...makes it a candidate for conducting wires in future carbon-based circuitry.' Line-end hyphens retained ('be- cause'); ro=8 precedes b000 (ro=12) although this block continues b000."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Section heading bbox (214.9,520.4)-(302.1,526.3), text 'REFERENCES AND NOTES'; introduces the numbered reference list that follows in b003 and b004."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b003",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Middle column block bbox (214.9,530.1)-(379.1,715.7), numbered entries 1-21 with citation lines such as '1. H. W. Kroto ... Nature 318, 162–163 (1985).', '3. K. S. Novoselov et al., Science 306, 666–669 (2004).', '13. Z. Chen, A. Narita, K. Müllen, Adv. Mater. 32, e2001893 (2020).'; reference-list content."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b014",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Caption bbox (36.9,590.1)-(199.8,660.8): 'Fig. 4. Bandgaps of BPRs and AGNRs. Comparison between experimental (BPR_Exp.) and calculated (BPR_Cal.) bandgaps of BPRs with AGNRs (AGNR_Exp.) of the same width, as given by the number of carbon atoms, Na. The AGNR values are adapted from (33) on Au(111) and (36) on monolayer gold silicide on Au(111).' Complete one-block caption; the subscript in 'Na' is flattened."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "reading_order_page_level"],
+   "table_ref": null,
+   "basis": "Left column block bbox (36.9,675.9)-(201.0,716.0) below the Fig. 4 caption. Opens 'potential for applications arises from transfer to other substrates or media' (continuing p003 b003's 'Further direct'), includes 'nonbenzenoid 2D carbon allotropes with large rings (>6 members)', and ends '...may represent superior', continued by b001. Line-end hyphens retained ('trans- fer')."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b004",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Right column block bbox (393.1,449.9)-(557.2,627.9), numbered reference entries 22-38, e.g. '22. M. A. Hudspeth ... ACS Nano 4, 4565–4570 (2010).', '38. A. Lherbier et al., Phys. Rev. Mater. 2, 085408 (2018).'; continues the reference list started in b003."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p004:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Block bbox (393.1,637.8)-(557.2,715.6) starting 'ACKNOWLEDGMENTS', with funding lines ('Deutsche Forschungsgemeinschaft ... 223848855-SFB1083 and GO1812/2-1', 'ERC-2017-AdG no. 788185', 'Academy of Finland ... nos. 318995 and 320555 and project nos. 311012 and 314882') and the start of the author-contribution statement; ends 'an Alexander von Humboldt Foundation', continued on p005. Acknowledgments and funding are back matter."
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "page": {
+  "doc_id": "doc_fc5c14ec43a2",
+  "pdf_page": 2,
+  "image": "step1/corpus_v1/review_images/doc_fc5c14ec43a2-p002.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "three_column_with_two_column_caption",
+  "visual_anchor": "Figure panel labels b004-b006 are single-character blocks of about 6x10 pt at x37.8-43.9, stacked at y50.2, y191.8 and y278.7; the caption occupies the y420.3-459.7 band in two blocks, b007 at x36.9-289.9 and b008 at x304.1-538.3; three body columns sit at x36.8-201.1 (b000), x214.9-379.2 (b001) and x393.1-557.2 (b002), all starting at y498.2 and running to y716; b010 is the 10.7 pt-wide rotated strip at x563.7-574.4.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Figure panel labels 'A', 'B', 'C' are separate 6x10 pt blocks at x≈37.8 above the caption; the Fig. 1 artwork itself contributes no other text segment.",
+   "The Fig. 1 caption is split into b007 (left part) and b008 (right part) within the same y420.3-459.7 band; b008 is typed body_candidate but is the caption's continuation.",
+   "Reading order inversion: b001 (middle column) is ro=6 and b000 (left column) ro=7, but the sentence '...above 600 K (Fig. 2H' at the end of b000 is continued by 'and Fig. S9).' at the head of b001.",
+   "b002 reads 'to identity which features' and 'maps infigs. S15'; both are reproduced verbatim from the text layer and cannot be checked against another copy of the sentence.",
+   "No formula or table segments on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "reading_order",
+    "segments": ["doc_fc5c14ec43a2:p002:b000", "doc_fc5c14ec43a2:p002:b001"],
+    "finding": "b001 (middle column, ro=6) is ordered before b000 (left column, ro=7), but the paragraph runs from b000's '...above 600 K (Fig. 2H' into b001's 'and Fig. S9).'; block order does not follow the column flow."
+   },
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_fc5c14ec43a2:p002:b008"],
+    "finding": "b008 is the right-hand continuation of the Fig. 1 caption (same y420.3-459.7 band as b007, starts '(magenta dotted lines). (B)') but carries content_role body_candidate; reviewed and recorded as caption."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_fc5c14ec43a2:p002:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'A' in a 6x10 pt bbox (37.8,50.2)-(43.8,60.2); a panel letter at the left edge of the figure band, above the caption and outside the body columns."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p002:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'B' in a 6x10 pt bbox (37.8,191.8)-(43.8,201.8); panel label inside the figure band, same x position as b004."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p002:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Single character 'C' in a 6.1x10 pt bbox (37.8,278.7)-(43.9,288.7); panel label inside the figure band, immediately above the caption band."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p002:b007",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "Caption block bbox (36.9,420.3)-(289.9,459.7), ro=3, left half of the Fig. 1 caption. Text reads 'Fig. 1. Synthetic strategies toward the planar nonbenzenoid biphenylene network (BPN). (A) Lattice structures of three planar carbon allotropes: graphene, carbon pentaheptite (5-7), and biphenylene network (4-6-8).' and stops mid-sentence at '...by reorganization of bonds', which is completed by b008."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p002:b008",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Right caption block bbox (304.1,420.3)-(538.3,459.7), same y-band as b007, continuing it: '(magenta dotted lines). (B) Previous attempts toward the synthesis of BPN from the TTBP monomer. (C) DHTP monomer forming BPN by a two-step sequence consisting of linear polymerization followed by interchain HF-zipping.' Sentence is complete across the two blocks."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p002:b010",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Rotated strip bbox (563.7,235.3)-(574.4,520.6) on the right edge, quality flag rotated_text; the text is the 'Downloaded from https://www.science.org at Xiamen University on September 24, 2026' watermark."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "reading_order_page_level"],
+   "table_ref": null,
+   "basis": "Middle body column bbox (214.9,498.2)-(379.2,716.0). Opens 'and Fig. S9).', completing b000's '...above 600 K (Fig. 2H'. Verbatim values: '283.4 eV', 'C-Au', '650 K', '700 K', 'HF-zipping', '6 to 21 carbon atoms', 'dI/dV', 'Fig. 3, B to G'. Line-end hyphens retained ('re- moval', 'co- existence', 'path- way')."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p002:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "reading_order_page_level"],
+   "table_ref": null,
+   "basis": "Left body column bbox (36.8,498.2)-(201.1,716.0), ro=7 though the sentence it ends, '...confirmed HF release above 600 K (Fig. 2H', is continued at the head of b001 (ro=6). Verbatim values: '2.1 eV', '1:1:1', '35% less', '(–0.3 eV)' written with an en dash, 'Br3p3/2', 'C1s', 'F1s', 'Fig. 2G, 650 K and 700 K'. Line-end hyphens retained."
+  },
+  {
+   "segment_id": "doc_fc5c14ec43a2:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "Right body column bbox (393.1,498.2)-(557.2,716.1). Verbatim values: '6-BPR to 12-BPR', '15-BPR to 21-BPR', 'Au(111)', 'figs. S13 and S14', 'Fig. 3G and fig. S17B'; text ends '...at all bias', continued on p003 b000 'voltages, indicating the closing of the gap'. The phrase 'maps infigs. S15' has the space before 'figs.' missing."
+  }
+ ]
+}

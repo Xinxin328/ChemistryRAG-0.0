@@ -1,0 +1,33 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "图 4 图注 b002 的 bbox 横跨整页 (60.5-564.5)、y=173.2-213.0，其上 y=57.9-173.2 无 segment；图注 b003 (x 60.5-300.5) 与 b004 (x 324.5-564.5) 分居左右栏，正文 b000/b001 同样分居两栏。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "第 8 页无印出页码，页眉重复 b005。",
+   "页面 y=57.9-173.2 为图 4 图形区（无 segment），图 4 图注 b002 横跨整页宽；左栏 y=213.0-384.4 与右栏 y=213.0-342.7 的空隙分别为图 5、图 6 的图形区。",
+   "图注 b003（Figure 5）带 ambiguous_line_end_hyphen，对应 'post- / process'。",
+   "正文 b000 与 b001 中 '1−2 kBT'、'14 kBT'、'Pα(x)' 的上下标被压平。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_618654a6094b:p008:b005", "decision": "excluded", "content_kind": "front_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "文本为 'The Journal of Physical Chemistry A / pubs.acs.org/JPCA / Article'，期刊页眉，bbox y=47.9-57.9。"},
+  {"segment_id": "doc_618654a6094b:p008:b002", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": [], "table_ref": null, "basis": "图 4 图注全文完整：'Figure 4. Results for the Müller-Brown potential. FESs for MRSE embeddings obtained from the WT-MetaD simulation (γ = 5)'、'obtained with (b) and without (c) incorporating weights' 与 'Procrustes algorithm' 均逐字可读。"},
+  {"segment_id": "doc_618654a6094b:p008:b003", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "图 5 图注：flags=ambiguous_line_end_hyphen 对应 'post- / process'；'plotting the / normalized coordinates x and y versus the normalized MRSE CVs'、'obtained with (red) and without (blue)' 完整。"},
+  {"segment_id": "doc_618654a6094b:p008:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "左栏正文：'the backbone (Φ, Ψ) / dihedral angles'、'a small barrier of around 1−2 kBT'、'a high barrier of around 14 kBT'、'C7eq and C5'/'C7ax' 均逐字可读，kBT 与 C7eq 等的上下标压平。"},
+  {"segment_id": "doc_618654a6094b:p008:b004", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": [], "table_ref": null, "basis": "图 6 图注：'Figure 6. Results for alanine dipeptide in vacuum at 300 K. (a) Free / energy landscape F(Φ, Ψ) from the PT simulation.' 与面板 (b) 描述完整。"},
+  {"segment_id": "doc_618654a6094b:p008:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "右栏正文：'a set of 21 heavy atom pairwise / distances'、'a tempering parameter α that allows us to / interpolate between an equilibrium and a biased representation'、'the landmark / feature distribution Pα(x)' 与 'In Figure 7'/'In Figure 8' 均逐字完整。"}
+ ]
+}

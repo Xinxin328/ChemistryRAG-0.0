@@ -1,0 +1,88 @@
+A Machine Learning Model of Chemical Shifts for Chemically and
+Structurally Diverse Molecular Solids
+Manuel Cordova, Edgar A. Engel, Artur Stefaniuk, Federico Paruzzo, Albert Hofstetter, Michele Ceriotti,
+and Lyndon Emsley*
+Cite This: J. Phys. Chem. C 2022, 126, 16710−16720
+Read Online
+ACCESS
+Metrics & More
+Article Recommendations
+*
+sı
+Supporting Information
+ABSTRACT: Nuclear magnetic resonance (NMR) chemical shifts are a
+direct probe of local atomic environments and can be used to determine the
+structure of solid materials. However, the substantial computational cost
+required to predict accurate chemical shifts is a key bottleneck for NMR
+crystallography. We recently introduced ShiftML, a machine-learning model
+of chemical shifts in molecular solids, trained on minimum-energy geometries
+of materials composed of C, H, N, O, and S that provides rapid chemical shift
+predictions with density functional theory (DFT) accuracy. Here, we extend
+the capabilities of ShiftML to predict chemical shifts for both finite
+temperature structures and more chemically diverse compounds, while
+retaining the same speed and accuracy. For a benchmark set of 13 molecular
+solids, we find a root-mean-squared error of 0.47 ppm with respect to experiment for 1H shift predictions (compared to 0.35 ppm for
+explicit DFT calculations), while reducing the computational cost by over four orders of magnitude.
+■INTRODUCTION
+The atomic-level structures of solid materials are of high
+interest across many areas of chemistry. While X-ray diffraction
+(XRD) is the most well-established method for determining
+the structure of crystalline compounds, many materials lack the
+long-range order required to perform single-crystal XRD.
+Solid-state nuclear magnetic resonance (NMR) directly probes
+local atomic environments and so does not require a long-
+range order, making it a popular method for studying the
+structure of microcrystalline and disordered solids. Notably,
+combining solid-state NMR experiments with chemical shift
+calculations, a process typically referred to as NMR
+crystallography, allows determination of a wide range of
+structures,1−4 from pharmaceuticals5−7 to capping groups on
+nanoparticle surfaces8 to the spacer layers in two-dimensional
+hybrid perovskite materials.9 Striking recent examples include
+the determination of the structures of drug molecules in
+pharmaceutical formulations,10,11 and the precise determina-
+tion of the structure of active sites in enzyme reaction
+pathways12,13 and of the disordered structure of an amorphous
+drug.14
+A key step in NMR crystallography is the computation of
+chemical shifts for candidate structures. Here, high accuracy is
+required in order to capture the effect of the particular
+conformation and packing of the molecular building blocks on
+the chemical shifts and to allow the identification of the correct
+structure among a set of potential candidates based on a
+comparison between computed and measured chemical
+shifts.15−19 With the current best calculations, the root-mean-
+square error (RMSE) between the experiment and calculation
+can be as low as 1.5 ppm for 13C and 0.2 ppm for 1H.2,18,20−22
+Plane-wave density functional theory (DFT) methods using
+the gauge including projected augmented wave (GIPAW)
+formalism23−25 generally offer a good tradeoff between
+accuracy and computational cost for computing chemical
+shifts in small periodic structures. Consequently, DFT has
+been widely used in NMR crystallography to determine the
+structure of powdered solids.1−3,26 However, the computa-
+tional cost of DFT methods severely limits the size of systems
+accessible, preventing the study of large or disordered systems.
+In recent years, machine-learning models have proven a
+powerful tool for supplementing and bypassing intensive
+quantum-mechanical calculations of molecular and atomic
+properties. In particular, NMR chemical shifts have been
+modeled using kernel methods27−29 and neural networks.30−35
+Such approaches have proven able to yield chemical shifts to
+within DFT accuracy at a fraction of the computational cost,
+allowing applications to large ensembles of large systems.
+We have previously introduced ShiftML,15,36 a machine-
+learning model of chemical shifts trained on GIPAW DFT data
+for 3,546 structures from the Cambridge structural database
+Received:
+June 3, 2022
+Revised:
+August 24, 2022
+Published: September 23, 2022
+Article
+pubs.acs.org/JPCC
+© 2022 The Authors. Published by
+American Chemical Society
+16710
+https://doi.org/10.1021/acs.jpcc.2c03854
+J. Phys. Chem. C 2022, 126, 16710−16720

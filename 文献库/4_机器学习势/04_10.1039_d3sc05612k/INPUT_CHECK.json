@@ -1,0 +1,207 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/ml_potential/10.1039_d3sc05612k",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "paper_input": 12,
+  "other": 124,
+  "figure_data": 4,
+  "dataset": 67,
+  "output": 5,
+  "model": 2,
+  "doc": 2
+ },
+ "files_checked": 79,
+ "software_repos": [],
+ "problems": [
+  "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-GCMC/0.15_bar_script/Geometry.xyz: t"
+ ],
+ "inputs_sample": [
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/DFT_input/INCAR_aimd",
+   "kind": "paper_input",
+   "size": 282,
+   "info": [
+    "PREC",
+    "ENCUT",
+    "ISYM",
+    "EDIFF",
+    "EDIFFG",
+    "LCHARG",
+    "LWAVE",
+    "IBRION",
+    "POTIM",
+    "MDALGO"
+   ]
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/DFT_input/INCAR_opt",
+   "kind": "paper_input",
+   "size": 224,
+   "info": [
+    "PREC",
+    "ENCUT",
+    "EDIFF",
+    "EDIFFG",
+    "NELM",
+    "ISIF",
+    "NPAR",
+    "ISMEAR",
+    "SIGMA",
+    "LCHARG"
+   ]
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/DFT_input/KPOINTS",
+   "kind": "paper_input",
+   "size": 32
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-GCMC/0.15_bar_script/mtp_energy_MD.in",
+   "kind": "paper_input",
+   "size": 1420
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-GCMC/0.15_bar_script/mtp_energy_update.in",
+   "kind": "paper_input",
+   "size": 1234
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-GCMC/0.15_bar_script/mtp_energy.in",
+   "kind": "paper_input",
+   "size": 1287
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-MD/new_10/md.in",
+   "kind": "paper_input",
+   "size": 1232
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-MD/run_66K/md.in",
+   "kind": "paper_input",
+   "size": 1311
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-MD/run_77K/md.in",
+   "kind": "paper_input",
+   "size": 1308
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-MD/run_80K/md.in",
+   "kind": "paper_input",
+   "size": 1308
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-MD/run_55K/md.in",
+   "kind": "paper_input",
+   "size": 1309
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-training/input.json",
+   "kind": "paper_input",
+   "size": 2035,
+   "info": {
+    "deepmd": true,
+    "systems": 0
+   }
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-GCMC/0.15_bar_script/Geometry.xyz",
+   "kind": "dataset",
+   "size": 13556,
+   "info": "r",
+   "issues": [
+    "t"
+   ]
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-MD/new_10/all_77.lammpstrj",
+   "kind": "output",
+   "size": 72120844
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-MD/run_66K/all_66.lammpstrj",
+   "kind": "output",
+   "size": 432512584
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-MD/run_77K/all_77.lammpstrj",
+   "kind": "output",
+   "size": 432587018
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-MD/run_80K/all_80.lammpstrj",
+   "kind": "output",
+   "size": 432504577
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-MD/run_55K/all_55.lammpstrj",
+   "kind": "output",
+   "size": 432593180
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-model/frozen_model.pb",
+   "kind": "model",
+   "size": 32162838
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-model/frozen_model_compressed.pb",
+   "kind": "model",
+   "size": 743913201
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-training/dataset/tr_103_md/set.000/energy.npy",
+   "kind": "dataset",
+   "size": 6960
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-training/dataset/tr_103_md/set.000/coord.npy",
+   "kind": "dataset",
+   "size": 13076576
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-training/dataset/tr_103_md/set.000/box.npy",
+   "kind": "dataset",
+   "size": 61616
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-training/dataset/tr_103_md/set.000/force.npy",
+   "kind": "dataset",
+   "size": 13076576
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-training/dataset/tr_103_relax/set.000/energy.npy",
+   "kind": "dataset",
+   "size": 2112
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-training/dataset/tr_103_relax/set.000/coord.npy",
+   "kind": "dataset",
+   "size": 3797504
+  },
+  {
+   "path": "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip!/MLP-training/dataset/tr_103_relax/set.000/box.npy",
+   "kind": "dataset",
+   "size": 17984
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.5281_zenodo.10686480/H2@Al-soc-MOF-1d_MLP.zip",
+   2244792980
+  ],
+  [
+   "meta.json",
+   1801
+  ],
+  [
+   "paper.pdf",
+   2099214
+  ],
+  [
+   "si/SC-015-D3SC05612K-s001.pdf",
+   593117
+  ]
+ ]
+}

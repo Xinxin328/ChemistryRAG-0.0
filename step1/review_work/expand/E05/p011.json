@@ -1,0 +1,144 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 11,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p011.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b001 的 bbox 横跨 54.0–562.2 全页宽、ro=0；b002（x=90.5–262.5）与 b003（x=54.0–299.1）在左栏，b004（x=317.0–562.1）、b005（x=404.3–474.8）、b006/b007（x=317.0–562.1）在右栏；b008（x=525.0–562.1）与 b009（x=544.4–562.1）位于右栏右下角，ro=7、8。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b001 是 FIG. 5 的图注，bbox 横跨全页宽、ro=0；该图自身的轴标签与图例文字未进入 segment 列表。",
+   "b003 末词 'expan-' 与 b004 首词 'sion.' 跨栏/跨块续行（左栏末行接右栏首行）。",
+   "b007、b008、b009 是同一显示公式 Eq. (25) 的三块碎片：主体、分式第二行 '2σ2 / .'、编号 '(25)'，公式未能转写。",
+   "b006 行内出现 'u0(x) = β0U(x) + β0p0V (x)' 与 'Eqs. (10) and Eqs. (11)'，下标被压平。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (25)",
+    "segments": [
+     "doc_13b0ef8e9a95:p011:b007",
+     "doc_13b0ef8e9a95:p011:b008",
+     "doc_13b0ef8e9a95:p011:b009"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "显示公式被拆成三块：b007 为主体 '∆uβ,p,s(x) = (β −β0)U(x)+(βp−β0p0)V + (s(x) −s)2'，b008 为分式第二行 '2σ2 / .'，b009 为编号 '(25)'。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudged",
+    "segments": [
+     "doc_13b0ef8e9a95:p011:b007",
+     "doc_13b0ef8e9a95:p011:b008",
+     "doc_13b0ef8e9a95:p011:b009"
+    ],
+    "finding": "三个 segment 的 content_role 为 body_candidate，实为 Eq. (25) 的显示公式、分式行与公式编号，应按 formula 处理。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p011:b001",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注以 'FIG. 5.' 起，逐字给出 'double-well 2D model'、'σ'、'P0(x)' 与面板 (a)(b) 的描述；文本连贯，无控制字符，无符号缺失。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p011:b002",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "bbox 宽 172.0 pt（90.5–262.5），位于左栏上部；文本为分节标题 'A. Combining Thermodynamic and Order Parameter Expansions'，无数学符号、无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p011:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "左栏正文逐字保留引文 '[71, 72]'、'[10–13, 71]'、'[73]'、'[18]'（连字符为 U+2013）与 'metadynamics'；文本完整，仅行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p011:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "右栏正文，首词 'sion.' 接续 b003 的 'expan-'；逐字保留 'multidimensional replica exchange'、'[40, 74]' 与 'VES formalism'；无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p011:b005",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "bbox 宽 70.5 pt（404.3–474.8）、居中于右栏；文本为短语 'Example: Sodium'，无数学符号，按小节标题判。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p011:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏正文逐字保留软件名 'LAMMPS patched with PLUMED'、'NPT simulations' 与 'Eqs. (10) and Eqs. (11)'；行内 'u0(x) = β0U(x) + β0p0V (x)' 的 β 与下标齐全，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p011:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "显示公式主体 '∆uβ,p,s(x) = (β −β0)U(x)+(βp−β0p0)V + (s(x) −s)2'，下标与上标全部压平且分式被拆到 b008，无法在文本层确认公式结构，按公式不转写处理。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p011:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "仅 '2σ2' 与一个点号，是 b007 所起分式的第二行（分母 2σ2），单独成段无法判断归属，按公式碎片不转写处理。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p011:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立的公式编号 '(25)'，属于 b007/b008 的同一显示公式，作为公式编号行按不转写处理。"
+  }
+ ]
+}

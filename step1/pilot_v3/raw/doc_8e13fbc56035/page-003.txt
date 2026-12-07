@@ -1,0 +1,92 @@
+A delithiated structure of LiFeSO4F, that is, the structure of
+FeSO4F, is obtained by removing all lithium in the LiFeSO4F unit
+cell and then geometrically optimizing the cell parameters and site
+positions while maintaining the symmetry. All CI-NEB calculations
+were conducted with one lithium atom and a 2 × 2 × 2 supercell of
+FeSO4F. The chemical formula is Li1/16FeSO4F. The cell parameters
+are frozen to those of FeSO4F. The diffusion paths in the [111] and
+[101] directions contain three diffusion hops for each, and the
+diffusion path in the [100] direction contains one diffusion hop29.
+There are nine NEB images for each CI-NEB calculation. PFP
+conducts all of this calculation on a single GPU in ~5 min.
+In addition, MD simulations were performed to conﬁrm the
+results of the CI-NEB calculation and demonstrate that PFP can
+be used for the ﬁnite-temperature dynamics simulation. The same
+structure as the initial state of the CI-NEB calculation was used
+for MD simulations. The temperature was set at 300, 325, 350,
+375, and 400 K. Eight trajectories of 100 ps were generated for
+each temperature. The details of the MD simulation settings and
+the calculation method for the activation energy are described in
+Supplementary Note 13.
+The obtained lithium diffusion paths are shown in Fig. 1, and
+the activation energies are shown in Table 1. The PFP
+qualitatively reproduces a DFT result in which LiFeSO4F exhibits
+one-dimensional diffusion. Furthermore, quantitatively, the PFP
+reproduces the DFT result with high accuracy. Although neither
+transition states nor reaction pathways are explicitly given in the
+training data for creating PFP, it is possible to correctly infer the
+energies of the transition states far from a stable state, as well as
+harmonic oscillations from such state.
+Molecular adsorption in metal-organic framework. Metal-
+organic frameworks (MOFs) are a class of nanoporous crystalline
+materials with exceptionally high surface area. They consist of
+metal centers bridged by organic linkers, thereby creating diverse
+crystalline structures with a wide range of elements. Thus, these
+materials are ideal for testing the capability of PFP owing to their
+complex chemical structures containing organic and inorganic
+parts with unique crystalline pore structures. Such a system is
+normally difﬁcult to reproduce using a conventional classical
+interatomic potential without ﬁnetuning the potential parameters.
+Quantum chemical calculations, such as the DFT approach, may
+avoid such issues in exchange for tremendous computational costs.
+To test the applicability of PFP to MOFs, some representative
+materials were selected, and the cell geometries were optimized.
+Here, it should be emphasized that none of the MOF structures
+are included in our training dataset; thus, this is an out-of-
+domain test of our model. The starting crystalline structures were
+obtained from the Cambridge Structure Database (CSD)33. The
+initial structures were cleaned by removing the physically
+adsorbed molecules in the pores of the MOFs. Water molecules
+that are chemically bound to the metal centers are maintained.
+These structures are referred to as hydrated structures. Other
+minor cleansing procedures were performed by adding hydrogen
+atoms to the framework and removing overlapping atoms to
+ensure physically reasonable crystal structures and stoichiome-
+tries. Dispersion interactions were also considered. The Grimmes
+D3 model was adopted for this purpose34. Notably, the dispersion
+correction can be calculated separately from the DFT, and adding
+it to PFP is still effective from a view of calculation time. To
+maximize the efﬁciency of the dispersion correction calculation,
+we implemented the GPU-accelerated version of DFT-D3 using
+PyTorch35 and made it open-source and freely available36. Details
+of the calculation setup are provided in Supplementary Note 14.
+The PFP-optimized crystal structures were compared with the
+experimental crystalline structures reported in the literature.
+Figure 2a shows the relative error in the cell volume of the MOF
+crystals.
+The
+individual
+cell
+parameters
+are
+provided
+in
+Supplementary Note 15. The predicted and experimental lattice
+parameters are in good agreement, and the mean absolute error of
+the cell volume is +4.5% and +3.4% with and without dispersion
+corrections, respectively. This translates to a deviation in the
+lattice parameters of approximately +0.7% for both cases. The
+results are encouraging because a good agreement is obtained,
+although MOFs are out-of-domain datasets, and no such
+structure is used to train the PFP.
+Some MOFs have unsaturated open-metal sites that are active
+for the chemisorption of small molecules. For example, MOF-74
+is a MOF with a one-dimensional pore structure consisting of
+Fig. 1 Lithium diffusion paths projected onto a 2 × 2 × 2 supercell of FeSO4F. Elements are represented by white spheres (oxygen), black spheres
+(ﬂuorine), dark gray octahedra (iron), and light gray tetrahedra (sulfur). The small red spheres represent the lithium diffusion path in the [111] direction,
+from the large green sphere (initial lithium site) to the large red sphere (ﬁnal lithium site). The diffusion paths in the [101] and [100] directions are
+represented by purple and blue spheres, respectively. The ﬁgure is drawn using the VESTA visualization package31.
+NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-022-30687-9
+ARTICLE
+NATURE COMMUNICATIONS |  (2022) 13:2991 | https://doi.org/10.1038/s41467-022-30687-9 | www.nature.com/naturecommunications
+3

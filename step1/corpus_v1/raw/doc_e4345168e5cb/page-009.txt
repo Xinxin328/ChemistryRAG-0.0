@@ -1,0 +1,101 @@
+excellent agreement with experimental observations for both the
+WPD-loop of PTP1B and YopH. According to our ﬁndings, the transi-
+tion of the loop between the closed and open conformations can be
+described as a combination of a diffusive displacement of the loop and
+a local torsional rearrangement that requires crossing a signiﬁcant
+barrier. This free energy barrier is associated with the torsional rear-
+rangement of the two dihedral angles that govern the rotation of a
+single peptide group, Asp181-Phe182 or Asp356-Gln357 in PTP1B and
+YopH, respectively. The same general picture holds in the case of the
+closed-to-open transition for the M20 loop of EcDHFR, where the
+rotation of the Glu17-Asn18 determines the conformational transition.
+The conformational change deﬁned by a ψ /ϕ pair has been shown
+to be strongly coupled to the rest of loop backbone torsions and, in
+particular, with the contiguous torsional angles. The loop backbone
+must be adapted to the local conformational change around the
+peptide group, offering a resistance that can be described as a strong
+friction acting during the barrier crossing event, as in the case of PTP
+enzymes, or as an additional contribution to the free energy barrier, as
+in the case of EcDHFR. The coupling of other degrees of freedom,
+particularly those of the solvent, is of minor importance here. We have
+also shown that the friction is correctly incorporated to the rate con-
+stant using Grote–Hynes equation, while Kramers’ approximation
+overestimates the effect of this friction by ignoring its frequency-
+dependence. For the loop conformational transition, the friction is so
+strong that the barrier crossing is found in the so-called polarization
+cage regime. In this regime, the motion of the slow environmental
+degrees of freedom, such as the rest of torsions of the loop backbone,
+is required for the system to relax off the transition state region. In the
+case of EcDHFR the caging effect is so intense that it manifests itself
+with the presence of an intermediate when an additional torsional
+angle is incorporated in the reaction coordinate. These observations
+are also relevant for the treatment of internal friction in the study of
+protein folding processes, which is mainly due to torsional degrees of
+freedom.
+Engineering of enzymatic loops has attracted an increased
+attention as a strategy to alter enzymatic function, stability, and spe-
+ciﬁcity. The framework presented here offers an opportunity to
+rationalize the consequences of mutations on loop kinetics. It reveals
+how mutations can increase/decrease loop kinetics by decreasing/
+increasing the torsional barrier associated to the backbone rearran-
+gement. This is mostly a local effect around a particular peptide group
+that can be understood in terms of changes in protein-loop and/or
+intra-loop interactions. On the other side, mutations can also con-
+tribute to a ﬁne-tuning of loop kinetics through a change in the
+friction, which is a more collective effect involving the rearrangement
+of the whole loop backbone. This picture can be extended not only to
+loop motions in other enzymatic systems but also to lid motions and
+conformational changes of larger protein motifs51, which could involve
+a few key torsional rearrangements determining the barrier height
+accompanied by an extensive backbone readaptation entering as a
+friction into the rate constant. As the importance of protein con-
+formational dynamics is increasingly recognized, identifying the
+molecular rearrangements that control its kinetics is critical.
+Methods
+Preparation of the systems
+The simulation PTP1B system was based on the PDB structure 6B90,
+which contains the enzyme with the studied loop in both states (closed
+and open). The missing residues were taken from PDB structure 4Y14
+after aligning it using PyMOL52. The hydrogen atoms and tautomeric
+states were assigned with pdb4amber from AmberTools20. The pro-
+tonation states were assigned with Propka 3.053 at pH = 7.0. The pro-
+tonated PTP1B structures (with closed and open loop) were described
+using the ff19SB force ﬁeld54. OPC water55 box and sodium counterions
+were added with tleap from AmberTools2056. The two systems were
+then minimized, the simulation box size was relaxed by running 100 ps
+of NPT MD followed by 100 ns of NVT MD using pmemd of Amber2056.
+Full details of the equilibration and simulation protocol are given in the
+SI. Except when indicated, all simulations employed a timestep of 2 fs
+and the SHAKE algorithm57 was used to constrain bond lengths. Peri-
+odic boundary conditions were applied, long-range electrostatic
+interactions were treated with PME58 and a non-bonded cutoff distance
+of 8.0 Å was used for van der Waals interactions. Langevin thermostat
+was used to control the temperature with a collision frequency of
+2.0 ps−1. The same system preparation and relaxation protocol was
+used for the YopH system. In this case the starting PDB structures for
+the closed and open states were 1YPT and 2I42, respectively, removing
+the vanadate ion present in the active site of the latter. Missing
+C-terminal residues in 1YPT were added from 2I42. In the case of
+EcDHFR the reference X-ray structures for the closed and open states
+were 1RX2 and 1RA1, respectively. To simulate the apo form, substrate
+and cofactor were removed.
+See “Data availability” section for the ﬁles containing parameters
+and relaxed structures of the enzymes in the two states.
+Conventional molecular dynamics
+The thermodynamic ensembles with the loop in closed and open
+states were obtained by running 10 × 100 ns NVT simulations in each
+Fig. 6 | Free energy landscape for the M20 loop closed-to-open conformational
+change in EcDHFR. a Free energy proﬁle for the closed (left) to open (right)
+transition along the s path-CV. The shaded region corresponds to the statistical
+uncertainty (95% CI); b Average RMSD measured for the backbone atoms of the
+M20 loop for snapshots obtained from the Umbrella Sampling simulations along
+the path-CV with respect to the X-ray structures (PDB 1RA1 and 1RX2)
+corresponding to the closed (blue) and open (red) states. The shaded region cor-
+responds to the statistical uncertainty; c Evolution of the individual CVs (distances
+on the right vertical axis and dihedrals on the left vertical axis) along the MFEP. The
+CVs used in the ASM calculations are: ϕ17, ψ17, ϕ18 torsional angles and the distances
+Asn18Cγ-His45Cα (d1) and Asn18Cγ-Glu120Cα (d2).
+Article
+https://doi.org/10.1038/s41467-024-46723-9
+Nature Communications|   (2024) 15:2490 
+9

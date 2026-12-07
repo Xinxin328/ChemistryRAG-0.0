@@ -1,0 +1,57 @@
+{
+ "page": {
+  "doc_id": "doc_f893717d17f7",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_f893717d17f7-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 8,
+  "layout": "two_column_with_full_width_figure_area_above_text",
+  "visual_anchor": "本页只有两个文本块，且都落在 y=670.1—742.7 的页底带：b000 在左（x=39.7—294.9）、b001 在右（x=306.1—561.4），ro=0/1 与左右栏序一致；y=670 以上的整片区域没有任何 segment 的 bbox。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页面上部（y≈0—670）文本层无任何 segment；版面上该区域内容无法由文本层确定，页面上也没有检测到任何图注 segment。",
+   "b000 是最末一段的左栏部分，止于 'However, this is not'，由右栏 b001 的 'very surprising…' 续接；b001 止于 'a relatively conserved residue at'，续于下一页（batch E24）。",
+   "印出页码 8 与期刊页脚 'Nature Communications| (2025) 16:2809'、页眉 'Article'/'https://doi.org/10.1038/s41467-025-57983-4' 只出现在 raw 文本里，未进入任何 segment。",
+   "本页未出现任何表格或独立公式。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "missing_caption",
+    "segments": [
+     "doc_f893717d17f7:p008:b000"
+    ],
+    "finding": "本页上部 y<670 全部为空、无文本块，但也没有图注 segment；若该区域确为插图，则其图注在解析中缺失，需人工确认。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f893717d17f7:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 承接上一页的 'Conversely,'，受体名 'GPR34, P2RY10, GPR174, PAFR, GPR183, and GPR55'、'DP2 and GPR132'、'MRGPRX4' 与 'lipid bilayer–solvent boundary' 逐字；'extracellular- facing' 保留行末连字符，段末 'However, this is not' 由右栏 b001 续接。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p008:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "右栏 text 以 'very surprising because MRGPRX4’s ligands…' 承接 b000 未完句，'DCA-3P and bile acids'、'hydrophobic–hydrophilic mismatch'、'polar-in group' 逐字；末行 'a relatively conserved residue at' 在 y=742.7 页底截止，续于下一页。"
+  }
+ ]
+}

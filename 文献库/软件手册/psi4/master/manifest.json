@@ -1,0 +1,15 @@
+{
+  "software": "Psi4",
+  "version": "master",
+  "base_url": "https://psicode.org/psi4manual/master/",
+  "source": "Psi4 manual (master); pages split at h2/h3",
+  "licence": "LGPL-3.0 for Psi4; manual pages state no separate licence",
+  "terms_url": "https://psicode.org/",
+  "pages": [
+    {"page_id": "010_scf", "url": "https://psicode.org/psi4manual/master/scf.html", "split": "headings", "note": "SCF: convergence, DIIS, reference"},
+    {"page_id": "020_dft", "url": "https://psicode.org/psi4manual/master/dft.html", "split": "headings", "note": "DFT: functionals, grids, dispersion"},
+    {"page_id": "030_opt", "url": "https://psicode.org/psi4manual/master/opt.html", "split": "headings", "note": "geometry optimization"},
+    {"page_id": "040_basis", "url": "https://psicode.org/psi4manual/master/basissets_byfamily.html", "split": "headings", "note": "basis set families"},
+    {"page_id": "050_options", "url": "https://psicode.org/psi4manual/master/optionshandling.html", "split": "headings", "note": "option handling"}
+  ]
+}

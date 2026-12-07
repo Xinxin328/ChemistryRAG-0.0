@@ -1,0 +1,138 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 3,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p003.png",
+  "printed_page": "3",
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 2 two dark EDX maps side by side at bottom (a Pd-ZnZrOx with red/green/blue Pd Zn Zr legend; b Cu-ZnZrOx with Cu Zn Zr legend; 10 nm scale bars); 'Copper speciation and promotional effect' bold subheading mid right column.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Last line of left column is split: b000 ends '...less prone to split H2' and the remainder '23, this could rationalize' (citation 23 + words) is a separate segment b001 that comes next in ro; no text lost.",
+   "b003 merges the subheading 'Copper speciation and promotional effect' with its paragraph.",
+   "Justified lines in b000 are split word-per-line ('phases / are / associated / ...', 'X-ray / absorption / near-edge ...') but words are complete.",
+   "Fig. 2 panel letters, legends and scale bars are separate figure-text segments."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p003-01.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p003-02.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p003-03.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p003-04.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p003-05.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "segment_split_mid_line",
+    "segments": [
+     "doc_f5e538c35463:p003:b000",
+     "doc_f5e538c35463:p003:b001"
+    ],
+    "finding": "The final line of the left column is broken across two segments: b001 ('23, this could rationalize') is the tail of b000's last sentence; merge."
+   },
+   {
+    "kind": "heading_merged_into_body",
+    "segments": [
+     "doc_f5e538c35463:p003:b003"
+    ],
+    "finding": "Subheading 'Copper speciation and promotional effect' is merged into the paragraph segment."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing",
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "Left column matches crops: '5- 10 nm', 'ca. 1 nm', '(<600 K)' with less-than sign, 'ca. 2.9 Å for ZnO', 'Au L2 edges', H2-TPR; final line tail ', this could rationalize' is in b001."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "Line-tail fragment of b000's last sentence: citation 23 and ', this could rationalize' match the image (bottom right of left column); sentence continues in b002."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p003:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Right column top matches crop: 'M-In2O3', 'Supplementary Fig. 7-9', 'ca. 6 Zn neighbors', 'PdZn nanoalloy', 'H2- TPR'; citations 6,11 and 6,8,9,24 merged."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p003:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Subheading + paragraph match crop: '100-h test', '50 h induction time (STY = ca. 0.55 gMeOH h−1 gcat−1)' with minus signs, 'ca. 9 versus 4 and 3%', 'ca. 90 versus 70%', 'ca. 5%', 'negative nH2'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p003:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 panel titles 'Pd-ZnZrOx', 'Cu-ZnZrOx' and panel letters a, b."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p003:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 EDX colour legends 'Pd Zn Zr' and 'Cu Zn Zr'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p003:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 scale-bar labels '10 nm' x2."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p003:b007",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 2 caption matches crop: 'EDX maps of (a) Pd-ZnZrOx and (b) Cu-ZnZrOx catalysts after CO2 hydrogenation for 20 h. Reaction conditions as in the caption of Fig. 1.'"
+  }
+ ]
+}

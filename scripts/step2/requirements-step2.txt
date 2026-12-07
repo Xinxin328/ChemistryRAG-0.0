@@ -1,0 +1,11 @@
+# Step 2 environment (.venv-step2, created with --system-site-packages on D:\anaconda Python 3.9.1)
+# torch 2.8.0+cu128, numpy 2.0.2 come from the base environment and are not reinstalled here.
+transformers==4.56.2
+tokenizers==0.22.2
+safetensors==0.7.0
+huggingface-hub==0.36.2
+regex==2026.1.15
+faiss-cpu==1.13.0
+psycopg2-binary==2.9.12
+PyMuPDF==1.26.5
+requests==2.32.5

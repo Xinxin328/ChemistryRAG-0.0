@@ -1,0 +1,89 @@
+{
+ "page": {
+  "doc_id": "doc_d23e7f8ece71",
+  "pdf_page": 5,
+  "image": "step1/corpus_v1/review_images/doc_d23e7f8ece71-p005.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b004 的 bbox 为 x=51.5—555.5、y=423.3—463.8，横跨两栏宽度，ro=1；b000/b001 的 bbox 为 x=51.5—291.5（左栏），b002/b003 的 bbox 为 x=315.4—555.5（右栏），ro=2—5；页眉 b005 之下 y=49.4—423.3 无 segment。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b005 为页眉 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，ro=0。",
+   "页顶 y=49.4—423.3 之间没有 segment，对应图 2 的版面区域；b004 是图 2 的图注，bbox 横跨两栏。",
+   "b001 的句子在 'chemical-shift driven' 处结束，右栏 b002 以 'structure determination protocols' 接续，跨栏断句完整。",
+   "b003 的 content_role 为 caption_candidate，但文本是正文：'Figure 4 shows the prediction error...' 一直写到最后的小节标题 'Experimental Benchmark Set and Polymorphs.'，属角色判错。",
+   "b004 图注的第 (B) 句文本为 'Histogram of the of prediction error'，出现重复的 'of the'，无法从文本层判断是原文笔误还是解析重复。",
+   "正文提到 Table 1、Figure 3—5，但本页没有表格段，tables.jsonl 在本页也无条目。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_d23e7f8ece71:p005:b003"],
+    "finding": "b003 被标为 caption_candidate，实际是整栏正文（'Figure 4 shows the prediction error for different types of protons...' 至小节标题 'Experimental Benchmark Set and Polymorphs.'），应改为 body_candidate。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_d23e7f8ece71:p005:b005",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，是期刊页眉，bbox y=39.4—49.4 位于版心之上。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p005:b004",
+   "decision": "hold",
+   "content_kind": "caption",
+   "defects": ["text_extra_or_interleaved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注大部完整（(A)(B)(C)(D)(E)(F) 面板齐全，含 '50 snapshots' 类表述与 '1H' 标签），但 (B) 句逐字为 'Histogram of the of prediction error between ShiftML2 predictions and DFT-computed shieldings'，出现重复的 'of the'；文本层无法判断是原文笔误还是解析重复插入，按 text_extra_or_interleaved hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "逐字含 'up to 50 snapshots taken every 100 fs from MD simulations'、'0.58 ppm against 0.55 ppm RMSE for AZD5718'、'0.50 ppm against 0.45 ppm RMSE for form 4 of AZD8329'、'0.49 ppm against 0.42 ppm RMSE for cocaine'、'cocaine, AZD5718 and form 4 of AZD8329'，化合物编号与全部数值齐全；'1H' 上标压平，'materials.14' 引用号粘连。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p005:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "逐字含 'It also enables more confident on-the-fly computations of chemical shifts of intermediate structures'，词句完整；末行 'in chemical-shift driven' 在栏末截断，由右栏 b002 接续。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p005:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "三行完整段落 'structure determination protocols, resulting in a potentially more powerful driving force toward the experimental structure.38'，'structure.38' 的引用号粘连但句意完整。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p005:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "整栏正文逐字含 'H−C(sp3) and H−C(aromatic), making up 90% of the test set'、'below 0.5 ppm'、'below 0.9 ppm'、'alkyne protons, for which the RMSE was found to be 5.3 ppm'、'chemical shift RMSE of 0.79 ppm'、'a benchmark set of 13 molecular crystals'，数值与 sp3 上标标签齐全；'3,5-dimethy- / limidazole'、'H- / bonded' 行末连字符保留；末句 'Figure 5A compares the' 在页底截断。"
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+neighboring replicas every 10 ps. We simulate each replica for
+100 ns. We only use the 300 K replica for analysis.
+We perform the WT-MetaD simulation at 300 K using the
+backbone dihedral angles Φ1, Φ2, and Φ3 as CVs and a bias
+factor of 5. We use an initial Gaussian height of 1.2 kJ/mol, a
+Gaussian width of 0.2 rad, and deposit Gaussians every 1 ps. We
+run the WT-MetaD simulation for 200 ns. We calculate c(t)
+every 50 ps using a grid of 2003 over the domain [−π,π]3. We
+skip the ﬁrst 40 ns of the run (i.e., ﬁrst 20%) to ensure that we
+avoid the period at the beginning of the simulation where the
+weights are not equilibrated. We normalize the weights such that
+they lie in the range 0 to 1.
+For the landmark selection data sets, we employ features saved
+every 2 ps for the WT-MetaD simulation and every 1 ps for the
+PT simulation. This results in data sets of 8 × 104 and 1 × 105
+samples for the WT-MetaD and PT simulations, respectively.
+We select 4000 landmarks for the training from these data sets,
+using weighted random sampling for the PT simulation and
+weight-tempered random sampling with α = 2 for the WT-
+MetaD simulations.
+For the embeddings, we use sines and cosines of the dihedral
+angles (Φ1, Ψ1, Φ2, Ψ2, Φ3, Ψ3) as input features (k = 12), and
+the number of output CVs is 2 (d = 2). We do not standardize or
+preprocess the input features further.
+3.2. NN Architecture. For the NN, we use the same size and
+number of layers as in the work of van der Maaten and
+Hinton.26,90 The NN consists of an input layer with a size equal
+to the dimension of the feature space k, followed by three hidden
+layers of sizes h1 = 500, h2 = 500, and h3 = 2000, and an output
+layer with a size equal to the dimension of the latent space d.
+To allow for any output value, we do not wrap the output layer
+within an activation function. Moreover, for all hidden layers, we
+employ leaky rectiﬁed linear units (leaky ReLU)91 with a leaky
+parameter set to 0.2. Each hidden layer is followed by a dropout
+layer92 (dropout probability p = 0.1). For the details regarding
+the architecture of NNs, see Table 1.
+3.3. Training Procedure. We shuﬄe the training data sets
+and divide them into batches of size 500. We initialize all
+trainable weights of the NNs with the Glorot normal scheme93
+using the gain value calculated for leaky ReLU. The bias
+parameters of the NNs are initialized with 0.005.
+We minimize the loss function given by eq 16 using the Adam
+optimizer94 with AMSGrad,95 where we use learning rate η =
+10−3 and momenta β1 = 0.9 and β2 = 0.999. We also employ a
+standard L2 regularization term on the trainable network
+parameters in the form of weight decay set to 10−4. We perform
+the training for 100 epochs in all cases. The loss function
+learning curves for the systems considered here are shown in
+Section S7 in Supporting Information.
+We report all hyperparameters used to obtain the results in
+this work in Table 1. For reproducibility purposes, we also list
+the random seeds used while launching the training runs (the
+seed aﬀects both the landmark selection and the shuﬄing of the
+landmarks during the training).
+3.4. Kernel Density Estimation. We calculate FESs for the
+trained MRSE embeddings using kernel density estimation
+(KDE) with Gaussian kernels. We employ a grid of 2002 for the
+FES ﬁgures. We choose the bandwidths for each simulation data
+set by ﬁrst estimating them using Silverman’s rule and then
+adjusting the bandwidths by comparing the KDE FES to an FES
+obtained with a discrete histogram. We show a representative
+comparison between KDE and discrete FESs in Section S6 in
+Supporting Information. We employ reweighting for FESs from
+WT-MetaD simulation data where we weigh each Gaussian
+KDE kernel by the statistical weight w(R) of the given data
+point.
+3.5. Data Availability. The data supporting the results of
+this study are openly available at Zenodo81 (DOI: 10.5281/
+zenodo.4756093). PLUMED input ﬁles and scripts required to
+replicate the results presented in the main text are available from
+the PLUMED NEST60 under plumID:21.023 at https://www.
+plumed-nest.org/eggs/21/023/.
+4. RESULTS
+4.1. Müller-Brown Potential. We start by considering a
+single particle moving on the two-dimensional Müller-Brown
+potential, as shown in Figure 4a. We use this system as a simple
+test to check if the MRSE method can preserve the topography
+of the FES in the absence of any dimensionality reduction when
+performing a mapping with a relatively large NN.
+We train the MRSE embeddings on simulation data sets
+obtained from WT-MetaD simulations using the coordinates x
+and y as CVs. Here, we show only the results obtained with bias
+factor γ = 5, while the results for other values are shown in
+Section S8 in Supporting Information. The MRSE embeddings
+can be freely rotated, and overall rotation is largely determined
+by the random seed used to generate the embeddings.
+Therefore, to facilitate comparison, we show here results
+obtained using the Procrustes algorithm to ﬁnd an optimal
+rotation of the MRSE embeddings that best aligns with the
+original coordinates x and y. The original non-rotated
+embeddings are shown in Section S8 in Supporting Information.
+We present the FESs obtained with the MRSE embeddings in
+Figure 4b,c. We can see that the embeddings preserve the
+topography of the FESs very well and demonstrate a ﬁne
+separation of metastable states, both when we incorporate the
+weights into the training through eq 9 (panel b), and when we do
+not (panel c).
+To quantify the diﬀerence between the x and y coordinates
+and the CVs found by MRSE, we normalize all coordinates and
+plot CV1 as a function of x and CV2 as a function of y. In Figure 5,
+we can see that the points lie along the identity line, which shows
+Table 1. Hyperparameters Used to Obtain the Results
+Reported in This Paper
+hyperparameter
+Müller-Brown
+alanine dipeptide
+alanine
+tetrapeptide
+features
+x and y
+heavy atom
+distances
+dihedral angles
+(cos/sin)
+NN architecture
+[2, 500, 500,
+2000, 2]
+[21, 500, 500,
+2000, 2]
+[12, 500, 500,
+2000, 2]
+optimizer
+Adam
+(AMSGrad)
+Adam
+(AMSGrad)
+Adam (AMSGrad)
+number of
+landmarks
+N = 2000
+N = 4000
+N = 4000
+batch size
+Nb = 500
+Nb = 500
+Nb = 500
+training
+iterations
+100
+100
+100
+learning rate
+η = 10−3
+η = 10−3
+η = 10−3
+seed
+111
+111
+(SI: 222, 333)
+111
+leaky parameter
+0.2
+0.2
+0.2
+dropout
+p = 0.1
+p = 0.1
+p = 0.1
+weight decay
+10−4
+10−4
+10−4
+β1, β2
+0.9 and 0.999
+0.9 and 0.999
+0.9 and 0.999
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6292

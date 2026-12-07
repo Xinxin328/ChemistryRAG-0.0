@@ -1,0 +1,10 @@
+{"qid":"lammps-01","software":"LAMMPS","query":"LAMMPS 的 units 命令支持哪些单位制？","expected_section":"lammps-stable:units","expected_fact":"metal"}
+{"qid":"lammps-02","software":"LAMMPS","query":"LAMMPS 的 fix_nh 用的是什么恒温器/恒压器？","expected_section":"lammps-stable:fix_nh","expected_fact":"Nose"}
+{"qid":"lammps-03","software":"LAMMPS","query":"LAMMPS 的 kspace_style pppm 精度怎么控制？","expected_section":"lammps-stable:kspace_style","expected_fact":"accuracy"}
+{"qid":"gromacs-01","software":"GROMACS","query":"GROMACS 的 dt 默认值是多少？","expected_section":"gromacs-2024.5:dt","expected_fact":"0.001"}
+{"qid":"gromacs-02","software":"GROMACS","query":"GROMACS 的 nsteps 默认值是多少？","expected_section":"gromacs-2024.5:nsteps","expected_fact":"0"}
+{"qid":"gromacs-03","software":"GROMACS","query":"GROMACS 的 coulombtype 有哪些可选值？","expected_section":"gromacs-2024.5:coulombtype","expected_fact":"PME"}
+{"qid":"plumed-01","software":"PLUMED","query":"PLUMED 的 METAD 偏置怎么设置？","expected_section":"plumed-2.9:METAD","expected_fact":"PACE"}
+{"qid":"qe-01","software":"Quantum ESPRESSO","query":"Quantum ESPRESSO 的 ecutwfc 默认值是多少？","expected_section":"quantum espresso-7.4:ecutwfc","expected_fact":"REQUIRED"}
+{"qid":"qe-02","software":"Quantum ESPRESSO","query":"Quantum ESPRESSO 的 conv_thr 默认值是多少？","expected_section":"quantum espresso-7.4:conv_thr","expected_fact":"1.D-6"}
+{"qid":"qe-03","software":"Quantum ESPRESSO","query":"Quantum ESPRESSO 的 mixing_beta 默认值是多少？","expected_section":"quantum espresso-7.4:mixing_beta","expected_fact":"0.7"}

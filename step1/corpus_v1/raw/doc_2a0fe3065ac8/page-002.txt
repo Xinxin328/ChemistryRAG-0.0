@@ -1,0 +1,146 @@
+explored during MD simulations signiﬁcantly deviate from the dis-
+tribution of the training data.
+The ongoing progress in MLFF development has resulted in a wide
+range of increasingly sophisticated model architectures aiming to
+improve the extrapolation behavior. Among these, message passing
+neural networks (MPNNs)9,12,34 have emerged as a particularly effective
+class of architectures. MPNNs can be considered as a generalization of
+convolutions to handle unstructured data domains, such as molecular
+graphs. This operation provides an effective way to extract features
+from the input data and is ubiquitous in many modern ML archi-
+tectures. Recent advances in this area focused on the incorporation of
+physically meaningful geometric priors8,11,23,35,36. This has lead to so-
+called equivariant MPNNs, which have been found to reduce the
+obtained approximation error36–40 and offer better data efﬁciencies
+than invariant models36. Invariant models rely on pairwise distances to
+describe atomic interactions, as they do not change upon rotation5.
+However, with growing system size, ﬂexibility or chemical hetero-
+geneity, it becomes increasingly harder to derive the correct interac-
+tion patterns within this limited representation. This is why equivariant
+models enable to incorporate additional directional information, to
+capture interactions depending on the relative orientation of neigh-
+boring atoms. It allows them to discriminate interactions that can
+appear inseparable to simpler models37,41 and to learn more transfer-
+able interaction patterns from the same training data.
+A fundamental building block of most equivariant architectures is
+the tensor product. It is evaluated within the convolution operation
+(f ∗g)(x) between pairs of functions f(x) and g(x) expanded in linear
+bases42. The result is then deﬁned in the product space of the original
+basis function sets. Thus, the associated product space quickly
+becomes computationally intractable as it grows exponentially in the
+number of convolution operations.
+In SO(3) equivariant architectures, convolutions are performed
+over the SO(3) group of rotations in the basis of the spherical harmo-
+nics. The exponential growth of the associated function space is
+avoided by ﬁxing the maximum degree lmax of the spherical harmonics
+in the architecture. The maximum degree has been shown to be closely
+connected to accuracy, data efﬁciency24,36 and linked to the reliability
+of the model in MD simulations. However, SO(3) convolutions scale as
+l6
+max, which can increase the prediction time per conformation by up to
+two orders of magnitude compared to an invariant model32,43. This has
+lead to a situation where one has to compromise between accuracy,
+stability and speed, which can pose signiﬁcant practical problems that
+need to be addressed before such models can become useful in
+practice for high-throughput or extensive exploration tasks.
+We take this as motivation to propose a Euclidean self-attention
+mechanism that replaces SO(3) convolutions with a ﬁlter on the
+relative orientation of atomic neighborhoods, representing atomic
+interactions without the need for expensive tensor products. Our
+solution builds on recent advances in neural network architecture
+design44 and from the ﬁeld of geometric deep learning36,37,39,45. Our
+SO3KRATES method uses a sparse representation for the molecular
+geometry and restricts projections of all convolution responses to
+the most relevant invariant component of the equivariant basis
+functions. Due to the orthonormality of the spherical harmonics,
+such a projection corresponds to the trace of the product-tensor,
+which can be expressed in terms of a linear-scaling inner product.
+This enables efﬁcient scaling to high-degree equivariant repre-
+sentations without sacriﬁcing computational speed and memory
+cost. Force predictions are obtained from the gradient of the
+resulting invariant energy model, which represents a piece-wise lin-
+earization that is naturally equivariant. Throughout, a self-attention
+mechanism is used to decouple invariant and equivariant basis ele-
+ments within the model. We compare the stability and speed of the
+proposed SO3KRATES model with current state-of-the art ML potentials
+and ﬁnd that our solution overcomes the limitations of current
+equivariant MLFFs, without compromising on their advantages. Our
+proposed mathematical formulation leading to an efﬁcient equivar-
+iant architecture enables reliably stable MD simulations with a
+speedup of up to a factor of
+~30 over equivariant MPNNs with
+comparable stability and accuracy32. To demonstrate this, we run
+accurate nanosecond-long MD simulations for supra-molecular
+structures within only a few hours, which allows us to calculate
+Fourier transforms of converged velocity auto-correlation functions
+for structures that range from small peptides with 42 atoms up to
+nanostructures with 370 atoms. We further apply our model to
+explore the topology of the PES of docosahexaenoic acid (DHA) and
+Ac-Ala3-NHMe by investigating 10k minima using a minima hopping
+algorithm46. Such an investigation requires roughly 30M FF evalua-
+tions that are queried at temperatures between a few 100 K up to
+~1200 K. With DFT methods, this analysis would require more than a
+year of computation time. Existing equivariant MLFFs with compar-
+able prediction accuracy would run more than a month for such an
+analysis. In contrast, we are able to perform the simulation in only
+2.5 days, opening up the possibility to explore hundreds of thou-
+sands of PES minima on practical timescales. Furthermore, we show
+that SO3KRATES enables the detection of physically-valid minima
+conformations which have not been part of the training data. The
+ability to extrapolate to unknown parts of the PES is essential for
+scaling MLFFs to large structures, since the availability of ab-initio
+reference data can only cover sub-regions for conformationally rich
+structures.
+We also examine the impact of disabling the equivariance prop-
+erty in our network architecture to gain a deeper understanding of its
+inﬂuence on the characteristics of the model and its reliability in MD
+simulations. Here we ﬁnd, that the equivariant nature can be linked to
+the stability of the resulting MD simulation and to the extrapolation
+behavior to higher temperatures. We are able to show, that equivar-
+iance lowers the spread in the error distribution even when the test
+error estimate is the same on average. Thus, using directional infor-
+mation via equivariant representations shows analogies in spirit to
+classical ML theory, where mapping into higher dimensions yields
+richer features spaces that are easier to parametrize47–49.
+Results
+From equivariant message passing neural networks to separat-
+ing invariant and equivariant structure: SO3KRATES
+MPNNs34 carry over many of the properties of convolutions to
+unstructured input domains, such as sets of atomic positions in
+Euclidean space. This has made them one promising approach for the
+description of the PES12,17,24,36,50–52, where the potential energy is typi-
+cally predicted as
+Epotð~r1, . . . ,~rnÞ =
+X
+n
+i = 1
+Ei:
+ð1Þ
+The energy contributions Ei 2 R are calculated from high-dimensional
+atomic representations f ½T
+i . They are constructed iteratively (from
+T steps), by aggregating pairwise messages mij over atomic neighbor-
+hoods N ðiÞ
+f ½t + 1
+i
+= UPD
+f ½t
+i ,
+M
+j2N ðiÞ
+mij
+0
+@
+1
+A,
+ð2Þ
+where UPD( ⋅) is an update function that mixes the representations
+from the prior iteration and the aggregated messages.
+One way of incorporating the rotational invariance of the PES is to
+build messages that are based on potentially incomplete sets of
+invariant inputs such as distances, angles or dihedral angles. An
+alternative is to use SO(3) equivariant representations36,38,39,52 within a
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+2

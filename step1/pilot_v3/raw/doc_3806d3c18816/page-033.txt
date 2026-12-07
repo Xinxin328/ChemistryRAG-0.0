@@ -1,0 +1,44 @@
+SUPPLEMENTARY TABLES
+Supplementary Table 1: On-the-ﬂy Training Settings of Gaussian Process
+Kernel Cutoﬀ(˚A)
+Initial Hyps
+Optimized Hyps
+σsig (eV · ˚A−1) l (˚A) σn (eV · ˚A−1) σsig (eV · ˚A−1) l (˚A) σn (eV · ˚A−1)
+2-body
+7.2
+0.2
+1.0
+0.05
+3.27e-2
+0.518
+0.140
+3-body
+7.2
+1.0e-4
+1.0
+0.05
+3.75e-5
+0.691
+0.140
+TABLE 1: GP hyperparameters
+In the Bayesian active learning of stanene, we start constructing a 4 × 4 × 1 supercell of
+stanene (32 atoms in total), a size that can be tackled with ﬁrst-principles techniques. The
+lattice constant a = 4.58˚A and buckling height d = 0.83˚A are determined from the DFT
+structural optimization. The vacuum size of c = 20˚A is used to make sure that the stanene
+monolayer is well isolated so that the periodic boundary condition in the z-direction has
+little inﬂuence on the result. We perform MD with the MGP BFF using a time step of 1 fs,
+and the Velocity Verlet algorithm to integrate Newton’s equations of motion, in the NVE
+ensemble.
+We use Quantum-ESPRESSO [1], a plane-wave implementation of DFT, and an ultra-
+soft pseudo-potential with PBEsol [2] exchange-correlation functional for Sn. The k-point
+mesh is 4 × 4 × 1, and the energy cutoﬀis 50 Ry, with charge density cutoﬀof 400 Ry.
+Python is used in all our code except for DFT. FLARE [3] is our base framework of
+Bayesian active learning with GP, and the newly developed MGP is inserted into the work-
+ﬂow. The radial cutoﬀs for local environments are chosen as 7.2˚A, the right end of the fourth
+peak in the radial distribution function (RDF). The cutoﬀs are tuned from maximizing the
+objective function (maximize likelihood and minimize redundancy).
+The initialization of signal strength (σ), length scale l and noise σn are shown in the
+table below, and are optimized to maximize the marginal likelihood function during the
+training, using the BFGS algorithm [4–7]. More details on the hyperparameter optimization
+are explained in our earlier work [3].
+3

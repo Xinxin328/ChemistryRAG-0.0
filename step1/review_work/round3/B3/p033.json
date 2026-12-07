@@ -1,0 +1,409 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 33,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p033.png",
+  "printed_page": 3,
+  "layout": "single_column",
+  "visual_anchor": "Ruled grid table with two-level header ('Initial Hyps' / 'Optimized Hyps' each spanning three sigma_sig, l, sigma_n sub-columns) near top, 'TABLE 1: GP hyperparameters' centred below it, then four prose paragraphs; printed '3' bottom centre.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "SUPPLEMENTARY TABLES section start; Supplementary Table 1 (GP hyperparameters) plus SI methods prose (DFT/MD settings). Round-2 hold/exclusion as references was wrong (C-04).",
+   "Table 1 header split into three segments with ro b003 (spanning group labels) before b002 (Kernel, Cutoff); all 8 columns recoverable; approved as a whole.",
+   "Software named without versions: Quantum-ESPRESSO, Python, FLARE; no version numbers printed on this page.",
+   "Key parameters verified at 300 dpi: a = 4.58 Å, d = 0.83 Å, c = 20 Å, 1 fs, 4×4×1 k-mesh, 50 Ry / 400 Ry, 7.2 Å cutoffs."
+  ],
+  "tables": [
+   {
+    "table_ref": "Supplementary Table 1",
+    "segments": [
+     "doc_3806d3c18816:p033:b003",
+     "doc_3806d3c18816:p033:b002",
+     "doc_3806d3c18816:p033:b004",
+     "doc_3806d3c18816:p033:b005",
+     "doc_3806d3c18816:p033:b006"
+    ],
+    "complete": true,
+    "structure_ok": true,
+    "values_match_image": true,
+    "note": "2 data rows (2-body, 3-body) x 8 columns; each data row is one segment with 8 values in column order; header units 'eV · Å−1' keep the minus exponent; e-notation (3.27e-2, 1.0e-4, 3.75e-5) matches print. Group spans (3+3) implied by repeated sub-header triple. Header ro b003 before b002."
+   }
+  ],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p033-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p033-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p033-03.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p033:b000",
+     "doc_3806d3c18816:p033:b001",
+     "doc_3806d3c18816:p033:b002",
+     "doc_3806d3c18816:p033:b003",
+     "doc_3806d3c18816:p033:b004",
+     "doc_3806d3c18816:p033:b005",
+     "doc_3806d3c18816:p033:b006",
+     "doc_3806d3c18816:p033:b007",
+     "doc_3806d3c18816:p033:b008",
+     "doc_3806d3c18816:p033:b009",
+     "doc_3806d3c18816:p033:b010",
+     "doc_3806d3c18816:p033:b011",
+     "doc_3806d3c18816:p033:b012",
+     "doc_3806d3c18816:p033:b013",
+     "doc_3806d3c18816:p033:b014",
+     "doc_3806d3c18816:p033:b015",
+     "doc_3806d3c18816:p033:b016",
+     "doc_3806d3c18816:p033:b017",
+     "doc_3806d3c18816:p033:b018",
+     "doc_3806d3c18816:p033:b019",
+     "doc_3806d3c18816:p033:b020",
+     "doc_3806d3c18816:p033:b021",
+     "doc_3806d3c18816:p033:b022",
+     "doc_3806d3c18816:p033:b023",
+     "doc_3806d3c18816:p033:b024",
+     "doc_3806d3c18816:p033:b025",
+     "doc_3806d3c18816:p033:b026",
+     "doc_3806d3c18816:p033:b027"
+    ],
+    "finding": "Entire page (Supplementary Table 1 cells, caption and SI methods prose) labelled references_candidate; should be table/caption/body roles."
+   },
+   {
+    "kind": "unflagged_table",
+    "segments": [
+     "doc_3806d3c18816:p033:b002",
+     "doc_3806d3c18816:p033:b003",
+     "doc_3806d3c18816:p033:b004"
+    ],
+    "finding": "Header segments of Supplementary Table 1 are flagged only overlaps_unverified_table; b003 (group labels) precedes b002 (Kernel/Cutoff) in reading order."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p033:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Bold all-caps heading 'SUPPLEMENTARY TABLES' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Bold subheading 'Supplementary Table 1: On-the-fly Training Settings of Gaussian Process' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b003",
+   "decision": "approved",
+   "content_kind": "table_content",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "reading_order_page_level"
+   ],
+   "table_ref": "Supplementary Table 1",
+   "basis": "Header group labels 'Initial Hyps' and 'Optimized Hyps' match the spanning header cells at 300 dpi; ordered before b002."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b002",
+   "decision": "approved",
+   "content_kind": "table_content",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split",
+    "ligature_or_spacing"
+   ],
+   "table_ref": "Supplementary Table 1",
+   "basis": "Header cells 'Kernel' and 'Cutoff (Å)' match crop; rendered 'Cutoff(˚A)'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b004",
+   "decision": "approved",
+   "content_kind": "table_content",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": "Supplementary Table 1",
+   "basis": "Six sub-header cells σsig (eV·Å−1), l (Å), σn (eV·Å−1) twice; minus in Å−1 retained; subscripts flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b005",
+   "decision": "approved",
+   "content_kind": "table_content",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": "Supplementary Table 1",
+   "basis": "Row '2-body 7.2 0.2 1.0 0.05 3.27e-2 0.518 0.140' matches crop cell by cell."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b006",
+   "decision": "approved",
+   "content_kind": "table_content",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": "Supplementary Table 1",
+   "basis": "Row '3-body 7.2 1.0e-4 1.0 0.05 3.75e-5 0.691 0.140' matches crop cell by cell (e-4, e-5 exponents with hyphen as printed)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b007",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Caption 'TABLE 1: GP hyperparameters' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Crop: '4 × 4 × 1 supercell of' with × signs retained."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'stanene (32 atoms in total) ... first-principles techniques. The' matches; 32 verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'a = 4.58Å and buckling height d = 0.83Å'; values match, Å split."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'vacuum size of c = 20Å'; matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Line 'monolayer is well isolated ... z-direction has' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Line '... MGP BFF using a time step of 1 fs,' matches; 1 fs verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Line 'and the Velocity Verlet algorithm ... in the NVE' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Word 'ensemble.' ends paragraph; matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'We use Quantum-ESPRESSO [1], a plane-wave implementation of DFT, and an ultra-' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'soft pseudo-potential with PBEsol [2] exchange-correlation functional for Sn. The k-point' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'mesh is 4 × 4 × 1, and the energy cutoff is 50 Ry, with charge density cutoff of 400 Ry.'; 'cutoffis'/'cutoffof' spacing lost."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'Python is used in all our code except for DFT. FLARE [3] is our base framework of' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'Bayesian active learning with GP, and the newly developed MGP is inserted into the work-' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'radial cutoffs ... chosen as 7.2Å, the right end of the fourth'; matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'peak in the radial distribution function (RDF). The cutoffs are tuned from maximizing the' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'objective function (maximize likelihood and minimize redundancy).' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'signal strength (σ), length scale l and noise σn' matches crop; subscript n flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'table below, and are optimized to maximize the marginal likelihood function during the' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'training, using the BFGS algorithm [4–7]. More details ...' matches; en dash retained."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p033:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'are explained in our earlier work [3].' matches."
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+complexity with respect to the training set size for inference. It
+is thus important to reduce the amount of training data while
+retaining diverse atomic environments and removing outliers
+to obtain both fast and accurate predictions of chemical shifts.
+To this end, we performed an iterative, batched FPS of the
+chemical environments, as described in the Methods section.
+Figure 1A shows the first and last FPS iterations on typical
+batches. The significant drop in minimum distance between
+FPS-selected samples after selecting 30,000 of the 50,000
+environments in an initial batch corresponds to symmetrically
+equivalent atomic sites in relaxed crystal structures. After
+gathering the FPS-selected environments from all batches after
+the final iteration, we obtained 67,535 1H environments.
+Figure 1B, C highlights the outliers among the selected 1H
+training environments identified following the scheme
+described in the Methods section. In total, 145 1H environ-
+ments were considered as outliers because they exhibit both
+relatively large prediction error and comparatively small
+prediction uncertainty (red points and lines in Figure 1C).
+Among the final 1H training environments, 86% were from
+distorted structures and 14% from relaxed structures. This
+highlights the importance of the presence of distorted
+structures in the training data in order to obtain a uniform
+sampling of the space of possible atomic environments.
+The final model was constructed by training 32 models on
+random half splits of the remaining training environments.
+Prediction uncertainties were estimated as the rescaled
+standard deviation of the 32 predictions to fit the error
+distribution, as described in ref 61.
+Model Evaluation and Comparison to ShiftML1.
+Figure 2 shows correlation plots between predicted and
+DFT-computed 1H shieldings in the test set as well as the
+associated distribution of prediction errors. We obtain an
+RMSE of 0.52 ppm and an R2 coefficient of 0.97, with 95% of
+the predictions having an error below 1 ppm. The RMSE was
+found to be slightly lower in relaxed structures (0.48 ppm)
+compared to MD structures (0.53 ppm). The presence of
+sodium or magnesium in crystal structures was found to raise
+both the prediction error (Figure 2C) and, to a lesser extent,
+uncertainty (Figure 2D). We attribute that to the relatively low
+number of structures containing these elements in the training
+set (226 structures containing Na, 65 containing Mg), coupled
+to the high charge density of these ions which induces a large
+change in the shielding on neighboring atomic sites. Although
+calcium and potassium are not significantly better represented
+in the training set (145 structures containing Ca, 176
+containing K), their reduced charge densities compared to
+Mg and Na induce lower perturbations of the shielding of
+neighboring atomic sites, which are better captured by the
+kernel.
+We observe a reduced prediction uncertainty and error for
+shieldings above 20 ppm (see Supplementary Figure S8). This
+behavior is expected considering that 90% of the training data
+have DFT shieldings computed above 20 ppm, which
+corresponds to typical chemical shifts of aliphatic and aromatic
+CH protons (<10 ppm). The reduced density of training data
+at lower shieldings (corresponding to higher chemical shifts)
+results in increased error and uncertainty of the predictions.
+To compare ShiftML1 and ShiftML2, we apply both models
+to the ShiftML1 test set, as well as all structures from the
+current test set which contain exclusively H, C, N, O, and S
+atoms (i.e., those for which ShiftML1 is applicable). Figure 3
+shows the 1H shift predictions of the two models for the
+ShiftML1 test set (Figure 3A, B) and for the relaxed (Figure
+3C,D) and finite temperature (Figure 3E,F) structures from
+the ShiftML2 test set, which only contain H, C, N, O, and S
+atoms. Table 1 summarizes the results obtained by both
+models. There are two striking conclusions that are illustrated
+by the figure and table. First, overall, ShiftML2 displays slight
+improvements over ShiftML1 for relaxed structures (0.47 ppm
+RMSE compared to 0.49 ppm on the ShiftML1 test set, and
+0.47 ppm RMSE compared to 0.51 ppm on relaxed structures
+from the ShiftML2 test set), indicating that the increase in the
+number of training environments was sufficient to avoid
+deterioration of the accuracy despite the greater chemical
+diversity. Second, ShiftML2 is substantially more accurate for
+finite temperature structures (0.53 ppm RMSE for ShiftML2
+compared to 0.98 ppm for ShiftML1), highlighting the greater
+robustness of a model trained on finite temperature structures
+Figure 1. (A) First (blue) and last (red) FPS selection step for a
+batch of up to 50,000 1H environments. The blue and red dashed
+lines show the threshold for the minimum distance between FPS-
+selected samples set to select environments in the first and last FPS
+selection steps, respectively. (B) Comparison of DFT-computed 1H
+shieldings and predictions for the training environments obtained
+through 5-fold cross-validation. (C) Comparison of the absolute error
+of the prediction and predicted uncertainty for the training
+environments selected by FPS. The red lines indicate the criteria
+used to discard outliers (red points in B and C).
+The Journal of Physical Chemistry C
+pubs.acs.org/JPCC
+Article
+https://doi.org/10.1021/acs.jpcc.2c03854
+J. Phys. Chem. C 2022, 126, 16710−16720
+16713

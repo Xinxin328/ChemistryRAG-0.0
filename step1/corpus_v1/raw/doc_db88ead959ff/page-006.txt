@@ -1,0 +1,174 @@
+factor at optimal carrier concentrations in the half-Heusler
+compounds. Strikingly, several materials exhibit room tempera-
+ture power factors higher than 100 µW cm−1 K−2 for both n- and
+p-type, and most of the compounds studied show power factors
+larger than 50 µW cm−1 K−2. We note that such large power
+factors are potentially achievable, as demonstrated by the recent
+example in p-type NbFeSb with a record-high-power factor of
+~106 µW cm−1 K−2 at room temperature20. Figure 3d–f shows
+the calculated temperature-dependent electrical transport prop-
+erties (conductivity, Seebeck coefﬁcient, and power factor) for this
+compound. The good agreement compared with the experiment20
+justiﬁes our computational framework, especially noting that
+there is no ﬁtting parameter in our simulation.
+Discussion
+We would also like to discuss the experimental aspect of realizing
+such large power factors and its consequence in the thermo-
+electric performance. Figure 4a compares the measured power
+factors with our predictions. Except for p-type NbFeSb, most
+other materials, however, have experimental power factors lower
+than the predicted values. In fact, to reach high-power factor in
+NbFeSb,
+the
+hot
+pressing
+temperature
+was
+signiﬁcantly
+increased20, leading to fewer defects and an intrinsic transport
+behavior—decreasing mobility as temperature increases, a sig-
+nature rarely seen in half-Heuslers. Recent studies in ZrNiSn also
+indicate excess Ni creates electron scatterings that severely limit
+the charge transport25, which is consistent with our mobility
+result for ZrNiSn (Supplementary Fig. 12). All these suggest that,
+if the defect concentrations can be reduced in half-Heuslers, one
+would expect higher power factors that line up better with our
+predictions. This has been corroborated by the preliminary results
+in our recently fabricated ZrCoBi samples (fabrication and
+characterization details in Methods), which demonstrated large
+power factors (for both n-type and p-type) reaching above 30 µW
+cm−1 K−2 (Supplementary Fig. 9), signiﬁcantly improved over
+previous work32 (8 µW cm−1 K−2 for n-type2) and closer to our
+predicted values (50~60 µW cm−1 K−2). The above discussion
+shows the prospect of reaching exceptionally high-power factors
+>100 µW cm−1 K−2 for a variety of materials within the half-
+Heusler system at room temperature, by further optimizing the
+material processing and particularly controlling the defect con-
+centrations. At higher temperatures, these theoretical power fac-
+tors are expected to become smaller due to the stronger phonon
+scatterings. Still, power factors >70 µW cm−1 K−2 have been
+found in our calculations in select half-Heusler compounds
+(Supplementary Table 7), which hints at a big room for further
+improving the power factors of half-Heusler materials from room
+temperature to high temperatures.
+The large power factors combined with reduced thermal con-
+ductivity through nanostructuring technique would lead to out-
+standing thermoelectric performance. To this end, we have
+performed thermal transport calculations for several compounds
+with large power factors. The accumulated contributions to the
+electrical and thermal conductivity (Fig. 4b, c) at room tem-
+perature show that electrons mostly have MFP’s below 30 nm
+while phonon MFP’s span a much wider range up to a few
+microns. This large disparity between the dominant electron and
+phonon MFP allows improved thermoelectric efﬁciency by
+reducing phonon thermal conductivity while maintaining the
+electron transport through grain boundary scattering12,13,33. At
+higher temperatures, the dominant electrons’ MFP becomes even
+smaller, on the order of 10 nm (Supplementary Fig. 7 and Sup-
+plementary Table 7, calculation at 1000 K). We note that the grain
+sizes in up-to-date half-Heulser nanocomposites are around
+hundreds of nanometers34. If the grain sizes can be pushed down
+to tens of nanometers, one can potentially achieve even larger
+thermoelectric efﬁciency in these half-Heusler compounds, par-
+ticularly beneﬁting from their exceptionally large power factors.
+In summary, through the ﬁrst principles study of EPIs, we have
+revealed that the origin of the remarkably high-power factors in
+half-Heusler materials lies in suppressed electron–acoustic pho-
+non couplings. These weak couplings, exempliﬁed by low defor-
+mation potentials, emerge from crystal symmetry-protected non-
+bonding orbitals at the band edge. The vanishing bonding (anti-
+bonding) orbital interactions make the half-Heuslers unique
+material
+platforms
+that
+bypass
+the
+traditional
+viewpoint
+a
+n-type, past literature
+p-type, past literature
+n-type, this work
+Agreement
+Predicted power factor (μW cm–1K–2)
+0
+50
+100
+150
+Measured power factor (μW cm–1K–2)
+0
+20
+40
+60
+80
+100
+120
+ZrCoSb
+ZrCoBi
+NbCoSn
+ScNiSb
+TiNiSn
+ZrNiSn
+HfNiSn
+ZrNiPb
+NbFeSb
+TiCoSb
+ZrCoSb
+HfCoSb
+ScNiSb
+YNiBi
+ZrCoBi
+ZrCoBi
+–20% ~ +20%
+–50% ~ –20%
+p-type, this work
+Normalized
+electrical conductivity
+0
+0.2
+0.4
+0.6
+0.8
+1
+n-type, ZrNiSn
+n-type, ZrCoSb
+n-type, NbFeSb
+n-type, ScNiBi
+n-type, ScNiSb
+p-type, ZrNiSn
+p-type, ZrCoSb
+p-type, NbFeSb
+p-type, ScNiBi
+p-type, ScNiSb
+Mean free path (nm)
+100
+101
+102
+103
+104
+Normalized
+thermal conductivity
+0
+0.2
+0.4
+0.6
+0.8
+ZrNiSn
+ZrCoSb
+NbFeSb
+ScNiBi
+ScNiSb
+b
+c
+Fig. 4 Evaluation of thermoelectric performance. a Power factors compared with experiments for various half-Heusler compounds. Only compositions with
+experimental values are shown here (not including alloys). The maximum power factors from experiments are taken to compare with the calculation (see
+more discussion on the temperature dependence in Supplementary Note 1, and the presented power factor values in Supplementary Tables 5 and 6). b The
+accumulated electrical conductivity with respect to the electron mean free path for both n- and p-type. c The accumulated thermal conductivity with
+respect to the phonon mean free path. The results are shown for materials with corresponding doping types that exhibit high-power factors according to
+Fig. 3c. The shaded area (<30 nm) denotes the MFP range where electrons mostly dominate the electrical transport but phonons contribute negligibly to
+the thermal conductivity
+ARTICLE
+NATURE COMMUNICATIONS | DOI: 10.1038/s41467-018-03866-w
+6
+NATURE COMMUNICATIONS|  (2018) 9:1721 
+| DOI: 10.1038/s41467-018-03866-w| www.nature.com/naturecommunications

@@ -1,0 +1,79 @@
+common setting due to the computational complexity of quantum
+mechanical ab-initio methods. Even when high accuracies can be
+achieved, without MD stability the calculation of physical observables
+from the trajectories becomes impossible. Here, we show that the data
+efﬁciency of SO3KRATES can be successively increased further by
+increasing the maximum degree lmax in the network (Supplementary
+Fig. 4). We further ﬁnd, that the stability and extrapolation to higher
+temperatures of the MLFF can be linked to the presence of equivariant
+representations, independent of the test error estimate (Fig. 4 (d)).
+To understand the beneﬁts of directional information, we use an
+equivariant (lmax = 3) and an invariant model (lmax = 0) within our
+analysis. Due to the use of multi-head attention, the change in the
+number of network parameters is negligible when going from lmax = 0
+to lmax = 3 (“Methods” section IV H). All models were trained on 11k
+randomly sampled geometries from which 1k are used for validation.
+This number of training samples was necessary to attain force errors
+close to 1 kcal mol−1 Å−1 for the invariant model. Since equivariant
+representations increase the data efﬁciency of ML potentials24,36, we
+expect the equivariant model to have a smaller test error estimate
+given the same number of training samples. We conﬁrm this expec-
+tation on the example of the DHA molecule, where we compare the
+data efﬁciency for different degrees lmax on the example of the DHA
+molecule (Supplementary Fig. 4). To make the comparison of invariant
+and equivariant model as fair as possible, we train the invariant model
+Fig. 4 | Computational efﬁciency and molecular dynamics (MD) stability.
+a Number of frames per second (FPS) vs. the averaged stability coefﬁcient (upper
+panel) and FPS vs. the averaged force mean absolute error (MAE) (lower panel) for
+four small organic molecules from the MD17 data set as reported in32 for different
+state-of-the-art MPNN architectures12,36,37,43,50,94–96. b Since run times are sensitive to
+hardware and software implementation details, we re-implement two representa-
+tive models along the trade-off lines under settings identical to the SO3KRATES MLFF
+(using JAX), which yields framework-corrected FPS (dashed vs. solid line). We
+observe speed-ups between 28 (for NEQUIP) and 15 (for SCHNET) in our re-
+implementations. We ﬁnd, that SO3KRATES enables reliable MD simulations and high
+accuracies without sacriﬁcing computational performance. Gray shaded area
+indicates the regime of sub-millisecond step time. c MD step time vs. the number of
+atoms in the system. The smaller pre-factor in the computational complexity
+compared to SO(3) convolutions (Table 1) results in computational speed-ups that
+grow in system size. d MD stability observed at temperatures 300 K and 500 K. The
+transition to higher temperatures results in a drop of stability for the invariant
+model, hinting towards less robustness and weaker extrapolation behavior. Flexible
+molecules such as DHA pose a challenge for the invariant model at 300 K already.
+Bar height is the mean stability over six MD runs and yellow dots denote stability for
+individual MD runs. Error bars correspond to the 2σ conﬁdence interval. Per-
+structure error distributions for an invariant and an equivariant SO3KRATES model
+with the same error on the test set. Spread and mean of the error distributions are
+given in Supplementary Table 1.
+Table 2 | Accuracy and speed for periodic systems
+ntrain
+EMAE [meV
+atom]
+FMAE [meV
+A ]
+μ s
+stepatom
+ALLEGRO53
+10k
+1.7
+73.4
+27.785*
+SO3KRATES
+10k
+0.2
+28.2
+23.593*
+SO3KRATES
+1k
+0.3
+31.8
+23.593*
+Speed in MD simulation and accuracy comparison to the strictly local ALLEGRO model for Li3PO4
+(192 atoms) on a single V100 GPU as reported in ref. 53. In ref. 53 no inference times and only MD
+step times with LAMMPS93 have been reported. This prohibits a purely model based comparison.
+We run MD simulations using the MDX code92, such that timings should be understood as
+illustration of the competitive nature in speed rather than an exact comparison.
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+6

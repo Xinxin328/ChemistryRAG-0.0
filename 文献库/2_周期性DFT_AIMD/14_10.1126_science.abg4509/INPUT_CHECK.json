@@ -1,0 +1,360 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/periodic_dft_aimd/10.1126_science.abg4509",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "paper_input": 81,
+  "doc": 44,
+  "figure_data": 434,
+  "script": 52,
+  "dataset": 13,
+  "other": 16,
+  "output": 12
+ },
+ "files_checked": 146,
+ "software_repos": [],
+ "problems": [
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/12H/PPSTM_cb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/12H/PPSTM_vb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/12HF/PPSTM_cb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/12HF/PPSTM_vb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/15H/PPSTM_cb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/15H/PPSTM_vb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/15HF/PPSTM_cb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/15HF/PPSTM_vb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/18H/PPSTM_cb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/18H/PPSTM_vb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/18HF/PPSTM_cb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/18HF/PPSTM_simple.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21H/PPSTM_cb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21H/PPSTM_e0.2_pxy.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21H/PPSTM_e0.2_s.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21H/SUM_e0.2.py: Python syntax error line 50",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21HF/PPSTM_cb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21HF/PPSTM_e0.2_pxy.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21HF/PPSTM_e0.2_s.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21HF/SUM_e0.2.py: Python syntax error line 50",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/6H/PPSTM_cb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/6H/PPSTM_vb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/6HF/PPSTM_cb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/6HF/PPSTM_vb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/9H/PPSTM_cb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/9H/PPSTM_vb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/9HF/PPSTM_cb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/9HF/PPSTM_vb.py: Python syntax error line 76",
+  "data/10.5281_zenodo.4740195/bands.zip!/bands/6_HF/input_plot.xyz: t"
+ ],
+ "inputs_sample": [
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/12H/control.in",
+   "kind": "paper_input",
+   "size": 7841
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/12H/geometry.in",
+   "kind": "paper_input",
+   "size": 16968
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/12HF/control.in",
+   "kind": "paper_input",
+   "size": 7842
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/12HF/geometry.in",
+   "kind": "paper_input",
+   "size": 16968
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/15H/control.in",
+   "kind": "paper_input",
+   "size": 7839
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/15H/geometry.in",
+   "kind": "paper_input",
+   "size": 20501
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/15HF/geometry.in",
+   "kind": "paper_input",
+   "size": 20501
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/18H/control.in",
+   "kind": "paper_input",
+   "size": 7848
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/18H/geometry.in",
+   "kind": "paper_input",
+   "size": 24016
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/18HF/control.in",
+   "kind": "paper_input",
+   "size": 7843
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/18HF/geometry.in",
+   "kind": "paper_input",
+   "size": 24016
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21H/control.in",
+   "kind": "paper_input",
+   "size": 7814
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21H/geometry.in",
+   "kind": "paper_input",
+   "size": 27567
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21HF/control.in",
+   "kind": "paper_input",
+   "size": 7813
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21HF/geometry.in",
+   "kind": "paper_input",
+   "size": 27567
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/6H/control.in",
+   "kind": "paper_input",
+   "size": 7937
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/6H/geometry.in",
+   "kind": "paper_input",
+   "size": 9923
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/6HF/control.in",
+   "kind": "paper_input",
+   "size": 7849
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/6HF/geometry.in",
+   "kind": "paper_input",
+   "size": 9920
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/9H/control.in",
+   "kind": "paper_input",
+   "size": 7835
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/9H/geometry.in",
+   "kind": "paper_input",
+   "size": 13453
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/9HF/control.in",
+   "kind": "paper_input",
+   "size": 8057
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/9HF/geometry.in",
+   "kind": "paper_input",
+   "size": 13453
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/bands.zip!/bands/12_H/control.in",
+   "kind": "paper_input",
+   "size": 7620
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/bands.zip!/bands/12_H/geometry.in",
+   "kind": "paper_input",
+   "size": 2388
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/12H/input_plot.xyz",
+   "kind": "dataset",
+   "size": 4540,
+   "info": {
+    "atoms_first": 84,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/12HF/input_plot.xyz",
+   "kind": "dataset",
+   "size": 4540,
+   "info": {
+    "atoms_first": 84,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/15H/input_plot.xyz",
+   "kind": "dataset",
+   "size": 5513,
+   "info": {
+    "atoms_first": 102,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/15HF/input_plot.xyz",
+   "kind": "dataset",
+   "size": 5513,
+   "info": {
+    "atoms_first": 102,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/18H/input_plot.xyz",
+   "kind": "dataset",
+   "size": 6485,
+   "info": {
+    "atoms_first": 120,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/18HF/input_plot.xyz",
+   "kind": "dataset",
+   "size": 19445,
+   "info": {
+    "atoms_first": 360,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21H/input_plot.xyz",
+   "kind": "dataset",
+   "size": 7457,
+   "info": {
+    "atoms_first": 138,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/21HF/input_plot.xyz",
+   "kind": "dataset",
+   "size": 7457,
+   "info": {
+    "atoms_first": 138,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/6H/input_plot.xyz",
+   "kind": "dataset",
+   "size": 2596,
+   "info": {
+    "atoms_first": 48,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/6HF/input_plot.xyz",
+   "kind": "dataset",
+   "size": 2596,
+   "info": {
+    "atoms_first": 48,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/9H/input_plot.xyz",
+   "kind": "dataset",
+   "size": 3568,
+   "info": {
+    "atoms_first": 66,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/PP_simulations.zip!/PP_simulations/9HF/input_plot.xyz",
+   "kind": "dataset",
+   "size": 3568,
+   "info": {
+    "atoms_first": 66,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/bands.zip!/bands/12_H/band1001.out",
+   "kind": "output",
+   "size": 93660
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/bands.zip!/bands/12_HF/band1001.out",
+   "kind": "output",
+   "size": 100359
+  },
+  {
+   "path": "data/10.5281_zenodo.4740195/bands.zip!/bands/15_H/band1001.out",
+   "kind": "output",
+   "size": 115584
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.5281_zenodo.4740195/PP_simulations.zip",
+   20795919
+  ],
+  [
+   "data/10.5281_zenodo.4740195/README.txt",
+   5537
+  ],
+  [
+   "data/10.5281_zenodo.4740195/bands.zip",
+   52962246
+  ],
+  [
+   "data/10.5281_zenodo.4740195/opt.zip",
+   219862
+  ],
+  [
+   "meta.json",
+   1305
+  ],
+  [
+   "paper.pdf",
+   832824
+  ]
+ ]
+}

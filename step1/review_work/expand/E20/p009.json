@@ -1,0 +1,117 @@
+{
+ "page": {
+  "doc_id": "doc_d23e7f8ece71",
+  "pdf_page": 9,
+  "image": "step1/corpus_v1/review_images/doc_d23e7f8ece71-p009.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000—b004 的 bbox 均为 x=51.5—291.5（左栏），ro=1—5，自 y=60.2 排到 y=755.2；b005/b006 的 bbox 为 x=315.4—555.5（右栏），ro=6 自 y=60.2 起，b006 为 y=144.5—754.9 的整栏高 bbox；b007 为 y=39.4—49.4 的页眉。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b007 为页眉 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，ro=0。",
+   "b000 是混合段：前半是 CONCLUSIONS 末句 'The new model will thus accelerate NMR crystallography...'，中间是模型可用性声明 'The models are freely available on https://dx.doi.org/10.5281/zenodo.7097427.'，后面接 '■ASSOCIATED CONTENT'、Supporting Information 说明与 '■AUTHOR INFORMATION / Corresponding Author'。",
+   "b000 中的 Zenodo 链接在文本层被行断裂成 'https://dx.doi.org/10. / 5281/zenodo.7097427'，ORCID 也有同样的断行（b001 'orcid.org/0000-0003- / 1360-2572'、b003 'orcid.org/ / 0000-0002-8722-6541'）。",
+   "b004 同时含 Notes/利益冲突声明与 '■ACKNOWLEDGMENTS' 首句；b005 是致谢续文并以 '■REFERENCES' 结尾；b006 为参考文献条目 (1)—(16)，接续右栏整栏。",
+   "b002 'Authors' 只是作者列表的标签，位于 b001 与 b003 之间。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "mixed_sections_in_one_segment",
+    "segments": ["doc_d23e7f8ece71:p009:b000"],
+    "finding": "b000 把正文末句、数据/代码可用性声明、ASSOCIATED CONTENT 与 AUTHOR INFORMATION 四个不同层级的内容合并为一段，应在解析阶段切分，否则可用性语句与版式样板无法分开索引。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "code",
+    "pointer": "https://dx.doi.org/10.5281/zenodo.7097427",
+    "segment_id": "doc_d23e7f8ece71:p009:b000"
+   },
+   {
+    "kind": "supplement",
+    "pointer": "https://pubs.acs.org/doi/10.1021/acs.jpcc.2c03854",
+    "segment_id": "doc_d23e7f8ece71:p009:b000"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_d23e7f8ece71:p009:b007",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，是期刊页眉，bbox y=39.4—49.4 位于版心之上。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p009:b000",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": ["text_extra_or_interleaved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "该段把四个层级混在一起：正文末句 'The new model will thus accelerate NMR crystallography by allowing large-scale computations for candidate structures'、模型可用性 URL 'https://dx.doi.org/10. / 5281/zenodo.7097427'（被行断裂）、'■ASSOCIATED CONTENT' 与 Supporting Information 清单、以及 '■AUTHOR INFORMATION / Corresponding Author'。正文与版式样板交错，且 DOI 被拆开，原样入索引不安全。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p009:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": ["author_text_quirk", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "通讯作者条目逐字含 'Lyndon Emsley −Laboratory of Magnetic Resonance, Institute of Chemical Sciences and Engineering'、'Lausanne CH-1015, Switzerland'、'Email: lyndon.emsley@epfl.ch'，姓名、单位与邮箱完整；ORCID 被行断裂为 'orcid.org/0000-0003- / 1360-2572'。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p009:b002",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅为 'Authors'，是作者列表的小标签，bbox 只有 x=51.5—84.4、y=331.6—341.1 一行，不承载知识内容。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p009:b003",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": ["author_text_quirk", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "作者单位条目逐字含 'Manuel Cordova −Laboratory of Magnetic Resonance'、'Edgar A. Engel −Theory of Condensed Matter Group, Cavendish Laboratory, University of Cambridge, Cambridge CB3 0HE, U.K.'、'Federico Paruzzo ... Present Address: Bruker Switzerland AG, 8117 Fällanden, Switzerland'、'https://pubs.acs.org/10.1021/acs.jpcc.2c03854'，姓名、单位与地名完整；ORCID 被行断裂（'orcid.org/ / 0000-0002-8722-6541'）。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p009:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Notes / The authors declare no competing financial interest.' 与 '■ACKNOWLEDGMENTS / This work was supported by the Swiss National Science Foundation Grant No. 200020_178860'，是利益冲突声明与致谢，按 back_matter 排除。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p009:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为致谢续文 'MARVEL, a National Centre of Competence in Research, funded by the Swiss National Science Foundation (grant number 182892)' 与 'E.A.E. acknowledges financial support through a Junior Research Fellowship by Trinity College, Cambridge.'，末行是 '■REFERENCES' 标题，整段属 back_matter/参考文献区。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p009:b006",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为编号参考文献条目 (1)—(16)，如 '(1) Reif, B.; Ashbrook, S. E.; Emsley, L.; Hong, M. Solid-state NMR spectroscopy. Nat. Rev. Methods Primers 2021, 1, 2.'，按 references 排除；'Supra- / molecular' 行末连字符保留但属文献条目措辞。"
+  }
+ ]
+}

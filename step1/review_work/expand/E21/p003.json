@@ -1,0 +1,789 @@
+{
+ "page": {
+  "doc_id": "doc_db88ead959ff",
+  "pdf_page": 3,
+  "image": "step1/corpus_v1/review_images/doc_db88ead959ff-p003.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b003 (58.9-66.4, 79.9-189.0) 与 b004 (304.0-311.5, 79.4-188.6) 为宽 6.9/7.5pt、高约 109pt 的竖排旋转块，分居左右两幅图；b008 (76.9-293.6, y=217.9-223.9) 与 b010 (321.7-538.4, y=212.2-223.9) 为左右两图底部横排刻度行；b078 图注 bbox 43.6-551.7 横跨整版宽 y=444.8-518.2；其后 b000 (43.6-291.7) 与 b001 (303.6-551.7) 分居左右栏，y 均约 527-736",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页上部为整幅 Fig. 1（a—d 四个面板）：ro=0 至 ro=75 共 76 个 segment 全部是图内文字（面板标签、坐标轴题、刻度数字、图例 Acoustic/Optical phonon、旋转的样品名），均按 figure_text 处理。",
+   "b002 与 b009 的横轴题含控制字符 <0x02>（'Phonon wave vector (2<x02>/a)' 的 π），属图内文字，已排除。",
+   "图注 b078 中 Ξ 垂直方向分量的符号被替换为 '?'（'Ξk and Ξ?'、'Ξ2=3 / ?'），符号丢失，整条图注按 hold 处理。",
+   "tables.jsonl 有 p003:t00 候选（bbox 349.5-435.1, 259.1-414.4，3 行、单元格全空），是图内坐标轴被误判为表格，无对应 table_content segment。",
+   "b000 承接上一页 b004 的 'tight-' 续为 'binding formalism.'，跨页断词。"
+  ],
+  "tables": [
+   {
+    "table_ref": "doc_db88ead959ff:p003:t00",
+    "segments": [],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "候选 rows 为 3 行、单元格全为 null 或空串，无表头与数据；bbox 落在 Fig. 1c 坐标轴范围内，属图形误判，不作表格批准。"
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Xi = Xi_k^(1/3) Xi_perp^(2/3) (in Fig. 1 caption)",
+    "segments": [
+     "doc_db88ead959ff:p003:b078"
+    ],
+    "defects": [
+     "sign_or_symbol_lost"
+    ],
+    "note": "图注末句 'Ξ ¼ Ξ1=3 / k Ξ2=3 / ?' 为压平上下标后的行内公式，垂直分量符号被替换为 '?'，无法转写。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": [
+     "doc_db88ead959ff:p003:b002",
+     "doc_db88ead959ff:p003:b003",
+     "doc_db88ead959ff:p003:b008",
+     "doc_db88ead959ff:p003:b036"
+    ],
+    "finding": "Page 3 ro=0—75 的 76 个 segment（坐标轴题、刻度、图例、旋转样品名、面板字母）全部被 corpus 标为 body_candidate，应为 figure_text；其中 b002/b009 还带未映射控制字符。"
+   },
+   {
+    "kind": "sign_or_symbol_lost",
+    "segments": [
+     "doc_db88ead959ff:p003:b078"
+    ],
+    "finding": "图注中变形势垂直分量符号（'Ξ?'、'Ξ2=3 / ?'）丢失为问号，同一条图注同时含压平的上标分数 1=3、2=3。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_db88ead959ff:p003:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 的面板标签 '2 a / b'；bbox 宽 261.1pt、高 18.4pt，位于 y=48.2-66.6 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '2'；bbox 宽 3.3pt、高 6.0pt，位于 y=51.3-57.3 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 面板 b、d 的图例词 'Acoustic phonon / Optical phonon'；bbox 宽 275.6pt、高 6.2pt，位于 y=63.2-69.4 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b027",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 'NbFeSb'；bbox 宽 22.0pt、高 6.0pt，位于 y=78.1-84.1 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 的竖排轴题 'Electron-phonon coupling matrix (eV Å–1)'；bbox 宽 7.4pt、高 109.1pt，位于 y=79.9-189.0 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '1.6'；bbox 宽 8.3pt、高 6.0pt，位于 y=83.5-89.5 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b028",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 'NbFeSb fit'；bbox 宽 28.3pt、高 6.0pt，位于 y=88.9-94.9 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 'ZrNiSn'；bbox 宽 18.7pt、高 6.0pt，位于 y=99.7-105.7 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b024",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 'ZrNiSn fit'；bbox 宽 25.0pt、高 6.0pt，位于 y=110.5-116.5 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '1.2'；bbox 宽 8.3pt、高 6.0pt，位于 y=115.7-121.7 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b025",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 'ZrCoSb'；bbox 宽 20.7pt、高 6.0pt，位于 y=121.3-127.3 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b026",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 'ZrCoSb fit'；bbox 宽 27.0pt、高 6.0pt，位于 y=132.1-138.1 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '0.8'；bbox 宽 8.3pt、高 6.0pt，位于 y=147.9-153.9 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '0.4'；bbox 宽 8.3pt、高 6.0pt，位于 y=180.0-186.0 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '0'；bbox 宽 3.3pt、高 6.0pt，位于 y=212.2-218.2 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 '–0.2 / –0.1 / 0 / 0.1 / 0.2 / 0.3'；bbox 宽 216.8pt、高 6.0pt，位于 y=217.9-223.9 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 的横轴题 'Phonon wave vector (2π/a)'，其中 π 以控制字符 <0x02> 存储；bbox 宽 71.7pt、高 6.1pt，位于 y=227.4-233.6 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b065",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '5'；bbox 宽 3.3pt、高 6.0pt，位于 y=250.1-256.1 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b033",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 'NbFeSb'；bbox 宽 22.0pt、高 6.0pt，位于 y=77.3-83.3 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 的竖排轴题 'Electron-phonon coupling matrix (eV Å–1)'；bbox 宽 7.4pt、高 109.1pt，位于 y=79.4-188.6 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '1.6'；bbox 宽 8.3pt、高 6.0pt，位于 y=83.5-89.5 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b034",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 'NbFeSb fit'；bbox 宽 28.3pt、高 6.0pt，位于 y=88.0-94.0 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b029",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 'ZrNiSn'；bbox 宽 18.7pt、高 6.0pt，位于 y=98.8-104.8 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b030",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 'ZrNiSn fit'；bbox 宽 25.0pt、高 6.0pt，位于 y=109.5-115.5 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '1.2'；bbox 宽 8.3pt、高 6.0pt，位于 y=115.7-121.7 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b031",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 'ZrCoSb'；bbox 宽 20.7pt、高 6.0pt，位于 y=120.2-126.2 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b032",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 'ZrCoSb fit'；bbox 宽 27.0pt、高 6.0pt，位于 y=131.0-137.0 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '0.8'；bbox 宽 8.3pt、高 6.0pt，位于 y=147.9-153.9 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '0.4'；bbox 宽 8.3pt、高 6.0pt，位于 y=180.0-186.0 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内的文字 '–0.2 / –0.1 / 0 / 0.1 / 0.2 / 0.3 / 0'；bbox 宽 216.7pt、高 11.7pt，位于 y=212.2-223.9 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 的横轴题 'Phonon wave vector (2π/a)'，其中 π 以控制字符 <0x02> 存储；bbox 宽 71.7pt、高 6.1pt，位于 y=227.4-233.6 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b077",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '5'；bbox 宽 3.3pt、高 6.0pt，位于 y=250.1-256.1 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 的面板标签 'c / d'；bbox 宽 251.5pt、高 12.4pt，位于 y=253.8-266.2 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 面板 b、d 的图例词 'Acoustic phonon / Optical phonon'；bbox 宽 275.6pt、高 6.6pt，位于 y=262.6-269.1 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b064",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '4.5'；bbox 宽 8.3pt、高 6.0pt，位于 y=266.3-272.3 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b063",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '4'；bbox 宽 3.3pt、高 6.0pt，位于 y=282.5-288.5 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b062",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '3.5'；bbox 宽 8.3pt、高 6.0pt，位于 y=298.6-304.6 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 的纵轴题 'Deformation potential (eV)'；bbox 宽 6.0pt、高 70.0pt，位于 y=301.1-371.1 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b061",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '3'；bbox 宽 3.3pt、高 6.0pt，位于 y=314.8-320.8 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b060",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '2.5'；bbox 宽 8.3pt、高 6.0pt，位于 y=331.0-337.0 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b059",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '2'；bbox 宽 3.3pt、高 6.0pt，位于 y=347.1-353.1 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b058",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '1.5'；bbox 宽 8.3pt、高 6.0pt，位于 y=363.3-369.3 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b057",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '1'；bbox 宽 3.3pt、高 6.0pt，位于 y=379.5-385.5 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b056",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '0.5'；bbox 宽 8.3pt、高 6.0pt，位于 y=395.6-401.6 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b035",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '0'；bbox 宽 3.3pt、高 6.0pt，位于 y=411.8-417.8 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b039",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'YNiBi / TiNiSn'；bbox 宽 27.4pt、高 17.0pt，位于 y=416.4-433.4 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b038",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'YNiSb / ScNiBi'；bbox 宽 28.8pt、高 17.0pt，位于 y=416.4-433.4 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b044",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'ZrCoBi'；bbox 宽 17.4pt、高 17.4pt，位于 y=416.4-433.9 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b041",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'HfNiSn / ZrNiPb'；bbox 宽 30.3pt、高 17.7pt，位于 y=416.4-434.1 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b040",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'ZrNiSn'；bbox 宽 17.4pt、高 17.4pt，位于 y=416.4-433.9 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b042",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'TiCoSb / ZrCoSb'；bbox 宽 30.7pt、高 18.9pt，位于 y=416.5-435.3 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b037",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'ScNiSb'；bbox 宽 18.4pt、高 18.4pt，位于 y=416.5-434.8 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b043",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'HfCoSb'；bbox 宽 19.1pt、高 19.1pt，位于 y=416.5-435.6 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b045",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'NbCoSn / TaCoSn'；bbox 宽 32.8pt、高 20.3pt，位于 y=416.5-436.8 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b036",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'NbFeSb'；bbox 宽 19.8pt、高 19.8pt，位于 y=416.5-436.3 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b076",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '4.5'；bbox 宽 8.3pt、高 6.0pt，位于 y=266.3-272.3 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b075",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '4'；bbox 宽 3.3pt、高 6.0pt，位于 y=282.5-288.5 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b074",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '3.5'；bbox 宽 8.3pt、高 6.0pt，位于 y=298.6-304.6 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b066",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 的纵轴题 'Deformation potential (eV)'；bbox 宽 6.0pt、高 70.0pt，位于 y=301.1-371.1 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b073",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '3'；bbox 宽 3.3pt、高 6.0pt，位于 y=314.8-320.8 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b072",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '2.5'；bbox 宽 8.3pt、高 6.0pt，位于 y=331.0-337.0 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b071",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '2'；bbox 宽 3.3pt、高 6.0pt，位于 y=347.1-353.1 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b070",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '1.5'；bbox 宽 8.3pt、高 6.0pt，位于 y=363.3-369.3 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b069",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '1'；bbox 宽 3.3pt、高 6.0pt，位于 y=379.5-385.5 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b068",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '0.5'；bbox 宽 8.3pt、高 6.0pt，位于 y=395.6-401.6 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b067",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 坐标轴上的刻度数字 '0'；bbox 宽 3.3pt、高 6.0pt，位于 y=411.8-417.8 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b049",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'YNiBi / TiNiSn'；bbox 宽 27.4pt、高 17.0pt，位于 y=416.1-433.1 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b048",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'YNiSb / ScNiBi'；bbox 宽 28.8pt、高 17.0pt，位于 y=416.1-433.1 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b054",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'ZrCoBi'；bbox 宽 17.4pt、高 17.4pt，位于 y=416.1-433.6 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b050",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'ZrNiSn'；bbox 宽 17.4pt、高 17.4pt，位于 y=416.1-433.6 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b051",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'HfNiSn / ZrNiPb'；bbox 宽 30.3pt、高 17.7pt，位于 y=416.1-433.8 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b047",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'ScNiSb'；bbox 宽 18.4pt、高 18.4pt，位于 y=416.2-434.5 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b052",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'TiCoSb / ZrCoSb'；bbox 宽 30.7pt、高 18.9pt，位于 y=416.2-435.0 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b053",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'HfCoSb'；bbox 宽 19.1pt、高 19.1pt，位于 y=416.2-435.3 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b046",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'NbFeSb'；bbox 宽 19.8pt、高 19.8pt，位于 y=416.2-436.0 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b055",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 1 内旋转排版的样品名 'NbCoSn / TaCoSn'；bbox 宽 32.8pt、高 20.3pt，位于 y=416.2-436.5 的图区内（图注 b078 之上），不是正文流内容。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b078",
+   "decision": "hold",
+   "content_kind": "caption",
+   "defects": [
+    "sign_or_symbol_lost",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "sub_superscript_flattened",
+    "glyph_map:ð=(,Þ=),¼=="
+   ],
+   "table_ref": null,
+   "basis": "图注首句 'Electron–phonon interaction and deformation potential' 与面板说明可读，但末两句 'Ξk and Ξ?'、'Ξ ¼ Ξ1=3 / k Ξ2=3 / ?' 中垂直分量符号变成 '?'，符号丢失且上下标分数被压平，无法判定原式；bbox 43.6-551.7 横跨整版。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "承接上一页末行 'tight-'，本段起句为 'binding formalism.'；正文含 'Methods, Eq. 3'、'Fig. 2e–f' 等可逐字核对处，无控制字符；bbox 43.6-291.7、y=527.9-736.2 为左下栏整栏。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段落 'Remarkably, for half-Heuslers...' 连续可读，含 'representation B1'、'dx2-y2 crystal orbital'（下标 1、上标 2 被压平，化学式可辨）与 'Fig. 2a'、'Fig. 2e' 引用；bbox 303.6-551.7、y=527.3-736.2 为右下栏整栏。"
+  }
+ ]
+}

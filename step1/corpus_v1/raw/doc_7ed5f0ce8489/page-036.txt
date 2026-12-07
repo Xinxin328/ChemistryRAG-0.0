@@ -1,0 +1,26 @@
+Figure 8: Isosurface plot of the highest fully occupied KS band of A1-AFM β-MnO2 obtained
+using PBEsol+U Mn
+t2g , showing π interactions between O-pz and Mn-t2g orbitals. Mn atoms of
+opposite spin-polarization are colored dark and light brown, O atoms are red. For clarity,
+the interaction is only shown for one MnO6 octahedron.
+the band gap or the structural properties in comparison to bare PBEsol. This observation
+aligns with the modest value of U Mn
+t2g = 1.59 eV, indicative of minimal local curvature due to
+the t2g states. A much more significant improvement is achieved by considering the localized
+O-pz orbitals (Figure 8). Correcting these states with a self-consistent Hubbard parameter
+U O
+pz = 4.62 eV (in addition to the U Mn
+t2g correction) leads to an insulating gap of 1.01 eV.
+Moreover, the lattice parameters approach their experimental values, resulting in an error
+on the predicted cell volume smaller than 1%. Conversely, a shell-averaged U correction
+as large as 6.34 eV for Mn-d states only results in less accurate cell parameters and a still
+negligible band gap. This situation is only partly mended by the application of an additional
+inter-site V parameter.54
+The importance of including O-pz in the Hubbard manifold is evidenced by the PDOS
+depicted in Figure 9. The states near the Fermi level exhibit notable O-p contributions,
+regardless of the correction applied. These contributions primarily stem from localized pz
+orbitals, which engage in π interactions with the Mn-t2g manifold (Figure 8). The other
+two p orbitals are subject to sp2 hybridization and contribute to the formation of the lower-
+lying σ MOs in conjunction with Mn-eg states. This observation underscores that applying
+shell-averaged U corrections to the entire O-p shell would weaken the σ bonds and lead to
+36

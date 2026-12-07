@@ -1,0 +1,1044 @@
+
+
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+    <title>4.2.3. CASPT2 &#8212; Molcas Manual (version 26.10)</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans:400,400italic,700,700italic|Noto+Serif:400,400italic,700,700italic|Cousine:400,400italic,700,700italic&subset=latin,latin-ext" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/molcas.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/fonts.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/style.css" />
+    <link rel="stylesheet" title="Default" type="text/css" href="../../_static/colors.css" />
+    <link rel="alternate stylesheet" title="No colors" type="text/css" href="../../_static/nocolors.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/specific.css" />
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/styleswitcher.js"></script>
+    <script src="../../_static/functions.js"></script>
+    <script src="../../_static/mathjax_config.js"></script>
+    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="shortcut icon" href="../../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="4.2.4. CASVB" href="casvb.html" />
+    <link rel="prev" title="4.2.2. AVERD" href="averd.html" /> 
+  </head><body>
+    <div class="header-wrapper" role="banner">
+      <div class="header">
+          <p class="logo"><a href="../../index.html">
+            <img class="logo" src="../../_static/logo.png" alt="Logo"/>
+          </a></p> 
+        <div class="headertitle"><a
+          href="../../index.html"><span class="sc">Molcas</span> Manual (version v26.10-1510-g44691a879)</a></div>
+        <div class="styles"></div>
+        <div class="currenttitle"><span class="section-number">4.2.3. </span><span class="program">CASPT2</span></div>
+        <div class="rel" role="navigation" aria-label="related navigation">
+          <a href="averd.html" title="4.2.2. AVERD"
+             accesskey="P">previous</a> |
+          <a href="casvb.html" title="4.2.4. CASVB"
+             accesskey="N">next</a> |
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a>
+        </div>
+       </div>
+    </div>
+
+    <div class="content-wrapper">
+      <div class="content">
+        <div class="document">
+            
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="caspt2">
+<span id="ug-sec-caspt2"></span><span id="index-0"></span><h1><span class="section-number">4.2.3. </span><span class="program">CASPT2</span><a class="headerlink" href="#caspt2" title="Permalink to this headline">¶</a></h1>
+<div class="contents local topic" id="contents">
+<ul class="simple">
+<li><p><a class="reference internal" href="#orbital-free-embedding" id="id43">Orbital-free embedding</a></p></li>
+<li><p><a class="reference internal" href="#dependencies" id="id44">Dependencies</a></p></li>
+<li><p><a class="reference internal" href="#files" id="id45">Files</a></p>
+<ul>
+<li><p><a class="reference internal" href="#input-files" id="id46">Input files</a></p></li>
+<li><p><a class="reference internal" href="#output-files" id="id47">Output files</a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="#input" id="id48">Input</a></p>
+<ul>
+<li><p><a class="reference internal" href="#keywords" id="id49">Keywords</a></p></li>
+<li><p><a class="reference internal" href="#input-example" id="id50">Input example</a></p></li>
+</ul>
+</li>
+</ul>
+</div>
+<p>Second order multiconfigurational perturbation theory is used in the program
+<span class="program">CASPT2</span> <span id="id1">[<a class="reference internal" href="../../references.html#id206" title="K. Andersson, P.-Å. Malmqvist, B. O. Roos, A. Sadlej, K. Wolinski. J. Phys. Chem., 94 (1990) 5483-5486.">32</a>, <a class="reference internal" href="../../references.html#id128" title="K. Andersson, P.-Å. Malmqvist, B. O. Roos. J. Chem. Phys., 96 (1992) 1218-1226.">33</a>]</span> to compute the (dynamic)
+<span class="target" id="index-1"></span>correlation energy. The reference state is
+usually of the CAS type, but the program has been extended to also accept
+RAS reference states <span id="id2">[<a class="reference internal" href="../../references.html#id176" title="P. Å. Malmqvist, K. Pierloot, A. R. Moughal Shahi, C. J. Cramer, L. Gagliardi. J. Chem. Phys., 128 (2008) 204109(1–10).">34</a>, <a class="reference internal" href="../../references.html#id183" title="V. Sauri, L. Serrano-Andrés, A. R. Moughal Shahi, L. Gagliardi, S. Vancoillie, K. Pierloot. J. Chem. Theory Comput., 7 (2011) 153-168.">35</a>]</span>.
+The first step is therefore a RASSCF calculation and the CASPT2
+calculation gives a second order estimate of the difference between the RASSCF
+and the full CI energy. For calculations using a true RAS reference, benchmark
+calculations were reported by Sauri et al. <span id="id3">[<a class="reference internal" href="../../references.html#id183" title="V. Sauri, L. Serrano-Andrés, A. R. Moughal Shahi, L. Gagliardi, S. Vancoillie, K. Pierloot. J. Chem. Theory Comput., 7 (2011) 153-168.">35</a>]</span>. For CASSCF
+references, the CASPT2 method has been tested in a large number
+of applications <span id="id4">[<a class="reference internal" href="../../references.html#id295" title="B. O. Roos, M. P. Fülscher, P.-Å. Malmqvist, M. Merchán, L. Serrano-Andrés. In Quantum Mechanical Electronic Structure Calculations with Chemical Accuracy, volume 13 of Understanding Chemical Reactivity, pages 357-438. Kluwer Academic Publishers, 1995.">36</a>, <a class="reference internal" href="../../references.html#id299" title="B. O. Roos, K. Andersson, M. P. Fülscher, P.-Å. Malmqvist, L. Serrano-Andrés, K. Pierloot, M. Merchán. In New Methods in Computational Quantum Mechanics, volume 93 of Advances in Chemical Physics, pages 213-331. John Wiley &amp; Sons, 1996.">37</a>]</span>. Here follows a brief summary of
+results.</p>
+<p id="index-2">Bond distances are normally obtained with an accuracy of better that 0.01
+Å for bonds between first and second row atoms. With the standard Fock
+matrix formulation, bond energies are normally underestimated with between 2
+and 5 kcal/mol for each bond formed. This is due to a systematic error in the
+method <span id="id5">[<a class="reference internal" href="../../references.html#id65" title="K. Andersson, B. O. Roos. Int. J. Quantum Chem., 45 (1993) 591-607.">38</a>]</span>. In every process where the number of paired
+electrons is changed, an error of this size will occur for each electron pair.
+For example, the singlet-triplet energy difference in the methylene radical
+(<span class="math notranslate nohighlight">\(\ce{CH2}\)</span>) is overestimated with about 3 kcal/mol <span id="id6">[<a class="reference internal" href="../../references.html#id128" title="K. Andersson, P.-Å. Malmqvist, B. O. Roos. J. Chem. Phys., 96 (1992) 1218-1226.">33</a>]</span>. Heats of
+reactions for isogyric reactions are predicted with an accuracy of ±2
+kcal/mol. These results have been obtained with saturated basis sets and all
+valence electrons active. The use of smaller basis sets and other types of
+active spaces may, of course, affect the error.</p>
+<p>These systematic errors have recently been considerably reduced by the
+introduction of a modified zeroth order Hamiltonian <span id="id7">[<a class="reference internal" href="../../references.html#id52" title="G. Ghigo, B. O. Roos, P.-Å. Malmqvist. Chem. Phys. Lett., 396 (2004) 142-149.">39</a>]</span>. The method
+introduces a shift (the IPEA shift) that modifies the energies of active
+orbitals such that they become closer to ionization energies when excited from
+and closer to electron affinities when excited out of. The approach has been
+tested for 49 diatomic molecules, reducing the mean error in <span class="math notranslate nohighlight">\(D_0\)</span> from 0.2 to
+0.1 eV. For the triply bonded molecules <span class="math notranslate nohighlight">\(\ce{N2}\)</span>, <span class="math notranslate nohighlight">\(\ce{P2}\)</span>, and <span class="math notranslate nohighlight">\(\ce{As2}\)</span> it was reduced
+from 0.45 eV to less than 0.15 eV. Similar improvements were obtained for
+excitation and ionization energies. The IPEA modified <span class="math notranslate nohighlight">\(H_0\)</span> (with a shift
+parameter of 0.25) is default in <span class="sc">Molcas</span> from version 6.4.
+If <span class="variable">MOLCAS_NEW_DEFAULTS</span> is set to <code class="docutils literal notranslate"><span class="pre">YES</span></code>, the default will be no IPEA shift.</p>
+<p>An alternative to IPEA is to use the options, called “<span class="math notranslate nohighlight">\(g_1\)</span>”, “<span class="math notranslate nohighlight">\(g_2\)</span>”, and
+“<span class="math notranslate nohighlight">\(g_3\)</span>” (See ref. <span id="id8">[<a class="reference internal" href="../../references.html#id265" title="K. Andersson. Theor. Chim. Acta, 91 (1995) 31-46.">40</a>]</span>), that stabilizes the energies of the
+active orbitals. The remaining error is no longer systematic, and is generally
+reduced. For example, the error in the singlet-triplet separation of <span class="math notranslate nohighlight">\(\ce{CH2}\)</span> is
+reduced to 1 kcal/mol <span id="id9">[<a class="reference internal" href="../../references.html#id265" title="K. Andersson. Theor. Chim. Acta, 91 (1995) 31-46.">40</a>]</span>. This option is, however, not
+recommended any longer because it has been replaced by the IPEA Hamiltonian.</p>
+<p>The CASPT2 method can be used in any case where a valid reference function can
+be obtained with the CASSCF method. There is thus no restriction in the number
+of open shells or the spin coupling of the electrons. Excited states can be
+treated at the same level as ground states. Actually one of the major
+successes with the method has been in the calculation of excitation energies.
+A large number of applications have been performed for conjugated organic
+molecules. Both <span class="target" id="index-3"></span>Rydberg and valence excited states can be treated and the
+<span class="target" id="index-4"></span>error in computed excitation energies is normally in the range 0.0–0.2 eV.
+Similar results have been obtained for ligand field and charge-transfer
+excitations in transition metal compounds. From <span class="sc">Molcas</span>-6 it is possible to use
+the CASPT2 method in conjunction with the Douglas–Kroll–Hess relativistic
+Hamiltonian, which has made possible calculations on heavy element compounds
+such a third row transition metal compounds and actinides with accurate results.</p>
+<p>The CASPT2 method can also be used in combination with the <span class="program">FFPT</span>
+program to compute dynamic correlation contributions to properties with good
+results in most cases.
+While numerical gradients are available with the <span class="program">SLAPAF</span> module,
+analytical first-order derivatives, nuclear energy gradients and derivative
+coupling vector, are also available <span id="id10">[<a class="reference internal" href="../../references.html#id370" title="Y. Nishimoto. J. Chem. Phys., 154[19] (2021) 194103.">41</a>, <a class="reference internal" href="../../references.html#id369" title="Y. Nishimoto, S. Battaglia, R. Lindh. J. Chem. Theory Comput., 18[7] (2022) 4269–4281.">42</a>]</span>.
+To use the analytical code, it is not sufficient to simply call <span class="program">ALASKA</span>,
+but additional keywords (<span class="kword">GRDT</span>) in the <span class="program">CASPT2</span> input block are required to
+precompute the necessary quantities used in <span class="program">MCLR</span> and <span class="program">ALASKA</span>.
+All quasi-degenerate variants of CASPT2 support the analytical gradients
+and NAC, as well as RASPT2. However, many of the features are available only
+in connection with the RI or CD approximation. Most common scenarios
+for the use of the analytical gradients code are covered in the tests, and we invite the user to
+have a look at them if they encounter difficulties in setting up the calculation.</p>
+<p>The CASPT2 method is based on second order perturbation theory. To be
+successful, the perturbation should be small. A correct selection of
+the active space in the preceding CASSCF calculation is therefore of
+utmost importance. All near-degeneracy effects leading to configurations
+with large weights must be included at this stage of the calculation.
+If this is not done, the first order wave function will contain large
+coefficients. When this occurs, the <span class="program">CASPT2</span> program issues a warning.
+If the energy contribution from such a configuration is large, the results is
+not to be trusted and a new selection of the active space should be made.</p>
+<p>Especially in calculations on excited states, <span class="target" id="index-5"></span>intruder
+states may occur in the first-order wave function. Warnings are then issued by
+the program that an energy denominator is small or negative. Such intruder
+states often arise from Rydberg orbitals, which have not been included in the
+active space. Even if this sometimes leads to large first order CI coefficients,
+the contribution to the second order energy is usually very small, since the
+interaction with the intruding Rydberg state is small. It might then be
+safe to neglect the warning. A safer procedure is to include the Rydberg
+orbital into the active space. It can sometimes be deleted from the MO space.</p>
+<p>Calculations on compounds with heavy atoms (transition metals, actinides, etc.)
+may yield many virtual orbitals with low energies. The interaction energies for
+excitations to states where these orbitals are occupied are often very small and
+the small denominators can then be removed by a suitable technique (see below).
+Nevertheless, it is always safer to include such orbitals in the active space.</p>
+<p>The intruder states problem is thus a fairly common situation, in which weakly
+coupled intruders cause spurious singularities, “spikes”, in the potential
+energy surface.
+Several ways to mitigate this problem are available in :openmolcas:.
+First, two level shift techniques, activated with keywords <span class="kword">SHIFT</span> and
+<span class="kword">IMAGINARY SHIFT</span>, will introduce a <span class="target" id="index-6"></span>shift
+in the energy denominators, thus avoiding the singularities.
+The <span class="kword">SHIFT</span> keyword adds a real shift, and the use of this procedure
+is well tested <span id="id11">[<a class="reference internal" href="../../references.html#id39" title="B. O. Roos, K. Andersson. Chem. Phys. Lett., 245 (1995) 215-223.">43</a>, <a class="reference internal" href="../../references.html#id277" title="B. O. Roos, K. Andersson, M. P. Fülscher, L. Serrano-Andrés, K. Pierloot, M. Merchán, V. Molina. J. Mol. Struct. Theochem, 388 (1996) 257-276.">44</a>]</span>. However, it does not remove the
+singularities, just shifts them <span id="id12">[<a class="reference internal" href="../../references.html#id367" title="S. Battaglia, L. Fransén, I. Fdez. Galván, R. Lindh. J. Chem. Theory Comput., 18[8] (2022) 4814–4825.">45</a>]</span>.
+The <span class="kword">IMAGINARY SHIFT</span> adds an imaginary quantity, and then uses the
+real component of the resulting second-order energy <span id="id13">[<a class="reference internal" href="../../references.html#id44" title="N. Forsberg, P.-Å. Malmqvist. Chem. Phys. Lett., 274 (1997) 196-204.">46</a>]</span>.
+This approach is more robust than the real shift, in particular for weak
+intruder states.
+An alternative way to remove intruder states is to use <span class="math notranslate nohighlight">\(\sigma^p\)</span> regularization
+<span id="id14">[<a class="reference internal" href="../../references.html#id367" title="S. Battaglia, L. Fransén, I. Fdez. Galván, R. Lindh. J. Chem. Theory Comput., 18[8] (2022) 4814–4825.">45</a>]</span>, which is activated by either keyword <span class="kword">SIG1</span>
+or keyword <span class="kword">SIG2</span>. The advantage of regularization over the level
+shift techniques is its weaker dependence on the input parameter.
+All intruder state removal techniques are mutually exclusive.</p>
+<p>In some cases, where one can expect strong interaction between different CASSCF
+wave functions, it is advisable to use the multistate (MS) CASPT2 method
+<span id="id15">[<a class="reference internal" href="../../references.html#id45" title="J. Finley, P.-Å. Malmqvist, B. O. Roos, L. Serrano-Andrés. Chem. Phys. Lett., 288 (1998) 299-306.">20</a>]</span>, the extended multistate (XMS) method <span id="id16">[<a class="reference internal" href="../../references.html#id344" title="A. A. Granovsky. J. Chem. Phys., 134 (2011) 214113.">47</a>, <a class="reference internal" href="../../references.html#id345" title="T. Shiozaki, W. Győrffy, P. Celani, H.-J. Werner. J. Chem. Phys., 135 (2011) 081106.">48</a>]</span>,
+extended dynamically weighted (XDW) CASPT2 <span id="id17">[<a class="reference internal" href="../../references.html#id348" title="S. Battaglia, R. Lindh. J. Chem. Theory Comput., 16[3] (2020) 1555-1567.">49</a>]</span> or
+rotated multistate (RMS) CASPT2 <span id="id18">[<a class="reference internal" href="../../references.html#id351" title="S. Battaglia, R. Lindh. J. Chem. Phys., 154 (2021) 034102.">50</a>]</span>.
+A second-order effective Hamiltonian is constructed for a
+number of CASSCF wave functions obtained in a state-average calculation. This
+introduces interaction matrix elements at second order between the different
+CASSCF states. The effective Hamiltonian is diagonalized to obtain the final
+second-order energies. The program also produces a file, <span class="file">JOBMIX</span>, with the new
+effective zeroth order wave functions, which are linear combinations of the
+original CASSCF states. This method has been used successfully to separate
+artificially mixed valence and Rydberg states and for transition metal compounds
+with low lying excited states of the same symmetry as the ground state.
+In the original multistate method, perturbed wave functions are computed
+for each of several root functions, separately; these are used to compute
+the effective Hamiltonian.
+In the XMS-CASPT2 method, the perturbations are computed with one
+common zeroth-order Hamiltonian.
+The XDW-CASPT2 and RMS-CASPT2 methods apply the same initial transformation
+to the CASSCF states as in XMS-CASPT2, but then proceed with state-specific
+zeroth-order Hamiltonian operators as in the original MS-CASPT2 method,
+thus retaining advantages from both approaches.</p>
+<p>It is clear from the discussion above that it is not a “black box” procedure
+to perform CASPT2 calculations on excited states. It is often necessary to
+iterate the procedure with modifications of the active space and the selection
+of roots in the CASSCF calculation until a stable result is obtained. Normally,
+the CASSCF calculations are performed as average calculations over the number
+of electronic states of interest, or a larger number of states.
+It is imperative that the result is checked
+before the CASPT2 calculations are performed. The solutions should contain
+the interesting states. If all of them are not there, the number of roots in
+the CASSCF calculation has to be increased. Suppose for example, that four
+states of a given symmetry are required. Two of them are valence excited states
+and two are Rydberg states. A CASSCF calculation is performed as an average
+over four roots. Inspection of the solution shows only one valence excited
+state, the other three are Rydberg states. After several trials it turns out
+that the second valence excited state occurs as root number seven in the
+CASSCF calculation. The reason for such a behavior is, of course, the
+very different dynamic correlation energies of the valence excited states as
+compared to the Rydberg states. It is important that the AO basis set is
+chosen to contain a good representation of the Rydberg orbitals, in order to
+separate them from the valence excited states. For more details on how to
+perform calculations on excited states we refer to the
+literature <span id="id19">[<a class="reference internal" href="../../references.html#id39" title="B. O. Roos, K. Andersson. Chem. Phys. Lett., 245 (1995) 215-223.">43</a>, <a class="reference internal" href="../../references.html#id277" title="B. O. Roos, K. Andersson, M. P. Fülscher, L. Serrano-Andrés, K. Pierloot, M. Merchán, V. Molina. J. Mol. Struct. Theochem, 388 (1996) 257-276.">44</a>]</span> and <a class="reference internal" href="../../advanced.examples/ex-ex.html#tut-sec-excited"><span class="std std-numref">Section 5.1.5</span></a> of
+the examples manual.</p>
+<p>The first order wave function is obtained in the <span class="program">CASPT2</span> program as an
+iterative solution to a large set of linear equations. The size of the
+equation system is approximately <span class="math notranslate nohighlight">\(n^2 m^2/2\)</span> where <span class="math notranslate nohighlight">\(n\)</span> is the sum of inactive
+and active orbitals and <span class="math notranslate nohighlight">\(m\)</span> is the sum of active and secondary orbitals.
+Symmetry will reduce the size with approximately a factor <span class="math notranslate nohighlight">\(g_{\text{sym}}\)</span>, the
+number of irreps of the point group.</p>
+<p><span class="program">CASPT2</span> produces a set of <span class="target" id="index-7"></span>molecular orbitals that can be used
+as start orbitals for other programs or further calculations.
+A minimal CASSCF and CASPT2 gives orbitals and occupation numbers
+which can be used to design a proper larger calculation.
+By default, the orbitals are natural orbitals obtained from the
+density matrix of the (normalized) wave function through first order.
+However, the active/active block of that density matrix is not computed
+exactly. An approximation has been designed in such a way that the trace
+is correct, and the natural occupation numbers of active orbitals are
+between zero and two. Due to the approximation, any properties computed
+using these orbitals are inexact and can be used only qualitatively. An exact
+first order density matrix can be computed but this is more time-consuming. It
+is controlled by the keyword <span class="kword">DENSity</span>. Use this keyword to compute
+properties like dipole moments, etc. The most secure accurate way to do that is,
+however, to use finite field perturbation theory (FFPT).</p>
+<p><span class="math notranslate nohighlight">\(N\)</span>-electron valence state second-order perturbation theory (NEVPT2)
+<span id="id20">[<a class="reference internal" href="../../references.html#id352" title="C. Angeli, R. Cimiraglia, S. Evangelisti, T. Leininger, J.-P. Malrieu. J. Chem. Phys., 114 (2001) 10252.">21</a>, <a class="reference internal" href="../../references.html#id353" title="C. Angeli, R. Cimiraglia, J.-P. Malrieu. Chem. Phys. Lett., 350 (2001) 297-305.">22</a>, <a class="reference internal" href="../../references.html#id354" title="C. Angeli, R. Cimiraglia, J.-P. Malrieu. J. Chem. Phys., 117 (2002) 9138-9153.">23</a>]</span> calculations with a CAS reference wavefunction
+can be activated with <span class="kword">NEVPt2</span> in <span class="program">CASPT2</span>.
+This keyword does not require the QCMaquis interface.
+By default, NEVPT2 energy calculations are performed for both internal contraction schemes:
+partially contracted (PC) and strongly contracted (SC) NEVPT2.
+The former, also known as the fully internally contracted scheme, is equivalent to the contraction scheme used for CASPT2 in <span class="sc">OpenMolcas</span>.
+The keywords <span class="kword">NOPC</span> and <span class="kword">NOSC</span> omit the PC- and SC-NEVPT2 energy calculations, respectively,
+and may save computational time slightly.
+The quasidegenerate NEVPT2 (QD-NEVPT2) <span id="id21">[<a class="reference internal" href="../../references.html#id355" title="C. Angeli, S. Borini, M. Cestari, R. Cimiraglia. J. Chem. Phys., 121 (2004) 4043-4049.">24</a>]</span> can be performed with the <span class="kword">MULTistate</span> keyword.
+Note that users can choose <span class="kword">XMULtistate</span>, but QD-NEVPT2 does not rotate model states as in XMS-CASPT2,
+since the model states are by construction eigenvectors of the Dyall Hamiltonian.
+However, results with the <span class="kword">XMULtistate</span> and <span class="kword">MULTistate</span> keywords may differ,
+as the molecular orbitals are obtained by canonicalizing different Fock matrices.
+Property calculations (dipole moments, analytical gradients, and NAC/DC vectors) can be performed
+in a similar manner to CASPT2 using the keyword <span class="kword">GRDT</span>.
+The keywords <span class="kword">SHIFt</span>, <span class="kword">IMAGinary</span>, <span class="kword">SIG1</span>, and <span class="kword">SIG2</span> are available only for PC-NEVPT2;
+<span class="kword">IPEAshift</span> is ignored for both contraction schemes.
+As NEVPT2 is often sensitive to the active space, users need to construct an appropriate active space.
+This is particularly important for property calculations;
+they may also need to tighten the threshold for the Davidson diagonalization with <span class="kword">TIGHt</span> in <span class="program">RASSCF</span>, for instance.
+Additionally, the SC-NEVPT2 energy is not invariant to rotations within the inactive and secondary spaces,
+and property calculations with degenerate inactive or secondary orbitals may exhibit numerical instability.</p>
+<section id="orbital-free-embedding">
+<span id="ug-sec-caspt2-ofe"></span><span id="index-8"></span><h2><span class="section-number">4.2.3.1. </span>Orbital-free embedding<a class="headerlink" href="#orbital-free-embedding" title="Permalink to this headline">¶</a></h2>
+<p>With the keyword <span class="kword">OFEMbedding</span>, <span class="program">CASPT2</span> treats the embedded subsystem A of an orbital-free
+embedding (OFE) calculation in the framework of frozen-density embedding theory (FDET)
+<span id="id22">[<a class="reference internal" href="../../references.html#id376" title="F. Aquilante, T. A. Wesolowski. J. Chem. Phys., 135 (2011) 084120.">51</a>, <a class="reference internal" href="../../references.html#id377" title="A. Zech, F. Aquilante, T. A. Wesolowski. J. Chem. Phys., 143 (2015) 164106.">52</a>]</span>. The embedding potential of the environment B, i.e. the Coulomb potential of
+<span class="math notranslate nohighlight">\(\rho_B\)</span> and of the nuclei of B and the non-additive kinetic and exchange-correlation potential, is taken
+from the preceding <span class="program">RASSCF</span> calculation with <span class="kword">OFEMbedding</span> and added, as a fixed one-electron
+potential, to the Hamiltonian of A. The calculation requires Cholesky or RI integrals in all modules
+(<span class="program">SCF</span>, <span class="program">RASSCF</span> and <span class="program">CASPT2</span> stop with an input error otherwise), the runfile of the
+environment, <span class="file">AUXRFIL</span>, and a basis set that includes the (ghost) functions of B.</p>
+<p>The energies must be interpreted with some care <span id="id23">[<a class="reference internal" href="../../references.html#id378" title="T. A. Wesolowski. J. Chem. Theory Comput., 16 (2020) 6880-6885.">53</a>]</span>:</p>
+<ul>
+<li><p>The second-order energy <span class="math notranslate nohighlight">\(E_2\)</span> is the correlation energy in the fixed embedding potential <span class="math notranslate nohighlight">\(v'\)</span> of the
+reference, <span class="math notranslate nohighlight">\(E_c^{v'}\)</span> of eq 38 of <span id="id24">[<a class="reference internal" href="../../references.html#id378" title="T. A. Wesolowski. J. Chem. Theory Comput., 16 (2020) 6880-6885.">53</a>]</span>.</p></li>
+<li><p>The <span class="program">CASPT2</span> total energies are the reference (eigenvalue-type) energies, which include the linearised
+interaction with B, plus <span class="math notranslate nohighlight">\(E_2\)</span>. Their differences, e.g. vertical excitation energies, are meaningful
+<span id="id25">[<a class="reference internal" href="../../references.html#id377" title="A. Zech, F. Aquilante, T. A. Wesolowski. J. Chem. Phys., 143 (2015) 164106.">52</a>]</span>, but they are not FDET total energies.</p></li>
+<li><p>The FDET total energy is obtained only if the reference is a single-root CASSCF converged with
+<span class="kword">OFEMbedding</span>, so that the embedding potential is self-consistent with the reference wave function
+(stage B in Fig. 1 of <span id="id26">[<a class="reference internal" href="../../references.html#id378" title="T. A. Wesolowski. J. Chem. Theory Comput., 16 (2020) 6880-6885.">53</a>]</span>). In that case <span class="program">CASPT2</span> prints, in its final OFE summary,</p>
+<div class="math notranslate nohighlight">
+\[E^\text{FDET} \approx E(\text{A+B})_\text{RASSCF} + E_2,\]</div>
+<p>where <span class="math notranslate nohighlight">\(E(\text{A+B})_\text{RASSCF}\)</span> is the “Energy (A+B)” of the <span class="program">RASSCF</span> OFE summary. The term
+that depends on the second functional derivative (kernel) of the non-additive energy (last term of eq 38 of
+<span id="id27">[<a class="reference internal" href="../../references.html#id378" title="T. A. Wesolowski. J. Chem. Theory Comput., 16 (2020) 6880-6885.">53</a>]</span>) is neglected. For semi-local approximants this term was found to be small
+<span id="id28">[<a class="reference internal" href="../../references.html#id378" title="T. A. Wesolowski. J. Chem. Theory Comput., 16 (2020) 6880-6885.">53</a>, <a class="reference internal" href="../../references.html#id379" title="R. Sen, C. E. González-Espinoza, A. Zech, A. Dreuw, T. A. Wesolowski. J. Chem. Theory Comput., 17 (2021) 4049-4062.">54</a>]</span>, but users should check that their system belongs to the class of systems
+for which this has been shown.</p>
+</li>
+<li><p>For a state-averaged reference or a multi-state calculation the embedding potential is that of the average
+density and no FDET total energy is printed; use energy differences.</p></li>
+<li><p>If the embedding potential is not self-consistent with the reference wave function, i.e. the <span class="program">RASSCF</span>
+calculation used <span class="kword">CIONly</span>, or a fixed potential from a reference density of A (a runfile named
+<span class="file">PRERFIL</span>), <span class="program">CASPT2</span> prints a warning: only energy differences are meaningful.</p></li>
+<li><p>For an open-shell subsystem A the embedding potential is computed from the spin densities of A and has an
+<span class="math notranslate nohighlight">\(\alpha\)</span> and a <span class="math notranslate nohighlight">\(\beta\)</span> component, <span class="math notranslate nohighlight">\(v^\alpha\)</span> and <span class="math notranslate nohighlight">\(v^\beta\)</span>. Since the Hamiltonians of
+<span class="program">RASSCF</span> and <span class="program">CASPT2</span> are spin-free, both programs use the spin-averaged potential
+<span class="math notranslate nohighlight">\(\frac12(v^\alpha + v^\beta)\)</span>, which becomes the closed-shell potential for <span class="math notranslate nohighlight">\(v^\alpha = v^\beta\)</span>. The
+spin-dependent part of the non-additive potential is thereby neglected.</p></li>
+</ul>
+<p>A minimal example (formaldehyde with one water molecule as environment):</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>* rho_B: water, with the basis of H2CO as ghost functions
+&amp;GATEWAY
+coord = h2co.xyz
+coord = h2o.xyz
+bsse = 1
+basis = ANO-RCC-VDZP
+NoMove
+Group = NoSym
+RICD
+&amp;SEWARD
+&amp;SCF
+KSDFT = PBE
+&gt;&gt; COPY $Project.RunFile AUXRFIL
+
+* subsystem A: H2CO in the field of rho_B, with the basis of water as ghost functions
+&amp;GATEWAY
+coord = h2co.xyz
+coord = h2o.xyz
+bsse = 2
+basis = ANO-RCC-VDZP
+NoMove
+Group = NoSym
+RICD
+&amp;SEWARD
+&amp;SCF
+OFEMbedding
+ ldtf/pbe
+* converged CASSCF (no CIONly), self-consistent with the embedding potential
+&amp;RASSCF
+OFEMbedding
+ ldtf/pbe
+LumOrb
+nActEl = 4 0 0
+Inactive = 6
+Ras2 = 3
+&amp;CASPT2
+OFEMbedding
+</pre></div>
+</div>
+</section>
+<section id="dependencies">
+<span id="ug-sec-caspt2-dependencies"></span><span id="index-9"></span><h2><span class="section-number">4.2.3.2. </span>Dependencies<a class="headerlink" href="#dependencies" title="Permalink to this headline">¶</a></h2>
+<p>The <span class="program">CASPT2</span> program needs the <span class="file">JOBIPH</span> file from a <span class="program">RASSCF</span>
+calculation, and in addition one- and two-electron integrals and some auxiliary
+files from <span class="program">SEWARD</span>.
+GASSCF wave functions are not supported yet: <span class="program">CASPT2</span> stops with an input error
+if the reference wave function is of GASSCF type.</p>
+</section>
+<section id="files">
+<span id="ug-sec-caspt2-files"></span><span id="index-10"></span><h2><span class="section-number">4.2.3.3. </span>Files<a class="headerlink" href="#files" title="Permalink to this headline">¶</a></h2>
+<section id="input-files">
+<h3><span class="section-number">4.2.3.3.1. </span>Input files<a class="headerlink" href="#input-files" title="Permalink to this headline">¶</a></h3>
+<p><span class="program">CASPT2</span> will use the following input
+files: <span class="file">ONEINT</span>, <span class="file">ORDINT</span>, <span class="file">RUNFILE</span>, <span class="file">JOBIPH</span>
+(for more information see <a class="reference internal" href="../env-overview.html#ug-sec-files-list"><span class="std std-numref">Section 4.1.1.2</span></a>).</p>
+</section>
+<section id="output-files">
+<h3><span class="section-number">4.2.3.3.2. </span>Output files<a class="headerlink" href="#output-files" title="Permalink to this headline">¶</a></h3>
+<dl class="filelist simple">
+<dt><span class="file">PT2ORB</span></dt><dd><p>Molecular orbitals.</p>
+</dd>
+</dl>
+</section>
+</section>
+<section id="input">
+<span id="ug-sec-caspt2-input"></span><span id="index-11"></span><h2><span class="section-number">4.2.3.4. </span>Input<a class="headerlink" href="#input" title="Permalink to this headline">¶</a></h2>
+<p>This section describes the input to the <span class="program">CASPT2</span> program, starting with its name:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;CASPT2
+</pre></div>
+</div>
+<section id="keywords">
+<span id="index-12"></span><h3><span class="section-number">4.2.3.4.1. </span>Keywords<a class="headerlink" href="#keywords" title="Permalink to this headline">¶</a></h3>
+<dl class="keywordlist">
+<dt><span class="kword">TITLe</span></dt><dd><p>This keyword is followed by one title line.</p>
+</dd>
+<dt><span class="kword">MULTistate</span></dt><dd><p>Perform a single-state CASPT2 (SS-CASPT2) or a multi-state CASPT2 (MS-CASPT2)
+calculation.
+Enter the total number of states desired followed by a list of which CASSCF
+roots to include, for example “<code class="docutils literal notranslate"><span class="pre">3</span> <span class="pre">1</span> <span class="pre">2</span> <span class="pre">4</span></code>” would specify a 3-state calculation
+including the first, second and fourth root.
+To perform a single-state calculation, simply enter “<code class="docutils literal notranslate"><span class="pre">1</span></code>” followed by
+the desired root state, for example “<code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">3</span></code>” would specify the third root.
+The special value “<code class="docutils literal notranslate"><span class="pre">all</span></code>” can be used if all the states included in the
+CASSCF calculation (keyword <span class="kword">CIRoot</span> in <span class="program">RASSCF</span>) are desired.
+This keyword is mutually exclusive with <span class="kword">XMULtistate</span> and <span class="kword">RMULtistate</span>.
+<span class="kword">MULTistate</span> with NEVPT2 is usually referred to QD-NEVPT2.</p>
+</dd>
+<dt><span class="kword">XMULtistate</span></dt><dd><p>Perform an extended MS-CASPT2 (XMS-CASPT2) calculation according to <span id="id29">[<a class="reference internal" href="../../references.html#id344" title="A. A. Granovsky. J. Chem. Phys., 134 (2011) 214113.">47</a>, <a class="reference internal" href="../../references.html#id345" title="T. Shiozaki, W. Győrffy, P. Celani, H.-J. Werner. J. Chem. Phys., 135 (2011) 081106.">48</a>]</span>.
+This keyword works in the same exact way as <span class="kword">MULTistate</span> and is
+mutually exclusive with <span class="kword">MULTistate</span> and <span class="kword">RMULtistate</span>.</p>
+</dd>
+<dt><span class="kword">RMULtistate</span></dt><dd><p>Perform a rotated MS-CASPT2 (RMS-CASPT2) calculation according to <span id="id30">[<a class="reference internal" href="../../references.html#id351" title="S. Battaglia, R. Lindh. J. Chem. Phys., 154 (2021) 034102.">50</a>]</span>.
+In this type of calculation the input CASSCF states are rotated to diagonalize the
+state-average Fock operator and subsequently used in a conventional MS-CASPT2 calculation.
+This keyword works in the same exact way as <span class="kword">MULTistate</span> and is
+mutually exclusive with <span class="kword">MULTistate</span> and <span class="kword">XMULtistate</span>.</p>
+</dd>
+<dt><span class="kword">DWMS</span></dt><dd><p>Used in conjunction with <span class="kword">XMULtistate</span> and <span class="kword">DWTYpe</span> it performs
+an extended dynamically weighted CASPT2 (XDW-CASPT2) calculation according to
+<span id="id31">[<a class="reference internal" href="../../references.html#id348" title="S. Battaglia, R. Lindh. J. Chem. Theory Comput., 16[3] (2020) 1555-1567.">49</a>, <a class="reference internal" href="../../references.html#id351" title="S. Battaglia, R. Lindh. J. Chem. Phys., 154 (2021) 034102.">50</a>]</span>, thereby rotating the input CASSCF states
+to diagonalize the state-average Fock operator and constructing the zeroth-order
+Hamiltonians using dynamically weighted densities.
+A non-negative real number for the exponential factor <span class="math notranslate nohighlight">\(\zeta\)</span>
+has to be explicitly specified; reasonable values associated to <span class="kword">DWTYpe</span>
+equal to 1, 2 and 3 are 50, 1e-8 and 1, respectively (see
+<span id="id32">[<a class="reference internal" href="../../references.html#id348" title="S. Battaglia, R. Lindh. J. Chem. Theory Comput., 16[3] (2020) 1555-1567.">49</a>, <a class="reference internal" href="../../references.html#id351" title="S. Battaglia, R. Lindh. J. Chem. Phys., 154 (2021) 034102.">50</a>]</span> for more details).
+It is also possible to use this option with <span class="kword">MULTistate</span> instead of
+<span class="kword">XMULtistate</span>, in which case the original CASSCF states are used
+instead of the rotated ones.</p>
+</dd>
+<dt><span class="kword">DWTYpe</span></dt><dd><p>This keyword specifies which exponent is used to compute the weights
+in a XDW-CASPT2 calculation.
+Three options are available: <span class="kword">DWTYpe</span> equal to 1 uses the squared energy
+difference between the states according to <span id="id33">[<a class="reference internal" href="../../references.html#id348" title="S. Battaglia, R. Lindh. J. Chem. Theory Comput., 16[3] (2020) 1555-1567.">49</a>]</span>. Note that this
+option might mix states of different symmetry.
+<span class="kword">DWTYpe</span> equal to 2 uses the square of the state total energy divided by
+the Hamiltonian coupling between the states, while <span class="kword">DWTYpe</span> equal to 3
+uses the energy difference divided by the square root of the
+Hamiltonian coupling (see <span id="id34">[<a class="reference internal" href="../../references.html#id351" title="S. Battaglia, R. Lindh. J. Chem. Phys., 154 (2021) 034102.">50</a>]</span> for more info).
+We suggest to use the third option associated with a value of 1 in
+<span class="kword">DWMS</span>.</p>
+</dd>
+<dt><span class="kword">IPEAshift</span></dt><dd><p>This shift corrects the energies of the active orbitals and is
+specified in atomic units. It will be weighted by a function of the
+diagonal density matrix element <span class="math notranslate nohighlight">\(D_{pp}\)</span>.
+This option is used to modify the standard definition of the
+zeroth order Hamiltonian (<span class="math notranslate nohighlight">\(H_0\)</span>), which includes an IPEA shift of 0.25
+<span id="id35">[<a class="reference internal" href="../../references.html#id52" title="G. Ghigo, B. O. Roos, P.-Å. Malmqvist. Chem. Phys. Lett., 396 (2004) 142-149.">39</a>]</span>. The modification of <span class="math notranslate nohighlight">\(H_0\)</span> has been introduced (Nov 2005) to
+reduce the systematic error which leads to a relative overestimation of the
+correlation energy for open shell system. It also reduces the intruder problems.
+Default is to use an IPEA shift of 0.25, unless <span class="variable">MOLCAS_NEW_DEFAULTS</span> is set to <code class="docutils literal notranslate"><span class="pre">YES</span></code>.</p>
+</dd>
+<dt><span class="kword">SIG2</span></dt><dd><p>Apply <span class="math notranslate nohighlight">\(\sigma^2\)</span> regularization to the first-order amplitudes, removing
+potential intruder states. See <span id="id36">[<a class="reference internal" href="../../references.html#id367" title="S. Battaglia, L. Fransén, I. Fdez. Galván, R. Lindh. J. Chem. Theory Comput., 18[8] (2022) 4814–4825.">45</a>]</span>.
+In addition to the conventionally computed second-order energy
+value, the energy obtained by Hylleraas’ variational formula
+is computed. This energy is very close to the unregularized one,
+except close to singularities due to intruders.
+This option is an alternative to <span class="kword">IMAG</span>, but should be
+preferred over <span class="kword">SIG1</span> and <span class="kword">SHIFT</span>.
+Mutually exclusive with <span class="kword">SIG1</span>, <span class="kword">IMAG</span> and <span class="kword">SHIFT</span>.</p>
+</dd>
+<dt><span class="kword">SIG1</span></dt><dd><p>The same as <span class="kword">SIG2</span>, but applies <span class="math notranslate nohighlight">\(\sigma^1\)</span> regularization instead.
+This option should be carefully used in case the small denominators
+change sign due to conformational changes, see <span id="id37">[<a class="reference internal" href="../../references.html#id367" title="S. Battaglia, L. Fransén, I. Fdez. Galván, R. Lindh. J. Chem. Theory Comput., 18[8] (2022) 4814–4825.">45</a>]</span>.
+Mutually exclusive with <span class="kword">SIG2</span>, <span class="kword">IMAG</span> and <span class="kword">SHIFT</span>.</p>
+</dd>
+<dt><span class="kword">IMAGinary</span></dt><dd><p>Add an imaginary shift to the external part of the zeroth-order
+Hamiltonian. The correlation energy computed is the real part
+of the resulting complex perturbation energy.
+As for the regularizers, also in this case a corrected energy
+is obtained by Hylleraas’ variational formula. See ref. <span id="id38">[<a class="reference internal" href="../../references.html#id44" title="N. Forsberg, P.-Å. Malmqvist. Chem. Phys. Lett., 274 (1997) 196-204.">46</a>]</span>.
+This option is used to eliminate intruder states and is
+comaprable to <span class="kword">SIG2</span> in both effectiveness and accuracy.
+Mutually exclusive with <span class="kword">SIG2</span>, <span class="kword">SIG1</span> and <span class="kword">SHIFT</span>.</p>
+</dd>
+<dt><span class="kword">SHIFt</span></dt><dd><p>The original level shift technique, which adds a real shift to
+the external part of the zeroth-order Hamiltonian to shift
+away weak intruder states. See refs. <span id="id39">[<a class="reference internal" href="../../references.html#id299" title="B. O. Roos, K. Andersson, M. P. Fülscher, P.-Å. Malmqvist, L. Serrano-Andrés, K. Pierloot, M. Merchán. In New Methods in Computational Quantum Mechanics, volume 93 of Advances in Chemical Physics, pages 213-331. John Wiley &amp; Sons, 1996.">37</a>, <a class="reference internal" href="../../references.html#id39" title="B. O. Roos, K. Andersson. Chem. Phys. Lett., 245 (1995) 215-223.">43</a>, <a class="reference internal" href="../../references.html#id44" title="N. Forsberg, P.-Å. Malmqvist. Chem. Phys. Lett., 274 (1997) 196-204.">46</a>]</span>.
+As for all other intruder state removal technqiues, the second-order
+energy is corrected through Hylleraas’ variational formula.
+<span class="kword">SIG2</span> or <span class="kword">IMAG</span> should be preferred over this one.
+Mutually exclusive with <span class="kword">SIG2</span>, <span class="kword">SIG1</span> and <span class="kword">IMAG</span>.</p>
+</dd>
+<dt><span class="kword">AFREeze</span></dt><dd><p>This keyword is used to select atoms for defining the correlation orbital
+space for the CASPT2 calculation. Assume that you have a large molecule where
+the activity takes place in a limited region (the active site). It could be a
+metal atom with its surrounding ligands. You can then use this option to reduce
+the size of the CASPT2 calculation by freezing and deleting orbitals that have
+only a small population in the active site. An example: The cobalt imido complex
+<span class="math notranslate nohighlight">\(\ce{Co^{III}(nacnac)(NPh)}\)</span> has 43 atoms. The active site was cobalt and the
+surrounding ligand atoms. Using the AFRE option reduces the time for the CASPT2
+calculation from 3 h to 3 min with a loss of accuracy in relative energies for
+24 electronic states of less than 0.1 eV. The first line after the keyword
+contains the number of selected atoms then the selection thresholds (the
+recommended value is 0.1 or less). An additional line gives the names of the
+atoms as defined in the Seward input. Here is a sample input for the cobalt
+complex mentioned above.</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>AFREeze
+ 6 0.10 0.00
+ Co N1 N2 C5 C6 C7
+</pre></div>
+</div>
+<p>This input means that inactive orbitals with less than 0.1 of the density on
+the active sites will be frozen, while no virtual orbitals will be deleted.</p>
+</dd>
+<dt><span class="kword">LOVCaspt2</span></dt><dd><p>“Freeze-and-Delete” type of CASPT2, available only in connection with Cholesky or RI.
+Needs (pseudo)canonical orbitals from RASSCF. An example of input for the keyword <span class="kword">LOVC</span> is the following:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>LovCASPT2
+ 0.3
+DoMP2  (or DoEnv)
+</pre></div>
+</div>
+<p>In this case, both occupied and virtual orbitals (localized by the program) are divided in two groups: those mainly located on
+the region determined (automatically) by the spatial extent of the active orbitals (“active site”),
+and the remaining ones, which are obviously “outside” this region.
+The value of the threshold (between 0 and 1) is used to perform this selection
+(in the example, 30% of the gross Mulliken population of a given orbital on the active site).
+By default, the CASPT2 calculation is performed only for the correlating orbitals associated with the active site.
+The keyword <span class="kword">DoMP2</span> is optional and forces the program to perform also an MP2 calculation on
+the “frozen region”.
+Alternatively, one can specify the keyword <span class="kword">VirAll</span> in order to use all virtual orbitals as correlating space for the
+occupied orbitals of the active site.
+A third possibility is to use the keyword <span class="kword">DoEnv</span> to compute the energy of the environment as total MP2 energy
+minus the MP2 energy of the active site.</p>
+</dd>
+<dt><span class="kword">FNOCaspt2</span></dt><dd><p>Performs a Frozen Natural Orbital (FNO) CASPT2 calculation, available only in combination with Cholesky or RI integral representation.
+Needs (pseudo)canonical orbitals from RASSCF. An example of input for the keyword <span class="kword">FNOC</span> is the following:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>FNOCaspt2
+ 0.4
+RegFNOparameter
+ 0.01
+DoMP2
+</pre></div>
+</div>
+<p>The keyword <span class="kword">FNOC</span> has one compulsory argument: a real number in [-1,1] that if in ]0,1] specifies the fraction of virtual orbitals
+(in each irrep) to be retained in the FNO-CASPT2 calculation; if in [-1,0[ is to be interpreted as an estimate of the percentage of
+correlation energy that we are willing to trade for the resulting speedup.
+If the keyword <span class="kword">RegFNO</span> is included, the value specified (a real number) is used to regularize the calculation of the density matrix
+for the selection of the NOs, particularly useful for wavefunction models based on multiple active spaces.
+The keyword <span class="kword">DoMP2</span> is also optional and used to compute the (estimated) correction for the truncation error.</p>
+</dd>
+<dt><span class="kword">FOCKtype</span></dt><dd><p>Use an alternative Fock matrix. The default Fock matrix is described in
+<span id="id40">[<a class="reference internal" href="../../references.html#id206" title="K. Andersson, P.-Å. Malmqvist, B. O. Roos, A. Sadlej, K. Wolinski. J. Phys. Chem., 94 (1990) 5483-5486.">32</a>, <a class="reference internal" href="../../references.html#id128" title="K. Andersson, P.-Å. Malmqvist, B. O. Roos. J. Chem. Phys., 96 (1992) 1218-1226.">33</a>]</span> and the other original CASPT2 references.
+The three different modifications named G1, G2 and G3 are described in
+<span id="id41">[<a class="reference internal" href="../../references.html#id265" title="K. Andersson. Theor. Chim. Acta, 91 (1995) 31-46.">40</a>]</span>.
+As in that paper, with G1 the inactive-secondary block of the modified Fock
+matrix is left out of the zeroth-order Hamiltonian: the first-order cases
+coupled by this block (VJTU-VJAI, ATVX-BJAT and AIVX-BJAI) are not coupled in
+<span class="math notranslate nohighlight">\(H_0\)</span>, also not in the analytic gradients. The CASPT2 density matrix used
+for the properties is the full expectation value of the first-order wave function.
+<span class="kword">G1SEcin</span> keeps the block.
+Note: from 6.4 it is not recommended to use this keyword but
+stay with the IPEA modified <span class="math notranslate nohighlight">\(H_0\)</span>, which is default.</p>
+</dd>
+<dt><span class="kword">G1SEcin</span></dt><dd><p>With <span class="kword">FOCKtype</span> G1, keep the inactive-secondary block of the modified
+Fock matrix in the zeroth-order Hamiltonian, which is then the full projected
+Fock operator, as for G2 and G3. By default this block is left out, as in
+<span id="id42">[<a class="reference internal" href="../../references.html#id265" title="K. Andersson. Theor. Chim. Acta, 91 (1995) 31-46.">40</a>]</span>. No effect for other Fock matrices.</p>
+</dd>
+<dt><span class="kword">FROZen</span></dt><dd><p>This keyword is used to specify the number of frozen orbitals,
+i.e. the orbitals that are not correlated in the calculation.
+The next line contain the number of frozen orbitals per
+symmetry. The default is to freeze the maximum of those that were frozen in the
+<span class="program">RASSCF</span> calculation and the deep core orbitals.
+The frozen orbitals are always the first ones in each symmetry.</p>
+</dd>
+<dt><span class="kword">DELEted</span></dt><dd><p>This keyword is used to specify the number of deleted orbitals,
+i.e. the orbitals that are not used as correlating orbitals in
+the calculation. The next line contain the number deleted orbitals per symmetry.
+The default is to delete those that were deleted in the <span class="program">RASSCF</span>
+calculation.
+The deleted orbitals are always the last ones in each symmetry.</p>
+</dd>
+<dt><span class="kword">DENSity</span></dt><dd><p>Computes the full density matrix from the first order wave function,
+rather than approximated as is the (faster) default option. Used to
+compute <span class="program">CASPT2</span> properties, such as dipole moments, etc.</p>
+</dd>
+<dt><span class="kword">GRDT</span></dt><dd><p>Enable the calculation of quantities required by <span class="program">MCLR</span> to obtain the
+Lagrange multipliers for computing the analytical nuclear gradients.</p>
+</dd>
+<dt><span class="kword">NAC</span></dt><dd><p>Enable the calculation of quantities required by <span class="program">MCLR</span> to obtain the
+Lagrange multipliers for computing the analytical non-adiabatic coupling vector
+(derivative coupling, to be precise; see <span class="kword">NOCSf</span>).
+This keyword expects two 2 integers specifying the two states for which the NAC
+vector should be computed.</p>
+</dd>
+<dt><span class="kword">NOCSf</span></dt><dd><p>By default, <span class="kword">NAC</span> activates the computation of the derivative coupling, including the CSF term.
+However, using this keyword disables the calculation of the CSF term,
+resulting in either the non-adiabatic or inter-state coupling vector.
+It should be noted that employing this keyword slightly modifies the CI contribution,
+due to the fact that the CI and CSF contributions cannot be fully separated in CASPT2, unlike in CASSCF.</p>
+</dd>
+<dt><span class="kword">SADRef</span></dt><dd><p>Use the state-averaged density matrix, as weighted in the reference RASSCF, in the generalized Fock operator for all states.
+This keyword is mainly intended for development purposes and should not be activated in other situations.</p>
+</dd>
+<dt><span class="kword">DORT</span> or <span class="kword">CORT</span></dt><dd><p>Use a different (canonical) orthonormalization for internally contracted basis.</p>
+</dd>
+<dt><span class="kword">RFPErt</span></dt><dd><p>This keyword makes the program add reaction field effects to the energy
+calculation. This is done by adding the reaction field effects to the
+one-electron Hamiltonian as a constant perturbation, i.e. the reaction field
+effect is not treated self consistently. The perturbation is extracted from <span class="file">RUNOLD</span>,
+if that file is not present if defaults to <span class="file">RUNFILE</span>.</p>
+</dd>
+<dt><span class="kword">RLXRoot</span></dt><dd><p>Specifies which root to be relaxed in a geometry optimization of a
+multi-state CASPT2 wave function. Defaults to the highest root or
+root defined by the same keyword in the <span class="program">RASSCF</span> module.</p>
+</dd>
+<dt><span class="kword">THREsholds</span></dt><dd><p>On next line, enter two
+thresholds: for removal of zero-norm components in the
+first-order perturbed wave function, and for removal of near linear
+dependencies in the first-order perturbed wave function. Default
+values are 1.0d-10 and 1.0d-08 respectively.</p>
+</dd>
+<dt><span class="kword">MAXIter</span></dt><dd><p>On next line, enter the maximum allowed number of iterations
+in a procedure for solving a system of
+linear equations using a conjugate gradient method. Default is 20.
+A gradient norm is reported. This gradient is a residual error from the
+CASPT2 equation solution and should be small, else the number of iterations
+must be increased.</p>
+</dd>
+<dt><span class="kword">SCHUr</span></dt><dd><p>Solve the CASPT2 equations with the BJAI excitations (two inactive
+orbitals excited into two secondary orbitals, cases H+ and H<span class="math notranslate nohighlight">\(-\)</span>)
+eliminated exactly by a Schur complement, instead of iterating over them.
+In the orthonormalized basis the BJAI block of <span class="math notranslate nohighlight">\(\hat{H}_0-E_0\)</span> is diagonal,
+so the equations for the remaining excitation cases can be written as</p>
+<div class="math notranslate nohighlight">
+\[\left(\mathbf{H}_{RR}-\mathbf{H}_{RH}\mathbf{D}_H^{-1}\mathbf{H}_{HR}\right)\mathbf{x}_R
+=\mathbf{b}_R-\mathbf{H}_{RH}\mathbf{D}_H^{-1}\mathbf{b}_H,\qquad
+\mathbf{x}_H=\mathbf{D}_H^{-1}\left(\mathbf{b}_H-\mathbf{H}_{HR}\mathbf{x}_R\right)\]</div>
+<p>which are solved with the same preconditioned conjugate gradient method as the
+full equations (keywords <span class="kword">MAXIter</span> and <span class="kword">CONVergence</span> apply).
+The solution is identical to that of the standard solver, also with
+<span class="kword">SHIFt</span>, <span class="kword">IMAGinary</span>, <span class="kword">SIG1</span>/<span class="kword">SIG2</span>, multistate
+calculations and analytic gradients, and the residual norm of the reduced
+equations equals that of the full equations.
+Each iteration costs one sigma operation, as in the standard solver, but the
+BJAI part of the vectors is not touched during the iterations. This reduces the
+data traffic in calculations where the BJAI excitations dominate the size of the
+first-order wave function, i.e. with many correlated inactive orbitals and a
+large basis (e.g. transition-metal complexes with large ligands).
+In analytic gradient calculations the keyword also applies to the lambda
+equation (the CASPT2 Lagrangian multipliers), which is then solved in the same
+way; without it both equations are solved with the standard solver.
+The keyword has no effect with <span class="kword">MAXIter</span> = 0.</p>
+</dd>
+<dt><span class="kword">SCHDisk</span></dt><dd><p>With <span class="kword">SCHUr</span>: keep the scratch vector <span class="math notranslate nohighlight">\(\mathbf{H}_{HR}\mathbf{p}\)</span> of the
+Schur-complement solver on disk, in the BJAI part of a work vector, even if it would
+fit in memory. By default it is kept in memory when it fits (serial runs). This
+keyword is mainly used to test the out-of-core path; the results are identical.</p>
+</dd>
+<dt><span class="kword">HDIRect</span></dt><dd><p>With <span class="kword">SCHUr</span>: never store the BJAI part (case H) of the right-hand side and of the
+first-order wave function on disk. Its right-hand side is formed in memory, the BJAI amplitudes
+<span class="math notranslate nohighlight">\(\mathbf{x}_H\)</span> are formed in memory after the iterations, and their contributions to the
+energy, the norm and the variational energy are computed there. In analytic gradient calculations
+(<span class="kword">GRDT</span>) the right-hand side of the lambda equation, the BJAI part of the multipliers
+<span class="math notranslate nohighlight">\(\boldsymbol{\lambda}_H\)</span> and of <span class="math notranslate nohighlight">\(\mathbf{x}_H+\boldsymbol{\lambda}_H/2\)</span> are also kept in
+memory, and the density and Lagrangian code reads them from there. For multi-state gradients the
+first pass saves the amplitudes without <span class="math notranslate nohighlight">\(\mathbf{x}_H\)</span>, and the second pass regenerates it from
+the other amplitudes. This removes the I/O of the largest
+excitation case in most calculations. It applies when all of the following hold: <span class="kword">SCHUr</span> is
+given (and not <span class="kword">SCHDisk</span>); energies or analytic gradients, also MS-, XMS- and
+RMS-CASPT2, also with <span class="kword">DENS</span> and <span class="kword">PROP</span>, and nonadiabatic couplings (<span class="kword">NAC</span>); the CASPT2
+<span class="math notranslate nohighlight">\(\hat{H}_0\)</span> is used, also with <span class="kword">MAXIter</span> = 0 (diagonal CASPT2); PC-/SC-NEVPT2 never runs the Schur
+solver (<span class="kword">MAXIter</span> is 0 with the Dyall <span class="math notranslate nohighlight">\(\hat{H}_0\)</span>), so <span class="kword">HDIRect</span> is not applied there; and two copies
+(three for gradients and for <span class="kword">PROP</span>) of the BJAI amplitudes fit in at most half of the available memory
+(per process in parallel runs, where the amplitudes are distributed over the processes), and in the limit
+set by <span class="kword">HDMAx</span>. For energies (also MS-, XMS- and RMS-CASPT2, but not with gradients or <span class="kword">PROP</span>)
+with RI/CD integrals and the default right-hand side algorithm (not <span class="kword">RHSDirect</span>), case H that does not fit
+is instead split into chunks (column ranges of its symmetry blocks) that are kept in memory one batch at a time;
+its right-hand side is then formed again for every pass over case H, which costs some time and the reading of the
+Cholesky vectors and of the cases coupled to case H, but no disk storage of case H. The smallest chunk is one
+column; if that does not fit, case H is stored on disk.
+Otherwise the keyword is ignored, with a message. The results are the same as without it.
+A multi-state gradient whose first pass kept case H in memory must keep it in memory in the second pass
+as well, also in a later CASPT2 call that reuses the first pass (another root, or a <span class="kword">NAC</span>): if that is not possible
+(for example less memory, or no <span class="kword">HDIRect</span> in the later call), the calculation stops with a message,
+and has to be rerun without <span class="kword">HDIRect</span>.</p>
+</dd>
+<dt><span class="kword">HDMAx</span></dt><dd><p>With <span class="kword">HDIRect</span>: on the next line, the maximum memory in MB (per process in parallel runs) for the copies of
+case H that <span class="kword">HDIRect</span> keeps in memory. The value must be a positive integer. Without the keyword the limit is
+half of the available memory. For energies (see <span class="kword">HDIRect</span>) case H that does not fit in the limit is split into
+chunks; for gradients, <span class="kword">PROP</span>, and other integrals or right-hand side algorithms, it is stored on disk
+instead, with a message, as when it does not fit in the available memory.</p>
+</dd>
+<dt><span class="kword">CONVergence</span></dt><dd><p>On next line, enter the convergence threshold for the procedure described above.
+The iterative procedure is repeated until the norm of the residual
+(RNORM) is less than this convergence threshold. Default is 1.0d-06.</p>
+</dd>
+<dt><span class="kword">NOMIx</span></dt><dd><p>Normally, an (X)MS-CASPT2 calculation produces a new jobiph file named <span class="file">JOBMIX</span>.
+It has the same CASSCF wave functions as the original ones, except that those CI vectors
+that were used in the (Extended) Multi-State CASPT2 calculation have been mixed,
+using the eigenvectors of the effective Hamiltonian matrix as transformation coefficients.
+Keyword <span class="kword">NOMIX</span> prevents creation of this <span class="file">JOBMIX</span> file.</p>
+</dd>
+<dt><span class="kword">NOMUlt</span></dt><dd><p>This keyword removes the multi-state part of the calculation and only runs a
+series of independent CASPT2 calculations for the roots specified by the
+<span class="kword">MULTistate</span> or <span class="kword">XMULtistate</span> keyword. Useful when many roots are required,
+but multi-state is not needed, or desired. Note that a <span class="file">JOBMIX</span> file is produced
+anyway, but the vectors will not be mixed, and the energies will be single-state CASPT2
+energies. If used with the <span class="kword">XMULtistate</span> keyword, the zeroth-order Hamiltonian
+will be constructed with the state-average density and therefore will be the same for
+all the states.</p>
+</dd>
+<dt><span class="kword">ONLY</span></dt><dd><p>This keyword requires the <span class="kword">MULTistate</span> or <span class="kword">XMULtistate</span> keyword,
+and is followed by an integer specifying one of the roots.
+In a (Extended) Multistate calculation, it requests to compute the energy of
+only the specified root. However, the effective Hamiltonian coupling terms
+between this root and all the others included in the (Extended) Multistate
+treatment will be computed and printed out.
+This output will be used in a subsequent calculation, in conjunction
+with the <span class="kword">EFFE</span> keyword.</p>
+</dd>
+<dt><span class="kword">EFFE</span></dt><dd><p>This keyword requires the <span class="kword">MULTistate</span> or <span class="kword">XMULtistate</span> keyword.
+It is followed by the number of states and a matrix of real numbers,
+specifying the effective Hamiltonian couplings, as provided in a previous
+calculation using the <span class="kword">ONLY</span> keyword.
+In a (Extended) Multistate calculation over, e.g., 3 states, 3 separate
+calculations with the <span class="kword">ONLY</span> keyword will be performed, possibly
+on separate computing nodes, so as to speed up the overall process.
+The three couplings vectors will be given to the <span class="kword">EFFE</span>
+keyword in matrix form, i.e. the first column is made by the
+couplings of the first computed root, etc.
+The program will then quickly compute the (Extended) Multistate energies.</p>
+</dd>
+<dt><span class="kword">NOORbitals</span></dt><dd><p>In calculations with very many orbitals, use this keyword to skip the
+printing of the MO orbitals.</p>
+</dd>
+<dt><span class="kword">PROPerties</span></dt><dd><p>Normally, a CASPT2 calculation does not produce any density matrix,
+natural orbitals or properties in order to save time and memory
+(especially for large calculations).
+Keyword <span class="kword">PROP</span> activates these calculations, at the expense of (some)
+extra time and memory (especially if used together with the <span class="kword">DENS</span> keyword).</p>
+</dd>
+<dt><span class="kword">TRANsform</span></dt><dd><p>This keyword specifies that the wave function should be transformed
+to use pseudo-canonical orbitals, even if this was specified
+as option to the CASSCF calculation and should be unnecessary.
+(Default is: to transform when necessary, and not else.)</p>
+</dd>
+<dt><span class="kword">OFEMbedding</span></dt><dd><p>Adds the fixed orbital-free embedding (OFE) potential of the environment, from the preceding <span class="program">RASSCF</span>
+calculation with <span class="kword">OFEMbedding</span>, to the Hamiltonian of the embedded subsystem.
+No arguments required. Requires Cholesky or RI integrals and the runfile of the environment subsystem (<span class="file">AUXRFIL</span>).
+For a meaningful FDET total energy the reference must be a single-root CASSCF converged with <span class="kword">OFEMbedding</span>;
+see <a class="reference internal" href="#ug-sec-caspt2-ofe"><span class="std std-numref">Section 4.2.3.1</span></a> for the interpretation of the energies.</p>
+</dd>
+<dt><span class="kword">GHOStdelete</span></dt><dd><p>Excludes from PT2 treatment orbitals localized on ghost atoms. A threshold for this selection must be specified.</p>
+</dd>
+<dt><span class="kword">OUTPut</span></dt><dd><p>Use this keyword, followed by any of the words <span class="kword">BRIEF</span>, <span class="kword">DEFAULT</span>, or <span class="kword">LONG</span>, to
+control the extent of orbital listing.
+<span class="kword">BRIEF</span> gives a very short orbital listing,
+<span class="kword">DEFAULT</span> a normal output, and <span class="kword">LONG</span> a detailed listing.</p>
+</dd>
+<dt><span class="kword">PRWF</span></dt><dd><p>This keyword is used to specify the threshold for printing the
+CI coefficients, default is 0.05.</p>
+</dd>
+<dt><span class="kword">PRSD</span></dt><dd><p>This keyword is used to request that not only CSFs are printed with
+the CI coefficients, but also the determinant expansion.</p>
+</dd>
+<dt><span class="kword">PRHS</span></dt><dd><p>This keyword expects an integer (<code class="docutils literal notranslate"><span class="pre">1</span></code>, <code class="docutils literal notranslate"><span class="pre">2</span></code>, <code class="docutils literal notranslate"><span class="pre">3</span></code>, or <code class="docutils literal notranslate"><span class="pre">4</span></code>) or characters (<code class="docutils literal notranslate"><span class="pre">OLD</span></code>, <code class="docutils literal notranslate"><span class="pre">NEW</span></code>, <code class="docutils literal notranslate"><span class="pre">DIRECT</span></code>, or <code class="docutils literal notranslate"><span class="pre">STRIPED</span></code>) to specify the parallelization strategy for constructing the right-hand-side
+(RHS; <span class="math notranslate nohighlight">\(\langle I | \hat{H} | 0 \rangle\)</span>) vector in connection with Cholesky or RI.
+Default is 1 (OLD) for serial calculations and 2 (NEW) for parallel calculations using Global Arrays.
+<code class="docutils literal notranslate"><span class="pre">PRHS</span> <span class="pre">=</span> <span class="pre">3</span></code> or <code class="docutils literal notranslate"><span class="pre">DIRECT</span></code> involves more computation but reduces data communication; this option is expected to be efficient for calculations using a large number of computer nodes.
+<code class="docutils literal notranslate"><span class="pre">PRHS</span> <span class="pre">=</span> <span class="pre">4</span></code> or <code class="docutils literal notranslate"><span class="pre">STRIPED</span></code> is an improved version of <code class="docutils literal notranslate"><span class="pre">PRHS</span> <span class="pre">=</span> <span class="pre">3</span></code>, gathering the Cholesky vectors in memory instead of replicating them on disk; it falls back to <code class="docutils literal notranslate"><span class="pre">PRHS</span> <span class="pre">=</span> <span class="pre">2</span></code> when they do not fit.
+The default value is a sensible choice.</p>
+</dd>
+<dt><span class="kword">PC-Nevpt2</span></dt><dd><p>Perform (CAS-based) PC-NEVPT2 and SC-NEVPT2 energy calculations instead of CASPT2.
+Property calculations (analytical derivatives) are performed with the PC-NEVPT2 wavefunction.
+<span class="kword">NEVPt2</span> and <span class="kword">PCNEvpt2</span> are valid synonyms.</p>
+</dd>
+<dt><span class="kword">SC-Nevpt2</span></dt><dd><p>Perform (CAS-based) PC-NEVPT2 and SC-NEVPT2 energy calculations instead of CASPT2.
+Property calculations (analytical derivatives) are performed with the SC-NEVPT2 wavefunction.
+<span class="kword">SC</span> and <span class="kword">SCNEvpt2</span> are valid synonyms.
+If both <span class="kword">PC-Nevpt2</span> and <span class="kword">SC-Nevpt2</span> are present, SC-NEVPT2 properties are computed.</p>
+</dd>
+<dt><span class="kword">SCTHreshold</span></dt><dd><p>This keyword specifies the threshold for ignoring vanishing denominators in SC-NEVPT2 (default = 1.0d-14).
+If a perturbative energy denominator falls below this threshold, the corresponding contribution is simply neglected.
+Although this threshold can be tightened, excessively tight values will cause the perturbative energy to diverge.</p>
+</dd>
+<dt><span class="kword">NOPC</span></dt><dd><p>Do not calculate PC-NEVPT2 energies.</p>
+</dd>
+<dt><span class="kword">NOSC</span></dt><dd><p>Do not calculate SC-NEVPT2 energies.</p>
+</dd>
+<dt><span class="kword">SCPF</span></dt><dd><p>This keyword selects the perturber functions for SC-NEVPT2 (default = <code class="docutils literal notranslate"><span class="pre">SPLIT</span></code>).
+With <code class="docutils literal notranslate"><span class="pre">SPLIT</span></code>, the symmetric and antisymmetric spin couplings of a pair index are separately used.
+With <code class="docutils literal notranslate"><span class="pre">MERGE</span></code>, one perturber function is used for each set of inactive and secondary orbital indices,
+which is the standard definition of SC-NEVPT2.
+Choose <code class="docutils literal notranslate"><span class="pre">MERGE</span></code> to obtain consistent results with some other program packages (e.g., QCMaquis).</p>
+</dd>
+<dt><span class="kword">FCIQmc</span></dt><dd><p>Perform a FCIQMC-CASPT2 calculation with the <span class="sc">Molcas</span>–M7 interface.
+The keyword <span class="kword">MCM7</span> and <span class="kword">NDPT</span> should be used in
+<span class="program">RASSCF</span>, the latter being optional if the calculation should be
+performed in pseudo-canonical orbitals.
+The program will skip the calculations of the <span class="math notranslate nohighlight">\(n\)</span>-particle reduced
+density matrix and prompt the user for interaction.
+Multi-state calculations are currently not supported.
+Always specify <code class="docutils literal notranslate"><span class="pre">MULTi</span> <span class="pre">=</span> <span class="pre">1</span> <span class="pre">iroot</span></code>, where <code class="docutils literal notranslate"><span class="pre">iroot</span></code> is the root index.</p>
+</dd>
+<dt><span class="kword">NDIAgonal</span></dt><dd><p>Activate FCIQMC-CASPT2 in non-pseudo-canonical orbitals, i.e. using a non-diagonal Fock
+operator. As a consequence the entire eight-index 4 RDM needs to be
+computed and contracted with the Fock matrix on the fly. Despite being
+computationally more costly, very often the number of walkers required to
+stabilise the dynamics is considerably smaller than running in pseudo-canonical
+orbitals. This option is therefore highly recommended.</p>
+</dd>
+<dt><span class="kword">NormalORDer</span></dt><dd><p>If CASPT2 intermediates are computed from a time-averaged determinant set,
+one of the 4RDM excitation operators is pre-contracted with the zeroth order
+wave function. This keyword enables the transformation back to normal order
+as required for CASPT2.</p>
+</dd>
+<dt><span class="kword">CHEMps2</span></dt><dd><p>Activate DMRG-CASPT2 calculation with <span class="sc">Molcas</span>–CheMPS2 interface.
+The keyword <span class="kword">3RDM</span> must be used in <span class="program">RASSCF</span>.
+The program will skip the calculations of the <span class="math notranslate nohighlight">\(n\)</span>-particle reduced density matrix.
+Note that multi-state calculations are not supported, the calculation will run but produce wrong CASPT2 total energy.
+Always specify <span class="kword">MULTi</span> = 1 <em>iroot</em>, where <em>iroot</em> is the root index.</p>
+</dd>
+<dt><span class="kword">CHTRansform</span></dt><dd><p>Transform CheMPS2 2-, 3-, and F.4-RDM files from the optimized
+noncanonical active-orbital basis to the pseudocanonical basis used by
+CASPT2. Use this together with <span class="kword">CHNOcanonical</span> in the preceding
+<span class="program">RASSCF</span> input. The transformed tensors are written to separate
+files with a <span class="file">.tran</span> suffix; the original CheMPS2 RDM files are retained.</p>
+</dd>
+<dt><span class="kword">CHCUmulant</span></dt><dd><p>Use the CheMPS2 three-particle RDM to reconstruct the Fock-contracted
+four-particle RDM with the fourth-order cumulant approximation. Use this
+together with <span class="kword">CHEMps2</span>; in the preceding <span class="program">RASSCF</span> input,
+use <span class="kword">3RDM</span> and <span class="kword">NO4RDM</span>. If noncanonical active orbitals are
+retained with <span class="kword">CHNOcanonical</span>, also use <span class="kword">CHTRansform</span>.</p>
+</dd>
+<dt><span class="kword">CUMUlant</span></dt><dd><p>Activate DMRG-cu(4)-CASPT2 calculation with <span class="sc">Molcas</span>–Block interface.
+The keyword <span class="kword">3RDM</span> must be used in <span class="program">RASSCF</span>.
+The program will skip the calculations of the 3-particle reduced density matrix and approximate
+the 4-particle reduced density matrix.</p>
+</dd>
+<dt><span class="kword">DMRG</span></dt><dd><p>Activate DMRG-CASPT2 calculation with <span class="sc">Molcas</span>–DMRG interface.
+The program will calculate the <span class="math notranslate nohighlight">\(n\)</span>-particle reduced density matrices from the MPS wave functions.
+Note that only state-specific calculations are supported at the moment.</p>
+</dd>
+<dt><span class="kword">CMPS</span></dt><dd><p>Compress MPS to given bond dimension when evaluation the (t)3-RDM in the QCMaquis CASPT2 routines.</p>
+</dd>
+</dl>
+<p>The given default values for the keywords
+<span class="kword">Convergence</span> and
+<span class="kword">Thresholds</span> normally give a second order energy which is correct
+in eight decimal places.</p>
+</section>
+<section id="input-example">
+<h3><span class="section-number">4.2.3.4.2. </span>Input example<a class="headerlink" href="#input-example" title="Permalink to this headline">¶</a></h3>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;CASPT2
+Title
+ The water molecule
+Density matrix
+</pre></div>
+</div>
+<p>The CASPT2 energy and density matrix is computed for the water molecule with the
+O(1s) orbital frozen. The standard IPEA-<span class="math notranslate nohighlight">\(H_0\)</span> is used.</p>
+<p>Input example for SS-DMRG-CASPT2 with <span class="sc">Molcas</span>–CheMPS2 interface</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;RASSCF
+Title    = Water molecule. Ground state
+Spin     = 1
+Symmetry = 1
+Inactive = 2 0 1 0
+Ras2     = 2 2 0 0
+DMRG     = 500
+LUMOrb
+3RDM
+
+&amp;CASPT2
+CHEMps2
+</pre></div>
+</div>
+<p>Input example for SA-DMRG-CASPT2 with <span class="sc">Molcas</span>–CheMPS2 interface</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;RASSCF
+Title    = Water molecule. Averaging two states
+Spin     = 1
+Symmetry = 1
+Inactive = 2 0 1 0
+Ras2     = 2 2 0 0
+CIROot   = 2 2 1
+DMRG     = 500
+
+&amp;RASSCF
+Title    = Ground state
+Spin     = 1
+Symmetry = 1
+Inactive = 2 0 1 0
+Ras2     = 2 2 0 0
+CIROot   = 1 1 ; 1
+DMRG     = 500
+LUMOrb
+CIONly
+3RDM
+
+&amp;CASPT2
+CHEMps2
+MULTistate = 1 1
+
+&amp;RASSCF
+Title    = First excited state
+Spin     = 1
+Symmetry = 1
+Inactive = 2 0 1 0
+Ras2     = 2 2 0 0
+CIROot   = 1 2 ; 2
+DMRG     = 500
+CIONly
+3RDM
+
+&amp;CASPT2
+CHEMps2
+MULTistate = 1 2
+</pre></div>
+</div>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+        </div>
+        <div class="sidebar">
+          <h3>Table of Contents</h3>
+          <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../intro.html">1. Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../installation.guide/ig.html">2. Installation Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../tutorials/tut.html">3. Short Guide to <span class="sc">Molcas</span></a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../ug.html">4. User’s Guide</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../env-main.html">4.1. The <span class="sc">Molcas</span> environment</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="../programs.html">4.2. Programs</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="alaska.html">4.2.1. <span class="program">ALASKA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="averd.html">4.2.2. <span class="program">AVERD</span></a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">4.2.3. <span class="program">CASPT2</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="casvb.html">4.2.4. <span class="program">CASVB</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="ccsdt.html">4.2.5. <span class="program">CCSDT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="chcc.html">4.2.6. <span class="program">CHCC</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="cht3.html">4.2.7. <span class="program">CHT3</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="cmocorr.html">4.2.8. <span class="program">CMOCORR</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="cpf.html">4.2.9. <span class="program">CPF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="dimerpert.html">4.2.10. <span class="program">DIMERPERT</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dmrgscf.html">4.2.11. <span class="program">DMRGSCF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="dynamix.html">4.2.12. <span class="program">DYNAMIX</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="eda.html">4.2.13. <span class="program">EDA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="embq.html">4.2.14. <span class="program">EMBQ</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="espf.html">4.2.15. <span class="program">ESPF</span> (+ QM/MM interface)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="expbas.html">4.2.16. <span class="program">EXPBAS</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="extf.html">4.2.17. <span class="program">EXTF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="falcon.html">4.2.18. <span class="program">FALCON</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="false.html">4.2.19. <span class="program">FALSE</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="ffpt.html">4.2.20. <span class="program">FFPT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gateway.html">4.2.21. <span class="program">GATEWAY</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="genano.html">4.2.22. <span class="program">GENANO</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="geo.html">4.2.23. <span class="program">GEO</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="grid_it.html">4.2.24. <span class="program">GRID_IT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="guessorb.html">4.2.25. <span class="program">GUESSORB</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="guga.html">4.2.26. <span class="program">GUGA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gugaci.html">4.2.27. <span class="program">GUGACI</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gugadrt.html">4.2.28. <span class="program">GUGADRT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="level.html">4.2.29. <span class="program">LEVEL</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="localisation.html">4.2.30. <span class="program">LOCALISATION</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="loprop.html">4.2.31. <span class="program">LOPROP</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mbpt2.html">4.2.32. <span class="program">MBPT2</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mckinley.html">4.2.33. <span class="program">MCKINLEY</span> (a.k.a. <span class="program">DENALI</span>)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mclr.html">4.2.34. <span class="program">MCLR</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mcpdft.html">4.2.35. <span class="program">MCPDFT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mknemo.html">4.2.36. <span class="program">MKNEMO</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="motra.html">4.2.37. <span class="program">MOTRA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mpprop.html">4.2.38. <span class="program">MPPROP</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mpssi.html">4.2.39. <span class="program">MPSSI</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mrci.html">4.2.40. <span class="program">MRCI</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mula.html">4.2.41. <span class="program">MULA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="nemo.html">4.2.42. <span class="program">NEMO</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="nevpt2.html">4.2.43. <span class="program">NEVPT2</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="numerical_gradient.html">4.2.44. <span class="program">NUMERICAL_GRADIENT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="poly_aniso.html">4.2.45. <span class="program">POLY_ANISO</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="qmstat.html">4.2.46. <span class="program">QMSTAT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="quater.html">4.2.47. <span class="program">QUATER</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="rasscf.html">4.2.48. <span class="program">RASSCF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="rassi.html">4.2.49. <span class="program">RASSI</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="rhodyn.html">4.2.50. <span class="program">RHODYN</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="rpa.html">4.2.51. <span class="program">RPA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="scf.html">4.2.52. <span class="program">SCF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="seward.html">4.2.53. <span class="program">SEWARD</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="single_aniso.html">4.2.54. <span class="program">SINGLE_ANISO</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="slapaf.html">4.2.55. <span class="program">SLAPAF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="surfacehop.html">4.2.56. <span class="program">SURFACEHOP</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="symmetrize.html">4.2.57. <span class="program">SYMMETRIZE</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="vibrot.html">4.2.58. <span class="program">VIBROT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="wfa.html">4.2.59. <span class="program">WFA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../basis_library.html">4.2.60. The Basis Set Libraries</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../tools.html">4.3. GUI</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../advanced.examples/ae.html">5. Advanced Examples and Annexes</a></li>
+</ul>
+
+          <div role="search">
+            <h3 style="margin-top: 1.5em;">Search</h3>
+            <form class="search" action="../../search.html" method="get">
+                <input type="text" name="q" />
+                <input type="submit" value="Go" />
+                <input type="hidden" name="check_keywords" value="yes" />
+                <input type="hidden" name="area" value="default" />
+            </form>
+          </div>
+        </div>
+        <div class="clearer"></div>
+      </div>
+    </div>
+
+    <div class="footer-wrapper">
+      <div class="footer">
+        <div class="left">
+          <div role="navigation" aria-label="related navigaton">
+            <a href="averd.html" title="4.2.2. AVERD"
+              >previous</a> |
+            <a href="casvb.html" title="4.2.4. CASVB"
+              >next</a> |
+            <a href="../../genindex.html" title="General Index"
+              >index</a>
+          </div>
+          <div role="note" aria-label="source link" class="source_link">
+              <a href="../../../Manual.pdf">Get PDF</a>
+              |
+              <a href="../../_sources/users.guide/programs/caspt2.rst.txt"
+                rel="nofollow">Show Source</a>
+          </div>
+        </div>
+
+        <div class="right">
+          
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017–2026, MOLCAS Team.
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    </div>
+        </div>
+        <div class="clearer"></div>
+      </div>
+    </div>
+
+  </body>
+</html>

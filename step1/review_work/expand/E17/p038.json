@@ -1,0 +1,270 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 38,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p038.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 38,
+  "layout": "single_column",
+  "visual_anchor": "b000 bbox=(72.0,70.5,540.2,87.7) 通栏且字形高度 17 点、位于页顶，是标题行；b001 bbox=(101.1,106.8,169.2,124.0) 缩进续接其下；b002—b025 均为 x=72—540 通栏正文行，y 从 146 递增到 708；b026 bbox=(300.1,740.5,311.9,752.5) 页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "章节标题“5 Outlook: orbital-resolved inter-site Hubbard interactions?”被拆在 b000（“5 / Outlook: orbital-resolved inter-site Hubbard inter-”）与 b001（“actions?”）两段，行末 inter- 为断词连字符。",
+   "b007 一个 segment 内含两个文本行（“...molecular) orbitals.” 与 “To counteract the FCE within covalent”），内容未丢失。",
+   "b021 的负号 −0.42 与 b022 的 +2.82 在文本里逐字存在；b016 的“V ,”逗号前有余留空格。",
+   "b026 为页底孤立数字 38，即印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b000“5 / Outlook: orbital-resolved inter-site Hubbard inter-”bbox 高 17.2 点、通栏居顶，是章节标题首行，行末 inter- 为断词连字符，编号 5 与文字齐全。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b001“actions?”bbox=(101.1,106.8,169.2,124.0) 与 b000 同为 17 点高、缩进续接，是标题第二行的收尾“interactions?”被断词后的后半。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b002“Hubbard U corrections are primarily designed to mitigate the FCE in KS states exhibiting”通栏完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b003“……at the on-site level. Orbitals involved in strong inter-”行末 inter- 接 b004“atomic hybridization”，为断词连字符。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b004“atomic hybridization should not be corrected using U terms. This limitation is a consequence”文本完整，U 项写法与上下文一致。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b005“of the one-center projectors that are typically used to determine the occupation numbers for”通栏完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b006“the Hubbard U energy functional, which inherently lack the ability to adequately represent”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "b007 含两个文本行“localization on hybrid (i.e., molecular) orbitals.”与“To counteract the FCE within covalent”，bbox=(72.0,266.2,540.1,278.1) 为单行高度，属段末与下段首句并入同一块，词句无缺失。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b008“environments, the extended DFT+U +V framework was introduced in Ref. 53, where con-”行末连字符接 b009“ventional”，DFT+U +V 写法完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b009“ventional shell-averaged U corrections are augmented with an inter-site term scaled by a”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b010“Hubbard parameter V in a way that restores ligand hybridization through two-center (dual)”中 V 参数名逐字存在，文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b011“occupation numbers. However, although the +V correction often improves the predictions”文本完整；+V 的加号保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b012“of electronic and structural properties compared to plain DFT+U, the results presented for”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "b013“FeS2 and MnO2 exemplify that it only partially mitigates the impact of shell-averaged U”中 FeS2、MnO2 的下标被压平，含义无歧义；bbox=(72.0,409.6,538.8,423.4) 高度 13.8 点，含下标下行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b014“corrections. Specifically, inter-site terms cannot rectify a substantial bias in the total energy”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b015“arising from on-site terms since the values of U (for first-row TM elements) are typically”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "b016“between 4 and 10 eV, which is several times greater than typical values of V , which amount”中数值 4、10 eV 逐字存在，V 后逗号前有余留空格，为下标的排版残留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b017“to ≈1 eV. For instance, the Hubbard U and V parameters of the strong-field molecular”中 ≈1 eV 的约等号在文本里存在，未丢失。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "b018“complex [Fe(CNH)6]2+ from Sec. 4 are 8.42 (for Fe-3d states) and 1.12 eV (between Fe-3d”中化学式 [Fe(CNH)6]2+ 与数值 8.42、1.12 eV 逐字存在，下/上标被压平。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b019“and C-2p states) for the LS configuration, and 6.57 and 1.11 eV for the HS configuration,”中 6.57、1.11 eV 与 LS/HS 逐字存在。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b020“respectively. Applying these parameters, one obtains an adiabatic spin energy difference”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "b021“∆EH−L = −0.42 eV that erroneously suggests a HS ground state for [Fe(CNH)6]2+ (the”中负号 −0.42 逐字存在，ΔE_H−L 下标压平但可辨，句内断言依赖的数值完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b022“CASPT2/CC reference is +2.82 eV, see Figure 6).”中正号 +2.82 eV 与文献/图号引用逐字存在。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b023“Given that the majority of spurious contributions to the total energy arise from the”首行缩进（bbox x 起 89.6），文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b024“shell-averaged form of U, the implementation of orbital-resolved DFT+U+V is an intriguing”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b025“prospect, as already hinted in the concluding remarks of Ref. 53. This extension could ex-”行末连字符为段中“could extend”的断词，Ref. 53 引用号完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p038:b026",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b026 内容仅“38”，bbox=(300.1,740.5,311.9,752.5) 页底居中，为孤立印出页码。"
+  }
+ ]
+}

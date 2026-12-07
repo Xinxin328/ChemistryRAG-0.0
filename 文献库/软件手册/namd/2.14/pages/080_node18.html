@@ -1,0 +1,392 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+
+<!--Converted with LaTeX2HTML 2002-2-1 (1.71)
+original version by:  Nikos Drakos, CBLU, University of Leeds
+* revised and updated by:  Marcus Hennecke, Ross Moore, Herb Swan
+* with significant contributions from:
+  Jens Lippmann, Marek Rouchal, Martin Wilck and others -->
+<HTML>
+<HEAD>
+<TITLE>BPTI Example (NAMD 2.14 User's Guide)</TITLE>
+<META NAME="description" CONTENT="BPTI Example (NAMD 2.14 User's Guide)">
+<META NAME="keywords" CONTENT="ug">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+
+<META NAME="Generator" CONTENT="LaTeX2HTML v2002-2-1">
+<META HTTP-EQUIV="Content-Style-Type" CONTENT="text/css">
+
+<LINK REL="STYLESHEET" HREF="ug.css">
+
+<LINK REL="next" HREF="node19.html">
+<LINK REL="previous" HREF="node17.html">
+<LINK REL="up" HREF="node15.html">
+<LINK REL="next" HREF="node19.html">
+</HEAD>
+
+<BODY BGCOLOR="WHITE">
+<!--Navigation Panel-->
+<A NAME="tex2html826"
+  HREF="node19.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html820"
+  HREF="node15.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html814"
+  HREF="node17.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html822"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html824"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html827"
+  HREF="node19.html">Building solvent around a</A>
+<B> Up:</B> <A NAME="tex2html821"
+  HREF="node15.html">Creating PSF Structure Files</A>
+<B> Previous:</B> <A NAME="tex2html815"
+  HREF="node17.html">Ordinary Usage</A>
+ &nbsp; <B>  <A NAME="tex2html823"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html825"
+  HREF="node121.html">Index</A></B> 
+<BR>
+<BR>
+<!--End of Navigation Panel-->
+<!--Table of Child-Links-->
+<A NAME="CHILD_LINKS"><STRONG>Subsections</STRONG></A>
+
+<UL>
+<LI><A NAME="tex2html828"
+  HREF="node18.html#SECTION00073100000000000000">Building the BPTI structure</A>
+<UL>
+<LI><A NAME="tex2html829"
+  HREF="node18.html#SECTION00073110000000000000">(1) Split input PDB file into segments.</A>
+<LI><A NAME="tex2html830"
+  HREF="node18.html#SECTION00073120000000000000">(2) Embed the psfgen commands in this script.</A>
+<LI><A NAME="tex2html831"
+  HREF="node18.html#SECTION00073130000000000000">(3) Read topology file.</A>
+<LI><A NAME="tex2html832"
+  HREF="node18.html#SECTION00073140000000000000">(4) Build protein segment.</A>
+<LI><A NAME="tex2html833"
+  HREF="node18.html#SECTION00073150000000000000">(5) Patch protein segment.</A>
+<LI><A NAME="tex2html834"
+  HREF="node18.html#SECTION00073160000000000000">(6) Read protein coordinates from PDB file.</A>
+<LI><A NAME="tex2html835"
+  HREF="node18.html#SECTION00073170000000000000">(7) Build water segment.</A>
+<LI><A NAME="tex2html836"
+  HREF="node18.html#SECTION00073180000000000000">(8) Read water coordinates from PDB file.</A>
+<LI><A NAME="tex2html837"
+  HREF="node18.html#SECTION00073190000000000000">(9) Guessing missing coordinates.</A>
+<LI><A NAME="tex2html838"
+  HREF="node18.html#SECTION000731100000000000000">Write structure and coordinate files.</A>
+</UL>
+<BR>
+<LI><A NAME="tex2html839"
+  HREF="node18.html#SECTION00073200000000000000">Using generated files in NAMD.</A>
+</UL>
+<!--End of Table of Child-Links-->
+<HR>
+
+<H2><A NAME="SECTION00073000000000000000">
+BPTI Example</A>
+</H2>
+
+<P>
+To actually run this demo requires
+
+<UL>
+<LI>the program <code>psfgen</code> from any NAMD distribution,
+</LI>
+<LI>the CHARMM topology and parameter files <code>top_all22_prot.inp</code> and
+<code>par_all22_prot.inp</code> from 
+<TT><A NAME="tex2html6"
+  HREF="http://mackerell.umaryland.edu/charmm_ff.shtml">http://mackerell.umaryland.edu/charmm_ff.shtml</A></TT>, and
+</LI>
+<LI>the BPTI PDB file <code>6PTI.pdb</code> available from the Protein Data Bank at
+<TT><A NAME="tex2html7"
+  HREF="http://www.pdb.org/">http://www.pdb.org/</A></TT> by searching for <code>6PTI</code> and downloading
+the complete structure file in PDB format.
+</LI>
+</UL>
+
+<P>
+
+<H3><A NAME="SECTION00073100000000000000">
+Building the BPTI structure</A>
+</H3>
+In this demo, we create the files <code>bpti.psf</code> and <code>bpti.pdb</code>
+in the output directory which can then be used for a simple NAMD
+simulation.  
+
+<P>
+<PRE>
+# File: bpti_example.tcl
+# Requirements: topology file top_all22_prot.inp in directory toppar
+#               PDB file 6PTI.pdb in current directory
+
+# Create working directory; remove old output files
+mkdir -p output
+rm -f output/6PTI_protein.pdb output/6PTI_water.pdb
+
+# (1) Split input PDB file into segments}
+grep -v '^HETATM' 6PTI.pdb &gt; output/6PTI_protein.pdb
+grep 'HOH' 6PTI.pdb &gt; output/6PTI_water.pdb
+
+# (2) Embed the psfgen commands in this script
+psfgen &lt;&lt; ENDMOL
+
+# (3) Read topology file
+topology toppar/top_all22_prot.inp
+
+# (4) Build protein segment
+segment BPTI {
+ pdb output/6PTI_protein.pdb
+}
+
+# (5) Patch protein segment
+patch DISU BPTI:5 BPTI:55
+patch DISU BPTI:14 BPTI:38
+patch DISU BPTI:30 BPTI:51
+
+# (6) Read protein coordinates from PDB file
+pdbalias atom ILE CD1 CD    ; # formerly "alias atom ..."
+coordpdb output/6PTI_protein.pdb BPTI
+
+# (7) Build water segment
+pdbalias residue HOH TIP3   ; # formerly "alias residue ..."
+segment SOLV {
+ auto none
+ pdb output/6PTI_water.pdb
+}
+
+# (8) Read water coordinaes from PDB file
+pdbalias atom HOH O OH2     ; # formerly "alias atom ..."
+coordpdb output/6PTI_water.pdb SOLV
+
+# (9) Guess missing coordinates
+guesscoord
+
+# (10) Write structure and coordinate files
+writepsf output/bpti.psf
+writepdb output/bpti.pdb
+
+# End of psfgen commands
+ENDMOL
+</PRE>
+
+<P>
+Step-by-step explanation of the script:
+
+<P>
+
+<H4><A NAME="SECTION00073110000000000000">
+(1) Split input PDB file into segments.</A>
+</H4>
+
+<P>
+6PTI.pdb is the original file from the Protein Data Bank.  It contains
+a single chain of protein and some PO4 and H2O HETATM records.  Since
+each segment must have a separate input file, we remove all non-protein
+atom records using grep.  If there were multiple chains we would have
+to split the file by hand.  Create a second file containing only waters.
+
+<P>
+
+<H4><A NAME="SECTION00073120000000000000">
+(2) Embed the psfgen commands in this script.</A>
+</H4>
+Run the psfgen program, taking everything until ``ENDMOL'' as input.
+You may run psfgen interactively as well.  Since psfgen is built on
+a Tcl interpreter, you may use loops, variables, etc., but you must
+use <code>$$</code> for variables when inside a shell script.  If you
+want, run psfgen and enter the following commands manually.
+
+<P>
+
+<H4><A NAME="SECTION00073130000000000000">
+(3) Read topology file.</A>
+</H4>
+Read in the topology definitions for the residues we will create.
+This must match the parameter file used for the simulation as well.
+Multiple topology files may be read in since psfgen and NAMD use atom
+type names rather than numbers in psf files.
+
+<P>
+
+<H4><A NAME="SECTION00073140000000000000">
+(4) Build protein segment.</A>
+</H4>
+Actually build a segment, calling it BPTI and reading the sequence
+of residues from the stripped pdb file created above.  In addition to
+the pdb command, we could specify residues explicitly.  Both angles
+and dihedrals are generated automatically unless ``auto none'' is added
+(which is required to build residues of water).  The commands ``first''
+and ``last'' may be used to change the default patches for the ends of
+the chain.  The structure is built when the closing } is encountered,
+and some errors regarding the first and last residue are normal.
+
+<P>
+
+<H4><A NAME="SECTION00073150000000000000">
+(5) Patch protein segment.</A>
+</H4>
+Some patch residues (those not used to begin or end a chain) are
+applied after the segment is built.  These contain all angle and
+dihedral terms explicitly since they were already generated.  In this
+case we apply the patch for a disulfide link three separate times.
+
+<P>
+
+<H4><A NAME="SECTION00073160000000000000">
+(6) Read protein coordinates from PDB file.</A>
+</H4>
+The same file used to generate the sequence is now read to extract
+coordinates.  In the residue ILE, the atom CD is called CD1 in the
+pdb file, so we use ``pdbalias atom'' to define the correct name.  If the
+segment names in the pdb file match the name we gave in the segment
+statement, then we don't need to specify it again; in this case we
+do specify the segment, so that all atoms in the pdb file must belong
+to the segment.
+
+<P>
+
+<H4><A NAME="SECTION00073170000000000000">
+(7) Build water segment.</A>
+</H4>
+Build a segment for the crystal waters.  The residue type for water
+depends on the model, so here we alias HOH to TIP3.  Because CHARMM
+uses an additional H-H bond we must disable generation of angles and
+dihedrals for segments containing water.  Then read the pdb file.
+
+<P>
+
+<H4><A NAME="SECTION00073180000000000000">
+(8) Read water coordinates from PDB file.</A>
+</H4>
+Alias the atom type for water oxygen as well and read coordinates from
+the file to the segment SOLV.  Hydrogen doesn't show up in crystal
+structures so it is missing from this pdb file.
+
+<P>
+
+<H4><A NAME="SECTION00073190000000000000">
+(9) Guessing missing coordinates.</A>
+</H4>
+The tolopogy file contains default internal coordinates which can be
+used to guess the locations of many atoms, hydrogens in particular.
+In the output pdb file, the occupancy field of guessed atoms will be
+set to 0, atoms which are known are set to 1, and atoms which could
+not be guessed are set to -1.  Some atoms are ``poorly guessed'' if
+needed bond lengths and angles were missing from the topology file.
+Similarly, waters with missing hydrogen coordinates are given a
+default orientation.
+
+<P>
+
+<H4><A NAME="SECTION000731100000000000000">
+Write structure and coordinate files.</A>
+</H4>
+Now that all of the atoms and bonds have been created, we can write
+out the psf structure file for the system.
+We also create the matching coordinate pdb file.  The psf and pdb files
+are a matched set with identical atom ordering as needed by NAMD.
+
+<P>
+
+<H3><A NAME="SECTION00073200000000000000">
+Using generated files in NAMD.</A>
+</H3>
+
+<P>
+The files bpti.pdb and bpti.psf can now be used with NAMD, but the
+initial coordinates require minimization first.
+The following is an example NAMD configuration file for the BPTI example.
+
+<P>
+<PRE>
+# NAMD configuration file for BPTI
+
+# molecular system
+structure	output/bpti.psf
+
+# force field
+paratypecharmm	on
+parameters	toppar/par_all22_prot.inp
+exclude		scaled1-4
+1-4scaling	1.0
+
+# approximations
+switching	on
+switchdist	8
+cutoff		12
+pairlistdist	13.5
+margin		0
+stepspercycle	20
+
+#integrator
+timestep 1.0
+
+#output
+outputenergies	10
+outputtiming	100
+binaryoutput	no
+
+# molecular system
+coordinates	output/bpti.pdb
+
+#output
+outputname	output/bpti
+dcdfreq		1000
+
+#protocol
+temperature	0
+reassignFreq	1000
+reassignTemp	25
+reassignIncr	25
+reassignHold	300
+
+#script
+
+minimize 1000
+
+run 20000
+</PRE>
+
+<P>
+<HR>
+<!--Navigation Panel-->
+<A NAME="tex2html826"
+  HREF="node19.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html820"
+  HREF="node15.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html814"
+  HREF="node17.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html822"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html824"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html827"
+  HREF="node19.html">Building solvent around a</A>
+<B> Up:</B> <A NAME="tex2html821"
+  HREF="node15.html">Creating PSF Structure Files</A>
+<B> Previous:</B> <A NAME="tex2html815"
+  HREF="node17.html">Ordinary Usage</A>
+ &nbsp; <B>  <A NAME="tex2html823"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html825"
+  HREF="node121.html">Index</A></B> 
+<!--End of Navigation Panel-->
+<ADDRESS>
+http://www.ks.uiuc.edu/Research/namd/
+</ADDRESS>
+</BODY>
+</HTML>

@@ -1,0 +1,71 @@
+7
+FIG. 1. Alanine dipeptide in the multicanonical ensemble (Tmin = 300 K, Tmax = 1000 K). (a) Explored conﬁgurations as
+a function of the dihedral angles.
+Sampled points are colored according to their reweighting weight at T = T0 = 300 K,
+wk(β) = e
+−(β−β0)Uk+v(k)
+k−1. Notice how all the points in the transition state, close to φ = 0, have extremely low probability of
+being sampled in an isothermal simulation at 300 K. (b) Free energy diﬀerence between the two basins ∆FAB as a function of
+temperature. (c) Reweighted free energy surface at two diﬀerent temperatures.
+choice. As already discussed, the intermediate temper-
+atures β and pressures p that deﬁne the target can be
+chosen automatically from a short unbiased simulation.
+We can do this independently for the two parameters,
+despite the fact that the pressure term p is multiplied by
+β in Eq. 18.
+Finally we notice how the choice of β0 and p0 is com-
+pletely free. As long as they lay inside the range of tem-
+peratures and pressures that we aim at sampling, no mat-
+ter what thermodynamic conditions we start from at con-
+vergence we will sample the same conﬁgurational space.
+However, when the target range is very broad, choosing
+β0 and p0 roughly at the center can help to speed up
+convergence.
+Example: Chignolin
+As an example of a multithermal-multibaric simulation
+we consider the miniprotein chignolin (CLN025) with
+CHARMM22* force ﬁeld[57] and TIP3P water (about
+2800 molecules), over a temperature range from Tmin =
+270 K to Tmax = 800 K and a pressure range from
+pmin = 1 bar to pmax = 4000 bar. The velocity-rescaled
+thermostat[58] is set at T0 = 500 K and the Parrinello-
+Rahman barostat[59] at p0 = 2000 bar. The ∆Fn(β, p)
+estimates and the bias are updated every 500 simula-
+tion steps (1 ps). The N{β} temperature steps and N{p}
+pressure steps are chosen automatically based on a short
+100 ps unbiased run. This results in 92 steps in temper-
+ature and 26 in pressure, for a total of N{β,p} = 2392
+points. In order to avoid the region of low pressure and
+high temperature where water could evaporate, we dis-
+card any (β, p)-point laying below the line from (500 K,
+1 bar) and (800 K, 1000 bar). In this way 91 (β, p)-points
+are discarded.
+The simulation is performed in parallel using 40 mul-
+tiple walkers, and runs for a total of 300 ns of which
+roughly 10 ns are needed to converge the bias. Also in
+this case we use GROMACS patched with PLUMED.
+In Fig. 2a we show the distribution sampled in the
+energy-volume space, while in Fig. 2b the corresponding
+eﬀective sample size neﬀis plotted, as a function of tem-
+perature and pressure and rescaled over the total number
+of samples n. The neﬀ/n is not perfectly uniform, but it
+has the same order of magnitude over the whole target
+region.
+On the right, Fig. 2c, we show for one of the
+40 replicas the energy and volume trajectory, together
+with the trajectory of the Cα-RMSD to the experimen-
+tal NMR structure[60].
+In Fig. 3 we show the chignolin folded fraction at the
+diﬀerent temperatures and pressures we targeted. The
+folded fraction is deﬁned as in Ref. 61, using a dual-
+cutoﬀon the Cα-RMSD based on the CLN025 exper-
+imental NMR structure. A conﬁguration is considered
+folded when the RMSD goes below 0.1 nm, and unfolded
+when it goes above 0.4 nm. In the inset we compare our
+results with those of Ref. 61, that considered a smaller
+temperature range at standard pressure. The conﬁdence
+interval of our estimate is calculated with the block anal-
+ysis described in Appendix A.
+The stability diagram of chignolin (Fig. 3) does not
+present striking features, in qualitative agreement with
+Ref. 62. However, it has been recently shown[63] that

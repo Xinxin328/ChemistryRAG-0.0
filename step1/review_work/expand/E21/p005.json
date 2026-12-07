@@ -1,0 +1,1123 @@
+{
+ "page": {
+  "doc_id": "doc_db88ead959ff",
+  "pdf_page": 5,
+  "image": "step1/corpus_v1/review_images/doc_db88ead959ff-p005.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "y≈53-447 的整版图区内 113 个小 bbox 横跨 56.5-541.1（含 b044/b064/b008/b076/b069 五个竖排旋转轴题，宽仅 6-11pt、高 90-200pt），分属 Fig. 3 的 a—f 面板；b116 图注 bbox 43.6-551.7 横跨整版 y=456.0-568.5；其下 b000 (43.6-291.7, 583.7-624.5) 与 b001 (43.6-291.6, 646.0-739.7) 在左栏、b002 (303.6-551.7, 583.7-739.6) 在右栏",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页 y=53-447 为整幅 Fig. 3（a—f）：ro=0 至 ro=112 共 113 个 segment 全是图内文字（面板字母、对数轴刻度如 '102'/'10–1'、样品名如 'InSb(n)'/'NbFeSb(n)'、材料族分组、图例、'×105' 轴倍率），均按 figure_text 处理。",
+   "b069 竖排轴题 'σ (S/m)' 含控制字符 <0x03>，b116 图注中有效质量符号 μ 被存为 <0x02>。",
+   "b116 图注含压平指数：'1018 cm−3'、'~2×1020 cm−3'、'N2=3'，并按规则因控制字符判 hold。",
+   "b000 承接上一页末句 'COHP values, which' 续为 'correspond to a (nearly) non-bonding behavior.'。",
+   "b002 末句 'Figure 3c shows the power' 在页末截断，续文在下一页。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "m*_DOS = N_V^(2/3) m* (in Fig. 3 caption)",
+    "segments": [
+     "doc_db88ead959ff:p005:b116"
+    ],
+    "defects": [
+     "math_glyph_unresolved",
+     "exponent_lost"
+    ],
+    "note": "图注行内公式写成 'm<0x02> / DOS=N2=3 / V'：μ 的字形为控制字符 <0x02>，上下标被压平（DOS、V 下标，2=3 指数），无法按原式读出。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": [
+     "doc_db88ead959ff:p005:b059",
+     "doc_db88ead959ff:p005:b087",
+     "doc_db88ead959ff:p005:b069",
+     "doc_db88ead959ff:p005:b063"
+    ],
+    "finding": "Page 5 ro=0—112 的 113 个 segment 是 Fig. 3 图内文字，全部被标为 body_candidate；其中 b069 的 'σ (S/m)' 轴题还含控制字符 <0x03>。"
+   },
+   {
+    "kind": "control_character",
+    "segments": [
+     "doc_db88ead959ff:p005:b116"
+    ],
+    "finding": "图注中密度-of-state 有效质量符号以控制字符 <0x02> 存储（'m<0x02>DOS=N2=3 / V'），同时 10^18、10^20、N_V^(2/3) 的指数被压平为普通数字。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_db88ead959ff:p005:b050",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '102'；bbox 宽 10.6pt、高 8.4pt，位于 y=54.9-63.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b058",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '106'；bbox 宽 10.6pt、高 8.4pt，位于 y=52.9-61.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b059",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a/b 面板上方的样品名与面板字母 'ZrNiSn / a / b'；bbox 宽 253.8pt、高 15.6pt，位于 y=60.7-76.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b049",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '101'；bbox 宽 10.6pt、高 8.4pt，位于 y=87.0-95.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b044",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的竖排旋转轴题 'Electron scattering rate (THz)'；bbox 宽 7.0pt、高 91.4pt，位于 y=94.0-185.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b048",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '100'；bbox 宽 10.6pt、高 8.4pt，位于 y=119.0-127.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b047",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '10–1'；bbox 宽 13.3pt、高 8.4pt，位于 y=151.1-159.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b060",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a 的散射率图例 'Total'；bbox 宽 13.3pt、高 6.0pt，位于 y=183.0-189.0 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b046",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '10–2'；bbox 宽 13.3pt、高 8.4pt，位于 y=183.1-191.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b061",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a 的散射率图例 'Acoustic phonon'；bbox 宽 44.4pt、高 6.0pt，位于 y=192.1-198.1 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b062",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a 的散射率图例 'Optical phonon'；bbox 宽 40.4pt、高 6.0pt，位于 y=201.3-207.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b045",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '10–3'；bbox 宽 13.3pt、高 8.4pt，位于 y=215.1-223.6 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b043",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的横轴题 'Electron energy (eV) / 0 / 0.05 / 0.1 / 0.15 / 0.2 / 0.25'；bbox 宽 212.0pt、高 17.3pt，位于 y=222.7-240.0 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b115",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 内的注释 'Lower deformation potential'；bbox 宽 49.4pt、高 4.0pt，位于 y=77.5-81.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b057",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '105'；bbox 宽 10.6pt、高 8.4pt，位于 y=80.0-88.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b087",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'InSb(n)'；bbox 宽 13.1pt、高 4.0pt，位于 y=86.4-90.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b086",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'InAs(n)'；bbox 宽 12.9pt、高 4.0pt，位于 y=94.3-98.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b064",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的竖排旋转轴题 'Mobility (cm2 V–1s–1) / PF (μW cm–1K–2)'；bbox 宽 10.7pt、高 201.2pt，位于 y=107.0-308.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b056",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '104'；bbox 宽 10.6pt、高 8.4pt，位于 y=107.1-115.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b085",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'GaAs(n) / GaSb(n) / InP(n)'；bbox 宽 50.2pt、高 11.0pt，位于 y=107.3-118.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b089",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'Ge(n)'；bbox 宽 10.2pt、高 4.0pt，位于 y=115.1-119.1 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b094",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'PbTe(n)'；bbox 宽 14.4pt、高 4.0pt，位于 y=122.5-126.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b096",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'CoSb3(p)'；bbox 宽 16.6pt、高 5.8pt，位于 y=125.1-130.8 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b088",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'Si(n)'；bbox 宽 8.4pt、高 4.0pt，位于 y=128.9-132.9 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b097",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'Te(p)'；bbox 宽 9.6pt、高 4.0pt，位于 y=131.2-135.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b055",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '103'；bbox 宽 10.6pt、高 8.4pt，位于 y=134.1-142.6 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b100",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'YNiBi(p)'；bbox 宽 14.9pt、高 4.0pt，位于 y=135.4-139.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b098",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'NbFeSb(n) / ScNiBi(p)'；bbox 宽 55.2pt、高 7.3pt，位于 y=138.9-146.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b093",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'PbSe(n)'；bbox 宽 14.7pt、高 4.0pt，位于 y=139.2-143.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b095",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'Bi2Te3(n) Bi2Te3(p)'；bbox 宽 35.1pt、高 5.8pt，位于 y=142.0-147.8 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b105",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ScNiBi(n)'；bbox 宽 16.9pt、高 4.0pt，位于 y=145.1-149.1 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b091",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'Bi2Se3(n)'；bbox 宽 16.7pt、高 5.8pt，位于 y=145.2-151.0 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b101",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrNiPb(p)'；bbox 宽 17.3pt、高 4.0pt，位于 y=149.2-153.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b107",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'HfNiSn(n)'；bbox 宽 17.6pt、高 4.0pt，位于 y=155.8-159.8 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b092",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'PbTe(p)'；bbox 宽 14.4pt、高 4.0pt，位于 y=156.0-160.0 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b099",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ScNiSb(p)'；bbox 宽 18.2pt、高 4.0pt，位于 y=156.0-160.0 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b090",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'Sb2Te3(p)'；bbox 宽 17.8pt、高 5.8pt，位于 y=159.2-164.9 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b054",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '102'；bbox 宽 10.6pt、高 8.4pt，位于 y=161.2-169.6 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b104",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'NbCoSn(n)'；bbox 宽 20.0pt、高 4.0pt，位于 y=162.4-166.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b112",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 的材料族分组标签 'III-V semiconductor'；bbox 宽 51.7pt、高 6.0pt，位于 y=163.3-169.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b106",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'TiNiSn(n)'；bbox 宽 16.9pt、高 4.0pt，位于 y=163.5-167.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b102",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'HfNiSn(p)'；bbox 宽 17.6pt、高 4.0pt，位于 y=163.7-167.7 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b084",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrNiSn(n)'；bbox 宽 17.3pt、高 4.0pt，位于 y=170.2-174.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b113",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 的材料族分组标签 'Skutterudite / Elemental'；bbox 宽 32.0pt、高 13.0pt，位于 y=170.3-183.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b103",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrCoSb(n)'；bbox 宽 18.7pt、高 4.0pt，位于 y=175.9-179.9 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b108",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrNiPb(n)'；bbox 宽 17.3pt、高 4.0pt，位于 y=176.9-180.9 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b114",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 的材料族分组标签 'Chalcogenide / Bi2(Te/Se)3'；bbox 宽 36.7pt、高 14.5pt，位于 y=184.2-198.8 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b110",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'TiNiSn(n) / NbFeSb(p)'；bbox 宽 44.1pt、高 5.7pt，位于 y=184.6-190.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b053",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '101'；bbox 宽 10.6pt、高 8.4pt，位于 y=188.2-196.7 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b109",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrCoSb(p)'；bbox 宽 18.7pt、高 4.0pt，位于 y=197.8-201.8 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b111",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 的材料族分组标签 'Half-Heusler, experiment / Half-Heusler, simulation / Trend'；bbox 宽 66.3pt、高 20.0pt，位于 y=198.2-218.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b051",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '100'；bbox 宽 10.6pt、高 8.4pt，位于 y=215.3-223.7 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b052",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 内的文字 '10–2 / 10–1 / 100 / 101'；bbox 宽 211.3pt、高 8.4pt，位于 y=222.8-231.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b063",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的横轴题 'Per-valley-density-of-state effective mass (per me)'；bbox 宽 155.3pt、高 8.6pt，位于 y=234.6-243.1 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 内的文字 '150 c / d'；bbox 宽 273.0pt、高 16.7pt，位于 y=251.9-268.6 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b030",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ScNiBi'；bbox 宽 12.0pt、高 4.0pt，位于 y=276.5-280.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'HfNiSn'；bbox 宽 12.7pt、高 4.0pt，位于 y=280.6-284.6 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的竖排旋转轴题 'Optimal power factor (μW cm–1K–2)'；bbox 宽 8.4pt、高 108.9pt，位于 y=287.2-396.1 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b042",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrNiPb'；bbox 宽 12.4pt、高 4.0pt，位于 y=290.8-294.8 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b027",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrNiPb'；bbox 宽 12.4pt、高 4.0pt，位于 y=298.2-302.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b039",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ScNiSb'；bbox 宽 13.3pt、高 4.0pt，位于 y=304.5-308.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b026",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'YNiBi'；bbox 宽 10.0pt、高 4.0pt，位于 y=309.4-313.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '100'；bbox 宽 11.7pt、高 7.0pt，位于 y=310.3-317.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'NbFeSb'；bbox 宽 14.7pt、高 4.0pt，位于 y=313.1-317.1 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ScNiBi'；bbox 宽 12.0pt、高 4.0pt，位于 y=316.3-320.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b028",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'NbFeSb'；bbox 宽 14.7pt、高 4.0pt，位于 y=317.7-321.7 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b024",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ScNiSb'；bbox 宽 13.3pt、高 4.0pt，位于 y=321.7-325.7 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b036",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'TaCoSn'；bbox 宽 14.7pt、高 4.0pt，位于 y=331.7-335.7 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b041",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'YNiBi'；bbox 宽 10.0pt、高 4.0pt，位于 y=332.3-336.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrNiSn'；bbox 宽 12.4pt、高 4.0pt，位于 y=333.3-337.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b025",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'YNiSb'；bbox 宽 11.3pt、高 4.0pt，位于 y=333.5-337.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b038",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'HfNiSn'；bbox 宽 12.7pt、高 4.0pt，位于 y=335.0-339.0 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'HfCoSb'；bbox 宽 14.0pt、高 4.0pt，位于 y=339.4-343.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'TiNiSn'；bbox 宽 12.0pt、高 4.0pt，位于 y=340.6-344.6 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b037",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'TiNiSn'；bbox 宽 12.0pt、高 4.0pt，位于 y=345.3-349.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrCoBi'；bbox 宽 12.4pt、高 4.0pt，位于 y=348.2-352.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b040",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'YNiSb'；bbox 宽 11.3pt、高 4.0pt，位于 y=351.5-355.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b032",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'NbCoSn'；bbox 宽 15.1pt、高 4.0pt，位于 y=353.2-357.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'TaCoSn'；bbox 宽 14.7pt、高 4.0pt，位于 y=353.7-357.7 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrCoSb'；bbox 宽 13.8pt、高 4.0pt，位于 y=356.5-360.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b035",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'HfCoSb'；bbox 宽 14.0pt、高 4.0pt，位于 y=358.3-362.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b033",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrCoBi'；bbox 宽 12.4pt、高 4.0pt，位于 y=363.8-367.8 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '50'；bbox 宽 7.8pt、高 7.0pt，位于 y=366.4-373.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'NbCoSn'；bbox 宽 15.1pt、高 4.0pt，位于 y=366.5-370.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b029",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrNiSn'；bbox 宽 12.4pt、高 4.0pt，位于 y=371.0-375.0 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b031",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'ZrCoSb'；bbox 宽 13.8pt、高 4.0pt，位于 y=372.0-376.0 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b034",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'TiCoSb'；bbox 宽 13.3pt、高 4.0pt，位于 y=377.2-381.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b 数据点旁的样品标签 'TiCoSb'；bbox 宽 13.3pt、高 4.0pt，位于 y=378.8-382.8 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的图例标记 'n-type'；bbox 宽 11.1pt、高 4.0pt，位于 y=387.0-391.0 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的图例标记 'p-type'；bbox 宽 11.1pt、高 4.0pt，位于 y=397.6-401.6 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的图例标记 'Trend'；bbox 宽 10.4pt、高 4.0pt，位于 y=408.3-412.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '0'；bbox 宽 3.9pt、高 7.0pt，位于 y=422.6-429.6 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 内的文字 '0 / 2 / 4 / 6 / 8'；bbox 宽 206.2pt、高 7.0pt，位于 y=428.7-435.7 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的横轴题 'Density-of-state effective mass (per me)'；bbox 宽 123.0pt、高 8.6pt，位于 y=438.9-447.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b067",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '120'；bbox 宽 11.7pt、高 7.0pt，位于 y=253.4-260.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b066",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '60'；bbox 宽 7.8pt、高 7.0pt，位于 y=278.3-285.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b068",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的图例标记 'Simulation / Experiment'；bbox 宽 30.3pt、高 14.8pt，位于 y=284.5-299.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b065",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '0'；bbox 宽 3.9pt、高 7.0pt，位于 y=303.2-310.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b070",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3e/f 轴的倍率标注 '×105 / ×105'；bbox 宽 12.2pt、高 7.4pt，位于 y=309.5-316.9 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b073",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '4'；bbox 宽 3.9pt、高 7.0pt，位于 y=314.9-321.9 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b082",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的面板字母 'e'；bbox 宽 5.6pt、高 10.0pt，位于 y=318.2-328.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b074",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的图例标记 'Simulation / Experiment'；bbox 宽 30.3pt、高 14.8pt，位于 y=327.6-342.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b069",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的竖排旋转轴题 '\u0003 (S/m) / \u0003 (S/m)'；bbox 宽 7.2pt、高 22.7pt，位于 y=331.9-354.6 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b072",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '2'；bbox 宽 3.9pt、高 7.0pt，位于 y=340.0-347.0 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b071",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '0'；bbox 宽 3.9pt、高 7.0pt，位于 y=365.2-372.2 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b079",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '400'；bbox 宽 11.7pt、高 7.0pt，位于 y=372.3-379.3 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b083",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的面板字母 'f'；bbox 宽 3.3pt、高 10.0pt，位于 y=377.5-387.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b076",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的竖排旋转轴题 'S (μV K–1)'；bbox 宽 8.4pt、高 32.2pt，位于 y=384.6-416.7 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b078",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '200'；bbox 宽 11.7pt、高 7.0pt，位于 y=397.4-404.4 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b080",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的图例标记 'Simulation'；bbox 宽 28.0pt、高 6.0pt，位于 y=401.8-407.8 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b081",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的图例标记 'Experiment'；bbox 宽 30.3pt、高 6.0pt，位于 y=411.5-417.5 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b077",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 坐标轴上的刻度数字 '0'；bbox 宽 3.9pt、高 7.0pt，位于 y=422.6-429.6 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b075",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 的横轴题 'Temperature (K) / 300 / 500 / 700 / 900 / 1000'；bbox 宽 214.5pt、高 16.5pt，位于 y=429.4-445.9 的图区内（图注 b116 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b116",
+   "decision": "hold",
+   "content_kind": "caption",
+   "defects": [
+    "math_glyph_unresolved",
+    "exponent_lost"
+   ],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "图注主体（Fig. 3a—f 各面板说明、'Supplementary Table 4'、'Supplementary Note 6'）可读，但 'carrier concentration of 1018 cm−3'、'~2×1020 cm−3' 的上标指数被压平，且 'm<0x02> / DOS=N2=3 / V' 处的 μ 为控制字符 <0x02>，公式无法复原；bbox 43.6-551.7 横跨整版。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "承接上一页末句 'COHP values, which' 续为 'correspond to a (nearly) non-bonding behavior.'，四行文本完整（含 'vanishing COHP'、'electron–acoustic phonon coupling'），无控制字符；bbox 43.6-291.7、y=583.7-624.5 位于左栏。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "以段内小标题 'Electron dynamics and transport.' 起，含 'EPI23'、'(Fig. 3a and Supplementary Fig. 6)'、'ZrNiSn' 可逐字核对；'Supple- / mentary' 为换行连字符；bbox 43.6-291.6、y=646.0-739.7 位于左栏下部。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p005:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "段落 'With the scattering rates one can calculate...' 连续可读，含 'intrinsic room-temperature mobility above 500 cm2 V−1 s−1'、'U = μm*3/2'、'Figure 3c shows the power'，上下标被压平但无符号丢失；bbox 303.6-551.7、y=583.7-739.6 为右栏整栏。"
+  }
+ ]
+}

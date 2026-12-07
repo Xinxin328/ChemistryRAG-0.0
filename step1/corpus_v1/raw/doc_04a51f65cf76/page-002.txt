@@ -1,0 +1,77 @@
+established ways to reconstruct a structural ensemble from a dis-
+tance map.
+Here we show that it is possible to use the predicted distances as
+structural restraints in molecular dynamics simulations, so that the
+resulting structural ensembles are consistent with the predicted
+distances24,28,29. Since our aim is to generate structural ensembles of
+proteins that contain disordered regions, we implemented the struc-
+tural restraints according to the maximum entropy principle within the
+metainference approach28. We illustrate the resulting AlphaFold-
+Metainference approach for a set of well-studied highly disordered
+proteins30 as well as for proteins that include both ordered and dis-
+ordered domains, including TAR DNA-binding protein 43 (TDP-43),
+which is associated in amytrophic lateral sclerosis (ALS)31, ataxin-3,
+which is linked with Machado–Joseph disease (also known as spino-
+cerebellar ataxia type 3)32, and the human prion protein33, which causes
+Creutzfeldt–Jakob disease and related prion diseases34.
+Results
+AlphaFold predicts accurate inter-residue distances
+The AlphaFold-Metainference method that we report in this work is
+based on the observation that AlphaFold can predict the average
+values of inter-residue distances for disordered proteins (Fig. 1 and
+Supplementary Fig. 1). This feature may have not been evident so far
+likely because the reconstruction of individual structures from dis-
+tance maps currently provided by AlphaFold is tailored toward the
+prediction of structured native states1.
+SAXS-derived distance distributions. Since obtaining experimental
+information about inter-residue distances for disordered proteins is
+challenging24, comparing predicted and measured inter-residue dis-
+tances requires some considerations. In techniques that exploit
+labels, such as ﬂuorescence resonance energy transfer (FRET) and
+paramagnetic relaxation enhancement (PRE) in nuclear magnetic
+resonance (NMR) spectroscopy, the presence of the labels themselves
+could affect the properties of the conformational ensembles35–37. Here,
+we used small-angle X-ray scattering (SAXS) data and NMR diffusion
+measurements, which offer label-free information about inter-residue
+distance distributions in disordered states of proteins. Our results
+show that there is a good agreement between the AlphaFold predic-
+tions of distance distributions and the SAXS-derived ones for a set of 11
+proteins for which both SAXS measurements NMR diffusion mea-
+surements are available, and add a folded protein (ubiquitin,
+PDB:1UBQ [https://doi.org/10.2210/pdb1UBQ/pdb]) as control (Fig. 1
+and Supplementary Fig. 2). Since AlphaFold predicts distances up to
+about 22 Å (see Methods), the AlphaFold-predicted distance distribu-
+tions do not cover the entire SAXS-derived distributions. To obtain the
+SAXS-derived distance distributions from the SAXS proﬁles, we used a
+method described previously38 (see Methods). The AlphaFold-derived
+distance distributions (distograms) are shown in Supplementary Fig. 3.
+We found a comparable value of DKL (0.037) for ubiquitin with respect
+to the 11 highly disordered proteins (DKL range: 0.008–0.096) (Fig. 1),
+further indicating that AlphaFold predicts inter-residue distances with
+comparable accuracy for ordered and disordered proteins.
+Distance maps derived from molecular simulations. For further
+validation, we analysed recently reported structural ensembles of Aβ39
+and α-synuclein40 obtained using all-atom molecular dynamics (MD)
+simulations, and coarse-grained simulations using CALVADOS-2 (C2),
+which are in good agreement with experimental data. The distances
+predicted by AlphaFold are in good agreement with those back-
+calculated from the MD ensembles of Aβ and α-synuclein (Supple-
+mentary Fig. 1A, B) and from the CALVADOS-2 ensembles (Supple-
+mentary Fig. 1C–M). Since AlphaFold predicts distances up to about
+22 Å, this correlation stops at around this value.
+Fig. 1 | Comparison of inter-residue distance distributions obtained by SAXS
+and predicted by AlphaFold for highly disordered proteins. A–K Results for a
+set of 11 highly disordered proteins for which both SAXS and NMR diffusion mea-
+surements are available36. SAXS-derived inter-residue distance distributions are
+shown in black, and AlphaFold-predicted average inter-residue distance distribu-
+tions are shown in blue. The cut-off distance in the AlphaFold predictions is 21.84 Å,
+so the blue lines stop at this value. For comparison, we report the Kullback–Leibler
+divergence (DKL) between SAXS and AlphaFold-predicted average inter-residue
+distance distributions The proteins shown are: ANAC046 (A), A1 (B), ProTα (C),
+GHR-IDC (D), tau (E), Sic1 (F), DSS1 (G), NHE6cmdd (H), RS (I), Hst5 (J), and α-
+synuclein (K). L For comparison, we show the results for a folded protein
+(ubiquitin).
+Article
+https://doi.org/10.1038/s41467-025-56572-9
+Nature Communications|   (2025) 16:1632 
+2

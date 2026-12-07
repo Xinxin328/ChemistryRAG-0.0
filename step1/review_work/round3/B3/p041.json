@@ -1,0 +1,370 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 41,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p041.png",
+  "printed_page": 11,
+  "layout": "single_column_with_full_width_figure",
+  "visual_anchor": "Supplementary Figure 3: two stacked g(r) plots - top blue bcc-from-MGP-MD curve against black dashed spikes (perfect bcc), bottom blue MGP LAMMPS MD vs red dashed Ab initio MD; one-line caption 'FIG. 3: Radial distribution function (RDF) of 3D slab and liquid'; printed '11'.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Supplementary Figure 3 (RDF of slab and liquid) with caption and SI discussion prose; round-2 exclusion as references was wrong.",
+   "Figure text (ro 1-16) excluded; x-axis label 'Pair separation distance (A)' lost the Å ring in text (figure text only).",
+   "Prose values verified at 300 dpi: 200K, 2ns, 600 ps, ~3.1 Å, 64 atoms, 10 ps; ∼ retained. LAMMPS named only in figure legend, no version.",
+   "No control characters on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p041-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p041-02.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p041:b000",
+     "doc_3806d3c18816:p041:b017",
+     "doc_3806d3c18816:p041:b018",
+     "doc_3806d3c18816:p041:b019",
+     "doc_3806d3c18816:p041:b020",
+     "doc_3806d3c18816:p041:b021",
+     "doc_3806d3c18816:p041:b022",
+     "doc_3806d3c18816:p041:b023",
+     "doc_3806d3c18816:p041:b024",
+     "doc_3806d3c18816:p041:b025",
+     "doc_3806d3c18816:p041:b026",
+     "doc_3806d3c18816:p041:b027",
+     "doc_3806d3c18816:p041:b028"
+    ],
+    "finding": "Supplementary Figure 3 heading, caption and SI prose labelled references_candidate."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p041:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Bold subheading 'Supplementary Figure 3: Phase Transition Process' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('bcc bulk phase from MGP MD / perfect bcc bulk'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('40'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('30'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('g(r)'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('20'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('10'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b001",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('0'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('4'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('MGP LAMMPS MD / Ab initio MD'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('3'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('2'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('g(r)'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('1'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('0'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('0 / 2 / 4 / 6 / 8 / 10'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 3 plot area ('Pair separation distance (A)'): tick label / axis label / legend."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b017",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Caption 'FIG. 3: Radial distribution function (RDF) of 3D slab and liquid' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'The radial distribution function (RDF) of the slab configuration from 200K MD simu-' matches; 200K verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'lation is shown in Fig.3 (top), corresponding to the configuration at 2ns in Fig.4(a) of the' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'main text. The black dash line is the RDF of the perfect bcc lattice of tin [14]. As shown' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'in Fig.4(a)-2ns, besides the orange atoms which are identified as bcc sites by the common' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'neighbor analysis, the atoms near the surfaces and grain boundaries are not recognized as' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'any known crystal lattice sites. Therefore, the RDF of this configuration does not match' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'with the bcc phase perfectly.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'The radial distribution function of 600 ps frame (the liquid phase configuration) in the' matches; 600 ps verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'shows a peak at ∼ 3.1 Å and'; ∼ and 3.1 retained."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'a tail that converges to a uniform density. To validate this liquid phase, we run an ab-initio' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p041:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'molecular dynamics simulation of a small system (64 atoms) in the liquid phase for 10 ps,' matches; 64 and 10 ps verified."
+  }
+ ]
+}

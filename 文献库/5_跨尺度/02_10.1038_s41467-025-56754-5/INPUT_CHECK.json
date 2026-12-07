@@ -1,0 +1,261 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/multiscale/10.1038_s41467-025-56754-5",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "other": 75,
+  "figure_data": 28,
+  "paper_input": 59,
+  "dataset": 13,
+  "output": 74,
+  "doc": 5
+ },
+ "files_checked": 72,
+ "software_repos": [],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/analysis/plumed.dat",
+   "kind": "paper_input",
+   "size": 355
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/density.in",
+   "kind": "paper_input",
+   "size": 391
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md1.in",
+   "kind": "paper_input",
+   "size": 344
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md2.in",
+   "kind": "paper_input",
+   "size": 344
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md3.in",
+   "kind": "paper_input",
+   "size": 344
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md4.in",
+   "kind": "paper_input",
+   "size": 344
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/min.in",
+   "kind": "paper_input",
+   "size": 212
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/min1.in",
+   "kind": "paper_input",
+   "size": 295
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/min2.in",
+   "kind": "paper_input",
+   "size": 195
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/nvt1.in",
+   "kind": "paper_input",
+   "size": 468
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/nvt2.in",
+   "kind": "paper_input",
+   "size": 469
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/nvt3.in",
+   "kind": "paper_input",
+   "size": 469
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/nvt4.in",
+   "kind": "paper_input",
+   "size": 468
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/nvt5.in",
+   "kind": "paper_input",
+   "size": 468
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/press1.in",
+   "kind": "paper_input",
+   "size": 382
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/press2.in",
+   "kind": "paper_input",
+   "size": 383
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/press3.in",
+   "kind": "paper_input",
+   "size": 383
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/press4.in",
+   "kind": "paper_input",
+   "size": 382
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/press5.in",
+   "kind": "paper_input",
+   "size": 384
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_2/analysis/plumed.dat",
+   "kind": "paper_input",
+   "size": 355
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_2/simulations/density.in",
+   "kind": "paper_input",
+   "size": 391
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_2/simulations/md1.in",
+   "kind": "paper_input",
+   "size": 344
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_2/simulations/md2.in",
+   "kind": "paper_input",
+   "size": 344
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_2/simulations/md3.in",
+   "kind": "paper_input",
+   "size": 344
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_2/simulations/md4.in",
+   "kind": "paper_input",
+   "size": 344
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/analysis/ref-2.pdb",
+   "kind": "dataset",
+   "size": 3863341
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/heat_job.out",
+   "kind": "output",
+   "size": 0
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md1.out",
+   "kind": "output",
+   "size": 4919
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md2.out",
+   "kind": "output",
+   "size": 3253942
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md3.out",
+   "kind": "output",
+   "size": 3361645
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md4.out",
+   "kind": "output",
+   "size": 1618648
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md5.out",
+   "kind": "output",
+   "size": 1685959
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md6.out",
+   "kind": "output",
+   "size": 1658861
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md7.out",
+   "kind": "output",
+   "size": 1633545
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md8.out",
+   "kind": "output",
+   "size": 1624249
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/md_job.out",
+   "kind": "output",
+   "size": 0
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/min1.out",
+   "kind": "output",
+   "size": 93304
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/min2.out",
+   "kind": "output",
+   "size": 109569
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/min_job.out",
+   "kind": "output",
+   "size": 0
+  },
+  {
+   "path": "data/10.5281_zenodo.14536694/simulation_files.zip!/simulation_files/paper_material/classical/rep_1/simulations/nvt1.out",
+   "kind": "output",
+   "size": 48461
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.5281_zenodo.14536694/simulation_files.zip",
+   302953083
+  ],
+  [
+   "meta.json",
+   2178
+  ],
+  [
+   "paper.pdf",
+   4166797
+  ],
+  [
+   "si/41467_2025_56754_MOESM1_ESM.pdf",
+   8395614
+  ],
+  [
+   "si/41467_2025_56754_MOESM2_ESM.pdf",
+   79318
+  ],
+  [
+   "si/41467_2025_56754_MOESM3_ESM.mpg",
+   92456345
+  ],
+  [
+   "si/41467_2025_56754_MOESM4_ESM.avi",
+   9665020
+  ],
+  [
+   "si/41467_2025_56754_MOESM5_ESM.pdf",
+   79208
+  ],
+  [
+   "si/41467_2025_56754_MOESM6_ESM.pdf",
+   530789
+  ],
+  [
+   "si/41467_2025_56754_MOESM7_ESM.xlsx",
+   10793554
+  ]
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 10,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p010.png",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b003 (bbox x 39.7–294.8, y 417.6–444.7, ro=0) 与 b004 (x 306.1–544.9, y 417.7–434.7, ro=2) 同处 y≈418–445 pt 的同一行高，分居左右栏；其下 b000 (x 39.7–294.9, y 464.7–742.7, ro=1) 占满左栏下半页，右栏为 b001 (x 306.1–561.4, y 466.3–699.8, ro=3) 与 b002 (x 306.1–561.4, y 712.6–743.5, ro=4)。y<417 pt 是 Fig. 8 图形区，没有任何 segment。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 8 的图注跨两栏：左栏 b003 以 “Hydrogen atoms that are attached to C atoms have been omitted” 结尾（无句点），右栏 b004 以 “for clarity, except the H5 atom.” 接续并给出 panel b 说明；解析器把 b004 标成 body_candidate，按文本接续应属同一图注 caption。",
+   "Methods 从 b000 开始：块首 “Methods” 与子标题 “Protein production and site-directed mutagenesis” 均并入同一 body segment，没有独立 heading segment。",
+   "b000 中 “The / purified / PCR / products / were / subsequently / transformed” 等词被拆成多行，属版面词间距造成的断行（字符未丢）；同段 “PsAlg7A-Y223F, PsAlg7C-H124N and PsAlg7C-Y220F”、“37 °C”、“25 µg ml−1”、“0.5 ml min−1” 数值与单位齐全。",
+   "b000 的 GenBank 号 “CAD6594633” 没有版本点，而同一句的 “VFY81779.1” 有；文本层无法判定版本点是否丢失，未按缺陷处理。",
+   "b002 结尾 “and 10 µL of” 为跨页断句，续于 p011 b000 开头 “enzyme stock”。",
+   "本页没有印出页码，没有独立公式块，也没有表格；该文档的 tables.jsonl 为空。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudgement",
+    "segments": [
+     "doc_315048085506:p010:b004"
+    ],
+    "finding": "右栏 y≈418–435 pt 的短块以 “for clarity, except the H5 atom.” 开头，接续左栏 b003 图注末尾的 “have been omitted”，随后是 “b Proposed reaction mechanism for PsAlg7A according to all results of this work.”；解析器给出 content_role=body_candidate，应属 Fig. 8 图注 caption 的续文。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [],
+  "review_mode": "text_layer_only"
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p010:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏图注块（y 417.6–444.7），文本逐字含 “Fig. 8 | Molecular changes along the reaction coordinate in PsAlg7A.”、“a Representative structures along the reaction coordinate, obtained from QM/MM OPES simulations”，结尾停在 “have been omitted”，与右栏 b004 的 “for clarity, except the H5 atom.” 构成同一句；数值、单位与 panel 字母均完整。"
+  },
+  {
+   "segment_id": "doc_315048085506:p010:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "ligature_or_spacing",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "左栏 Methods 正文（span y 464.7–742.7），文本逐字给出 “PsAlg7A-Y223F, PsAlg7C-H124N and PsAlg7C-Y220F”、“DpnI at 37 °C”、“Zeocin (25 µg ml−1)”、“HiLoad 16/60 Superdex G75”、“150 mM NaCl pH 7”、“0.5 ml min−1”、“12% SDS-PAGE”、“4 °C”；“ml−1” 的指数被压平但负号保留；行尾连字符（如 “were con-/structed”）与散开的词间距（“The / purified / PCR / products”）记 caveat，字符未丢。"
+  },
+  {
+   "segment_id": "doc_315048085506:p010:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏短块（y 417.7–434.7），文本为 “for clarity, except the H5 atom. b Proposed reaction mechanism for PsAlg7A according to all results of this work.”，首句直接接续左栏 b003 结尾的 “have been omitted”，panel 字母 b 与句意完整。"
+  },
+  {
+   "segment_id": "doc_315048085506:p010:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏正文（y 466.3–699.8），文本逐字含 “Production of ¹³C1 labeled polymannuronan”、“d-fructose (¹³C1, 99%) (60 g/L)”、“(NH4)2SO4·H2O (0.6 g/L)”、“Na2HPO4·2H2O (2 g/L)”、“pH 6.8 and 25 °C”、“0.45 VVM”、“10,000×g”、“pH <2”（小于号保留）、“pH 6.9–7.2”、“8000×g”、“6000×g”；化学式的下标被压平但元素与系数齐全，行尾连字符（for-/malin、dea-/cetylated）为换行连字符。"
+  },
+  {
+   "segment_id": "doc_315048085506:p010:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏底部短块（y 712.6–743.5），文本逐字含 “Time-resolved NMR”、“170 µL of 10 mg/mL 13C1-enriched polymannuronate substrate50”、 “99.9% D2O”、“10 µL of”；数值与单位齐全，末尾断句由分栏/分页造成，续于 p011 b000。"
+  }
+ ]
+}

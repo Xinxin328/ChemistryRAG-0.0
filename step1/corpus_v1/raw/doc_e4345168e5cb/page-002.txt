@@ -1,0 +1,108 @@
+the latter have so far remained elusive. This is largely due to the
+complexity of large collective displacements occurring during the
+loop motions and the delicate balance between protein-protein,
+protein-solvent, and protein-ligand interactions that are involved.
+Some insights into the underlying factors controlling protein con-
+formational
+dynamics can be gained
+from experimental
+and
+numerical studies of protein folding. Some studies have suggested
+that structural dynamics can be described as a diffusive motion on a
+rough energy landscape with friction caused both by the solvent
+viscosity and by intrachain protein interactions19–22. In contrast,
+temperature-jump experiments23,24 suggest that loop conformational
+changes can also present large activation energies. Elucidating the
+molecular factors governing protein-loop dynamics thus requires
+identifying the molecular rearrangements responsible for the sug-
+gested barrier and the origin of friction.
+The paradigm ﬂexible loop protein that we have selected to
+investigate this issue is human Protein Tyrosine Phosphatase 1B
+(PTP1B). It is part of the Protein Tyrosine Phosphatases (PTPs) super-
+family of enzymes whose activity is regulated by conformational loop
+motions25. PTP1B is involved in the regulation of insulin and leptin
+signaling and the signaling of epidermal growth factor26. It catalyzes
+the dephosphorylation of one of the tyrosine residues of its protein
+substrates in a two-step process involving the cleavage of the tyrosine
+phosphate monoester, followed by the hydrolysis of the phos-
+phoenzyme intermediate. In the ﬁrst step, the thiol group of a con-
+served cysteine (Cys215) acts as a nucleophile, breaking the phosphate
+bond to a tyrosine residue of the substrate and forming a thiopho-
+sphate enzyme intermediate. In the second step, this intermediate is
+hydrolyzed thanks to the nucleophilic attack performed by a water
+molecule6. Both steps are assisted by an aspartic residue (Asp181) that
+acts as a general acid/base and lies on a loop known as the WPD-loop,
+named for the three residues placed in the N-terminal side and con-
+served in the superfamily, Trp179-Pro180-Asp181 in PTP1B. The WPD-
+loop is a ﬂexible Ω-loop consisting of a dozen residues (117–188),
+including the catalytic Asp181. Although this loop can exist in both
+open and closed conformations (see Fig. 1), only the closed-loop form
+allows catalysis27: the loop must be closed to bring the catalytic Asp181
+into proximity with the substrate in the active site. Both open and
+closed forms have been observed in the apo and holo forms of the
+protein25,28,29. In fact, the substrate can bind to both forms27. As seen in
+Fig. 1, Asp181 forms a salt bridge with Arg112 in the open state, while in
+the apo closed state, the sidechain of Asp181 is rotated to establish a
+new interaction with Arg221, a residue of the active site that partici-
+pates in substrate recognition.
+The loop opening and closing rate constants have been deter-
+mined experimentally using NMR techniques. In the apo form of
+PTP1B, the values obtained for kclosed and kopen are 22 and 890 s−1
+respectively, resulting in an equilibrium constant of 40 in favor of the
+open form25. A comparative study between PTP1B and the Yersinia PTP
+(YopH) found that the rates of loop motions mirror the catalytic rate
+constants in these two enzymes, the rate of loop motions in YopH
+being about 50 times larger than for PTP1B25. However, the barriers
+found for the chemical steps show only modest differences, suggest-
+ing that loop motions contribute to the observed differences in the
+catalytic rate constants between these two PTPs6. Kamerlin, Hengge,
+and coworkers built a series of chimeric enzymes with varied com-
+positions of the WPD-loop, demonstrating that point mutations along
+the loop can alter the equilibrium between the open and closed states,
+changing the hydrogen bonding network established by the loop27,
+and affecting the enzymatic activity30. In some cases, the increased
+mobility of chimeric enzymes can result in the exploration of unpro-
+ductive conformations and consequently in a reduced catalytic rate
+constant31. These results thus stress the key role played by loop
+dynamics in PTP1B catalytic activity.
+While these previous studies have already highlighted important
+factors
+contributing
+to
+the
+PTP
+WPD-loop
+conformational
+equilibrium6,27,30,32, a detailed description of the mechanism governing
+the conformational change of enzymatic loops is still lacking. In this
+paper, our goal is thus to characterize this mechanism and its rate-
+limiting step, to identify the molecular origin of the large activation
+energy measured in temperature-jump experiments, and to establish
+the roles of solvent-induced and internal frictions, which have been
+shown to be important for protein folding dynamics21. We combine all-
+atom molecular dynamics (MD) simulations with a string-method
+approach to determine the complex reaction coordinate for the open/
+closed transition and critically, to identify the transition state (TS). Our
+simulations show that WPD-loop opening in PTP1B results from two
+successive processes: an activated and localized conformational
+change ﬁrst occurs in the loop backbone, followed by diffusive loop
+motions. The key rate-limiting conformational change is the torsion of
+a single peptide group involving the Asp181 and Phe182 residues. Our
+analysis of the friction on the reaction coordinate relies on the
+Grote–Hynes theory33 to describe the different response timescales in
+the system and reveals that the relevant friction exclusively arises from
+other torsions along the loop backbone which need to be rearranged
+when the key dihedral angles switch. This strong friction leads to a
+dynamical caging effect which considerably slows the barrier crossing.
+Finally, we show that our picture highlighting the importance of single
+Fig. 1 | Open and closed states of the WPD-loop in PTP1B. Superposition of the
+open (red) and closed (blue) loop conformations of PTP1B from PDB structure
+6B90. On the right a closer view of the loop highlighting the positions of Asp181 and
+the salt-bridges formed by this latter residue in the open (red) and closed (blue)
+states with Arg112 and Arg221 respectively. The dihedral angles Φ182 and Ψ181
+controlling the rotation of the peptide bond between residues 181 and 182 are
+also shown.
+Article
+https://doi.org/10.1038/s41467-024-46723-9
+Nature Communications|   (2024) 15:2490 
+2

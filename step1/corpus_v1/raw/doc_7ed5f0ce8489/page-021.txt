@@ -1,0 +1,22 @@
+Figure 3: (Fat-)Band structure of pyrite computed using the PBE functional. The coloring
+indicates the most dominant contribution of the manifolds to the individual bands. The
+uppermost valence bands are predominantly Fe-tg, whereas the conduction bands display a
+strong S-3pz character at Γ but Fe-eg character elsewhere. Thus, the band gap of pyrite is
+not a d-d transition, but a d-p one.
+ing for simultaneous adjustments of both ionic positions and cell vectors (setup 3). While
+band gaps are fundamentally outside the realm of DFT, DFT+U should improve upon the
+performance of the uncorrected functional as long as the compound’s frontier states are well-
+represented by the Hubbard manifold.45,57 For this case, one can argue that the Hubbard U
+corrections (locally) act in the spirit of a Koopmans-compliant functional.17
+Figure 4 illustrates that even when no ionic relaxation is considered (setup 1), the band
+gap slowly but steadily expands with increasing U values. The shifts in band eigenvalues
+indicate that this expansion primarily stems from a downshift of the tg orbitals’ KS potential
+in the valence region (see Table SI 1). On the other hand, the CBM remains largely unaffected
+by the Hubbard correction with the corresponding eigenvalues showing minimal changes.
+Consistent with previous studies, we find that the experimental band gap is accurately
+reproduced at U ≈2.0 eV, but is overestimated by approximately 53% at U = 5.0 eV. This
+overestimation of the band gap at such moderate values of U is surprising since the CBM,
+consisting of S-3pz states, is not included in the Hubbard manifold, and its local deviation
+from PWL remains uncorrected. Upon relaxing the ionic positions while keeping the cell
+volume constant (setup 2), the band gap shows a more sensitive response to higher values
+21

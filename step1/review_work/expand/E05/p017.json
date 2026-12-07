@@ -1,0 +1,44 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 17,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p017.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "只有两个 segment：b001 的 bbox 为 x=54.0–299.2（y=55.0–639.3），b002 的 bbox 为 x=317.0–562.2（y=55.0–628.9），左右两栏均从页面顶部 y=55.0 起。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页整页为参考文献尾段：[49]–[63] 在左栏 b001，[64]–[79] 在右栏 b002。",
+   "b001 首条 '[49] … exchange simulations' 接续 p016 末尾的 '[49] B. K. Radak, D. Suh, and B. Roux, A generalized linear / response framework for expanded ensemble and replica'。",
+   "部分条目内部有逐字拆分造成的孤立词（如 [54] 的 'M. / K. / Prakash'、[68] 的 'J. / Debnath / and / M. / Parrinello'、[76] 的 'wa- / ter'），仍属参考文献条目，按 references 排除。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p017:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏整列为参考文献条目，逐字含 '[50] A. Kong'、'[56] G. A. Tribello … PLUMED 2'、'[63] B. Uralcan' 与 'arXiv:1812.08213'；按 references 排除。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p017:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏整列为参考文献条目，逐字含 '[64] D. Frenkel'、'[78] The PLUMED consortium'、'[79] H. Flyvbjerg' 与 'arXiv:1011.1669v3'；按 references 排除。"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "page": {
+  "doc_id": "doc_f893717d17f7",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_f893717d17f7-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b003（x=39.7—294.9、y=317.3—423.9）与 b004（x=306.1—561.3、y=317.2—413.9）同起于 y≈317 并排成两栏顶端；左栏 b000（y=445.2—507.1）与 b001（y=519.9—742.7）依次向下，右栏 b002 单独占 y=445.3—742.7；ro 中 b004=3 落在左栏 b001=2 之后，与图注两栏并排的版位不符。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Fig. 5 图注跨栏切成 b003（'Fig. 5 | Recognition of 4-CMTB…' 到 'See the Source Data file'）与 b004（'for additional statistics and exact p-values. e Sequence comparison…' 到 '…between inactive and active FFA2.'）。",
+   "b004 被 parser 标为 body_candidate，实际是图注续段，ro 却排在左栏正文 b001 之后。",
+   "b004 中 'at10–7 and 10–8M' 为上标指数扁平化（10–7、10–8 M），且 'asthe' 缺空格。",
+   "b000 承接上一页末 'Moreover, these'；b001 末 'the middle of the outer' 与右栏 b002 起句 'surface of TMs 6 and 7' 相接，b002 末 'L2687.48V mutant of FFA2 (Fig. 5d and' 续于下一页。",
+   "页面未印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudgment",
+    "segments": [
+     "doc_f893717d17f7:p006:b004"
+    ],
+    "finding": "b004 是 Fig. 5 图注的后半段（起句 'for additional statistics and exact p-values…'），被标为 body_candidate 并按正文排入 ro=3，应并入 b003 的 caption。"
+   },
+   {
+    "kind": "caption_split",
+    "segments": [
+     "doc_f893717d17f7:p006:b003",
+     "doc_f893717d17f7:p006:b004"
+    ],
+    "finding": "一条图注跨两栏被分成两个 segment，各自单独入索引都不完整；续段还混入 'e'、'f'、'g' 等面板说明。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Source Data file",
+    "segment_id": "doc_f893717d17f7:p006:b003"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f893717d17f7:p006:b003",
+   "decision": "hold",
+   "content_kind": "caption",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 自 'Fig. 5 | Recognition of 4-CMTB…' 起，至 'See the Source Data file' 未竟，缺 'for additional statistics and exact p-values.' 的收尾；段内 '** represents p < 0.01'、'pEC50' 与 '4- / CMTB' 的断词均逐字可见。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p006:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 以 'findings also suggest that…' 承接上页，全段完整；'orthosteric antagonist8,26' 的上标粘连，'Y903.33' 与 'micro lever switch' 逐字，段末有句点，bbox 底端 y=507.1 与下一段留白一致。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p006:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "小节标题 'Stabilization of active TM 6 and 7 conformations by the allosteric agonist 4-CMTB' 与正文同块；'the first synthetic activator for FFA211'、'compound 129'、'probe dependence30'、'controversial11,12,31,32' 的上标与正文粘连，'allosteric agonist/ / PAM' 的斜杠断行保留。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p006:b004",
+   "decision": "hold",
+   "content_kind": "caption",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "text 以 'for additional statistics and exact p-values.' 开头，直接承接 b003 未完句，缺自身主语；段中 'V2717.48L'、'at10–7 and 10–8M' 为扁平化上标指数，'are not visible, asthe / values' 缺空格。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p006:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "右栏两段完整：残基列表 'L2296.42, V2336.46, F2617.41, L2647.44, and L2687.48'、'N2306.43'，活性量 'over a 30-fold decrease'、'five single-alanine-substituted mutants' 逐字；'4-CMTB29' 上标粘连，'functional / analysis / shows' 为逐词断行。"
+  }
+ ]
+}

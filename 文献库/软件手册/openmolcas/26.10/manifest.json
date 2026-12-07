@@ -1,0 +1,46 @@
+{
+ "software": "OpenMolcas",
+ "version": "26.10",
+ "base_url": "https://molcas.gitlab.io/OpenMolcas/sphinx/users.guide/",
+ "source": "OpenMolcas user guide (GitLab pages); each program page split at h2/h3",
+ "licence": "LGPL-2.1 for OpenMolcas; documentation pages state no separate licence",
+ "terms_url": "https://molcas.gitlab.io/OpenMolcas/",
+ "pages": [
+  {
+   "page_id": "010_ug",
+   "url": "https://molcas.gitlab.io/OpenMolcas/sphinx/users.guide/ug.html",
+   "split": "headings",
+   "note": "user guide overview"
+  },
+  {
+   "page_id": "020_scf",
+   "url": "https://molcas.gitlab.io/OpenMolcas/sphinx/users.guide/programs/scf.html",
+   "split": "headings",
+   "note": "SCF program: SCF, DFT, charge, orbital settings"
+  },
+  {
+   "page_id": "030_rasscf",
+   "url": "https://molcas.gitlab.io/OpenMolcas/sphinx/users.guide/programs/rasscf.html",
+   "split": "headings",
+   "note": "RASSCF/CASSCF: active space, state averaging"
+  },
+  {
+   "page_id": "040_caspt2",
+   "url": "https://molcas.gitlab.io/OpenMolcas/sphinx/users.guide/programs/caspt2.html",
+   "split": "headings",
+   "note": "CASPT2: IPEA, imaginary shift, frozen orbitals"
+  },
+  {
+   "page_id": "050_gateway",
+   "url": "https://molcas.gitlab.io/OpenMolcas/sphinx/users.guide/programs/gateway.html",
+   "split": "headings",
+   "note": "Gateway: basis sets, symmetry, coordinates"
+  },
+  {
+   "page_id": "060_mbpt2",
+   "url": "https://molcas.gitlab.io/OpenMolcas/sphinx/users.guide/programs/mbpt2.html",
+   "split": "headings",
+   "note": "MBPT2/MP2 settings"
+  }
+ ]
+}

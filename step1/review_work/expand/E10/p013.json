@@ -1,0 +1,44 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 13,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p013.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 (bbox x 39.7–295.0, y 49.1–742.5, ro=0) 与 b001 (x 306.1–561.3, y 49.1–742.5, ro=1) 的 y 区间完全相同（49.1–742.5），各占一栏全高；两块宽度相近（255.3 / 255.2 pt），分界约在 x≈300 pt。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页是参考文献列表：左栏 b000 为编号 4–24，右栏 b001 为编号 25–46，编号连续且按栏自上而下排列。",
+   "条目文本逐条可读（如 “… Carbohydr. Polym. 284, 119225 (2022).”、““… J. Mol. Biol. 380, 373–385 (2008).”），行尾连字符为换行连字符。",
+   "本页没有印出页码，没有公式块与表格；该文档的 tables.jsonl 为空。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p013:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏全高块，文本以编号 “4.” 起、“24.” 止，逐条为文献条目（Nøkling-Eide、Lu、Varaprasad … Zhang），含期刊与卷页信息如 “Carbohydr. Polym. 236, 116025 (2020)”、“J. Fungi 7, 80 (2021)”；属参考文献列表，按 references 排除。"
+  },
+  {
+   "segment_id": "doc_315048085506:p013:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏全高块，文本以编号 “25.” 起、“46.” 止，条目续接左栏编号（Pilgaard、Berman、Holm … Lombard），含 “Nucleic Acids Res. 28, 235–242 (2000)”、“J. Am. Chem. Soc. 137, 7525–7547 (2015)” 等卷页；属参考文献列表，按 references 排除。"
+  }
+ ]
+}

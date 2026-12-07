@@ -1,0 +1,158 @@
+{
+ "page": {
+  "doc_id": "doc_04a51f65cf76",
+  "pdf_page": 9,
+  "image": "step1/corpus_v1/review_images/doc_04a51f65cf76-p009.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏只有 b000 (39.7—295.0, y=49.1—453.3) 与 b001 (39.7—294.9, y=464.7—528.3) 两块，右栏自 b002 (306.1—539.6, y=49.1—67.8) 起以 7—14 pt 的间隙依次向下排到 b011 (306.1—383.8, y=498.9—506.9)，右栏各块左界一律 306.1、宽度多止于 551—561；两栏 x 区间不重叠，左栏止于 y=528.3、右栏止于 y=506.9，页面下部均留白。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "左栏 b000 是参考文献第 54—66 条（编号连续到 66），属参考文献列表；b001 是 Acknowledgements 开头，句末停在 \"Grant Agreement No.\"，续文在右栏 b002 开头的 \"101087471), and the Bodossaki Foundation…\"，跨栏接续可由 ro=1→2 复原。",
+   "右栏 b003—b011 依次为 Author contributions、Competing interests、Additional information（含 Supplementary information 的 DOI）、Correspondence、Peer review information、Reprints and permissions、Publisher's note、Open Access 许可声明与版权行，全部是出版方后置材料。",
+   "b010 逐字给出 \"Creative Commons Attribution 4.0 International License\" 全文与 http://creativecommons.org/licenses/by/4.0/ 链接，是本页唯一的许可声明。",
+   "b005 的 DOI \"https://doi.org/10.1038/s41467-025-56572-9\" 是文章的补充材料入口，属 supplement 指针。",
+   "本页无表格候选、无公式、无控制字符、无软件版本号。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [
+   {
+    "segment_id": "doc_04a51f65cf76:p009:b010",
+    "statement": "This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made."
+   }
+  ],
+  "resource_pointers": [
+   {
+    "kind": "supplement",
+    "pointer": "https://doi.org/10.1038/s41467-025-56572-9",
+    "segment_id": "doc_04a51f65cf76:p009:b005"
+   },
+   {
+    "kind": "supplement",
+    "pointer": "http://creativecommons.org/licenses/by/4.0/",
+    "segment_id": "doc_04a51f65cf76:p009:b010"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_04a51f65cf76:p009:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "整块从 \"54. Tesei, G. et al. Conformational ensembles of the human intrinsically disordered proteome.\" 起，逐字含卷页 \"Nature 626, 897–904 (2024)\"、\"PLoS Comput. Biol. 13, e1005659 (2017)\"、\"arXiv:2412.03595 (2024)\"，编号自 54 连续排到 66；bbox (39.7—295.0, y=49.1—453.3) 为左栏上部，属参考文献列表。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p009:b001",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "小节标题 \"Acknowledgements\"，正文逐字含 \"UKRI (10059436 and 10061100)\"、\"HORIZON-WIDERA-2022-TALENTS-01-01–ERA Chairs\"、\"Project “Boost4Bio”\"，句末停在 \"(Grant Agreement No.\" 并在右栏 b002 续写；bbox (39.7—294.9, y=464.7—528.3) 为左栏下部，属基金致谢。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p009:b002",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "承接 b001 的 \"(Grant Agreement No.\"，首词为 \"101087471), and the Bodossaki Foundation postdoctoral research fellowship.\"，补全基金号；bbox (306.1—539.6, y=49.1—67.8) 位于右栏栏顶，是致谢段的跨栏续文。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p009:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "小节 \"Author contributions\"，正文 \"Z.F.B., S.Z., and M.V. conceived the project. Z.F.B, S.Z., and M.H.M. performed experiments. All authors analyzed data and wrote the article.\"，是作者贡献声明；bbox (306.1—561.4, y=79.2—110.6) 为右栏三行块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p009:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "小节 \"Competing interests\"，正文 \"The authors declare no competing interests.\"，是利益冲突声明；bbox (306.1—465.6, y=122.0—142.7) 为右栏两行块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p009:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "小节 \"Additional information\" 下的 \"Supplementary information The online version contains supplementary material available at https://doi.org/10.1038/s41467-025-56572-9.\"，是出版方补充材料入口说明；bbox (306.1—509.6, y=154.2—196.3) 为右栏小块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p009:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "整块 \"Correspondence and requests for materials should be addressed to Michele Vendruscolo.\"，是通讯作者指引；bbox (306.1—552.4, y=209.7—228.4) 为右栏两行块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p009:b007",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "整块 \"Peer review information Nature Communications thanks the anonymous reviewers… A peer review file is available.\"（anon- 处为行末连字符），是同行评议信息；bbox (306.1—561.3, y=241.9—271.3) 为右栏三行块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p009:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "整块 \"Reprints and permissions information is available at http://www.nature.com/reprints\"，是转载与许可指引的出版方样板；bbox (306.1—496.7, y=284.7—303.4) 为右栏两行块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p009:b009",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "整块 \"Publisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.\"（jur- 处为行末连字符），是出版方免责说明；bbox (306.1—551.0, y=316.9—335.5) 为右栏两行块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p009:b010",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "整块为 Open Access 许可样板，逐字含 \"This article is licensed under a Creative Commons Attribution 4.0 International License\"、\"http://creativecommons.org/licenses/by/4.0/\"；bbox (306.1—561.3, y=349.0—485.5) 为右栏最长的一块（12 行），全部是出版方许可文字，非知识内容。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p009:b011",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "整段只有版权行 \"© The Author(s) 2025\"；bbox (306.1—383.8, y=498.9—506.9) 为右栏末端的单行窄块。"
+  }
+ ]
+}

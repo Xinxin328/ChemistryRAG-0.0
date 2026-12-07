@@ -1,0 +1,335 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 3,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p003.png",
+  "printed_page": 3,
+  "layout": "single_column",
+  "visual_anchor": "Full-width text page with italic 'et al.' and italic 'Methods'; inline O(10^2) and O(10^3) with raised exponents in paragraph 2; page number 3 bottom centre",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Inline exponents in O(10^2) and O(10^3) are flattened to 'O(102)' and 'O(103)' (b012, b013); the indexed numbers would read as 102/103 instead of 10^2/10^3, so both lines are held.",
+   "b030 contains an embedded line break before 'However'; text otherwise complete.",
+   "Printed page number '3' has no segment."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p003-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p003-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p003-03.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p003-04.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "exponent_flattening",
+    "segments": [
+     "doc_3806d3c18816:p003:b012",
+     "doc_3806d3c18816:p003:b013"
+    ],
+    "finding": "Superscript exponents in O(10^2) and O(10^3) lost: text reads 'O(102)' and 'O(103)', changing the stated magnitudes."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'mechanism, the variance of the posterior prediction distribution...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '...molecular dynamics (MD) run. For instance, Jinnouchi' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Citations [32, 33] and [19] verified at 300 dpi; 'SOAP descriptors with Bayesian linear regression' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Citation [18, 19, 34–36] verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'to learn accurate forces...Bartok et al. [21] used' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'GP uncertainty with the GAP/SOAP framework...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'force field's accuracy. Recently Vandermause et al. [16]...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'active learning (BAL) scheme in the FLARE framework...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'quantitatively calibrated uncertainty...multi-component materials.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'In the most common form, however, GP models...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'set for prediction of both the force and uncertainty...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'prediction grows linearly with the size of the training set...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b012",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "exponent_lost"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Image shows 'O(10^2)' with raised 2 (300 dpi crop); text has 'O(102)', which reads as a different number."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b013",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "exponent_lost"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Image shows 'O(10^3)' with raised 3 (300 dpi crop); text has 'O(103)'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Citation [37, 38] matches; line ends 'on-' (on-the-fly split)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'the-fly training becomes slower...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'of GP on larger system sizes...finite size effects' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'time scales needed to explore phase space...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'training, fast and lossless mappings...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'desired, such that the mappings can replace GP...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Paragraph end 'active learning.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Citation 'Glielmo et al.[34–36]' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '[16]. They noted that...n-body kernel function' matches (italic n retained as 'n')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'decompose GP force/energy prediction...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'atomic positions...n-body kernel' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'function combined with a fixed training set...constant scaling' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'increases the speed of the GP model without accuracy loss...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Paragraph end 'of the force mapping in the Methods section.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'Since the uncertainty plays a central role...[16]' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b029",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'from the linear-scaling complexity...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b030",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Line 'have a similar mapping of the uncertainty...However, this was not' matches; contains an embedded line break."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p003:b031",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Citation [16, 34–36] verified at 300 dpi; sentence continues on next page."
+  }
+ ]
+}

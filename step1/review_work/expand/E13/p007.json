@@ -1,0 +1,634 @@
+{
+ "page": {
+  "doc_id": "doc_777432b5efaa",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_777432b5efaa-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column_with_figure_and_table",
+  "visual_anchor": "上半页被图 3 占满：左半 x 39.7—294.9 有 b053 (66.0,49.5,107.4,58.0) 'a CHA (ID)'、b039 (283.7,49.5,335.4,58.0) 'd FAU (OOD)'，竖排轴标题 b048 (65.1,255.7,73.9,319.1) 与 b008 (282.2,253.4,291.1,316.8)，刻度 b045—b040 在 x 65—106、y 222—350；右半的刻度 b025—b018 在 x 294—308、y 363—489。b058 (39.7,503.9,294.9,550.8) 与 b059 (306.1,504.0,560.5,540.8) 起始 y 相近，是同一图注的左右段。下半页左栏 b000 (39.7,570.5,294.9,739.5)；右栏 b001 (306.1,570.6,561.3,621.7)，其下 b002 表注 (639.6—659.4)，b003—b007 五行表格 y 669.1—735.2、x 309.0—558.4。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "tables.jsonl 为本页给出的两条 table candidate 是误检：t00 bbox (311.1,225.8,536.5,345.9) 的 rows 为 [['f','g']]，t01 bbox (311.1,371.8,536.5,484.0) 的 rows 为 [['h\\nTS\\nFS\\nIS','i\\nTS\\nFS\\nIS']]，对应的是图 3 的面板字母与曲线标签，不是表格。",
+   "Table 2 位于页底右栏：表注 b002、两级表头 b003/b004/b005、数据行 TS (b006) 与 FS (b007)，但 tables.jsonl 没有该表的行列结构，整表 hold。",
+   "图 3 的面板字母、'IS/TS/FS' 曲线标签、轴标题与刻度被解析成 50 个短 segment，散落在 b009—b057 之间。",
+   "图注被拆成 b058（左栏）与 b059（右栏），b058 末词为 'and'，b059 以 'corresponding DFT energies…' 续接。",
+   "b000 中 'that150' 缺空格；b001 中 'Figure3d–g' 缺空格，且末词 '(about' 为分页截断。"
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 2",
+    "segments": [
+     "doc_777432b5efaa:p007:b003",
+     "doc_777432b5efaa:p007:b004",
+     "doc_777432b5efaa:p007:b005",
+     "doc_777432b5efaa:p007:b006",
+     "doc_777432b5efaa:p007:b007"
+    ],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "表注称 'Relative energies ΔE [kJ mol−1] of the proton jump in CHA and FAU'；b004 与 b005 把两级列头拆成两条，b006/b007 各含 8 个数值但无列边界记录，tables.jsonl 也无本表条目。整表 hold。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "table_candidate_false_positive",
+    "segments": [
+     "tables.jsonl doc_777432b5efaa:p007:t00",
+     "tables.jsonl doc_777432b5efaa:p007:t01"
+    ],
+    "finding": "tables.jsonl 的 t00/t01 覆盖图 3 的曲线面板，行列内容只是 'f','g','h','i','TS','FS','IS'，应撤销这两条表格候选。"
+   },
+   {
+    "kind": "table_not_approved",
+    "segments": [
+     "doc_777432b5efaa:p007:b003",
+     "doc_777432b5efaa:p007:b007"
+    ],
+    "finding": "Table 2 的 5 个 segment 标为 body_candidate，实际是表格单元格与两级表头，应标 table_content 并整表 hold。"
+   },
+   {
+    "kind": "role_misjudgment",
+    "segments": [
+     "doc_777432b5efaa:p007:b017",
+     "doc_777432b5efaa:p007:b035",
+     "doc_777432b5efaa:p007:b033",
+     "doc_777432b5efaa:p007:b030",
+     "doc_777432b5efaa:p007:b032",
+     "doc_777432b5efaa:p007:b029",
+     "doc_777432b5efaa:p007:b034",
+     "doc_777432b5efaa:p007:b031"
+    ],
+    "finding": "8 个 segment 被标为 table_candidate 并挂到 t00/t01，实际是图面板字母与曲线标签，应判 figure_text。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_777432b5efaa:p007:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏正文 (39.7,570.5,294.9,739.5) 逐字含 'that150 training structures'、'1.3 meV atom−1 and 69 meV Å−1'、'less than 3 kJ/mol'、'less than 1 kcal/mol'、'O2–O3'；能量与单位齐全，'that150' 为词间空格丢失。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏正文 (306.1,570.6,561.3,621.7) 逐字含 'FAU with a single Al site (Si/Al = 47)'、'Figure3d–g and Tables 2–3'、'OOD tests'；'Figure3d' 为词间空格丢失，段末 '(about' 为页底截断。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "表注 (306.1,639.6,561.3,659.4) 逐字为 'Table 2 | Relative energies ΔE [kJ mol−1] of the proton jump in CHA and FAU at the (Δ)NNP and DFT level'，单位与 Δ 符号完整。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b003",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 2",
+   "basis": "表头行 'CHA / FAU' 位于 (332.3,669.1,466.7,676.1)，只给出两个体系名；tables.jsonl 无本表行列记录，列跨距无法确认。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b004",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 2",
+   "basis": "列头被换行拆成 'SCAN / +D3(BJ) / ωB97X- / D3(BJ) / SCAN / +D3(BJ) / ωB97X-D3(BJ)'，方法名跨行断开，4 列的边界无法由文本层确定。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b005",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 2",
+   "basis": "第二级列头 'NNP / DFT / ΔNNP / DFT / NNP / DFT / ΔNNP / DFT' 的 8 个标签没有列坐标，无法与上一行的 4 个方法列对应。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b006",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 2",
+   "basis": "TS 行 'TS / 87 / 86 / 74 / 73 / 84 / 87 / 71 / 76' 含 8 个数值，但与两级列头的对应关系无 tables.jsonl 结构可核。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b007",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 2",
+   "basis": "FS 行 'FS / 10 / 7 / 16 / 14 / 8 / 8 / 7 / 2' 含 8 个数值，列归属同样无法由文本层确认。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "竖排文本 'Energy [kJ mol-1]'，bbox (282.2,253.4,291.1,316.8) 宽 9 pt、高 63 pt，是图 d 的纵轴标题。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'0' 位于 (299.6,342.0,304.3,350.4)，紧邻右半图的纵轴，是刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'20' 位于 (294.9,318.0,304.3,326.5)，为图 d 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'40' 位于 (294.9,294.1,304.3,302.5)，为图 d 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'60' 位于 (294.9,270.1,304.3,278.6)，为图 d 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'80' 位于 (294.9,246.1,304.3,254.6)，为图 d 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'100' 位于 (290.2,222.2,304.3,230.6)，为图 d 的纵轴顶端刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'NNP SCAN+D3(BJ) / SCAN+D3(BJ) / NNP ωB97X-D3(BJ) / ωB97X-D3(BJ)' 位于 (350.3,205.7,511.9,223.9)，在图 d/e 曲线区域内，是曲线图例。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'IS / TS / FS / I / TS2 / FS / TS1 / IS' 位于 (325.1,348.9,529.9,358.1)，横跨 205 pt，是图 e 横轴上两段路径的刻度标签。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 'g / f'，bbox (316.9,230.7,424.1,239.2) 宽 107 pt 而字高仅 9 pt，是两个相距很远的面板字母被并成一条；flags 标 overlaps_unverified_table 并挂 t00。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'0' 位于 (303.4,480.1,308.1,488.6)，为图 f/g 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'20' 位于 (298.7,464.1,308.1,472.6)，为图 f/g 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'40' 位于 (298.7,448.1,308.1,456.6)，为图 f/g 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'60' 位于 (298.7,432.1,308.1,440.6)，为图 f/g 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'80' 位于 (298.7,416.1,308.1,424.6)，为图 f/g 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'100' 位于 (294.0,400.1,308.1,408.6)，为图 h/i 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b024",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'120' 位于 (294.0,384.1,308.1,392.6)，为图 h/i 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b025",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'140' 位于 (294.0,368.1,308.1,376.6)，为图 h/i 的纵轴顶端刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b026",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "竖排文本 'Free energy [kJ mol-1]'，bbox (282.2,387.5,291.1,469.7) 宽 9 pt、高 82 pt，是图 h/i 的纵轴标题。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b027",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'ML collective variables' 位于 (376.3,486.0,461.5,494.5)，在右半图底部，是图内说明标签。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b028",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'NNP SCAN+D3(BJ)' 位于 (397.0,363.0,463.7,370.6)，是图 h/i 的曲线图例。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b029",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'FS' 位于 (497.0,447.3,507.8,455.8)，是图 i 曲线上的路径标签，flags 挂 t01。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b030",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'TS' 位于 (479.4,407.8,490.3,416.3)，是图 i 曲线上的路径标签，flags 挂 t01。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b031",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'IS' 位于 (446.3,464.4,454.3,472.9)，是图 i 曲线上的路径标签，flags 挂 t01。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b032",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'FS' 位于 (384.0,441.4,394.9,449.9)，是图 h 曲线上的路径标签，flags 挂 t01。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b033",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'TS' 位于 (362.4,382.9,373.2,391.4)，是图 h 曲线上的路径标签，flags 挂 t01。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b034",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'IS' 位于 (340.9,458.3,348.9,466.8)，是图 h 曲线上的路径标签，flags 挂 t01。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b035",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 'i / h'，bbox (317.2,375.1,424.1,383.5) 宽 107 pt、字高 8 pt，是两个面板字母被并成一条；flags 标 overlaps_unverified_table 并挂 t01。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b036",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'TS / IS / FS' 位于 (305.8,108.9,413.5,119.0)，是图 d 曲线上的路径标签。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b037",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'I / TS2 / FS / TS1 / IS' 位于 (303.6,187.4,501.3,196.2)，横跨 198 pt，是图 e 横轴的路径刻度标签；flags 标 fragmented_formula_table_or_figure。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b038",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单字母 'e' 位于 (284.1,120.0,288.8,128.5)，是图的面板字母。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b039",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'d FAU (OOD)' 位于 (283.7,49.5,335.4,58.0)，是图 d 的面板标题。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b040",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'0' 位于 (81.1,341.7,85.8,350.2)，为图 b 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b041",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'20' 位于 (76.4,317.8,85.8,326.3)，为图 b 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b042",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'40' 位于 (76.4,293.9,85.8,302.4)，为图 b 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b043",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'60' 位于 (76.4,270.0,85.8,278.5)，为图 b 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b044",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'80' 位于 (76.4,246.1,85.8,254.5)，为图 b 的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b045",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'100' 位于 (71.7,222.2,85.8,230.6)，为图 b 的纵轴顶端刻度。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b046",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "两行曲线图例 'NNP SCAN+D3(BJ) / SCAN+D3(BJ)' 位于 (101.2,203.0,253.5,210.5)，在图 b 区域内。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b047",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "曲线图例 'NNP ωB97X-D3(BJ) / ωB97X-D3(BJ) / ΔNNP ωB97X-D3(BJ)' 位于 (101.2,215.2,255.1,223.2)，在图 b 区域内。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b048",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "竖排文本 'Energy [kJ mol-1]'，bbox (65.1,255.7,73.9,319.1) 宽 9 pt、高 63 pt，是图 b 的纵轴标题。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b049",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'TS' 位于 (168.1,117.7,178.9,126.2)，是图 b 曲线上的路径标签。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b050",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'IS' 位于 (168.3,71.5,176.3,80.0)，是图 b 曲线上的路径标签。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b051",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'FS' 位于 (168.6,161.8,179.4,170.3)，是图 b 曲线上的路径标签。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b052",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'IS / TS / FS' 位于 (133.2,351.4,230.3,359.9)，是图 c 横轴的路径刻度标签。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b053",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'a CHA (ID)' 位于 (66.0,49.5,107.4,58.0)，是图 a 的面板标题。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b054",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单字母 'b' 位于 (98.2,230.7,103.4,239.2)，是图的面板字母。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b055",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'ΔNNP ωB97X-D3(BJ)' 位于 (349.8,215.8,423.1,223.4)，是图 d 曲线图例的续行。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b056",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单字母 'c' 位于 (97.0,372.9,101.7,381.3)，是图的面板字母。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b057",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "竖排文本 'Free energy [kJ mol-1]'，bbox (63.5,377.0,72.3,459.2) 宽 9 pt、高 82 pt，是图 c 的纵轴标题。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b058",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注左段 (39.7,503.9,294.9,550.8) 以 'Fig. 3 | Reaction path modeling using Δ-learning and ML collective variables.' 开头，逐字含 '(a–c)'、'(d, f, h)'、'(e, g, i)'、'Al–O(H)'、'Si: yellow, Al: gray, O: red, H: white'，末词 'and' 接 b059。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p007:b059",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注右段 (306.1,504.0,560.5,540.8) 以 'corresponding DFT energies…' 续接，逐字含 'SCAN+D3(BJ)'、'ωB97X-D3(BJ)'、'c, e, f … CVd'、'ML collective variables for FAU'。"
+  }
+ ]
+}

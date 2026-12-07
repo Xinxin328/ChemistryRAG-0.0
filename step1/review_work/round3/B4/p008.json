@@ -1,0 +1,283 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 8,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p008.png",
+  "printed_page": "8",
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 7 bar chart of Eads (eV, +0.5 to −3.0) in four dashed-line sections (m-ZrO2, Cu, ZnZrOx, Cu2-Zn5ZrOx) with coloured bars for CO2, H2, CO, HCOO*, CH3O*, and four circular DFT slab snapshots beneath; 'Insights on the reaction mechanism' subheading mid left column.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 7 y-axis negative ticks: b013 '-0.5' (ASCII hyphen, readable), b012/b011/b010/b009/b008 stored as '<0x02>1.0' ... '<0x02>3.0' (minus as control char). All excluded as figure text.",
+   "Prose signs intact: 'm-ZrO2 (−111)' U+2212, '2965 cm−1', '2928 cm−1'; 'hydrides (H–)' uses en dash for superscript minus (image H⁻), 'protons (H+)'.",
+   "Superscript citation '2,6' belonging to the end of b003 ('studies on ZnZrOx') is placed at the start of b004; b003/b004 bboxes overlap by one line. No words lost.",
+   "b002 merges subheading 'Insights on the reaction mechanism' with its paragraph.",
+   "b020 'other adsorption structures and Eads and are shown' reproduces the page's own wording (author quirk).",
+   "Fig. 7 caption split: b019 left (caption_candidate), b020 right (body_candidate). pilot_v3 table candidates t00/t01 are the Fig. 7 bar chart, not tables."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p008-01.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p008-02.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p008-03.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p008-04.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p008-05.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p008-06.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_f5e538c35463:p008:b020"
+    ],
+    "finding": "b020 ('pink), and O (red). While only the most energetically favorable Eads ...') is the right-column continuation of the Fig. 7 caption, labelled body_candidate; should be caption joined with b019."
+   },
+   {
+    "kind": "false_table_candidate",
+    "segments": [
+     "doc_f5e538c35463:p008:b005",
+     "doc_f5e538c35463:p008:b006",
+     "doc_f5e538c35463:p008:b017",
+     "doc_f5e538c35463:p008:b018"
+    ],
+    "finding": "Table candidates doc_f5e538c35463:p008:t00 and t01 are the Fig. 7 Eads bar chart (bar labels CO2, H2, CO, HCOO*, CH3O*), not tables."
+   },
+   {
+    "kind": "heading_merged_into_body",
+    "segments": [
+     "doc_f5e538c35463:p008:b002"
+    ],
+    "finding": "Subheading 'Insights on the reaction mechanism' merged into paragraph segment."
+   },
+   {
+    "kind": "citation_split_across_segments",
+    "segments": [
+     "doc_f5e538c35463:p008:b003",
+     "doc_f5e538c35463:p008:b004"
+    ],
+    "finding": "Citation '2,6' of 'studies on ZnZrOx' begins b004; b004 is the continuation of b003's last sentence."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Top of left column matches crop: 'Supplementary Fig. 24', 'monotonous mono- exponential decay', 'Cu2+' charge present; justified line split word-per-line but complete. fragmented flag is spurious."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop: 'Supplementary Fig. 14a', 'overall Cu2+ reduction', 'full recovery of the Cu2+ signal (Supplementary Fig. 25)', '(i) stabilization ... (ii) activation of reactants'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "glyph_map:–=−"
+   ],
+   "table_ref": null,
+   "basis": "Subheading + paragraph match crop: 'm-ZrO2 (−111)' minus present, 'Ea) of 0.70 eV', 'hydrides (H–) and protons (H+)' (superscript minus as en dash), 'Ea = 0.58 eV', HCOO*, CH3O*."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 y tick '0.5'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 y tick '0.0'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 y tick '-0.5' (image '−0.5')."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 rotated y-axis label 'Eads / eV'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 bar label 'CO2' (pilot_v3 table_candidate; bar chart, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 y tick, image '−1.0'; text '<0x02>1.0' (minus as control char)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 y tick, image '−1.5'; text '<0x02>1.5' (minus as control char)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 bar labels 'H2', 'CO' (pilot_v3 table_candidate; bar chart, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 y tick, image '−2.0'; text '<0x02>2.0' (minus as control char)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 bar label 'CH3O*' (pilot_v3 table_candidate; bar chart, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 y tick, image '−2.5'; text '<0x02>2.5' (minus as control char)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 bar label 'HCOO*' (pilot_v3 table_candidate; bar chart, not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 y tick, image '−3.0'; text '<0x02>3.0' (minus as control char)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Right column matches crops: 'Ea = 0.21 eV and Eads,H2 = 0.02 eV', 'Cu2-Zn5ZrOx-b', 'Cu5Zn8 (110)', 'H2/CO2 = 4, 1.5 MPa, and 573 K', formate bands '1586, 1373, 2736, 2875, and 2965 cm−1', methoxy '1051, 1140, 2827, and 2928 cm−1' with minus. Trailing citation 2,6 moved to b004."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "Continuation of b003's last sentence; matches crop: starts with orphan citation '2,6', 'gas-phase CO6,31 (Supplementary Fig. 28)', ends 'its lower SMeOH' as printed."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 7 section labels 'm-ZrO2', 'Cu', 'ZnZrOx', 'Cu2-Zn5ZrOx' above slab snapshots."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b019",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 7 caption first part matches crop: 'Adsorption energies of reactive species. Adsorption energies, Eads of key reactive species ... Cu-ZrOx, ZnZrOx, and Cu- ZnZrOx', colour code begins; continues in b020."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p008:b020",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 7 caption continuation matches crop incl. the page's own 'and Eads and are shown in Supplementary Fig. 26 and 27'; mislabelled body_candidate."
+  }
+ ]
+}

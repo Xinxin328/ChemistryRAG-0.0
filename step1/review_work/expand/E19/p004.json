@@ -1,0 +1,106 @@
+{
+ "page": {
+  "doc_id": "doc_b7cf3959b951",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_b7cf3959b951-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000–b002 在左栏 x=42.5–292.1（y 49–415），b003–b005 在右栏 x=303.3–552.8；b006 图注 bbox 横跨 42.5–552.8、位于页底 y=689.4–727.4，为唯一全宽块。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "ro 先左栏 b000→b002，再右栏 b003→b005，最后页底全宽图注 b006，符合两栏加通栏图注版式。",
+   "b002 的 content_role 为 caption_candidate，但文本是正文段落（'Fig. 2a shows representative ...'），真实图注是 b006。",
+   "两栏正文均止于 y≈415，图注起于 y≈689，中间全宽空白区无文本 segment，应为 Fig. 2 图像区。",
+   "负号与指数在本页保留：'0.02 eV Å−1'、'−7.1 kJ mol−1'、'∼2.7 Å'，未发现控制字符。",
+   "全页系统性丢失 fi/fl 连字：'tted'、'congurations'、'uctuation'、'rst'、'proles'；含义可恢复。",
+   "页面上未印出页码，printed_page 为 null。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudged",
+    "segments": [
+     "doc_b7cf3959b951:p004:b002"
+    ],
+    "finding": "b002 content_role=caption_candidate，但其文本是正文段落而非图注；应作 body_text，图注为 b006。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_b7cf3959b951:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "数值与引用逐字可读：'validation dataset (500 data points)'、'up to 0.4 bar'、'Al-soc-MOF-1d'、'Fig. 1d'、'Fig. 1e'，无单位或符号改动。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p004:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "二级标题 'MLP derivation using a neural network algorithm'，单行完整，bbox 行高 (9.0 pt) 小于正文块间距，位于左栏。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p004:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "正文段落，误差数值逐字保留：'0.10 meV per atom'、'0.08 meV per atom (0.02 eV Å−1)'、'0.04 meV per atom'，负号在 Å−1 中未丢；fi 连字丢失（'congurations'、'tted'）。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p004:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'R-squared values exceeding 0.99 for both training and validation tests' 逐字可读，两端对齐行空隙拆为 '/' token 但未丢词。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p004:b004",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "二级标题 'MLP validation throughout MD simulations'，单行完整，位于右栏 b003 之下。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p004:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "关键数值与符号逐字保留：'24H2@ Al-soc-MOF-1d'、'3 ns-long NVT MLP-MD'、'10 K'、'∼2.7 Å'、'0 K'、'−7.1 kJ mol−1'，负号存在；fl 连字丢失（'uctuation'、'proles'），块在页底 'to' 处续到右栏下方。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p004:b006",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注文本完整：'Fig. 2 MLP derivation for H2@Al-soc-MOF-1d ... (from 8 to 134 molecules per unit cell) ... 500 selected configurations ...'，分项 (a)–(e) 齐全，无截断。"
+  }
+ ]
+}

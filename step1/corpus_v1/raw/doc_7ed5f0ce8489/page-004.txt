@@ -1,0 +1,30 @@
+spectrum.
+A key challenge in DFT+U arises from the (a priori) choice of the value of the on-site
+Hubbard U parameter. Often, U is considered a tunable quantity, adjusted to achieve agree-
+ment with experimental results for specific properties of interest such as band gaps, lattice
+parameters, magnetic moments, or formation enthalpies.18–21 However, this empirical proce-
+dure possesses limited predictive capabilities due to its reliance on experimental data; not
+to mention that certain quantities, like band gaps, are not even meant to be predicted by
+DFT. Alternatively, U values can be computed from first principles. The different methods
+that have been proposed for this purpose can be classified into three groups: the constrained
+DFT approach (cDFT),22–30 the constrained random phase approximation (cRPA),31–35 and
+Hartree-Fock based approaches.36–41 The linear-response formulation of constrained DFT
+(LR-cDFT)8 has become a method of choice for many DFT+U studies.42–50 A recent refor-
+mulation of this method in terms of density-functional perturbation theory (DFPT)51,52 has
+significantly enhanced its success. This reformulation enables the replacement of computa-
+tionally expensive supercells with primitive unit cells, utilizing monochromatic perturbations.
+As a result, the computational burden of determining Hubbard parameters is substantially
+reduced.
+As evident from the large variety of available methods, considerable attention has been
+devoted to the numerical evaluation of U for a given manifold.
+However, the question
+how this manifold must be defined, that is, which electronic states require on-site Hubbard
+corrections, is a critical yet often overlooked aspect in DFT+U. Recalling that the main
+motivation of Hubbard U corrections lies in the mitigation of local SIE through recovery of
+PWL of the total energy, the Hubbard manifold should contain those and only those states
+that substantially contribute to the former. Oftentimes, self-interaction occurs in partially
+occupied d and f shells due to their high electron count and localization; hence, these are
+the traditional targets of Hubbard U corrections.
+Nevertheless, self-interaction can also
+manifest itself in s and p shells, and even in localized molecular orbitals (MO).53 Moreover,
+4

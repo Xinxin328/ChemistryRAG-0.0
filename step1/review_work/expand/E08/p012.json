@@ -1,0 +1,139 @@
+{
+ "page": {
+  "doc_id": "doc_2cfa1cc47f52",
+  "pdf_page": 12,
+  "image": "step1/corpus_v1/review_images/doc_2cfa1cc47f52-p012.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "Left column holds b000 (the end of the reference list, y 49.1-110.6), then the back-matter stack b001 (y 122.0-282.0), b002 (y 293.4-356.9), b003 (y 368.3-389.1) and b004 (y 400.5-442.7); the right column holds b005-b010 from y 49.1 down to y 346.2, each a short block of increasing width (b005 x 306.1-552.4, b009 x 306.1-561.3, b010 x 306.1-384.0).",
+  "reading_order_ok": true,
+  "page_findings": [
+   "The page is the article's back matter. Only the first block, b000, is content of the reference list (entries 98-99).",
+   "b001-b010 are publisher back matter: acknowledgements, author contributions, competing interests, additional information with the supplementary-material link, correspondence, peer-review information, reprints, publisher's note, the CC BY 4.0 licence text and the copyright line.",
+   "Entry 98 prints 'https://doi.org/10.5281/zenodo.13323587', the clean form of the code DOI that the p009 code availability statement renders as '…1332358798' with the reference number welded on.",
+   "b004 links the online supplementary material at the article DOI https://doi.org/10.1038/s41467-024-52491-3.",
+   "No page number or running footer was segmented; printed_page is null."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [
+   {
+    "license": "Creative Commons Attribution 4.0 International",
+    "segment_id": "doc_2cfa1cc47f52:p012:b009",
+    "quote": "This article is licensed under a Creative Commons Attribution 4.0 International License"
+   }
+  ],
+  "resource_pointers": [
+   {
+    "kind": "supplement",
+    "pointer": "https://doi.org/10.1038/s41467-024-52491-3",
+    "segment_id": "doc_2cfa1cc47f52:p012:b004"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2cfa1cc47f52:p012:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "The tail of the bibliography: entry 98 (Joll et al., 'AtomicPolarTensor', https://doi.org/10.5281/zenodo.13323587) and entry 99 (Zhang & Galli, J. Chem. Phys. 141, https://doi.org/10.1063/1.4893638); reference entries, excluded by rule."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p012:b001",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Acknowledgements block naming the PhD studentship, FWP 56674, DFG project number 519139248, the ARCHER2 Pioneer Project (ARCHER2 PR17125) and EPSRC grants EP/L000202 / EP/R029431; funding acknowledgements are back matter."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p012:b002",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Author contributions block ('K.J. implemented PNNP under the supervision of P.S. ... All authors reviewed and discussed the manuscript.'); author-contribution statements are back matter."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p012:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Competing-interests declaration 'The authors declare no competing interests.'; back matter."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p012:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Publisher 'Additional information' block with 'Supplementary information The online version contains supplementary material available at https://doi.org/10.1038/s41467-024-52491-3.'; publisher boilerplate, back matter (the supplementary link is registered as a resource pointer)."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p012:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Correspondence line 'Correspondence and requests for materials should be addressed to Philipp Schienbein or Jochen Blumberger.'; publisher contact information, back matter."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p012:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Peer-review information block naming Anders M. N. Niklasson and Kirill Zinovjev as reviewers; journal boilerplate, back matter."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p012:b007",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Reprints and permissions line with http://www.nature.com/reprints; journal boilerplate, back matter."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p012:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Publisher's note ('Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.'); standard publisher disclaimer, back matter."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p012:b009",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Open Access licence paragraph, from 'This article is licensed under a Creative Commons Attribution 4.0 International License' to the 'http://creativecommons.org/licenses/by/4.0/' link; licence boilerplate, back matter, registered under license_statements."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p012:b010",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "The single line '© The Author(s) 2024'; copyright line, back matter."
+  }
+ ]
+}

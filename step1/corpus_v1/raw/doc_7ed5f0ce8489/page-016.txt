@@ -1,0 +1,29 @@
+of χ inadvertently reintroduces the shell-averaging of the response. This is evident in the
+findings of the aforementioned study by Pickett et al., where the computed Ut2g (≡Ut2g,t2g)
+displayed only minimal differences compared to Ueg (≡Ueg,eg) and the shell-averaged U.27
+In order to derive on-site U parameters that explicitly incorporate intra-shell screening
+effects, it is necessary to set the off-diagonal matrix elements of χ and χ0 to zero before
+computing their inverses.
+This scheme was employed by Linscott et al., who refer to it
+as pointwise (“1 × 1”) inversion, in order to compute screened and spin-resolved Hubbard
+parameters for metal aquo complexes.50 Solovyev et al. also applied this strategy, albeit
+implicitly, to obtain screened U parameters specific to t2g in perovskites.79 Although the
+removal of off-diagonal elements seems a drastic approximation, it allows for a more tailored
+definition of Hubbard manifolds compared to the conventional DFT+U approach. The latter
+assumes (without proof) that ligand orbitals account for the majority of screening while the
+role of intra-shell interactions is neglected. In fact, several cRPA studies suggest that the
+opposite is true, showing that intra-shell screening can be as significant, or even more so, as
+inter-shell screening.86,87 An important caveat to the LR-cDFT approach that also affects
+the orbital-resolved form presented here is that unphysical U values may result when it is
+applied to fully occupied manifolds. This is a well-known limitation104,105 that follows from
+the fact that the response of a deep-lying state to a relatively small perturbation (≈0.05 eV)
+is often on the same order of magnitude as the numerical noise, leading to instabilities during
+the inversion of the response matrices.
+3
+Computational details
+All calculations are carried out using the Quantum ESPRESSO distribution.106–108 We
+have incorporated the capability to utilize and determine orbital-resolved Hubbard U pa-
+rameters with the pw.x code and will make this accessible in a future release.
+Struc-
+ture and isosurface plots for pyrite (FeS2) and pyrolusite (β-MnO2) are generated using
+16

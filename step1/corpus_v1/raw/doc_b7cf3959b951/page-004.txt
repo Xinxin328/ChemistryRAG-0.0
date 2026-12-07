@@ -1,0 +1,78 @@
+Concurrently, the accuracy of the tted MLP was validated using
+the separate validation dataset (500 data points), assessing the
+performance and reliability of the MLP. The next step consisted
+of implementing the derived MLP in MD simulations to exter-
+nally validate its reliability to describe the preferential location/
+distribution of H2 in the Al-soc-MOF-1d (Fig. 1d). Finally, the
+robustness of this MLP was challenged via its integration into
+a Monte Carlo (MC) scheme to predict the H2 adsorption
+isotherm of Al-soc-MOF-1d in the low-pressure region and up to
+0.4 bar that was further compared to the corresponding newly
+collected experimental data. Complementary MLP-MD simula-
+tions further enabled H2 transport to be anticipated (Fig. 1e) in
+this MOF.
+MLP derivation using a neural network algorithm
+Fig. 2a shows representative H2 loaded Al-soc-MOF-1d struc-
+tures obtained by AIMD for the diﬀerent considered gas
+uptakes. These structures are used in the subsequent dataset
+preparation. Fig. 2b shows the loss function over the training
+steps with an associated RMSE of energy lower than 0.10 meV
+per atom (Fig. 2c). To assess the accuracy of the so-trained
+MLP, 500 congurations were selected from the training
+dataset resulting in an associated RMSE of energy (force) of
+0.08 meV per atom (0.02 eV Å−1) (Fig. 2d and e). We further
+randomly chose 500 congurations from the validation data-
+set also leading to a very low RMSE of 0.04 meV per atom.
+Notably, all these RMSE values for energy closely approach the
+convergence energy criteria generally applied in quantum
+calculations.60 As shown in Fig. 2d, e, S1 and S2,† the linear
+correlation between the MLP-predicted energies/forces and
+AIMD-calculated values is excellent, with R-squared values
+exceeding 0.99 for both training and validation tests. There-
+fore, the MLP demonstrates its ability to accurately predict
+energies across the entire energy range of the training and
+validation
+dataset,
+achieving
+satisfactory
+accuracy
+when
+compared to quantum calculations.
+MLP validation throughout MD simulations
+MD simulations implementing the derived MLP were further
+performed to explore the average distribution of H2 in the
+pores of Al-soc-MOF-1d. Fig. 3a reports the energy uctuation
+of the 24H2@ Al-soc-MOF-1d system over a 3 ns-long NVT MLP-
+MD simulation conducted rst at very low temperature (10 K).
+Illustrative snapshots (Fig. 3a, bottom) selected over the MLP-
+MD trajectory show that H2 molecules remain mostly located
+next to the MOF pore wall, privileging interactions with the
+inorganic nodes (Fig. 3b). Analysis of the radial distribution
+function (RDF) calculated for the Al-OMS/H2 pair revealed
+a preferential interaction between the guest molecule and the
+Al-OMS with an average separating distance of ∼2.7 Å that
+aligns with that derived from the AIMD simulations conducted
+at
+the
+same
+temperature.
+Interestingly,
+this
+geometric
+adsorption feature is in excellent agreement with the conclu-
+sions drawn from the DFT-geometry optimized H2@Al-soc-
+MOF-1d structure at 0 K, associated with Al-OMS/H2 sepa-
+rating distance of 2.7 Å and H2 binding energy of −7.1 kJ
+mol−1. Notably, the overall MLP-MD and AIMD-derived RDF
+proles for the Al-OMS/H2 pair match well (Fig. 3b). Indeed
+apart from the reproduction of the rst sharp and intense RDF
+peak, MLP-MD simulations enable the low intensity peaks to
+Fig. 2
+MLP derivation for H2@Al-soc-MOF-1d. (a) Illustration of the H2@Al-soc-MOF-1d host–guest model systems with diﬀerent H2 loading
+(from 8 to 134 molecules per unit cell) selected for the generation of the training/validation data points by AIMD simulations. (b) Variation of the
+loss function over the training loops. (c) Training RMSE of energy and force changes over the training loops. (d and e) Training test with randomly
+500 selected conﬁgurations from the training datasets (detailed information can be found in the Computational methods section).
+© 2024 The Author(s). Published by the Royal Society of Chemistry
+Chem. Sci., 2024, 15, 5294–5302 | 5297
+Edge Article
+Chemical Science

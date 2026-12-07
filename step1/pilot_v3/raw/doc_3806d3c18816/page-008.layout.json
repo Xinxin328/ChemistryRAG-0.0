@@ -1,0 +1,1149 @@
+{
+  "width": 612.0,
+  "height": 792.0,
+  "blocks": [
+    {
+      "source_block_index": 0,
+      "bbox": [
+        71.88984680175781,
+        72.84463500976562,
+        538.4336547851562,
+        84.81741333007812
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            72.84463500976562,
+            538.4336547851562,
+            84.81741333007812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "total) and a 20 ps long MD simulation at a temperature of 50K. Subsequently, we increase the",
+              "bbox": [
+                71.88984680175781,
+                72.84463500976562,
+                538.4336547851562,
+                84.81741333007812
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                81.81524658203125
+              ]
+            }
+          ],
+          "text": "total) and a 20 ps long MD simulation at a temperature of 50K. Subsequently, we increase the"
+        }
+      ],
+      "raw_text": "total) and a 20 ps long MD simulation at a temperature of 50K. Subsequently, we increase the"
+    },
+    {
+      "source_block_index": 1,
+      "bbox": [
+        71.88984680175781,
+        93.77548217773438,
+        538.43359375,
+        105.74826049804688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            93.77548217773438,
+            538.43359375,
+            105.74826049804688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "temperature of the system at 300K, 500K and 800K by velocity rescaling, and let the system",
+              "bbox": [
+                71.88984680175781,
+                93.77548217773438,
+                538.43359375,
+                105.74826049804688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                102.74609375
+              ]
+            }
+          ],
+          "text": "temperature of the system at 300K, 500K and 800K by velocity rescaling, and let the system"
+        }
+      ],
+      "raw_text": "temperature of the system at 300K, 500K and 800K by velocity rescaling, and let the system"
+    },
+    {
+      "source_block_index": 2,
+      "bbox": [
+        71.88984680175781,
+        114.70730590820312,
+        538.4097900390625,
+        126.68008422851562
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            114.70730590820312,
+            538.4097900390625,
+            126.68008422851562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "evolve for 20, 30 and 30 ps respectively. This way we eﬃciently augment the training set with",
+              "bbox": [
+                71.88984680175781,
+                114.70730590820312,
+                538.4097900390625,
+                126.68008422851562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                123.67791748046875
+              ]
+            }
+          ],
+          "text": "evolve for 20, 30 and 30 ps respectively. This way we eﬃciently augment the training set with"
+        }
+      ],
+      "raw_text": "evolve for 20, 30 and 30 ps respectively. This way we eﬃciently augment the training set with"
+    },
+    {
+      "source_block_index": 3,
+      "bbox": [
+        71.88984680175781,
+        135.63815307617188,
+        538.4215698242188,
+        147.61093139648438
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            135.63815307617188,
+            538.4215698242188,
+            147.61093139648438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "relevant conﬁgurations. During the simulation, DFT was called whenever the uncertainty on",
+              "bbox": [
+                71.88984680175781,
+                135.63815307617188,
+                538.4215698242188,
+                147.61093139648438
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                144.6087646484375
+              ]
+            }
+          ],
+          "text": "relevant conﬁgurations. During the simulation, DFT was called whenever the uncertainty on"
+        }
+      ],
+      "raw_text": "relevant conﬁgurations. During the simulation, DFT was called whenever the uncertainty on"
+    },
+    {
+      "source_block_index": 4,
+      "bbox": [
+        71.88984680175781,
+        156.56997680664062,
+        538.3856811523438,
+        168.54275512695312
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            156.56997680664062,
+            538.3856811523438,
+            168.54275512695312
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "any single force component exceeded the current optimized noise parameter of the Gaussian",
+              "bbox": [
+                71.88984680175781,
+                156.56997680664062,
+                538.3856811523438,
+                168.54275512695312
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                165.54058837890625
+              ]
+            }
+          ],
+          "text": "any single force component exceeded the current optimized noise parameter of the Gaussian"
+        }
+      ],
+      "raw_text": "any single force component exceeded the current optimized noise parameter of the Gaussian"
+    },
+    {
+      "source_block_index": 5,
+      "bbox": [
+        71.88984680175781,
+        177.50082397460938,
+        538.393798828125,
+        189.47360229492188
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            177.50082397460938,
+            538.393798828125,
+            189.47360229492188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "process, after which the",
+              "bbox": [
+                71.88984680175781,
+                177.50082397460938,
+                193.9739990234375,
+                189.47360229492188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                186.471435546875
+              ]
+            },
+            {
+              "text": " N",
+              "bbox": [
+                193.9739990234375,
+                177.50082397460938,
+                207.43942260742188,
+                189.46163940429688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMMI12",
+              "flags": 6,
+              "origin": [
+                193.9739990234375,
+                186.471435546875
+              ]
+            },
+            {
+              "text": " = 1 atomic environment with the highest force uncertainty was",
+              "bbox": [
+                207.43942260742188,
+                177.50082397460938,
+                538.393798828125,
+                189.47360229492188
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                207.43942260742188,
+                186.471435546875
+              ]
+            }
+          ],
+          "text": "process, after which the N = 1 atomic environment with the highest force uncertainty was"
+        }
+      ],
+      "raw_text": "process, after which the N = 1 atomic environment with the highest force uncertainty was"
+    },
+    {
+      "source_block_index": 6,
+      "bbox": [
+        71.88986206054688,
+        198.43270874023438,
+        538.4097290039062,
+        210.40548706054688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88986206054688,
+            198.43270874023438,
+            538.4097290039062,
+            210.40548706054688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "added to the training set. Fig.2b shows the mean square displacement (MSD) of atoms",
+              "bbox": [
+                71.88986206054688,
+                198.43270874023438,
+                538.4097290039062,
+                210.40548706054688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88986206054688,
+                207.4033203125
+              ]
+            }
+          ],
+          "text": "added to the training set. Fig.2b shows the mean square displacement (MSD) of atoms"
+        }
+      ],
+      "raw_text": "added to the training set. Fig.2b shows the mean square displacement (MSD) of atoms"
+    },
+    {
+      "source_block_index": 7,
+      "bbox": [
+        71.88986206054688,
+        219.36355590820312,
+        538.373779296875,
+        231.33633422851562
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88986206054688,
+            219.36355590820312,
+            538.373779296875,
+            231.33633422851562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "during the on-the-ﬂy BAL training. As one would expect, the DFT is called multiple times",
+              "bbox": [
+                71.88986206054688,
+                219.36355590820312,
+                538.373779296875,
+                231.33633422851562
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88986206054688,
+                228.33416748046875
+              ]
+            }
+          ],
+          "text": "during the on-the-ﬂy BAL training. As one would expect, the DFT is called multiple times"
+        }
+      ],
+      "raw_text": "during the on-the-ﬂy BAL training. As one would expect, the DFT is called multiple times"
+    },
+    {
+      "source_block_index": 8,
+      "bbox": [
+        71.88986206054688,
+        240.29537963867188,
+        538.4094848632812,
+        252.26815795898438
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88986206054688,
+            240.29537963867188,
+            538.4094848632812,
+            252.26815795898438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "at the beginning of the MD simulation, since the model needs to build an initial training",
+              "bbox": [
+                71.88986206054688,
+                240.29537963867188,
+                538.4094848632812,
+                252.26815795898438
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88986206054688,
+                249.2659912109375
+              ]
+            }
+          ],
+          "text": "at the beginning of the MD simulation, since the model needs to build an initial training"
+        }
+      ],
+      "raw_text": "at the beginning of the MD simulation, since the model needs to build an initial training"
+    },
+    {
+      "source_block_index": 9,
+      "bbox": [
+        71.88986206054688,
+        261.2272033691406,
+        538.3976440429688,
+        273.1999816894531
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88986206054688,
+            261.2272033691406,
+            538.3976440429688,
+            273.1999816894531
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "data set to make force predictions. Additionally, the DFT is called whenever temperature",
+              "bbox": [
+                71.88986206054688,
+                261.2272033691406,
+                538.3976440429688,
+                273.1999816894531
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88986206054688,
+                270.19781494140625
+              ]
+            }
+          ],
+          "text": "data set to make force predictions. Additionally, the DFT is called whenever temperature"
+        }
+      ],
+      "raw_text": "data set to make force predictions. Additionally, the DFT is called whenever temperature"
+    },
+    {
+      "source_block_index": 10,
+      "bbox": [
+        71.88986206054688,
+        282.15802001953125,
+        538.4097290039062,
+        294.13079833984375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88986206054688,
+            282.15802001953125,
+            538.4097290039062,
+            294.13079833984375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "is increased, as the trajectory explores new conﬁgurations that have not been visited before.",
+              "bbox": [
+                71.88986206054688,
+                282.15802001953125,
+                538.4097290039062,
+                294.13079833984375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88986206054688,
+                291.1286315917969
+              ]
+            }
+          ],
+          "text": "is increased, as the trajectory explores new conﬁgurations that have not been visited before."
+        }
+      ],
+      "raw_text": "is increased, as the trajectory explores new conﬁgurations that have not been visited before."
+    },
+    {
+      "source_block_index": 11,
+      "bbox": [
+        71.88986206054688,
+        303.08984375,
+        429.0399169921875,
+        315.0626220703125
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88986206054688,
+            303.08984375,
+            429.0399169921875,
+            315.0626220703125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Clearly, the variance increases rapidly when temperature is increased.",
+              "bbox": [
+                71.88986206054688,
+                303.08984375,
+                429.0399169921875,
+                315.0626220703125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88986206054688,
+                312.0604553222656
+              ]
+            }
+          ],
+          "text": "Clearly, the variance increases rapidly when temperature is increased."
+        }
+      ],
+      "raw_text": "Clearly, the variance increases rapidly when temperature is increased."
+    },
+    {
+      "source_block_index": 12,
+      "bbox": [
+        94.34636688232422,
+        332.22210693359375,
+        230.71685791015625,
+        344.3677978515625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            94.34636688232422,
+            332.22210693359375,
+            101.01950073242188,
+            344.3677978515625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "a",
+              "bbox": [
+                94.34636688232422,
+                332.22210693359375,
+                101.01950073242188,
+                344.3677978515625
+              ],
+              "size": 10.004700660705566,
+              "font": "Verdana-Bold",
+              "flags": 20,
+              "origin": [
+                94.34636688232422,
+                342.2768249511719
+              ]
+            }
+          ],
+          "text": "a"
+        },
+        {
+          "bbox": [
+            223.72357177734375,
+            332.22210693359375,
+            230.71685791015625,
+            344.3677978515625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "b",
+              "bbox": [
+                223.72357177734375,
+                332.22210693359375,
+                230.71685791015625,
+                344.3677978515625
+              ],
+              "size": 10.004700660705566,
+              "font": "Verdana-Bold",
+              "flags": 20,
+              "origin": [
+                223.72357177734375,
+                342.2768249511719
+              ]
+            }
+          ],
+          "text": "b"
+        }
+      ],
+      "raw_text": "a\nb"
+    },
+    {
+      "source_block_index": 13,
+      "bbox": [
+        71.88984680175781,
+        513.451171875,
+        538.3568725585938,
+        524.3654174804688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            513.451171875,
+            538.3568725585938,
+            524.3654174804688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "FIG. 2. Bayesian active learning of stanene.",
+              "bbox": [
+                71.88984680175781,
+                513.451171875,
+                289.30120849609375,
+                524.3654174804688
+              ],
+              "size": 10.914227485656738,
+              "font": "CMR10",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                521.6368408203125
+              ]
+            },
+            {
+              "text": " a.",
+              "bbox": [
+                289.30120849609375,
+                513.451171875,
+                306.4812316894531,
+                524.3654174804688
+              ],
+              "size": 10.914227485656738,
+              "font": "CMBX10",
+              "flags": 20,
+              "origin": [
+                289.30120849609375,
+                521.6368408203125
+              ]
+            },
+            {
+              "text": " Pristine stanene, top view and front view.",
+              "bbox": [
+                306.4812316894531,
+                513.451171875,
+                520.3250122070312,
+                524.3654174804688
+              ],
+              "size": 10.914227485656738,
+              "font": "CMR10",
+              "flags": 4,
+              "origin": [
+                306.4812316894531,
+                521.6368408203125
+              ]
+            },
+            {
+              "text": " b.",
+              "bbox": [
+                520.3250122070312,
+                513.451171875,
+                538.3568725585938,
+                524.3654174804688
+              ],
+              "size": 10.914227485656738,
+              "font": "CMBX10",
+              "flags": 20,
+              "origin": [
+                520.3250122070312,
+                521.6368408203125
+              ]
+            }
+          ],
+          "text": "FIG. 2. Bayesian active learning of stanene. a. Pristine stanene, top view and front view. b."
+        }
+      ],
+      "raw_text": "FIG. 2. Bayesian active learning of stanene. a. Pristine stanene, top view and front view. b."
+    },
+    {
+      "source_block_index": 14,
+      "bbox": [
+        71.88984680175781,
+        535.12939453125,
+        538.407470703125,
+        546.0436401367188
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            535.12939453125,
+            538.407470703125,
+            546.0436401367188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Atomic mean square displacement (MSD) of the on-the-ﬂy training trajectory. The solid black",
+              "bbox": [
+                71.88984680175781,
+                535.12939453125,
+                538.407470703125,
+                546.0436401367188
+              ],
+              "size": 10.914227485656738,
+              "font": "CMR10",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                543.3150634765625
+              ]
+            }
+          ],
+          "text": "Atomic mean square displacement (MSD) of the on-the-ﬂy training trajectory. The solid black"
+        }
+      ],
+      "raw_text": "Atomic mean square displacement (MSD) of the on-the-ﬂy training trajectory. The solid black"
+    },
+    {
+      "source_block_index": 15,
+      "bbox": [
+        71.88984680175781,
+        556.80859375,
+        538.396484375,
+        567.7228393554688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            556.80859375,
+            538.396484375,
+            567.7228393554688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "line shows the MSD of the 32 atoms, the color blocks indicate time intervals corresponding to",
+              "bbox": [
+                71.88984680175781,
+                556.80859375,
+                538.396484375,
+                567.7228393554688
+              ],
+              "size": 10.914227485656738,
+              "font": "CMR10",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                564.9942626953125
+              ]
+            }
+          ],
+          "text": "line shows the MSD of the 32 atoms, the color blocks indicate time intervals corresponding to"
+        }
+      ],
+      "raw_text": "line shows the MSD of the 32 atoms, the color blocks indicate time intervals corresponding to"
+    },
+    {
+      "source_block_index": 16,
+      "bbox": [
+        71.88984680175781,
+        578.48779296875,
+        538.374755859375,
+        589.4020385742188
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            578.48779296875,
+            538.374755859375,
+            589.4020385742188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "diﬀerent temperatures, and the red dots represent events when DFT calculations are called as the",
+              "bbox": [
+                71.88984680175781,
+                578.48779296875,
+                538.374755859375,
+                589.4020385742188
+              ],
+              "size": 10.914227485656738,
+              "font": "CMR10",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                586.6734619140625
+              ]
+            }
+          ],
+          "text": "diﬀerent temperatures, and the red dots represent events when DFT calculations are called as the"
+        }
+      ],
+      "raw_text": "diﬀerent temperatures, and the red dots represent events when DFT calculations are called as the"
+    },
+    {
+      "source_block_index": 17,
+      "bbox": [
+        71.88984680175781,
+        600.1669921875,
+        538.41845703125,
+        611.0812377929688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            600.1669921875,
+            538.41845703125,
+            611.0812377929688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "uncertainty predictions exceed the data acquisition decision threshold and new data is added to",
+              "bbox": [
+                71.88984680175781,
+                600.1669921875,
+                538.41845703125,
+                611.0812377929688
+              ],
+              "size": 10.914227485656738,
+              "font": "CMR10",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                608.3526611328125
+              ]
+            }
+          ],
+          "text": "uncertainty predictions exceed the data acquisition decision threshold and new data is added to"
+        }
+      ],
+      "raw_text": "uncertainty predictions exceed the data acquisition decision threshold and new data is added to"
+    },
+    {
+      "source_block_index": 18,
+      "bbox": [
+        71.88984680175781,
+        621.8451538085938,
+        148.39857482910156,
+        632.7593994140625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            621.8451538085938,
+            148.39857482910156,
+            632.7593994140625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the training set.",
+              "bbox": [
+                71.88984680175781,
+                621.8451538085938,
+                148.39857482910156,
+                632.7593994140625
+              ],
+              "size": 10.914227485656738,
+              "font": "CMR10",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                630.0308227539062
+              ]
+            }
+          ],
+          "text": "the training set."
+        }
+      ],
+      "raw_text": "the training set."
+    },
+    {
+      "source_block_index": 19,
+      "bbox": [
+        86.84087371826172,
+        663.4080810546875,
+        538.4096069335938,
+        675.380859375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            86.84087371826172,
+            663.4080810546875,
+            538.4096069335938,
+            675.380859375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "In this small simulation, the stanene monolayer decomposes at 800K, where Sn atoms",
+              "bbox": [
+                86.84087371826172,
+                663.4080810546875,
+                538.4096069335938,
+                675.380859375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                86.84087371826172,
+                672.3787231445312
+              ]
+            }
+          ],
+          "text": "In this small simulation, the stanene monolayer decomposes at 800K, where Sn atoms"
+        }
+      ],
+      "raw_text": "In this small simulation, the stanene monolayer decomposes at 800K, where Sn atoms"
+    },
+    {
+      "source_block_index": 20,
+      "bbox": [
+        71.88984680175781,
+        684.3399047851562,
+        538.421630859375,
+        696.3126831054688
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            684.3399047851562,
+            538.421630859375,
+            696.3126831054688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "start moving around the simulation cell. This allows us to augment the training set with",
+              "bbox": [
+                71.88984680175781,
+                684.3399047851562,
+                538.421630859375,
+                696.3126831054688
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                693.310546875
+              ]
+            }
+          ],
+          "text": "start moving around the simulation cell. This allows us to augment the training set with"
+        }
+      ],
+      "raw_text": "start moving around the simulation cell. This allows us to augment the training set with"
+    },
+    {
+      "source_block_index": 21,
+      "bbox": [
+        71.88984680175781,
+        705.270751953125,
+        538.3976440429688,
+        717.2435302734375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            705.270751953125,
+            538.3976440429688,
+            717.2435302734375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "such disordered conﬁgurations. However, the small size of the simulation cell does not yet",
+              "bbox": [
+                71.88984680175781,
+                705.270751953125,
+                538.3976440429688,
+                717.2435302734375
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                714.2413940429688
+              ]
+            }
+          ],
+          "text": "such disordered conﬁgurations. However, the small size of the simulation cell does not yet"
+        }
+      ],
+      "raw_text": "such disordered conﬁgurations. However, the small size of the simulation cell does not yet"
+    },
+    {
+      "source_block_index": 22,
+      "bbox": [
+        71.88984680175781,
+        726.2025756835938,
+        538.4096069335938,
+        738.1753540039062
+      ],
+      "lines": [
+        {
+          "bbox": [
+            71.88984680175781,
+            726.2025756835938,
+            538.4096069335938,
+            738.1753540039062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "allow us to draw conclusions about the melting process of stanene: for this, we need a larger",
+              "bbox": [
+                71.88984680175781,
+                726.2025756835938,
+                538.4096069335938,
+                738.1753540039062
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                71.88984680175781,
+                735.1732177734375
+              ]
+            }
+          ],
+          "text": "allow us to draw conclusions about the melting process of stanene: for this, we need a larger"
+        }
+      ],
+      "raw_text": "allow us to draw conclusions about the melting process of stanene: for this, we need a larger"
+    },
+    {
+      "source_block_index": 23,
+      "bbox": [
+        296.3412780761719,
+        756.1046142578125,
+        302.20208740234375,
+        768.077392578125
+      ],
+      "lines": [
+        {
+          "bbox": [
+            296.3412780761719,
+            756.1046142578125,
+            302.20208740234375,
+            768.077392578125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "8",
+              "bbox": [
+                296.3412780761719,
+                756.1046142578125,
+                302.20208740234375,
+                768.077392578125
+              ],
+              "size": 11.960819244384766,
+              "font": "CMR12",
+              "flags": 4,
+              "origin": [
+                296.3412780761719,
+                765.0752563476562
+              ]
+            }
+          ],
+          "text": "8"
+        }
+      ],
+      "raw_text": "8"
+    }
+  ]
+}

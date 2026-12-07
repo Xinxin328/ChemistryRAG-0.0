@@ -1,0 +1,89 @@
+until the validation loss converges. Afterwards, we train the equivariant
+model towards the same validation error, which leads to identical
+errors on the unseen test set (Fig. 4d, and Supplementary Table 1).
+Since the equivariant model makes more efﬁcient use of the training
+data, it requires only
+~1/5 of the number of training steps of an
+invariant model to reach the same validation error (Supplemen-
+tary Fig. 4d).
+After training, we compare the test error distributions since
+identical mean statistics do not imply a similar distribution. We cal-
+culate per atom force errors as ϵi = jj~F
+pred
+i
+ ~F
+ref
+i
+jj2 and compare the
+resulting distribution of the invariant and the equivariant model. The
+so observed distributions are identical in nature and only differ slightly
+in height and spread without the presence of a clear trend (Supple-
+mentary Fig. 5b). In the distributions of the per-structure S force error
+Ri =
+1
+jSj
+P
+i2Sϵi, however, one ﬁnds a consistently larger spread of the
+error (Fig. 4d). Thus, the invariant model performs particularly well
+(and even better than the equivariant model) on certain conformations
+which comes at the price of worse performance for other conforma-
+tions, a fact which is invisible to per-atom errors.
+The stability coefﬁcients (Eq. (28)) are determined from six 300 ps
+MD simulations with a time step of 0.5 fs attemperatures T = 300 K and
+T = 500 K (Fig. 4d). We ﬁnd the invariant model to perform best on Ac-
+Ala3-NHMe, which is the smallest and less ﬂexible structure of the
+three under investigation where one observes a noticeable decay in
+stability for the larger temperature. Due to the increase in tempera-
+ture, conﬁgurations that have not been part of the training data are
+visited more frequently, which requires better extrapolation behavior.
+When going to ﬂexible structures such as DHA (second row Fig. 4 (d))
+the invariant model becomes unable to yield stable MD simulations. To
+exclude the possibility thatthe instabilities in the invariant case are due
+to the SO3KRATES model itself, we also trained a SCHNET model which
+yielded MD stabilities comparable to the invariant SO3KRATES model.
+Thus, directional information has effects on the learned energy
+manifold that go beyond accuracy and data efﬁciency.
+A subtle case is highlighted by the adenine-thymine complex (AT-
+AT). The MD simulations show one instability (in a total of six runs) for
+the equivariant model at 500 K, which illustrates that the stability
+improvement of an equivariant model should be considered as a
+reduction of the chance of failure rather than a guarantee for stability.
+We remark that unexpected behaviors can not be ruled out for any
+empirical model. We further observed dissociation of substructures
+(either A, T or AT) from the AT-AT complex during MD simulations
+(Supplementary Fig. 6). Such a behavior corresponds to the breaking
+of hydrogen bonds or π-π-interactions, which highlights weak inter-
+actions as a challenge for MLFFs. Interestingly, for other supra-
+molecular structures the non-covalent interactions are described
+correctly (section II F and Fig. 5a). The training data for AT-AT has been
+sampled from a 20 ps long ab-initio MD trajectory which only covers a
+small subset of all possible conformations and makes it likely to leave
+the data manifold. As a consequence, we observe an increase in the
+rate of dissociation when increasing the simulation temperature, since
+it effectively extends the space of accessible conformations per unit
+simulation time.
+Radius of gyration
+The radius of gyration (ROG) is an important observable for deter-
+mining the structural and dynamical behavior of polymers as it allows
+to gain an estimate for structural compactness of proteins58 and is
+experimentally accessible59. The timescales of structural changes are
+often between tenths or even hundreds of nanoseconds60 which
+Fig. 5 | Stable, long-timescale molecular dynamics (MD) simulations and
+extrapolation to larger bio-molecules. a Stability and speed of SO3KRATES enable
+nanosecond-long MD simulations for supra-molecular structures within a few
+hours. For the buckyball catcher, the ball stays in the catcher over the full simula-
+tion time of 20 ns, illustrating that the model successfully picks up on weak, non-
+covalent bonding. b Distribution of the radius of gyration (ROG) for Ac-Ala3-NHMe
+as a function of MD simulation time in 20 ns steps. The distribution converges after
+60–80 ns simulation time, underlining the importance of stable, but at the same
+time computationally efﬁcient, simulations. In Supplementary Fig. 8 the ROG as a
+function of simulation time is shown. c Dynamics of Ala15 obtained from a
+SO3KRATES model, trained on only 1k data points of a much smaller peptide (Ac-Ala3-
+NHMe). Analysis of the end-to-end difference shows rapid folding into helical
+structure illustrating the generalization capabilities of the learned local repre-
+sentations towards conformational changes on length-scales greatly exceeding
+the training data (dashed gray line).
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+7

@@ -1,0 +1,143 @@
+procedure can be applied to a range of non-functionalized
+branched aldehydes. Linear oleﬁns with no directing groups from
+1-hexene to 1-nonene and but-3-en-1-ylbenzene underwent
+hydroformylation at 100 °C, 35 bar under neat conditions and
+Co2CO8 (1.5 mol%) with high conversions and up to 90% bran-
+ched selectivity in 17 h (Table 3). The comparison of the results in
+terms of selectivity with the homogeneous system is staggering.
+We observed in all cases an increase in branched selectivity—
+often between 30 and 40% increase—by simply adding a MOF to
+the reaction mixture showing that this protocol is ﬂexible starting
+from oleﬁns with no directing groups.
+Using microporous materials to achieve high selectivity. By
+combining experiments, classical, quantum and kinetic simulations,
+the research shown here demonstrates the importance of micro-
+pores to push the kinetic limits and to drive the Co-catalysed
+hydroformylation of oleﬁns without directing groups to exceptional
+branched selectivity with good substrate scope. The micropores and
+the chemical ﬂexibility of MOFs create a unique combination that
+can be exploited to tuning the concentration of the species within
+the pores, which basically act as microporous reactors. The easy
+reaction protocol, which consists in simply adding a MOF to a
+homogeneously catalysed reaction, should not be overlooked.
+One of the most important consequence of this work is that the
+methodology can be used to predict the effect of microporous co-
+catalysts to increase selectivity in any homogeneous or hetero-
+geneous catalytic reaction. The requirement is that the kinetic data
+for the different products of the reaction is known and that the
+order in (at least) one of the reactants is not the same for different
+products. One can choose the microporous material that has the
+best chances of increasing selectivity (a) by appropriately selecting
+the ones that can adsorb the catalyst while being inert under
+reaction conditions and (b) by using simulations to determine how
+the microporous materials can change the local concentration of the
+selectivity-determining reactant(s) within the micropores. It is
+therefore an extremely powerful tool for the design of selective
+catalytic heterogeneous processes in the ﬁne chemical industry.
+Methods
+Synthesis of MOFs. Detailed experimental methods can be found in the Supple-
+mentary Information. MixUMCM-1-NH2 (28%) was synthesized according to a
+published procedure10. MOF-74(Zn) was synthesized according to the following
+procedure: in a 20 mL microwave tube, 2,5-dihydroxyterephthalic acid (200 mg;
+1.01 mmol) and Zn(acac)2⋅H2O (568 mg; 2.02 mmol) were dissolved in dimethyl-
+formamide (DMF) (19 mL) and H2O (1 mL) to give a yellow solution. The reaction
+mixture was stirred at 130 °C for 60 min in a Biotage Initiator+ microwave oven.
+The solid of the reaction mixture was ﬁltered by membrane ﬁlter, washed with
+DMF, H2O and EtOH and dried in a vacuum oven. Yield: 388 mg (81%).
+General hydroformylation procedure. Detailed experimental methods can be
+found in the Supplementary Information. Co2(CO)8 (1.5 mol%) was dissolved in
+the oleﬁn (500 µL), and the solution was added to the MOF in a 1 mL crimp vial.
+The vial was placed into a 50 mL Premex® autoclave and purged with Ar several
+times. Syngas pressure (CO:H2 1:1, 30 bar) was applied and the autoclaves heated at
+100 °C for 17 h. The autoclave was allowed to cool down to room temperature
+before the pressure was released slowly over 15 min. The autoclave was ﬂushed
+with nitrogen before it was opened to remove additional syngas for safety reasons.
+B/L and conversion were calculated using gas chromatography with ﬂame ioni-
+zation detector (GC-FID) with p-cymene as external standard. Oxo products yield
+was calculated by combining the mass of the raw product after reaction and the
+purity determined by GC-FID.
+Molecular simulations. Detailed procedures for molecular simulations can be found
+in the Supplementary Information. DFT calculations were performed using the CP2K
+package56 and adopting the PBEsol functional57. Partial charges for the classical
+simulation have been computed using the REPEAT scheme58. The RASPA software59
+was used for Monte Carlo simulations, employing the DREIDING force ﬁeld45
+(extended with UFF [Universal force ﬁeld] parameters47 for Mg, Co, Ni and Mg) as
+dispersion parameters of the MOFs’ atoms. TraPPE force ﬁeld48,49 was used to model
+the molecules, ﬁtting from ab initio the missing parameters for the branched alde-
+hydes. The pore volume of the frameworks has been computed using the software
+Zeo++60.
+Kinetic analysis. The kinetic analysis was based on the empirical rate of forma-
+tions of the branched and the linear aldehydes reported elsewhere30. The con-
+centrations of 1-hexene, CO and H2 within the pores of the MOFs were calculated
+Table 3 Substrate scope of the Co-catalysed hydroformylation of oleﬁns without directing groups with MOF additives and
+comparison with the homogeneously catalysed reactiona,b.
+R
+CO
+H2
+[Co2(CO)8]
+(1.5 mol%)
+MOF
+30 bar
+17 h
+R
+CHO
+R1
+CHO
+R2
+CHO
+R
+CHO
+1
+2
+3
+Branched (B)
+Linear (L)
+Entry
+Oleﬁn
+MixUMCM-1-NH2 (28%)a,c
+B/L|Conv. (%)
+[Oxo yield (%)]
+MOF-74(Zn)a,d
+B/L|Conv. (%)
+[Oxo yield (%)]
+No MOFa
+B/L|Conv. (%)
+[Oxo yield (%)]
+1
+83/17|75 [60]
+90/10|85 [70]
+61/39|99 [95]
+2
+79/21|62 [55]
+89/11|86 [75]
+52/48|97 [95]
+3
+84/16|84 [80]
+86/14|81 [75]
+54/46|97 [95]
+4
+77/23|80 [75]
+83/17|71 [65]
+61/38|>99 [95]
+5
+70/30|15 [10]j
+81/19|49 [40]k
+60/40|58 [50]l
+aConv. = oleﬁns conversion; Oxo yield = yield of oxo products. B/L and conversion were calculated using GC-FID with p-cymene as external standard. Oxo products yield was calculated by combining the
+mass of the raw product after reaction and the purity determined by GC-FID (see Supplementary Information). The oxo products were identiﬁed as aldehydes (Supplementary Table 10) and aldol
+condensation products.
+bCo2(CO)8 (1.5 mol%) were dissolved in oleﬁn (500 µL) and the MOF was added. The mixture was brought to 30 bar and then heated to 100 °C for 17 h.
+cmolMOF/molCo = 0.4.
+dmolMOF/molCo = 3.3.
+e1:2:3 ratio (homogeneous and MixUMCM-1-NH2) = 3:1:0. 1:2 ratio (MOF-74(Zn)) = 2:1:0.
+f1:2:3 ratio = 7:2:1.
+g1:2:3 ratio = 7:2:1.
+h1:2:3 ratio = 6:2:2.
+i1:2:3 ratio = 7:1.5:1.5.
+jEleven per cent of hydrogenated oleﬁn was detected by GC-FID and GC-MS.
+kTen per cent of hydrogenated oleﬁn was detected by GC-FID and GC-MS.
+lFive per cent of hydrogenated oleﬁn was detected by GC-FID and GC-MS.
+ARTICLE
+NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-020-14828-6
+6
+NATURE COMMUNICATIONS |  (2020) 11:1059 | https://doi.org/10.1038/s41467-020-14828-6 | www.nature.com/naturecommunications

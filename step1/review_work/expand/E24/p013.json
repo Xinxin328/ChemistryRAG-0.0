@@ -1,0 +1,111 @@
+{
+ "page": {
+  "doc_id": "doc_f893717d17f7",
+  "pdf_page": 13,
+  "image": "step1/corpus_v1/review_images/doc_f893717d17f7-p013.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000(ro=0, y49.1-121.5)、b001(ro=1, y124.0-421.4)、b002(ro=2, y434.1-742.7) 的 x 为 39.7-294.9；右栏 b003(ro=3, y48.9-185.8)、b004(ro=4, y198.6-485.6)、b005(ro=5, y498.4-592.7)、b006(ro=6, y605.5-635.6)、b007(ro=7, y646.8-742.7) 的 x 为 306.1-561.4；ro 0-7 与栏内 y 递增一致",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 接续 p012 b005 页末 'R219 and R255 were kept protonated in the MD simulations,' 句",
+   "b002 末 'AP reaction solution (10 mM p-' 与 b003 首 'nitrophenyl phosphate (p-NPP)' 跨栏连续",
+   "b007 末词 'The' 后句子未完，续 p014",
+   "b006 'Reporting summary' 为出版方说明，按 back_matter 排除",
+   "b007 为 Data availability 声明，含 EMPIAR/EMDB/PDB 登录号"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [
+   {"software": "VMD plugins", "version": "1.9.2", "segment_id": "doc_f893717d17f7:p013:b001", "quote": "the VMD plugins74 (version 1.9.2)"},
+   {"software": "NAMD", "version": "2.13", "segment_id": "doc_f893717d17f7:p013:b001", "quote": "NAMD86 (version 2.13)"},
+   {"software": "Prism", "version": "10", "segment_id": "doc_f893717d17f7:p013:b003", "quote": "in the Prism 10 tool"},
+   {"software": "GraphPad Prism", "version": "10.1.0", "segment_id": "doc_f893717d17f7:p013:b005", "quote": "GraphPad Prism 10 (Ver 10.1.0) software"}
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "data", "pointer": "EMPIAR-12493 (DOI 10.6019/EMPIAR-12493)", "segment_id": "doc_f893717d17f7:p013:b007"},
+   {"kind": "data", "pointer": "EMD-39003", "segment_id": "doc_f893717d17f7:p013:b007"},
+   {"kind": "data", "pointer": "EMD-39004", "segment_id": "doc_f893717d17f7:p013:b007"},
+   {"kind": "data", "pointer": "PDB 8Y6W", "segment_id": "doc_f893717d17f7:p013:b007"},
+   {"kind": "data", "pointer": "PDB 8Y6Y", "segment_id": "doc_f893717d17f7:p013:b007"}
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f893717d17f7:p013:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "左栏首块，逐字含 'protonation probabilities were 40% and 28-31%'、'D55, D269, E68, E166, and E182; deprotonated K79'、'K652.60'；残基编号 K65^2.60 上标压平，句末 'The calculated protonation probability of K652.60' 在 b001 续 'was 35%'。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p013:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["ligature_or_spacing", "superscript_citation_merged", "sub_superscript_flattened", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "左栏正文，逐字含 '35% for the pose1-bound structure and 95% for the pose2-bound'、'269 POPC molecules using CHARMM-GUI85'、'23,660-23,662 TIP3P water models'、'44 sodium and 60-61 chloride ions'、'VMD plugins74 (version 1.9.2)'、'NAMD86 (version 2.13)'、'500 ns at 300 K and 1 bar'、'1.5 fs'；引文号 74/85-88 粘在词末，K652.60 上标压平，'269 / POPC / molecules / using...' 一行被拆成词间空格。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p013:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "sub_superscript_flattened", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "左栏末块，逐字含 'TGFα shedding assay89'、'2 × 105 cells/mL'、'10 μL of 1 mg/mL polyethylenimine Max'、'400 ng ssHA-Flag-FFA receptor'、'200 ng of Gαq/i1'、'MKTIIALSYIFCLVFADYKDDDDKGGSGGGGSGGSSSGGG'、'12 mL'、'90 μL'、'80 µL'；细胞密度上标 5、CO2 下标 2 压平，引文号 89 粘在词末，'glu-tamine'、'com-bining' 保留行末连字符。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p013:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏首块，逐字含 'nitrophenyl phosphate (p-NPP)'、'120 mM Tris-HCl (pH 9.5)'、'10 mM MgCl2'、'405 nm'、'SpectraMax340PC384, Molecular Devices'、'Prism 10 tool'、'Span (= Top - Bottom)'、'pEC50'；MgCl2 与 pEC50 下标压平，'tem-perature' 保留行末连字符。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p013:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏正文，逐字含 'flow cytometry90'、'0.53 mM EDTA'、'Clone 1E6, FujiFilm Wako Pure Chemicals, cat. no. 012-22384'、'Alexa Fluor 488 (Thermo Fisher Scientific, cat. no. A11001'、'40-μm filter'、'488 nm laser (Sony)'、'FlowJo software'、'gain value of 1.7'、'~ 20,000 cells'；引文号 90 粘在词末，'sec-ondary'、'fluorescent' 行内断词保留连字符。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p013:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏正文，逐字含 'Statistical analysis'、'GraphPad Prism 10 (Ver 10.1.0) software (GraphPad)'、'one-way ANOVA followed by the Dun-nett's test'；'Dun-nett's' 为行末连字符，正文无数字缺损。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p013:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Reporting summary / Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article.'，是出版方的报告摘要指向说明，不含研究知识内容；b006 y605.5-635.6 仅两行，位于 Statistical analysis 与 Data availability 之间。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p013:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "数据可用性声明，逐字含 'EMPIAR-12493 [10.6019/EMPIAR-12493]'、'EMD-39003 and EMD-39004'、'PDB under accessions: 8Y6W and 8Y6Y'；'den-sity'、'depos-ited' 保留行末连字符，末词 'The' 后句子续 p014。"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+that both MRSE embeddings preserve well the original
+coordinates of the MB system. In other words, the embeddings
+maintain the normalized distances between points. We analyze
+this aspect in a detailed manner for a high-dimensional set of
+features in Section 4.2.
+4.2. Alanine Dipeptide. Next, we consider alanine
+dipeptide in vacuum, a small system often used to benchmark
+free energy and enhanced sampling methods. The free energy
+landscape of the system is described by the backbone (Φ, Ψ)
+dihedral angles. Generally, the (Φ, Ψ) angles are taken as CVs
+for biasing, as we do here to generate the training data set.
+However, for this particular setup in vacuum, it is suﬃcient to
+bias Φ to drive the sampling between states as Ψ is a fast CV
+compared to Φ. We can see in Figure 6 that three metastable
+states characterize the FES. The C7eq and C5 states are separated
+only by a small barrier of around 1−2 kBT, so transitions
+between these two states are frequent. The C7ax state lies higher
+in free energy (i.e., is less probable to sample) and is separated by
+a high barrier of around 14 kBT from the other two states; so
+transitions from C7eq/C5 to C7ax are rare.
+For the MRSE embeddings, we do not use the (Φ, Ψ) angles
+as input features, but rather a set of 21 heavy atom pairwise
+distances that we impartially select as described in Section 3.1.2.
+Using only the pairwise distances as input features makes the
+exercise of learning CVs more challenging as the Φ and Ψ angles
+cannot be represented as linear combinations of the interatomic
+distances. We can assess the quality of our results by examining
+how well the MRSE embeddings preserve the topography of the
+FES on local and global scales. However, before presenting the
+MRSE embeddings, let us consider the landmark selection,
+which we ﬁnd crucial to our protocol to construct embeddings
+accurately.
+As discussed in Section 2.3, we need to have a landmark
+selection scheme that takes into account the weights of the
+conﬁgurations and gives a balanced selection that ideally is close
+to the equilibrium distribution but represents all metastable
+states of the system, also the higher-lying ones. We devise for this
+task a method called weight-tempered random sampling. This
+method has a tempering parameter α that allows us to
+interpolate between an equilibrium and a biased representation
+of landmarks (see eq 17).
+The eﬀect of the tempering parameter α on the landmark
+feature distribution Pα(x) will depend on the correlation of the
+features with the biased CVs. The correlation will vary greatly,
+also within the selected feature set. In Figure 7, we show the
+marginal distributions for two examples from the feature set. For
+a feature correlated with the biased CVs, the biasing enhances
+the ﬂuctuations, and we observe a signiﬁcant diﬀerence between
+the equilibrium distribution and the biased one, as expected. In
+this case, the eﬀect of introducing α is to interpolate between
+these two limits. On the other hand, for a feature not correlated
+to the biased CVs, the equilibrium and biased distribution are
+almost the same, and α does not aﬀect the distribution of this
+feature.
+In Figure 8, we show the results from the landmark selection
+for one of the WT-MetaD simulations (γ = 5). In the top row, we
+show how the selected landmarks are distributed in the CV
+Figure 4. Results for the Müller-Brown potential. FESs for MRSE embeddings obtained from the WT-MetaD simulation (γ = 5). We show MRSE
+embeddings obtained with (b) and without (c) incorporating weights into the training via a reweighted feature pairwise probability distribution (see eq
+9). The units for the MRSE embeddings are arbitrary and only shown as a visual guide. To facilitate comparison, we post-process the MRSE
+embeddings using the Procrustes algorithm to ﬁnd an optimal rotation that best aligns with the original coordinates x and y; see text.
+Figure 5. Results for the Müller-Brown potential. We show how the
+MRSE embeddings map the coordinates x and y by plotting the
+normalized coordinates x and y versus the normalized MRSE CVs. The
+MRSE embeddings are trained using data from a WT-MetaD
+simulation with γ = 5, and obtained with (red) and without (blue)
+incorporating weights into the training via a reweighted feature pairwise
+probability distribution (see eq 9). To facilitate comparison, we post-
+process the MRSE embeddings using the Procrustes algorithm to ﬁnd
+an optimal rotation that best aligns with the original coordinates x and
+y; see text.
+Figure 6. Results for alanine dipeptide in vacuum at 300 K. (a) Free
+energy landscape F(Φ, Ψ) from the PT simulation. The metastable
+states C7eq, C5, and C7ax are shown. (b) Molecular structure of alanine
+dipeptide with the dihedral angles Φ and Ψ indicated.
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6293

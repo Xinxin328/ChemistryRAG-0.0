@@ -1,0 +1,110 @@
+{
+ "page": {
+  "doc_id": "doc_db88ead959ff",
+  "pdf_page": 2,
+  "image": "step1/corpus_v1/review_images/doc_db88ead959ff-p002.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 为 11.0pt 宽、40.8pt 高的窄高块（43.6-54.6, 45.5-86.3）；b001 bbox 横向 43.6-291.7（宽 248.1pt）纵向 50.3-739.7，占满左栏；b002/b003/b004 起点 x=303.6、右界 551.7，依次纵列 y=48.2-101.7、117.7-504.4、520.5-739.7；ro 0-4 与先左栏后右栏的顺序一致",
+  "reading_order_ok": true,
+  "page_findings": [
+   "左栏首段的首词被拆开：drop cap 'I' 单独成 b000，b001 文本以 'n the last decades' 起句，'In' 的首字母不在 b001 中。",
+   "b001 不含独立公式块，但行内含 'zT ¼ σS2T / κ'（¼ 为 '=' 的字形替换）与把 κ 压平为 k 的写法；两种替换在整个段落都可辨析。",
+   "b003 行内耦合矩阵记号 'hψkj∂qVjψkþqi' 含未登记的括号/竖线字形替换（h、j），整段按 math_glyph_unresolved 处理。",
+   "b004 末尾 'tight-' 为跨页断词，续文在下一页。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "zT = σS2T/κ (inline in b001)",
+    "segments": [
+     "doc_db88ead959ff:p002:b001"
+    ],
+    "defects": [],
+    "note": "行内公式，'¼' 由 '=' 替换、'κ' 压平为 k；映射在句内（'k, the thermal conductivity'）可辨，未按独立公式段处理。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "math_glyph",
+    "segments": [
+     "doc_db88ead959ff:p002:b003"
+    ],
+    "finding": "行内耦合矩阵 'hψkj∂qVjψkþqi' 中 h、j 为未登记字形（应为尖括号与竖线），þ=+ 已登记；文本无法还原该矩阵。"
+   },
+   {
+    "kind": "drop_cap_split",
+    "segments": [
+     "doc_db88ead959ff:p002:b000",
+     "doc_db88ead959ff:p002:b001"
+    ],
+    "finding": "左栏首段首字母 'I' 被抽成独立段落，正文以 'n the last decades' 起句，段落首词不完整。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_db88ead959ff:p002:b000",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 只有单个字母 'I'，bbox 宽 11.0pt、高 40.8pt（43.6-54.6, 45.5-86.3），位于左栏首行，是首段 drop cap；单独成段无索引价值，其后续文本在 b001。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p002:b001",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [
+    "glyph_map:¼=="
+   ],
+   "table_ref": null,
+   "basis": "段首为 'n the last decades there have been growing efforts'，首词 'In' 的字母 I 被拆到 b000，block 文本缺首字母；其余如 'InSb1'、'topological Dirac semimetals3–5'、'~1 eV' 一类数值与单位完整；bbox 43.6-291.7 覆盖整左栏。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "承接左栏末句 'we'，文本 'employ the Wannier interpolation scheme for EPI23' 中间无缺字，引文号 23 粘在 EPI 上属上标合并；bbox 303.6-551.7、y=48.2-101.7 为右栏顶部，位于 b003 之上。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p002:b003",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "含行内耦合矩阵 'hψkj∂qVjψkþqi'，其中 h 应为左尖括号、j 应为竖线，二者不在已登记字形映射（ð=(、Þ=)、¼==、þ=+）内，符号结构无法复原；其余如 'acoustic deformation potentials (~1 eV)'、'optical ones (~4 eV)' 可读，bbox y=117.7-504.4 为右栏中段。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p002:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "段落自 'Crystal orbital analysis.' 至 'based on a tight-' 连续可读，引文号并入如 'Bardeen and Shockley26'；末行 'tight-' 为跨页断词，续文在下一页；bbox 303.6-551.7、y=520.5-739.7 为右栏底部。"
+  }
+ ]
+}

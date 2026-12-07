@@ -1,0 +1,95 @@
+is in line, albeit somewhat lower than, previously published estimates
+for the upper bound of the linear regime, 0.03 to 0.07 V Å−1 17,51. At
+larger ﬁeld strengths, the dielectric response becomes weaker, indi-
+cating that the non-linear regime is reached. At 0.2057 V Å−1, a strong
+orientational alignment along the ﬁeld direction is observed, 〈Θ〉= 20∘.
+Notice that at these high ﬁeld strengths, the PNNP still predicts rea-
+sonably accurate forces (see Fig. 1D, E) despite the absence of elec-
+tronic polarization terms and any ﬁeld-dependent training data. At
+0.4114 V Å−1, we observe water splitting into a proton and a hydroxide
+ion, in line with previous reports that chemical bond activation occurs
+at these ﬁeld strengths7. Here, one could train the c-NNP further to
+include proton and hydroxide species, and thereby test even larger
+ﬁeld strengths. However, an accurate description of these species
+would require explicit inclusion of nuclear quantum effects52,53, which
+is beyond the scope of this work. Instead, an additional set of simula-
+tions is run where the ﬁeld strength is reversed from the value at the
+end of the linear regime, 0.0154 V Å−1, down to 0 in increments of
+0.0026 V Å−1. That sweep is detailed in Supplementary Fig. S2. We
+obtained very similar mean orientations and dipole moment as for the
+forward sweep, demonstrating that the sample can be reversibly
+polarized and depolarised.
+Dielectric constant
+The time series of dipole moments shown in Fig. 3C are time-averaged
+for each applied electric ﬁeld strength to obtain the mean of the
+polarization (Eq. (6)) along the ﬁeld direction, 〈Pz〉, as a function of the
+ﬁeld strength. The results are shown in Fig. 4 for the forward and
+backward sweeps (data in blue and red, respectively). The data points
+in the linear regime are shown magniﬁed in the inset of Fig. 4. They are
+ﬁt to straight lines, and the slopes used to obtain the static dielectric
+constant, ϵr, according to Eq. (7),
+ϵr = 1 + 1
+ϵ0
+∂hPzi
+∂Ez
+,
+ð7Þ
+where ϵ0 is the vacuum permittivity. We obtain values ϵr = 77.9 ± 2.7
+(R2 = 0.99), 80.6 ± 2.7 (R2 = 0.96) for forward and backward sweep and
+ϵr = 79.3 ± 2.2 (R2 = 0.99, data in green) from a linear ﬁt to the weighted
+average data for forward and backward sweep, in agreement with the
+experimental value of ϵr = 78.454. Similar values would be obtained
+using only one data point due to the robust linear correlation.
+Remarkably, the dielectric constant was converged after only about
+175ps of simulation time per applied electric ﬁeld (see Supplementary
+Fig. S3), similar to what was previously reported for classical MD
+simulations employing ﬁnite ﬁeld Hamiltonians13. This is an order of
+magnitude less simulation time than what is required to calculate the
+dielectric constant from the ﬂuctuations of the polarization13,55–57,
+ϵr = ϵ1 +
+1
+3ϵ0kBVT
+hM2i  hMi2
+
+
+,
+ð8Þ
+Ez
+Ez
+t=0ps
+t=40ps
+Ez
+Fig. 2 | Electric ﬁeld-induced orientational relaxation of liquid water. The
+change in the average orientation of the water molecules deﬁned by 〈Θ〉is shown
+for the Perturbed Neural Network Potential molecular dynamics (PNNP MD) (blue
+circles), and ab initio molecular dynamics (AIMD) (red circles) after an electric ﬁeld
+along the z-direction with ﬁeld strength Ez = 0.0257 V Å−1 is switched on at t = 0.
+The angle Θ is deﬁned for each water molecule as the angle between the bisector of
+the two intramolecular OH bond vectors and the applied electric ﬁeld vector, as
+illustrated in the inset at the top right corner. The average, 〈Θ〉, is obtained by
+averaging Θ overall water molecules in a given conﬁguration. The shaded areas
+indicate the standard deviations obtained from 20 independent trajectories. The
+data are ﬁt to exponential decay functions (solid lines). The insets show a snapshot
+of an equilibrated water sample at t = 0, where 〈Θ〉≈90∘corresponds to randomly
+orientated water molecules, and a snapshot att = 40 ps, where the water molecules
+are polarised at an average angle of about 60∘. Source data are provided in the
+Source Data ﬁles.
+Fig. 3 | Electric ﬁeld sweep for liquid water. The applied electric ﬁeld along the z-
+direction, Ez, the average angle 〈Θ〉measuring the orientation of water dipoles
+along the z-axis (as deﬁned in Fig. 2) and the dipole moment of the simulation cell
+along the z-direction, Mz, are shown in panels (A–C), respectively, as a function of
+the simulation time. The vertical dashed line indicates the upper limit of the linear
+response regime at 0.0154 V Å−1. It was determined from the data shown in Fig. 4 as
+the threshold above which the polarization versus electric ﬁeld response starts to
+deviate from linearity. Perturbed Neural Network Potential molecular dynamics
+(PNNP MD) simulations were carried out for 200 ps at each ﬁeld strength until the
+end of the linear regime was reached and for 100 ps at each ﬁeld strength in the
+non-linear regime. A change in colour indicates a step change in the electric ﬁeld
+strength. Mz was obtained by integration of the Atomic Polar Tensor Neural Net-
+work (APTNN) prediction of the time derivative of the dipole moment according to
+Eq. (5), as explained in the main text. Source data are provided in the Source
+Data ﬁles.
+Article
+https://doi.org/10.1038/s41467-024-52491-3
+Nature Communications|   (2024) 15:8192 
+5

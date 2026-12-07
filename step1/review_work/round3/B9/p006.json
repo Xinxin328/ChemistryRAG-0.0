@@ -1,0 +1,67 @@
+{
+ "page": {
+  "doc_id": "doc_8e13fbc56035",
+  "pdf_page": 6,
+  "image": "step1/pilot_v3/review_images/doc_8e13fbc56035-p006.png",
+  "printed_page": 6,
+  "layout": "two_column",
+  "visual_anchor": "Fig. 4 PFP-vs-DFT parity scatter with dashed diagonal at bottom left; Fig. 5 top right with (a) blue bar chart of activation-energy ratio for 11 promoter elements (V bar clearly lowest) and (b) 3D render of pink Co spheres with gray/red CO adsorbate",
+  "reading_order_ok": true,
+  "page_findings": [
+   "The Miller index Co(11-21), printed with an overbar on the 2, appears as control char 0x01 in b001, b002 and b015, and as '--' in the bold title of b015. The negative-index sign is unreadable in text, so all three segments are held.",
+   "b001 also flattens the superscript exponent in '(1 Å = 10^-10 m)' to '10−10'; the U+2212 minus is kept but the exponent is no longer marked.",
+   "Fig. 4 internal text (ticks, reversed rotated y-axis title 'PFP [eV]' split into single chars, x-axis title) is labelled body_candidate; all excluded as figure_text. Fig. 5 internal text is not segmented.",
+   "b003 begins with the section heading 'Discussion' merged into the paragraph."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p006-01.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p006-02.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p006-03.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p006-04.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p006-05.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p006-06.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "sign_or_symbol_lost",
+    "segments": ["doc_8e13fbc56035:p006:b001", "doc_8e13fbc56035:p006:b002", "doc_8e13fbc56035:p006:b015"],
+    "finding": "Miller index printed as Co(11, 2 with overbar, 1) for the step surface; the text has control char 0x01 in place of the barred 2 (b001, b002, b015 body) and '--' in the bold caption title of b015. The negative index is not recoverable from the text."
+   },
+   {
+    "kind": "exponent_lost",
+    "segments": ["doc_8e13fbc56035:p006:b001"],
+    "finding": "'(1 Å = 10^-10 m)' printed with superscript -10; the text gives '10−10 m', which reads as a subtraction."
+   },
+   {
+    "kind": "role_error",
+    "segments": ["doc_8e13fbc56035:p006:b004", "doc_8e13fbc56035:p006:b005", "doc_8e13fbc56035:p006:b006", "doc_8e13fbc56035:p006:b007", "doc_8e13fbc56035:p006:b008", "doc_8e13fbc56035:p006:b009", "doc_8e13fbc56035:p006:b010", "doc_8e13fbc56035:p006:b011", "doc_8e13fbc56035:p006:b012", "doc_8e13fbc56035:p006:b013"],
+    "finding": "Fig. 4 axis ticks and axis titles are labelled body_candidate; they are figure text."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "Supplementary Note 11 (correspondence between results and PFP dataset); Supplementary Note 12 (reproduction with OC20 DimeNet++); Supplementary Note 6 (PFP vs DFT calculation time)", "segment_id": "doc_8e13fbc56035:p006:b003"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_8e13fbc56035:p006:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "superscript_citation_merged", "line_end_hyphen_retained"], "table_ref": null, "basis": "Continuation sentence matches crop: 'CuAu3, 440–480 K; CuAu, 670–700 K; Cu3Au, 660–670 K44'. En dashes and the citation 44 glued to K are kept."},
+  {"segment_id": "doc_8e13fbc56035:p006:b001", "decision": "hold", "content_kind": "body_text", "defects": ["math_glyph_unresolved", "sign_or_symbol_lost", "exponent_lost"], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "ligature_or_spacing"], "table_ref": null, "basis": "Most of the FT-catalyst text matches crop ('45 Co atoms with 5 atomic layers', '10 Å', '0.05 eV/Å', '14 images', r = 0.98, MAE '0.097 eV'). But Co(11-21) (overbarred 2) has control char 0x01 in place of the barred 2, and '10^-10 m' is flattened to '10−10 m'."},
+  {"segment_id": "doc_8e13fbc56035:p006:b010", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 4 y-axis tick '2.5'."},
+  {"segment_id": "doc_8e13fbc56035:p006:b009", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 4 y-axis tick '2'."},
+  {"segment_id": "doc_8e13fbc56035:p006:b008", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 4 y-axis tick '1.5'."},
+  {"segment_id": "doc_8e13fbc56035:p006:b012", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 4 rotated y-axis title 'PFP [eV]', extracted reversed one character per line."},
+  {"segment_id": "doc_8e13fbc56035:p006:b007", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 4 y-axis tick '1'."},
+  {"segment_id": "doc_8e13fbc56035:p006:b006", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 4 y-axis tick '0.5'."},
+  {"segment_id": "doc_8e13fbc56035:p006:b005", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 4 y-axis tick '0'."},
+  {"segment_id": "doc_8e13fbc56035:p006:b004", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 4 y-axis tick '-0.5' (minus visible on crop)."},
+  {"segment_id": "doc_8e13fbc56035:p006:b011", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 4 x-axis ticks '-0.5' to '2.5'."},
+  {"segment_id": "doc_8e13fbc56035:p006:b013", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 4 x-axis title 'DFT [eV]'."},
+  {"segment_id": "doc_8e13fbc56035:p006:b014", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 4 caption matches crop: 'Comparison of the activation energies of methanation reactions of synthesis gas on Co(0001)'; ordinate PFP, abscissa DFT, zero-point energy corrections included."},
+  {"segment_id": "doc_8e13fbc56035:p006:b015", "decision": "hold", "content_kind": "caption", "defects": ["math_glyph_unresolved", "sign_or_symbol_lost"], "caveats": [], "table_ref": null, "basis": "Fig. 5 caption text otherwise matches crop (atom colour key Co pink, O red, C small gray, V big gray). But the overbarred Miller index Co(11-21) is 'Co(11--21)' in the title and control char 0x01 in panel b."},
+  {"segment_id": "doc_8e13fbc56035:p006:b002", "decision": "hold", "content_kind": "body_text", "defects": ["math_glyph_unresolved", "sign_or_symbol_lost"], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "Promoter paragraph otherwise matches crop (11 elements Ag ... Zn, '(~40%)' reduction with V, 'literature49,50'). But 'Co(11<0x01>21)' replaces the overbarred 2 with a control char."},
+  {"segment_id": "doc_8e13fbc56035:p006:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "reading_order_page_level"], "table_ref": null, "basis": "'Discussion' heading plus paragraph match crop: '45 elements', 'OC20 DimeNet++ model', Supplementary Notes 11, 12 and 6. The heading is merged into the body block; text continues on p7."}
+ ]
+}

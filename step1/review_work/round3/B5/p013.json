@@ -1,0 +1,94 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 13,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p013.png",
+  "printed_page": 13,
+  "layout": "two_column",
+  "visual_anchor": "Left column top: three-line end of Data availability, then bold 'Code availability' heading with blue GitHub and Zenodo links, then bold 'References' heading starting the numbered list 1-19; right column holds references 20-40.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 is the end of the Data availability statement begun on PDF 12 (b020); judged body_text.",
+   "b001 is the Code availability statement (heading merged into body); judged body_text.",
+   "References 1-40 are in two large segments b002 (heading + 1-19) and b003 (20-40); excluded as references.",
+   "Running header/footer not segmented on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p013-01.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "heading_merged",
+    "segments": [
+     "doc_f5e538c35463:p013:b001"
+    ],
+    "finding": "Heading 'Code availability' glued to the first line of the code availability body segment."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Source data provided with this paper; other source data from the corresponding author upon request",
+    "segment_id": "doc_f5e538c35463:p013:b000"
+   },
+   {
+    "kind": "code",
+    "pointer": "GitHub, https://github.com/philpreikschas/operando-ir",
+    "segment_id": "doc_f5e538c35463:p013:b001"
+   },
+   {
+    "kind": "code",
+    "pointer": "Zenodo, https://doi.org/10.5281/zenodo.10818472",
+    "segment_id": "doc_f5e538c35463:p013:b001"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p013:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "End of Data availability (continued from p12); 'All other relevant source data are available from the corresponding author upon request. Source data are provided with this paper.' matches crop."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p013:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Code availability; verified GitHub URL philpreikschas/operando-ir and Zenodo doi 10.5281/zenodo.10818472 against crop; citation 64 glued; DOI split at a slash by a line break."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p013:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'References' heading and bibliography entries 1-19, left column."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p013:b003",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bibliography entries 20-40, right column."
+  }
+ ]
+}

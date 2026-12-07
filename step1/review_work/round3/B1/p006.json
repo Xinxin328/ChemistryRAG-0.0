@@ -1,0 +1,299 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 6,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p006.png",
+  "printed_page": 6,
+  "layout": "single_column",
+  "visual_anchor": "Full-width text; bold subsection heading 'Case Study: 2D to 3D Transformation of Stanene' in lower third after a gap; inline italic N with subscript T in paragraph 1",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Inline symbol N_T flattened to 'NT' in b011 (unambiguous).",
+   "Printed page number '6' has no segment."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p006-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p006-02.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p006:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'As mentioned above, GP regression cost scales linearly...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'the prediction of forces and uncertainties...BAL algorithm' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'keeps adding data to the training set...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'The MGP approach is an essentially exact mapping...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '...to a low-dimensional spline' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'model. This approach has the ability...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'also GP's internal uncertainty without loss of accuracy...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'workflow as depicted in Fig.1...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'GP model is updated. Atomic forces...produced by MGP,' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '...by orders of magnitude.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'We stress that not only is the MGP BFF faster...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "300 dpi crop shows italic N with subscript T; text 'NT' is the flattened form, otherwise matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'in complex systems with multiple atomic and molecular species...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'training configurations are needed.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'In addition, fast evaluation of forces...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '...hierarchical scheme,' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'i.e. for different system sizes...First, a small' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'system size is used to train the BFF...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'on a larger system size, where DFT calculations...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'frequently, in order to capture...defects' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'that are automatically identified as high uncertainty...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'3rd power of the number of electrons' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'system, so it is efficient to perform most of the training...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 're-training on fewer large-scale structures...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'to overcome finite size effects...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'system sizes, such as phase transformations.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b026",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Subsection heading 'Case Study: 2D to 3D Transformation of Stanene' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'To illustrate our method...(Fig.1) to study the' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '...slightly buckled honeycomb lattice of tin.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p006:b029",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'This structure has received much attention...' matches; continues on next page."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+Therefore, the MGP prediction of the variance is given by
+ˆv(n,n′)
+s,t
+(p, q) := δnn′˜k(n)
+α,α(p, q) −ˆφ(n)
+s (p)⊤( ¯V(n)
+s )⊤¯V(n′)
+t
+ˆφ(n′)
+t
+(q) .
+(22)
+In this form, the variance would still require a multiplication between two matrices of size
+m × 3NT. However, we note that the computational cost of total variance can be reduced
+ˆVα(ρ) = kα,α(ρ, ρ) −
+ X
+n
+X
+p∈ρ(n)
+X
+s
+¯V(n)
+s
+ˆφ(n)
+s (p)ˆrs
+p,α
+2
+.
+(23)
+Nominally, the calculation of the second term in the variance still scales with the data set
+size NT, since the size of ¯V(n) depends on NT. However, we ﬁnd the cost of the vector-matrix
+multiplication negligible compared to evaluations of the self-kernel function (the 1st term
+in Eq.22). Therefore, we have formulated a way to signiﬁcantly speed up the calculation of
+the variance, which only weakly depends on the training set size. In addition, by tuning the
+PCA rank m, we can optimize the balance between accuracy and eﬃciency, increasing the
+ﬂexibility of this model.
+The convergence of the accuracy of mapped forces and uncertainty with diﬀerent grid
+numbers G and ranks m is discussed in Supplementary Figure 2.
+DATA AVAILABILITY
+The code used to generate results in this paper, and the related data are published in
+Materials Cloud Archive [61] with DOI: 10.24435/materialscloud:qg-99 [62].
+CODE AVAILABILITY
+The algorithm for the MGP and mapped Bayesian active learning has been implemented
+in the open-source package FLARE [16] and is publicly available online: https://github.
+com/mir-group/flare.
+The python scripts for generating the stanene force ﬁeld and MD simulations are also
+publicly available online: https://github.com/YuuuXie/Stanene_FLARE.
+24

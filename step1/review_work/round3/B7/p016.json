@@ -1,0 +1,29 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 16,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p016.png",
+  "printed_page": 15,
+  "layout": "two_column",
+  "visual_anchor": "Reference list only: refs 11-40 left column (ref. 29 with blue arXiv link 2012.11137), refs 41-68 right column; page number 15 top right under npj logo",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Whole page is the reference list (refs 11-68); running header/footer have no segments.",
+   "Page number '15' (b003) is labelled references_candidate; it is a page artifact."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {"kind": "page_number_role", "segments": ["doc_feaec166d7fc:p016:b003"], "finding": "Lone printed page number '15' labelled references_candidate."}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p016:b000", "decision": "excluded", "content_kind": "references", "defects": [], "caveats": [], "table_ref": null, "basis": "Left-column bibliography entries 11 (Paściak et al. 2018) to 40 (Deringer et al. 2019), matching the image."},
+  {"segment_id": "doc_feaec166d7fc:p016:b003", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "Lone printed page number '15' at top right."},
+  {"segment_id": "doc_feaec166d7fc:p016:b001", "decision": "excluded", "content_kind": "references", "defects": [], "caveats": [], "table_ref": null, "basis": "Right-column bibliography entries 41 (Noé et al. 2020) to 68 (Veit et al. 2019), matching the image."}
+ ]
+}

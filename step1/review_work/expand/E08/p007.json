@@ -1,0 +1,64 @@
+{
+ "page": {
+  "doc_id": "doc_2cfa1cc47f52",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_2cfa1cc47f52-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "Three blocks only: b000 fills the whole left column (x 39.7-294.9, y 49.1-742.7, ro=0); in the right column b001 runs y 49.0-175.1 (ro=1) and b002 y 177.6-742.7 (ro=2) with a 2.5 pt gap between them. No figure or table region has any extracted text.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "The page carries continuous running text only: left column read first (b000), then the two right-column blocks b001 and b002, with ro 0-2 matching that order and the column x ranges.",
+   "b002 reads 'only 260 configurations of a 128-meter molecule box', whereas p008 b003 describes the same box as '128 water molecule box'; because the unit word disagrees across pages and cannot be resolved from the text layer, b002 is held.",
+   "Several words are glued by the extraction: 'thatcan' and 'experimentaldata' in b000/b002, and 'aqu- / eous' keeps a line-end hyphen.",
+   "No page number or running footer was segmented; printed_page is null."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2cfa1cc47f52:p007:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Continuous left-column Discussion text covering the modularity and APT arguments and the FIREANN-wF / FieldSchNet / SCFNN comparison; field values '0.2 V Å−1' appear with the minus sign intact, citation ranges ('38–40,42', '37,59,65–70') are preserved, and 'pre- / dicted' / 'simula- / tions' keep line-end hyphens. Only spacing is affected ('thatcan', 'gen- / eralised')."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p007:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Right-column block from 'the local molecular frame...' to '...nuclear quantum effects52,53'; figure and equation references '(Fig. 2)', '(Fig. 5)', '(Fig. 4)' are intact and 'electric field- / dependent' retains its line-end hyphen with both halves present."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p007:b002",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "digits_or_units_wrong"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Rest of the right column: 'were ignored in our simulations...'; the force values '10 meV Å−1 at moderate field strengths of 0.01 V Å−1', '90 meV Å−1', '39.4 meV Å−1' and the cutoffs '600 Ry' / '1200 Ry' keep minus signs, exponents and digits. Blocking issue: this block describes the training set as 'only 260 configurations of a 128-meter molecule box', while p008 b003 calls the same box 'an equilibrated 128 water molecule box'; the unit word 'meter' contradicts the other page and cannot be resolved from the text layer."
+  }
+ ]
+}

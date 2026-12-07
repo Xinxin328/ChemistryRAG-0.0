@@ -1,0 +1,142 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 11,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p011.png",
+  "printed_page": 11,
+  "layout": "two_column",
+  "visual_anchor": "Bold 'Methods' section heading in left column at about one-sixth page height, followed by bold subheadings 'Catalyst synthesis' and 'Catalyst characterization'; right column is one unbroken paragraph of XAS/EPR/DRIFTS experimental details with no figures.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Running header/footer not segmented on this page.",
+   "Headings 'Methods', 'Catalyst synthesis' (in b001) and 'Catalyst characterization' (in b002) are merged into body segments rather than separate heading segments.",
+   "b001: printed '10^6 K s^-1' cooling rate is parsed as 'ca. 106 K s−1' (superscript exponent flattened into the mantissa; reads as one hundred and six). Held as exponent_lost.",
+   "b002: 'Metallic' begins with Greek capital Mu (U+039C) instead of Latin M in the parsed text.",
+   "b005: amplitude reduction factor S0^2 is parsed as '(S0' newline '2)'; values 0.81 and 0.75 intact.",
+   "Right column split into b003/b004/b005 at line breaks after 'cm3'; text is continuous and complete.",
+   "All flow rates (5.0 cm3 min−1, 15 and 20 cm3 min−1), temperatures (573, 303, 473, 77 K, 2500–3000 K), pressures (1.5 bar, 1.5 MPa, 1 MPa) and EPR parameters checked against 300 dpi crops: match; minus signs in min−1 and s−1 retained."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p011-01.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p011-02.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p011-03.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p011-04.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p011-05.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p011-06.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p011-07.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p011-08.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p011-09.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p011-10.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p011-11.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p011-12.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "exponent_lost",
+    "segments": [
+     "doc_f5e538c35463:p011:b001"
+    ],
+    "finding": "Cooling rate printed as 10 with superscript 6 K s^-1 (ca. 10^6) is parsed 'ca. 106 K s−1'; the exponent is not distinguishable from the mantissa."
+   },
+   {
+    "kind": "heading_merged",
+    "segments": [
+     "doc_f5e538c35463:p011:b001",
+     "doc_f5e538c35463:p011:b002"
+    ],
+    "finding": "Section heading 'Methods' and subheadings 'Catalyst synthesis', 'Catalyst characterization' are glued to the start of body segments; should be separate heading segments."
+   },
+   {
+    "kind": "glyph_substitution",
+    "segments": [
+     "doc_f5e538c35463:p011:b002"
+    ],
+    "finding": "'Metallic Cu and Zn foils' parsed with Greek capital Mu (U+039C) as the first letter; breaks exact-word search for 'Metallic'."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p011:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Two-line end of conclusion paragraph ('potential of stable low-nuclearity metal clusters ... applications.'); matches crop word for word."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p011:b001",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "exponent_lost"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "Methods/Catalyst synthesis paragraph. Flow rates 5.0 cm3 min−1, 5.0/2.4/1.2 L min−1, 1.5 bar, 0.4 mm, 2500–3000 K match crop, but printed cooling rate 10^6 K s−1 appears as 'ca. 106 K s−1' (exponent lost, value misreadable)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p011:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "author_text_quirk",
+    "glyph_map:Μ(U+039C)=M"
+   ],
+   "table_ref": null,
+   "basis": "Catalyst characterization paragraph; verified 36/95/48 wt%, 2:1:0.5, 77 K, 473 K 12 h, λ = 0.1541 nm, 10°–70° 2θ, 0.025°, 1.5 s, 200/300 kV, 8880–9550 and 9550–10650 eV, 0.5 eV, 150 s, 3 × 0.2 mm, mcat = 0.013 g, FT = 15 cm3 min−1. 'HBO3' and 'fol-lowings' are printed so."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p011:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Right column top lines; verified 5 K min−1, T = 573 K, P = 1.5 MPa, 30 min, FT = 15 cm3 min−1, H2/CO2 = 4, dwell time = 300 min against crop."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p011:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Two lines; verified 'min−1, heating rate = 5 K min−1, T = 573 K, P = 1.5 MPa, dwell time = 30 min' and step (iv) start against crop."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p011:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "inline_math_garbled",
+    "ligature_or_spacing",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "Long right-column paragraph; verified T = 303 K, S0^2 values 0.81/0.75, Cu5Zn8, 20 h, 1 mm/0.01 mm/80 mm, EPR 9.2 GHz, 300 mT, 570 mT, 3 G, 100 kHz, 1.986 mW, 20 dB, 86.55 ms, 20.48 ms, mcat = 50 mg, di = 0.8/2.8 mm, 1 MPa, 20 cm3 min−1, 573 K, GSD 320 T1, GSD 350 O2. S0^2 split as '(S0 / 2)'; 'Bronckhorst', 'steps ii and iv' printed so."
+  }
+ ]
+}

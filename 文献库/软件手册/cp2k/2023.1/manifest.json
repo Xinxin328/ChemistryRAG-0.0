@@ -1,0 +1,20 @@
+{
+  "software": "CP2K",
+  "version": "2023.1",
+  "base_url": "https://manual.cp2k.org/cp2k-2023_1-branch/",
+  "source": "CP2K input reference, branch cp2k-2023_1 (keywords live as anchors inside section pages)",
+  "licence": "not stated on the manual pages; manual is distributed with CP2K (GPLv2)",
+  "terms_url": "https://www.cp2k.org/",
+  "pages": [
+    {"page_id": "000_index", "url": "https://manual.cp2k.org/cp2k-2023_1-branch/index.html", "note": "full keyword index, also the navigation source"},
+    {"page_id": "010_CP2K_INPUT", "url": "https://manual.cp2k.org/cp2k-2023_1-branch/CP2K_INPUT.html", "note": "top-level input section"},
+    {"page_id": "020_FORCE_EVAL", "url": "https://manual.cp2k.org/cp2k-2023_1-branch/CP2K_INPUT/FORCE_EVAL.html", "note": "FORCE_EVAL section"},
+    {"page_id": "030_DFT", "url": "https://manual.cp2k.org/cp2k-2023_1-branch/CP2K_INPUT/FORCE_EVAL/DFT.html", "note": "DFT section"},
+    {"page_id": "040_SCF", "url": "https://manual.cp2k.org/cp2k-2023_1-branch/CP2K_INPUT/FORCE_EVAL/DFT/SCF.html", "note": "SCF keywords: SCF_GUESS, MAX_SCF, EPS_SCF, ADDED_MOS"},
+    {"page_id": "050_SCF_OT", "url": "https://manual.cp2k.org/cp2k-2023_1-branch/CP2K_INPUT/FORCE_EVAL/DFT/SCF/OT.html", "note": "orbital transformation: MINIMIZER, PRECONDITIONER, ENERGY_GAP"},
+    {"page_id": "060_SCF_MIXING", "url": "https://manual.cp2k.org/cp2k-2023_1-branch/CP2K_INPUT/FORCE_EVAL/DFT/SCF/MIXING.html", "note": "Broyden/Pulay mixing keywords"},
+    {"page_id": "070_MGRID", "url": "https://manual.cp2k.org/cp2k-2023_1-branch/CP2K_INPUT/FORCE_EVAL/DFT/MGRID.html", "note": "CUTOFF, REL_CUTOFF, NGRIDS"},
+    {"page_id": "080_XC", "url": "https://manual.cp2k.org/cp2k-2023_1-branch/CP2K_INPUT/FORCE_EVAL/DFT/XC.html", "note": "XC_FUNCTIONAL, PBE, dispersion"},
+    {"page_id": "090_KPOINTS", "url": "https://manual.cp2k.org/cp2k-2023_1-branch/CP2K_INPUT/FORCE_EVAL/DFT/KPOINTS.html", "note": "k-point sampling"}
+  ]
+}

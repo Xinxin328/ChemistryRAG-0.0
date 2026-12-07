@@ -1,0 +1,73 @@
+Article
+https://doi.org/10.1038/s41467-024-48609-2
+A reactive neural network framework for
+water-loaded acidic zeolites
+Andreas Erlebach
+1
+, Martin Šípka1,2, Indranil Saha1, Petr Nachtigall1,3,
+Christopher J. Heard
+1 & Lukáš Grajciar
+1
+Under operating conditions, the dynamics of water and ions conﬁned within
+protonic aluminosilicate zeolite micropores are responsible for many of their
+properties, including hydrothermal stability, acidity and catalytic activity.
+However, due to high computational cost, operando studies of acidic zeolites
+are currently rare and limited to speciﬁc cases and simpliﬁed models. In this
+work, we have developed a reactive neural network potential (NNP) attempt-
+ing to cover the entire class of acidic zeolites, including the full range of
+experimentally relevant water concentrations and Si/Al ratios. This NNP has
+the potential to dramatically improve sampling, retaining the (meta)GGA DFT
+level accuracy, with the capacity for discovery of new chemistry, such as col-
+lective defect formation mechanisms at the zeolite surface. Furthermore, we
+exemplify how the NNP can be used as a basis for further extensions/
+improvements which include data-efﬁcient adoption of higher-level (hybrid)
+references via Δ-learning and the acceleration of rare event sampling via
+automatic construction of collective variables. These developments represent
+a signiﬁcant step towards accurate simulations of realistic catalysts under
+operando conditions.
+Zeolites are a class of microporous aluminosilicates with tremendous
+structural and chemical diversity, which originates from the myriad
+stable three-dimensional arrangements of covalently connected silica/
+alumina tetrahedra. This makes zeolites a versatile material class with
+applications ranging from thermal energy storage to gas separation
+and
+water
+puriﬁcation,
+but
+predominantly
+in
+heterogeneous
+catalysis1,2. The presence of aluminum, and in particular the necessary
+charge compensation add another layer of complexity to the structural
+characterization of these materials but are crucial to the catalytic
+function of zeolites. For example, the proton-exchanged aluminosili-
+cate zeolites, i.e., Brønsted acidic site (BAS) zeolites, are one of the
+cornerstones of industrial petrochemical processes3. Recently, great
+experimental and theoretical efforts have been made to go beyond the
+traditional applications of zeolites, for example in converting sus-
+tainable bio-feedstocks into chemicals4–6.
+A further critical consideration for both existing and emerging
+applications is the interaction between BAS zeolites and water. This
+relationship governs many features of BAS zeolites including (i) proton
+solvation, and thus acidity7,8, (ii) hydrolytic bond dissociation and
+defect formation, which controls catalyst durability and activity9, (iii)
+water mobility and clustering in zeolite pores10, and (iv) the synthesis
+of zeolites from precursor gels containing silica fragments, water and
+cations11. Owing to the microporous nature of zeolites, this interaction
+is not adequately viewed as a simple bulk-liquid interface, but rather a
+collection of complex binding, clustering, exchange, and reaction
+steps between variously sized water clusters and an inhomogeneous
+surface that is complicated by topology-dependent conﬁnement
+effects12. As a result, the proper mechanistic understanding of BAS-
+water-zeolite interactions is still lacking, limited to either static calcu-
+lations at ultra-high vacuum conditions13,14 or exploratory (ab initio)
+Received: 12 July 2023
+Accepted: 1 May 2024
+Check for updates
+1Department of Physical and Macromolecular Chemistry, Faculty of Sciences, Charles University, Hlavova 8, 128 43 Prague 2, Czech Republic. 2Mathematical
+Institute, Faculty of Mathematics and Physics, Charles University, Sokolovská 83, 186 75 Prague, Czech Republic. 3Deceased: Petr Nachtigall.
+e-mail: andreas.erlebach@natur.cuni.cz; lukas.grajciar@natur.cuni.cz
+Nature Communications|   (2024) 15:4215 
+1
+1234567890():,;
+1234567890():,;

@@ -1,0 +1,53 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 15,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p015.png",
+  "printed_page": 15,
+  "layout": "single_column",
+  "visual_anchor": "Nearly blank page: only a 13-line 'Open Access' licence paragraph (bold run-in) and the line '© The Author(s) 2024' in the top-left quarter; rest of page empty above the footer.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Last page holds only the CC BY 4.0 Open Access licence statement and copyright line; both are back matter (excluded) but the licence is recorded under license_statements.",
+   "Running header/footer not segmented on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p015-01.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [
+   {
+    "text": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License ... To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.",
+    "segment_id": "doc_f5e538c35463:p015:b000"
+   },
+   {
+    "text": "© The Author(s) 2024",
+    "segment_id": "doc_f5e538c35463:p015:b001"
+   }
+  ],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p015:b000",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Open Access CC BY 4.0 licence boilerplate (permissions); text matches crop incl. URL creativecommons.org/licenses/by/4.0/; recorded in license_statements."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p015:b001",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Copyright line '© The Author(s) 2024'; permissions boilerplate."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "cards_done": 1162,
+  "cards_total": 1162,
+  "nodes": 1112,
+  "edges": 418,
+  "node_kinds": {
+    "software": 72,
+    "result": 313,
+    "system": 237,
+    "method": 398,
+    "threshold": 92
+  },
+  "relations": {
+    "reports": 161,
+    "uses": 191,
+    "studies": 66
+  },
+  "validation": {
+    "entity_ok": 1361,
+    "rel_ok": 418,
+    "entity_rejected_generic": 7,
+    "rel_rejected_quote_not_verbatim": 7,
+    "rel_rejected_ends_not_in_quote": 10
+  }
+}

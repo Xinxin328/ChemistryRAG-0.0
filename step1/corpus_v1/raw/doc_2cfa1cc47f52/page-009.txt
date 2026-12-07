@@ -1,0 +1,147 @@
+ﬁnite difference calculations, which required signiﬁcant computa-
+tional effort. Notice that the goal of the present work was to introduce
+the PNNP approach and to give a proof-of-principle demonstration,
+not to optimise the training protocol. Here, we just used the largest
+training set that was already available from our previous work37. This
+has allowed us to benchmark the accuracy of PNNP whilst ensuring
+that possible errors from using too small training sets are minimised.
+We are very conﬁdent that the computational effort for the gen-
+eration of training data for APTNN can be signiﬁcantly reduced in the
+near future. First, we previously showed that the IR spectrum requires
+only 9 training conﬁgurations for a 128 water molecule box (i.e., 3456
+APTs) to accurately reproduce the reference spectrum, reducing the
+required reference calculations by a factor of three. We anticipate that
+this applies to other observables of interest as well. Second, our cur-
+rent training strategy for the APTNN has not yet been optimised. Cal-
+culating APTs for all atoms in a given conﬁguration likely includes
+redundant data due to the high correlation between APTs of neigh-
+bouring atoms. Training on a per-atom basis, where APTs are calcu-
+lated for a subset of atoms only, is expected to be more efﬁcient. This
+method could also be combined with active learning, where the net-
+work iteratively selects atoms for the training set; for example, by
+using a query-by-committee approach as in the c-NNP44. We expect
+that these two strategies allow us to reduce the number of reference
+APT calculations by an order of magnitude, if not more. Finally, the
+method for calculating APTs could also be made more efﬁcient, for
+example, by using analytic density functional perturbation theory77
+rather than ﬁnite difference calculations. Exploring these strategies is
+beyond the scope of this manuscript but will be addressed in
+future work.
+Reference DFT calculations
+Electronic structure calculations for the generation of reference
+training and test data were performed using cp2k78 version 2023.1 and
+the quickstep module79. The RPBE functional was evaluated by the
+libxc package80 and supplemented by D3 dispersion corrections81.
+We employed a mixed Gaussian orbital/plane wave (GPW) basis set82
+with a plane wave cutoff of 600 Ry and a relative cutoff of 20 Ry, and
+the Gaussian orbitals are constructed using the triple-ζ quality TZV2P
+basis
+set83,
+including
+polarization
+functions
+as
+employed
+previously65–68. Core electrons are described by norm-conserving
+Goedecker-Teter-Hutter (GTH) pseudopotentials84,85. Homogeneous
+electric ﬁelds were treated by the approach introduced by Umari and
+Pasquarello86 as implemented in cp2k. Dipole moments of the simu-
+lation cell (M) were obtained from the DFT calculations via maximally
+localised Wannier functions16.
+Charge conservation
+Charge conservation is strictly enforced in PNNP via the acoustic sum
+rule for the atomic polar tensors77,87,88,
+X
+atoms
+i
+∂Mζ
+∂riξ
+= 0 8 ζ, ξ:
+ð10Þ
+This is done by calculating the sum of every component divided by the
+number of atoms and distributing any small excess evenly across all
+atoms in the system. Note that this correction is akin to correcting
+atomic charges, as it has previously been done in the literature, dis-
+tributing any excess charge evenly across the total system89–91.
+Simulation details
+All calculations, including training, testing and production runs, were
+carried out for a 128 water molecule box of length 15.6627 Åemploying
+periodic boundary conditions (density 0.996 kg L−1). Finite ﬁeld PNNP
+MD simulations were carried out in the NVT ensemble using a CSVR
+thermostat with a time constant of 1 ps92 and a MD integration time
+step of 1 fs, zero ﬁeld c-NNP MD simulations were carried out in the
+NVT ensemble using a Nose-Hoover thermostat93,94 and a time step of
+0.5 fs, except where indicated otherwise. The simulations of the
+orientational relaxation dynamics and the IR spectra were carried out
+in the NVE ensemble. The Beer-Lambert absorption coefﬁcients were
+calculated as in previous work65. For each electric ﬁeld strength
+(0.0514, 0.1028, and 0.2057 V Å−1), 20 independent conﬁgurations
+were chosen from the ﬁeld sweep PNNP simulation. For each of these
+conﬁgurations short (20 ps) PNNP simulations in the NVE ensemble
+were conducted. The spectrum was calculated for each of the
+20 simulations and then averaged.
+Reporting summary
+Further information on research design is available in the Nature
+Portfolio Reporting Summary linked to this article.
+Data availability
+The source ﬁgure data are available on ﬁgshare with the following
+https://doi.org/10.6084/m9.ﬁgshare.2671663195. The supplementary
+data are also available on ﬁgshare with the following https://doi.org/
+10.6084/m9.ﬁgshare.2666935096.
+Code availability
+All ﬁeld simulations were performed using the cp2k-2023.1 software
+package, which has been customised in-house. This is a development
+version and is publicly available on: https://github.com/kjaj98/cp2k-apt-
+pnnp-paper, https://doi.org/10.5281/zenodo.1362784997. The atomic polar
+tensor neural network and all scripts used to train and predict atomic
+polar tensors are publicly available at: https://github.com/pschienbein/
+AtomicPolarTensor, https://doi.org/10.5281/zenodo.1332358798. Version
+2.1.0 of n2p2 was used to train the committee neural networks.
+References
+1.
+Clarke, D., Whitney, H., Sutton, G. & Robert, D. Detection and
+learning of ﬂoral electric ﬁelds by bumblebees. Science 340,
+66–69 (2013).
+2.
+Futera, Z., Tse, J. S. & English, N. J. Possibility of realizing superionic
+ice vii in external electric ﬁelds of planetary bodies. Sci. Adv. 6,
+eaaz2915 (2020).
+3.
+Besalú-Sala, P., Solà, M., Luis, J. M. & Torrent-Sucarrat, M. Fast and
+simple evaluation of the catalysis and selectivity induced by
+external electric ﬁelds. ACS Catal. 11, 14467–14479 (2021).
+4.
+Shaik, S., Danovich, D., Joy, J., Wang, Z. & Stuyver, T. Electric-ﬁeld
+mediated chemistry: Uncovering and exploiting the potential of
+(oriented) electric ﬁelds to exert chemical catalysis and reaction
+control. J. Am. Chem. Soc. 142, 12551–12562 (2020).
+5.
+Rycroft, M. J., Israelsson, S. & Price, C. The global atmospheric
+electric circuit, solar activity and climate change. J. Atmos. Sol. Terr.
+Phys. 62, 1563–1576 (2000).
+6.
+Toney, M. F. et al. Voltage-dependent ordering of water mole-
+cules at an electrode-electrolyte interface. Nature 368, 444–446
+(1994).
+7.
+Hao, H., Leven, I. & Head-Gordon, T. Can electric ﬁelds drive
+chemistry for an aqueous microdroplet? Nat. Commun. 13, 280
+(2022).
+8.
+Cassone, G., Sponer, J., Trusso, S. & Saija, F. Ab initio spectroscopy
+of water under electric ﬁelds. Phys. Chem. Chem. Phys. 21,
+21205–21212 (2019).
+9.
+Cassone, G. & Martelli, F. Electrofreezing of liquid water at ambient
+conditions. Nat. Commun. 15, 1856 (2024).
+10.
+Schirmer, B. & Grimme, S. Electric ﬁeld induced activation of h2-can
+dft do the job? Chem. Commun. 46, 7942–7944 (2010).
+11.
+Ashton, M., Mishra, A., Neugebauer, J. & Freysoldt, C. Ab initio
+description of bond breaking in large electric ﬁelds. Phys. Rev. Lett.
+124, 176801 (2020).
+Article
+https://doi.org/10.1038/s41467-024-52491-3
+Nature Communications|   (2024) 15:8192 
+9

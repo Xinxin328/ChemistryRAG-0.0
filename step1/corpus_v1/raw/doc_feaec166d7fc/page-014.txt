@@ -1,0 +1,108 @@
+in conjunction with Quantum ESPRESSO for the DFT calculations. Since no
+explicit correction for the long-range electrostatics was explicitly taken into
+account in constructing the ML model, we compare the GAP predictions
+with the DFT calculations without such contributions. We stress, however,
+that this contribution due to long-range electrostatic interactions should
+be included to recover, e.g., the correct LO and TO mode splitting at Γ and
+to stabilize the TA mode of the rhombohedral structure along the T-Γ and
+Γ-F paths (see the Supplementary Fig. 10 for the DFT dispersion with LO-TO
+splitting). It has been shown in the work of ref. 136 that short-ranged
+potentials in polar materials can capture the correct phonon dispersions if
+the appropriate long-range dielectric model is subtracted before ﬁtting the
+short-ranged potential and then added back analytically—in analogy to
+what is done to Fourier interpolate phonon dispersions137. We also show,
+in Supplementary Fig. 10, the full phonon spectra once these dielectric
+contributions
+are
+considered.
+The
+spectra
+show
+an
+overall
+good
+agreement, especially for the low-frequency acoustic modes, with the
+most apparent discrepancies occurring for the highest LO mode. These
+discrepancies are likely to be caused by two main effects: (a) the training
+set construction and (b) the locality of the GAP. First, we recall that the
+interatomic potential is only trained on 2 × 2 × 2 structures so that long-
+wavelength modes that correspond to the periodicity of a 4 × 4 × 4 cell lie
+in the extrapolative regime of the potential. Second, the GAP is only
+sensitive to atomic displacements within the chosen radial cutoff, so
+phonon modes with a small momentum q, and thus involving long-
+wavelength excitations outside this radial cutoff, are not guaranteed to be
+well reproduced. These effects are likely the root of the disagreement
+between modes that lie along the Γ-X and Γ-L paths, like ð0; 0; 1
+4Þ.
+Additional studies in this direction to investigate the role of the long-range
+electrostatic contribution on top of the GAP will shed light on this
+discrepancy and likely offer a better agreement with the reference DFT
+calculations. Furthermore, the inclusion of the LO-TO splitting will allow us
+to perform a ﬁnite-temperature study of the phonon dispersion across the
+T-C transition, to be compared with a recent study by ref. 138. As we have
+seen, however, long-range electrostatic contributions are not essential to
+model the thermodynamics and phase transitions of BaTiO3.
+Validation with local dipole rotations
+As a further test, we evaluate the accuracy of the GAP by modeling some of
+the distortions associated with the ferroelectric transition. In particular, the
+states associated with the presence of off-centered Ti atoms relative to the O
+cage and the energy barrier separating them is key. As we have discussed in
+Results, subsection “Structural transitions in BaTiO3”, the long-range ordering
+of these displacements is the fundamental driver of ferroelectricity in BaTiO3.
+To test the performance of the GAP in reproducing these states, we
+construct two paths, representing a local dipole rotation, across the
+phase space of a 2 × 2 × 2 cubic supercell with a lattice parameter of 8 Å.
+We start with the DFT-optimized structure with all Ti displaced by
+0.082 Åalong the 〈111〉direction resulting in local dipoles, as depicted by
+the arrows in panel a of Fig. 13. This is a rhombohedral structure—
+spacegroup R3m (160)—with Ba and Ti occupying the 1a position
+(zBa = −0.0004 and zTi = 0.51116), and O occupying the 3b position
+(xO = 0.48823, zO = −0.01872). For reference, the cubic structure with no
+dipole moment would have zBa = 0, zTi = 0.5, xO = 0.5, and zO = 0, resulting
+in a cubic structure with spacegroup Pm3m (221). One dipole, depicted in
+cyan, is then rotated about the barycenter of the enclosing oxygen
+octahedron to align with h111i while keeping the magnitude of the Ti-
+displacement constant and all other atoms ﬁxed. The two paths, shown as
+the insets in panel b, have the same endpoints but visit different vertices of
+the cube centered at the barycenter of the octahedron with the h111i and
+〈111〉displacements deﬁning a diagonal.
+Physically, these paths represent the energy cost due to a relative
+rotation of one local dipole starting from a perfect ferroelectric state. A
+comparison between the GAP and the DFT energy variations across these
+paths (see panel b of Fig. 13) shows that the GAP correctly reproduces the
+energy proﬁle and favors states that correspond to aligned Ti-displace-
+ments, a feature that we have also seen in low-temperature MD
+simulations (see Results, subsection “The microscopic mechanism of the
+ferroelectric transition”). From a quantitative perspective, the GAP over-
+estimates the energy barriers by some nonnegligible, but still reasonable,
+18% for both paths. We stress, however, that these paths lie within the
+extrapolative regime of the potential, as they are constructed artiﬁcially
+and no MD simulation visits conﬁgurations that are close to them, except
+for the starting, completely ordered structure that is visited at low
+temperature (see Results, subsection “Structural transitions in BaTiO3”).
+Physically-inspired order parameters
+As mentioned in Results, subsection “Thermodynamics of BaTiO3”, the
+construction of a CV that can effectively distinguish the structural phases of
+BaTiO3 is key for the prediction of its phase diagram. In this section, we
+provide the construction of a two-component CV, namely s = (s1, s2), by
+explicitly using the predicted polarization P as an order parameter. As we
+shall see, we will build a set of invariant descriptors that correspond, for
+each structure, to a scalar product of vectors. These are constructed using
+the equivariant features hanjA; ρν
+i ; αi deﬁned in Equation (10), averaged
+Fig. 13
+Validation of the GAP. Panel a shows the starting conﬁguration of the two selected paths: the Ti dipoles are aligned along the 〈111〉
+state and marked by black arrows. They are kept frozen along the two paths shown as insets in panel (b). The dipole that is rotated is instead
+marked by a cyan arrow. Panel b shows a comparison between GAP and DFT predictions for the two paths that connect the 〈111〉and h111i
+states.
+Fig. 14
+Sketch of the i-th Ti-center of structure A, along with its
+enclosing oxygen cage and the two vectors ~PiðAÞ and ~Q
+an
+i ðAÞ
+associated with it. The ﬁnal CV is computed as a scalar product of
+these quantities after ﬁrst summing over all Ti-centers.
+L. Gigli et al.
+13
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences
+npj Computational Materials (2022)  209 

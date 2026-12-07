@@ -1,0 +1,54 @@
+{
+ "page": {
+  "doc_id": "doc_2cfa1cc47f52",
+  "pdf_page": 11,
+  "image": "step1/corpus_v1/review_images/doc_2cfa1cc47f52-p011.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "Reference list only: the left column is split into b000 (x 39.7-295.0, y 49.1-635.4, ro=0) and its continuation b001 (x 39.7-293.2, y 638.2-731.8, ro=1); the right column is a single block b002 (x 306.1-561.3, y 49.1-731.8, ro=2). No figure, table or formula boxes.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Bibliography continues from p010: b000 holds entries 55-73, b001 finishes entry 73 with an arXiv DOI and carries 74-76, b002 holds entries 77-97.",
+   "Entries 95-98 print the article's own data/code DOIs in clean form, e.g. 'https://doi.org/10.6084/m9.figshare.26716631' (ref 95) and 'https://doi.org/10.5281/zenodo.13627849' (ref 97); these differ from the p009 availability statements only by the trailing reference numbers welded there.",
+   "The whole page is reference entries and is excluded as references.",
+   "No page number or running footer was segmented; printed_page is null."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2cfa1cc47f52:p011:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Left column reference run from entry 55 (Kirkwood, J. Chem. Phys. 7, 911–919) through entry 72 (Ko et al., J. Chem. Theory Comput. 19, 3567–3579) and the start of entry 73 ('Geiger, M. et al. Euclidean neural networks: e3nn. Preprint at'); numbered bibliography, excluded by rule."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p011:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Short left-column continuation: the arXiv DOI of entry 73 ('https://doi.org/10.48550/arXiv.2207.09453 (2022)') followed by entries 74-76 (Paszke et al., Kapil et al., Singraber et al.); a reference-list fragment, excluded by rule."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p011:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Right-column reference run from entry 77 (Ditler, Kumar & Luber, J. Chem. Phys. 154, 104121) to entry 97 (the article's own 'custom APT CP2K' data statement with https://doi.org/10.5281/zenodo.13627849); numbered bibliography, excluded by rule."
+  }
+ ]
+}

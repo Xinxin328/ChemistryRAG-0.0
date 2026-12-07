@@ -1,0 +1,1617 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta content="grouppath" name="keywords" />
+
+    <title>How to work with data &#8212; AiiDA 3.0.0.dev0 documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/design-style.1e8bd061cd6da7fc9cf755528e8ffc24.min.css?v=0a3b3ea7" />
+    <link rel="stylesheet" type="text/css" href="../_static/aiida-custom.css?v=b8032fec" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../_static/documentation_options.js?v=afcbd73c"></script>
+    <script src="../_static/doctools.js?v=888ff710"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=4398fdc2"></script>
+    <script src="../_static/design-tabs.js?v=36754332"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'howto/data';</script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="How to find and query for data" href="query.html" />
+    <link rel="prev" title="How to write error-resistant workflows" href="workchains_restart.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <script async type="text/javascript" src="/_/static/javascript/readthedocs-addons.js"></script><meta name="readthedocs-project-slug" content="aiida-core" /><meta name="readthedocs-version-slug" content="latest" /><meta name="readthedocs-resolver-filename" content="/howto/data.html" /><meta name="readthedocs-http-status" content="200" /></head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../_static/logo_aiida_docs.png" class="logo__image only-light" alt="AiiDA 3.0.0.dev0 documentation - Home"/>
+    <script>document.write(`<img src="../_static/logo_aiida_docs.png" class="logo__image only-dark" alt="AiiDA 3.0.0.dev0 documentation - Home"/>`);</script>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../intro/index.html">
+    Introduction
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../installation/index.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="index.html">
+    How-To Guides
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../topics/index.html">
+    Topics
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../internals/index.html">
+    Internal architecture
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../reference/core_plugins.html">
+    Core plugins
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../reference/index.html">
+    Reference
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="http://aiida.net" title="AiiDA" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../_static/logo-aiida-gray.svg" class="icon-link-image" alt="AiiDA"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://aiida.discourse.group" title="Discourse" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-discourse fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Discourse</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.github.com/aiidateam/aiida-core" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.twitter.com/aiidateam" title="Twitter" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-x-twitter fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Twitter</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../intro/index.html">
+    Introduction
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../installation/index.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../tutorials/index.html">
+    Tutorials
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="index.html">
+    How-To Guides
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../topics/index.html">
+    Topics
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../internals/index.html">
+    Internal architecture
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../reference/core_plugins.html">
+    Core plugins
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../reference/index.html">
+    Reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="http://aiida.net" title="AiiDA" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../_static/logo-aiida-gray.svg" class="icon-link-image" alt="AiiDA"/></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://aiida.discourse.group" title="Discourse" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-discourse fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Discourse</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.github.com/aiidateam/aiida-core" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://www.twitter.com/aiidateam" title="Twitter" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-x-twitter fa-lg" aria-hidden="true"></i>
+            <span class="sr-only">Twitter</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="interact.html">How to interact with AiiDA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="daemon.html">How to manage the daemon</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugins_install.html">How to install plugins</a></li>
+<li class="toctree-l1"><a class="reference internal" href="run_codes.html">How to run external codes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="run_shell_commands.html">How to run shell commands</a></li>
+<li class="toctree-l1"><a class="reference internal" href="run_workflows.html">How to run multi-step workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="ssh.html">How to setup SSH connections</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugin_codes.html">How to write a plugin for an external code</a></li>
+<li class="toctree-l1"><a class="reference internal" href="write_workflows.html">How to write and extend workflows</a></li>
+<li class="toctree-l1"><a class="reference internal" href="workchains_restart.html">How to write error-resistant workflows</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">How to work with data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="query.html">How to find and query for data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="share_data.html">How to share data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="archive_profile.html">How to inspect an archive</a></li>
+<li class="toctree-l1"><a class="reference internal" href="visualising_graphs.html">How to visualize provenance</a></li>
+<li class="toctree-l1"><a class="reference internal" href="installation.html">How to manage your installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tune_performance.html">How to tune high-throughput performance</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugins_develop.html">How to package plugins</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cookbook.html">Cookbook</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tricks_real_world_runs.html">Real-world calculations: tips and tricks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="faq.html">Frequently Asked Questions</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-home"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="index.html" class="nav-link">How-To Guides</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page">How to work...</li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="how-to-work-with-data">
+<span id="how-to-data"></span><h1>How to work with data<a class="headerlink" href="#how-to-work-with-data" title="Link to this heading">#</a></h1>
+<section id="importing-data">
+<span id="how-to-data-import"></span><h2>Importing data<a class="headerlink" href="#importing-data" title="Link to this heading">#</a></h2>
+<p>AiiDA allows users to export data from their database into an export archive file, which can be imported into any other AiiDA database.
+If you have an AiiDA export archive that you would like to import, you can use the <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">archive</span> <span class="pre">import</span></code> command (see <a class="reference internal" href="../reference/command_line.html#reference-command-line-verdi-archive"><span class="std std-ref">the reference section</span></a> for details).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>For information on exporting and importing data via AiiDA archives, see <a class="reference internal" href="share_data.html#how-to-share-archives"><span class="std std-ref">“How to share data”</span></a>.</p>
+</div>
+<p>If, instead, you have existing data that are not yet part of an AiiDA export archive, such as files, folders, tabular data, arrays or any other kind of data, this how-to guide will show you how to import them into AiiDA.</p>
+<p>To store any piece of data in AiiDA, it needs to be wrapped in a <code class="xref py py-class docutils literal notranslate"><span class="pre">Data</span></code> node, such that it can be represented in the <a class="reference internal" href="../topics/provenance/index.html#topics-provenance"><span class="std std-ref">provenance graph</span></a>.
+There are different varieties, or subclasses, of this <code class="docutils literal notranslate"><span class="pre">Data</span></code> class that are suited for different types of data.
+AiiDA ships with a number of built-in data types.
+You can list these using the <a class="reference internal" href="../reference/command_line.html#reference-command-line-verdi-plugin"><span class="std std-ref">verdi plugin</span></a> command.
+Executing <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">plugin</span> <span class="pre">list</span> <span class="pre">aiida.data</span></code> should display something like:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Registered</span> <span class="n">entry</span> <span class="n">points</span> <span class="k">for</span> <span class="n">aiida</span><span class="o">.</span><span class="n">data</span><span class="p">:</span>
+<span class="o">*</span> <span class="n">core</span><span class="o">.</span><span class="n">array</span>
+<span class="o">*</span> <span class="n">core</span><span class="o">.</span><span class="n">bool</span>
+<span class="o">*</span> <span class="n">core</span><span class="o">.</span><span class="n">code</span><span class="o">.</span><span class="n">containerized</span>
+<span class="o">*</span> <span class="n">core</span><span class="o">.</span><span class="n">code</span><span class="o">.</span><span class="n">installed</span>
+<span class="o">*</span> <span class="n">core</span><span class="o">.</span><span class="n">code</span><span class="o">.</span><span class="n">installed</span><span class="o">.</span><span class="n">shell</span>
+<span class="o">*</span> <span class="n">core</span><span class="o">.</span><span class="n">code</span><span class="o">.</span><span class="n">portable</span>
+<span class="o">*</span> <span class="n">core</span><span class="o">.</span><span class="n">dict</span>
+<span class="o">*</span> <span class="n">core</span><span class="o">.</span><span class="n">float</span>
+<span class="o">*</span> <span class="n">core</span><span class="o">.</span><span class="n">folder</span>
+<span class="o">*</span> <span class="n">core</span><span class="o">.</span><span class="n">list</span>
+<span class="o">*</span> <span class="n">core</span><span class="o">.</span><span class="n">singlefile</span>
+
+<span class="n">Info</span><span class="p">:</span> <span class="n">Pass</span> <span class="n">the</span> <span class="n">entry</span> <span class="n">point</span> <span class="k">as</span> <span class="n">an</span> <span class="n">argument</span> <span class="n">to</span> <span class="n">display</span> <span class="n">detailed</span> <span class="n">information</span>
+</pre></div>
+</div>
+<p>As the output suggests, you can get more information about each type by appending the name to the command, for example, <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">plugin</span> <span class="pre">list</span> <span class="pre">aiida.data</span> <span class="pre">singlefile</span></code>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>Description:
+
+The ``singlefile`` data type is designed to store a single file in its entirety.
+A ``singlefile`` node can be created from an existing file on the local filesystem in two ways.
+By passing the absolute path of the file:
+
+    singlefile = SinglefileData(file='/absolute/path/to/file.txt')
+
+or by passing a filelike object:
+
+    with open('/absolute/path/to/file.txt', 'rb') as handle:
+        singlefile = SinglefileData(file=handle)
+
+The filename of the resulting file in the database will be based on the filename passed in the ``file`` argument.
+This default can be overridden by passing an explicit name for the ``filename`` argument to the constructor.
+</pre></div>
+</div>
+<p>As you can see, the <code class="docutils literal notranslate"><span class="pre">singlefile</span></code> type corresponds to the <code class="xref py py-class docutils literal notranslate"><span class="pre">SinglefileData</span></code> class and is designed to wrap a single file that is stored on your local filesystem.
+If you have such a file that you would like to store in AiiDA, you can use the <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">shell</span></code> to create it:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">SinglefileData</span> <span class="o">=</span> <span class="n">DataFactory</span><span class="p">(</span><span class="s1">'core.singlefile'</span><span class="p">)</span>
+<span class="n">singlefile</span> <span class="o">=</span> <span class="n">SinglefileData</span><span class="p">(</span><span class="n">file</span><span class="o">=</span><span class="s1">'/absolute/path/to/file.txt'</span><span class="p">)</span>
+<span class="n">singlefile</span><span class="o">.</span><span class="n">store</span><span class="p">()</span>
+</pre></div>
+</div>
+<p>The first step is to load the class that corresponds to the data type, which you do by passing the name (listed by <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">plugin</span> <span class="pre">list</span> <span class="pre">aiida.data</span></code>) to the <code class="xref py py-class docutils literal notranslate"><span class="pre">DataFactory</span></code>.
+Then we just construct an instance of that class, passing the file of interest as an argument.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The exact manner of constructing an instance of any particular data type is type dependent.
+Use the <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">plugin</span> <span class="pre">list</span> <span class="pre">aiida.data</span> <span class="pre">&lt;ENTRY_POINT&gt;</span></code> command to get more information for any specific type.</p>
+</div>
+<p>Note that after construction, you will get an <em>unstored</em> node.
+This means that at this point your data is not yet stored in the database and you can first inspect it and optionally modify it.
+If you are happy with the results, you can store the new data permanently by calling the <code class="xref py py-meth docutils literal notranslate"><span class="pre">store()</span></code> method.
+Every node is assigned a Universal Unique Identifier (UUID) upon creation and once stored it is also assigned a primary key (PK), which can be retrieved through the <code class="docutils literal notranslate"><span class="pre">node.uuid</span></code> and <code class="docutils literal notranslate"><span class="pre">node.pk</span></code> properties, respectively.
+You can use these identifiers to reference and or retrieve a node.
+Ways to find and retrieve data that have previously been imported are described in section <a class="reference internal" href="query.html#how-to-query"><span class="std std-ref">“How to find data”</span></a>.</p>
+<p>If none of the currently available data types, as listed by <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">plugin</span> <span class="pre">list</span></code>, seem to fit your needs, you can also create your own custom type.
+For details refer to the next section <a class="reference internal" href="../topics/data_types.html#topics-data-types-plugin"><span class="std std-ref">“How to add support for custom data types”</span></a>.</p>
+</section>
+<section id="dumping-data-to-disk">
+<span id="how-to-data-dump"></span><h2>Dumping data to disk<a class="headerlink" href="#dumping-data-to-disk" title="Link to this heading">#</a></h2>
+<section id="process-dumping">
+<h3>Process dumping<a class="headerlink" href="#process-dumping" title="Link to this heading">#</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">New in version 2.6.</span></p>
+</div>
+<p>It is now possible to dump your executed workflows to disk in a hierarchical directory tree structure. This can be
+particularly useful if one is not yet familiar with AiiDA’s CLI endpoints and Python API to explore the data (such as
+the <code class="docutils literal notranslate"><span class="pre">QueryBuilder</span></code>) or one just wants to quickly explore input/output files
+using existing shell scripts or common terminal utilities, such as <code class="docutils literal notranslate"><span class="pre">grep</span></code>.
+For one of our beloved <code class="docutils literal notranslate"><span class="pre">MultiplyAddWorkChain``s,</span> <span class="pre">(PK=29)</span> <span class="pre">we</span> <span class="pre">run</span> <span class="pre">the</span> <span class="pre">``verdi</span> <span class="pre">process</span> <span class="pre">dump</span></code> command to obtain the following:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>verdi<span class="w"> </span>process<span class="w"> </span>dump<span class="w"> </span><span class="m">29</span>
+
+Warning:<span class="w"> </span>This<span class="w"> </span>is<span class="w"> </span>a<span class="w"> </span>new<span class="w"> </span>feature<span class="w"> </span>which<span class="w"> </span>is<span class="w"> </span>still<span class="w"> </span><span class="k">in</span><span class="w"> </span>its<span class="w"> </span>testing<span class="w"> </span>phase.<span class="w"> </span>If<span class="w"> </span>you<span class="w"> </span>encounter<span class="w"> </span>unexpected<span class="w"> </span>behavior<span class="w"> </span>or<span class="w"> </span>bugs,<span class="w"> </span>please<span class="w"> </span>report<span class="w"> </span>them<span class="w"> </span>via<span class="w"> </span>Discourse<span class="w"> </span>or<span class="w"> </span>GitHub.
+Report:<span class="w"> </span>No<span class="w"> </span>output<span class="w"> </span>path<span class="w"> </span>specified.<span class="w"> </span>Using<span class="w"> </span>default:<span class="w"> </span><span class="sb">`</span>&lt;my-pwd&gt;/MultiplyAddWorkChain-29<span class="sb">`</span>
+Report:<span class="w"> </span>Starting<span class="w"> </span>dump<span class="w"> </span>of<span class="w"> </span>process<span class="w"> </span>node<span class="w"> </span><span class="o">(</span>PK:<span class="w"> </span><span class="m">29</span><span class="o">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="sb">`</span>incremental<span class="sb">`</span><span class="w"> </span>mode.
+Report:<span class="w"> </span>Saving<span class="w"> </span>final<span class="w"> </span>dump<span class="w"> </span>log<span class="w"> </span>to<span class="w"> </span>file<span class="w"> </span><span class="sb">`</span>aiida_dump_log.json<span class="sb">`</span>.
+Success:<span class="w"> </span>Raw<span class="w"> </span>files<span class="w"> </span><span class="k">for</span><span class="w"> </span>process<span class="w"> </span><span class="sb">`</span><span class="m">29</span><span class="sb">`</span><span class="w"> </span>dumped<span class="w"> </span>into<span class="w"> </span>folder<span class="w"> </span><span class="sb">`</span>MultiplyAddWorkChain-29<span class="sb">`</span>.
+</pre></div>
+</div>
+<p>And the output directory tree:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>tree<span class="w"> </span>-a<span class="w"> </span>MultiplyAddWorkChain-29/
+MultiplyAddWorkChain-29
+├──<span class="w"> </span>.aiida_dump_safeguard
+├──<span class="w"> </span>.aiida_node_metadata.yaml
+├──<span class="w"> </span><span class="m">01</span>-multiply-30
+│<span class="w">  </span>├──<span class="w"> </span>.aiida_dump_safeguard
+│<span class="w">  </span>├──<span class="w"> </span>.aiida_node_metadata.yaml
+│<span class="w">  </span>└──<span class="w"> </span>inputs
+│<span class="w">     </span>└──<span class="w"> </span>source_file
+├──<span class="w"> </span><span class="m">02</span>-ArithmeticAddCalculation-32
+│<span class="w">  </span>├──<span class="w"> </span>.aiida_dump_safeguard
+│<span class="w">  </span>├──<span class="w"> </span>.aiida_node_metadata.yaml
+│<span class="w">  </span>├──<span class="w"> </span>inputs
+│<span class="w">  </span>│<span class="w">  </span>├──<span class="w"> </span>.aiida
+│<span class="w">  </span>│<span class="w">  </span>│<span class="w">  </span>├──<span class="w"> </span>calcinfo.json
+│<span class="w">  </span>│<span class="w">  </span>│<span class="w">  </span>└──<span class="w"> </span>job_tmpl.json
+│<span class="w">  </span>│<span class="w">  </span>├──<span class="w"> </span>_aiidasubmit.sh
+│<span class="w">  </span>│<span class="w">  </span>└──<span class="w"> </span>aiida.in
+│<span class="w">  </span>└──<span class="w"> </span>outputs
+│<span class="w">     </span>├──<span class="w"> </span>_scheduler-stderr.txt
+│<span class="w">     </span>├──<span class="w"> </span>_scheduler-stdout.txt
+│<span class="w">     </span>└──<span class="w"> </span>aiida.out
+├──<span class="w"> </span>aiida_dump_log.json
+└──<span class="w"> </span>README.md
+</pre></div>
+</div>
+<p>The <code class="docutils literal notranslate"><span class="pre">README.md</span></code> file provides a description of the directory structure, as well as useful information about the
+top-level process.
+The <code class="docutils literal notranslate"><span class="pre">.aiida_dump_safeguard</span></code> file is used to mark directories created by the dumping command to avoid accidental
+cleaning of wrong directories and the <code class="docutils literal notranslate"><span class="pre">aiida_dump_log.json</span></code> file contains tracking/logging information about the dump
+(explained further below).</p>
+<p>In the output directory, numbered subdirectories are created for each step of the workflow, resulting in the
+<code class="docutils literal notranslate"><span class="pre">01-multiply-30</span></code> and <code class="docutils literal notranslate"><span class="pre">02-ArithmeticAddCalculation-32</span></code> folders, where the prefixes denote the step in the workflow,
+and the appendices are given by the <code class="docutils literal notranslate"><span class="pre">ProcessNode</span></code> PKs.
+The raw calculation input and output files <code class="docutils literal notranslate"><span class="pre">aiida.in</span></code> and <code class="docutils literal notranslate"><span class="pre">aiida.out</span></code> of the <code class="docutils literal notranslate"><span class="pre">ArithmeticAddCalculation</span></code> are placed
+in <code class="docutils literal notranslate"><span class="pre">inputs</span></code> and <code class="docutils literal notranslate"><span class="pre">outputs</span></code>.
+In addition, these also contain the submission script <code class="docutils literal notranslate"><span class="pre">_aiidasubmit.sh</span></code>, as well as the scheduler stdout and stderr,
+<code class="docutils literal notranslate"><span class="pre">_scheduler-stdout.txt</span></code> and <code class="docutils literal notranslate"><span class="pre">_scheduler-stderr.txt</span></code>, respectively.
+Lastly, the source code of the <code class="docutils literal notranslate"><span class="pre">multiply</span></code> <code class="docutils literal notranslate"><span class="pre">calcfunction</span></code> presenting the first step of the workflow is contained in
+the <code class="docutils literal notranslate"><span class="pre">source_file</span></code>.
+Since child processes are explored recursively, arbitrarily complex, nested workflows can be dumped.
+Upon having a closer look at the directory, we also find the hidden <code class="docutils literal notranslate"><span class="pre">.aiida_node_metadata.yaml</span></code> files, which are
+created for every <code class="docutils literal notranslate"><span class="pre">ProcessNode</span></code> and contain additional information about the <code class="docutils literal notranslate"><span class="pre">Node</span></code>, the <code class="docutils literal notranslate"><span class="pre">User</span></code>, and the
+<code class="docutils literal notranslate"><span class="pre">Computer</span></code>, as well as the <code class="docutils literal notranslate"><span class="pre">.aiida</span></code> subdirectory with machine-readable
+AiiDA-internal data in JSON format.</p>
+<p>Further, the <code class="docutils literal notranslate"><span class="pre">-p</span></code> flag allows to specify a custom dumping path, and, as seen above, if none is provided, it is
+automatically generated from either the node <code class="docutils literal notranslate"><span class="pre">label</span></code>, the <code class="docutils literal notranslate"><span class="pre">process_label</span></code>, or <code class="docutils literal notranslate"><span class="pre">process_type</span></code> (based
+on availability, in that order) and the <code class="docutils literal notranslate"><span class="pre">pk</span></code>.
+By default, the command is run in <code class="docutils literal notranslate"><span class="pre">incremental</span></code> mode, meaning that files are gradually added to an existing directory.
+The behavior can be changed either via the <code class="docutils literal notranslate"><span class="pre">-n/--dry-run</span></code> flag, or the <code class="docutils literal notranslate"><span class="pre">-o/--overwrite</span></code> option to fully overwrite
+the existing dump target directory.
+Further, only sealed processes nodes are dumped by default, however, the behavior can be changed with the
+<code class="docutils literal notranslate"><span class="pre">--dump-unsealed</span></code> flag.
+This can be useful in conjunction with <code class="docutils literal notranslate"><span class="pre">--incremental</span></code> to gradually retrieve data while a process is still running.
+Furthermore, the <code class="docutils literal notranslate"><span class="pre">-f/--flat</span></code> flag can be used to dump all files for each <code class="docutils literal notranslate"><span class="pre">CalculationNode</span></code> of the workflow in a flat
+directory structure (the internal hierarchy of files stored in <code class="docutils literal notranslate"><span class="pre">FolderData</span></code> or <code class="docutils literal notranslate"><span class="pre">RemoteData</span></code> nodes is persisted,
+though), and the <code class="docutils literal notranslate"><span class="pre">--include-inputs/--exclude-inputs</span></code> (<code class="docutils literal notranslate"><span class="pre">--include-outputs/--exclude-outputs</span></code>) flags can be
+used to also dump additional node inputs (outputs) of each <code class="docutils literal notranslate"><span class="pre">CalculationNode</span></code> of the workflow into <code class="docutils literal notranslate"><span class="pre">node_inputs</span></code>
+(<code class="docutils literal notranslate"><span class="pre">node_outputs</span></code>) subdirectories.</p>
+</section>
+<section id="group-dumping">
+<h3>Group Dumping<a class="headerlink" href="#group-dumping" title="Link to this heading">#</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">New in version 2.7.</span></p>
+</div>
+<p>The functionality has recently been expanded to also dump data contained in groups, which can be achieved via:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>verdi<span class="w"> </span>group<span class="w"> </span>dump<span class="w"> </span>&lt;group-identifier&gt;
+</pre></div>
+</div>
+<p>This command will create a directory structure with all processes contained in the specified group. For example:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>verdi<span class="w"> </span>group<span class="w"> </span>dump<span class="w"> </span>my-calculations
+Warning:<span class="w"> </span>This<span class="w"> </span>is<span class="w"> </span>a<span class="w"> </span>new<span class="w"> </span>feature<span class="w"> </span>which<span class="w"> </span>is<span class="w"> </span>still<span class="w"> </span><span class="k">in</span><span class="w"> </span>its<span class="w"> </span>testing<span class="w"> </span>phase.<span class="w"> </span>If<span class="w"> </span>you<span class="w"> </span>encounter<span class="w"> </span>unexpected<span class="w"> </span>behavior<span class="w"> </span>or<span class="w"> </span>bugs,<span class="w"> </span>please<span class="w"> </span>report<span class="w"> </span>them<span class="w"> </span>via<span class="w"> </span>Discourse<span class="w"> </span>or<span class="w"> </span>GitHub.
+Report:<span class="w"> </span>No<span class="w"> </span>output<span class="w"> </span>path<span class="w"> </span>specified.<span class="w"> </span>Using<span class="w"> </span>default:<span class="w"> </span><span class="sb">`</span>&lt;my-pwd&gt;/my-calculations<span class="sb">`</span>
+Report:<span class="w"> </span>Starting<span class="w"> </span>dump<span class="w"> </span>of<span class="w"> </span>group<span class="w"> </span><span class="sb">`</span>my-calculations<span class="sb">`</span><span class="w"> </span><span class="o">(</span>PK:<span class="w"> </span><span class="m">1</span><span class="o">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="sb">`</span>incremental<span class="sb">`</span><span class="w"> </span>mode.
+Report:<span class="w"> </span>Dumping<span class="w"> </span><span class="m">1</span><span class="w"> </span>nodes<span class="w"> </span><span class="k">for</span><span class="w"> </span>group<span class="w"> </span><span class="s1">'my-calculations'</span>
+Report:<span class="w"> </span>Saving<span class="w"> </span>final<span class="w"> </span>dump<span class="w"> </span>log<span class="w"> </span>to<span class="w"> </span>file<span class="w"> </span><span class="sb">`</span>aiida_dump_log.json<span class="sb">`</span>.
+Success:<span class="w"> </span>Raw<span class="w"> </span>files<span class="w"> </span><span class="k">for</span><span class="w"> </span>group<span class="w"> </span><span class="sb">`</span>my-calculations<span class="sb">`</span><span class="w"> </span>dumped<span class="w"> </span>into<span class="w"> </span>folder<span class="w"> </span><span class="sb">`</span>my-calculations<span class="sb">`</span>.
+</pre></div>
+</div>
+<p>Will result in the following output directory:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>tree<span class="w"> </span>-a<span class="w"> </span>my-calculations/
+my-calculations
+├──<span class="w"> </span>.aiida_dump_safeguard
+├──<span class="w"> </span>aiida_dump_log.json
+└──<span class="w"> </span>calculations
+<span class="w">    </span>└──<span class="w"> </span>ArithmeticAddCalculation-4
+<span class="w">        </span>├──<span class="w"> </span>.aiida_dump_safeguard
+<span class="w">        </span>├──<span class="w"> </span>.aiida_node_metadata.yaml
+<span class="w">        </span>├──<span class="w"> </span>inputs
+<span class="w">        </span>│<span class="w">  </span>├──<span class="w"> </span>.aiida
+<span class="w">        </span>│<span class="w">  </span>│<span class="w">  </span>├──<span class="w"> </span>calcinfo.json
+<span class="w">        </span>│<span class="w">  </span>│<span class="w">  </span>└──<span class="w"> </span>job_tmpl.json
+<span class="w">        </span>│<span class="w">  </span>├──<span class="w"> </span>_aiidasubmit.sh
+<span class="w">        </span>│<span class="w">  </span>└──<span class="w"> </span>aiida.in
+<span class="w">        </span>└──<span class="w"> </span>outputs
+<span class="w">            </span>├──<span class="w"> </span>_scheduler-stderr.txt
+<span class="w">            </span>├──<span class="w"> </span>_scheduler-stdout.txt
+<span class="w">            </span>└──<span class="w"> </span>aiida.out
+</pre></div>
+</div>
+<p>And similarly for a group <code class="docutils literal notranslate"><span class="pre">my-workflows</span></code> with a <code class="docutils literal notranslate"><span class="pre">MultiplyAddWorkChain</span></code>:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>verdi<span class="w"> </span>group<span class="w"> </span>dump<span class="w"> </span>my-workflows
+Warning:<span class="w"> </span>This<span class="w"> </span>is<span class="w"> </span>a<span class="w"> </span>new<span class="w"> </span>feature<span class="w"> </span>which<span class="w"> </span>is<span class="w"> </span>still<span class="w"> </span><span class="k">in</span><span class="w"> </span>its<span class="w"> </span>testing<span class="w"> </span>phase.<span class="w"> </span>If<span class="w"> </span>you<span class="w"> </span>encounter<span class="w"> </span>unexpected<span class="w"> </span>behavior<span class="w"> </span>or<span class="w"> </span>bugs,<span class="w"> </span>please<span class="w"> </span>report<span class="w"> </span>them<span class="w"> </span>via<span class="w"> </span>Discourse<span class="w"> </span>or<span class="w"> </span>GitHub.
+Report:<span class="w"> </span>No<span class="w"> </span>output<span class="w"> </span>path<span class="w"> </span>specified.<span class="w"> </span>Using<span class="w"> </span>default:<span class="w"> </span><span class="sb">`</span>/home/geiger_j/aiida_projects/verdi-profile-dump/dev-dumps/docs/my-workflows<span class="sb">`</span>
+Report:<span class="w"> </span>Starting<span class="w"> </span>dump<span class="w"> </span>of<span class="w"> </span>group<span class="w"> </span><span class="sb">`</span>my-workflows<span class="sb">`</span><span class="w"> </span><span class="o">(</span>PK:<span class="w"> </span><span class="m">2</span><span class="o">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="sb">`</span>incremental<span class="sb">`</span><span class="w"> </span>mode.
+Report:<span class="w"> </span>Dumping<span class="w"> </span><span class="m">1</span><span class="w"> </span>nodes<span class="w"> </span><span class="k">for</span><span class="w"> </span>group<span class="w"> </span><span class="s1">'my-workflows'</span>
+Report:<span class="w"> </span>Saving<span class="w"> </span>final<span class="w"> </span>dump<span class="w"> </span>log<span class="w"> </span>to<span class="w"> </span>file<span class="w"> </span><span class="sb">`</span>aiida_dump_log.json<span class="sb">`</span>.
+Success:<span class="w"> </span>Raw<span class="w"> </span>files<span class="w"> </span><span class="k">for</span><span class="w"> </span>group<span class="w"> </span><span class="sb">`</span>my-workflows<span class="sb">`</span><span class="w"> </span>dumped<span class="w"> </span>into<span class="w"> </span>folder<span class="w"> </span><span class="sb">`</span>my-workflows<span class="sb">`</span>.
+</pre></div>
+</div>
+<p>And the following output directory:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>tree<span class="w"> </span>-a<span class="w"> </span>my-workflows/
+my-workflows
+├──<span class="w"> </span>.aiida_dump_safeguard
+├──<span class="w"> </span>aiida_dump_log.json
+└──<span class="w"> </span>workflows
+<span class="w">    </span>└──<span class="w"> </span>MultiplyAddWorkChain-11
+<span class="w">        </span>├──<span class="w"> </span>.aiida_dump_safeguard
+<span class="w">        </span>├──<span class="w"> </span>.aiida_node_metadata.yaml
+<span class="w">        </span>├──<span class="w"> </span><span class="m">01</span>-multiply-12
+<span class="w">        </span>│<span class="w">  </span>├──<span class="w"> </span>.aiida_dump_safeguard
+<span class="w">        </span>│<span class="w">  </span>├──<span class="w"> </span>.aiida_node_metadata.yaml
+<span class="w">        </span>│<span class="w">  </span>└──<span class="w"> </span>inputs
+<span class="w">        </span>│<span class="w">     </span>└──<span class="w"> </span>source_file
+<span class="w">        </span>└──<span class="w"> </span><span class="m">02</span>-ArithmeticAddCalculation-14
+<span class="w">            </span>├──<span class="w"> </span>.aiida_dump_safeguard
+<span class="w">            </span>├──<span class="w"> </span>.aiida_node_metadata.yaml
+<span class="w">            </span>├──<span class="w"> </span>inputs
+<span class="w">            </span>│<span class="w">  </span>├──<span class="w"> </span>.aiida
+<span class="w">            </span>│<span class="w">  </span>│<span class="w">  </span>├──<span class="w"> </span>calcinfo.json
+<span class="w">            </span>│<span class="w">  </span>│<span class="w">  </span>└──<span class="w"> </span>job_tmpl.json
+<span class="w">            </span>│<span class="w">  </span>├──<span class="w"> </span>_aiidasubmit.sh
+<span class="w">            </span>│<span class="w">  </span>└──<span class="w"> </span>aiida.in
+<span class="w">            </span>└──<span class="w"> </span>outputs
+<span class="w">                </span>├──<span class="w"> </span>_scheduler-stderr.txt
+<span class="w">                </span>├──<span class="w"> </span>_scheduler-stdout.txt
+<span class="w">                </span>└──<span class="w"> </span>aiida.out
+</pre></div>
+</div>
+<p>To keep track of the dumping progress, the <code class="docutils literal notranslate"><span class="pre">aiida_dump_log.json</span></code> contains the dumped <code class="docutils literal notranslate"><span class="pre">calculations</span></code>, <code class="docutils literal notranslate"><span class="pre">workflows</span></code>,
+<code class="docutils literal notranslate"><span class="pre">groups</span></code> and <code class="docutils literal notranslate"><span class="pre">data</span></code> (to be implemented), including the dump path, possible symlinks, duplicate output directories,
+and the directory <code class="docutils literal notranslate"><span class="pre">mtime</span></code> and size, the dumping time, as well as the groups-to-nodes and nodes-to-groups mapping after
+every <code class="docutils literal notranslate"><span class="pre">dump</span></code> operation.
+In effect, the successive usage of (any) <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">dump</span></code> command allows one to incrementally populate the given <code class="docutils literal notranslate"><span class="pre">dump</span></code>
+output directory, while data is created by AiiDA.
+E.g., after dumping the <code class="docutils literal notranslate"><span class="pre">my-calculations</span></code> group, it contains the following content:</p>
+<div class="highlight-json notranslate"><div class="highlight"><pre><span></span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"calculations"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"71d69fc2-a911-4715-9151-dcc422691fbd"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"calculations/ArithmeticAddCalculation-4"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"symlinks"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span>
+<span class="w">            </span><span class="nt">"duplicates"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span>
+<span class="w">            </span><span class="nt">"dir_mtime"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2025-05-21T09:23:59.008399+00:00"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"dir_size"</span><span class="p">:</span><span class="w"> </span><span class="mi">2890</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="nt">"workflows"</span><span class="p">:</span><span class="w"> </span><span class="p">{},</span>
+<span class="w">    </span><span class="nt">"groups"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"2c7e0144-c7fe-4b5c-9d64-4c4315332861"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nt">"path"</span><span class="p">:</span><span class="w"> </span><span class="s2">"."</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"symlinks"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span>
+<span class="w">            </span><span class="nt">"duplicates"</span><span class="p">:</span><span class="w"> </span><span class="p">[],</span>
+<span class="w">            </span><span class="nt">"dir_mtime"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2025-05-21T09:23:59.008399+00:00"</span><span class="p">,</span>
+<span class="w">            </span><span class="nt">"dir_size"</span><span class="p">:</span><span class="w"> </span><span class="mi">2890</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="nt">"data"</span><span class="p">:</span><span class="w"> </span><span class="p">{},</span>
+<span class="w">    </span><span class="nt">"last_dump_time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2025-05-21T11:23:58.880261+02:00"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"group_node_mapping"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"group_to_nodes"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nt">"2c7e0144-c7fe-4b5c-9d64-4c4315332861"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">                </span><span class="s2">"71d69fc2-a911-4715-9151-dcc422691fbd"</span>
+<span class="w">            </span><span class="p">],</span>
+<span class="w">            </span><span class="nt">"20e93a51-f3ef-46d0-a69f-5626064ff69a"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">                </span><span class="s2">"407a6751-5f7c-48b8-b945-d48a5f48a883"</span>
+<span class="w">            </span><span class="p">]</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="w">        </span><span class="nt">"node_to_groups"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="nt">"71d69fc2-a911-4715-9151-dcc422691fbd"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">                </span><span class="s2">"2c7e0144-c7fe-4b5c-9d64-4c4315332861"</span>
+<span class="w">            </span><span class="p">],</span>
+<span class="w">            </span><span class="nt">"407a6751-5f7c-48b8-b945-d48a5f48a883"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">                </span><span class="s2">"20e93a51-f3ef-46d0-a69f-5626064ff69a"</span>
+<span class="w">            </span><span class="p">]</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>If one then runs a new <code class="docutils literal notranslate"><span class="pre">ArthmeticAddCalculation</span></code>, adds it to the <code class="docutils literal notranslate"><span class="pre">my-calculations</span></code> group, and executes <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">group</span>
+<span class="pre">dump</span> <span class="pre">my-calculations</span></code> command, one obtains:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>verdi<span class="w"> </span>group<span class="w"> </span>dump<span class="w"> </span>my-calculations
+Warning:<span class="w"> </span>This<span class="w"> </span>is<span class="w"> </span>a<span class="w"> </span>new<span class="w"> </span>feature<span class="w"> </span>which<span class="w"> </span>is<span class="w"> </span>still<span class="w"> </span><span class="k">in</span><span class="w"> </span>its<span class="w"> </span>testing<span class="w"> </span>phase.<span class="w"> </span>If<span class="w"> </span>you<span class="w"> </span>encounter<span class="w"> </span>unexpected<span class="w"> </span>behavior<span class="w"> </span>or<span class="w"> </span>bugs,<span class="w"> </span>please<span class="w"> </span>report<span class="w"> </span>them<span class="w"> </span>via<span class="w"> </span>Discourse<span class="w"> </span>or<span class="w"> </span>GitHub.
+Report:<span class="w"> </span>No<span class="w"> </span>output<span class="w"> </span>path<span class="w"> </span>specified.<span class="w"> </span>Using<span class="w"> </span>default:<span class="w"> </span><span class="sb">`</span>&lt;my-pwd&gt;/my-calculations<span class="sb">`</span>
+Report:<span class="w"> </span>Starting<span class="w"> </span>dump<span class="w"> </span>of<span class="w"> </span>group<span class="w"> </span><span class="sb">`</span>my-calculations<span class="sb">`</span><span class="w"> </span><span class="o">(</span>PK:<span class="w"> </span><span class="m">1</span><span class="o">)</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="sb">`</span>incremental<span class="sb">`</span><span class="w"> </span>mode.
+Report:<span class="w"> </span>Processing<span class="w"> </span>group<span class="w"> </span>changes.
+Report:<span class="w"> </span>Processing<span class="w"> </span><span class="m">1</span><span class="w"> </span>modified<span class="w"> </span>groups<span class="w"> </span><span class="o">(</span>membership<span class="o">)</span>:<span class="w"> </span><span class="o">[</span><span class="s1">'my-calculations'</span><span class="o">]</span>
+Report:<span class="w"> </span>Dumping<span class="w"> </span><span class="m">1</span><span class="w"> </span>nodes<span class="w"> </span><span class="k">for</span><span class="w"> </span>group<span class="w"> </span><span class="s1">'my-calculations'</span>
+Report:<span class="w"> </span>Saving<span class="w"> </span>final<span class="w"> </span>dump<span class="w"> </span>log<span class="w"> </span>to<span class="w"> </span>file<span class="w"> </span><span class="sb">`</span>aiida_dump_log.json<span class="sb">`</span>.
+Success:<span class="w"> </span>Raw<span class="w"> </span>files<span class="w"> </span><span class="k">for</span><span class="w"> </span>group<span class="w"> </span><span class="sb">`</span>my-calculations<span class="sb">`</span><span class="w"> </span>dumped<span class="w"> </span>into<span class="w"> </span>folder<span class="w"> </span><span class="sb">`</span>my-calculations<span class="sb">`</span>.
+</pre></div>
+</div>
+<p>As evident from the report, the command picked up that only a single new node was added to the <code class="docutils literal notranslate"><span class="pre">my-calculations</span></code> group since the last execution and dumped it.</p>
+<p>In addition to the options for dumping individual processes, the <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">group</span> <span class="pre">dump</span></code> command provides further
+configuration options, e.g., to apply various time filters via <code class="docutils literal notranslate"><span class="pre">-p/--past-days</span></code>, <code class="docutils literal notranslate"><span class="pre">--start-date</span></code>, <code class="docutils literal notranslate"><span class="pre">--end-date</span></code>, and
+<code class="docutils literal notranslate"><span class="pre">--filter-by-last-dump-time</span></code>, as well as changes to the output directory structure.
+For the latter, the <code class="docutils literal notranslate"><span class="pre">--only-top-level-calcs</span></code> and <code class="docutils literal notranslate"><span class="pre">--only-top-level-workflows</span></code> flags dictate
+if data of calculations/workflows called by other processes should be dumped again in their own dedicated directories
+(in addition to being explicitly part of the output directory of the top-level workflow).
+To avoid data duplication, both flags are true by default, however, if a sub-calculation/workflow has been explicitly
+added to a group, this filtering is circumvented, and a dedicated directory is created for the given
+sub-calculation/workflow.
+In the case that the configuration would lead to sub-calculations/workflows being dumped more than once, the
+<code class="docutils literal notranslate"><span class="pre">--symlink-calcs</span></code> flag can be used to instead symlink from the dedicated dump-directories of the given sub-processes
+to the top-level workflow dump directory, avoiding data duplication.
+Finally, with the <code class="docutils literal notranslate"><span class="pre">--delete-missing</span></code> flag, dump output directories of nodes that were previously dumped but have since
+been removed from AiiDA’s database are cleaned, as well as their entries removed from the log JSON file.
+As the <code class="docutils literal notranslate"><span class="pre">dump</span></code> commands intend to mirror AiiDA’s internal data state, this flag is true by default.</p>
+</section>
+<section id="profile-dumping">
+<h3>Profile Dumping<a class="headerlink" href="#profile-dumping" title="Link to this heading">#</a></h3>
+<div class="versionadded">
+<p><span class="versionmodified added">New in version 2.7.</span></p>
+</div>
+<p>Going even further, you can now also dump the data from an entire AiiDA profile to disk.
+To avoid initiating the <code class="docutils literal notranslate"><span class="pre">dump</span></code> operation for possibly very large databases, if no options are provided, no data is being dumped:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>verdi<span class="w"> </span>profile<span class="w"> </span>dump
+Warning:<span class="w"> </span>This<span class="w"> </span>is<span class="w"> </span>a<span class="w"> </span>new<span class="w"> </span>feature<span class="w"> </span>which<span class="w"> </span>is<span class="w"> </span>still<span class="w"> </span><span class="k">in</span><span class="w"> </span>its<span class="w"> </span>testing<span class="w"> </span>phase.<span class="w"> </span>If<span class="w"> </span>you<span class="w"> </span>encounter<span class="w"> </span>unexpected<span class="w"> </span>behavior<span class="w"> </span>or<span class="w"> </span>bugs,<span class="w"> </span>please<span class="w"> </span>report<span class="w"> </span>them<span class="w"> </span>via<span class="w"> </span>Discourse<span class="w"> </span>or<span class="w"> </span>GitHub.
+Report:<span class="w"> </span>No<span class="w"> </span>output<span class="w"> </span>path<span class="w"> </span>specified.<span class="w"> </span>Using<span class="w"> </span>default:<span class="w"> </span><span class="s1">'&lt;my-pwd&gt;/my-profile'</span>
+Warning:<span class="w"> </span>No<span class="w"> </span>profile<span class="w"> </span>data<span class="w"> </span>explicitly<span class="w"> </span>selected.<span class="w"> </span>No<span class="w"> </span>dump<span class="w"> </span>will<span class="w"> </span>be<span class="w"> </span>performed.<span class="w"> </span>Either<span class="w"> </span><span class="k">select</span><span class="w"> </span>everything<span class="w"> </span>via<span class="w"> </span><span class="sb">`</span><span class="nv">all_entries</span><span class="o">=</span>True<span class="sb">`</span>,<span class="w"> </span>or<span class="w"> </span>filter<span class="w"> </span>via<span class="w"> </span><span class="sb">`</span>groups<span class="sb">`</span>,<span class="w"> </span><span class="sb">`</span>user<span class="sb">`</span>,<span class="w"> </span>etc.
+</pre></div>
+</div>
+<p>Instead, if all data of the profile should be dumped, use the <code class="docutils literal notranslate"><span class="pre">--all</span></code> flag, or select a subset of your AiiDA data
+using <code class="docutils literal notranslate"><span class="pre">--groups</span></code>, <code class="docutils literal notranslate"><span class="pre">--user</span></code>, filters, one of the various time-based filter options the command provides (see above).</p>
+<p>If we run with <code class="docutils literal notranslate"><span class="pre">--all</span></code> on our current profile, we get the following result:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>verdi<span class="w"> </span>profile<span class="w"> </span>dump<span class="w"> </span>--all
+Warning:<span class="w"> </span>This<span class="w"> </span>is<span class="w"> </span>a<span class="w"> </span>new<span class="w"> </span>feature<span class="w"> </span>which<span class="w"> </span>is<span class="w"> </span>still<span class="w"> </span><span class="k">in</span><span class="w"> </span>its<span class="w"> </span>testing<span class="w"> </span>phase.<span class="w"> </span>If<span class="w"> </span>you<span class="w"> </span>encounter<span class="w"> </span>unexpected<span class="w"> </span>behavior<span class="w"> </span>or<span class="w"> </span>bugs,<span class="w"> </span>please<span class="w"> </span>report<span class="w"> </span>them<span class="w"> </span>via<span class="w"> </span>Discourse<span class="w"> </span>or<span class="w"> </span>GitHub.
+Report:<span class="w"> </span>No<span class="w"> </span>output<span class="w"> </span>path<span class="w"> </span>specified.<span class="w"> </span>Using<span class="w"> </span>default:<span class="w"> </span><span class="s1">'&lt;my-pwd&gt;/my-profile'</span>
+Report:<span class="w"> </span>Starting<span class="w"> </span>dump<span class="w"> </span>of<span class="w"> </span>profile<span class="w"> </span><span class="sb">`</span>my-profile<span class="sb">`</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="sb">`</span>incremental<span class="sb">`</span><span class="w"> </span>mode.
+Report:<span class="w"> </span>Processing<span class="w"> </span>group<span class="w"> </span>changes.
+Report:<span class="w"> </span>Processing<span class="w"> </span><span class="m">2</span><span class="w"> </span>new<span class="w"> </span>or<span class="w"> </span>modified<span class="w"> </span>groups:<span class="w"> </span><span class="o">[</span><span class="s1">'my-calculations'</span>,<span class="w"> </span><span class="s1">'my-workflows'</span><span class="o">]</span>
+Report:<span class="w"> </span>Dumping<span class="w"> </span><span class="m">1</span><span class="w"> </span>nodes<span class="w"> </span><span class="k">for</span><span class="w"> </span>group<span class="w"> </span><span class="s1">'my-calculations'</span>
+Report:<span class="w"> </span>Dumping<span class="w"> </span><span class="m">1</span><span class="w"> </span>nodes<span class="w"> </span><span class="k">for</span><span class="w"> </span>group<span class="w"> </span><span class="s1">'my-workflows'</span>
+Report:<span class="w"> </span>Saving<span class="w"> </span>final<span class="w"> </span>dump<span class="w"> </span>log<span class="w"> </span>to<span class="w"> </span>file<span class="w"> </span><span class="sb">`</span>aiida_dump_log.json<span class="sb">`</span>.
+Success:<span class="w"> </span>Raw<span class="w"> </span>files<span class="w"> </span><span class="k">for</span><span class="w"> </span>profile<span class="w"> </span><span class="sb">`</span>my-profile<span class="sb">`</span><span class="w"> </span>dumped<span class="w"> </span>into<span class="w"> </span>folder<span class="w"> </span><span class="sb">`</span>my-profile<span class="sb">`</span>.
+</pre></div>
+</div>
+<p>The resulting directory preserves the group organization:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>tree<span class="w"> </span>-a<span class="w"> </span>my-profile/
+my-profile
+├──<span class="w"> </span>.aiida_dump_safeguard
+├──<span class="w"> </span>aiida_dump_log.json
+└──<span class="w"> </span>groups
+<span class="w">    </span>├──<span class="w"> </span>my-calculations
+<span class="w">    </span>│<span class="w">  </span>├──<span class="w"> </span>.aiida_dump_safeguard
+<span class="w">    </span>│<span class="w">  </span>└──<span class="w"> </span>calculations
+<span class="w">    </span>│<span class="w">     </span>└──<span class="w"> </span>ArithmeticAddCalculation-4
+<span class="w">    </span>│<span class="w">        </span>├──<span class="w"> </span>.aiida_dump_safeguard
+<span class="w">    </span>│<span class="w">        </span>├──<span class="w"> </span>.aiida_node_metadata.yaml
+<span class="w">    </span>│<span class="w">        </span>├──<span class="w"> </span>inputs
+<span class="w">    </span>│<span class="w">        </span>│<span class="w">  </span>├──<span class="w"> </span>.aiida
+<span class="w">    </span>│<span class="w">        </span>│<span class="w">  </span>│<span class="w">  </span>├──<span class="w"> </span>calcinfo.json
+<span class="w">    </span>│<span class="w">        </span>│<span class="w">  </span>│<span class="w">  </span>└──<span class="w"> </span>job_tmpl.json
+<span class="w">    </span>│<span class="w">        </span>│<span class="w">  </span>├──<span class="w"> </span>_aiidasubmit.sh
+<span class="w">    </span>│<span class="w">        </span>│<span class="w">  </span>└──<span class="w"> </span>aiida.in
+<span class="w">    </span>│<span class="w">        </span>└──<span class="w"> </span>outputs
+<span class="w">    </span>│<span class="w">           </span>├──<span class="w"> </span>_scheduler-stderr.txt
+<span class="w">    </span>│<span class="w">           </span>├──<span class="w"> </span>_scheduler-stdout.txt
+<span class="w">    </span>│<span class="w">           </span>└──<span class="w"> </span>aiida.out
+<span class="w">    </span>└──<span class="w"> </span>my-workflows
+<span class="w">        </span>├──<span class="w"> </span>.aiida_dump_safeguard
+<span class="w">        </span>└──<span class="w"> </span>workflows
+<span class="w">            </span>└──<span class="w"> </span>MultiplyAddWorkChain-11
+<span class="w">                </span>├──<span class="w"> </span>.aiida_dump_safeguard
+<span class="w">                </span>├──<span class="w"> </span>.aiida_node_metadata.yaml
+<span class="w">                </span>├──<span class="w"> </span><span class="m">01</span>-multiply-12
+<span class="w">                </span>│<span class="w">  </span>├──<span class="w"> </span>.aiida_dump_safeguard
+<span class="w">                </span>│<span class="w">  </span>├──<span class="w"> </span>.aiida_node_metadata.yaml
+<span class="w">                </span>│<span class="w">  </span>└──<span class="w"> </span>inputs
+<span class="w">                </span>│<span class="w">     </span>└──<span class="w"> </span>source_file
+<span class="w">                </span>└──<span class="w"> </span><span class="m">02</span>-ArithmeticAddCalculation-14
+<span class="w">                   </span>├──<span class="w"> </span>.aiida_dump_safeguard
+<span class="w">                   </span>├──<span class="w"> </span>.aiida_node_metadata.yaml
+<span class="w">                   </span>├──<span class="w"> </span>inputs
+<span class="w">                   </span>│<span class="w">  </span>├──<span class="w"> </span>.aiida
+<span class="w">                   </span>│<span class="w">  </span>│<span class="w">  </span>├──<span class="w"> </span>calcinfo.json
+<span class="w">                   </span>│<span class="w">  </span>│<span class="w">  </span>└──<span class="w"> </span>job_tmpl.json
+<span class="w">                   </span>│<span class="w">  </span>├──<span class="w"> </span>_aiidasubmit.sh
+<span class="w">                   </span>│<span class="w">  </span>└──<span class="w"> </span>aiida.in
+<span class="w">                   </span>└──<span class="w"> </span>outputs
+<span class="w">                       </span>├──<span class="w"> </span>_scheduler-stderr.txt
+<span class="w">                       </span>├──<span class="w"> </span>_scheduler-stdout.txt
+<span class="w">                       </span>└──<span class="w"> </span>aiida.out
+</pre></div>
+</div>
+<p>Finally, in addition to the configuration of process and group dumping, the <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">profile</span> <span class="pre">dump</span></code> provides again a few
+additional options, most importantly,
+<code class="docutils literal notranslate"><span class="pre">--organize-by-groups</span></code> to toggle if AiiDA’s internal data organization by groups
+should be preserved in the dump output directory (defaults to true),
+<code class="docutils literal notranslate"><span class="pre">--also-ungrouped</span></code> if also nodes that are not organized by groups should be included in the selected set for dumping
+(defaults to false),
+<code class="docutils literal notranslate"><span class="pre">--relabel-groups</span></code> if relabelling of groups in AiiDA’s DB has taken place since the last dumping operation, and the
+changes should be reflected in the dumping output directory and the log JSON file (this is a separate option and not
+done by default, as it requires verification of the group structure and dump organization, and can therefore be
+computationally demanding).</p>
+</section>
+<section id="python-api">
+<h3>Python API<a class="headerlink" href="#python-api" title="Link to this heading">#</a></h3>
+<p>The dump functionality is also available via the Python API:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida</span><span class="w"> </span><span class="kn">import</span> <span class="n">orm</span><span class="p">,</span> <span class="n">load_profile</span>
+
+<span class="c1"># Dump the default profile</span>
+<span class="n">process_node</span> <span class="o">=</span> <span class="n">orm</span><span class="o">.</span><span class="n">load_node</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>  <span class="c1"># ArithmeticAddCalculation node</span>
+<span class="n">process_node</span><span class="o">.</span><span class="n">dump</span><span class="p">()</span>
+
+<span class="c1"># Dump a group</span>
+<span class="n">group</span> <span class="o">=</span> <span class="n">orm</span><span class="o">.</span><span class="n">load_group</span><span class="p">(</span><span class="s2">"my-calculations"</span><span class="p">)</span>
+<span class="n">group</span><span class="o">.</span><span class="n">dump</span><span class="p">()</span>
+
+<span class="c1"># Dump the default profile -&gt; Need to  explicitly select all entries</span>
+<span class="n">profile</span> <span class="o">=</span> <span class="n">load_profile</span><span class="p">()</span>
+<span class="n">profile</span><span class="o">.</span><span class="n">dump</span><span class="p">(</span><span class="n">all_entries</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The <code class="docutils literal notranslate"><span class="pre">dump</span></code> methods of the currently supported <code class="docutils literal notranslate"><span class="pre">orm.ProcessNode</span></code>, <code class="docutils literal notranslate"><span class="pre">orm.Group</span></code>, and <code class="docutils literal notranslate"><span class="pre">Profile</span></code> classes expose the
+same sets of options that are also exposed via the <code class="docutils literal notranslate"><span class="pre">verdi</span></code> CLI.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The previous <code class="docutils literal notranslate"><span class="pre">ProcessDumper</span></code> class is still available as part of the Python API, but it is being deprecated and is not
+recommended anymore.
+Please use the new <code class="docutils literal notranslate"><span class="pre">.dump()</span></code> methods of the respective <code class="docutils literal notranslate"><span class="pre">orm.ProcessNode</span></code> (and subclass) instances instead.</p>
+</div>
+</section>
+<section id="usage-scenarios">
+<h3>Usage Scenarios<a class="headerlink" href="#usage-scenarios" title="Link to this heading">#</a></h3>
+<p>The data dumping functionality was designed to bridge the gap between research conducted with AiiDA and scientists not familiar with AiiDA. Some common use cases include:</p>
+<ol class="arabic simple">
+<li><p>Sharing simulation results with collaborators who don’t use AiiDA</p></li>
+<li><p>Periodically running the <code class="docutils literal notranslate"><span class="pre">dump</span></code> command to mirror changes to a local directory while working on an AiiDA project</p></li>
+<li><p>Analyzing data using traditional shell tools outside of AiiDA’s programmatic approach (e.g., for beginners not yet
+familiar with AiiDA’s API)</p></li>
+</ol>
+</section>
+<section id="provenance">
+<span id="how-to-data-import-provenance"></span><h3>Provenance<a class="headerlink" href="#provenance" title="Link to this heading">#</a></h3>
+<p>While AiiDA will automatically keep the provenance of data that is created by it through calculations and workflows, this is clearly not the case when creating data nodes manually, as described in the previous section.
+Typically, the manual creation of data happens at the beginning of a project when data from external databases is imported as a starting point for further calculations.
+To still keep some form of provenance, the <code class="xref py py-class docutils literal notranslate"><span class="pre">Data</span></code> base class allows to record the _source_ of the data it contains.
+When constructing a new data node, of any type, you can pass a dictionary with information of the source under the <code class="docutils literal notranslate"><span class="pre">source</span></code> keyword argument:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">data</span> <span class="o">=</span> <span class="n">Data</span><span class="p">(</span><span class="n">source</span><span class="o">=</span><span class="p">{</span><span class="s1">'uri'</span><span class="p">:</span> <span class="s1">'http://some.domain.org/files?id=12345'</span><span class="p">,</span> <span class="s1">'id'</span><span class="p">:</span> <span class="s1">'12345'</span><span class="p">})</span>
+</pre></div>
+</div>
+<p>Once stored, this data can always be retrieved through the <code class="docutils literal notranslate"><span class="pre">source</span></code> property:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">data</span><span class="o">.</span><span class="n">source</span>   <span class="c1"># Will return the ``source`` dictionary that was passed in the constructor, if any</span>
+</pre></div>
+</div>
+<p>The following list shows all the keys that are allowed to be set in the <code class="docutils literal notranslate"><span class="pre">source</span></code> dictionary:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">db_name</span></code>: The name of the external database.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">db_uri</span></code>: The base URI of the external database.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">uri</span></code>: The exact URI of where the data can be retrieved. Ideally this is a persistent URI.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">id</span></code>: The external ID with which the data is identified in the external database.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">version</span></code>: The version of the data, if any.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">extras</span></code>: Optional dictionary with other fields for source description.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">source_md5</span></code>: MD5 checksum of the data.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">description</span></code>: Human-readable free form description of the data’s source.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">license</span></code>: A string with the type of license that applies to the data, if any.</p></li>
+</ul>
+<p>If any other keys are defined, an exception will be raised by the constructor.</p>
+</section>
+</section>
+<section id="organizing-data">
+<span id="how-to-data-organize"></span><h2>Organizing data<a class="headerlink" href="#organizing-data" title="Link to this heading">#</a></h2>
+<section id="how-to-group-nodes">
+<span id="how-to-data-organize-group"></span><h3>How to group nodes<a class="headerlink" href="#how-to-group-nodes" title="Link to this heading">#</a></h3>
+<p>AiiDA’s database is great for automatically storing all your data, but sometimes it can be tricky to navigate this flat data store.
+To create some order in this mass of data, you can <em>group</em> sets of nodes together, just as you would with files in folders on your filesystem.
+A folder, in this analogy, is represented by the <code class="xref py py-class docutils literal notranslate"><span class="pre">Group</span></code> class.
+Each group instance can hold any amount of nodes and any node can be contained in any number of groups.
+A typical use case is to store all nodes that share a common property in a single group.</p>
+<p>Below we show how to perform a typical set of operations one may want to perform with groups.</p>
+<section id="create-a-new-group">
+<h4>Create a new group<a class="headerlink" href="#create-a-new-group" title="Link to this heading">#</a></h4>
+<p>From the command line interface:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>create<span class="w"> </span>test_group
+</pre></div>
+</div>
+<p>From the Python interface:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [1]: </span><span class="n">group</span> <span class="o">=</span> <span class="n">Group</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">'test_group'</span><span class="p">)</span>
+
+<span class="gp">In [2]: </span><span class="n">group</span><span class="o">.</span><span class="n">store</span><span class="p">()</span>
+<span class="gh">Out[2]: </span><span class="go">&lt;Group: "test_group" [type core], of user xxx@xx.com&gt;</span>
+</pre></div>
+</div>
+</section>
+<section id="list-available-groups">
+<h4>List available groups<a class="headerlink" href="#list-available-groups" title="Link to this heading">#</a></h4>
+<p>Example:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>list
+</pre></div>
+</div>
+<p>Groups come in different types, indicated by their type string.
+By default <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">group</span> <span class="pre">list</span></code> only shows groups of the type <em>core</em>.
+In case you want to show groups of another type use <code class="docutils literal notranslate"><span class="pre">-T/--type-string</span></code> option.
+If you want to show groups of all types, use the <code class="docutils literal notranslate"><span class="pre">-a/--all-types</span></code> option.</p>
+<p>For example, to list groups of type <code class="docutils literal notranslate"><span class="pre">core.auto</span></code>, use:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>list<span class="w"> </span>-T<span class="w"> </span>core.auto
+</pre></div>
+</div>
+<p>Similarly, we can use the <code class="docutils literal notranslate"><span class="pre">type_string</span></code> key to filter groups with the <code class="docutils literal notranslate"><span class="pre">QueryBuilder</span></code>:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [1]: </span><span class="n">QueryBuilder</span><span class="p">()</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">Group</span><span class="p">,</span> <span class="n">filters</span><span class="o">=</span><span class="p">{</span><span class="s1">'type_string'</span><span class="p">:</span> <span class="s1">'core'</span><span class="p">})</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">flat</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="gh">Out[1]:</span>
+<span class="go">[&lt;Group: "another_group" [type core], of user xxx@xx.com&gt;,</span>
+<span class="go">&lt;Group: "old_group" [type core], of user xxx@xx.com&gt;,</span>
+<span class="go">&lt;Group: "new_group" [type core], of user xxx@xx.com&gt;]</span>
+</pre></div>
+</div>
+</section>
+<section id="add-nodes-to-a-group">
+<h4>Add nodes to a group<a class="headerlink" href="#add-nodes-to-a-group" title="Link to this heading">#</a></h4>
+<p>Once the <code class="docutils literal notranslate"><span class="pre">test_group</span></code> has been created, we can add nodes to it.
+For example, to add a node with <code class="docutils literal notranslate"><span class="pre">pk=1</span></code> to the group we could either use the command line interface:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>add-nodes<span class="w"> </span>-G<span class="w"> </span>test_group<span class="w"> </span><span class="m">1</span>
+<span class="go">Do you really want to add 1 nodes to Group&lt;test_group&gt;? [y/N]: y</span>
+</pre></div>
+</div>
+<p>Or the Python interface:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [1]: </span><span class="n">group</span><span class="o">.</span><span class="n">add_nodes</span><span class="p">(</span><span class="n">load_node</span><span class="p">(</span><span class="n">pk</span><span class="o">=</span><span class="mi">1</span><span class="p">))</span>
+</pre></div>
+</div>
+</section>
+<section id="show-information-about-a-group">
+<h4>Show information about a group<a class="headerlink" href="#show-information-about-a-group" title="Link to this heading">#</a></h4>
+<p>From the command line interface:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>show<span class="w"> </span>test_group
+
+<span class="go">-----------------  ----------------</span>
+<span class="go">Group label        test_group</span>
+<span class="go">Group type_string  user</span>
+<span class="go">Group description  &lt;no description&gt;</span>
+<span class="go">-----------------  ----------------</span>
+<span class="gp"># </span>Nodes:
+<span class="go">PK    Type            Created</span>
+<span class="go">----  --------------  ---------------</span>
+<span class="go"> 1    InstalledCode   26D:21h:45m ago</span>
+</pre></div>
+</div>
+</section>
+<section id="remove-nodes-from-a-group">
+<h4>Remove nodes from a group<a class="headerlink" href="#remove-nodes-from-a-group" title="Link to this heading">#</a></h4>
+<p>From the command line interface:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>remove-nodes<span class="w"> </span>-G<span class="w"> </span>test_group<span class="w"> </span><span class="m">1</span>
+<span class="go">Do you really want to remove 1 nodes from Group&lt;test_group&gt;? [y/N]: y</span>
+</pre></div>
+</div>
+<p>From the Python interface:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [1]: </span><span class="n">group</span> <span class="o">=</span> <span class="n">load_group</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">'test_group'</span><span class="p">)</span>
+
+<span class="gp">In [2]: </span><span class="n">group</span><span class="o">.</span><span class="n">remove_nodes</span><span class="p">([</span><span class="n">load_node</span><span class="p">(</span><span class="mi">1</span><span class="p">)])</span>
+</pre></div>
+</div>
+<p>Alternatively, you might want to remove <em>all</em> nodes from the group.
+In the command line you just need to add <code class="docutils literal notranslate"><span class="pre">-c/--clear</span></code> option to <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">group</span> <span class="pre">remove-nodes</span> <span class="pre">..</span></code></p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>remove-nodes<span class="w"> </span>-c<span class="w"> </span>-G<span class="w"> </span>test_group
+<span class="go">Do you really want to remove ALL the nodes from Group&lt;test_group&gt;? [y/N]:</span>
+</pre></div>
+</div>
+<p>In the Python interface you can use <code class="docutils literal notranslate"><span class="pre">.clear()</span></code> method to achieve the same goal:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [1]: </span><span class="n">group</span> <span class="o">=</span> <span class="n">load_group</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">'test_group'</span><span class="p">)</span>
+
+<span class="gp">In [2]: </span><span class="n">group</span><span class="o">.</span><span class="n">clear</span><span class="p">()</span>
+</pre></div>
+</div>
+</section>
+<section id="rename-a-group">
+<h4>Rename a group<a class="headerlink" href="#rename-a-group" title="Link to this heading">#</a></h4>
+<p>From the command line interface:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>relabel<span class="w"> </span>test_group<span class="w"> </span>old_group
+<span class="go">Success: Label changed to old_group</span>
+</pre></div>
+</div>
+<p>From the Python interface:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [1]: </span><span class="n">group</span> <span class="o">=</span> <span class="n">load_group</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">'old_group'</span><span class="p">)</span>
+
+<span class="gp">In [2]: </span><span class="n">group</span><span class="o">.</span><span class="n">label</span> <span class="o">=</span> <span class="s1">'another_group'</span>
+</pre></div>
+</div>
+</section>
+<section id="delete-a-group">
+<h4>Delete a group<a class="headerlink" href="#delete-a-group" title="Link to this heading">#</a></h4>
+<p>From the command line interface:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>delete<span class="w"> </span>another_group
+<span class="go">Are you sure to delete Group&lt;another_group&gt;? [y/N]: y</span>
+<span class="go">Success: Group&lt;another_group&gt; deleted.</span>
+</pre></div>
+</div>
+<p>Any deletion operation related to groups, by default, will not affect the nodes themselves.
+For example if you delete a group, the nodes that belonged to the group will remain in the database.
+The same happens if you remove nodes from the group – they will remain in the database but won’t belong to the group anymore.</p>
+<p>If you also wish to delete the nodes, when deleting the group, use the <code class="docutils literal notranslate"><span class="pre">--delete-nodes</span></code> option:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>delete<span class="w"> </span>another_group<span class="w"> </span>--delete-nodes
+</pre></div>
+</div>
+</section>
+<section id="copy-one-group-into-another">
+<h4>Copy one group into another<a class="headerlink" href="#copy-one-group-into-another" title="Link to this heading">#</a></h4>
+<p>This operation will copy the nodes of the source group into the destination group.
+If the destination group does not yet exist, it will be created automatically.</p>
+<p>From the command line interface:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>copy<span class="w"> </span>source_group<span class="w"> </span>dest_group
+<span class="go">Success: Nodes copied from group&lt;source_group&gt; to group&lt;dest_group&gt;</span>
+</pre></div>
+</div>
+<p>From the Python interface:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [1]: </span><span class="n">src_group</span> <span class="o">=</span> <span class="n">Group</span><span class="o">.</span><span class="n">collection</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">'source_group'</span><span class="p">)</span>
+
+<span class="gp">In [2]: </span><span class="n">dest_group</span> <span class="o">=</span> <span class="n">Group</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">'destination_group'</span><span class="p">)</span><span class="o">.</span><span class="n">store</span><span class="p">()</span>
+
+<span class="gp">In [3]: </span><span class="n">dest_group</span><span class="o">.</span><span class="n">add_nodes</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">src_group</span><span class="o">.</span><span class="n">nodes</span><span class="p">))</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="examples-for-using-groups">
+<h3>Examples for using groups<a class="headerlink" href="#examples-for-using-groups" title="Link to this heading">#</a></h3>
+<p>In this section, we will provide some practical examples of how one can use Groups to structure and organize the nodes in the database.</p>
+<section id="group-structures-with-a-similar-property">
+<span id="how-to-data-group-similar"></span><h4>Group structures with a similar property<a class="headerlink" href="#group-structures-with-a-similar-property" title="Link to this heading">#</a></h4>
+<p>Suppose, we wanted to group all structures for which the computed bandgap is higher than <code class="docutils literal notranslate"><span class="pre">1.0</span> <span class="pre">eV</span></code> in a group named <code class="docutils literal notranslate"><span class="pre">promising_structures</span></code>, one could use the following approach:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Finding the structures with the bandgap &gt; 1.0.</span>
+<span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">StructureData</span><span class="p">,</span>  <span class="n">tag</span><span class="o">=</span><span class="s1">'structure'</span><span class="p">,</span> <span class="n">project</span><span class="o">=</span><span class="s1">'*'</span><span class="p">)</span> <span class="c1"># Here we are projecting the entire structure object</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">CalcJobNode</span><span class="p">,</span> <span class="n">with_incoming</span><span class="o">=</span><span class="s1">'structure'</span><span class="p">,</span> <span class="n">tag</span><span class="o">=</span><span class="s1">'calculation'</span><span class="p">)</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">Dict</span><span class="p">,</span> <span class="n">with_incoming</span><span class="o">=</span><span class="s1">'calculation'</span><span class="p">,</span> <span class="n">filters</span><span class="o">=</span><span class="p">{</span><span class="s1">'attributes.bandgap'</span><span class="p">:</span> <span class="p">{</span><span class="s1">'&gt;'</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">}})</span>
+
+<span class="c1"># Adding the structures in 'promising_structures' group.</span>
+<span class="n">group</span> <span class="o">=</span> <span class="n">load_group</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">'promising_structures'</span><span class="p">)</span>
+<span class="n">group</span><span class="o">.</span><span class="n">add_nodes</span><span class="p">(</span><span class="n">q</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">flat</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Any node can be included in a group only once and if it is added again, it is simply ignored.
+This means that add_nodes can be safely called multiple times, and only nodes that weren’t already part of the group, will be added.</p>
+</div>
+</section>
+<section id="use-grouped-data-for-further-processing">
+<h4>Use grouped data for further processing<a class="headerlink" href="#use-grouped-data-for-further-processing" title="Link to this heading">#</a></h4>
+<p>Here we demonstrate how to submit calculations for structures that all belong to a group named <code class="docutils literal notranslate"><span class="pre">promising_structures</span></code>:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Querying the structures that belong to the 'promising_structures' group.</span>
+<span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">Group</span><span class="p">,</span> <span class="n">filters</span><span class="o">=</span><span class="p">{</span><span class="s1">'label'</span><span class="p">:</span> <span class="s1">'promising_structures'</span><span class="p">},</span> <span class="n">tag</span><span class="o">=</span><span class="s1">'group'</span><span class="p">)</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">StructureData</span><span class="p">,</span> <span class="n">with_group</span><span class="o">=</span><span class="s1">'group'</span><span class="p">)</span>
+
+<span class="c1"># Submitting the simulations.</span>
+<span class="k">for</span> <span class="n">structure</span> <span class="ow">in</span> <span class="n">qb</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">flat</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+    <span class="n">builder</span> <span class="o">=</span> <span class="n">SomeWorkChain</span><span class="o">.</span><span class="n">get_builder</span><span class="p">()</span>
+    <span class="n">builder</span><span class="o">.</span><span class="n">structure</span> <span class="o">=</span> <span class="n">structure</span>
+    <span class="o">...</span>
+    <span class="n">submit</span><span class="p">(</span><span class="n">builder</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Note, however, that one can also use <code class="docutils literal notranslate"><span class="pre">group.nodes</span></code> to access the nodes of the group.
+To achieve the same result as above one would need to do something as follows:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">group</span> <span class="o">=</span> <span class="n">load_group</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">'promising_structures'</span><span class="p">)</span>
+
+<span class="c1"># Here make sure to include only structures, as group can contain any nodes.</span>
+<span class="n">structures</span> <span class="o">=</span> <span class="p">[</span><span class="n">node</span> <span class="k">for</span> <span class="n">node</span> <span class="ow">in</span> <span class="n">group</span><span class="o">.</span><span class="n">nodes</span> <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">node</span><span class="p">,</span> <span class="n">StructureData</span><span class="p">)]</span>
+<span class="k">for</span> <span class="n">structure</span> <span class="ow">in</span> <span class="n">structures</span><span class="p">:</span>
+    <span class="n">builder</span> <span class="o">=</span> <span class="n">SomeWorkChain</span><span class="o">.</span><span class="n">get_builder</span><span class="p">()</span>
+    <span class="n">builder</span><span class="o">.</span><span class="n">structure</span> <span class="o">=</span> <span class="n">structure</span>
+    <span class="o">...</span>
+    <span class="n">submit</span><span class="p">(</span><span class="n">builder</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>To find all structures that have a property <code class="docutils literal notranslate"><span class="pre">property_a</span></code> with a value lower than <code class="docutils literal notranslate"><span class="pre">1</span></code> and also belong to the <code class="docutils literal notranslate"><span class="pre">promising_structures</span></code> group, one could build a query as follows:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">qb</span> <span class="o">=</span> <span class="n">QueryBuilder</span><span class="p">()</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">Group</span><span class="p">,</span> <span class="n">filters</span><span class="o">=</span><span class="p">{</span><span class="s1">'label'</span><span class="p">:</span> <span class="s1">'promising_structures'</span><span class="p">},</span> <span class="n">tag</span><span class="o">=</span><span class="s1">'group'</span><span class="p">)</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">StructureData</span><span class="p">,</span> <span class="n">with_group</span><span class="o">=</span><span class="s1">'group'</span><span class="p">,</span> <span class="n">tag</span><span class="o">=</span><span class="s1">'structure'</span><span class="p">,</span> <span class="n">project</span><span class="o">=</span><span class="s1">'*'</span><span class="p">)</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">SomeWorkChain</span><span class="p">,</span> <span class="n">with_incoming</span><span class="o">=</span><span class="s1">'structure'</span><span class="p">,</span> <span class="n">tag</span><span class="o">=</span><span class="s1">'calculation'</span><span class="p">)</span>
+<span class="n">qb</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">Dict</span><span class="p">,</span> <span class="n">with_incoming</span><span class="o">=</span><span class="s1">'calculation'</span><span class="p">,</span> <span class="n">filters</span><span class="o">=</span><span class="p">{</span><span class="s1">'attributes.property_a'</span><span class="p">:</span> <span class="p">{</span><span class="s1">'&lt;'</span><span class="p">:</span> <span class="mi">1</span><span class="p">}})</span>
+</pre></div>
+</div>
+<p>The return value of <code class="docutils literal notranslate"><span class="pre">qb.all(flat=True)</span></code> would contain all the structures matching the above mentioned criteria.</p>
+</section>
+</section>
+<section id="organise-groups-in-hierarchies">
+<span id="how-to-data-organize-grouppath"></span><h3>Organise groups in hierarchies<a class="headerlink" href="#organise-groups-in-hierarchies" title="Link to this heading">#</a></h3>
+<p>Groups in AiiDA are inherently “flat”, in that groups may only contain nodes and not other groups.
+However it is possible to construct <em>virtual</em> group hierarchies based on delimited group labels, using the <code class="xref py py-class docutils literal notranslate"><span class="pre">GroupPath</span></code> utility.</p>
+<p><code class="xref py py-class docutils literal notranslate"><span class="pre">GroupPath</span></code> is designed to work in much the same way as Python’s <a class="reference external" href="https://docs.python.org/3/library/pathlib.html#pathlib.Path" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">pathlib.Path</span></code></a>, whereby paths are denoted by forward slash characters ‘/’ in group labels.</p>
+<p>For example say we have the groups:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>list
+
+<span class="go">PK    Label                    Type string    User</span>
+<span class="go">----  -----------------        -------------  --------------</span>
+<span class="go">1     base1/sub_group1         core           user@email.com</span>
+<span class="go">2     base1/sub_group2         core           user@email.com</span>
+<span class="go">3     base2/other/sub_group3   core           user@email.com</span>
+</pre></div>
+</div>
+<p>We can also access them from the command-line as:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>path<span class="w"> </span>ls<span class="w"> </span>-l
+<span class="go">Path         Sub-Groups</span>
+<span class="go">---------  ------------</span>
+<span class="go">base1                 2</span>
+<span class="go">base2                 1</span>
+<span class="gp">$ </span>verdi<span class="w"> </span>group<span class="w"> </span>path<span class="w"> </span>ls<span class="w"> </span>base1
+<span class="go">base1/sub_group1</span>
+<span class="go">base1/sub_group2</span>
+</pre></div>
+</div>
+<p>Or from the python interface:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [1]: </span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida.tools.groups</span><span class="w"> </span><span class="kn">import</span> <span class="n">GroupPath</span>
+<span class="gp">In [2]: </span><span class="n">path</span> <span class="o">=</span> <span class="n">GroupPath</span><span class="p">(</span><span class="s2">"base1"</span><span class="p">)</span>
+<span class="gp">In [3]: </span><span class="nb">print</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">path</span><span class="o">.</span><span class="n">children</span><span class="p">))</span>
+<span class="gh">Out[3]: </span><span class="go">[GroupPath('base1/sub_group2', cls='&lt;class 'aiida.orm.groups.Group'&gt;'),</span>
+<span class="go">         GroupPath('base1/sub_group1', cls='&lt;class 'aiida.orm.groups.Group'&gt;')]</span>
+</pre></div>
+</div>
+<p>The <code class="docutils literal notranslate"><span class="pre">GroupPath</span></code> can be constructed using indexing or “divisors”:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [4]: </span><span class="n">path</span> <span class="o">=</span> <span class="n">GroupPath</span><span class="p">()</span>
+<span class="gp">In [5]: </span><span class="n">path</span><span class="p">[</span><span class="s2">"base1"</span><span class="p">]</span> <span class="o">==</span> <span class="n">path</span> <span class="o">/</span> <span class="s2">"base1"</span>
+<span class="gh">Out[5]: </span><span class="go">True</span>
+</pre></div>
+</div>
+<p>Using the <code class="xref py py-func docutils literal notranslate"><span class="pre">browse()</span></code> attribute, you can also construct the paths as preceding attributes.
+This is useful in interactive environments, whereby available paths will be shown in the tab-completion:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [6]: </span><span class="n">path</span><span class="o">.</span><span class="n">browse</span><span class="o">.</span><span class="n">base1</span><span class="o">.</span><span class="n">sub_group2</span><span class="p">()</span>
+<span class="gh">Out[6]: </span><span class="go">GroupPath('base1/sub_group2', cls='&lt;class 'aiida.orm.groups.Group'&gt;')</span>
+</pre></div>
+</div>
+<p>To check the existence of a path element:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [7]: </span><span class="s2">"base1"</span> <span class="ow">in</span> <span class="n">path</span>
+<span class="gh">Out[7]: </span><span class="go">True</span>
+</pre></div>
+</div>
+<p>A group may be “virtual”, in which case its label does not directly relate to a group, or the group can be retrieved with the <code class="xref py py-func docutils literal notranslate"><span class="pre">get_group()</span></code> method:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [8]: </span><span class="n">path</span><span class="o">.</span><span class="n">is_virtual</span>
+<span class="gh">Out[8]: </span><span class="go">True</span>
+<span class="gp">In [9]: </span><span class="n">path</span><span class="o">.</span><span class="n">get_group</span><span class="p">()</span> <span class="ow">is</span> <span class="kc">None</span>
+<span class="gh">Out[9]: </span><span class="go">True</span>
+<span class="gp">In [10]: </span><span class="n">path</span><span class="p">[</span><span class="s2">"base1/sub_group1"</span><span class="p">]</span><span class="o">.</span><span class="n">is_virtual</span>
+<span class="gh">Out[10]: </span><span class="go">False</span>
+<span class="gp">In [11]: </span><span class="n">path</span><span class="p">[</span><span class="s2">"base1/sub_group1"</span><span class="p">]</span><span class="o">.</span><span class="n">get_group</span><span class="p">()</span>
+<span class="gh">Out[11]: </span><span class="go">&lt;Group: "base1/sub_group1" [type core], of user user@email.com&gt;</span>
+</pre></div>
+</div>
+<p>Groups can be created and destroyed:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [12]: </span><span class="n">path</span><span class="p">[</span><span class="s2">"base1/sub_group1"</span><span class="p">]</span><span class="o">.</span><span class="n">delete_group</span><span class="p">()</span>
+<span class="gp">In [13]: </span><span class="n">path</span><span class="p">[</span><span class="s2">"base1/sub_group1"</span><span class="p">]</span><span class="o">.</span><span class="n">is_virtual</span>
+<span class="gh">Out[13]: </span><span class="go">True</span>
+<span class="gp">In [14]: </span><span class="n">path</span><span class="p">[</span><span class="s2">"base1/sub_group1"</span><span class="p">]</span><span class="o">.</span><span class="n">get_or_create_group</span><span class="p">()</span>
+<span class="gh">Out[14]: </span><span class="go">(&lt;Group: "base1/sub_group1" [type core], of user user@email.com&gt;, True)</span>
+<span class="gp">In [15]: </span><span class="n">path</span><span class="p">[</span><span class="s2">"base1/sub_group1"</span><span class="p">]</span><span class="o">.</span><span class="n">is_virtual</span>
+<span class="gh">Out[15]: </span><span class="go">False</span>
+</pre></div>
+</div>
+<p>To traverse paths, use the <code class="xref py py-func docutils literal notranslate"><span class="pre">children()</span></code> attribute - for recursive traversal, use <code class="xref py py-func docutils literal notranslate"><span class="pre">walk()</span></code>:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [16]: </span><span class="k">for</span> <span class="n">subpath</span> <span class="ow">in</span> <span class="n">path</span><span class="o">.</span><span class="n">walk</span><span class="p">(</span><span class="n">return_virtual</span><span class="o">=</span><span class="kc">False</span><span class="p">):</span>
+<span class="go">    ...:     print(subpath)</span>
+<span class="go">    ...:</span>
+<span class="go">GroupPath('base1/sub_group1', cls='&lt;class 'aiida.orm.groups.Group'&gt;')</span>
+<span class="go">GroupPath('base1/sub_group2', cls='&lt;class 'aiida.orm.groups.Group'&gt;')</span>
+<span class="go">GroupPath('base2/other/sub_group3', cls='&lt;class 'aiida.orm.groups.Group'&gt;')</span>
+</pre></div>
+</div>
+<p>You can also traverse directly through the nodes of a path, optionally filtering by node class and any other filters allowed by the <a class="reference internal" href="query.html#how-to-query"><span class="std std-ref">QueryBuilder</span></a>:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [17]: </span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida.orm</span><span class="w"> </span><span class="kn">import</span> <span class="n">Data</span>
+<span class="gp">In [18]: </span><span class="n">data</span> <span class="o">=</span> <span class="n">Data</span><span class="p">()</span>
+<span class="gp">In [19]: </span><span class="n">data</span><span class="o">.</span><span class="n">base</span><span class="o">.</span><span class="n">extras</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="s2">"key"</span><span class="p">,</span> <span class="s2">"value"</span><span class="p">)</span>
+<span class="gp">In [20]: </span><span class="n">data</span><span class="o">.</span><span class="n">store</span><span class="p">()</span>
+<span class="gh">Out[20]: </span><span class="go">&lt;Data: uuid: 0adb5224-585d-4fd4-99ae-20a071972ddd (pk: 1)&gt;</span>
+<span class="gp">In [21]: </span><span class="n">path</span><span class="p">[</span><span class="s2">"base1/sub_group1"</span><span class="p">]</span><span class="o">.</span><span class="n">get_group</span><span class="p">()</span><span class="o">.</span><span class="n">add_nodes</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
+<span class="gp">In [21]: </span><span class="nb">next</span><span class="p">(</span><span class="n">path</span><span class="o">.</span><span class="n">walk_nodes</span><span class="p">(</span><span class="n">node_class</span><span class="o">=</span><span class="n">Data</span><span class="p">,</span> <span class="n">filters</span><span class="o">=</span><span class="p">{</span><span class="s2">"extras.key"</span><span class="p">:</span> <span class="s2">"value"</span><span class="p">}))</span>
+<span class="gh">Out[21]: </span><span class="go">WalkNodeResult(group_path=GroupPath('base1/sub_group1', cls='&lt;class 'aiida.orm.groups.Group'&gt;'),</span>
+<span class="go">node=&lt;Data: uuid: 0adb5224-585d-4fd4-99ae-20a071972ddd (pk: 1)&gt;)</span>
+</pre></div>
+</div>
+<p>Finally, you can also specify the <code class="docutils literal notranslate"><span class="pre">Group</span></code> subclasses (as discussed above):</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [22]: </span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida.orm</span><span class="w"> </span><span class="kn">import</span> <span class="n">UpfFamily</span>
+<span class="gp">In [23]: </span><span class="n">path2</span> <span class="o">=</span> <span class="n">GroupPath</span><span class="p">(</span><span class="bp">cls</span><span class="o">=</span><span class="n">UpfFamily</span><span class="p">)</span>
+<span class="gp">In [24]: </span><span class="n">path2</span><span class="p">[</span><span class="s2">"base1"</span><span class="p">]</span><span class="o">.</span><span class="n">get_or_create_group</span><span class="p">()</span>
+<span class="gh">Out[24]: </span><span class="go">(&lt;UpfFamily: "base1" [type core.upf], of user user@email.com&gt;, True)</span>
+</pre></div>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A <code class="xref py py-class docutils literal notranslate"><span class="pre">GroupPath</span></code> instance will only recognise groups of the instantiated <code class="docutils literal notranslate"><span class="pre">cls</span></code> type.
+The default <code class="docutils literal notranslate"><span class="pre">cls</span></code> is <code class="docutils literal notranslate"><span class="pre">aiida.orm.Group</span></code>:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [25]: </span><span class="n">orm</span><span class="o">.</span><span class="n">UpfFamily</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s2">"a"</span><span class="p">)</span><span class="o">.</span><span class="n">store</span><span class="p">()</span>
+<span class="gh">Out[25]: </span><span class="go">&lt;UpfFamily: "a" [type core.upf], of user user@email.com&gt;</span>
+<span class="gp">In [26]: </span><span class="n">GroupPath</span><span class="p">(</span><span class="s2">"a"</span><span class="p">)</span><span class="o">.</span><span class="n">is_virtual</span>
+<span class="gh">Out[26]: </span><span class="go">True</span>
+<span class="gp">In [27]: </span><span class="n">GroupPath</span><span class="p">(</span><span class="s2">"a"</span><span class="p">,</span> <span class="bp">cls</span><span class="o">=</span><span class="n">orm</span><span class="o">.</span><span class="n">UpfFamily</span><span class="p">)</span><span class="o">.</span><span class="n">is_virtual</span>
+<span class="gh">Out[27]: </span><span class="go">False</span>
+</pre></div>
+</div>
+</div>
+</section>
+</section>
+<section id="deleting-data">
+<span id="how-to-data-delete"></span><h2>Deleting data<a class="headerlink" href="#deleting-data" title="Link to this heading">#</a></h2>
+<p>By default, every time you run or submit a new calculation, AiiDA will create for you new nodes in the database, and will never replace or delete data.
+There are cases, however, when it might be useful to delete nodes that are not useful anymore, for instance test runs or incorrect/wrong data and calculations.
+For this case, AiiDA provides the <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">node</span> <span class="pre">delete</span></code> command and the <code class="xref py py-func docutils literal notranslate"><span class="pre">delete_nodes()</span></code> function, to remove the nodes from the provenance graph.</p>
+<div class="admonition caution">
+<p class="admonition-title">Caution</p>
+<p>Once the data is deleted, there is no way to recover it (unless you made a backup).</p>
+</div>
+<p>Critically, note that even if you ask to delete only one node, <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">node</span> <span class="pre">delete</span></code> will typically delete a number of additional linked nodes, in order to preserve a consistent state of the provenance graph.
+For instance, if you delete an input of a calculation, AiiDA will delete also the calculation itself (as otherwise you would be effectively changing the inputs to that calculation in the provenance graph).
+The full set of consistency rules are explained in detail <a class="reference internal" href="../topics/provenance/consistency.html#topics-provenance-consistency"><span class="std std-ref">here</span></a>.</p>
+<p>Therefore: always check the output of <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">node</span> <span class="pre">delete</span></code> to make sure that it is not deleting more than you expect.
+You can also use the <code class="docutils literal notranslate"><span class="pre">--dry-run</span></code> flag of <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">node</span> <span class="pre">delete</span></code> to see what the command would do without performing any actual operation.</p>
+<p>In addition, there are a number of additional rules that are not mandatory to ensure consistency, but can be toggled by the user.
+For instance, you can set <code class="docutils literal notranslate"><span class="pre">--create-forward</span></code> if, when deleting a calculation, you want to delete also the data it produced (using instead <code class="docutils literal notranslate"><span class="pre">--no-create-forward</span></code> will delete the calculation only, keeping the output data: note that this effectively strips out the provenance information of the output data).
+The full list of these flags is available from the help command <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">node</span> <span class="pre">delete</span> <span class="pre">-h</span></code>.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida.tools</span><span class="w"> </span><span class="kn">import</span> <span class="n">delete_nodes</span>
+<span class="n">pks_to_be_deleted</span> <span class="o">=</span> <span class="n">delete_nodes</span><span class="p">(</span>
+    <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">],</span> <span class="n">dry_run</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">create_forward</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">call_calc_forward</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">call_work_forward</span><span class="o">=</span><span class="kc">True</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+<section id="deleting-computers">
+<h3>Deleting computers<a class="headerlink" href="#deleting-computers" title="Link to this heading">#</a></h3>
+<p>To delete a computer, you can use <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">computer</span> <span class="pre">delete</span></code>.
+This command is mostly useful if, right after creating a computer, you realise that there was an error and you want to remove it.
+In particular, note that <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">computer</span> <span class="pre">delete</span></code> will prevent execution if the computer has been already used by at least one node. In this case, you will need to use <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">node</span> <span class="pre">delete</span></code> to delete first the corresponding nodes.</p>
+</section>
+<section id="deleting-mutable-data">
+<h3>Deleting mutable data<a class="headerlink" href="#deleting-mutable-data" title="Link to this heading">#</a></h3>
+<p>A subset of data in AiiDA is mutable also after storing a node, and is used as a convenience for the user to tag/group/comment on data.
+This data can be safely deleted at any time.
+This includes, notably:</p>
+<ul class="simple">
+<li><p><em>Node extras</em>: These can be deleted using <code class="xref py py-attr docutils literal notranslate"><span class="pre">Node.base.extras</span></code>.</p></li>
+<li><p><em>Node comments</em>: These can be removed using <code class="xref py py-attr docutils literal notranslate"><span class="pre">Node.base.comments</span></code>.</p></li>
+<li><p><em>Groups</em>: These can be deleted using <code class="xref py py-meth docutils literal notranslate"><span class="pre">Group.objects.delete()</span></code>.
+This command will only delete the group, not the nodes contained in the group.</p></li>
+</ul>
+</section>
+<section id="completely-deleting-an-aiida-profile">
+<h3>Completely deleting an AiiDA profile<a class="headerlink" href="#completely-deleting-an-aiida-profile" title="Link to this heading">#</a></h3>
+<p>If you don’t want to selectively delete some nodes, but instead want to delete a whole AiiDA profile altogether, use the <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">profile</span> <span class="pre">delete</span></code> command.
+This command will delete both the file repository and the database.</p>
+<div class="admonition danger">
+<p class="admonition-title">Danger</p>
+<p>It is not possible to restore a deleted profile unless it was previously backed up!</p>
+</div>
+</section>
+</section>
+<section id="transferring-data">
+<span id="how-to-data-transfer"></span><h2>Transferring data<a class="headerlink" href="#transferring-data" title="Link to this heading">#</a></h2>
+<div class="admonition danger">
+<p class="admonition-title">Danger</p>
+<p>This feature is still in beta version and its API might change in the near future.
+It is therefore not recommended that you rely on it for your public/production workflows.</p>
+<p>Moreover, feedback on its implementation is much appreciated (at <a class="github reference external" href="https://github.com/aiidateam/aiida-core/issues/4811">aiidateam/aiida-core#4811</a>).</p>
+</div>
+<p>When a calculation job is launched, AiiDA will create a <code class="xref py py-class docutils literal notranslate"><span class="pre">RemoteData</span></code> node that is attached as an output node to the calculation node with the label <code class="docutils literal notranslate"><span class="pre">remote_folder</span></code>.
+The input files generated by the <code class="docutils literal notranslate"><span class="pre">CalcJob</span></code> plugin are copied to this remote folder and, since the job is executed there as well, the code will produce its output files in that same remote folder also.
+Since the <code class="xref py py-class docutils literal notranslate"><span class="pre">RemoteData</span></code> node only explicitly stores the filepath on the remote computer, and not its actual contents, it functions more or less like a symbolic link.
+That means that if the remote folder gets deleted, there will be no way to retrieve its contents.
+The <code class="docutils literal notranslate"><span class="pre">CalcJob</span></code> plugin can for that reason specify some files that should be <a class="reference internal" href="../topics/calculations/usage.html#topics-calculations-usage-calcjobs-file-lists-retrieve"><span class="std std-ref">retrieved</span></a> and stored locally in a <code class="xref py py-class docutils literal notranslate"><span class="pre">FolderData</span></code> node for safekeeing, which is attached to the calculation node as an output with the label <code class="docutils literal notranslate"><span class="pre">retrieved_folder</span></code>.</p>
+<p>Although the <a class="reference internal" href="../topics/calculations/usage.html#topics-calculations-usage-calcjobs-file-lists-retrieve"><span class="std std-ref">retrieve_list</span></a> allows to specify what output files are to be retrieved locally, this has to be done <em>before</em> the calculation is submitted.
+In order to provide more flexibility in deciding what files of completed calculation jobs are to be stored locally, even after it has terminated, AiiDA ships with a the <code class="xref py py-class docutils literal notranslate"><span class="pre">TransferCalculation</span></code> plugin.
+This calculation plugin enables to retrieve files from a remote machine and save them in a local <code class="xref py py-class docutils literal notranslate"><span class="pre">FolderData</span></code>.
+The specifications of what to copy are provided through an input of type</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [1]: </span><span class="n">instructions_cont</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="go">    ... instructions_cont['retrieve_files'] = True</span>
+<span class="go">    ... instructions_cont['symlink_files'] = [</span>
+<span class="go">    ...     ('node_keyname', 'source/path/filename', 'target/path/filename'),</span>
+<span class="go">    ... ]</span>
+<span class="go">    ... instructions_node = orm.Dict(dict=instructions_cont)</span>
+</pre></div>
+</div>
+<p>The <code class="docutils literal notranslate"><span class="pre">'source/path/filename'</span></code> and <code class="docutils literal notranslate"><span class="pre">'target/path/filename'</span></code> are both relative paths (to their respective folders).
+The <code class="docutils literal notranslate"><span class="pre">node_keyname</span></code> is a string that will be used when providing the source <code class="xref py py-class docutils literal notranslate"><span class="pre">RemoteData</span></code> node to the calculation.
+You also need to provide the computer between which the transfer will occur:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [2]: </span><span class="n">transfer_builder</span> <span class="o">=</span> <span class="n">CalculationFactory</span><span class="p">(</span><span class="s1">'core.transfer'</span><span class="p">)</span><span class="o">.</span><span class="n">get_builder</span><span class="p">()</span>
+<span class="go">    ... transfer_builder.instructions = instructions_node</span>
+<span class="go">    ... transfer_builder.source_nodes = {'node_keyname': source_node}</span>
+<span class="go">    ... transfer_builder.metadata.computer = source_node.computer</span>
+</pre></div>
+</div>
+<p>The variable <code class="docutils literal notranslate"><span class="pre">source_node</span></code> here corresponds to the <code class="docutils literal notranslate"><span class="pre">RemoteData</span></code> node whose contents need to be retrieved.
+Finally, you just run or submit the calculation as you would do with any other:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [2]: </span><span class="kn">from</span><span class="w"> </span><span class="nn">aiida.engine</span><span class="w"> </span><span class="kn">import</span> <span class="n">submit</span>
+<span class="go">    ... submit(transfer_builder)</span>
+</pre></div>
+</div>
+<p>You can also use this to copy local files into a new <code class="xref py py-class docutils literal notranslate"><span class="pre">RemoteData</span></code> folder.
+For this you first have to adapt the instructions to set <code class="docutils literal notranslate"><span class="pre">'retrieve_files'</span></code> to <code class="docutils literal notranslate"><span class="pre">False</span></code> and use a <code class="docutils literal notranslate"><span class="pre">'local_files'</span></code> list instead of the <code class="docutils literal notranslate"><span class="pre">'symlink_files'</span></code>:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [1]: </span><span class="n">instructions_cont</span> <span class="o">=</span> <span class="p">{}</span>
+<span class="go">    ... instructions_cont['retrieve_files'] = False</span>
+<span class="go">    ... instructions_cont['local_files'] = [</span>
+<span class="go">    ...     ('node_keyname', 'source/path/filename', 'target/path/filename'),</span>
+<span class="go">    ... ]</span>
+<span class="go">    ... instructions_node = orm.Dict(dict=instructions_cont)</span>
+</pre></div>
+</div>
+<p>It is also relevant to note that, in this case, the <code class="docutils literal notranslate"><span class="pre">source_node</span></code> will be of type <code class="xref py py-class docutils literal notranslate"><span class="pre">FolderData</span></code> so you will have to manually select the computer to where you want to copy the files.
+You can do this by looking at your available computers running <code class="docutils literal notranslate"><span class="pre">verdi</span> <span class="pre">computer</span> <span class="pre">list</span></code> and using the label shown to load it with <code class="xref py py-func docutils literal notranslate"><span class="pre">load_computer()</span></code>:</p>
+<div class="highlight-ipython notranslate"><div class="highlight"><pre><span></span><span class="gp">In [2]: </span><span class="n">transfer_builder</span><span class="o">.</span><span class="n">metadata</span><span class="o">.</span><span class="n">computer</span> <span class="o">=</span> <span class="n">load_computer</span><span class="p">(</span><span class="s1">'some-computer-label'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>Both when uploading or retrieving, you can copy multiple files by appending them to the list of the <code class="docutils literal notranslate"><span class="pre">local_files</span></code> or <code class="docutils literal notranslate"><span class="pre">symlink_files</span></code> keys in the instructions input, respectively.
+It is also possible to copy files from any number of nodes by providing several <code class="docutils literal notranslate"><span class="pre">source_node</span></code> s, each with a different <code class="docutils literal notranslate"><span class="pre">'node_keyname'</span></code>.
+The target node will always be one (so you can <em>“gather”</em> files in a single call, but not <em>“distribute”</em> them).</p>
+<p>For a walkthrough on dumping process data to disk and querying with the improved <code class="docutils literal notranslate"><span class="pre">QueryBuilder</span></code> syntax, see also <a class="reference external" href="https://aiida.net/news/posts/2024-10-04-data-access.html">Improvements in the ways to get your data out of AiiDA</a>.</p>
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="workchains_restart.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">How to write error-resistant workflows</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="query.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">How to find and query for data</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav class="bd-toc-nav page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#importing-data">Importing data</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dumping-data-to-disk">Dumping data to disk</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#process-dumping">Process dumping</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#group-dumping">Group Dumping</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#profile-dumping">Profile Dumping</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#python-api">Python API</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#usage-scenarios">Usage Scenarios</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#provenance">Provenance</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#organizing-data">Organizing data</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#how-to-group-nodes">How to group nodes</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#create-a-new-group">Create a new group</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#list-available-groups">List available groups</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#add-nodes-to-a-group">Add nodes to a group</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#show-information-about-a-group">Show information about a group</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#remove-nodes-from-a-group">Remove nodes from a group</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#rename-a-group">Rename a group</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#delete-a-group">Delete a group</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#copy-one-group-into-another">Copy one group into another</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#examples-for-using-groups">Examples for using groups</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#group-structures-with-a-similar-property">Group structures with a similar property</a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#use-grouped-data-for-further-processing">Use grouped data for further processing</a></li>
+</ul>
+</li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#organise-groups-in-hierarchies">Organise groups in hierarchies</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#deleting-data">Deleting data</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#deleting-computers">Deleting computers</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#deleting-mutable-data">Deleting mutable data</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#completely-deleting-an-aiida-profile">Completely deleting an AiiDA profile</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#transferring-data">Transferring data</a></li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+  
+  <div class="tocsection editthispage">
+    <a href="https://github.com/aiidateam/aiida-core/edit/main/docs/source/howto/data.rst">
+      <i class="fa-solid fa-pencil"></i>
+      
+      
+        
+          Edit on GitHub
+        
+      
+    </a>
+  </div>
+</div>
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="../_sources/howto/data.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+<footer class="footer mt-5 mt-md-0">
+  <div class="container">
+    <p>
+    Supported by the <a class="reference external" href="http://www.marvel-nccr.ch">MARVEL National Centre of Competence in Research</a>, the <a class="reference external" href="http://www.max-centre.eu">MaX European Centre of Excellence</a> and the <a class="reference external" href="https://www.materialscloud.org/swissuniversities">swissuniversities P-5 project “Materials Cloud”</a>.<br>
+    AiiDA is a <a class="reference external" href="https://www.numfocus.org">NumFOCUS</a> affiliated project.
+        </p>
+  </div>
+</footer>
+<script>
+var editPagePath = document.querySelector("div.tocsection.editthispage a").href;
+var pathSegments = editPagePath.split('/');
+if (pathSegments.includes('apidoc') == true ) {
+    var editPageButton = document.querySelector("div.tocsection.editthispage");
+    editPageButton.style.display = "none";
+      }
+</script>
+
+  </body>
+</html>

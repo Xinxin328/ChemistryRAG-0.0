@@ -1,0 +1,116 @@
+{
+ "page": {
+  "doc_id": "doc_e4345168e5cb",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_e4345168e5cb-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b002 摘要 bbox x=217.3—561.3 越过页面中线（约 300），b003 bbox x=39.7—294.8 与 b004 bbox x=306.1—561.4 分居左右栏，ro 依次为 6、7；b000/b001/b008 的 bbox 横跨整栏宽度，位于栏区之上与之下。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "首页为期刊版式：b000 混排期刊栏目词 Article、DOI 与文章标题，b005/b006 为 Received/Accepted 行，b008/b009 为作者单位与邮箱脚注。",
+   "正文为双栏，左栏 b003 以 'Loop closing' 结束，右栏 b004 以 'over active sites ensures' 接续，跨栏断句完整。",
+   "b005/b006 的 ro=2、3 排在摘要之前，按 bbox 纵坐标位于作者行同一水平带，属页眉区顺序。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_e4345168e5cb:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本逐字为文章标题 'Activation and friction in enzymatic loop opening and closing dynamics'，同段前置 'Article' 与 'https://doi.org/10.1038/s41467-024-46723-9'，无控制字符；标题本身可作为出处信息入索引，期刊栏目词与 DOI 为同段附带的版式行。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "作者行逐字保留 'Kirill Zinovjev1, Paul Guénon1,2, Carlos A. Ramos-Guzmán1,3, J. Javier Ruiz-Pernía1, Damien Laage2 & Iñaki Tuñón1,2'，单位上标数字粘在姓氏后，属上标合并，名字拼写与重音符号完整。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p001:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Received: 2 August 2023'，属出版流程日期行，按手册归 back_matter，不是知识内容；bbox x=39.7—138.0 位于左栏窄宽度位置。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p001:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Accepted: 4 March 2024'，同上为出版流程日期行，无正文内容。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p001:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "摘要段完整，逐字含 'PTP1B enzyme'、'M20 DHFR loop'、'torsional rearrangement'，无控制字符；行末保留 'vis-'/'osity'、'applic-'/'ability' 连字符，属已知良性差异。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p001:b007",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅 'Check for updates'，是期刊页面的更新按钮标签，孤立于 bbox=(51.9,269.4,119.7,277.4)，无句子内容。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p001:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "引言左栏段，逐字含 'Dihydrofolate Reductase8'、'Triosephosphate Isomerase9'、'Orotidine 5′-Monophosphate Decarboxylase10' 与文献范围 '3–7'，化学名与编号保留；'gov-'/'erning' 连字符保留，上标引文号粘于词尾。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p001:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "引言右栏段，逐字含 'X-ray crystallography13'、'NMR relaxation14,15'、'picoseconds to milliseconds16'，词与单位无缺；'high-'/'lighting' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p001:b008",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "作者单位行，逐字含 '1Departamento de Química Física, Universidad de Valencia, 46100 Burjasot, Spain'、'École Normale Supérieure, PSL University ... 75005 Paris, France'、'Universidad Jaume I, 12071 Castelló, Spain'，单位名、邮编与上标编号齐全，无控制字符；按手册作者/单位行作 heading 供出处使用。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p001:b009",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅 'e-mail: ignacio.tunon@uv.es'，为通讯作者邮箱脚注，按手册归 back_matter。"
+  }
+ ]
+}

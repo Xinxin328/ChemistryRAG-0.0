@@ -1,0 +1,100 @@
+{
+ "page": {
+  "doc_id": "doc_a3ea5a9695dd",
+  "pdf_page": 5,
+  "image": "step1/pilot_v3/review_images/doc_a3ea5a9695dd-p005.png",
+  "printed_page": 5,
+  "layout": "two_column_with_full_width_table_and_figure",
+  "visual_anchor": "Full-width Table 2 in beige-headed box at top; Fig. 3 two line plots below it (a 'Experimental' with blue diamond peak at 5.6 near 30 bar, b 'Calculated' with blue curve max about 1.48), legend MOF-74(Zn)/UMCM-1-NH2/Homogeneous; display Eqs. (1) and (2) in the left column",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Table 2 (3 entries x 5 columns) is complete and all values incl. ± match the 300-dpi crop; header and rows are clean 5-column sequences; approved as a whole although tables.jsonl has no record for it.",
+   "Eq.1 (b001, b002) and Eq.2 (b003, b004) are display rate laws rendered with math-font glyphs (¼ for =, ½ for brackets, ð/Þ for parentheses, þ for +), ':' for decimal points in exponents (0:32, 0:62, 0:55, 0:75, 0:87) and ASCII control chars 0x01/0x02/0x03; all four held as formula.",
+   "Kinetic constants in prose b000 keep their minus signs as U+2212 (2.12 × 10−7, 1.35 × 10−3, 2.01 × 10−7, 8.014 × 10−3); b000 has no control chars; only exponent position flattened.",
+   "Control-char scan of all B8 segments (after coordinator correction): only p005 b001-b004 contain control characters, all flagged unmapped_glyph_or_control.",
+   "Fig. 3 plot text (axis ticks, rotated axis titles, legend) parsed as 21 fragments, all excluded."
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 2",
+    "segments": ["doc_a3ea5a9695dd:p005:b030", "doc_a3ea5a9695dd:p005:b031"],
+    "complete": true,
+    "structure_ok": true,
+    "values_match_image": true,
+    "note": "Header (5 columns) in b030, entries 1-3 in b031 as 15 tokens, one per cell in row order; 1.04/1.04/1.14 ± 0.01, 40.0 ± 0.5%, 41.3 ± 0.5%, 39.1 ± 0.1%, 40.8 ± 0.5%, 22.4 ± 0.7%, 21.9 ± 1.4% verified at 300 dpi. Caption b029 and footnote b032 judged as captions. No record in tables.jsonl."
+   }
+  ],
+  "formulas": [
+   {
+    "label": "Eq.1",
+    "segments": ["doc_a3ea5a9695dd:p005:b001", "doc_a3ea5a9695dd:p005:b002"],
+    "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+    "note": "R_B rate law split into numerator (b001) and denominator plus ', (1)' (b002); ¼ ½ ð Þ þ substitutions, control chars 0x01-0x03, exponents rendered '0:32', '0:62'."
+   },
+   {
+    "label": "Eq.2",
+    "segments": ["doc_a3ea5a9695dd:p005:b003", "doc_a3ea5a9695dd:p005:b004"],
+    "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+    "note": "R_L rate law split into numerator (b003, exponents '0:55', '0:75', '0:87', control char 0x02) and denominator plus '. (2)' (b004)."
+   }
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p005-01.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p005-02.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p005-03.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p005-04.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p005-05.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p005-06.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "table_not_detected",
+    "segments": ["doc_a3ea5a9695dd:p005:b030", "doc_a3ea5a9695dd:p005:b031", "doc_a3ea5a9695dd:p005:b032"],
+    "finding": "Table 2 is on the page but tables.jsonl is empty for this document; header flagged as fragment, rows unflagged. Content is clean (approved), but no table record/table_id exists."
+   },
+   {
+    "kind": "formula_glyph_substitution",
+    "segments": ["doc_a3ea5a9695dd:p005:b001", "doc_a3ea5a9695dd:p005:b002", "doc_a3ea5a9695dd:p005:b003", "doc_a3ea5a9695dd:p005:b004"],
+    "finding": "Eq.1 and Eq.2 text uses math-font glyphs (¼ ½ ð Þ þ) plus control characters 0x01-0x03, and ':' in place of decimal points in exponents. Quote from the page image if needed; do not reassemble."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_a3ea5a9695dd:p005:b029", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Table 2 caption matches crop: 'reported as percentage occupancy (%occup.)a'; footnote marker a flattened."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b030", "decision": "approved", "content_kind": "table_content", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": "Table 2", "basis": "Table 2 header 'Entry / MOF / 1-hexene Rel. density / H2 %occup. / CO %occup.' matches crop, five columns; H2 subscript flattened."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b031", "decision": "approved", "content_kind": "table_content", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": "Table 2", "basis": "Three rows x 5 cells in order, every value and ± verified at 300 dpi (e.g. MOF-74(Zn) 1.14 ± 0.01, 22.4 ± 0.7%, 21.9 ± 1.4%); no control chars."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b032", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Table 2 footnote matches crop: error as standard deviation over ten independent simulations; Supplementary Tables 17 and 18."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b023", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3 plot text (panel letter 'a' and title 'Calculated' merged across panels); figure text, not indexed."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b026", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3 plot text (panel letter 'b' and title 'Experimental'); figure text, not indexed."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b008", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3a y-axis tick 5.6; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b025", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3a rotated y-axis title 'B/L [MOF]÷B/L [homogeneous]'; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b009", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3a y-axis tick 4.6; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b010", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3a y-axis tick 3.6; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b011", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3a y-axis tick 2.6; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b012", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3a y-axis tick 1.6; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b016", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3b y-axis tick 1.55; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b014", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3b rotated y-axis title 'RB/RL [MOF]÷RB/RL [homogeneous]'; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b017", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3b y-axis tick 1.45; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b018", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3b y-axis tick 1.35; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b019", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3b y-axis tick 1.25; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b020", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3b y-axis tick 1.15; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b021", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3b y-axis tick 1.05; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b022", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3b x-axis ticks 5-105 and y tick 0.95; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b013", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3a x-axis ticks 25-95 and y tick 0.6; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b015", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3a x-axis title 'Syngas pressure [CO:H2 = 1] (bar)'; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b024", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3b x-axis title 'Syngas pressure [CO:H2 = 1] (bar)'; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b027", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Fig. 3 legend 'Homogeneous / UMCM-1-NH2 / MOF-74(Zn)'; figure text."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b028", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Fig. 3 caption matches crop: MixUMCM-1-NH2 (28%), MOF-74(Zn), Supplementary Table 9, (RB/RL) with subscripts flattened."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "superscript_citation_merged", "ligature_or_spacing"], "table_ref": null, "basis": "Constants verified at 300 dpi with minus signs kept as U+2212: kB 2.12 × 10−7 (m3/mol)/1.94 s, KBCO 1.35 × 10−3 m3/mol, kL 2.01 × 10−7, KLCO 8.014 × 10−3 m3/mol, all 110 °C; exponents flattened; no control chars."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b001", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq.1 numerator (RB with [H2]^0.32 and [Co2(CO)8]^0.62) rendered with ¼, ½, ð/Þ, control chars 0x01/0x02/0x03 and '0:32'/'0:62'."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b002", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq.1 denominator (1 + KBCO[CO])^2 and equation number (1) rendered with þ, ½, ð/Þ and control char 0x02."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b003", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq.2 numerator for RL with exponents shown as '0:55', '0:75', '0:87', brackets as ½ and control char 0x02 before each exponent."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b004", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq.2 denominator (1 + KLCO[CO])^2 and number (2) rendered as 'ð1 þ KLCO CO ½ Þ2 : ð2Þ' with control char 0x02."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "superscript_citation_merged", "ligature_or_spacing"], "table_ref": null, "basis": "Matches crop: RB/RL rates, 'olefin54', H2 and CO concentrations, Soave modification of Redlich–Kwong (SRK), Supplementary Table 19; justified line broken into single words."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "ligature_or_spacing"], "table_ref": null, "basis": "Matches crop: factor Z, Supplementary Tables 20–23, RB/RL at 15–25 bar, '36% at 61 bar, Supplementary Table 4'; colour words green/blue/red as printed."},
+  {"segment_id": "doc_a3ea5a9695dd:p005:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Run-in heading 'Substrate scope.' and two lines matching the image; paragraph continues on p6."}
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "page": {
+  "doc_id": "doc_2cfa1cc47f52",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_2cfa1cc47f52-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "Left column: caption b008 (x 39.7-294.8, y 285.8-452.2, ro=0) under the Fig. 4 area (no text above y 285.8), then b000 (y 488.0-624.9) and b001 (y 637.7-689.2); the equation (9) pieces lie side by side at the column foot (b002 x 76.5-154.1, b003 x 156.2-165.8, b004 x 167.5-181.8, b005 x 172.1-294.8, all at y 698.9-725.5). Right column: caption b009 (x 306.1-561.3, y 235.5-312.2, ro=7), then b006 (y 347.1-614.2) and b007 (y 625.4-742.7).",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Fig. 4 and Fig. 5 sit at the top of the left and right columns respectively; none of their axis labels or tick values were extracted, so no figure_text appears on this page.",
+   "Equation (9) at the left-column foot is broken into four boxes whose ro order (b004, b005, b002, b003) does not follow their left-to-right x order (b002 -> b003 -> b004 -> b005).",
+   "b005 contains control characters <0x02> in place of operators; all four equation (9) pieces are held.",
+   "The page opens mid-sentence: b000 starts 'where the total dipole moment, M, is sampled at zero electric field', completing the argument begun on p005 after eq. (8).",
+   "b001 has glued words ('accessto', 'dipolemoment') and breaks 'Eq. / (4)' across a line, then hands over to equation (9).",
+   "The caption b009 writes the wavenumber variable as 'eν' (tilded nu flattened to an 'e' prefix) while the same caption uses '~ν' once; the intended symbol is still evident.",
+   "No page number or running footer was segmented; printed_page is null."
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "eq. (9)",
+    "segments": [
+     "doc_2cfa1cc47f52:p006:b002",
+     "doc_2cfa1cc47f52:p006:b003",
+     "doc_2cfa1cc47f52:p006:b004",
+     "doc_2cfa1cc47f52:p006:b005"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "IR absorption expression 'α(ω)n(ω) = (π/3Vcϵ0kBT) 1/2π ∫ ... (9)', split into four boxes with scrambled ro order; b005 carries <0x02> control characters."
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "reading_order",
+    "segments": [
+     "doc_2cfa1cc47f52:p006:b002",
+     "doc_2cfa1cc47f52:p006:b003",
+     "doc_2cfa1cc47f52:p006:b004",
+     "doc_2cfa1cc47f52:p006:b005"
+    ],
+    "finding": "The four pieces of equation (9) are ordered by ro as b004, b005, b002, b003 although their x positions run b002 < b003 < b004 < b005; the display equation cannot be reassembled from the record order."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Source Data files",
+    "segment_id": "doc_2cfa1cc47f52:p006:b008"
+   },
+   {
+    "kind": "data",
+    "pointer": "Source Data files",
+    "segment_id": "doc_2cfa1cc47f52:p006:b009"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2cfa1cc47f52:p006:b008",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 4 caption from 'Fig. 4 | Polarization and dielectric constant.' to '...Source Data files.'; the field bound '0.0154 V Å−1' and the sample counts '180001' / '80001' appear verbatim, 'z- / direction' keeps its line-end hyphen with both halves, and the subscript in '〈Pz⟩' is flattened but unambiguous."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p006:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Paragraph continuing from p005: 'where the total dipole moment, M, is sampled at zero electric field and ϵ∞= 1.7258 is the optical dielectric constant...'; the value 'ϵr = 90.6 ± 1.7 only after 3 ns' keeps its ± sign, and the flattened subscripts on ϵ∞/ϵr are unambiguous."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p006:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Section heading 'Field-dependent IR spectra' plus the lead-in sentence ending '...the frequency (ω)-dependent Beer-Lambert absorption coef- / ficient of IR spectroscopy, α(ω),'. Only spacing is wrong ('accessto', 'dipolemoment') and the vector underscore on '_M' is a flattened mark; the equation references 'Eq. (4)' and symbol α(ω) are intact."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p006:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "A 14.3 x 9.9 pt box containing 'Z 1' at x 167.5-181.8, y 698.9-708.8; it is the integral sign and lower limit of equation (9), a detached formula fragment."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p006:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Body of equation (9): '<0x02>1 / dt e<0x02>iωt / _M(0) _M(t) / ⟨...⟩ , (9)'. The control characters <0x02> replace operators, so the integrand cannot be read or transcribed."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p006:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Left part of equation (9): 'αðωÞnðωÞ = π / 3Vcϵ0kBT', with ð/Þ standing for parentheses. A detached formula fragment; not transcribable."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p006:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "A 9.6 x 19.5 pt fraction box containing '1 / 2π' (x 156.2-165.8, y 704.5-724.0) between the prefactor and the integral of equation (9); a formula fragment."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p006:b009",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 5 caption from 'Fig. 5 | Field-dependent Infrared (IR) spectrum of liquid water.' to '...Source Data files.'; with the ð/Þ mapping the product reads 'α(ν̃)n(ν̃), Eq. (9)', and the same caption gives the symbol plainly as '~ν' at 'vibrational wavenumber ~ν', so the flattened tilde is decipherable; the reference 'ref. 61' is intact."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p006:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Right-column prose 'where n(ω) is the frequency-dependent refractive index, c is the speed of light in vacuum, kB is the Boltzmann constant...'; the values '0.0514 V Å−1', '3500 cm−1', '100 cm−1 at 0.2057 V Å−1', '600 cm−1' and '200 cm−1' keep minus signs and exponents, and 'intramole- / cular' retains its line-end hyphen."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p006:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Discussion heading plus the first two paragraphs, up to '...the electric field contribution is' at the page foot; the equation references 'Eq. (1)' / 'Eq. (2)' are intact and 'perturba- / tion' / 'electro- / statics' retain line-end hyphens with both halves present."
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 15,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p015.png",
+  "printed_page": 14,
+  "layout": "two_column",
+  "visual_anchor": "Display Eqs.(16)-(18) stacked in upper left column with tilde P / tilde Q^an sums over i in A,Ti; 'ML-MD Computational details' heading lower left; DATA AVAILABILITY / CODE AVAILABILITY headings and serif 'Received ... Published online' lines in right column above REFERENCES list (refs 1-10)",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Round-2 correction C-05 confirmed: PDF 15 carries printed page number 14; b021 is the bare page number.",
+   "Running header 'L. Gigli et al.' and footer have no segments.",
+   "The line 'Published online: 29 September 2022' printed under the Received/Accepted line has no segment (back matter, not indexable anyway).",
+   "Eq.16/17 contain the tensor-product symbol as control char <0x04>; Eq.18 stores the dot-product operator as <0x03>. Eq.16 and Eq.17 fragments b001, b002, b005 carry no quality flag.",
+   "b004 (prose between Eq.16 and Eq.17) contains <0x04> and is held.",
+   "Methods numbers verified at 300 dpi in b011/b012: 5 × 5 × 5 NST cell, p = 1 atm, 4 × 4 × 4 NpT 20-250 K, 1.6 ns 10-250 K, 40-250 K, 5 × 5 × 5 400 ps, 6 × 6 × 6 200 ps, 4 × 4 × 4 and 5 × 5 × 5 250 ps each, barostat 1 ps, SVR 10 fs, timestep 2 fs.",
+   "No software versions printed (i-PI, librascal, TenSOAP cited without versions)."
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq.16",
+    "segments": [
+     "doc_feaec166d7fc:p015:b001",
+     "doc_feaec166d7fc:p015:b002",
+     "doc_feaec166d7fc:p015:b003"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "P-tilde_alpha(A) = sum_{i in A,Ti} P-tilde_{alpha,i}(A) = sum <a = O n = 6| rho_i^(tensor 1); alpha>; split in three fragments; <0x04> in b003; b001/b002 unflagged."
+   },
+   {
+    "label": "Eq.17",
+    "segments": [
+     "doc_feaec166d7fc:p015:b005",
+     "doc_feaec166d7fc:p015:b006",
+     "doc_feaec166d7fc:p015:b007"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Q-tilde^an_alpha(A) analogous double expression; <0x04> in b007; b005 unflagged."
+   },
+   {
+    "label": "Eq.18",
+    "segments": [
+     "doc_feaec166d7fc:p015:b009"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved",
+     "sign_or_symbol_lost"
+    ],
+    "note": "O^an(A) = P-tilde(A) · Q-tilde^an(A); the dot-product operator is stored as control char <0x03>."
+   }
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p015-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p015-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p015-03.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p015-04.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p015-05.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p015-06.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p015-07.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p015-08.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "unflagged_formula",
+    "segments": [
+     "doc_feaec166d7fc:p015:b001",
+     "doc_feaec166d7fc:p015:b002",
+     "doc_feaec166d7fc:p015:b005"
+    ],
+    "finding": "Eq.16/Eq.17 fragments carry no formula/fragment quality flag."
+   },
+   {
+    "kind": "control_char_in_prose",
+    "segments": [
+     "doc_feaec166d7fc:p015:b004"
+    ],
+    "finding": "Inline <an|rho_i^(tensor 1); alpha> stored with <0x04>; prose not indexable as-is."
+   },
+   {
+    "kind": "back_matter_role",
+    "segments": [
+     "doc_feaec166d7fc:p015:b017"
+    ],
+    "finding": "Received/Accepted line labelled body_candidate; 'Published online: 29 September 2022' line not segmented."
+   },
+   {
+    "kind": "heading_merged_into_body",
+    "segments": [
+     "doc_feaec166d7fc:p015:b011"
+    ],
+    "finding": "Subsection heading 'ML-MD Computational details' is the first token of the body segment."
+   },
+   {
+    "kind": "page_number_role",
+    "segments": [
+     "doc_feaec166d7fc:p015:b021"
+    ],
+    "finding": "Lone printed page number '14' labelled body_candidate."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Materials Cloud Archive (ref. 144)",
+    "segment_id": "doc_feaec166d7fc:p015:b014"
+   },
+   {
+    "kind": "code",
+    "pointer": "librascal (ref. 124), i-PI (ref. 133), TenSOAP (ref. 145), publicly available on Github; additional scripts in the Materials Cloud Archive (ref. 144)",
+    "segment_id": "doc_feaec166d7fc:p015:b016"
+   },
+   {
+    "kind": "supplement",
+    "pointer": "Supplementary Fig. 7 (correlation plots)",
+    "segment_id": "doc_feaec166d7fc:p015:b000"
+   },
+   {
+    "kind": "supplement",
+    "pointer": "Supplementary Note 4 (metadynamics details)",
+    "segment_id": "doc_feaec166d7fc:p015:b012"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b021",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone printed page number '14' top left under the npj logo."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop: P relative to 'mean' atomic distortion Q, Fig. 14, '〈anlm∣A; ρi〉', Supplementary Fig. 7; P-tilde rendered '~P' (notation only)."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Left-hand side '~PαðAÞ ¼ / X' of display Eq.(16); unflagged."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Middle fragment of Eq.(16) (sum index i in A,Ti and P-tilde_alpha,i(A)); unflagged."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Right fragment of Eq.(16) with <0x04> control char for the tensor-product symbol and number (16)."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b004",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Prose 'a = O', 'α = (x, y, z)', Fig. 14 match, but inline <an|rho_i^(tensor 1); alpha> stored as 'hanjρ<0x04>1 / i / ; αi' with a control char."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Left-hand side of display Eq.(17) '~Q / an / α ðAÞ ¼ / X'; unflagged."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Middle fragment of Eq.(17) (sum over i in A,Ti of Q-tilde^an_alpha,i(A))."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Right fragment of Eq.(17) with <0x04> control char and number (17)."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "'Finally, we compute the scalar product of P-tilde and Q-tilde to construct a set of invariants:' matches; tilde vectors rendered '~P', '~Q'."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved",
+    "sign_or_symbol_lost"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.(18) O^an(A) = P-tilde(A) · Q-tilde^an(A); the dot operator visible in the crop is stored as control char <0x03>."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop: PCA on Oan(A) (superscript flattened), first two PCs s1 and s2, PAMM139, Pk(t), CVs (s1(t), s2(t)), k = (R, O, T, C)."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "Heading plus paragraphs match crop: i-PI140, librascal70,124, NST '5 × 5 × 5' cell, 'σ = diag(p, p, p) with p = 1 atm', NpT '4 × 4 × 4' cell 'between 20 and 250 K'; the mismatched closing quote 'transition“' is printed that way."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "All settings verified at 300 dpi: 4 × 4 × 4, 1.6 ns, 10 and 250 K, 40 and 250 K, metadynamics141, Supplementary Note 4, 5 × 5 × 5 400 ps, 6 × 6 × 6 200 ps, 4 × 4 × 4 / 5 × 5 × 5 250 ps, GLE142, SVR143, '1 ps, 10 fs, and 2 fs'."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b013",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Section heading 'DATA AVAILABILITY' matches the image."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "Data availability statement matches crop: data openly available on the 'Materials Cloud Archive144'."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b015",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Section heading 'CODE AVAILABILITY' matches the image."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "Code availability matches crop: librascal124, i-PI133, TenSOAP145, 'publicly available on Github', scripts in Materials Cloud Archive144."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b017",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Received: 16 February 2022; Accepted: 6 July 2022;' dates line (serif font), back matter."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b018",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Reference list heading 'REFERENCES'."
+  },
+  {
+   "segment_id": "doc_feaec166d7fc:p015:b019",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bibliography entries 1-10 (Jona & Shriane [sic, as printed] 1962 ... Comes et al. 1970), checked against crop p015-08."
+  }
+ ]
+}

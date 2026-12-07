@@ -1,0 +1,331 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 8,
+  "layout": "single_column",
+  "visual_anchor": "b000–b008 正文段 bbox x=72.0–540.0；b009/b010 标题块 bbox 高 17.2/14.4 pt；公式块 b019 bbox=(353.9,499.4,540.0,528.9) 居右、b015 bbox=(143.1,506.0,331.4,522.5) 居左，两者 y 重叠却 ro 相反（15 先于 16）；b016/b018 为 y=525.9 的下标小框。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "页首为第 1 节末段（b000–b008），其后是第 2 节标题 b009 与 2.1 小节标题 b010。",
+   "公式 (1) 被拆成 b015、b017、b016、b018、b019 五个片段：左侧等式在 b015（x 143–331），右侧在 b019（x 354–540），但 b019 的 ro=15 早于 b015 的 ro=16，公式块内部顺序颠倒；整块已判 hold/formula。",
+   "b019 含控制字符 <0x02>/<0x03>，flags=unmapped_glyph_or_control、fragmented_formula_table_or_figure。",
+   "b021 行内符号被压平为 'U I / nl'、'nIσ / nl'，判 inline_math_garbled。",
+   "底部孤立数字 '8' 为印出页码。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (1)",
+    "segments": [
+     "doc_7ed5f0ce8489:p008:b015",
+     "doc_7ed5f0ce8489:p008:b016",
+     "doc_7ed5f0ce8489:p008:b017",
+     "doc_7ed5f0ce8489:p008:b018",
+     "doc_7ed5f0ce8489:p008:b019"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "DFT+U 能量泛函定义式，被拆为五个文本片段；b019 含控制字符 <0x02>/<0x03>，求和指标与态矢符号不可读；本环境无法转写。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "missed_formula",
+    "segments": [
+     "doc_7ed5f0ce8489:p008:b015",
+     "doc_7ed5f0ce8489:p008:b016",
+     "doc_7ed5f0ce8489:p008:b017",
+     "doc_7ed5f0ce8489:p008:b018"
+    ],
+    "finding": "b015/b016/b017/b018 是公式 (1) 的组成部分，但 quality_flags 为空，只有 b019 标了 fragmented_formula_table_or_figure；公式拆分覆盖不全。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Moreover, we observe that the orbital-resolved U parameters are considerably smaller, by'，'orbital-resolved' 连字符逐字保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'up to 80%, than their corresponding shell-averaged counterparts.'，数值 80% 与百分号逐字可读；bbox 止于 404.9 为段末行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'The remainder of the paper is organized as follows. In Section 2, we describe the transition'，首行缩进（bbox 起点 89.6），章节号 2 逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'from the customary, shell-averaged implementations of the DFT+U energy functional and' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'the LR-cDFT approach to their generalized, orbital-resolved forms. Subsequently, Section 3'，LR-cDFT 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'briefly lists the relevant technical details of the calculations, whose results are presented and' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'discussed in Section 4. Section 5 is dedicated to the relationship between the orbital-resolved' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'(on-site) Hubbard U presented in this work and the (inter-site) V terms of Ref. 53. Finally,'，括号中的 on-site/inter-site 与 'Ref. 53' 逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'we summarize the main conclusions in Section 6.'，段末短行（bbox 止于 322.3）。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b009",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "两行标题 '2' 与 'DFT+U: orbital-resolved Hubbard parameters'（dump 以 ' / ' 表示换行），bbox=(72.0,316.1,495.4,333.3) 高度 17.2 pt、字号大于正文。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b010",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "两行小节标题 '2.1' 与 'The energy functional'，编号 2.1 逐字，bbox=(72.0,359.8,264.2,374.2)。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'As this work focuses on the on-site U term of Hubbard-corrected DFT, we start from the'，'on-site' 与 'Hubbard-corrected' 连字符完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'widespread shell-averaged and rotationally-invariant formulation of DFT+U by Dudarev' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'et al..9 Written in a way that allows for the simultaneous correction of multiple subshells on'，'et al.' 后出现两个句点再接引文号 9，为多余标点；文字未丢，句义完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'the same atom, the energy functional reads:90'，引文号 90 粘在冒号后，引出下方公式 (1)。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b019",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (1) 的右半部分，文本含控制字符 <0x02> 与 <0x03>（flags=unmapped_glyph_or_control、fragmented_formula_table_or_figure），对应 dirac/态矢类符号，符号不可读；公式不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (1) 的左侧片段 'EDFT+U = EDFT + EU = EDFT +'，含求和号的拆分片段 'X'，属公式的一部分，不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b017",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单独一个字符 'X'（bbox 333.4–350.7），为 b015 与 b019 之间被拆出的求和号，属公式片段，不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'I,σ'（bbox=(316.9,525.9,328.4,533.8)），为求和号下方的指标，属公式的一部分，不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b018",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'nl'（bbox=(338.2,525.9,345.9,533.9)），为求和范围的指标，属公式的一部分，不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'where EDFT is the DFT total energy computed with standard (semi-)local xc functionals,'，E_DFT 的下标以平排输出，DFT/xc 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "'U I / nl is an effective on-site Hubbard parameter, and nIσ / nl is the orbital occupation matrix. The'，行内符号 U_I^nl、n_Iσ^nl 被拆分并插入斜杠，形如 'U I / nl'；该句的科学论断（一个是有效 Hubbard 参数、另一个是占据矩阵）不依赖符号排版细节。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'summation over the principal (n) and orbital (l) quantum numbers implies that Hubbard'，括号中的量子数符号 n、l 逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'U corrections can be applied simultaneously to multiple subshells of the same atom,45,53'，引文号 45,53 粘在 'atom,' 后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "文本 'although it usually suffices to treat the valence shell alone.' 与 'For the sake of clarity, we' 两行合并于同一 segment（bbox 高 11.9 pt），属分行合并；文字齐全。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'henceforth omit the index nl, assuming that the Hubbard manifolds consist of, at most, one'，索引写法 'nl' 为平排，句中逗号结构保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'subshell per atom. The orbital occupation matrix defines how the Hubbard correction is' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p008:b027",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立数字 '8'，bbox=(303.1,740.5,308.9,752.5) 底部居中，为页码。"
+  }
+ ]
+}

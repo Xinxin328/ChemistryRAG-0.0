@@ -1,0 +1,156 @@
+{
+ "summary": {
+  "manual_questions": 6,
+  "k": 5,
+  "hit1": 0.8333333333333334,
+  "hit3": 1.0,
+  "hitk": 1.0,
+  "paper_questions": 20,
+  "paper_with_manual_in_topk": 0.05,
+  "paper_manual_item_share": 0.010416666666666666
+ },
+ "manual": [
+  {
+   "qid": "namd-01",
+   "expected": "namd-2.14:outputEnergies",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "namd_2_14_outputEnergies",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "outputEnergies\ntimesteps between energy output\nAcceptable Values: positive integer\nDefault Value: 1\nDescription:\nThe number of timesteps between each energy output of NAMD.\nThis value\nspecifies how of"
+  },
+  {
+   "qid": "namd-02",
+   "expected": "namd-2.14:restartfreq",
+   "rank": 1,
+   "route": "hybrid_matched",
+   "top": [
+    {
+     "id": "namd_2_14_restartfreq",
+     "kind": "manual_section"
+    },
+    {
+     "id": "doc_f893717d17f7:c0083",
+     "kind": "chunk"
+    },
+    {
+     "id": "doc_2a0fe3065ac8:c0080",
+     "kind": "chunk"
+    },
+    {
+     "id": "doc_2a0fe3065ac8:c0084",
+     "kind": "chunk"
+    },
+    {
+     "id": "doc_618654a6094b:c0055",
+     "kind": "chunk"
+    }
+   ],
+   "top1_text": "restartfreq\nfrequency of restart file generation\nAcceptable Values: positive integer\nDescription:\nThe number of timesteps between the generation of restart files."
+  },
+  {
+   "qid": "om-01",
+   "expected": "openmolcas-26.10:Input files",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top": [
+    {
+     "id": "openmolcas_26_10_Input_files",
+     "kind": "manual_section"
+    },
+    {
+     "id": "openmolcas_26_10_Description",
+     "kind": "manual_section"
+    },
+    {
+     "id": "openmolcas_26_10_Input_example_for_running_MRCC_with_OpenMolcas_integrals",
+     "kind": "manual_section"
+    },
+    {
+     "id": "openmolcas_26_10_Input_examples",
+     "kind": "manual_section"
+    },
+    {
+     "id": "openmolcas_26_10_Open_shell_input_examples",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "4.2.52.3.1. Input files¶\nSCF will use the following input\nfiles: ONEINT, ORDINT, RUNFILE, INPORB\n(for more information see Section 4.1.1.2)."
+  },
+  {
+   "qid": "om-02",
+   "expected": "openmolcas-26.10:Keywords",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "openmolcas_26_10_Keywords",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "4.2.3.4.1. Keywords¶\nTITLe\nThis keyword is followed by one title line.\nMULTistate\nPerform a single-state CASPT2 (SS-CASPT2) or a multi-state CASPT2 (MS-CASPT2)\ncalculation.\nEnter the total number of s"
+  },
+  {
+   "qid": "om-03",
+   "expected": "openmolcas-26.10:Input:050_gateway",
+   "rank": 2,
+   "route": "manual",
+   "top": [
+    {
+     "id": "openmolcas_26_10_Input_030_rasscf",
+     "kind": "manual_section"
+    },
+    {
+     "id": "openmolcas_26_10_Input_050_gateway",
+     "kind": "manual_section"
+    },
+    {
+     "id": "openmolcas_26_10_Input",
+     "kind": "manual_section"
+    },
+    {
+     "id": "openmolcas_26_10_Input_060_mbpt2",
+     "kind": "manual_section"
+    },
+    {
+     "id": "openmolcas_26_10_Input_040_caspt2",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "4.2.48.11. Input¶\nThis section describes the input to the\nRASSCF program in the Molcas program system. The input starts\nwith the program name\n&RASSCF\nThere are no compulsory keywords, but almost any m"
+  },
+  {
+   "qid": "gpaw-01",
+   "expected": "gpaw-wiki:GPAW convergence",
+   "rank": 1,
+   "route": "hybrid_intent",
+   "top": [
+    {
+     "id": "gpaw_wiki_GPAW_convergence",
+     "kind": "manual_section"
+    },
+    {
+     "id": "gpaw_wiki_Advanced_topics___GPAW",
+     "kind": "manual_section"
+    },
+    {
+     "id": "gpaw_wiki_DFT_components",
+     "kind": "manual_section"
+    },
+    {
+     "id": "gpaw_wiki_Where_GPAW_looks_for_PAW_datasets",
+     "kind": "manual_section"
+    },
+    {
+     "id": "gpaw_wiki_Full_picture",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "Convergence Issues — GPAW\nindex\n| modules\n| gitlab\n| page source\nConvergence Issues\nTry to use default parameters for the calculator. Simple and often useful.\nHere you find a list of suggestions that"
+  }
+ ]
+}

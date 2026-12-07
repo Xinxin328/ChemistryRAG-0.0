@@ -1,0 +1,63 @@
+{
+ "software": "Psi4",
+ "version": "master",
+ "base_url": "https://psicode.org/psi4manual/master/",
+ "fetched_at": "2026-12-05T05:18:31+00:00",
+ "pages": [
+  {
+   "page_id": "010_scf",
+   "url": "https://psicode.org/psi4manual/master/scf.html",
+   "note": "SCF: convergence, DIIS, reference",
+   "status": 200,
+   "final_url": "https://psicode.org/psi4manual/master/scf.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 155387,
+   "sha256": "694159be8238694e504f5a691714fc4bf77700d924eaeb678eb06a403112d340",
+   "title": "HF: Hartree–Fock Theory"
+  },
+  {
+   "page_id": "020_dft",
+   "url": "https://psicode.org/psi4manual/master/dft.html",
+   "note": "DFT: functionals, grids, dispersion",
+   "status": 200,
+   "final_url": "https://psicode.org/psi4manual/master/dft.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 91020,
+   "sha256": "ddedfa3708b9a4966bd2b4182a3cd1cc43d1af5bedbaa76f74aeb35f81545c04",
+   "title": "DFT: Density Functional Theory"
+  },
+  {
+   "page_id": "030_opt",
+   "url": "https://psicode.org/psi4manual/master/opt.html",
+   "note": "geometry optimization",
+   "status": 200,
+   "final_url": "https://psicode.org/psi4manual/master/opt.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 68666,
+   "sha256": "15f9e38c6d6b4eb6165c3739f4f4119d30b28af4edbdd8b265f1d91f575af95e",
+   "title": "Geometry Optimization — optimize() and gradient()"
+  },
+  {
+   "page_id": "040_basis",
+   "url": "https://psicode.org/psi4manual/master/basissets_byfamily.html",
+   "note": "basis set families",
+   "status": 200,
+   "final_url": "https://psicode.org/psi4manual/master/basissets_byfamily.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 174594,
+   "sha256": "339d24670ac825ecb5e48cd472c41d0a6d3a88d37bbd74bc9c10508feb472aa8",
+   "title": "Auxiliary Basis Sets"
+  },
+  {
+   "page_id": "050_options",
+   "url": "https://psicode.org/psi4manual/master/optionshandling.html",
+   "note": "option handling",
+   "status": 200,
+   "final_url": "https://psicode.org/psi4manual/master/optionshandling.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 36517,
+   "sha256": "7d0c179cbd5b65bd29b78bf490450115542bce8d67553f03433521fd5a5caeed",
+   "title": "LibOptions: globals, locals, has_changed and all that"
+  }
+ ]
+}

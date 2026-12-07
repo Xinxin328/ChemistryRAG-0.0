@@ -1,0 +1,142 @@
+In addition, we optimized a set of seven silica structures (three
+polymorphs: α-quartz, α-cristobalite, tridymite; four zeolites: AFI, FER,
+IFR, MTW) at the NNP level (including the unit cell) for which experi-
+mental data (structures and enthalpies)96–98 and DFT data (PBE+D3(BJ),
+SCAN+D3(BJ))38 are available (see Supplementary Fig. 1 and Supple-
+mentary Table 4). This set of structures was chosen to check whether
+the current NNPs have the same accuracy as our previously developed
+NNPs for silica38 and to evaluate how much the NNP energy/force
+errors change the structure and energetics of the DFT-optimized
+zeolites. Another accuracy comparison between the current NNPs and
+the previously developed silica NNPs involved a SCAN+D3(BJ) dataset
+of 1000 hypothetical zeolites randomly chosen from the hypothetical
+zeolite database38 (see Supplementary Fig. 1 and Supplementary dis-
+cussion). Here, we calculated energy and forces for this test set at the
+NNP level while the DFT data was taken from Ref. 38. We also calcu-
+lated the adsorption energies of a single water molecule in MFI(Si/
+Al = 95) on all twelve (T1-T12) symmetry inequivalent T-sites and (ran-
+domly) chosen BAS (see Supplementary Fig. 7). The manually con-
+structed initial structures were optimized at the NNP level (at constant
+volume). These MFI structures were then re-optimized at the PBE
++D3(BJ) and SCAN+D3(BJ) levels to test the inﬂuence of NNP energy/
+force errors on structure optimizations and adsorption energy calcu-
+lations in direct comparison to DFT.
+Next, we conducted NNP performance tests for modeling of
+reaction pathways in FAU (primitive unit cell, Si/Al = 47) using NNP
+level climbing image NEB calculations. We chose four reaction path-
+ways: (i) a proton transfer with one water molecule and without water
+(between
+O1–O4)48,71,72,
+and
+(ii)
+water-assisted
+bond-breaking
+mechanisms of the Si–O2 and Al–O2(H) bonds14,66,73 (see Fig. 3 and
+Supplementary Fig. 9). In addition, we tested a water-free proton
+transfer in CHA between O2 and O3. The numbering of the symmetry
+inequivalent oxygen atoms (see Supplementary Fig. 13) is consistent
+with the labeling of the zeolite frameworks in the IZA database
+(available under: iza-structure.org/databases). Energies at the SCAN
++D3(BJ) were then obtained by SP calculations for all NEB images.
+Lastly, the standard metadynamics75 calculations both at the
+SCAN+D3(BJ) (using VASP package - see below) and the NNP (using
+PLUMED package - see below) level were used to evaluate the free
+energy proﬁle of the proton jump in water-free CHA model with Si/
+Al = 11 (12 T-site unit cell), with the proton transferring between O2 and
+O3 framework oxygens. The collective variable deﬁned as a difference
+of O2–H and O3–H distances was used. The simulations were run at
+300 K, with the time step of 0.5 fs, the height of Gaussians set to
+2.7 kJ mol−1, and with the hydrogen replaced by tritium. The deposition
+rate and the Gaussian width were set to 50 and 0.02 Å for DFT calcu-
+lations. The DFT calculation took about 60 ps until ﬁrst recrossing. For
+NNP calculations, we could allow for longer simulations times (approx.
+110 ps in total until recrossing), and thus slower deposition rate of 200
+with the Gaussian width set to 0.04 Å was used (see Supplementary
+Fig. 12 for the effect of free energy parameters on NNP the free energy
+proﬁles).
+Δ-learning
+We applied the Δ-learning approach33 to improve the accuracy of our
+baseline SCAN+D3(BJ) model to the (hybrid DFT) ωB97X-D3(BJ) level.
+First, we generated a training set using a subset of an (NNP level) biased
+dynamics run of a proton jump in CHA between O2 and O3, taken from
+Ref. 34. These structures were selected by FPS using the Euclidean
+distance of the (baseline) SchNet NNP representation vectors averaged
+over each MD snapshot. SP calculations were then applied to 500
+extracted conﬁgurations to obtain energies and forces at the ωB97X-
+D3(BJ) level.
+The ΔNNP correction of the atomic energies ΔEi to the NNP
+baseline model (SCAN+D3(BJ)) was obtained by linear regression of the
+SchNet representation vectors xi of each atom i with the (column)
+weight vector wi and bias bi: ΔEi = wTxi + bi. We tested the ΔNNP model
+performance using 250 randomly chosen structures from the dataset
+and convergence tests showed that 150 training points give sufﬁciently
+low test set errors (see Supplementary Fig. 10). To test the ΔNNP
+quality, we repeated the NEB calculations described above for the
+water-free proton jump and Al–O2(H) bond hydrolysis in FAU as well as
+the proton transfer in CHA (O2–O3) without water. In addition, we
+performed two hundred SP calculations for structures taken from the
+biased dynamics runs of the proton jump (O1–O4) and the water-
+assisted Al–O2(H) bond cleavage to improve the force error statistics
+of the ΔNNP model.
+Biased dynamics using ML collective variables
+Collective variables guiding proton transfer (O1–O4) and Al–O2(H)
+bond dissociation reactions in FAU described in the manuscript were
+trained using a variational autoencoder build on top of NNP-generated
+representation vectors.
+To train the proton jump reaction, we used 3500 data points
+simulated from equilibrium MD runs on reactants and the same
+number on products. The data generated by using intuitively chosen
+CV and steered dynamics method were available for veriﬁcation (see
+Supplementary Fig. 14) but were not used during training. The NNP
+representations were calculated and saved in a cache and an encoder
+producing a single CV was trained together with the decoder. We
+trained on 40 epochs with a learning rate of 10−4. The encoder gen-
+erating the CV was a simple linear layer on top of pre-trained repre-
+sentations. To reduce the complexity of the task, only the 30
+representation elements were chosen that maximized the variance
+between reactant and product conﬁgurations. For the biased dynam-
+ics,
+we
+used
+well-tempered
+metadynamics from
+the
+PLUMED
+package75,99. The parameters for the simulation are in Supplementary
+Table 8. The simulation was run for 1,800,000 steps using a 0.5 fs
+time step.
+Al–O(H) bond dissociation was trained similarly to the proton
+jump case. We used the same number of data points obtained by
+running unbiased trajectories in both end states. The encoder was
+again only linear and was trained for 60 epochs with a learning rate
+2.10−4. 200 representation elements were pre-selected from the
+representation vectors generated by the NNP.
+Parameters for the well-tempered metadynamics method are
+reported in Supplementary Table 7. We ran the biased dynamics for
+both test reaction for 1,500,000 timesteps of 0.5 fs. To improve the
+sampling of the desired reaction mechanisms we restricted the
+dynamics of some of the degrees of freedom. In particular, we required
+the distance between the free water molecule and the aluminum atom
+to be at most 2.2 Å to avoid it diffusing away. We also ﬁxed two
+hydrogen atoms to their corresponding oxygens to avoid permuta-
+tions that would complicate the process. In the same fashion, we dis-
+allowed the formation of the hydrogen bond (Fig. 3e-FS) for different O
+and H pairs. These restraints represent an approximation thatmay lead
+to a bias in the reported free energy proﬁles, however, the aim herein
+was to showcase the capabilities of the method rather than to obtain as
+accurate free energy proﬁles as possible. A detailed description of the
+autoencoder architecture, python code, and workﬂow can be found
+in ref. 34.
+Computational details
+All simulations at the DFT level used the Vienna Ab initio Simulation
+Package100–103 (VASP, version 5.4.4) along with standard versions of the
+Projector Augmented-Wave (PAW) potentials104,105. Calculations at
+constant volume were performed with an energy cutoff of 400 eV.
+Structure optimizations at constant (zero) pressure employed a larger
+energy cutoff of 800 eV. The minimum linear density of the k-point
+grids was set to 0.1 Å−1 along the reciprocal lattice vectors. Single-point
+calculations using ReaxFF58 were performed with GULP106. NNP training
+Article
+https://doi.org/10.1038/s41467-024-48609-2
+Nature Communications|   (2024) 15:4215 
+10

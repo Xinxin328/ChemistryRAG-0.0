@@ -1,0 +1,93 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 5,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p005.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b004 (bbox 39.7—556.9, y 301.4—318.4) 是横跨左右栏的整宽窄块（图 4 图注）、ro=0；y<301 无文本 segment，对应上半幅的图 4；其下 b000 (39.7—294.9, y 338.2—432.1) 与 b001 (39.7—294.9, y 444.8—742.7) 在左栏，b002 (306.1—561.4, y 338.1—571.3) 与 b003 (306.1—561.4, y 584.1—742.7) 在右栏；ro 序 b004(0)→b000(1)→b001(2)→b002(3)→b003(4)。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页无印刷页码。",
+   "图 4 的图注 b004 是整宽单块，位于 y 301—318 的窄带内，未被分栏拆开。",
+   "b001 把小节标题 'Michaelis–Menten-like complexes' 并入正文段首。",
+   "b003 把小节标题 'Active site structure conservation' 并入正文段首。",
+   "b004 图注同时出现 'soaked with PentaM' 与 'the tetrasaccharide in (b)'，为原文用词（文本层无法进一步核对）。",
+   "b001 内分辨率数值被拆散排版（'1.05–1.51 Å / (PsAlg7C-Y220F) / and / 0.87–1.13 Å / resolution'），数值本身齐全。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "structure",
+    "segments": [
+     "doc_315048085506:p005:b001",
+     "doc_315048085506:p005:b003"
+    ],
+    "finding": "小节标题 'Michaelis–Menten-like complexes'（b001 段首）与 'Active site structure conservation'（b003 段首）被并入正文段，应单独立为 heading。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p005:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图 4 图注逐字含 'Fig. 4 | PsAlg7C-H124N (cyan) soaked with PentaM (dark green)'、'a Active site groove and b the surface binding site (SBS)'、'highlighting N124 conformations in (a) and residues within 4 Å of the tetrasaccharide in (b)'；Å 字形与面板字母齐全。"
+  },
+  {
+   "segment_id": "doc_315048085506:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'P212121'、'S228 was found to pose steric hindrance'、'subsite +1'、'A G moiety was consistently observed at subsite +3'、'PsAlg7C-H124N soaked with PentaM (Fig. 4a)'；空间群符号与 +1/+3 下标号完整。"
+  },
+  {
+   "segment_id": "doc_315048085506:p005:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'PsAlg7A-Y223F, PsAlg7C-H124N and PsAlg7C-Y220F'、'determined at 1.45–1.81 Å (PsAlg7A-Y223F)'、'1.05–1.51 Å (PsAlg7C-Y220F)'、'0.87–1.13 Å resolution (PsAlg7C-H124N)'、'span subsites −2 to +3'、'HexaM spans −3 to +4'；三个分辨率区间、负号与 Å 均齐全，仅排版间距异常。"
+  },
+  {
+   "segment_id": "doc_315048085506:p005:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'R82/R86/Q127 in PsAlg7A; R76/R80/Q122 in PsAlg7C'、'C5 carboxylic groups at subsites +1 and +3'、'O2 (Q42 and S46 PsAlg7A; Q36 PsAlg7C) and O3 (K219 PsAlg7A; K216 PsAlg7C)'、'At subsite −1, an arginine (R161 PsAlg7A; R155 PsAlg7C)'；残基编号与 U+2212 负号齐全。"
+  },
+  {
+   "segment_id": "doc_315048085506:p005:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'PsAlg7A-Y223F-HexaM and PsAlg7C-Y220F-HexaM complexes'、'R161 (PsAlg7A) and R155 (PsAlg7C) at subsites −1 and +1'、'A169 (PsAlg7A) at subsites −2 and −3 is replaced by the bulky F165 in PsAlg7C'；残基编号与负号均完整。"
+  }
+ ]
+}

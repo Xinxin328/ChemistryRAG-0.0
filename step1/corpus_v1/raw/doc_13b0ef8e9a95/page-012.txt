@@ -1,0 +1,121 @@
+12
+The free energy estimates ∆Fn(β, p, s) are expressed as
+a function of the inverse temperature β, the pressure p
+and the crystallinity CV s. The bias v = v(U, V, s), is
+expressed as a function of the potential energy U, the
+volume V and the crystallinity CV s.
+The simulation is performed with 250 atoms at T0 =
+400 K and p0 = 0.5 GPa (5 kbar), using 4 multiple walk-
+ers that share the same bias and contribute to the same
+ensemble averages to update the ∆Fn(β, p, s) estimate.
+The aim is to sample liquid and solid conﬁgurations in
+the temperature range from 350 K to 450 K and pressures
+from 0 GPa to 1 GPa (10 kbar). The uniform grid over
+β and p to deﬁne the target distribution is automatically
+generated from a short 100 ps unbiased run, and consists
+of 4 temperature steps and 8 pressure steps. We chose as
+σ for the multiumbrella target a value of about 2.5 times
+the unbiased standard deviation in the basins, and it de-
+termines the presence of 26 umbrellas uniformly placed
+between smin = 0 (liquid) and smax = 1 (solid). In total
+the ∆Fn(β, p, s) to be estimated are 4 × 8 × 26 = 832.
+After less than 3 ns the bias is practically converged,
+but the simulation is kept running until a total combined
+time of 100 ns, in order to collect enough statistic for a
+smooth reweighting.
+In Fig. 6a we show the points sampled in the CV space
+during the simulation, colored according to the value of
+the bias potential v(U, V, s). We can clearly distinguish
+the hourglass shape described in Ref. 40.
+In Fig. 6b
+we see the same trajectory plotted on the energy-volume
+plane. For comparison we show the conﬁguration sam-
+pled in an unbiased simulation at a single temperature
+and pressure, in which the system remains all the time
+in the bcc crystal phase.
+We can deﬁne the free energy diﬀerence between the
+two phases as in Ref. 40:
+∆Fliq→bcc(T, p) = −log
+⟨χs∈[0.5,1]⟩T,p
+⟨χs∈[0,0.5]⟩T,p
+
+,
+(26)
+where χ is a characteristic function, equal to 1 if the
+variable is in the proper range and 0 otherwise, and ⟨·⟩T,p
+is the ensemble average at temperature T and pressure
+p.
+In Fig. 7a we show ∆Fliq→bcc(T, p) obtained by
+reweighting at diﬀerent temperatures and pressures. The
+coexistence line ∆Fliq→bcc(T, p) = 0 is shown with a dot-
+ted gray line.
+On the right side, Fig. 7b, we provide
+the free energy surface as a function of the CV, F(s), at
+diﬀerent thermodynamic conditions. Error bars are cal-
+culated with a weighted block average (Appendix A) and
+all the results are in agreement with Ref. 40, see SM.
+It is important to notice that while the relative sta-
+bility between liquid and solid changes across the range
+considered here, the probability of being in the transi-
+tion state between the two is always extremely small, as
+can be seen from the high FES values around s = 0.5 in
+Fig. 7b. By actively biasing the CV s we allow the system
+to eﬃciently sample the transition region as well, and this
+makes it possible to quickly converge the multithermal-
+multibaric simulation despite the presence of a ﬁrst order
+phase transition.
+VII.
+ABOUT THE OPTIMAL
+TARGET DISTRIBUTION
+Before reaching the conclusion of the paper we would
+like to add a ﬁnal remark. At the beginning of Sec. IV
+we presented the non-weighted expanded ensemble target
+distribution, p{λ}(x) =
+1
+N{λ}
+P
+λ Pλ(x). It is reasonable
+to wonder if this is an optimal target and in which sense.
+We argue here that the eﬀective sample size can be used
+to deﬁne an optimality criterion.
+Let’s say our goal is to sample from a generalized en-
+semble that contains all the relevant microscopical con-
+ﬁgurations for a give range of the parameter λ. While
+the expanded target distribution p{λ}(x), Eq. (3), fulﬁlls
+such goal, there are in principle other possible choices.
+It is useful to look at the special case of multicanoni-
+cal ensembles, that has a long history (see also Sec. V A).
+In this context various diﬀerent target distributions have
+been used, other than the non-weighted expanded ensem-
+bles one. One option is to have a uniform sampling in
+the energy[22, 23, 39], another one is to have a uniform
+sampling in the entropy[26], and a third one is to deﬁne
+the target by integrating the probability over the tem-
+perature, as in Refs. 30, 43. In this last approach one
+often approximates the integral with a sum, and eﬀec-
+tively uses a target similar to our, Eq. (3), which is also
+the one used in temperature replica exchange. Another
+interesting perspective is presented in Ref. 77, where a
+Riemann metric is introduced to deﬁne optimality.
+We believe that if our goal is to reweight at diﬀer-
+ent temperatures, then the optimal target distribution is
+the one that yields the highest possible uniform eﬀective
+sample size over the whole considered ∆λ range. Here
+we will not further explore such optimal target distribu-
+tion nor dig deeper in the deﬁnition of eﬀective sample
+size. However, simply by deﬁning this criterion we can
+notice that one should not see the sum in Eq. (3) as an
+approximation to an integral. As a matter of fact, using
+as few as possible intermediate λ-points brings us closer
+to this optimal target than having more, at least in the
+systems we studied (see SM).
+It might also be the case that one is not interested in
+obtaining statistic for the whole ∆λ range, but only for a
+subset of λ-states. In this case the optimal target would
+be the one that maximizes the eﬀective sample size for
+those λ-states while ensuring ergodicity.
+According to
+this criterion we argued in Ref. 3 that the well-tempered
+target is better than a uniform one, since it allows for
+an ergodic sampling while providing a higher neﬀ/n ratio
+and avoids unimportant high free energy regions.

@@ -1,0 +1,35 @@
+{
+ "page": {
+  "doc_id": "doc_a3ea5a9695dd",
+  "pdf_page": 7,
+  "image": "step1/pilot_v3/review_images/doc_a3ea5a9695dd-p007.png",
+  "printed_page": 7,
+  "layout": "two_column",
+  "visual_anchor": "Bold 'Data availability' heading with a blue DOI link (doi.org/10.24435/materialscloud:2020.0007/v1) at top of left column; 'Received ... Published online: 26 February 2020' in larger serif type below it; bold 'References' heading with refs 1-24 in left column and 25-51 in right column",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Data availability statement (b001) is clean and points to Materials Cloud DOI 10.24435/materialscloud:2020.0007/v1; approved as body text and recorded as a data resource pointer.",
+   "Received/Accepted segment b002 omits the second printed line 'Published online: 26 February 2020' (back matter, excluded; noted only).",
+   "Reference list split into two column segments b003 (refs 1-24, with 'References' heading) and b004 (refs 25-51); excluded as references.",
+   "b000 completes the Kinetic analysis paragraph from p6."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p007-01.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "data", "pointer": "Materials Cloud, https://doi.org/10.24435/materialscloud:2020.0007/v1 (file inputs to reproduce the calculations)", "segment_id": "doc_a3ea5a9695dd:p007:b001"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_a3ea5a9695dd:p007:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "End of the Kinetic analysis paragraph matches 300-dpi crop: 'factor Z derived from the Monte Carlo simulations (Supplementary Table 20)'."},
+  {"segment_id": "doc_a3ea5a9695dd:p007:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Data availability heading and statement match crop, incl. URL https://doi.org/10.24435/materialscloud:2020.0007/v1 and 'Access to any of other data' wording as printed."},
+  {"segment_id": "doc_a3ea5a9695dd:p007:b002", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Received/Accepted dates line (11 January 2019; 4 February 2020); back matter. The printed second line 'Published online: 26 February 2020' is not in the segment."},
+  {"segment_id": "doc_a3ea5a9695dd:p007:b003", "decision": "excluded", "content_kind": "references", "defects": [], "caveats": [], "table_ref": null, "basis": "'References' heading and bibliography entries 1-24 in the left column (Hübner ... Dingwall)."},
+  {"segment_id": "doc_a3ea5a9695dd:p007:b004", "decision": "excluded", "content_kind": "references", "defects": [], "caveats": [], "table_ref": null, "basis": "Bibliography entries 25-51 in the right column (Iu ... Frenkel & Smit)."}
+ ]
+}

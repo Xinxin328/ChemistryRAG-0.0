@@ -1,0 +1,150 @@
+imaginary part of the refractive index n ¼
+ﬃﬃﬃﬃϵr
+p
+is anywhere
+negative. It was previously proposed110,111 that the “soft-mode”
+part of the absorption spectrum of BaTiO3 could be described with
+a single, strongly damped harmonic oscillator of the form
+χðωÞ ¼
+Aω2
+0
+ω2
+0  ω2 þ iγω
+(7)
+with amplitude A, damping constant γ, and resonant frequency ω0
+(which is always larger than the actual apparent peak frequency).
+However, a later study112 uncovered possible inadequacies of this
+single-oscillator model, especially in the high-frequency range
+(ω0 ≈100 cm−1), and suggested a two-oscillator model as a
+possible replacement, though it was not yet justiﬁed by the
+available experimental data.
+More recently, ref. 25 both measured high-accuracy infrared
+spectra and computed theoretical spectra from MD simulations
+of the effective Hamiltonian model of ref. 28, and they found
+strong evidence that the spectrum indeed is best modeled by
+two harmonic oscillators. The computed spectrum from our
+model at 250 K, shown in Fig. 8, further supports this picture: we
+also ﬁnd that the imaginary part of the spectrum could only be
+satisfactorily described with two oscillators, although with
+different parameters from those calculated in ref. 25: we ﬁnd
+one oscillator with fundamental frequency ω1 = 86 cm−1 and
+damping
+ratio
+γ1/ω1 = 3.0,
+and
+another
+with
+fundamental
+frequency ω2 = 187 cm−1 and damping ratio γ2/ω2 = 1.1. Com-
+paring these parameters with those calculated in ref. 25, we ﬁnd
+both frequencies to be rather high, so our agreement with their
+results remains mostly qualitative for now.
+On the one hand, the differences we observe could be due to the
+large oscillations and lack of resolution at high frequencies due to
+the
+limited
+sampling time
+imposed by the
+relatively large
+computational cost of our model. However, it is more likely that
+both these discrepancies have the same origin as the under-
+estimation of the phase transition temperatures discussed above –
+either inaccuracies in the underlying DFT model or some other effect
+not yet accounted for. As noted in the subsection “Thermodynamics
+of BaTiO3”, the phase transition temperatures can be compensated
+by applying negative pressure. Indeed, ref. 25 associate the higher-
+frequency mode with short-range correlations between (mostly)
+neighboring unit-cell dipoles, so it is likely that this frequency shift
+has the same origin as the pressure effect.
+To investigate this discrepancy further and to assess the effect of
+negative pressure on the dielectric response, we compute frequency-
+dependent susceptibility spectra for all the negative-pressure
+simulations previously run for subsection “Thermodynamics of
+BaTiO3” (speciﬁcally, Fig. 9), where the material remained in the
+cubic phase. The spectra are also compared to those derived from
+ambient-pressure simulations, speciﬁcally those used to compute the
+temperature dependence of the dielectric constant in Fig. 7. The
+comparison is shown in Fig. 10. On the one hand, we see the main
+peak shifting towards higher frequencies as the temperature
+increases, as expected from previous theoretical and experimental
+studies25,111. On the other hand, we also see the peak shifting
+towards lower frequencies when negative pressure is applied at any
+given temperature. While the peak frequencies for the negative-
+pressure simulations still do not match experimental data for the
+same temperatures, the shifts are in the right direction.
+Furthermore, all simulations show a small narrow peak or edge
+at around 340 cm−1, independent of the temperature. The
+frequency of the mode does depend on pressure, but due to
+the large bulk modulus of BaTiO3, the mode shifts very little: only
+about 7 cm−1 under −2 GPa of pressure.
+Although this peak likely represents a feature of our model and
+not just a simulation artifact, we do not yet have enough
+information to conﬁdently identify this peak with known vibrational
+modes of BaTiO3103,110,113.
+In fact, the difﬁculties we encounter here in reproducing the
+results
+of
+simpler,
+experimentally
+accurate—but
+empirically
+adjusted—models are reminiscent of the difﬁculties encountered
+previously, e.g., in ref. 68, in applying more accurate (in the sense
+of reproducing the quantum PES) ML potentials that must, in turn,
+account for more accurate physics, such as many-body dispersion
+and quantum nuclear effects, in order to arrive at the right
+predictions for the right reasons. Rather than being a deﬁciency in
+the machine learning simulation approach, we see this as an
+opportunity
+to
+discover
+interesting
+physical
+behaviors
+and
+mechanisms that were overlooked before.
+The calculations presented here are a promising ﬁrst step towards
+using the ML-PES and polarization framework as a generally
+applicable tool to predict experimentally relevant response proper-
+ties. This tool will be a valuable future asset for investigating new
+candidate ferroelectric materials or gaining more insight into the
+underlying behavior of existing ones.
+DISCUSSION
+In this work, we introduce a modern, general ML framework to
+describe at once the ﬁnite-temperature and functional properties
+(dielectric response) of perovskite ferroelectrics and apply it
+speciﬁcally to model barium titanate (BaTiO3). This framework
+matches the accuracy of the underlying DFT method and does not
+require to preselect a given effective Hamiltonian model22,114. The
+simulations made possible by this framework recover the correct
+R-O-T-C phase ordering in fully ﬂexible simulations and allow to
+investigate of the emergence of Ti off-centerings. In particular, we
+highlight the driving mechanism of the ferroelectric transition,
+showing how the presence of these off-centered displacements
+gives rise to a low-temperature ferroelectric phase due to a long-
+range dipolar ordering. Moreover, the interplay between the
+displacements and the cell deformations leads to the emergence
+of intermediate tetragonal and orthorhombic phases. We further
+proceed to reconstruct the thermodynamics of BaTiO3 (see
+subsection “Thermodynamics of BaTiO3”) by means of a two-
+component, polarization-derived CV.
+Finally, we apply the ML polarization model to calculate dielectric
+response properties of experimental interest, including the static and
+frequency-dependent dielectric constants, and investigate their
+dependence on temperature. While we do not reach a quantitative
+agreement with experimental measurements for many of the
+properties computed here, we see several clear, systematic pathways
+to improving the model potential and its predictions, such as
+including long-range electrostatic effects, simulating larger system
+Fig. 8
+Frequency-dependent dielectric response of cubic BaTiO3
+at 250 K computed with a 6 × 6 × 6 supercell. The imaginary part of
+the spectrum is ﬁtted to a sum of two simple harmonic oscillator
+response functions, as in ref.
+25; the two separate oscillator
+responses are shown in thin light blue lines, while the ﬁtted sum
+is shown as a thick light blue line.
+L. Gigli et al.
+9
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences
+npj Computational Materials (2022)  209 

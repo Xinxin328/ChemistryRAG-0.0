@@ -1,0 +1,412 @@
+{
+ "page": {
+  "doc_id": "doc_2a0fe3065ac8",
+  "pdf_page": 11,
+  "image": "step1/corpus_v1/review_images/doc_2a0fe3065ac8-p011.png",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000—b013 的 bbox 右界均 ≤295.0、ro=0—13；右栏 b014—b039 的 bbox 左界均为 306.1—306.1 以上、ro=14—39，两栏分界在 x≈300。栏内公式块的 bbox 左界缩进到 x=109.1—149.4（左栏）与 369.9—414.1（右栏），宽度明显小于栏宽，与两侧正文块的 x=39.7/306.1 起排不同。b012 与 b015 等公式块 bbox 高度仅 7—10 pt，是单行公式片段。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页是 Methods 部分：'Methods'、'Features and Euclidean variables (EV)'、'SO(3) Convolution Invariants'、'Euclidean transformer block (ECTBLOCK) and Euclidean self-attention' 四个小标题都与后随正文合并进同一个 segment。",
+   "公式 (10)—(21) 共 12 个，被拆成大量单块片段（求和号 'X'、分式基、上标、公式编号各自成块）。",
+   "12 个 segment 含控制字符 0x02—0x07（b006、b008、b018、b019、b024、b027、b030、b032、b033、b034、b037、b038、b039），数学符号不可读，一律不能批准。",
+   "公式 (12) 的两片段 ro 顺序与版面相反：ro=8 的 b009（'h / i / , / ð12Þ'）先于 ro=9 的 b008（'xi = xi00,...'）；b004/b005 与 b029/b030 也有同类错序，均属公式内部片段，不影响栏序。",
+   "本页无表格。"
+  ],
+  "tables": [],
+  "formulas": [
+   {"label": "Eq. (10)", "segments": ["doc_2a0fe3065ac8:p011:b002"], "defects": ["formula_not_transcribed"], "note": "嵌入函数定义式，未转写。"},
+   {"label": "Eq. (11)", "segments": ["doc_2a0fe3065ac8:p011:b005", "doc_2a0fe3065ac8:p011:b004", "doc_2a0fe3065ac8:p011:b006"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "EV 定义式，b006 含控制字符 0x04（应为乘号或算符）。"},
+   {"label": "Eq. (12)", "segments": ["doc_2a0fe3065ac8:p011:b009", "doc_2a0fe3065ac8:p011:b008"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "向量拼接式，b008 含控制字符 0x05（应为逗号分隔处的符号）。"},
+   {"label": "Eq. (13)", "segments": ["doc_2a0fe3065ac8:p011:b012", "doc_2a0fe3065ac8:p011:b013"], "defects": ["formula_not_transcribed"], "note": "SO(3) 卷积输出式，未转写。"},
+   {"label": "Eq. (14)", "segments": ["doc_2a0fe3065ac8:p011:b015", "doc_2a0fe3065ac8:p011:b017", "doc_2a0fe3065ac8:p011:b018", "doc_2a0fe3065ac8:p011:b020", "doc_2a0fe3065ac8:p011:b016", "doc_2a0fe3065ac8:p011:b019"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "含 overbrace（ffl…zffl 串）与 0x05/0x06 控制字符，结构不可读。"},
+   {"label": "Eq. (15)", "segments": ["doc_2a0fe3065ac8:p011:b023", "doc_2a0fe3065ac8:p011:b024"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "注意力输出式，b024 含 0x04。"},
+   {"label": "Eq. (16)", "segments": ["doc_2a0fe3065ac8:p011:b026", "doc_2a0fe3065ac8:p011:b027"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "EV 注意力更新式，b027 含 0x04。"},
+   {"label": "Eq. (17)", "segments": ["doc_2a0fe3065ac8:p011:b030", "doc_2a0fe3065ac8:p011:b029"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "余弦截断函数式，b030 只剩 0x05/0x06 与数字，符号全不可读。"},
+   {"label": "Eq. (18)", "segments": ["doc_2a0fe3065ac8:p011:b032"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "注意力系数式，含 0x02/0x03。"},
+   {"label": "Eq. (19)", "segments": ["doc_2a0fe3065ac8:p011:b034"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "RBF 式，含 0x02/0x03/0x05。"},
+   {"label": "Eq. (20)", "segments": ["doc_2a0fe3065ac8:p011:b037"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "滤波向量式，含 0x02。"},
+   {"label": "Eq. (21)", "segments": ["doc_2a0fe3065ac8:p011:b039"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "点积注意力式，含 0x07 与 '1ffiffiffi F p' 类乱码根号。"}
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "heading_not_separated",
+    "segments": ["doc_2a0fe3065ac8:p011:b001", "doc_2a0fe3065ac8:p011:b011", "doc_2a0fe3065ac8:p011:b022"],
+    "finding": "四个 Methods 小标题（Methods / Features and Euclidean variables (EV) / SO(3) Convolution Invariants / Euclidean transformer block (ECTBLOCK) and Euclidean self-attention）没有独立成块，与后随正文同段。"
+   },
+   {
+    "kind": "control_characters_in_body_text",
+    "segments": ["doc_2a0fe3065ac8:p011:b033", "doc_2a0fe3065ac8:p011:b038"],
+    "finding": "两段正文（在 xij <0x06> xj <0x05> xi 的说明处、MLP½F1,...,FL<0x02> 处）夹带控制字符，符号无法还原，需从源 PDF 重新提取。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [],
+  "review_mode": "text_layer_only"
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "正文逐字含 'two-body interactions'、'atomic cluster expansions into the MP step52,76–78'、'low-rank approximations24,79'、'trainable Ewald summation80'、'Hirshfeld volumes81,82'，引文号齐全；'time- scales'、'incorporat- ing' 保留行末连字符，'Promising / steps / have / been / taken' 一段为排版逐词分行造成的异常空格。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "文本逐字为 'Methods / Features and Euclidean variables (EV) / Per-atom feature representations are initialized based on the atomic number zi using an embedding function'，两行小标题与引导句齐全，'zi' 为下标压平；bbox 高 43.8 pt 约三行。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": ["glyph_map:ð=(,Þ=)"],
+   "table_ref": null,
+   "basis": "独立公式（编号 ð10Þ），文本为 'f i = f embðziÞ, / ð10Þ'，行内数学无法转写，按公式规则 hold。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["inline_math_garbled", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "正文逐字为 'which maps the atomic number into the F dimensional feature space f emb : N + 7!RF. / For a given degree l and order m, the EV are defined as'；其中映射箭头被抽成 '7!'，句子论断（嵌入映射到 F 维特征空间）不依赖该符号；'f emb' 下标压平。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (11) 的求和号片段，文本只有 'X'，bbox=(149.4,488.3,161.2,496.5) 为单字符块，无法转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (11) 的分式片段，文本为 'xilm = / 1 / hN i'，属公式的一部分，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (11) 的求和项片段，文本为 'j2N ðiÞ / ϕrcutðrijÞ <0x04> Y l / mð^rijÞ, / ð11Þ'，含控制字符 0x04，符号不可读。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "正文逐字为 'the output of Y l / mð^rijÞ is modulated with a distance dependent cutoff function which ensures a smooth PES when atoms leave or enter the cutoff sphere'、'平均邻居数 hN i'、'all degrees and orders up to lmax within one vector'；下标记号被压平，引号 '“initialized\"' 左右不配对，属排版差异。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": ["glyph_map:ð=(,Þ=)"],
+   "table_ref": null,
+   "basis": "公式 (12) 的片段，文本为 'h / i / , / ð12Þ'，只有平均符号与编号，无法转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (12) 主体，文本为 'xi = xi00,xi1<0x05>1, . . . ,xilmaxlmax'，含控制字符 0x05，逗号/符号归属不可读。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "glyph_map:ð=(,Þ=)"],
+   "table_ref": null,
+   "basis": "正文逐字为 'one obtains an equivariant per-atom representation of dimension ðlmax + 1Þ2 which transforms according to the corresponding Wigner-D matrices.'；括号被映射成 ð/Þ，(lmax+1)² 上标压平，数值无歧义。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "小标题 'SO(3) Convolution Invariants' 与引导句逐字在文本中，句含 'degree L and order M'、'difference vector xij= xj −xi'，负号 U+2212 保留。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (13) 的左半片段，文本为 'xLM / ij / = / X'，含求和号，无法转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": ["glyph_map:ð=(,Þ=)"],
+   "table_ref": null,
+   "basis": "公式 (13) 的右半片段，文本为 'l1l2m1m2 / Cm1m2M / l1l2L / xl1m1 / ij / xl2m2 / ij / ð13Þ'，上下标结构无法还原。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "正文逐字为 'where Cm1m2M / l1l2L / are the Clebsch-Gordan coefficients. Considering the projection on the zeroth degree L = M = 0'；Clebsch-Gordan 名称与 'L = M = 0' 数值关系完整。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (14) 左侧片段，文本为 'x00 / ij = / X'，属公式部分，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b017",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (14) 的单个求和号块，文本只有 'X'，bbox 宽 10.6 pt，无法转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b018",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (14) 的求和项片段，文本含 'Cm1<0x05>m10'、'xl1<0x05>m1' 与 overbrace 串 'fflffl…zfflffl…'，控制字符 0x05 与制表结构均不可读。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b020",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": ["glyph_map:ð=(,Þ=)"],
+   "table_ref": null,
+   "basis": "公式 (14) 的编号残片，文本为 ', / ð14Þ'，属公式部分，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (14) 的指标块，文本只有 'l1'，bbox=(403.8,93.4,406.9,99.5)，是求和号下的下标。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b019",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (14) 的后续算子块，文本为 '<0x06>Llmax / l = 0 xij,l!0'，含控制字符 0x06，算子符号不可读。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "glyph_map:ð=(,Þ=)"],
+   "table_ref": null,
+   "basis": "正文逐字含 '∣l1 −l2∣≤L ≤l1 + l2'、'M = m1+ m2'、'per-degree traces of length (2l + 1)'、'in Oðl2 / maxÞ'，绝对值与不等号 U+2223/U+2264、负号 U+2212 均在；括号映射成 ð/Þ，上标压平。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为小标题 'Euclidean transformer block (ECTBLOCK) and Euclidean self-attention' 与引导句 'Given input features, EV and pairwise distance vectors the Euclidean attention block returns attended features and EV as'，逐字完整。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b023",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (15) 左侧片段，文本为 'f ATT / i / = f i + / X'，属公式部分，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b024",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (15) 的求和小项，文本为 'j2N ðiÞ / ϕrcutðrijÞ <0x04> αij <0x04> f j , / ð15Þ'，两处 0x04（应为乘号类符号）不可读。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本只有连接词 'and'，是公式 (15) 与 (16) 之间的正文连接词，逐字无缺陷；bbox 14 pt 高、宽 13.9 pt，单行小块。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b026",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (16) 左侧片段，文本为 'xATT / ilm = x ilm + / X'，属公式部分，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b027",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (16) 求和项，文本含两处 <0x04> 与 'Y m / l ð^rijÞ'，控制字符不可读。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "引导句文本逐字为 'with a cosine cutoff function'，bbox 高 8.2 pt，是公式 (17) 前的正文。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b030",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (17) 的片段，文本只剩 '<0x05> / <0x06> / + 1 / <0x05> / <0x06> / , / ð17Þ'，分子分母全部是控制字符，符号不可读。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b029",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (17) 的余弦部分，文本为 'ϕrcutðrijÞ = 1 / 2 / cos πrij / rcut'，分子分母结构无法转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b031",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "正文逐字含 'smoothly decay to zero when atoms enter or leave the cutoff radius rcut'、'Eqs. (15) and Eq. (16)'，公式交叉引用编号完整。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b032",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (18)，文本为 'αij = α f i,f j,g1,...KðrijÞ,<0x03>lmax / l = 0xij,l!0 / <0x02> / <0x03> / , / ð18Þ'，含 0x02/0x03 控制字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b033",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": ["math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "正文块内夹带控制字符：'xij <0x06> xj <0x05> xi 2 Rðlmax + 1Þ2' 有两处不可读符号（<0x06>/<0x05>），其余 'lmax + 1 invariant scalars (Eq. (14))'、'K radial basis functions (RBFs)' 完整；含控制字符的段不能批准。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b034",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (19)，文本为 'gkðrijÞ = exp <0x05>γðexpð<0x05>rijÞ <0x05> μkÞ2 / <0x02> / <0x03> / , / ð19Þ'，含 0x02/0x03/0x05。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b035",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "正文逐字为 'where μk is the center of the k-th basis function and γ is a function of K and rcut'，μ、γ 与下标 k 均保留（下标压平）。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b036",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "文本为 '17. / Based on the output of the contraction function and the RBFs we construct an F-dimensional filter vector as'；句首的 '17.' 是粘在上段的引文号，正文 'F-dimensional filter vector' 完整。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b037",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (20)，文本为 'w = MLP½F=4,F<0x02>ðuÞ + MLP½F,F<0x02>ðgÞ, / ð20Þ'，含两处 0x02。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b038",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": ["math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "正文含控制字符：'MLP½F1,...,FL<0x02> denotes a multi layer perceptron network with L layers'，0x02 处符号不可读；后半 'SILU non-linearity'、'dimension of u itself is only lmax + 1' 完整。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p011:b039",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (21)，文本为 'αij = / 1ffiffiffi / F / p / qT / i ðwij <0x07> kjÞ, / ð21Þ'，根号乱码与 0x07 控制字符并存。"
+  }
+ ]
+}

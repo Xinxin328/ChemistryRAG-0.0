@@ -1,0 +1,62 @@
+{
+ "page": {
+  "doc_id": "doc_e4345168e5cb",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_e4345168e5cb-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000（x=39.7—295.0, y=48.9—378.6）与 b001（x=39.7—294.9, y=391.4—742.7）上下相接；右栏 b002（x=306.1—561.4, y=49.0—367.8）与 b003（x=306.1—561.4, y=380.6—744.0）上下相接，ro 顺序为先左栏后右栏。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页四段均为连续正文，无公式段、无表格、无页眉页码；左右栏各两段，跨栏断句完整。",
+   "b003 中 'loop 644,45' 是 'loop 6' 后接上标文献号 44,45 合并而成。",
+   "b002 中 'acting on both enzymes These observations' 两句之间缺句点，文本层如此，未改动。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_e4345168e5cb:p007:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "正文逐字含 'ψ182 (from Phe182) and ϕ183 (from Gly183)'、'Asp181-Phe182'、'a factor of 10'，希腊字母与残基编号完整，无控制字符；'contribu-'/'tions'、'cap-'/'tured' 连字符保留，首句承接第 6 页末 'dominated by two particular'。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p007:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "含小节标题 'The YopH case'，逐字有 'Pro355-Asp356-Gln357-Thr358'、'Arg409'、'Ser289'、'Lys447'、'3.6 ± 0.3 Å'、'3 kcal·mol−1'，± 号、Å 与数值完整；'Pro355-'/'Asp356' 连字符保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p007:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "正文逐字含 'Thr358 in YopH versus Gly183 in PTP1B'、'0.24 versus 0.17'、'below 50 cm−1'、'200 cm−1'，数值与单位完整；文本层在 'both enzymes These observations' 处缺句点，已在 page_findings 说明，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p007:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "含小节标题 'Extension to other enzymatic systems'，逐字有 'Leu174-Ala175'、'Arg105-Leu106'、'Met414-Gly415'、'M20 loop of E. coli Dihydrofolate Reductase (EcDHFR)49'、'Glu17-Asn18'、'ψ17 and ϕ18'，残基编号与化学名完整；'loop 644,45' 为上标文献号合并；无控制字符。"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+For the radial distribution functions (RDFs), we ﬁnd consistent
+results across ﬁve simulation runs (Supplementary Fig. 3) for all of the
+four investigated structures, which are in agreement with the RDFs
+from DFT calculations. Interestingly, it has been found that some faster
+MLFF models can give inaccurate RDFs, which result in MAEs between
+0.35 for salicylic acid and 1.02 for naphthalene32. In comparison the
+achieved accuracies with SO3KRATES show that the seemingly contra-
+dictory requirements of high computational speed and accurate
+observables from MD trajectories can be reconciled.
+A recent work, proposed a strictly local equivariant architecture,
+called ALLEGRO53. This allows for parallelization without additional
+communication, whereas parallelization of MPNNs with T layers
+requires T −1 additional communication calls between computational
+nodes. On the example of the Li3PO4 solid electrolyte we compare
+accuracy and speed to the ALLEGRO model for a unit cell with 192 atoms
+(Table 2). For the recommended hyperparameter settings, SO3KRATES
+achieves energy and force accuracies, more than 50% better than the
+ones reported in ref. 53, even with only one tenth of the training data.
+At the same time, the timings in MD simulations are on par. Notably the
+model settings in ref. 53 have been optimized for speed rather than
+accuracy in order to demonstrate scalability. This again expresses
+an accuracy-speed trade-off that we can improve upon using the
+SO3KRATES architecture. To further validate the physical correctness of
+the obtained MD trajectory, we compare the RDFs at 600K to the ones
+obtained from DFT in the quenched phase of Li3PO4 (Supplementary
+Fig. 7). The results showcase the applicability of SO3KRATES to materials,
+beyond molecular structures.
+Data efﬁciency, stability and extrapolation
+Data efﬁciency and MD stability play an important role for the
+applicability of a MLFFs. High data efﬁciency allows to obtain accurate
+PES approximations even when only little data is available, which is a
+Fig. 3 | SO3KRATES architecture and building blocks. a The SO3KRATES transformer
+takes atomic types Z = {z1, …, zn} and atomic positions R = f~r1, . . . ,~rng and returns a
+corresponding energy Epot. Within the embedding block Z and R are embedded into
+invariant features F and equivariant Euclidean variables (EV) X. They are reﬁned via
+T Euclidean transformer blocks. Per-atom energies are predicted from the ﬁnal
+features via a multilayer perceptron (MLP) and are summed up to yield the total
+energy. b A Euclidean transformer block consists of a Euclidean attention block and
+an interaction block. Both blocks are enveloped by skip connections which allow to
+carry over information from prior layers. c The Euclidean attention block aggre-
+gates atomic neighborhood information. It consists of two branches one updating
+the features and one the EV. Within the feature branch the invariant features and
+the ﬁlter vectors wij are split into h attention heads. Query, key and value vector are
+constructed from the features via trainable matrices Q, K and V. Query and ﬁlter are
+multiplied point-wise before a dot product with the key vector yields attention
+coefﬁcients αij which weight the value vectors during neighborhood aggregation.
+The aggregated per-head features are stacked back together and yield a single
+attended feature f Att
+i
+. The EV branch follows a similar design with the number of
+heads being determined by the minimum (lmin) and maximal degree (lmax) in the
+network. Instead of an invariant value vector, spherical harmonics vectors Y l
+ij from
+minimal to maximal degree are used for the different heads. d The interaction block
+exchanges per-atom information between features and EV. It contracts the EV to
+per-degree invariants and concatenates the result with the invariant features. The
+concatenated result is passed through an afﬁne transformation which gives
+updates for the features and the EV. e A pairwise difference vector between EV is
+contracted to per-degree invariants and passed through an MLP. From the atomic
+displacement vector the pairwise distance is calculated and expanded in radial
+basis functions before fed into an MLP. The MLP outputs are summed to yield the
+ﬁlter vector wij.
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+5

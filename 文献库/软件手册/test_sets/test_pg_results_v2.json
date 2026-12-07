@@ -1,0 +1,180 @@
+{
+ "summary": {
+  "manual_questions": 10,
+  "k": 5,
+  "hit1": 1.0,
+  "hit3": 1.0,
+  "hitk": 1.0,
+  "paper_questions": 20,
+  "paper_with_manual_in_topk": 0.05,
+  "paper_manual_item_share": 0.010416666666666666
+ },
+ "manual": [
+  {
+   "qid": "lammps-01",
+   "expected": "lammps-stable:units",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "lammps_stable_units",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "units command — LAMMPS documentation\nCommands\nunits command\n| Commands\nPrevious\nNext\nunits command\nSyntax\nunits style\nstyle = lj or real or metal or si or cgs or electron or micro or nano\nExamples\n"
+  },
+  {
+   "qid": "lammps-02",
+   "expected": "lammps-stable:fix_nh",
+   "rank": 1,
+   "route": "hybrid_matched",
+   "top": [
+    {
+     "id": "lammps_stable_fix_nh",
+     "kind": "manual_section"
+    },
+    {
+     "id": "doc_3806d3c18816:p015:t0_0:r2",
+     "kind": "table_row"
+    },
+    {
+     "id": "doc_b7cf3959b951:c0058",
+     "kind": "chunk"
+    },
+    {
+     "id": "doc_13b0ef8e9a95:c0068",
+     "kind": "chunk"
+    },
+    {
+     "id": "doc_b7cf3959b951:c0059",
+     "kind": "chunk"
+    }
+   ],
+   "top1_text": "fix nvt command — LAMMPS documentation\nFix Styles\nfix nvt command\n| Commands\nPrevious\nNext\nfix nvt command\nAccelerator Variants: nvt/gpu, nvt/intel, nvt/kk, nvt/omp\nfix npt command\nAccelerator Varia"
+  },
+  {
+   "qid": "lammps-03",
+   "expected": "lammps-stable:kspace_style",
+   "rank": 1,
+   "route": "hybrid_matched",
+   "top": [
+    {
+     "id": "lammps_stable_kspace_style",
+     "kind": "manual_section"
+    },
+    {
+     "id": "doc_3806d3c18816:p015:t0_0:r6",
+     "kind": "table_row"
+    },
+    {
+     "id": "doc_3806d3c18816:p015:t0_0:r7",
+     "kind": "table_row"
+    },
+    {
+     "id": "doc_3806d3c18816:c0008",
+     "kind": "chunk"
+    },
+    {
+     "id": "doc_13b0ef8e9a95:c0068",
+     "kind": "chunk"
+    }
+   ],
+   "top1_text": "kspace_style command — LAMMPS documentation\nCommands\nkspace_style command\n| Commands\nPrevious\nNext\nkspace_style command\nSyntax\nkspace_style style value\nstyle = none or ewald or ewald/gpu or ewald/di"
+  },
+  {
+   "qid": "gromacs-01",
+   "expected": "gromacs-2024.5:dt",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "gromacs_2024_5_dt",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "dt#\n(0.001) [ps]\ntime step for integration (only makes sense for time-based\nintegrators)"
+  },
+  {
+   "qid": "gromacs-02",
+   "expected": "gromacs-2024.5:nsteps",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "gromacs_2024_5_nsteps",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "nsteps#\n(0)\nmaximum number of steps to integrate or minimize, -1 is no\nmaximum"
+  },
+  {
+   "qid": "gromacs-03",
+   "expected": "gromacs-2024.5:coulombtype",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "gromacs_2024_5_coulombtype",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "coulombtype#\nCut-off#\nPlain cut-off with pair list radius rlist and\nCoulomb cut-off rcoulomb, where rlist >=\nrcoulomb.\nEwald#\nClassical Ewald sum electrostatics. The real-space cut-off\nrcoulomb should"
+  },
+  {
+   "qid": "plumed-01",
+   "expected": "plumed-2.9:METAD",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "plumed_2_9_METAD",
+     "kind": "manual_section"
+    },
+    {
+     "id": "plumed_2_9_PLUMED",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "PLUMED: METAD\n|\n|\n|\nMETAD\n| | This is part of the bias module\nUsed to performed metadynamics on one or more collective variables.\nIn a metadynamics simulations a history dependent bias composed of int"
+  },
+  {
+   "qid": "qe-01",
+   "expected": "quantum espresso-7.4:ecutwfc",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "quantum_espresso_7_4_ecutwfc",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "| ecutwfc\n| REAL\n| Status:\n| REQUIRED\n|\nkinetic energy cutoff (Ry) for wavefunctions\n[Back to Top]"
+  },
+  {
+   "qid": "qe-02",
+   "expected": "quantum espresso-7.4:conv_thr",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "quantum_espresso_7_4_conv_thr",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "| conv_thr\n| REAL\n| Default:\n| 1.D-6\n|\nConvergence threshold for selfconsistency:\nestimated energy error < conv_thr\n(note that conv_thr is extensive, like the total energy).\nFor non-self-consistent ca"
+  },
+  {
+   "qid": "qe-03",
+   "expected": "quantum espresso-7.4:mixing_beta",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "quantum_espresso_7_4_mixing_beta",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "| mixing_beta\n| REAL\n| Default:\n| 0.7D0\n|\nmixing factor for self-consistency\n[Back to Top]"
+  }
+ ]
+}

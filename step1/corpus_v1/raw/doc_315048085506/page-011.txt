@@ -1,0 +1,150 @@
+enzyme stock. For PsPL7A (enzyme stock 147.5 µg/mL) the buffer
+composition was 5 mM NaOAc pD 5.0, 10 mM NaCl, 1.5 mM ZnCl2 and
+for PsPL7C (enzyme stock 150 µg/mL) the buffer composition was
+5 mM HEPES pD 8.0, 100 mM NaCl. All experiments were recorded on
+Bruker 800 MHz Avance III HD spectrometer (Bruker BioSpin AG,
+Fällanden, Switzerland) equipped with a 5 mm cryogenic CP-TCI z-
+gradient probe at 25 °C (298.1 K).
+A
+13C-monitored psuedo-2D (zgig with interexperiment delay)
+spectrum followed by a 13C1H HSQC (heteronuclear single quantum
+coherence; hsqcedetgpsisp2.3) spectrum was recorded for each reac-
+tion. The psuedo-2D consists of a series of 1D carbon spectra recorded
+every 5 min for a total of 200 spectra (total experiment time of 16 h
+40 min). Each carbon spectrum (using inverse gated proton decou-
+pling) contains 32 K data points, spectral width of 200 ppm, 32 scans
+with a 30° ﬂip angle and relaxation delay of 2.1 s (total recording time
+of 81 s per spectrum). Proton chemical shifts were internally refer-
+enced to the residual water signal (4.75 ppm at 25 °C/298.1 K) and
+carbon chemical shifts were indirectly referenced to DSS (2,2-dime-
+thyl-2-silapentane-5-sulfonic acid) using a 13C/1H frequency ratio of
+0.25144953052. Signals were assigned based previously published
+assigments from Heyraud et al.53, Li et al.54, and Mathieu et al.55. The
+spectra were recorded, processed, and analyzed using TopSpin 3.6pl7
+and
+TopSpin
+4.0.7
+software
+(Bruker
+BioSpin
+AG,
+Fällanden,
+Switzerland).
+Crystallization, data collection, and data processing for X-ray
+structures
+PsAlg7A
+(14 mg ml−1),
+PsAlg7A-Y223F
+(15 mg ml−1),
+PsAlg7C
+(7.5 mg ml−1),
+PsAlg7C-H124N
+(7.5 mg ml−1)
+and
+PsAlg7C-Y220F
+(7.5 mg ml−1) in 10 mM Tris-HCl, 150 mM NaCl pH 7 were crystallized
+in 48-well MRC Maxi plates (Jena Bioscience) (see crystallization con-
+ditions in Supplementary Table 2). The crystals soaked with di-, tri-,
+tetra-, penta-, or hexa-mannuronic sodium salt (Carbosynth) by adding
+a few crystals to the drop that were then allowed to equilibrate for
+1–24 h. The crystals were supplemented with PEG1500 for cryopro-
+tection, and the crystals were cryocooled in liquid nitrogen. Data were
+collected at BioMAX56 at the MAX IV Laboratory and ID30B57 at the
+European Synchrotron Radiation Facility using MxCUBE358 and P1359
+and P14 at PETRA III using MxCUBE260. The dataset were processed to
+0.82–2.00 Å
+resolution,
+respectively
+using
+XDSapp61,
+Xia262
+autoPROC63 or EDNA64 (see Supplementary Table 2 for statistics) in
+space groups P1, P1211, P212121, or C121.
+Phasing and reﬁnement of X-ray structures
+The structure of PsAlg7A was determined by molecular replacement
+with PHASER65 from the Phenix package66 using the closest homolog at
+that time from the Protein Data Bank (www.pdb.org)26 as a template,
+which was the PL7 alginate lyase A1-II’ from Sphingomonas sp. A1 (PDB
+ID 2CWS)67 identiﬁed through PDB-BLAST68 with a coverage around
+65% and identity of around 28%. The initial structure was built with
+PHENIX.autobuild69 and then reﬁned with PHENIX.reﬁne70 and manual
+model rebuilding in Coot71. The other PsAlg7A and PsAlg7C structures
+were obtained similarly but using PsAlg7A as the template. The sugar
+moiety conformations were analyzed with Privateer72.
+Crystallization, data collection at room temperature, and data
+processing for neutron structures
+PsAlg7C (15 mg ml−1) in 10 mM Tris-HCl, 150 mM NaCl pH 7 dissolved in
+H2O was crystallized in Linbro plates (Jens Bioscience) by mixing 12 µl
+protein with 6 µl 0.1 M Bis-Tris pH 5.5, 30% PEG3350 and 0.3 M NaCl
+dissolved in D2O and incubated with 200 µl 0.1 M Bis-Tris pH 5.5, 30%
+PEG3350 and 0.3 M NaCl dissolved in D2O in the reservoir. After 1-
+week, crystals appeared, and the buffer was then exchanged by
+removing 5 µl from the drop followed by the addition of 5 µl 0.1 M Bis-
+Tris pH 5.5, 30% PEG3350, and 0.3 M NaCl dissolved in D2O and
+incubation for 24 h. This was repeated 5 times. Hexa-mannuronic
+sodium salt (Carbosynth) was added by dropping a few crystals on the
+drop that were then allowed to equilibrate for one week. The crystals
+were mounted in thin-walled quartz capillaries (Hampton) and sealed
+with beeswax.
+Neutron time-of-ﬂight diffraction data were collected at room
+temperature on the MaNDi instrument at the SNS73,74. An incident
+neutron wavelength bandpass of 2–4 Å was used. For the PsAlg7C, a
+total of seven diffraction images were collected with a Δφ of 10° and an
+average exposure of 24 h per frame. Following neutron diffraction data
+collection, an X-ray dataset was collected on the same crystal at room
+temperature on a microfocus rotating anode X-ray diffractometer. A
+total of 360 diffraction images were collected with a Δφ of 1.0° and an
+exposure of 7 s per frame.
+For PsAlg7C in complex with PentaM, a total of 11 diffraction
+images were collected with a Δφ of 10° and an average exposure of
+36 h per frame. Following neutron diffraction data collection, an X-ray
+dataset was collected on the same crystal at room temperature on a
+microfocus rotating anode X-ray diffractometer. A total of 180 dif-
+fraction images were collected with a Δφ of 1.0° and an exposure of
+30 s per frame.
+The neutron datasets were reduced using the Mantid package75
+and integrated using three-dimensional proﬁle ﬁtting76. The data were
+wavelength normalized using LAUENORM from the LAUEGEN suite77,78.
+The X-ray data were indexed and integrated using CrysAlis PRO
+(Rigaku, Woodlands, Texas, USA) and scaled and merged with AIMLESS
+in the CCP4 suite79. X-ray and neutron data collection statistics are
+presented in Supplementary Table 2.
+Phasing and reﬁnement of neutron structures
+The structures of PsAlg7C were determined by molecular replacement
+with PHASER65 from the Phenix package66 using PsAlg7C (PDB ID 8C3X)
+as the template. Joint X-ray/neutron reﬁnement was performed using
+the Phenix software suite66 and manual model rebuilding in Coot71 (see
+Supplementary Table 3 for statistics).
+Molecular dynamics simulations
+The starting structure for all molecular dynamics (MD) simulations
+conducted in this study was the crystal structure of PsAlg7A-Y223F in
+complex with HexaM (PDB ID 7NCZ). The catalytic residue mutation
+(Y223F) was reverted using PyMOL (Schödinger). The simulations were
+performed under conditions of pH 5 and 200 mM NaCl, which repre-
+sent the optimal conditions for in vitro enzymatic analysis13. All argi-
+nine and lysine residues were positively charged, while all aspartate
+and glutamate residues, as well as all carboxylate groups of the M
+moieties, were negatively charged. The protonation states of the his-
+tidine residues were chosen using the H + + server80 and guided by
+experimental data. The hydroxyl group of the Y223 catalytic residue
+was considered to be deprotonated, as per the β-elimination
+mechanism proposed in the literature and in previous works on rela-
+ted enzymes46,48. The system was positioned at the center of a peri-
+odically repeated rectangular box (77.725 × 83.850 × 90.199 Å3), with a
+minimum distance of 15 Å between the solute surface and the box
+edge. The box was solvated with 14859 TIP3P81 water molecules and
+sodium and chlorine ions were added to mimic the salt concentration
+for optimal activity (200 mM). The protein was described using the
+Amber ff14SB force ﬁeld82, while the GLYCAM06 force ﬁled83 was used
+to describe the carbohydrate molecule. Atomic partial charges (RESP)
+of Y223 (negatively charged) were calculated at the HF/6-31 G* level of
+theory using Gaussian0984. The topology and coordinate ﬁles for the
+classical MD simulations were generated using the LEaP module of
+AmberTools2185. The simulations were performed using Amber2085
+with the CUDA version of the PMEMD module86. The solvated system
+was subjected to an energy minimization protocol, wherein the solvent
+was minimized ﬁrst with 5000 steps of steepest descent minimization
+Article
+https://doi.org/10.1038/s41467-025-56754-5
+Nature Communications|   (2025) 16:2670 
+11

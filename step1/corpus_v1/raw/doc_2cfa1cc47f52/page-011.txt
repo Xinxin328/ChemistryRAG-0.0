@@ -1,0 +1,138 @@
+55. Kirkwood, J. G. The dielectric polarization of polar liquids. J. Chem.
+Phys. 7, 911–919 (1939).
+56. Neumann, M. & Steinhauser, O. On the calculation of the frequency-
+dependent dielectric constant in computer simulations. Chem.
+Phys. Lett. 102, 508–513 (1983).
+57. de Leeuw, S. W., Perram, J. W., Smith, E. R. & Rowlinson, J. S.
+Simulation of electrostatic systems in periodic boundary condi-
+tions. i. lattice sums and dielectric constants. Proc. R. Soc. Lond. A
+373, 27–56 (1980).
+58. Lu, D., Gygi, Fmc & Galli, G. Dielectric properties of ice and liquid
+water from ﬁrst-principles calculations. Phys. Rev. Lett. 100,
+147601 (2008).
+59. Morawietz, T., Singraber, A., Dellago, C. & Behler, J. How van der
+waals interactions determine the unique properties of water. Proc.
+Natl. Acad. Sci. USA 113, 8368–8373 (2016).
+60. Neumann, M. & Steinhauser, O. Computer simulation and the
+dielectric constant of polarizable polar systems. Chem. Phys. Lett.
+106, 563–569 (1984).
+61.
+Bertie, J. E. & Lan, Z. Infrared intensities of liquids xx: The intensity of
+the oh stretching band of liquid water revisited, and the best cur-
+rent values of the optical constants of h2o(l) at 25∘c between 15000
+and 1 cm−1. Appl. Spectrosc. 50, 1047–1057 (1996).
+62. Rey, R., Møller, K. B. & Hynes, J. T. Hydrogen bond dynamics in
+water and ultrafast infrared spectroscopy. J. Phys. Chem. A 106,
+11993–11996 (2002).
+63. Lawrence, C. P. & Skinner, J. L. Vibrational spectroscopy of HOD in
+liquid D2O. iii. spectral diffusion, and hydrogen-bonding and rota-
+tional dynamics. J. Chem. Phys. 118, 264–272 (2003).
+64. Fecko, C. J., Eaves, J. D., Loparo, J. J., Tokmakoff, A. & Geissler, P. L.
+Ultrafast hydrogen-bond dynamics in the infrared spectroscopy of
+water. Science 301, 1698–1702 (2003).
+65. Schienbein, P. & Marx, D. Supercritical water is not hydrogen bon-
+ded. Angew. Chem. Int. Ed. 59, 18578–18585 (2020).
+66. Schienbein, P. & Marx, D. Liquid-vapor phase diagram of rpbe-d3
+water: Electronic properties along the coexistence curve and in the
+supercritical phase. J. Phys. Chem. B 122, 3318–3329 (2018).
+67. Schienbein, P. & Marx, D. Assessing the properties of supercritical
+water in terms of structural dynamics and electronic polarization
+effects. Phys. Chem. Chem. Phys. 22, 10462–10479 (2020).
+68. Imoto, S., Forbert, H. & Marx, D. Water structure and solvation of
+osmolytes at high hydrostatic pressure: pure water and tmao
+solutions at 10 kbar versus 1 bar. Phys. Chem. Chem. Phys. 17,
+24224–24237 (2015).
+69. Forster-Tonigold, K. & Groß, A. Dispersion corrected RPBE studies of
+liquid water. J. Chem. Phys. 141, 064501 (2014).
+70. Groß, A. & Sakong, S. Ab initio simulations of water/metal inter-
+faces. Chem. Rev. 122, 10746–10776 (2022).
+71.
+Ko, T. W., Finkler, J. A., Goedecker, S. & Behler, J. A fourth-
+generation high-dimensional neural network potential with accu-
+rate electrostatics including non-local charge transfer. Nat. Com-
+mun.12, 398 (2021).
+72.
+Ko, T. W., Finkler, J. A., Goedecker, S. & Behler, J. Accurate fourth-
+generation machine learning potentials by electrostatic embed-
+ding. J. Chem. Theory Comput. 19, 3567–3579 (2023).
+73. Geiger, M. et al. Euclidean neural networks: e3nn. Preprint at
+https://doi.org/10.48550/arXiv.2207.09453 (2022).
+74. Paszke, A. et al. Pytorch: An imperative style, high-performance
+deep learning library. Adv. Neural Inf. Process. Syst. 32 (2019).
+75. Kapil, V. et al. i-pi 2.0: A universal force engine for advanced
+molecular simulations. Comput. Phys. Commun. 236, 214–223
+(2019).
+76. Singraber, A., Morawietz, T., Behler, J. & Dellago, C. Parallel multi-
+stream training of high-dimensional neural network potentials. J.
+Chem. Theory Comput. 15, 3075–3092 (2019).
+77.
+Ditler, E., Kumar, C. & Luber, S. Analytic calculation and analysis of
+atomic polar tensors for molecules and materials using the Gaus-
+sian and plane waves approach. J. Chem. Phys. 154, 104121 (2021).
+78. Kühne, T. D. et al. CP2K: An electronic structure and molecular
+dynamics software package - Quickstep: Efﬁcient and accurate
+electronic structure calculations. J. Chem. Phys. 152, 194103
+(2020).
+79. VandeVondele, J. et al. Quickstep: Fast and accurate density func-
+tional calculations using a mixed gaussian and plane waves
+approach. Comput. Phys. Commun. 167, 103–128 (2005).
+80. Marques, M. A., Oliveira, M. J. & Burnus, T. Libxc: A library of
+exchange and correlation functionals for density functional theory.
+Comput. Phys. Commun. 183, 2272–2281 (2012).
+81.
+Grimme, S., Antony, J., Ehrlich, S. & Krieg, H. A consistent and
+accurate ab initio parametrization of density functional dispersion
+correction (DFT-D) for the 94 elements H-Pu. J. Chem. Phys. 132,
+154104 (2010).
+82. Lippert, G., Hutter, J. & Parrinello, M. A hybrid gaussian and plane
+wave density functional scheme. Mol. Phys. 92, 477–488 (1997).
+83. VandeVondele, J. & Hutter, J. Gaussian basis sets for accurate cal-
+culations on molecular systems in gas and condensed phases. J.
+Chem. Phys. 127, 114105 (2007).
+84. Goedecker, S., Teter, M. & Hutter, J. Separable dual-space gaussian
+pseudopotentials. Phys. Rev. B 54, 1703–1710 (1996).
+85. Hartwigsen, C., Goedecker, S. & Hutter, J. Relativistic separable
+dual-space gaussian pseudopotentials from h to rn. Phys. Rev. B 58,
+3641–3662 (1998).
+86. Umari, P. & Pasquarello, A. Ab initio molecular dynamics in a ﬁnite
+homogeneous electric ﬁeld. Phys. Rev. Lett. 89, 157602 (2002).
+87. Pick, R. M., Cohen, M. H. & Martin, R. M. Microscopic theory of force
+constants in the adiabatic approximation. Phys. Rev. B 1, 910–920
+(1970).
+88. Nicu, V. P., Neugebauer, J., Wolff, S. K. & Baerends, E. J. A vibrational
+circular dichroism implementation within a slater-type-orbital
+based density functional framework and its application to hexa-and
+hepta-helicenes. Theor. Chem. Acc. 119, 245–263 (2008).
+89. Unke, O. T. & Meuwly, M. Physnet: A neural network for predicting
+energies, forces, dipole moments, and partial charges. J. Chem.
+Theor. Comput. 15, 3678–3693 (2019).
+90. Unke, O. T. et al. Spookynet: Learning force ﬁelds with electronic
+degrees of freedom and nonlocal effects. Nat. Commun. 12, 7273
+(2021).
+91.
+Song, Z., Han, J., Henkelman, G. & Li, L. Charge-optimized elec-
+trostatic interaction atom-centered neural network algorithm. J.
+Chem. Theor. Comput. 20, 2088–2097 (2024).
+92. Bussi, G., Donadio, D. & Parrinello, M. Canonical sampling through
+velocity rescaling. J. Chem. Phys. 126, https://doi.org/10.1063/1.
+2408420 (2007).
+93. Nosé, S. A uniﬁed formulation of the constant temperature mole-
+cular dynamics methods. J. Chem. Phys. 81, 511–519 (1984).
+94. Nosé, S. A molecular dynamics method for simulations in the
+canonical ensemble. Mol. Phys. 52, 255–268 (1984).
+95. Joll, K., Schienbein, P., Rosso, K. & Blumberger, J. Machine learning
+the electric ﬁeld response of condensed phase systems using
+perturbed neural network potentials. Source data 1, https://doi.org/
+10.6084/m9.ﬁgshare.26716631 (2024).
+96. Joll, K., Schienbein, P., Rosso, K. & Blumberger, J. Machine learning
+the electric ﬁeld response of condensed phase systems using
+perturbed neural network potentials. Supplementary data 1, https://
+doi.org/10.6084/m9.ﬁgshare.26669350 (2024).
+97. Joll, K., Schienbein, P., Rosso, K. & Blumberger, J. Machine learning
+the electric ﬁeld response of condensed phase systems using
+perturbed neural network potentials. custom APT CP2K, https://doi.
+org/10.5281/zenodo.13627849 (2024).
+Article
+https://doi.org/10.1038/s41467-024-52491-3
+Nature Communications|   (2024) 15:8192 
+11

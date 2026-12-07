@@ -1,0 +1,295 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 5,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p005.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 5,
+  "layout": "single_column",
+  "visual_anchor": "b000–b026 正文段 bbox 统一为 x=72.0–540.0 通栏，行距约 22 pt；b006/b024 段首 bbox 起点 89.6 显示首行缩进；b023 段末行 bbox 止于 410.7；b027 页码底部居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为第 1 节正文续页，单栏通排，无图、表、公式块。",
+   "b025 中的 'oxygen and S-p shells' 在文本层读作字母 S；该字母与相邻的 O 无法在文本层区分，索引引用时需注意。",
+   "多处上标引文号行内化（45,54,55；16,17,57；16,17,58；15,45,60；45,48,61–63 等），范围符号 – 保留。",
+   "底部孤立数字 '5' 为印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'the definition of the Hubbard manifold also involves choosing so-called Hubbard-projector'，'so-called' 与 'Hubbard-projector' 连字符逐字保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'functions that suitably represent the states to be corrected (details follow in Section 2.2).'，章节号 2.2 逐字可读。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'In fact, it has been shown that the choice of the projector function can have a stronger' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'impact on the calculation than the numerical value of U, especially when orbital overlap is' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'appreciable.45,54,55 Therefore, it is essential to choose a U value that is consistent with the'，引文号 45,54,55 粘在句点后，bbox 高 16.3 pt 对应上标。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'projectors used (see appendix of Ref. 56).'，短行收段，'Ref. 56' 逐字可读。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'The significance of judiciously selecting the Hubbard manifold becomes particularly ev-'，首行缩进（bbox 起点 89.6）；行末连字符保留，下一段接 'ident'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'ident in the context of optical properties. Although DFT is a total energy theory and KS'，KS 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'orbitals have no direct physical meaning except for the highest occupied molecular orbital' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'(HOMO), KS eigenvalues are commonly used as estimates for experimental quasiparticle'，HOMO 缩写与括号完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'energies. Unfortunately, uncorrected (semi-)local DFT functionals tend to severely under-'，'(semi-)local' 括号连字符完整；行末连字符保留，下一段接 'estimate'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'estimate properties such as band gaps and ionization energies; a fact that has been linked'，分号保留，'under-estimate' 跨段拼合完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'to deviations from PWL.16,17,57 Thus, Koopmans-compliant functionals16,17,58 systematically'，两组引文号 16,17,57 与 16,17,58 行内化，PWL 缩写完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'improve spectral properties by imposing PWL on all orbitals in the system. For example,' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'a recent study by Nguyen et al. found an average band gap error of only 0.22 eV for a test'，数值 0.22 eV 与 'et al.' 逐字可读。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'set of 30 semiconductors.59 Conversely, DFT+U can only achieve such improvements if the'，引文号 59 粘在句点后，'30 semiconductors' 数值完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'Hubbard manifold sufficiently overlaps with the frontier orbitals.15,45,60 This might explain'，引文号 15,45,60 行内化。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'why DFT+U has been successfully applied to many Mott-Hubbard insulators, while its pre-'，行末连字符保留，下一段接 'dictive'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'dictive capabilities are less reliable when applied to charge-transfer (CT) insulators. While'，(CT) 缩写与 'charge-transfer' 连字符完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'in the former both the valence band maximum (VBM) and the conduction band minimum'，VBM 缩写与括号逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'(CBM) primarily consist of localized TM d states, the frontier states of the latter possess'，CBM 缩写与轨道字母 d 保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'significant ligand orbital character. In this case, the sole correction of TM d shells does not'，轨道字母 d 保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'necessarily target all major sources of SIE. Additionally, the representation of the hybridized'，SIE 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'orbitals through atomic-like Hubbard projectors can be deceptive.'，段末短行（bbox 终点 410.7），'atomic-like' 连字符完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Some authors have explored including ligand orbitals in the on-site Hubbard manifold,'，首行缩进（bbox 起点 89.6），逗号保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'for example applying U corrections to oxygen and S-p shells of TM oxides, perovskites and'，文本层读作 'oxygen and S-p shells'；字母 S 与 O 在该处无法由文本层另行核实，已记入 page_findings。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'sulfides.45,48,61–63 The extended DFT+U+V framework53 was adopted for scenarios where'，引文号 45,48,61–63 与 53 行内化，范围符号 – 保留，DFT+U+V 记号完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p005:b027",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立数字 '5'，bbox=(303.1,740.5,308.9,752.5) 底部居中，为页码。"
+  }
+ ]
+}

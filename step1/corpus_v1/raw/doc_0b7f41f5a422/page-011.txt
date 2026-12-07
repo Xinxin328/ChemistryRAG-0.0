@@ -1,0 +1,139 @@
+structures were remodelled using Modeller76,77. We built the initial
+structure of Gal-3 based on the crystal structure of the folded
+C-terminal domain (PDB: 2NMO)78 and the IDR from the AlphaFold
+structure of full-length Gal3 (AF-P17931-F1)79,80. We built the structure
+of MyBP-CC5-C6-C7 based on the NMR structure of the C5 domain (PDB:
+1GXE)81, and the AlphaFold structure of the full-length MyBP-C (AF-
+Q14896-F1)79,80. We inserted missing residues in the NMR structure of
+the C5 domain using Modeller76. For the mTurq-GSX-mNeon con-
+structs, we used structures from Monte-Carlo simulations in30 as
+starting structures for our simulations. To validate the starting struc-
+tures, we calculated the RMSD between the two ﬂuorescent protein
+domains and corresponding crystal structures (mTurquoise2 (PDB:
+4AR7)82 and mNeonGreen (PDB: 5LTR)83) using PyMOL align, which
+gave an RMSD of 0.2-0.3 Å.
+Multidomain protein simulations
+We ran MD simulations of the set of multidomain proteins using
+Gromacs 2020.369. We ran simulations with the Martini 3 force ﬁeld6, as
+well as several modiﬁed versions of Martini 3 in which the well-depth, ϵ,
+in the Lennard-Jones potential between all protein and water beads was
+rescaled by a factor λPW, ϵ in the Lennard-Jones potential between all
+protein beads was rescaled by a factor λPP, or ϵ in the Lennard-Jones
+potential between all protein backbone and water beads was rescaled
+by a factor λPW-BB. We assigned secondary structure-speciﬁc potentials
+using DSSP84 and Martinize2. The secondary structure of all residues in
+linkers and IDRs were manually assigned to coil, turn, or bend. We
+applied an elastic network model using Martinize2 consisting of har-
+monic potentials with a force constant of 700 kJ mol-1 nm-2 between all
+backbone beads within a cut-off distance of 0.9 nm. We removed the
+elastic network potentials in all linkers and IDRs and between folded
+domains, so only the structures of individual folded domains were
+restrained (Supplementary Table 3). Dihedral and angle potentials
+between sidechain and backbone beads were assigned using the -scﬁx
+ﬂag in Martinize2, but removed in all linkers and IDRs. Structures were
+placed in a dodecahedral box using Gromacs editconf and solvated,
+with NaCl concentrations corresponding to the ionic strength used in
+SAXS experiments, using the Insane python script70. The systems were
+equilibrated for 10 ns with a 2 fs time step using the Berendsen ther-
+mostat and Berendsen barostat85. Production simulations were run for
+at least 40 μs with a 20 fs time step using the Velocity-Rescaling
+thermostat71 and Parinello-Rahman barostat72. The simulation tem-
+perature was set to match the corresponding SAXS experiment and the
+pressure was set to 1 bar. Non-bonded interactions were treated with
+the Verlet cut-off scheme. A cut-off of 1.1 nm was used for van der
+Waals interactions.A dielectric constant of 15 and cut-off of 1.1 nm were
+used for Coulomb interactions. Simulation frames were saved every
+1 ns. Molecule breaks from crossing the periodic boundaries were
+treated with Gromacs trjconv using the ﬂags: -pbc whole -center.
+Convergence of the simulations was assessed by block-error analysis73
+of Rg calculated from simulation coordinates using the blocking code
+from: https://github.com/fpesceKU/BLOCKING. All CG trajectories
+were back-mapped to all-atom structures using a simpliﬁed version13 of
+the Backward algorithm74, in which simulation runs are excluded and
+the two energy minimization runs are shortened to 200 steps.
+Simulations of protein self-association in solution
+We ran MD simulations of two copies of the two folded proteins ubi-
+quitin and villin HP36, and the four IDPs FUSLCD, α-synuclein, hTau40,
+and p15PAF, as previously described7, using the Martini 3 force ﬁeld6
+with the well-depth, ϵ, in the Lennard-Jones potential between all pro-
+tein beads rescaled by a factor λPP = 0.88. We used PDB ID 1UBQ86 and
+PDB ID 1VII87 as starting structures for ubiquitin and villin HP36,
+respectively. The simulations were set up and run using the same
+protocol as for IDP simulations. Two copies of ubiquitin, villin HP36,
+FUSLCD, α-synuclein, hTau40, and p15PAF were placed in cubic boxes
+with side lengths 14.92, 7.31, 40.5, 25.51, 48.02, and 34.15 nm giving
+protein concentrations of 1000, 8500, 50, 200, 30, and 83.4 μM
+respectively. NaCl concentrations and temperatures were set according
+to
+the
+corresponding
+experimental
+conditions
+(Supplementary
+Table 7-8). For ubiquitin and villin HP36 the following steps were also
+used in the simulation setup: (i) Secondary structure was assigned with
+DSSP84 in Martinize2. (ii) An elastic network model was applied with
+Martinize2. The elastic network restraints consisted of a harmonic
+potential with a force constant of 700 kJ mol-1 nm-2 between backbone
+beads within a 0.9 nm cut-off. For ubiquitin, we removed elastic
+restraints from the C-terminus (residues 72–76) to allow for ﬂexibility88.
+(iv) Dihedral and angular potentials between side chains and backbone
+beads were added based on the initial structures with the -scﬁx ﬂag in
+Martinize2. For ubiquitin, villin HP36, α-synuclein, and p15PAF we ran 10
+replica simulations of 40 μs per replica. For hTau40 and FUSLCD, we ran
+10 replica simulations of 13 μs and 25 μs per replica respectively.
+We analyzed the population of the bound states in our simulations
+by calculating the minimum distance between beads in the two protein
+copies over the trajectory with Gromacs mindist. The fraction bound
+was deﬁned as the fraction of frames where the minimum distance was
+below 0.8 nm. For ubiquitin and villin HP36, we calculated the
+expected fraction of bound protein at the concentrations in our
+simulations based on the respective Kd-values of 4.9 mM and 1.5 mM
+determined for self-association37,38. The bound fraction was calculated
+as
+ϕb =
+4Cp + Kd 
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+8KdCp + Kd
+2
+q
+4Cp
+ð1Þ
+where ϕb is the bound fraction, Cp is the concentration of protein in the
+simulation box (using the average box volume over all simulation
+trajectories), and Kd is the dissociation constant.
+Amino acid side chain analogue simulation parameters
+The Martini 3 parameters for amino acid side chain analogues were
+produced based on the existing amino acid parameters by simply
+removing the backbone bead and any potentials or exclusions invol-
+ving the backbone bead. For simulations of Arg-Asp side chain analo-
+gue self-association, the SC1 bead was also removed from Arg (leaving
+only the SC2 bead of type SQ3p) in order to best emulate the
+guanidine-acetate system used to measure the experimental afﬁnity42.
+Amino acid side chain analogue self-association simulations
+We ran MD simulations of two copies of Tyr and Phe side chain ana-
+logues, as well as Tyr-Phe, Arg-Asp, and Lys-Asp side chain analogues
+using the Martini 3 force ﬁeld6 either unmodiﬁed or with the well-
+depth, ϵ, in the Lennard-Jones potential between all protein and water
+beads rescaled by a factor λPW = 1.10 or ϵ in the Lennard-Jones potential
+between all protein beads rescaled by a factor λPP = 0.88. The simula-
+tions were set up and run using the same protocol as for IDP simula-
+tions. The two side chain analogues were placed in a cubic box with a
+side length of 5 nm for the Tyr-Tyr, Arg-Asp, and Lys-Asp systems and a
+side length of 10 nm for the Phe-Phe and Tyr-Phe systems. A NaCl
+concentration of 150 mM was used for Phe-Phe, Tyr-Phe, and Tyr-Tyr
+simulations. No NaCl was added in the Lys-Asp and Arg-Asp systems.
+The simulations were run for 100 μs each at 300 K.
+We used a similar approach as in Souza et al.89 to determine the
+standard Gibbs free energy of self-association, ΔG0, from simulations.
+We calculated free energy proﬁles of self-association as:
+ΔGðrÞ =  RT ln pðrÞ
+ð
+Þ + 2RT ln rð Þ
+ð2Þ
+where r is the COM distance between side chain analogues calculated
+with Gromacs distance, p(r) is the probability density of the COM
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Nature Communications|   (2024) 15:6645 
+11

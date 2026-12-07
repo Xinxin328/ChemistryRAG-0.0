@@ -1,0 +1,92 @@
+the training points, it scales linearly with the training set size. By implementing a mapping
+of the variance weight ﬁeld, the cost of variance prediction depends only on the rank of our
+dimension reduction approach, and is independent of the training data set size.
+To this aim, we ﬁrst deﬁne the vector ψ(n)
+s (p) := L−1µ(n)
+s (p) ∈R3NT, where L is the
+Cholesky decomposition of Σ, i.e. Σ = LL⊤, so that Eq. 19 can be written as
+v(n,n′)
+s,t
+(p, q) = δnn′˜k(n)
+α,α(p, q) −ψ(n)
+s (p)⊤ψ(n′)
+t
+(q) .
+(20)
+The domain of vector function ψ(n)
+s (p) is half the dimensionality of that of v(n,n′)
+s,t
+(p, q).
+As a ﬁrst idea, since each component of ψ(n) has domain of lower dimensionality, one
+may think of building 3NT spline functions to interpolate the 3NT components separately,
+which means the number of spline functions needed grows with the training set size.
+To achieve a more eﬃcient mapping of ψ(n)
+s , we take advantage of the principal compo-
+nent analysis (PCA), a common dimensionality reduction method. The construction of the
+mapped variance ﬁeld includes the following steps:
+Step 1: We start by evaluating the function values on the uniform grid {xk ∈[a, b](n
+2), k =
+1, . . . , G} as introduced in the section above. At each grid point xk, we evaluate the vectors
+ψ(n)
+s (xk) and use them to build the matrix M(n)
+s
+:= (ψ(n)
+s (x1), ψ(n)
+s (x2), ..., ψ(n)
+s (xG))⊤∈
+RG×3NT.
+Step 2: In PCA we perform singular value decomposition (SVD) on M(n)
+s , such that
+M(n)
+s
+= U(n)
+s Λ(n)
+s (V(n)
+s )⊤, where U(n)
+s
+∈RG×3NT and V(n)
+s
+∈R3NT×3NT have orthogonal
+columns, and Λ(n)
+s
+∈R3NT×3NT is diagonal.
+Step 3: We reduce the dimensionality by picking the m largest eigenvalues of Λ(n)
+s
+and
+their corresponding eigenvectors from U(n)
+s
+and V(n)
+s
+(here we assume that eigenvalues are
+ordered). Then, we readily obtain a low-rank approximation as
+M(n)
+s
+≈¯M(n)
+s
+= ¯U(n)
+s
+¯Λ(n)
+s ( ¯V(n)
+s )⊤,
+(21)
+with ¯Λ(n)
+s
+∈Rm×m, ¯U(n)
+s
+∈RG×m, and ¯V(n)
+s
+∈R3NT×m.
+Step 4: Deﬁne φ(n)
+s
+:= ( ¯V(n)
+s )⊤ψ(n)
+s , which is a vector in Rm, and interpolate this vector
+between its values at the grid points {xk} (in detail, φ(n)
+s,i (xk) = ¯U (n)
+s,ij ¯Λ(n)
+s,j , for i, j = 1, ..., m).
+As done previously for the force mapping, spline interpolation ˆφ can now be used for ap-
+proximating the φ(n)
+s
+vector as well.
+23

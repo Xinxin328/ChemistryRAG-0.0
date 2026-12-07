@@ -1,0 +1,113 @@
+the
+simulations.
+We
+found
+that,
+on
+average
+across
+the
+15
+proteins, increasing the strength of protein-water interactions by
+λPW = 1.10 substantially improved the direct agreement with the
+experimental SAXS data, as quantiﬁed by the reduced χ2, χ2
+r (Fig. 3). For
+only one of the 15 proteins, MyBP-CMTHB-C2, the modiﬁed force ﬁeld
+gave rise to reduced agreement with the SAXS data. This result shows
+that our previously proposed modiﬁcation of protein-water interac-
+tions in Martini 3, which was optimized to improve the global dimen-
+sions of IDPs, also provides a general improvement in the global
+dimensions of multidomain proteins.
+Rescaling protein-protein interactions
+Inspired by previous work on earlier versions of the Martini force
+ﬁeld8,9,14, we next examined whether rescaling protein-protein
+interactions instead of protein-water interactions would provide a
+similar or further improvement in the agreement with the experi-
+mental data. To do so, we ran Martini 3 simulations for the set of 12
+IDPs with SAXS data available that we had studied previously7 and
+the new set of 15 multidomain proteins. In these simulations, we
+rescaled ϵ in the Lennard-Jones potential between all protein beads
+by a factor λPP. We scanned different values of this parameter, and
+found λPP = 0.88 to provide the best agreement with experiments
+(Supplementary Fig. 1). We found that this level of rescaling protein-
+protein interactions (λPP = 0.88) provides a comparable improve-
+ment in the agreement with the experimental data as rescaling
+protein-water interactions by λPW = 1.10 for both multidomain pro-
+teins (Fig. 3) and IDPs (Fig. 4).
+To further test the effect of rescaling protein-protein interactions
+by λPP = 0.88 and compare with the approach of rescaling protein-
+water interactions, we ran simulations of ﬁve IDPs with intramolecular
+PRE data available: the LCD of hnRNPA232, the LCD of FUS33, α-
+synuclein34, full-length tau (hTau40)35, and osteopontin (OPN)36, and
+calculated PRE data from the simulations (Fig. 4e). Again, λPP = 0.88
+provided a comparable level of agreement with the PRE data as we
+previously found using λPW = 1.107. Speciﬁcally, the agreement with the
+PRE data improved for all proteins except the hnRNPA2 LCD (Fig. 4e).
+To further characterize the symmetry between rescaling protein-
+water and protein-protein interactions, we compared the ensembles
+produced with the two rescaling approaches, and with unmodiﬁed
+Martini 3, using the distribution of Rg (Supplementary Fig. 2-3) and a
+principal component analysis (PCA) based on the pairwise distances
+between backbone beads (Supplementary Fig. 4-5 and Supplementary
+Table 1-2). This analysis conﬁrmed that the two rescaling approaches
+produce ensembles which are highly similar to each other in com-
+parison with unmodiﬁed Martini 3. We conclude that decreasing the
+strength of protein-protein interactions by λPP = 0.88 provides an
+equally good alternative to rescaling protein-water interactions for
+IDPs and multidomain proteins in solution.
+Protein self-association in solution
+The observation that multidomain proteins in solution are too
+compact in Martini 3 simulations suggests that interactions between
+folded protein domains may be overestimated, at least at the high
+effective concentration within a single chain. To explore this further,
+we examined the effect of rescaling protein-protein interactions on
+the interactions between folded proteins in trans. To this aim, we ran
+MD simulations of two protein systems that should undergo tran-
+sient homodimerization, ubiquitin and villin HP36, which we also
+used in our previous work7. Ubiquitin self-associates with a Kd of
+4.9 ± 0.3 mM based on NMR chemical shift perturbations37 and villin
+HP36 self-associates with a Kd > 1.5 mM based on NMR diffusion
+measurements38. We ran MD simulations of two copies of the pro-
+teins with λPP = 0.88 and calculated the fraction of the time that the
+proteins were bound (Fig. 5a). For both proteins λPP = 0.88 resulted in
+decreased self-association, and again we found that λPP = 0.88 gave
+comparable results to our previously published simulations with
+λPW = 1.107. Comparing the simulations with the expected fraction
+bound based on the experimentally determined Kd values, we found
+that ubiquitin self-association is likely slightly overestimated with
+unmodiﬁed Martini 3 and slightly underestimated with λPW = 1.10 and
+λPP = 0.88. For villin HP36, all three force ﬁelds gave rise to a fraction
+bound within the expected range. While the overestimated com-
+paction of multidomain proteins suggest that interactions between
+folded domains may be too strong in Martini 3, our results on the self-
+association of ubiquitin and villin HP36 do not provide a clear indi-
+cation that this is the case.
+To further investigate the effect of rescaling protein-protein
+interactions on protein self-association, we performed simulations of
+four IDP systems, which we also used in our previous work7. Speciﬁ-
+cally, we ran simulations with λPP = 0.88 of two copies of α-synuclein,
+hTau40, or p15PAF, which should not self-associate under the given
+conditions based on PRE34,35 or size-exclusion chromatography-multi-
+angle laser-light scattering (SEC-MALLS) data39, as well as two copies of
+the FUS LCD, which should transiently interact under the given
+TIA1
+Gal-3
+mTurq-mNeon
+mTurq-GS₈-mNeon
+mTurq-GS₁₆-mNeon
+mTurq-GS₂₄-mNeon
+mTurq-GS₃₂-mNeon
+mTurq-GS₄₈-mNeon
+Ubq₂
+Ubq₃
+Ubq₄
+MyBP-C (C5-C6-C7)
+hnRNPA1
+hisSUMO-hnRNPA1
+MyBP-C (MTHB-C2)
+Fig. 2 | Starting structures for simulations of multidomain proteins. Starting structures of multidomain proteins used for Martini simulations. See the Methods section
+for a description of the source of the structures and how they were assembled.
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Nature Communications|   (2024) 15:6645 
+3

@@ -1,0 +1,538 @@
+
+
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+
+    <title>4.2.32. MBPT2 &#8212; Molcas Manual (version 26.10)</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans:400,400italic,700,700italic|Noto+Serif:400,400italic,700,700italic|Cousine:400,400italic,700,700italic&subset=latin,latin-ext" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/molcas.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/fonts.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/style.css" />
+    <link rel="stylesheet" title="Default" type="text/css" href="../../_static/colors.css" />
+    <link rel="alternate stylesheet" title="No colors" type="text/css" href="../../_static/nocolors.css" />
+    <link rel="stylesheet" type="text/css" href="../../_static/specific.css" />
+    <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+    <script src="../../_static/jquery.js"></script>
+    <script src="../../_static/underscore.js"></script>
+    <script src="../../_static/doctools.js"></script>
+    <script src="../../_static/styleswitcher.js"></script>
+    <script src="../../_static/functions.js"></script>
+    <script src="../../_static/mathjax_config.js"></script>
+    <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="shortcut icon" href="../../_static/favicon.ico"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="4.2.33. MCKINLEY (a.k.a. DENALI)" href="mckinley.html" />
+    <link rel="prev" title="4.2.31. LOPROP" href="loprop.html" /> 
+  </head><body>
+    <div class="header-wrapper" role="banner">
+      <div class="header">
+          <p class="logo"><a href="../../index.html">
+            <img class="logo" src="../../_static/logo.png" alt="Logo"/>
+          </a></p> 
+        <div class="headertitle"><a
+          href="../../index.html"><span class="sc">Molcas</span> Manual (version v26.10-1510-g44691a879)</a></div>
+        <div class="styles"></div>
+        <div class="currenttitle"><span class="section-number">4.2.32. </span><span class="program">MBPT2</span></div>
+        <div class="rel" role="navigation" aria-label="related navigation">
+          <a href="loprop.html" title="4.2.31. LOPROP"
+             accesskey="P">previous</a> |
+          <a href="mckinley.html" title="4.2.33. MCKINLEY (a.k.a. DENALI)"
+             accesskey="N">next</a> |
+          <a href="../../genindex.html" title="General Index"
+             accesskey="I">index</a>
+        </div>
+       </div>
+    </div>
+
+    <div class="content-wrapper">
+      <div class="content">
+        <div class="document">
+            
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="mbpt2">
+<span id="ug-sec-mbpt2"></span><span id="index-0"></span><h1><span class="section-number">4.2.32. </span><span class="program">MBPT2</span><a class="headerlink" href="#mbpt2" title="Permalink to this headline">¶</a></h1>
+<div class="contents local topic" id="contents">
+<ul class="simple">
+<li><p><a class="reference internal" href="#description" id="id1">Description</a></p>
+<ul>
+<li><p><a class="reference internal" href="#open-shell-mp2-calculations" id="id2">Open-shell MP2 calculations</a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="#dependencies" id="id3">Dependencies</a></p></li>
+<li><p><a class="reference internal" href="#files" id="id4">Files</a></p>
+<ul>
+<li><p><a class="reference internal" href="#input-files" id="id5">Input files</a></p></li>
+<li><p><a class="reference internal" href="#output-files" id="id6">Output files</a></p></li>
+</ul>
+</li>
+<li><p><a class="reference internal" href="#input" id="id7">Input</a></p>
+<ul>
+<li><p><a class="reference internal" href="#optional-keywords" id="id8">Optional keywords</a></p></li>
+<li><p><a class="reference internal" href="#optional-keywords-specific-to-cholesky-calculations" id="id9">Optional keywords specific to Cholesky calculations</a></p></li>
+<li><p><a class="reference internal" href="#limitations" id="id10">Limitations</a></p></li>
+<li><p><a class="reference internal" href="#input-example" id="id11">Input example</a></p></li>
+<li><p><a class="reference internal" href="#open-shell-input-examples" id="id12">Open-shell input examples</a></p></li>
+</ul>
+</li>
+</ul>
+</div>
+<section id="description">
+<span id="ug-sec-mbpt2-description"></span><h2><span class="section-number">4.2.32.1. </span>Description<a class="headerlink" href="#description" title="Permalink to this headline">¶</a></h2>
+<p>The <span class="program">MBPT2</span> program of the <span class="sc">Molcas</span> program system computes
+the second-order correlation energy for supported closed-shell and
+open-shell Hartree–Fock reference wave functions, based on a
+Møller–Plesset partitioning of the Hamiltonian. The traditional restricted
+MP2 implementation also provides the reference weight.</p>
+<p>If <span class="program">SEWARD</span> performed a Cholesky decomposition of the two-electron integrals prior to running
+the <span class="program">MBPT2</span> program, Cholesky vectors will be employed for computing
+the second order energy correction. This is done by first transforming the
+Cholesky vectors to MO basis and subsequently computing the <span class="math notranslate nohighlight">\((ai|bj)\)</span> integrals.
+These integrals are either computed, stored on disk, and then read back in to
+memory during the energy evaluation (i.e. mimicking a conventional calculation)
+or they may be computed on-the-fly. The user may choose either algorithm
+through the Cholesky-specific options described below.</p>
+<p>If <span class="program">SEWARD</span> did not perform a Cholesky decomposition,
+the transformation of the two-electron integrals in AO basis
+(<span class="math notranslate nohighlight">\(\mathcal{O}(N^4)\)</span>, where <span class="math notranslate nohighlight">\(N\)</span> is the number of basis functions)
+to the exchange operator matrices <span class="math notranslate nohighlight">\(\mat{K}^{ij}\)</span> in MO basis
+(<span class="math notranslate nohighlight">\(\mathcal{O}(O^2)\)</span> matrices of size <span class="math notranslate nohighlight">\(V^2\)</span>, where <span class="math notranslate nohighlight">\(O\)</span> and <span class="math notranslate nohighlight">\(V\)</span> denote the number
+of occupied and virtual orbitals, respectively), is either done
+conventionally, using the two-electron integral file <span class="file">ORDINT</span>, which
+was generated in a previous step by the <span class="program">SEWARD</span> integral code.</p>
+<section id="open-shell-mp2-calculations">
+<h3><span class="section-number">4.2.32.1.1. </span>Open-shell MP2 calculations<a class="headerlink" href="#open-shell-mp2-calculations" title="Permalink to this headline">¶</a></h3>
+<p>The <span class="program">MBPT2</span> program supports unrestricted MP2 (UMP2) with
+unrestricted Hartree–Fock (UHF) orbitals generated by <span class="program">SCF</span>,
+and restricted open-shell MP2 (ROMP2) with a restricted open-shell
+Hartree–Fock (ROHF) reference prepared by <span class="program">RASSCF</span>.
+The implementation is selected from the reference wave function,
+conventional two-electron integrals or
+Cholesky-decomposed integrals, are supported.
+UMP2 treats the alpha and beta spin
+orbitals separately. ROMP2 constructs spin-dependent Fock matrices
+and semicanonicalizes the ROHF orbitals before evaluating the
+second-order energy correction.</p>
+<p>The <span class="kword">FROZen</span> keyword can be used to specify frozen
+occupied orbitals by symmetry representation. The open-shell paths
+calculate energies: the property and derivative features documented
+for restricted MP2 should not be assumed to apply to UMP2 or ROMP2.</p>
+</section>
+</section>
+<section id="dependencies">
+<span id="ug-sec-mbpt2-dependencies"></span><h2><span class="section-number">4.2.32.2. </span>Dependencies<a class="headerlink" href="#dependencies" title="Permalink to this headline">¶</a></h2>
+<p>The <span class="program">MBPT2</span> program requires the communications file <span class="file">RUNFILE</span>.
+It contains specifications processed by <span class="program">SEWARD</span>,
+the reference orbitals, eigenvalues and energy generated by
+<span class="program">SCF</span> (for restricted or unrestricted Hartree–Fock) or
+<span class="program">RASSCF</span> (for the supported ROHF reference).
+For Cholesky-based calculations, all Cholesky related files (see the
+manual pages for <span class="program">SEWARD</span>) must be available, whereas
+for conventional (not integral-direct) calculations
+the two-electron integral file <span class="file">ORDINT</span>
+is required. Hence, before running <span class="program">MBPT2</span>, a <span class="program">SEWARD</span>
+and a suitable <span class="program">SCF</span> or <span class="program">RASSCF</span> reference run
+have to be performed.</p>
+</section>
+<section id="files">
+<span id="ug-sec-mbpt2-files"></span><span id="index-1"></span><h2><span class="section-number">4.2.32.3. </span>Files<a class="headerlink" href="#files" title="Permalink to this headline">¶</a></h2>
+<section id="input-files">
+<h3><span class="section-number">4.2.32.3.1. </span>Input files<a class="headerlink" href="#input-files" title="Permalink to this headline">¶</a></h3>
+<p><span class="program">MBPT2</span> will use the following input
+files: <span class="file">ONEINT</span>, <span class="file">ORDINT</span>, <span class="file">RUNFILE</span>.
+For Cholesky runs: <span class="file">CHVEC</span>, <span class="file">CHORST</span>, <span class="file">CHRED</span> and
+<span class="file">CHOR2F</span>
+(for more information see <a class="reference internal" href="../env-overview.html#ug-sec-files-list"><span class="std std-numref">Section 4.1.1.2</span></a>).</p>
+</section>
+<section id="output-files">
+<h3><span class="section-number">4.2.32.3.2. </span>Output files<a class="headerlink" href="#output-files" title="Permalink to this headline">¶</a></h3>
+<dl class="filelist simple">
+<dt><span class="file">RUNFILE</span></dt><dd><p>File for communication of auxiliary information.</p>
+</dd>
+</dl>
+</section>
+</section>
+<section id="input">
+<span id="ug-sec-mbpt2-input"></span><h2><span class="section-number">4.2.32.4. </span>Input<a class="headerlink" href="#input" title="Permalink to this headline">¶</a></h2>
+<p>Below follows a description of the input to <span class="program">MBPT2</span>.
+The input for each module is preceded by its name like:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;MBPT2
+</pre></div>
+</div>
+<p>No compulsory keywords are required for <span class="program">MBPT2</span>.
+The reference statement mentioned
+above is sufficient for a default <span class="program">MBPT2</span> run.</p>
+<section id="optional-keywords">
+<h3><span class="section-number">4.2.32.4.1. </span>Optional keywords<a class="headerlink" href="#optional-keywords" title="Permalink to this headline">¶</a></h3>
+<dl class="keywordlist">
+<dt><span class="kword">TITLe</span></dt><dd><p>The line following this line is regarded as a title line</p>
+</dd>
+<dt><span class="kword">PRINt</span></dt><dd><p>Specifies the general print level of the calculation. An integer
+has to be supplied as argument.
+The default value, 0, is recommended for production calculations.</p>
+</dd>
+<dt><span class="kword">FREEze</span></dt><dd><p>Specifies the total number of frozen occupied orbitals.
+The lowest-energy occupied orbitals are then automatically identified and frozen.
+The keyword takes as argument one integer.
+Incompatible with the <span class="kword">FROZen</span> keyword.</p>
+</dd>
+<dt><span class="kword">FROZen</span></dt><dd><p>Specifies the number of frozen occupied orbitals in each of the irreducible
+representations (irreps) of the subgroup of <span class="math notranslate nohighlight">\(D_{2h}\)</span> in which the system
+is represented. The counting of the orbitals follows the <em>increasing</em>
+orbital energy within each irrep, with those orbitals being frozen first
+that correspond to lowest orbital energies.
+The keyword takes as argument <em>nIrrep</em> (# of irreps) integers.
+Incompatible with the <span class="kword">FREEze</span> keyword.
+Default is to freeze non-valence orbitals.</p>
+</dd>
+<dt><span class="kword">DELEted</span></dt><dd><p>Specifies the number of deleted orbitals in each of the irreducible
+representations (irreps) of the subgroup of <span class="math notranslate nohighlight">\(D_{2h}\)</span> in which the system
+is represented. The counting of the orbitals follows the <em>decreasing</em>
+orbital energy within each irrep, with those orbitals being deleted first
+that correspond to highest orbital energies.
+The keyword takes as argument <em>nIrrep</em> (# of irreps) integers.</p>
+<p><strong>NOTE:</strong> Those orbitals, which have been deleted already in the
+<span class="program">SCF</span> calculation (cf. <span class="kword">SPDElete</span>, <span class="kword">OVLDelete</span> of
+the <span class="program">SCF</span> program description) are never seen by the
+<span class="program">MBPT2</span> program and hence are <strong>not</strong> to be deleted again with
+the present option.</p>
+</dd>
+<dt><span class="kword">SFROzen</span></dt><dd><p>Allows to specify specific orbitals to freeze in each of the irreducible
+representations (irreps) of the subgroup of <span class="math notranslate nohighlight">\(D_{2h}\)</span> in which the system
+is represented. In the 1st line after the keyword the number of orbitals
+to freeze for each irrep is specified (<em>nIrrep</em> (# of irreps) integers).
+The next <span class="math notranslate nohighlight">\(\leq\)</span> <em>nIrrep</em> lines reference the orbitals to freeze for the
+related irrep, following an enumeration of the individual orbitals
+of 1, 2, 3,… according to
+<em>increasing</em> orbital energy. Note that the orbital reference numbers
+obey the original ordering and also include those orbitals which
+may have been frozen already by the
+<span class="kword">FROZen</span> or <span class="kword">FREEze</span> options. If the corresponding irrep does not contain any
+specific orbitals to freeze (i.e. a zero was supplied for this irrep in the
+1st line), no line orbital reference input line is supplied for that irrep.</p>
+</dd>
+<dt><span class="kword">SDELeted</span></dt><dd><p>Allows to specify specific orbitals to delete in each of the irreducible
+representations (irreps) of the subgroup of <span class="math notranslate nohighlight">\(D_{2h}\)</span> in which the system
+is represented. In the 1st line after the keyword the number of orbitals
+to delete for each irrep is specified (<em>nIrrep</em> (# of irreps) integers).
+The next <span class="math notranslate nohighlight">\(\leq\)</span> <em>nIrrep</em> lines reference the orbitals to delete for the
+related irrep, following an enumeration of the individual orbitals
+of 1, 2, 3,… according to
+<em>increasing</em> orbital energy. Note that the orbital reference numbers
+obey the original ordering.
+If the corresponding irrep does not contain any
+specific orbitals to freeze (i.e. a zero was supplied for this irrep in the
+1st line), no line orbital reference input line is supplied for that irrep.</p>
+</dd>
+<dt><span class="kword">GHOStdelete</span></dt><dd><p>Excludes from PT2 treatment orbitals localized on ghost atoms. A threshold for this selection must be specified.</p>
+</dd>
+<dt><span class="kword">LUMOrb</span></dt><dd><p>Molecular orbital coefficients and energies read from <span class="file">INPORB</span> file rather
+than <span class="file">RunFile</span>.</p>
+</dd>
+<dt><span class="kword">EREF</span></dt><dd><p>Specifies the value of the reference energy. Available only in combination
+with <span class="kword">LumOrb</span>. Default value of the reference energy is set to zero.</p>
+</dd>
+<dt><span class="kword">TEST</span></dt><dd><p>If this keyword is specified the input is checked without performing any
+calculation.</p>
+</dd>
+<dt><span class="kword">T1AM</span></dt><dd><p>Singles amplitudes/energy introduced according to Thouless formula.
+An INPORB file containing MOs different from HF orbitals is required.</p>
+</dd>
+<dt><span class="kword">LOVMp2</span></dt><dd><p>“Freeze-and-Delete” type of MP2, available only in connection with Cholesky or RI.
+An example of input for the keyword <span class="kword">LOVM</span> is the following:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>LovMP2
+2  0.2  (nCenters,thrs)
+C1 N    (Center labels)
+DoMP2
+</pre></div>
+</div>
+<p>In this case, both occupied and virtual orbitals (localized by the program) are divided in two groups: those (A) mainly located on the
+two (symmetry independent) centers C1 and C2, and the remaining ones (B), which are obviously “outside” this region.
+The value of the threshold (between 0 and 1) is used to perform this selection
+(in the example, 20% of the gross Mulliken population of a given orbital on the specified atoms).
+By default, the MP2 calculation is performed only for the correlating orbitals associated with the region A (“active site”).
+The keyword <span class="kword">DoMP2</span> is optional and forces the program to perform also an independent MP2 calculation on
+the “frozen region” (B).
+Alternatively, one can specify the keyword <span class="kword">VirAll</span> in order to use all virtual orbitals as correlating space for the
+occupied orbitals of the active site.</p>
+</dd>
+<dt><span class="kword">FNOMp2</span></dt><dd><p>Performs a Frozen Natural Orbital (FNO) MP2 calculation, available only in combination with Cholesky or RI integral representation.
+An example of input for the keyword <span class="kword">FNOM</span> is the following:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>FNOMp2
+0.4
+DoMP2
+</pre></div>
+</div>
+<p>The keyword <span class="kword">FNOM</span> has one compulsory argument (real number in ]0,1]) specifying the fraction of virtual orbitals
+(in each irrep) to be retained in the FNO-MP2 calculation.
+The keyword <span class="kword">DoMP2</span> is optional and used to compute the (estimated) correction for the truncation error.</p>
+</dd>
+<dt><span class="kword">PRPT</span></dt><dd><p>Multipole moments (dipoles and quadrupoles) are calculated and printed. The moments
+are calculated by using a variational one-particle MP2 density matrix.
+The calculation of the density matrix substantially increases
+the computational effort compared to an ordinary energy calculation. If the call
+to <span class="program">MBPT2</span> is followed by a <span class="program">LOPROP</span> call the variational MP2
+density matrix will automatically be passed on to that module when this keyword
+is active.</p>
+</dd>
+<dt><span class="kword">GRDT</span></dt><dd><p>Variational one and two-particle MP2 densities are calculated to prepare for
+analytical gradient calculations. The default for subsequent gradient
+calculations are changed from numerical to analytical when this keyword is
+invoked. When using <span class="program">MBPT2</span> in a <span class="program">SLAPAF</span>-loop with only <span class="math notranslate nohighlight">\(C_1\)</span> symmetry
+analytical gradients are automatically default and this keyword is not
+needed. <span class="kword">grdt</span>
+prints Multipole moments and prepare for <span class="program">LOPROP</span> in the exact same way
+as <span class="kword">prpt</span>.
+Use of this keyword therefore makes it
+redundant (but harmless) to also specify the keyword <span class="kword">prpt</span>.</p>
+</dd>
+<dt><span class="kword">NOGRdt</span></dt><dd><p>Disables the calculation of variational densities for analytical gradients.
+This is useful to cancel the implicit <span class="kword">grdt</span> added when using <span class="program">MBPT2</span>
+inside a <span class="program">SLAPAF</span>-loop, if no analytical gradients are actually needed.
+Note that using the <span class="kword">Numerical</span> keyword in <span class="program">GATEWAY</span> already disables
+<span class="kword">grdt</span>, so <span class="kword">nogrdt</span> is only needed in some advanced situations.</p>
+</dd>
+</dl>
+</section>
+<section id="optional-keywords-specific-to-cholesky-calculations">
+<h3><span class="section-number">4.2.32.4.2. </span>Optional keywords specific to Cholesky calculations<a class="headerlink" href="#optional-keywords-specific-to-cholesky-calculations" title="Permalink to this headline">¶</a></h3>
+<p><em>Observe</em> that these keywords are disregarded if the integrals
+were not Cholesky decomposed by <span class="program">SEWARD</span>. Furthermore, they
+are disregarded for algorithm 0 (see below).</p>
+<dl class="keywordlist simple">
+<dt><span class="kword">CHOAlgorithm</span></dt><dd><p>Takes as argument one positive integer specifying
+the algorithm to use for Cholesky MP2.
+Options: 0 [generate MO integrals on disk from Cholesky vectors],
+1 [compute integrals on-the-fly, minimal operation count, level 2 BLAS],
+2 [compute integrals on-the-fly, not minimal operation count, level 3 BLAS],
+Default is 2.</p>
+</dd>
+<dt><span class="kword">VERBose</span></dt><dd><p>Increases printing from the Cholesky MP2 routines, although not
+by much.
+Default is (almost) no printing.</p>
+</dd>
+<dt><span class="kword">DECOmpose</span></dt><dd><p>Requests Cholesky decomposition of the <span class="math notranslate nohighlight">\((ai|bj)\)</span> integrals.
+Unless user-defined (see below), the threshold used is identical
+to that used by <span class="program">SEWARD</span> for decomposing the two-electron
+integrals. Default is to not decompose.</p>
+</dd>
+<dt><span class="kword">THRCholesky</span></dt><dd><p>Specifies the threshold for <span class="math notranslate nohighlight">\((ai|bj)\)</span> Cholesky decomposition.
+Takes as argument one real number.
+Default is the threshold used by <span class="program">SEWARD</span> for decomposing the two-electron
+integrals.
+With <span class="kword">GRDT</span> or <span class="kword">PRPT</span> (and without <span class="kword">DECOmpose</span>) the keyword sets the
+threshold for the Cholesky decomposition of the MP2 amplitudes used to build the densities.
+The default is then the smaller of the <span class="program">SEWARD</span> threshold and <span class="math notranslate nohighlight">\(10^{-6}\)</span>;
+a looser threshold makes the analytic gradient inconsistent with the energy.</p>
+</dd>
+<dt><span class="kword">NODEcompose</span></dt><dd><p>Turns off Cholesky decomposition of the <span class="math notranslate nohighlight">\((ai|bj)\)</span> integrals.
+Default is to not decompose.</p>
+</dd>
+<dt><span class="kword">SPAN</span></dt><dd><p>Specifies the span factor used for <span class="math notranslate nohighlight">\((ai|bj)\)</span> Cholesky decomposition.
+Takes as argument one real number.
+Default is the span factor used by <span class="program">SEWARD</span> for decomposing the two-electron
+integrals.</p>
+</dd>
+<dt><span class="kword">MXQUal</span></dt><dd><p>Specifies the max. number of qualified diagonals treated during <span class="math notranslate nohighlight">\((ai|bj)\)</span> Cholesky decomposition.
+Takes as argument one integer.
+Default is 10% of the max. rank of <span class="math notranslate nohighlight">\((ai|bj)\)</span>, although never more than 200.</p>
+</dd>
+<dt><span class="kword">PRESort</span></dt><dd><p>Presort the MO Cholesky vectors according to the batches over occupied orbitals.
+This will reduce the amount of I/O performed during on-the-fly
+assembly of the <span class="math notranslate nohighlight">\((ai|bj)\)</span> integrals.
+This keyword is obsolete.</p>
+</dd>
+</dl>
+</section>
+<section id="limitations">
+<h3><span class="section-number">4.2.32.4.3. </span>Limitations<a class="headerlink" href="#limitations" title="Permalink to this headline">¶</a></h3>
+<p>The limitations on the number of basis functions are the same as specified
+for <span class="program">SEWARD</span>.</p>
+</section>
+<section id="input-example">
+<h3><span class="section-number">4.2.32.4.4. </span>Input example<a class="headerlink" href="#input-example" title="Permalink to this headline">¶</a></h3>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;MBPT2
+Title
+ H2O:  O(9.5/4.2), H(4/2)
+* The lowest energy occupied orbital in the repr. no.1 will be frozen in
+* MBPT2 calculations. The number of representations is 4 and all zeros
+* must be explicitly given
+Frozen
+1 0 0 0
+* Two highest energy external orbitals in the repr. no.3 will be deleted
+* in MBPT2 calculations. The number of representations is 4 and all
+* zeros must be explicitly given
+Deleted
+0 0 2 0
+* One occupied orbital in symmetry no.1 will be additionally frozen by
+* using the SFRO option. Let it be the third SCF occupied orbital in
+* this symmetry
+sFrozen
+1 0 0 0   // Gives the number of frozen orbitals in each symmetry
+3         // Gives the frozen orbital reference number in symmetry no. 1
+* Two external orbitals in symmetry no.1 and one external orbital in
+* symmetry 3 will be deleted. In symmetry 1 let it be the second and
+* third external orbitals, and in symmetry 3 the third (already deleted
+* in by using the option DELE) external orbital
+sDeleted
+2 0 1 0   // Gives the number of orbitals to be deleted in each symmetry
+2 3       // Gives the reference numbers of external orbitals in sym. 1
+3         // Gives the reference number of the external orb. in sym. 3
+</pre></div>
+</div>
+</section>
+<section id="open-shell-input-examples">
+<h3><span class="section-number">4.2.32.4.5. </span>Open-shell input examples<a class="headerlink" href="#open-shell-input-examples" title="Permalink to this headline">¶</a></h3>
+<p>For a UHF reference from a preceding <span class="program">SCF</span> calculation,
+the following <span class="math notranslate nohighlight">\(C_1\)</span>-symmetry input freezes two occupied orbitals
+and selects UMP2 automatically.
+For an ROHF reference from a preceding <span class="program">RASSCF</span> calculation,
+the same input selects ROMP2 automatically:</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>&amp;MBPT2
+Frozen
+2
+</pre></div>
+</div>
+<p>The preceding <span class="program">SEWARD</span> calculation determines whether
+conventional or Cholesky integrals are used.</p>
+</section>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+        </div>
+        <div class="sidebar">
+          <h3>Table of Contents</h3>
+          <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../intro.html">1. Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../installation.guide/ig.html">2. Installation Guide</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../tutorials/tut.html">3. Short Guide to <span class="sc">Molcas</span></a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../ug.html">4. User’s Guide</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../env-main.html">4.1. The <span class="sc">Molcas</span> environment</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="../programs.html">4.2. Programs</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="alaska.html">4.2.1. <span class="program">ALASKA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="averd.html">4.2.2. <span class="program">AVERD</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="caspt2.html">4.2.3. <span class="program">CASPT2</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="casvb.html">4.2.4. <span class="program">CASVB</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="ccsdt.html">4.2.5. <span class="program">CCSDT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="chcc.html">4.2.6. <span class="program">CHCC</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="cht3.html">4.2.7. <span class="program">CHT3</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="cmocorr.html">4.2.8. <span class="program">CMOCORR</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="cpf.html">4.2.9. <span class="program">CPF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="dimerpert.html">4.2.10. <span class="program">DIMERPERT</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dmrgscf.html">4.2.11. <span class="program">DMRGSCF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="dynamix.html">4.2.12. <span class="program">DYNAMIX</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="eda.html">4.2.13. <span class="program">EDA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="embq.html">4.2.14. <span class="program">EMBQ</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="espf.html">4.2.15. <span class="program">ESPF</span> (+ QM/MM interface)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="expbas.html">4.2.16. <span class="program">EXPBAS</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="extf.html">4.2.17. <span class="program">EXTF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="falcon.html">4.2.18. <span class="program">FALCON</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="false.html">4.2.19. <span class="program">FALSE</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="ffpt.html">4.2.20. <span class="program">FFPT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gateway.html">4.2.21. <span class="program">GATEWAY</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="genano.html">4.2.22. <span class="program">GENANO</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="geo.html">4.2.23. <span class="program">GEO</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="grid_it.html">4.2.24. <span class="program">GRID_IT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="guessorb.html">4.2.25. <span class="program">GUESSORB</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="guga.html">4.2.26. <span class="program">GUGA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gugaci.html">4.2.27. <span class="program">GUGACI</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gugadrt.html">4.2.28. <span class="program">GUGADRT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="level.html">4.2.29. <span class="program">LEVEL</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="localisation.html">4.2.30. <span class="program">LOCALISATION</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="loprop.html">4.2.31. <span class="program">LOPROP</span></a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">4.2.32. <span class="program">MBPT2</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mckinley.html">4.2.33. <span class="program">MCKINLEY</span> (a.k.a. <span class="program">DENALI</span>)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mclr.html">4.2.34. <span class="program">MCLR</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mcpdft.html">4.2.35. <span class="program">MCPDFT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mknemo.html">4.2.36. <span class="program">MKNEMO</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="motra.html">4.2.37. <span class="program">MOTRA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mpprop.html">4.2.38. <span class="program">MPPROP</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mpssi.html">4.2.39. <span class="program">MPSSI</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mrci.html">4.2.40. <span class="program">MRCI</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="mula.html">4.2.41. <span class="program">MULA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="nemo.html">4.2.42. <span class="program">NEMO</span> ¤</a></li>
+<li class="toctree-l3"><a class="reference internal" href="nevpt2.html">4.2.43. <span class="program">NEVPT2</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="numerical_gradient.html">4.2.44. <span class="program">NUMERICAL_GRADIENT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="poly_aniso.html">4.2.45. <span class="program">POLY_ANISO</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="qmstat.html">4.2.46. <span class="program">QMSTAT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="quater.html">4.2.47. <span class="program">QUATER</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="rasscf.html">4.2.48. <span class="program">RASSCF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="rassi.html">4.2.49. <span class="program">RASSI</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="rhodyn.html">4.2.50. <span class="program">RHODYN</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="rpa.html">4.2.51. <span class="program">RPA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="scf.html">4.2.52. <span class="program">SCF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="seward.html">4.2.53. <span class="program">SEWARD</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="single_aniso.html">4.2.54. <span class="program">SINGLE_ANISO</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="slapaf.html">4.2.55. <span class="program">SLAPAF</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="surfacehop.html">4.2.56. <span class="program">SURFACEHOP</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="symmetrize.html">4.2.57. <span class="program">SYMMETRIZE</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="vibrot.html">4.2.58. <span class="program">VIBROT</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="wfa.html">4.2.59. <span class="program">WFA</span></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../basis_library.html">4.2.60. The Basis Set Libraries</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../tools.html">4.3. GUI</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../advanced.examples/ae.html">5. Advanced Examples and Annexes</a></li>
+</ul>
+
+          <div role="search">
+            <h3 style="margin-top: 1.5em;">Search</h3>
+            <form class="search" action="../../search.html" method="get">
+                <input type="text" name="q" />
+                <input type="submit" value="Go" />
+                <input type="hidden" name="check_keywords" value="yes" />
+                <input type="hidden" name="area" value="default" />
+            </form>
+          </div>
+        </div>
+        <div class="clearer"></div>
+      </div>
+    </div>
+
+    <div class="footer-wrapper">
+      <div class="footer">
+        <div class="left">
+          <div role="navigation" aria-label="related navigaton">
+            <a href="loprop.html" title="4.2.31. LOPROP"
+              >previous</a> |
+            <a href="mckinley.html" title="4.2.33. MCKINLEY (a.k.a. DENALI)"
+              >next</a> |
+            <a href="../../genindex.html" title="General Index"
+              >index</a>
+          </div>
+          <div role="note" aria-label="source link" class="source_link">
+              <a href="../../../Manual.pdf">Get PDF</a>
+              |
+              <a href="../../_sources/users.guide/programs/mbpt2.rst.txt"
+                rel="nofollow">Show Source</a>
+          </div>
+        </div>
+
+        <div class="right">
+          
+    <div class="footer" role="contentinfo">
+        &#169; Copyright 2017–2026, MOLCAS Team.
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    </div>
+        </div>
+        <div class="clearer"></div>
+      </div>
+    </div>
+
+  </body>
+</html>

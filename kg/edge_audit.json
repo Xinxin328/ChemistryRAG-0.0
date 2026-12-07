@@ -1,0 +1,899 @@
+{
+ "n": 50,
+ "supported": 44,
+ "summary": {
+  "reports": {
+   "supported": 17,
+   "unsupported": 2
+  },
+  "uses": {
+   "unsupported": 4,
+   "supported": 19
+  },
+  "studies": {
+   "supported": 8
+  }
+ },
+ "rows": [
+  {
+   "edge": {
+    "source": "system:lifeso 4f",
+    "target": "result:activation energies for lithium diffusion",
+    "relation": "reports",
+    "card_id": "doc_8e13fbc56035:p004:t0_0:r0",
+    "doc_id": "doc_8e13fbc56035",
+    "page": 4,
+    "bbox": [
+     91,
+     175,
+     605,
+     311
+    ],
+    "quote": "Table 1 Activation energies for lithium diffusion through LiFeSO 4F at the dilution limit (i.e., through FeSO 4F)."
+   },
+   "entity": "Activation energies for lithium diffusion",
+   "verdict": "supported",
+   "quote": "Table 1 Activation energies for lithium diffusion through LiFeSO 4F at the dilution limit (i.e., through FeSO 4F).",
+   "reason": "原文表1明确报告了LiFeSO4F中锂扩散的活化能。"
+  },
+  {
+   "edge": {
+    "source": "system:mixumcm-1-nh 2(28%)",
+    "target": "result:conversion (%)b: 24",
+    "relation": "reports",
+    "card_id": "doc_a3ea5a9695dd:p003:t0_0:r2",
+    "doc_id": "doc_a3ea5a9695dd",
+    "page": 3,
+    "bbox": [
+     90,
+     604,
+     606,
+     815
+    ],
+    "quote": "Entry: 3 | Additive: MixUMCM-1-NH 2(28%) | Conversion (%)b: 24 | B/Lc: 76:24"
+   },
+   "entity": "Conversion (%)b: 24",
+   "verdict": "supported",
+   "quote": "Conversion (%)b: 24",
+   "reason": "表格条目明确报告 Entry 3 的 Conversion (%)b 为 24。"
+  },
+  {
+   "edge": {
+    "source": "method:block average procedure",
+    "target": "result:weighted variance",
+    "relation": "reports",
+    "card_id": "doc_13b0ef8e9a95:par0197",
+    "doc_id": "doc_13b0ef8e9a95",
+    "page": 14,
+    "bbox": null,
+    "quote": "Then according to the usual block average procedure we estimate the unbiased variance between the blocks, that in this case is a weighted variance:"
+   },
+   "entity": "weighted variance",
+   "verdict": "supported",
+   "quote": "Then according to the usual block average procedure we\nestimate the unbiased variance between the blocks, that\nin this case is a weighted variance:",
+   "reason": "原文明确说明作者估计的块间无偏方差在此情形下是加权方差。"
+  },
+  {
+   "edge": {
+    "source": "system:oms in mofs",
+    "target": "result:h2 binding energy",
+    "relation": "reports",
+    "card_id": "doc_b7cf3959b951:par0787",
+    "doc_id": "doc_b7cf3959b951",
+    "page": 1,
+    "bbox": null,
+    "quote": "In particular, the presence of OMS in MOFs was demonstrated to substantially boost the H2 binding energy for achieving high adsorbed hydrogen densities and large usable hydrogen capacities."
+   },
+   "entity": "H2 binding energy",
+   "verdict": "unsupported",
+   "quote": "In particular, the presence of OMS in MOFs was demonstrated to substantially boost the H2\nbinding energy for achieving high adsorbed hydrogen densities and large usable hydrogen capacities.",
+   "reason": "原文只定性称OMS提高H2结合能，未报告具体数值。"
+  },
+  {
+   "edge": {
+    "source": "result:high-mobility regime",
+    "target": "result:large power factors",
+    "relation": "reports",
+    "card_id": "doc_db88ead959ff:par0884",
+    "doc_id": "doc_db88ead959ff",
+    "page": 1,
+    "bbox": null,
+    "quote": "This high-mobility regime enables large power factors in half-Heuslers, well above the maximum measured values."
+   },
+   "entity": "large power factors",
+   "verdict": "supported",
+   "quote": "This high-mobility regime enables large power factors in half-Heuslers, well above the maximum measured values.",
+   "reason": "原文明确说明该高迁移率机制在 half-Heuslers 中实现了大功率因子，且高于已测得最大值。"
+  },
+  {
+   "edge": {
+    "source": "software:shiftml2",
+    "target": "result:r2: 0.57",
+    "relation": "reports",
+    "card_id": "doc_d23e7f8ece71:p008:t0_0:r7",
+    "doc_id": "doc_d23e7f8ece71",
+    "page": 8,
+    "bbox": [
+     104,
+     799,
+     612,
+     1118
+    ],
+    "quote": "Table 2. Training and Test Size, Chemical Shift RMSE, MAE, and R2 Coefficient for ShiftML2 Models Trained on Nuclei beyond 1H | nucleus: 23Na | training set size: 728 | test set size: 14 | RMSE [ppm]: 5.77 | MAE [ppm]: 4.58 | R2: 0.57"
+   },
+   "entity": "R2: 0.57",
+   "verdict": "supported",
+   "quote": "MAE [ppm]: 4.58 | R2: 0.57",
+   "reason": "原文表格明确报告了该模型的 R2 系数为 0.57。"
+  },
+  {
+   "edge": {
+    "source": "system:umcm-1",
+    "target": "result:conversion (%)b: 32",
+    "relation": "reports",
+    "card_id": "doc_a3ea5a9695dd:p003:t0_0:r1",
+    "doc_id": "doc_a3ea5a9695dd",
+    "page": 3,
+    "bbox": [
+     90,
+     604,
+     606,
+     815
+    ],
+    "quote": "Entry: 2 | Additive: UMCM-1 | Conversion (%)b: 32 | B/Lc: 60:40"
+   },
+   "entity": "Conversion (%)b: 32",
+   "verdict": "supported",
+   "quote": "Conversion (%)b: 32",
+   "reason": "原文表格中 Entry 2 明确报告了 Conversion (%)b 为 32。"
+  },
+  {
+   "edge": {
+    "source": "software:so3krates",
+    "target": "result:f mae[meva]: 28.2",
+    "relation": "reports",
+    "card_id": "doc_2a0fe3065ac8:p006:t0_0:r1",
+    "doc_id": "doc_2a0fe3065ac8",
+    "page": 6,
+    "bbox": [
+     79,
+     1343,
+     618,
+     1451
+    ],
+    "quote": "Table 2 | Accuracy and speed for periodic systems | SO3krates | n train: 10k | E MAE[meVatom]: 0.2 | F MAE[meVA]: 28.2 | μ sstep· atom: 23.593*"
+   },
+   "entity": "F MAE[meVA]: 28.2",
+   "verdict": "supported",
+   "quote": "F MAE[meVA]: 28.2",
+   "reason": "原文表格在 SO3krates、n train: 10k 行明确列出 F MAE[meVA]: 28.2。"
+  },
+  {
+   "edge": {
+    "source": "software:shiftml2",
+    "target": "result:rmse [ppm]: 5.77",
+    "relation": "reports",
+    "card_id": "doc_d23e7f8ece71:p008:t0_0:r7",
+    "doc_id": "doc_d23e7f8ece71",
+    "page": 8,
+    "bbox": [
+     104,
+     799,
+     612,
+     1118
+    ],
+    "quote": "Table 2. Training and Test Size, Chemical Shift RMSE, MAE, and R2 Coefficient for ShiftML2 Models Trained on Nuclei beyond 1H | nucleus: 23Na | training set size: 728 | test set size: 14 | RMSE [ppm]: 5.77 | MAE [ppm]: 4.58 | R2: 0.57"
+   },
+   "entity": "RMSE [ppm]: 5.77",
+   "verdict": "supported",
+   "quote": "nucleus: 23Na | training set size: 728 | test set size: 14 | RMSE [ppm]: 5.77 | MAE [ppm]: 4.58 | R2: 0.57",
+   "reason": "原文表格明确报告了 23Na 模型的 RMSE 为 5.77 ppm。"
+  },
+  {
+   "edge": {
+    "source": "method:ωb97x-d3(bj)",
+    "target": "result:60",
+    "relation": "reports",
+    "card_id": "doc_777432b5efaa:p008:t0_0:r2",
+    "doc_id": "doc_777432b5efaa",
+    "page": 8,
+    "bbox": [
+     78,
+     152,
+     618,
+     312
+    ],
+    "quote": "ωB97X-D3(BJ): 60"
+   },
+   "entity": "60",
+   "verdict": "supported",
+   "quote": "ωB97X-D3(BJ): 60",
+   "reason": "表格中明确列出了 ωB97X-D3(BJ) 对应的数值 60。"
+  },
+  {
+   "edge": {
+    "source": "system:p2ry10",
+    "target": "result:pockets extending toward the lipid bilayer",
+    "relation": "reports",
+    "card_id": "doc_f893717d17f7:par1058",
+    "doc_id": "doc_f893717d17f7",
+    "page": 8,
+    "bbox": null,
+    "quote": "GPR34, P2RY10, GPR174, PAFR, GPR183, and GPR55 have pockets extending toward the lipid bilayer and recognize ligands with long aliphatic moieties."
+   },
+   "entity": "pockets extending toward the lipid bilayer",
+   "verdict": "supported",
+   "quote": "GPR34, P2RY10, GPR174, PAFR, GPR183, and GPR55 have pockets\nextending toward the lipid bilayer and recognize ligands with long\naliphatic moieties.",
+   "reason": "原文明确陈述这些受体具有朝向脂质双层的口袋。"
+  },
+  {
+   "edge": {
+    "source": "software:pfp",
+    "target": "result:lithium diffusion in lifeso4f",
+    "relation": "reports",
+    "card_id": "doc_8e13fbc56035:par0723",
+    "doc_id": "doc_8e13fbc56035",
+    "page": 1,
+    "bbox": null,
+    "quote": "We demonstrated the applicability of PFP in selected domains: lithium diffusion in LiFeSO4F, molecular adsorption in metal-organic frameworks, an order–disorder transition of Cu-Au alloys, and material discovery for a Fischer–Tropsch catalyst."
+   },
+   "entity": "lithium diffusion in LiFeSO4F",
+   "verdict": "supported",
+   "quote": "We demonstrated the applicability of PFP in selected domains:\nlithium diffusion in LiFeSO4F",
+   "reason": "原文明确将 LiFeSO4F 中的锂扩散列为作者展示 PFP 适用性的研究体系之一。"
+  },
+  {
+   "edge": {
+    "source": "method:symmetry-protected orbital interactions",
+    "target": "result:high mobility",
+    "relation": "reports",
+    "card_id": "doc_db88ead959ff:par0884",
+    "doc_id": "doc_db88ead959ff",
+    "page": 1,
+    "bbox": null,
+    "quote": "Here, we show that symmetry-protected orbital interactions can steer electron–acoustic phonon interactions towards high mobility."
+   },
+   "entity": "high mobility",
+   "verdict": "supported",
+   "quote": "Here, we show that\nsymmetry-protected orbital interactions can steer electron–acoustic phonon interactions\ntowards high mobility.",
+   "reason": "原文明确陈述作者的研究表明可导向高迁移率（high mobility）。"
+  },
+  {
+   "edge": {
+    "source": "method:n-body atomic treatment",
+    "target": "result:final prediction",
+    "relation": "reports",
+    "card_id": "doc_3806d3c18816:par0439",
+    "doc_id": "doc_3806d3c18816",
+    "page": 20,
+    "bbox": null,
+    "quote": "In the following discussion, we consider a specific subset size n, capturing n-body atomic treatment below can be implemented on each n and summed over the mappings of all “n”s to get the final prediction if we are using a kernel function of the form of Eq.5."
+   },
+   "entity": "final prediction",
+   "verdict": "unsupported",
+   "quote": "summed over the mappings of all “n”s to get the final prediction if we are using a kernel function of the form of Eq.5.",
+   "reason": "原文只是说明如何得到 final prediction，并未报告其数值或结果。"
+  },
+  {
+   "edge": {
+    "source": "method:a99sb-disp",
+    "target": "result:0.0",
+    "relation": "reports",
+    "card_id": "doc_0b7f41f5a422:p009:t0_0:r3",
+    "doc_id": "doc_0b7f41f5a422",
+    "page": 9,
+    "bbox": [
+     79,
+     173,
+     618,
+     336
+    ],
+    "quote": "Table 2 | Jensen-Shannon divergence based on Cα RMSD between hnRNPA1 ensembles from Martini simulations and an integrative atomistic model | Martini 3: A99SB-disp | A99SB-disp: 0.0"
+   },
+   "entity": "0.0",
+   "verdict": "supported",
+   "quote": "A99SB-disp: 0.0",
+   "reason": "表格该行明确报告了 A99SB-disp 对应的 Jensen-Shannon 散度数值为 0.0。"
+  },
+  {
+   "edge": {
+    "source": "method:aimd",
+    "target": "result:61∘",
+    "relation": "reports",
+    "card_id": "doc_2cfa1cc47f52:par0298",
+    "doc_id": "doc_2cfa1cc47f52",
+    "page": 4,
+    "bbox": null,
+    "quote": "Moreover, the PNNP and AIMD simulations converge to nearly the same final average angle of 60∘and 61∘, respectively."
+   },
+   "entity": "61∘",
+   "verdict": "supported",
+   "quote": "Moreover, the PNNP and AIMD simulations converge to nearly the same final average angle of 60∘and 61∘, respectively.",
+   "reason": "原文明确报告了 AIMD 模拟最终平均角为 61∘。"
+  },
+  {
+   "edge": {
+    "source": "method:interpolymer hf-zipping technique",
+    "target": "result:rings with nonbenzenoid topology in a periodic arrangement",
+    "relation": "reports",
+    "card_id": "doc_fc5c14ec43a2:par1103",
+    "doc_id": "doc_fc5c14ec43a2",
+    "page": 3,
+    "bbox": null,
+    "quote": "Our interpolymer HF-zipping technique for the formation of rings with nonbenzenoid topology in a periodic arrangement paves the way for the exploration of new planar sp2"
+   },
+   "entity": "rings with nonbenzenoid topology in a periodic arrangement",
+   "verdict": "supported",
+   "quote": "Our interpolymer HF-zipping technique for\nthe formation of rings with nonbenzenoid\ntopology in a periodic arrangement paves the\nway for the exploration of new planar sp2",
+   "reason": "原文明确说明作者的技术用于形成周期性排列中具有非苯环拓扑的环，因此支持该实体被报告。"
+  },
+  {
+   "edge": {
+    "source": "method:co-catalysed hydroformylation of olefins without directing groups",
+    "target": "result:high branched selectivity",
+    "relation": "reports",
+    "card_id": "doc_a3ea5a9695dd:par0757",
+    "doc_id": "doc_a3ea5a9695dd",
+    "page": 2,
+    "bbox": null,
+    "quote": "We show that the micropores of MOFs push the Co-catalysed hydroformylation of olefins without directing groups to kinetic regimes that favour high branched selectivity."
+   },
+   "entity": "high branched selectivity",
+   "verdict": "supported",
+   "quote": "We show that the micropores\nof MOFs push the Co-catalysed hydroformylation of olefins\nwithout directing groups to kinetic regimes that favour high\nbranched selectivity.",
+   "reason": "原文明确以作者工作陈述MOFs微孔推动Co催化烯烃加氢甲酰化进入有利于高支链选择性的动力学区域。"
+  },
+  {
+   "edge": {
+    "source": "system:ptp1b",
+    "target": "result:0.917",
+    "relation": "reports",
+    "card_id": "doc_e4345168e5cb:par0962",
+    "doc_id": "doc_e4345168e5cb",
+    "page": 10,
+    "bbox": null,
+    "quote": "TS (0.917 and 1.032 for PTP1B and YopH, respectively)."
+   },
+   "entity": "0.917",
+   "verdict": "supported",
+   "quote": "TS (0.917 and 1.032 for PTP1B and YopH, respectively).",
+   "reason": "原文明确报告了 PTP1B 对应的 TS 值为 0.917。"
+  },
+  {
+   "edge": {
+    "source": "system:lipids",
+    "target": "system:g protein-coupled receptors (gpcrs)",
+    "relation": "uses",
+    "card_id": "doc_f893717d17f7:par1032",
+    "doc_id": "doc_f893717d17f7",
+    "page": 1,
+    "bbox": null,
+    "quote": "Lipids are versatile biomolecules that serve not only as energy reser- voirs and structural components of membranes but also as essential signaling mediators for maintaining homeostasis, particularly through G protein-coupled receptors (GPCRs)."
+   },
+   "entity": "G protein-coupled receptors (GPCRs)",
+   "verdict": "unsupported",
+   "quote": "Lipids are versatile biomolecules that serve not only as energy reservoirs and structural components of membranes but also as essential signaling mediators for maintaining homeostasis, particularly through G protein-coupled receptors (GPCRs).",
+   "reason": "原文仅背景性提及GPCRs参与脂质信号传导，未说明作者使用或研究了GPCRs。"
+  },
+  {
+   "edge": {
+    "source": "system:alanine tetrapeptide",
+    "target": "threshold:p=0.1",
+    "relation": "uses",
+    "card_id": "doc_618654a6094b:p007:t0_0:r9",
+    "doc_id": "doc_618654a6094b",
+    "page": 7,
+    "bbox": [
+     120,
+     1166,
+     633,
+     1592
+    ],
+    "quote": "Table 1. Hyperparameters Used to Obtain the Results Reported in This Paper | hyperparameter: dropout | Müller-Brown: p=0.1 | alanine dipeptide: p=0.1 | alanine tetrapeptide: p=0.1"
+   },
+   "entity": "p=0.1",
+   "verdict": "supported",
+   "quote": "hyperparameter: dropout | Müller-Brown: p=0.1 | alanine dipeptide: p=0.1 | alanine tetrapeptide: p=0.1",
+   "reason": "表格明确列出 dropout 超参数取值为 p=0.1，属于本文实验所用设置。"
+  },
+  {
+   "edge": {
+    "source": "result:error bars",
+    "target": "method:weighted block average",
+    "relation": "uses",
+    "card_id": "doc_13b0ef8e9a95:par0180",
+    "doc_id": "doc_13b0ef8e9a95",
+    "page": 12,
+    "bbox": null,
+    "quote": "Error bars are cal- culated with a weighted block average (Appendix A) and all the results are in agreement with Ref. 40, see SM."
+   },
+   "entity": "weighted block average",
+   "verdict": "supported",
+   "quote": "Error bars are cal-\nculated with a weighted block average (Appendix A)",
+   "reason": "原文明确说明误差棒是用加权块平均计算的，表明作者使用了该方法。"
+  },
+  {
+   "edge": {
+    "source": "method:mapping of ψ(n) s",
+    "target": "method:pca",
+    "relation": "uses",
+    "card_id": "doc_3806d3c18816:par0451",
+    "doc_id": "doc_3806d3c18816",
+    "page": 23,
+    "bbox": null,
+    "quote": "To achieve a more efficient mapping of ψ(n) s , we take advantage of the principal compo- nent analysis (PCA), a common dimensionality reduction method."
+   },
+   "entity": "PCA",
+   "verdict": "supported",
+   "quote": "we take advantage of the principal compo-\nnent analysis (PCA), a common dimensionality reduction method.",
+   "reason": "原文明确说明作者使用 PCA 进行映射。"
+  },
+  {
+   "edge": {
+    "source": "method:procedure",
+    "target": "system:replicas of the system",
+    "relation": "uses",
+    "card_id": "doc_13b0ef8e9a95:par0138",
+    "doc_id": "doc_13b0ef8e9a95",
+    "page": 5,
+    "bbox": null,
+    "quote": "It is possible to parallelize the procedure using mul- tiple replicas of the system, as done in multiple walk- ers metadynamics[47], where each replica shares the same bias and all contribute to the ensemble average in Eq. (11)."
+   },
+   "entity": "replicas of the system",
+   "verdict": "unsupported",
+   "quote": "It is possible to parallelize the procedure using mul-\ntiple replicas of the system, as done in multiple walk-\ners metadynamics[47], where each replica shares the\nsame bias and all contribute to the ensemble average in\nEq. (11).",
+   "reason": "原文只是说可以这样并行化并提到 multiple walkers metadynamics，并未明确说明作者实际使用了 system 的 replicas。"
+  },
+  {
+   "edge": {
+    "source": "software:martini 3",
+    "target": "threshold:λpp = 0.88",
+    "relation": "uses",
+    "card_id": "doc_0b7f41f5a422:par0112",
+    "doc_id": "doc_0b7f41f5a422",
+    "page": 14,
+    "bbox": null,
+    "quote": "Force field files for Martini 3 with interactions between protein beads rescaled by λPP = 0.88 are available at https://github.com/KULL-Centre/_2023_ Thomasen_Martini/tree/main/force_field."
+   },
+   "entity": "λPP = 0.88",
+   "verdict": "supported",
+   "quote": "Force field files for Martini 3 with interactions between protein beads rescaled by λPP = 0.88 are available at https://github.com/KULL-Centre/_2023_Thomasen_Martini/tree/main/force_field.",
+   "reason": "原文明确说明本文所用的 Martini 3 力场文件中蛋白质珠子间相互作用按 λPP = 0.88 缩放。"
+  },
+  {
+   "edge": {
+    "source": "result:unknown effluent molar flow of compound i (nout i )",
+    "target": "method:eq. (2)",
+    "relation": "uses",
+    "card_id": "doc_f5e538c35463:par1021",
+    "doc_id": "doc_f5e538c35463",
+    "page": 12,
+    "bbox": null,
+    "quote": "The unknown effluent molar flow of compound i (nout i ) was determined using Eq. (2):"
+   },
+   "entity": "Eq. (2)",
+   "verdict": "supported",
+   "quote": "The unknown effluent molar flow of compound i (nout\ni\n) was\ndetermined using Eq. (2):",
+   "reason": "原文明确说明未知流出摩尔流率是使用 Eq. (2) 确定的。"
+  },
+  {
+   "edge": {
+    "source": "method:dimensionality reduction",
+    "target": "method:linear or nonlinear transformations",
+    "relation": "uses",
+    "card_id": "doc_618654a6094b:par0490",
+    "doc_id": "doc_618654a6094b",
+    "page": 1,
+    "bbox": null,
+    "quote": "Dimensionality reduction may employ linear or nonlinear transformations, for example, diffusion map,20−23 stochastic neighbor embedding (SNE),24−26 sketch-map,27,28 and UMAP.29"
+   },
+   "entity": "linear or nonlinear transformations",
+   "verdict": "unsupported",
+   "quote": "Dimensionality reduction may employ linear or nonlinear\ntransformations",
+   "reason": "原文只是泛泛说明降维方法可能采用线性或非线性变换，并未说明作者自己使用了该变换。"
+  },
+  {
+   "edge": {
+    "source": "system:pyrite",
+    "target": "method:hubbard corrections",
+    "relation": "uses",
+    "card_id": "doc_7ed5f0ce8489:par0721",
+    "doc_id": "doc_7ed5f0ce8489",
+    "page": 42,
+    "bbox": null,
+    "quote": "Supporting Information Available Shifts of VBM and CBM KS eigenvalues in pyrite due to Hubbard corrections."
+   },
+   "entity": "Hubbard corrections",
+   "verdict": "supported",
+   "quote": "Shifts of VBM and CBM KS eigenvalues in pyrite due to Hubbard corrections.",
+   "reason": "原句明确将黄铁矿中VBM/CBM的KS本征值移动归因于Hubbard校正，表明研究使用了Hubbard校正。"
+  },
+  {
+   "edge": {
+    "source": "system:müller-brown",
+    "target": "threshold:n=2000",
+    "relation": "uses",
+    "card_id": "doc_618654a6094b:p007:t0_0:r3",
+    "doc_id": "doc_618654a6094b",
+    "page": 7,
+    "bbox": [
+     120,
+     1166,
+     633,
+     1592
+    ],
+    "quote": "hyperparameter: number of landmarks | Müller-Brown: N=2000 | alanine dipeptide: N=4000 | alanine tetrapeptide: N=4000"
+   },
+   "entity": "N=2000",
+   "verdict": "supported",
+   "quote": "Table 1. Hyperparameters Used to Obtain the Results Reported in This Paper | hyperparameter: number of landmarks | Müller-Brown: N=2000 | alanine dipeptide: N=4000 | alanine tetrapeptide: N=4000",
+   "reason": "原文表格明确列出用于获得本文结果的超参数中，Müller-Brown 体系的 landmarks 数量为 N=2000。"
+  },
+  {
+   "edge": {
+    "source": "method:ambient-pressure simulations",
+    "target": "method:restricted cubic geometry",
+    "relation": "uses",
+    "card_id": "doc_feaec166d7fc:par1126",
+    "doc_id": "doc_feaec166d7fc",
+    "page": 5,
+    "bbox": null,
+    "quote": "To this end, ambient-pressure simulations of a 4 × 4 × 4 cell over a wide range of temperatures (between 20 and 250 K) were carried out in a restricted cubic geometry."
+   },
+   "entity": "restricted cubic geometry",
+   "verdict": "supported",
+   "quote": "ambient-pressure simulations of a 4 × 4 × 4 cell over a wide range of temperatures (between 20 and 250 K) were carried out in a restricted cubic geometry.",
+   "reason": "原文明确说明作者的模拟是在 restricted cubic geometry 中进行的，直接陈述了使用该几何约束。"
+  },
+  {
+   "edge": {
+    "source": "method:mrse",
+    "target": "method:pairwise probability distributions",
+    "relation": "uses",
+    "card_id": "doc_618654a6094b:par0504",
+    "doc_id": "doc_618654a6094b",
+    "page": 3,
+    "bbox": null,
+    "quote": "In the following, we explicitly introduce the pairwise probability distributions and the loss function used in MRSE."
+   },
+   "entity": "pairwise probability distributions",
+   "verdict": "supported",
+   "quote": "In the following, we explicitly introduce the pairwise probability distributions and the loss function used in MRSE.",
+   "reason": "原文明确说明 MRSE 中使用成对概率分布，并且作者对其建模。"
+  },
+  {
+   "edge": {
+    "source": "method:hubbard corrections",
+    "target": "method:projector function",
+    "relation": "uses",
+    "card_id": "doc_7ed5f0ce8489:par0650",
+    "doc_id": "doc_7ed5f0ce8489",
+    "page": 11,
+    "bbox": null,
+    "quote": "A crucial aspect for a successful application of Hubbard corrections lies in finding a suitable projector function for the target manifold, as this controls the occupation eigenvalues λIσ i (Eq. (2)) which govern the corrective Hubbard energy."
+   },
+   "entity": "projector function",
+   "verdict": "unsupported",
+   "quote": "A crucial aspect for a successful application of Hubbard corrections lies in finding a\nsuitable projector function for the target manifold",
+   "reason": "原文只泛泛强调寻找合适投影函数的重要性，并未明确说明作者使用了某个 projector function。"
+  },
+  {
+   "edge": {
+    "source": "method:pca",
+    "target": "method:singular value decomposition (svd)",
+    "relation": "uses",
+    "card_id": "doc_3806d3c18816:par0452",
+    "doc_id": "doc_3806d3c18816",
+    "page": 23,
+    "bbox": null,
+    "quote": "Step 2: In PCA we perform singular value decomposition (SVD) on M(n) s , such that"
+   },
+   "entity": "singular value decomposition (SVD)",
+   "verdict": "supported",
+   "quote": "Step 2: In PCA we perform singular value decomposition (SVD) on M(n)\ns , such that",
+   "reason": "原文明确说明在 PCA 中对 M(n)_s 执行奇异值分解（SVD）。"
+  },
+  {
+   "edge": {
+    "source": "method:pbe+u",
+    "target": "threshold:u = 3.0 ev",
+    "relation": "uses",
+    "card_id": "doc_7ed5f0ce8489:p023:t0_0:r3",
+    "doc_id": "doc_7ed5f0ce8489",
+    "page": 23,
+    "bbox": [
+     270,
+     1156,
+     997,
+     1402
+    ],
+    "quote": "Occupation eigenvalues λ and corresponding Hubbard energies E U obtained for the Fe-d orbitals in FeS 2 using PBE+U with U = 3.0 eV."
+   },
+   "entity": "U = 3.0 eV",
+   "verdict": "supported",
+   "quote": "Table 1: Occupation eigenvalues λ and corresponding Hubbard energies E U obtained for the Fe-d orbitals in FeS 2 using PBE+U with U = 3.0 eV.",
+   "reason": "原文明确说明使用 PBE+U 且 U = 3.0 eV 计算 FeS2 中 Fe-d 轨道。"
+  },
+  {
+   "edge": {
+    "source": "method:uncertainty estimation",
+    "target": "method:resampling approach",
+    "relation": "uses",
+    "card_id": "doc_d23e7f8ece71:par0857",
+    "doc_id": "doc_d23e7f8ece71",
+    "page": 3,
+    "bbox": null,
+    "quote": "Uncertainty estimation is performed using a resampling approach to generate a committee of M = 32 KRR models,57 trained on random two-fold splits of the training data."
+   },
+   "entity": "resampling approach",
+   "verdict": "supported",
+   "quote": "Uncertainty estimation is\nperformed using a resampling approach to generate a\ncommittee of M = 32 KRR models,57 trained on random\ntwo-fold splits of the training data.",
+   "reason": "原文明确说明不确定性估计使用了重采样方法来生成模型委员会。"
+  },
+  {
+   "edge": {
+    "source": "software:adam90 optimizer",
+    "target": "threshold:η = 10−3",
+    "relation": "uses",
+    "card_id": "doc_2a0fe3065ac8:par0274",
+    "doc_id": "doc_2a0fe3065ac8",
+    "page": 13,
+    "bbox": null,
+    "quote": "We use the ADAM90 optimizer with an initial learning rate (LR) of η = 10−3 and a trade-off parameter of β = 0.99."
+   },
+   "entity": "η = 10−3",
+   "verdict": "supported",
+   "quote": "We use the ADAM90 optimizer with an initial learning rate\n(LR) of η = 10−3",
+   "reason": "原文明确说明作者使用初始学习率 η = 10−3 进行训练。"
+  },
+  {
+   "edge": {
+    "source": "system:alanine dipeptide",
+    "target": "method:adam (amsgrad)",
+    "relation": "uses",
+    "card_id": "doc_618654a6094b:p007:t0_0:r2",
+    "doc_id": "doc_618654a6094b",
+    "page": 7,
+    "bbox": [
+     120,
+     1166,
+     633,
+     1592
+    ],
+    "quote": "Table 1. Hyperparameters Used to Obtain the Results Reported in This Paper | hyperparameter: optimizer | Müller-Brown: Adam (AMSGrad) | alanine dipeptide: Adam (AMSGrad) | alanine tetrapeptide: Adam (AMSGrad)"
+   },
+   "entity": "Adam (AMSGrad)",
+   "verdict": "supported",
+   "quote": "Table 1. Hyperparameters Used to Obtain the Results Reported in This Paper | hyperparameter: optimizer | Müller-Brown: Adam (AMSGrad) | alanine dipeptide: Adam (AMSGrad) | alanine tetrapeptide: Adam (AMSGrad)",
+   "reason": "原文表格明确列出取得本文结果的优化器超参数为 Adam (AMSGrad)，表明作者使用了该优化器。"
+  },
+  {
+   "edge": {
+    "source": "method:training procedure",
+    "target": "result:atomic forces",
+    "relation": "uses",
+    "card_id": "doc_8e13fbc56035:par0743",
+    "doc_id": "doc_8e13fbc56035",
+    "page": 7,
+    "bbox": null,
+    "quote": "The energy of the system, atomic forces, and atomic charges are used for the training procedure."
+   },
+   "entity": "atomic forces",
+   "verdict": "supported",
+   "quote": "The energy of the system, atomic forces, and atomic charges\nare used for the training procedure.",
+   "reason": "原文明确说明 atomic forces 被用于训练过程。"
+  },
+  {
+   "edge": {
+    "source": "method:paw projectors",
+    "target": "threshold:u = 2.0 ev",
+    "relation": "uses",
+    "card_id": "doc_7ed5f0ce8489:par0669",
+    "doc_id": "doc_7ed5f0ce8489",
+    "page": 20,
+    "bbox": null,
+    "quote": "applied U = 2.0 eV (with PAW projectors),120 whereas Schena et al. used a combination of U = 3.0 eV with J = 1.0 eV (Muffin-Tin sphere projectors).124"
+   },
+   "entity": "U = 2.0 eV",
+   "verdict": "supported",
+   "quote": "applied U = 2.0 eV (with PAW projectors),120",
+   "reason": "原文明确陈述应用了 U = 2.0 eV，因此支持该使用关系。"
+  },
+  {
+   "edge": {
+    "source": "software:martini 3λ",
+    "target": "threshold:pp=0.88",
+    "relation": "uses",
+    "card_id": "doc_0b7f41f5a422:p009:t0_0:r0",
+    "doc_id": "doc_0b7f41f5a422",
+    "page": 9,
+    "bbox": [
+     79,
+     173,
+     618,
+     336
+    ],
+    "quote": "Martini 3λ PP=0.88: 0.043"
+   },
+   "entity": "PP=0.88",
+   "verdict": "supported",
+   "quote": "Martini 3λ PP=0.88: 0.043",
+   "reason": "表 2 的结果行以“Martini 3λ PP=0.88”作为作者自身 Martini 模拟的体系标签并给出对应数值 0.043，说明作者使用了 PP=0.88 这一参数设置。"
+  },
+  {
+   "edge": {
+    "source": "method:committee neural networks",
+    "target": "software:n2p2",
+    "relation": "uses",
+    "card_id": "doc_2cfa1cc47f52:par0327",
+    "doc_id": "doc_2cfa1cc47f52",
+    "page": 9,
+    "bbox": null,
+    "quote": "Version 2.1.0 of n2p2 was used to train the committee neural networks."
+   },
+   "entity": "n2p2",
+   "verdict": "supported",
+   "quote": "Version 2.1.0 of n2p2 was used to train the committee neural networks.",
+   "reason": "原文明确说明作者使用了 n2p2 2.1.0 来训练委员会神经网络。"
+  },
+  {
+   "edge": {
+    "source": "result:standard errors",
+    "target": "software:bootstrap function in scipy stats",
+    "relation": "uses",
+    "card_id": "doc_0b7f41f5a422:par0095",
+    "doc_id": "doc_0b7f41f5a422",
+    "page": 12,
+    "bbox": null,
+    "quote": "The Pearson correlations with experimental transfer free energies were calculated using the pearsonr function in SciPy stats and standard errors were determined with bootstrapping using the bootstrap function in SciPy stats with 9999 resamples90."
+   },
+   "entity": "bootstrap function in SciPy stats",
+   "verdict": "supported",
+   "quote": "standard errors were determined with bootstrapping using the bootstrap function in SciPy stats with 9999 resamples90.",
+   "reason": "原文明确说明作者使用 SciPy stats 的 bootstrap 函数进行自助法计算标准误。"
+  },
+  {
+   "edge": {
+    "source": "method:these two force field modifications",
+    "target": "system:systems in which proteins interact with other classes of molecules that are not protein or water",
+    "relation": "studies",
+    "card_id": "doc_0b7f41f5a422:par0061",
+    "doc_id": "doc_0b7f41f5a422",
+    "page": 6,
+    "bbox": null,
+    "quote": "We, however, hypothesized that these two force field modifications could have substantially different effects on systems in which proteins interact with other classes of molecules that are not protein or water."
+   },
+   "entity": "systems in which proteins interact with other classes of molecules that are not protein or water",
+   "verdict": "supported",
+   "quote": "To examine the effect of rescaling the Lennard-Jones interaction\nparameters on the affinity of proteins for different biomolecules, we",
+   "reason": "原文明确说明作者为考察蛋白对不同生物分子的亲和力而开展研究，对应蛋白与非蛋白/非水分子相互作用的体系。"
+  },
+  {
+   "edge": {
+    "source": "method:md simulations",
+    "target": "system:transmembrane domains of two protein dimers from the rtk family",
+    "relation": "studies",
+    "card_id": "doc_0b7f41f5a422:par0100",
+    "doc_id": "doc_0b7f41f5a422",
+    "page": 12,
+    "bbox": null,
+    "quote": "We performed MD simulations of the transmembrane domains of two protein dimers from the RTK family to calculate the free energy of"
+   },
+   "entity": "transmembrane domains of two protein dimers from the RTK family",
+   "verdict": "supported",
+   "quote": "We performed MD simulations of the transmembrane domains of two\nprotein dimers from the RTK family",
+   "reason": "原文明确说明作者对 RTK 家族两个蛋白二聚体的跨膜结构域进行了 MD 模拟研究。"
+  },
+  {
+   "edge": {
+    "source": "software:shiftml",
+    "target": "result:chemical shifts",
+    "relation": "studies",
+    "card_id": "doc_d23e7f8ece71:par0849",
+    "doc_id": "doc_d23e7f8ece71",
+    "page": 1,
+    "bbox": null,
+    "quote": "We have previously introduced ShiftML,15,36 a machine- learning model of chemical shifts trained on GIPAW DFT data for 3,546 structures from the Cambridge structural database"
+   },
+   "entity": "chemical shifts",
+   "verdict": "supported",
+   "quote": "model of chemical shifts trained on GIPAW DFT data",
+   "reason": "原文明确介绍了一个针对化学位移的机器学习模型，表明该工作研究化学位移。"
+  },
+  {
+   "edge": {
+    "source": "method:dft",
+    "target": "system:fau",
+    "relation": "studies",
+    "card_id": "doc_777432b5efaa:p008:t0_0:r2",
+    "doc_id": "doc_777432b5efaa",
+    "page": 8,
+    "bbox": [
+     78,
+     152,
+     618,
+     312
+    ],
+    "quote": "Relative energies Δ E [kJ mol-1] of the Al-O(H) bond dissociation in FAU at the (Δ)NNP and DFT level"
+   },
+   "entity": "FAU",
+   "verdict": "supported",
+   "quote": "Relative energies Δ E [kJ mol-1] of the Al-O(H) bond dissociation in FAU at the (Δ)NNP and DFT level",
+   "reason": "原文明确报告了在FAU中进行Al-O(H)键解离的相对能量研究。"
+  },
+  {
+   "edge": {
+    "source": "method:symmetry-protected orbital interactions",
+    "target": "method:electron–acoustic phonon interactions",
+    "relation": "studies",
+    "card_id": "doc_db88ead959ff:par0884",
+    "doc_id": "doc_db88ead959ff",
+    "page": 1,
+    "bbox": null,
+    "quote": "Here, we show that symmetry-protected orbital interactions can steer electron–acoustic phonon interactions towards high mobility."
+   },
+   "entity": "electron–acoustic phonon interactions",
+   "verdict": "supported",
+   "quote": "Here, we show that symmetry-protected orbital interactions can steer electron–acoustic phonon interactions towards high mobility.",
+   "reason": "原文明确说明作者研究了电子—声学声子相互作用如何被调控至高迁移率。"
+  },
+  {
+   "edge": {
+    "source": "software:shiftml2",
+    "target": "system:23na",
+    "relation": "studies",
+    "card_id": "doc_d23e7f8ece71:p008:t0_0:r7",
+    "doc_id": "doc_d23e7f8ece71",
+    "page": 8,
+    "bbox": [
+     104,
+     799,
+     612,
+     1118
+    ],
+    "quote": "Table 2. Training and Test Size, Chemical Shift RMSE, MAE, and R2 Coefficient for ShiftML2 Models Trained on Nuclei beyond 1H | nucleus: 23Na | training set size: 728 | test set size: 14 | RMSE [ppm]: 5.77 | MAE [ppm]: 4.58 | R2: 0.57"
+   },
+   "entity": "23Na",
+   "verdict": "supported",
+   "quote": "Table 2. Training and Test Size, Chemical Shift RMSE, MAE, and R2 Coefficient for ShiftML2 Models Trained on Nuclei beyond 1H | nucleus: 23Na | training set size: 728 | test set size: 14 | RMSE [ppm]: 5.77 | MAE [ppm]: 4.58 | R2: 0.57",
+   "reason": "原文明确列出ShiftML2模型在核素23Na上的训练与测试数据，表明研究了23Na。"
+  },
+  {
+   "edge": {
+    "source": "method:martini simulations",
+    "target": "system:hnrnpa1 ensembles",
+    "relation": "studies",
+    "card_id": "doc_0b7f41f5a422:p009:t0_0:r3",
+    "doc_id": "doc_0b7f41f5a422",
+    "page": 9,
+    "bbox": [
+     79,
+     173,
+     618,
+     336
+    ],
+    "quote": "Table 2 | Jensen-Shannon divergence based on Cα RMSD between hnRNPA1 ensembles from Martini simulations and an integrative atomistic model | Martini 3: A99SB-disp | A99SB-disp: 0.0"
+   },
+   "entity": "hnRNPA1 ensembles",
+   "verdict": "supported",
+   "quote": "Table 2 | Jensen-Shannon divergence based on Cα RMSD between hnRNPA1 ensembles from Martini simulations and an integrative atomistic model | Martini 3: A99SB-disp | A99SB-disp: 0.0",
+   "reason": "表格标题明确将hnRNPA1 ensembles作为比较分析对象，表明论文研究了该体系。"
+  },
+  {
+   "edge": {
+    "source": "method:efficient in silico assessment",
+    "target": "system:mofs containing oms",
+    "relation": "studies",
+    "card_id": "doc_b7cf3959b951:par0803",
+    "doc_id": "doc_b7cf3959b951",
+    "page": 1,
+    "bbox": null,
+    "quote": "efficient in silico assessment of MOFs containing OMS for H2 adsorption and beyond to the low-pressure"
+   },
+   "entity": "MOFs containing OMS",
+   "verdict": "supported",
+   "quote": "efficient in silico assessment of MOFs containing OMS for H2 adsorption and beyond to the low-pressure",
+   "reason": "原文表明该工作是针对含开放金属位点（OMS）的MOF进行的计算评估研究，明确陈述了研究体系。"
+  }
+ ]
+}

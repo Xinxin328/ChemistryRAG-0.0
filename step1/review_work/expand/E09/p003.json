@@ -1,0 +1,113 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 3,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p003.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b004 (bbox 39.7—294.9, y 198.2—265.7) 与 b005 (bbox 306.1—561.3, y 199.0—265.7) 位于同一顶部横带的左、右两栏，同为图 2 图注；y<198 无文本 segment，对应该页图版区；其下左栏为 b000→b001→b002，右栏为 b003（y 284.7—742.7）；ro 序 b004(0)→b000(1)→b001(2)→b002(3)→b005(4)→b003(5) 为左栏自上而下再右栏自上而下。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页无印刷页码。",
+   "图 2 图注被分栏拆开：b004 止于 '…b shows the reaction for'，续文 'PsAlg7C. MMM is the internal mannuronate…' 在右栏 b005。",
+   "b003 的内容角色标为 caption_candidate，但其文本是 Results 正文（起于 'Table 2) at which PsAlg7A and C retain ~30 and ~20% relative activity13.'），承接左栏 b002 末句 '…are described in Supplementary'；属角色判错，另见 proposed_corrections。",
+   "b001 把小节标题 'Results' 与 'Time-resolved product formation' 并入正文段，未单独立段。",
+   "b000 首句 'of PsAlg7C, informed QM/MM simulations…' 承接上一页末段，是跨页续句。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudged",
+    "segments": [
+     "doc_315048085506:p003:b003"
+    ],
+    "finding": "b003 被标为 caption_candidate，实际是 Results 的正文段落（无 'Fig./Table |' 图注起首，承接左栏正文句式）。"
+   },
+   {
+    "kind": "structure",
+    "segments": [
+     "doc_315048085506:p003:b001"
+    ],
+    "finding": "小节标题 'Results' 与 'Time-resolved product formation' 被并入正文段 b001，应与正文拆开。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p003:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "图 2 图注逐字含 'Time-resolved 13C-NMR spectra'、'3 mm NMR tubes at 25 °C'、'8.7 mg/mL enzyme in 170 μL'、'10 mg/mL 13C1-polyM substrate in 5 mM Na-acetate, pD 5.5 with 100 mM NaCl and 1.5 mM ZnCl2 in 99.9% D2O'、'10 µL of 147.5 mg/mL'、'every 5 min for a total of 21 h 20 min'；全部数值与单位齐全，仅 13C、ZnCl2 上下标压平。"
+  },
+  {
+   "segment_id": "doc_315048085506:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "段落逐字含 'informed QM/MM simulations of PsAlg7A'、'confirm the syn β-elimination mechanism'、'takes place in one-step'、'carbanion-type species at the transition state'，连锁字符之外的符号（β、连字符）均在，无缺字。"
+  },
+  {
+   "segment_id": "doc_315048085506:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 '(pH optimum 8)'、'(pH optimum 5)'、'C1Δ at 102.8 ppm'、'C1Δ at 102.5 ppm'、'α (96.2 ppm) and β (96.3 ppm)'、'α reducing end (95.9 ppm)'、'~84% trimers or oligomers and ~16% dimers'、'> DP 2'；全部数值、pH、ppm、百分比与 ~ 号齐全，仅行末断词与压平上标（13C1）。"
+  },
+  {
+   "segment_id": "doc_315048085506:p003:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'determined at 0.82–2.00 Å resolution at pH 4 and 5.5'、'Supplementary Table 1'；Å 字形完整、en dash 与数字无误，段末 '…are described in Supplementary' 在右栏 b003 接续。"
+  },
+  {
+   "segment_id": "doc_315048085506:p003:b005",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "图注续段逐字含 'PsAlg7C.'、'MMM is the internal mannuronate in polyM substrate'、'ΔMn C/H-1 signal'、'Mα'、'Mβ'、'Δα'，希腊字母与 '4-deoxy-L-erythro-4-hexenopyr- anouronate' 断词均保留；与 b004 拼合为完整图注。"
+  },
+  {
+   "segment_id": "doc_315048085506:p003:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'retain ~30 and ~20% relative activity13'、'Cα r.m.s.d. is 0.37 Å, for 166 atom pairs'、'PDB ID 7W13'、'V142–I147 and V150–V155'、'I136–L141 and V144–F149'、'seven-fold higher Km of PsAlg7A (17.4 mM) compared to PsAlg7C (2.4 mM)'；数值、Å、en dash 与 ~ 号齐全，句首 'Table 2) at which…' 系承接左栏。"
+  }
+ ]
+}

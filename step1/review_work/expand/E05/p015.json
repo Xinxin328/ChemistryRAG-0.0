@@ -1,0 +1,118 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 15,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p015.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b001（x=54.0–562.1）与 b002（x=56.0–560.1）的 bbox 横跨全页宽，分居 y=61.8–102.1 与 y=110.2–183.9；b003 标题居中于左栏（x=84.9–268.1）；下半页分两栏：b004 左栏 x=54.0–299.1（y=247.7–463.9）与 b006 左栏参考文献 x=58.6–299.2（y=508.7–716.4），b005 右栏 x=317.0–562.2（y=211.7–463.9）与 b007 右栏参考文献 x=317.0–562.2（y=508.7–716.4）。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b001 为 TABLE I 表注，b002 为 TABLE I 表体；表头与 5 行数据被合并进单个 segment，且本文件 tables.jsonl 为空，无权验证行列结构，整表 hold。",
+   "b004 末句 'This barrier guess does not have to be perfect and' 在右栏 b005 首句 'a very rough estimate typically suffices.' 处续行。",
+   "b006、b007 为双栏排布的参考文献条目 [1]–[12]，按 references 排除。",
+   "b003 为 'Appendix B' 标题；附录正文位于 b004 与 b005。"
+  ],
+  "tables": [
+   {
+    "table_ref": "TABLE I",
+    "segments": [
+     "doc_13b0ef8e9a95:p015:b002"
+    ],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 无本文件条目；表头与 5 行（Linearly Expanded、Multicanonical、Multibaric、Multithermal-Multibaric、Multiumbrella）全部压缩在单个 segment 内，只能按换行数推断，列归属无法与结构化行列对齐，故整表 hold。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "table_not_split",
+    "segments": [
+     "doc_13b0ef8e9a95:p015:b002"
+    ],
+    "finding": "TABLE I 的 4 列表头与 5 行数据被合并为单个 segment（content_role=body_candidate），且 tables.jsonl 无对应条目，无法恢复行列结构。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p015:b001",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "表注以 'TABLE I.' 起，逐字保留 'expansion collective variables ∆uλ(x)'、'Eq. (8)'、'Eq. (5)' 与 'Sec. VI A'；文本完整，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p015:b002",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_structure_broken",
+    "table_incomplete"
+   ],
+   "caveats": [],
+   "table_ref": "TABLE I",
+   "basis": "表体为单个 segment：表头 'Target Ensemble / Expansion CVs / Parameters / CVs' 后接 5 行数据（如 'Multithermal-Multibaric'、'(β −β0)U(x) + (βp −β0p0)V (x)'、'{β, p}'、'U(x), V (x)'），单元格文本虽在，但 tables.jsonl 为空、无行列结构可对齐，整表不能批准。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p015:b003",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "bbox 宽 183.2 pt（84.9–268.1）、居中于左栏，文本为两行附录标题 'Appendix B: Improving Robustness for the Multiumbrella Target'，无数学符号。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p015:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "附录正文逐字保留 '∆F0(sλ) ≤∆E'（≤ 为 U+2264、∆ 为 U+2206）、'Ref. 3' 与参数名 'barrier'；无控制字符，符号未丢失。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p015:b006",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏底部起为参考文献列表，逐字含 '[1] D. J. Earl and M. W. Deem'、'[2] A. P. Lyubartsev' 至 '[6] G. Torrie and J. Valleau'，按 references 排除。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p015:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏正文逐字保留 '∆Fn(sλ)'、'F0 = −log Z0'、'∆u0(x) ≡0'（≡ 为 U+2261）与 'P0(x)'；无控制字符，减号与恒等号为原字形。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p015:b007",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏底部为参考文献续列，逐字含 'Um- brella sampling'、'[7] R. H. Swendsen' 至 '[12] M. Bonomi and M. Parrinello'，按 references 排除。"
+  }
+ ]
+}

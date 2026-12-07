@@ -1,0 +1,223 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+
+<!--Converted with LaTeX2HTML 2002-2-1 (1.71)
+original version by:  Nikos Drakos, CBLU, University of Leeds
+* revised and updated by:  Marcus Hennecke, Ross Moore, Herb Swan
+* with significant contributions from:
+  Jens Lippmann, Marek Rouchal, Martin Wilck and others -->
+<HTML>
+<HEAD>
+<TITLE>Ordinary Usage (NAMD 2.14 User's Guide)</TITLE>
+<META NAME="description" CONTENT="Ordinary Usage (NAMD 2.14 User's Guide)">
+<META NAME="keywords" CONTENT="ug">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+
+<META NAME="Generator" CONTENT="LaTeX2HTML v2002-2-1">
+<META HTTP-EQUIV="Content-Style-Type" CONTENT="text/css">
+
+<LINK REL="STYLESHEET" HREF="ug.css">
+
+<LINK REL="next" HREF="node18.html">
+<LINK REL="previous" HREF="node16.html">
+<LINK REL="up" HREF="node15.html">
+<LINK REL="next" HREF="node18.html">
+</HEAD>
+
+<BODY BGCOLOR="WHITE">
+<!--Navigation Panel-->
+<A NAME="tex2html810"
+  HREF="node18.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html804"
+  HREF="node15.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html798"
+  HREF="node16.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html806"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html808"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html811"
+  HREF="node18.html">BPTI Example</A>
+<B> Up:</B> <A NAME="tex2html805"
+  HREF="node15.html">Creating PSF Structure Files</A>
+<B> Previous:</B> <A NAME="tex2html799"
+  HREF="node16.html">New commands and Functionalities</A>
+ &nbsp; <B>  <A NAME="tex2html807"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html809"
+  HREF="node121.html">Index</A></B> 
+<BR>
+<BR>
+<!--End of Navigation Panel-->
+<!--Table of Child-Links-->
+<A NAME="CHILD_LINKS"><STRONG>Subsections</STRONG></A>
+
+<UL>
+<LI><A NAME="tex2html812"
+  HREF="node17.html#SECTION00072100000000000000">Preparing separate PDB files</A>
+<LI><A NAME="tex2html813"
+  HREF="node17.html#SECTION00072200000000000000">Deleting unwanted atoms</A>
+</UL>
+<!--End of Table of Child-Links-->
+<HR>
+
+<H2><A NAME="SECTION00072000000000000000">
+Ordinary Usage</A>
+</H2>
+
+<P>
+<TT>psfgen</TT> is currently distributed in two forms.  One form is as a standalone
+program implemented as a Tcl interpreter which reads
+commands from standard output.  You may use loops, variables, etc. as
+you would in a VMD or NAMD script.  You may use psfgen interactively,
+but we expect it to be run most often with a script file redirected to
+standard input.  The second form is as a Tcl package which can be imported
+into any Tcl application, including VMD.  All the commands available to the
+standalone version of psfgen are available to the Tcl package; using <TT>psfgen</TT> within VMD lets you harness VMD's powerful atom selection capability, as well
+as instantly view the result of your structure building scripts.  Examples
+of using <TT>psfgen</TT> both with and without VMD are provided in this document.
+
+<P>
+Generating PSF and PDB files for use with NAMD will typically consist of
+the following steps:
+
+<P>
+
+<OL>
+<LI>Preparing separate PDB files containing individual segments of
+protein, solvent, etc. before running <TT>psfgen</TT>.
+</LI>
+<LI>Reading in the appropriate topology definition files and aliasing
+residue and atom names found in the PDB file to those found in the topology
+files.  This will generally include selecting a default protonation state
+for histidine residues.
+</LI>
+<LI>Generating the default structure using segment and pdb commands.
+</LI>
+<LI>Applying additional patches to the structure.
+</LI>
+<LI>Reading coordinates from the PDB files.
+</LI>
+<LI>Deleting unwanted atoms, such as overlapping water molecules.
+</LI>
+<LI>Guessing missing coordinates of hydrogens and other atoms.
+</LI>
+<LI>Writing PSF and PDB files for use in NAMD.
+</LI>
+</OL>
+
+<P>
+
+<H3><A NAME="SECTION00072100000000000000">
+Preparing separate PDB files</A>
+</H3>
+Many PDB files in the PDB databank contain multiple chains, corresponding
+to protein subunits, water, and other miscellaneous groups.  Protein subunits
+are often identified by their chain ID in the PDB file.  In <TT>psfgen</TT>, each of
+these groups must be assigned to their own <EM>segment</EM>.  This applies most
+strictly in the case of protein chains, each of which must be assigned to
+its own segment so that N-terminal and C-terminal patches can be applied.
+You are free to group water molecules into whatever segments you choose.
+
+<P>
+Chains can be split up into their own PDB files using your favorite text
+editor and/or Unix shell commands, as illustrated in the BPTI example below.
+If you are using VMD you can also use atom selections to write pieces of
+the structure to separate files:
+
+<P>
+<PRE>
+# Split a file containing protein and water into separate segments.
+# Creates files named myfile_water.pdb, myfile_frag0.pdb, myfile_frag1.pdb,...
+# Requires VMD.
+mol load pdb myfile.pdb
+set water [atomselect top water]
+$water writepdb myfile_water.pdb
+set protein [atomselect top protein]
+set chains [lsort -unique [$protein get pfrag]]
+foreach chain $chains {
+  set sel [atomselect top "pfrag $chain"]
+  $sel writepdb myfile_frag${chain}.pdb
+}
+</PRE>
+
+<P>
+
+<H3><A NAME="SECTION00072200000000000000">
+Deleting unwanted atoms</A>
+</H3>
+The <TT>delatom</TT> command described below allows you to delete selected
+atoms from the structure.  It's fine to remove atoms from your structure
+before building the PSF and PDB files, but you should never edit the PSF
+and PDB files created by <TT>psfgen</TT> by hand as it will probably mess up the
+internal numbering in the PSF file.  
+
+<P>
+Very often the atoms you want to delete are water molecules that are
+either too far from the solute, or else outside of the periodic box you
+are trying to prepare.  In either case VMD atom selections can be used
+to select the waters you want to delete.  For example:
+
+<P>
+<PRE>
+# Load a pdb and psf file into both psfgen and VMD.
+resetpsf
+readpsf myfile.psf
+coordpdb myfile.pdb
+mol load psf myfile.psf pdb myfile.pdb
+# Select waters that are more than 10 Angstroms from the protein.
+set badwater1 [atomselect top "name OH2 and not within 10 of protein"]
+# Alternatively, select waters that are outside our periodic cell.
+set badwater2 [atomselect top "name OH2 and (x&lt;-30 or x&gt;30 or y&lt;-30 or&gt;30
+                               or z&lt;-30 or z&gt;30)"]
+# Delete the residues corresponding to the atoms we selected.
+foreach segid [$badwater1 get segid] resid [$badwater1 get resid] {
+  delatom $segid $resid
+}
+# Have psfgen write out the new psf and pdb file (VMD's structure and
+# coordinates are unmodified!).
+writepsf myfile_chopwater.psf
+writepdb myfile_chopwater.pdb
+</PRE>
+
+<P>
+<HR>
+<!--Navigation Panel-->
+<A NAME="tex2html810"
+  HREF="node18.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html804"
+  HREF="node15.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html798"
+  HREF="node16.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html806"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html808"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html811"
+  HREF="node18.html">BPTI Example</A>
+<B> Up:</B> <A NAME="tex2html805"
+  HREF="node15.html">Creating PSF Structure Files</A>
+<B> Previous:</B> <A NAME="tex2html799"
+  HREF="node16.html">New commands and Functionalities</A>
+ &nbsp; <B>  <A NAME="tex2html807"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html809"
+  HREF="node121.html">Index</A></B> 
+<!--End of Navigation Panel-->
+<ADDRESS>
+http://www.ks.uiuc.edu/Research/namd/
+</ADDRESS>
+</BODY>
+</HTML>

@@ -1,0 +1,2654 @@
+{
+  "width": 607.4080200195312,
+  "height": 800.9010009765625,
+  "blocks": [
+    {
+      "source_block_index": 0,
+      "bbox": [
+        51.47710037231445,
+        475.677001953125,
+        291.48602294921875,
+        721.4609375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            51.47710037231445,
+            475.677001953125,
+            291.4481506347656,
+            485.677001953125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "when predicting atomic properties for distorted structures. To",
+              "bbox": [
+                51.47710037231445,
+                475.677001953125,
+                291.4481506347656,
+                485.677001953125
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                482.4570007324219
+              ]
+            }
+          ],
+          "text": "when predicting atomic properties for distorted structures. To"
+        },
+        {
+          "bbox": [
+            51.47711944580078,
+            486.9020080566406,
+            291.47210693359375,
+            496.9020080566406
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "confirm the robustness of ShiftML2 toward distorted",
+              "bbox": [
+                51.47711944580078,
+                486.9020080566406,
+                291.47210693359375,
+                496.9020080566406
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47711944580078,
+                493.6820068359375
+              ]
+            }
+          ],
+          "text": "confirm the robustness of ShiftML2 toward distorted"
+        },
+        {
+          "bbox": [
+            51.47711944580078,
+            496.45245361328125,
+            291.45501708984375,
+            508.12701416015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structures, we evaluated the error against DFT-computed",
+              "bbox": [
+                51.47711944580078,
+                498.12701416015625,
+                277.0221252441406,
+                508.12701416015625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47711944580078,
+                504.9070129394531
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                277.0221252441406,
+                496.45245361328125,
+                280.79998779296875,
+                507.06439208984375
+              ],
+              "size": 6.699900150299072,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                277.0221252441406,
+                504.9070129394531
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                280.79998779296875,
+                496.45245361328125,
+                283.9891357421875,
+                503.1523742675781
+              ],
+              "size": 6.699900150299072,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                280.79998779296875,
+                500.9949951171875
+              ]
+            },
+            {
+              "text": "H",
+              "bbox": [
+                283.9750061035156,
+                498.12701416015625,
+                291.45501708984375,
+                508.12701416015625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                283.9750061035156,
+                504.9070129394531
+              ]
+            }
+          ],
+          "text": "structures, we evaluated the error against DFT-computed 1H"
+        },
+        {
+          "bbox": [
+            51.47900390625,
+            509.3520202636719,
+            291.4320068359375,
+            519.3519897460938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "shieldings for up to 50 snapshots taken every 100 fs from MD",
+              "bbox": [
+                51.47900390625,
+                509.3520202636719,
+                291.4320068359375,
+                519.3519897460938
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47900390625,
+                516.1320190429688
+              ]
+            }
+          ],
+          "text": "shieldings for up to 50 snapshots taken every 100 fs from MD"
+        },
+        {
+          "bbox": [
+            51.47900390625,
+            520.6329956054688,
+            291.48602294921875,
+            530.6329956054688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "simulations of the crystal structures of cocaine, AZD5718 and",
+              "bbox": [
+                51.47900390625,
+                520.6329956054688,
+                291.48602294921875,
+                530.6329956054688
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47900390625,
+                527.4130249023438
+              ]
+            }
+          ],
+          "text": "simulations of the crystal structures of cocaine, AZD5718 and"
+        },
+        {
+          "bbox": [
+            51.479034423828125,
+            531.8590087890625,
+            291.43603515625,
+            541.8590087890625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "form 4 of AZD8329. We found that the average RMSEs along",
+              "bbox": [
+                51.479034423828125,
+                531.8590087890625,
+                291.43603515625,
+                541.8590087890625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.479034423828125,
+                538.6390380859375
+              ]
+            }
+          ],
+          "text": "form 4 of AZD8329. We found that the average RMSEs along"
+        },
+        {
+          "bbox": [
+            51.479034423828125,
+            543.083984375,
+            291.4530334472656,
+            553.083984375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the MD trajectories were only slightly above the RMSEs",
+              "bbox": [
+                51.479034423828125,
+                543.083984375,
+                291.4530334472656,
+                553.083984375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.479034423828125,
+                549.864013671875
+              ]
+            }
+          ],
+          "text": "the MD trajectories were only slightly above the RMSEs"
+        },
+        {
+          "bbox": [
+            51.47900390625,
+            554.3089599609375,
+            291.4410095214844,
+            564.3089599609375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "obtained for the relaxed structures (0.58 ppm against 0.55 ppm",
+              "bbox": [
+                51.47900390625,
+                554.3089599609375,
+                291.4410095214844,
+                564.3089599609375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47900390625,
+                561.0889892578125
+              ]
+            }
+          ],
+          "text": "obtained for the relaxed structures (0.58 ppm against 0.55 ppm"
+        },
+        {
+          "bbox": [
+            51.47898864746094,
+            565.5910034179688,
+            291.46697998046875,
+            575.5910034179688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "RMSE for AZD5718, 0.50 ppm against 0.45 ppm RMSE for",
+              "bbox": [
+                51.47898864746094,
+                565.5910034179688,
+                291.46697998046875,
+                575.5910034179688
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47898864746094,
+                572.3710327148438
+              ]
+            }
+          ],
+          "text": "RMSE for AZD5718, 0.50 ppm against 0.45 ppm RMSE for"
+        },
+        {
+          "bbox": [
+            51.47900390625,
+            576.8159790039062,
+            291.4670104980469,
+            586.8159790039062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "form 4 of AZD8329, and 0.49 ppm against 0.42 ppm RMSE for",
+              "bbox": [
+                51.47900390625,
+                576.8159790039062,
+                291.4670104980469,
+                586.8159790039062
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47900390625,
+                583.5960083007812
+              ]
+            }
+          ],
+          "text": "form 4 of AZD8329, and 0.49 ppm against 0.42 ppm RMSE for"
+        },
+        {
+          "bbox": [
+            51.479034423828125,
+            588.041015625,
+            204.6950225830078,
+            598.041015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "cocaine, see Supplementary",
+              "bbox": [
+                51.479034423828125,
+                588.041015625,
+                157.97802734375,
+                598.041015625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.479034423828125,
+                594.821044921875
+              ]
+            },
+            {
+              "text": " Figure S9",
+              "bbox": [
+                157.97802734375,
+                588.041015625,
+                198.6050262451172,
+                598.041015625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                157.97802734375,
+                594.821044921875
+              ]
+            },
+            {
+              "text": ").",
+              "bbox": [
+                198.60504150390625,
+                588.041015625,
+                204.6950225830078,
+                598.041015625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                198.60504150390625,
+                594.821044921875
+              ]
+            }
+          ],
+          "text": "cocaine, see Supplementary Figure S9)."
+        },
+        {
+          "bbox": [
+            60.437042236328125,
+            599.1529541015625,
+            291.48406982421875,
+            609.1529541015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "This is a key improvement compared to the previous",
+              "bbox": [
+                60.437042236328125,
+                599.1529541015625,
+                291.48406982421875,
+                609.1529541015625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                60.437042236328125,
+                605.9329833984375
+              ]
+            }
+          ],
+          "text": "This is a key improvement compared to the previous"
+        },
+        {
+          "bbox": [
+            51.479034423828125,
+            610.4339599609375,
+            291.45904541015625,
+            620.4339599609375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "ShiftML version because it allows accurate predictions of",
+              "bbox": [
+                51.479034423828125,
+                610.4339599609375,
+                291.45904541015625,
+                620.4339599609375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.479034423828125,
+                617.2139892578125
+              ]
+            }
+          ],
+          "text": "ShiftML version because it allows accurate predictions of"
+        },
+        {
+          "bbox": [
+            51.47904968261719,
+            621.6599731445312,
+            291.47503662109375,
+            631.6599731445312
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "chemical shifts beyond relaxed structures and yields a better",
+              "bbox": [
+                51.47904968261719,
+                621.6599731445312,
+                291.47503662109375,
+                631.6599731445312
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47904968261719,
+                628.4400024414062
+              ]
+            }
+          ],
+          "text": "chemical shifts beyond relaxed structures and yields a better"
+        },
+        {
+          "bbox": [
+            51.47904968261719,
+            632.885009765625,
+            291.4270324707031,
+            642.885009765625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "description of shifts in (PI)MD snapshots, and for",
+              "bbox": [
+                51.47904968261719,
+                632.885009765625,
+                291.4270324707031,
+                642.885009765625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47904968261719,
+                639.6650390625
+              ]
+            }
+          ],
+          "text": "description of shifts in (PI)MD snapshots, and for"
+        },
+        {
+          "bbox": [
+            51.47904968261719,
+            644.1099853515625,
+            261.1590576171875,
+            654.1099853515625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "intermediate structures during structural optimization.",
+              "bbox": [
+                51.47904968261719,
+                644.1099853515625,
+                261.1590576171875,
+                654.1099853515625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47904968261719,
+                650.8900146484375
+              ]
+            }
+          ],
+          "text": "intermediate structures during structural optimization."
+        },
+        {
+          "bbox": [
+            60.43707275390625,
+            655.2779541015625,
+            291.4620666503906,
+            665.2779541015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "The ability of the model to generalize to distorted structures",
+              "bbox": [
+                60.43707275390625,
+                655.2779541015625,
+                291.4620666503906,
+                665.2779541015625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                60.43707275390625,
+                662.0579833984375
+              ]
+            }
+          ],
+          "text": "The ability of the model to generalize to distorted structures"
+        },
+        {
+          "bbox": [
+            51.47904968261719,
+            666.5029907226562,
+            291.45806884765625,
+            676.5029907226562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "is key in many applications of NMR crystallography. In",
+              "bbox": [
+                51.47904968261719,
+                666.5029907226562,
+                291.45806884765625,
+                676.5029907226562
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47904968261719,
+                673.2830200195312
+              ]
+            }
+          ],
+          "text": "is key in many applications of NMR crystallography. In"
+        },
+        {
+          "bbox": [
+            51.47906494140625,
+            677.72900390625,
+            291.45806884765625,
+            687.72900390625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "particular, it allows accurate computation of chemical shifts on",
+              "bbox": [
+                51.47906494140625,
+                677.72900390625,
+                291.45806884765625,
+                687.72900390625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47906494140625,
+                684.509033203125
+              ]
+            }
+          ],
+          "text": "particular, it allows accurate computation of chemical shifts on"
+        },
+        {
+          "bbox": [
+            51.47906494140625,
+            688.9539794921875,
+            291.4590759277344,
+            698.9539794921875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structures that are geometry optimized with different levels of",
+              "bbox": [
+                51.47906494140625,
+                688.9539794921875,
+                291.4590759277344,
+                698.9539794921875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47906494140625,
+                695.7340087890625
+              ]
+            }
+          ],
+          "text": "structures that are geometry optimized with different levels of"
+        },
+        {
+          "bbox": [
+            51.479095458984375,
+            700.2349853515625,
+            291.47308349609375,
+            710.2349853515625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "theories (e.g., force fields or DFTB), which is important for the",
+              "bbox": [
+                51.479095458984375,
+                700.2349853515625,
+                291.47308349609375,
+                710.2349853515625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.479095458984375,
+                707.0150146484375
+              ]
+            }
+          ],
+          "text": "theories (e.g., force fields or DFTB), which is important for the"
+        },
+        {
+          "bbox": [
+            51.479095458984375,
+            709.3012084960938,
+            291.3418884277344,
+            721.4609375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "accurate description of shifts in MD simulations of materials.",
+              "bbox": [
+                51.479095458984375,
+                711.4609375,
+                284.2420959472656,
+                721.4609375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.479095458984375,
+                718.240966796875
+              ]
+            },
+            {
+              "text": "14",
+              "bbox": [
+                284.2019958496094,
+                709.3012084960938,
+                291.3418884277344,
+                715.9671020507812
+              ],
+              "size": 7.070613861083984,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                284.2019958496094,
+                713.8206787109375
+              ]
+            }
+          ],
+          "text": "accurate description of shifts in MD simulations of materials.14"
+        }
+      ],
+      "raw_text": "when predicting atomic properties for distorted structures. To\nconfirm the robustness of ShiftML2 toward distorted\nstructures, we evaluated the error against DFT-computed 1H\nshieldings for up to 50 snapshots taken every 100 fs from MD\nsimulations of the crystal structures of cocaine, AZD5718 and\nform 4 of AZD8329. We found that the average RMSEs along\nthe MD trajectories were only slightly above the RMSEs\nobtained for the relaxed structures (0.58 ppm against 0.55 ppm\nRMSE for AZD5718, 0.50 ppm against 0.45 ppm RMSE for\nform 4 of AZD8329, and 0.49 ppm against 0.42 ppm RMSE for\ncocaine, see Supplementary Figure S9).\nThis is a key improvement compared to the previous\nShiftML version because it allows accurate predictions of\nchemical shifts beyond relaxed structures and yields a better\ndescription of shifts in (PI)MD snapshots, and for\nintermediate structures during structural optimization.\nThe ability of the model to generalize to distorted structures\nis key in many applications of NMR crystallography. In\nparticular, it allows accurate computation of chemical shifts on\nstructures that are geometry optimized with different levels of\ntheories (e.g., force fields or DFTB), which is important for the\naccurate description of shifts in MD simulations of materials.14"
+    },
+    {
+      "source_block_index": 1,
+      "bbox": [
+        51.47710037231445,
+        722.68798828125,
+        291.47509765625,
+        755.1939697265625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            51.47710037231445,
+            722.68798828125,
+            291.45611572265625,
+            732.68798828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "It also enables more confident on-the-fly computations of",
+              "bbox": [
+                51.47710037231445,
+                722.68798828125,
+                291.45611572265625,
+                732.68798828125
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                729.468017578125
+              ]
+            }
+          ],
+          "text": "It also enables more confident on-the-fly computations of"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            733.9129638671875,
+            291.44012451171875,
+            743.9129638671875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "chemical shifts of intermediate structures during the",
+              "bbox": [
+                51.47710037231445,
+                733.9129638671875,
+                291.44012451171875,
+                743.9129638671875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                740.6929931640625
+              ]
+            }
+          ],
+          "text": "chemical shifts of intermediate structures during the"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            745.1939697265625,
+            291.47509765625,
+            755.1939697265625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "optimization of crystal structures in chemical-shift driven",
+              "bbox": [
+                51.47710037231445,
+                745.1939697265625,
+                291.47509765625,
+                755.1939697265625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                751.9739990234375
+              ]
+            }
+          ],
+          "text": "optimization of crystal structures in chemical-shift driven"
+        }
+      ],
+      "raw_text": "It also enables more confident on-the-fly computations of\nchemical shifts of intermediate structures during the\noptimization of crystal structures in chemical-shift driven"
+    },
+    {
+      "source_block_index": 2,
+      "bbox": [
+        315.4371032714844,
+        475.67901611328125,
+        555.4630737304688,
+        508.1289978027344
+      ],
+      "lines": [
+        {
+          "bbox": [
+            315.4371032714844,
+            475.67901611328125,
+            555.43505859375,
+            485.67901611328125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structure determination protocols, resulting in a potentially",
+              "bbox": [
+                315.4371032714844,
+                475.67901611328125,
+                555.43505859375,
+                485.67901611328125
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4371032714844,
+                482.4590148925781
+              ]
+            }
+          ],
+          "text": "structure determination protocols, resulting in a potentially"
+        },
+        {
+          "bbox": [
+            315.4371337890625,
+            486.9040222167969,
+            555.4630737304688,
+            496.9040222167969
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "more powerful driving force toward the experimental",
+              "bbox": [
+                315.4371337890625,
+                486.9040222167969,
+                555.4630737304688,
+                496.9040222167969
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4371337890625,
+                493.68402099609375
+              ]
+            }
+          ],
+          "text": "more powerful driving force toward the experimental"
+        },
+        {
+          "bbox": [
+            315.4371337890625,
+            495.9655456542969,
+            358.46588134765625,
+            508.1289978027344
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structure.",
+              "bbox": [
+                315.4371337890625,
+                498.1289978027344,
+                351.27716064453125,
+                508.1289978027344
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4371337890625,
+                504.90899658203125
+              ]
+            },
+            {
+              "text": "38",
+              "bbox": [
+                351.32598876953125,
+                495.9655456542969,
+                358.46588134765625,
+                502.6314392089844
+              ],
+              "size": 7.070613861083984,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                351.32598876953125,
+                500.4850158691406
+              ]
+            }
+          ],
+          "text": "structure.38"
+        }
+      ],
+      "raw_text": "structure determination protocols, resulting in a potentially\nmore powerful driving force toward the experimental\nstructure.38"
+    },
+    {
+      "source_block_index": 3,
+      "bbox": [
+        315.44000244140625,
+        509.2390441894531,
+        555.4760131835938,
+        755.195068359375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            324.4540100097656,
+            509.2390441894531,
+            555.4760131835938,
+            519.239013671875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Figure 4",
+              "bbox": [
+                324.4540100097656,
+                509.2390441894531,
+                357.9000244140625,
+                519.239013671875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                324.4540100097656,
+                516.01904296875
+              ]
+            },
+            {
+              "text": " shows the prediction error for different types of",
+              "bbox": [
+                357.9000244140625,
+                509.2390441894531,
+                555.4760131835938,
+                519.239013671875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                357.9000244140625,
+                516.01904296875
+              ]
+            }
+          ],
+          "text": "Figure 4 shows the prediction error for different types of"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            520.52001953125,
+            555.4330444335938,
+            530.52001953125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "protons in the test set. The two most common proton types",
+              "bbox": [
+                315.44000244140625,
+                520.52001953125,
+                555.4330444335938,
+                530.52001953125
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                527.300048828125
+              ]
+            }
+          ],
+          "text": "protons in the test set. The two most common proton types"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            531.0250244140625,
+            555.4559936523438,
+            541.7449951171875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "H",
+              "bbox": [
+                315.44000244140625,
+                531.7449951171875,
+                322.9200134277344,
+                541.7449951171875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                538.5250244140625
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                322.9200134277344,
+                531.0250244140625,
+                329.77001953125,
+                541.0250244140625
+              ],
+              "size": 10.0,
+              "font": "STIXGeneral-Regular",
+              "flags": 4,
+              "origin": [
+                322.9200134277344,
+                538.5250244140625
+              ]
+            },
+            {
+              "text": "C(sp3) and H",
+              "bbox": [
+                329.77001953125,
+                531.7449951171875,
+                387.2650146484375,
+                541.7449951171875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                329.77001953125,
+                538.5250244140625
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                387.2650146484375,
+                531.0250244140625,
+                394.1150207519531,
+                541.0250244140625
+              ],
+              "size": 10.0,
+              "font": "STIXGeneral-Regular",
+              "flags": 4,
+              "origin": [
+                387.2650146484375,
+                538.5250244140625
+              ]
+            },
+            {
+              "text": "C(aromatic), making up 90% of the test",
+              "bbox": [
+                394.1150207519531,
+                531.7449951171875,
+                555.4559936523438,
+                541.7449951171875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                394.1150207519531,
+                538.5250244140625
+              ]
+            }
+          ],
+          "text": "H−C(sp3) and H−C(aromatic), making up 90% of the test"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            542.9710083007812,
+            555.4300537109375,
+            552.9710083007812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "set, yielded chemical shift RMSEs below 0.5 ppm. All other",
+              "bbox": [
+                315.44000244140625,
+                542.9710083007812,
+                555.4300537109375,
+                552.9710083007812
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                549.7510375976562
+              ]
+            }
+          ],
+          "text": "set, yielded chemical shift RMSEs below 0.5 ppm. All other"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            554.196044921875,
+            555.4569702148438,
+            564.196044921875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "proton types displayed chemical shift RMSEs below 0.9 ppm,",
+              "bbox": [
+                315.44000244140625,
+                554.196044921875,
+                555.4569702148438,
+                564.196044921875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                560.97607421875
+              ]
+            }
+          ],
+          "text": "proton types displayed chemical shift RMSEs below 0.9 ppm,"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            565.47802734375,
+            555.4290161132812,
+            575.47802734375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "with the exception of alkyne protons, for which the RMSE was",
+              "bbox": [
+                315.44000244140625,
+                565.47802734375,
+                555.4290161132812,
+                575.47802734375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                572.258056640625
+              ]
+            }
+          ],
+          "text": "with the exception of alkyne protons, for which the RMSE was"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            576.7030029296875,
+            555.4330444335938,
+            586.7030029296875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "found to be 5.3 ppm. Such a high error is explained by the",
+              "bbox": [
+                315.44000244140625,
+                576.7030029296875,
+                555.4330444335938,
+                586.7030029296875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                583.4830322265625
+              ]
+            }
+          ],
+          "text": "found to be 5.3 ppm. Such a high error is explained by the"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            587.927978515625,
+            555.4719848632812,
+            597.927978515625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "presence of only two alkyne protons identified in the final",
+              "bbox": [
+                315.44000244140625,
+                587.927978515625,
+                555.4719848632812,
+                597.927978515625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                594.7080078125
+              ]
+            }
+          ],
+          "text": "presence of only two alkyne protons identified in the final"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            599.1530151367188,
+            555.4550170898438,
+            609.1530151367188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "training data. Interestingly, we find that protons attached to",
+              "bbox": [
+                315.44000244140625,
+                599.1530151367188,
+                555.4550170898438,
+                609.1530151367188
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                605.9330444335938
+              ]
+            }
+          ],
+          "text": "training data. Interestingly, we find that protons attached to"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            610.4349975585938,
+            555.4550170898438,
+            620.4349975585938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "nitrogens in charged groups display a lower error compared to",
+              "bbox": [
+                315.44000244140625,
+                610.4349975585938,
+                555.4550170898438,
+                620.4349975585938
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                617.2150268554688
+              ]
+            }
+          ],
+          "text": "nitrogens in charged groups display a lower error compared to"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            621.6600341796875,
+            555.4550170898438,
+            631.6600341796875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "their neutral counterparts. Molecular salts were found to",
+              "bbox": [
+                315.44000244140625,
+                621.6600341796875,
+                555.4550170898438,
+                631.6600341796875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                628.4400634765625
+              ]
+            }
+          ],
+          "text": "their neutral counterparts. Molecular salts were found to"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            632.885009765625,
+            555.4409790039062,
+            642.885009765625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "display comparable shift RMSEs to neutral compounds. H-",
+              "bbox": [
+                315.44000244140625,
+                632.885009765625,
+                555.4409790039062,
+                642.885009765625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                639.6650390625
+              ]
+            }
+          ],
+          "text": "display comparable shift RMSEs to neutral compounds. H-"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            644.1099853515625,
+            553.3590087890625,
+            654.1099853515625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "bonded protons yielded a chemical shift RMSE of 0.79 ppm.",
+              "bbox": [
+                315.44000244140625,
+                644.1099853515625,
+                553.3590087890625,
+                654.1099853515625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                650.8900146484375
+              ]
+            }
+          ],
+          "text": "bonded protons yielded a chemical shift RMSE of 0.79 ppm."
+        },
+        {
+          "bbox": [
+            325.4740295410156,
+            654.5590209960938,
+            555.4530639648438,
+            665.2789916992188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Experimental Benchmark Set and Polymorphs.",
+              "bbox": [
+                325.4740295410156,
+                654.5590209960938,
+                537.4329833984375,
+                664.5590209960938
+              ],
+              "size": 10.0,
+              "font": "MyriadPro-Semibold",
+              "flags": 20,
+              "origin": [
+                325.4740295410156,
+                662.0590209960938
+              ]
+            },
+            {
+              "text": " We",
+              "bbox": [
+                537.4329833984375,
+                655.2789916992188,
+                555.4530639648438,
+                665.2789916992188
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                537.4329833984375,
+                662.0590209960938
+              ]
+            }
+          ],
+          "text": "Experimental Benchmark Set and Polymorphs. We"
+        },
+        {
+          "bbox": [
+            315.4400329589844,
+            666.5040283203125,
+            555.4410400390625,
+            676.5040283203125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "evaluate the accuracy of the model with respect to",
+              "bbox": [
+                315.4400329589844,
+                666.5040283203125,
+                555.4410400390625,
+                676.5040283203125
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4400329589844,
+                673.2840576171875
+              ]
+            }
+          ],
+          "text": "evaluate the accuracy of the model with respect to"
+        },
+        {
+          "bbox": [
+            315.4400634765625,
+            676.0564575195312,
+            555.4710083007812,
+            687.72998046875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "experimental",
+              "bbox": [
+                315.4400634765625,
+                677.72900390625,
+                364.3900451660156,
+                687.72900390625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4400634765625,
+                684.509033203125
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                364.3900451660156,
+                676.0564575195312,
+                368.04998779296875,
+                686.6663818359375
+              ],
+              "size": 6.699900150299072,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                364.3900451660156,
+                684.509033203125
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                368.04998779296875,
+                676.0564575195312,
+                371.2391357421875,
+                682.75634765625
+              ],
+              "size": 6.699900150299072,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                368.04998779296875,
+                680.5989990234375
+              ]
+            },
+            {
+              "text": "H chemical shifts using a benchmark set of 13",
+              "bbox": [
+                371.2250061035156,
+                677.72998046875,
+                555.4710083007812,
+                687.72998046875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                371.2250061035156,
+                684.510009765625
+              ]
+            }
+          ],
+          "text": "experimental 1H chemical shifts using a benchmark set of 13"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            688.9549560546875,
+            555.4439697265625,
+            698.9549560546875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "molecular crystals made up of cocaine, form 4 of AZD8329,",
+              "bbox": [
+                315.44000244140625,
+                688.9549560546875,
+                555.4439697265625,
+                698.9549560546875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                695.7349853515625
+              ]
+            }
+          ],
+          "text": "molecular crystals made up of cocaine, form 4 of AZD8329,"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            700.2359619140625,
+            555.4500122070312,
+            710.2359619140625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "theophylline, uracil, naproxen, the co-crystal of 3,5-dimethy-",
+              "bbox": [
+                315.44000244140625,
+                700.2359619140625,
+                555.4500122070312,
+                710.2359619140625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                707.0159912109375
+              ]
+            }
+          ],
+          "text": "theophylline, uracil, naproxen, the co-crystal of 3,5-dimethy-"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            711.4619750976562,
+            555.4609985351562,
+            721.4619750976562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "limidazole, 4,5-dimethylimidazole, AZD5718, furosemide,",
+              "bbox": [
+                315.44000244140625,
+                711.4619750976562,
+                555.4609985351562,
+                721.4619750976562
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                718.2420043945312
+              ]
+            }
+          ],
+          "text": "limidazole, 4,5-dimethylimidazole, AZD5718, furosemide,"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            722.68701171875,
+            555.4519653320312,
+            732.68701171875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "flutamide, the co-crystal of indomethacin and nicotinamide,",
+              "bbox": [
+                315.44000244140625,
+                722.68701171875,
+                555.4519653320312,
+                732.68701171875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                729.467041015625
+              ]
+            }
+          ],
+          "text": "flutamide, the co-crystal of indomethacin and nicotinamide,"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            733.9119873046875,
+            555.4719848632812,
+            743.9119873046875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "flufenamic acid, the potassium salt of penicillin G, and",
+              "bbox": [
+                315.44000244140625,
+                733.9119873046875,
+                555.4719848632812,
+                743.9119873046875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                740.6920166015625
+              ]
+            }
+          ],
+          "text": "flufenamic acid, the potassium salt of penicillin G, and"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            740.7162475585938,
+            555.4340209960938,
+            755.195068359375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "phenylphosphonic acid.",
+              "bbox": [
+                315.44000244140625,
+                745.1939697265625,
+                407.7170104980469,
+                755.1939697265625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                751.9739990234375
+              ]
+            },
+            {
+              "text": "14",
+              "bbox": [
+                407.6789855957031,
+                742.976806640625,
+                414.8188781738281,
+                749.6427001953125
+              ],
+              "size": 7.070613861083984,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                407.6789855957031,
+                747.4962768554688
+              ]
+            },
+            {
+              "text": ",",
+              "bbox": [
+                414.8188781738281,
+                742.976806640625,
+                416.3488464355469,
+                749.6427001953125
+              ],
+              "size": 7.070613861083984,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                414.8188781738281,
+                747.4962768554688
+              ]
+            },
+            {
+              "text": "26",
+              "bbox": [
+                416.348876953125,
+                742.976806640625,
+                423.48876953125,
+                749.6427001953125
+              ],
+              "size": 7.070613861083984,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                416.348876953125,
+                747.4962768554688
+              ]
+            },
+            {
+              "text": ",",
+              "bbox": [
+                423.48876953125,
+                742.976806640625,
+                425.01873779296875,
+                749.6427001953125
+              ],
+              "size": 7.070613861083984,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                423.48876953125,
+                747.4962768554688
+              ]
+            },
+            {
+              "text": "36",
+              "bbox": [
+                425.0187683105469,
+                742.976806640625,
+                432.1586608886719,
+                749.6427001953125
+              ],
+              "size": 7.070613861083984,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                425.0187683105469,
+                747.4962768554688
+              ]
+            },
+            {
+              "text": ",",
+              "bbox": [
+                432.1586608886719,
+                742.976806640625,
+                433.6886291503906,
+                749.6427001953125
+              ],
+              "size": 7.070613861083984,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                432.1586608886719,
+                747.4962768554688
+              ]
+            },
+            {
+              "text": "62",
+              "bbox": [
+                433.6886291503906,
+                742.976806640625,
+                440.82855224609375,
+                749.6427001953125
+              ],
+              "size": 7.070613861083984,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                433.6886291503906,
+                747.4962768554688
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                440.82855224609375,
+                742.496826171875,
+                445.9659729003906,
+                749.1627807617188
+              ],
+              "size": 7.070613861083984,
+              "font": "STIXGeneral-Regular",
+              "flags": 5,
+              "origin": [
+                440.82855224609375,
+                747.4962768554688
+              ]
+            },
+            {
+              "text": "65",
+              "bbox": [
+                445.9659729003906,
+                742.976806640625,
+                453.1058654785156,
+                749.6427001953125
+              ],
+              "size": 7.070613861083984,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                445.9659729003906,
+                747.4962768554688
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                453.1058654785156,
+                740.7162475585938,
+                457.7950134277344,
+                755.195068359375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                453.1058654785156,
+                747.4962768554688
+              ]
+            },
+            {
+              "text": "Figure 5",
+              "bbox": [
+                457.7950134277344,
+                745.195068359375,
+                491.5810241699219,
+                755.195068359375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                457.7950134277344,
+                751.97509765625
+              ]
+            },
+            {
+              "text": "A compares the",
+              "bbox": [
+                491.5810241699219,
+                745.195068359375,
+                555.4340209960938,
+                755.195068359375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                491.5810241699219,
+                751.97509765625
+              ]
+            }
+          ],
+          "text": "phenylphosphonic acid.14,26,36,62−65 Figure 5A compares the"
+        }
+      ],
+      "raw_text": "Figure 4 shows the prediction error for different types of\nprotons in the test set. The two most common proton types\nH−C(sp3) and H−C(aromatic), making up 90% of the test\nset, yielded chemical shift RMSEs below 0.5 ppm. All other\nproton types displayed chemical shift RMSEs below 0.9 ppm,\nwith the exception of alkyne protons, for which the RMSE was\nfound to be 5.3 ppm. Such a high error is explained by the\npresence of only two alkyne protons identified in the final\ntraining data. Interestingly, we find that protons attached to\nnitrogens in charged groups display a lower error compared to\ntheir neutral counterparts. Molecular salts were found to\ndisplay comparable shift RMSEs to neutral compounds. H-\nbonded protons yielded a chemical shift RMSE of 0.79 ppm.\nExperimental Benchmark Set and Polymorphs. We\nevaluate the accuracy of the model with respect to\nexperimental 1H chemical shifts using a benchmark set of 13\nmolecular crystals made up of cocaine, form 4 of AZD8329,\ntheophylline, uracil, naproxen, the co-crystal of 3,5-dimethy-\nlimidazole, 4,5-dimethylimidazole, AZD5718, furosemide,\nflutamide, the co-crystal of indomethacin and nicotinamide,\nflufenamic acid, the potassium salt of penicillin G, and\nphenylphosphonic acid.14,26,36,62−65 Figure 5A compares the"
+    },
+    {
+      "source_block_index": 4,
+      "bbox": [
+        51.477081298828125,
+        423.3197937011719,
+        555.481689453125,
+        463.8114013671875
+      ],
+      "lines": [
+        {
+          "bbox": [
+            51.47710037231445,
+            423.3197937011719,
+            555.481689453125,
+            433.8210144042969
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Figure 2.",
+              "bbox": [
+                51.47710037231445,
+                424.8210144042969,
+                84.21189880371094,
+                433.8210144042969
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Smbd",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                430.9230041503906
+              ]
+            },
+            {
+              "text": " (A) Comparison of DFT-computed",
+              "bbox": [
+                84.21189880371094,
+                424.8210144042969,
+                212.17030334472656,
+                433.8210144042969
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                84.21189880371094,
+                430.9230041503906
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                212.17030334472656,
+                423.3197937011719,
+                215.14999389648438,
+                432.8645935058594
+              ],
+              "size": 6.029799938201904,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                212.17030334472656,
+                430.9230041503906
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                215.14999389648438,
+                423.3197937011719,
+                218.02017211914062,
+                429.3495788574219
+              ],
+              "size": 6.029799938201904,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                215.14999389648438,
+                427.4079895019531
+              ]
+            },
+            {
+              "text": "H shieldings and ShiftML2 predictions on the test set. (B) Histogram of the of prediction error",
+              "bbox": [
+                218.04100036621094,
+                424.8210144042969,
+                555.481689453125,
+                433.8210144042969
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                218.04100036621094,
+                430.9230041503906
+              ]
+            }
+          ],
+          "text": "Figure 2. (A) Comparison of DFT-computed 1H shieldings and ShiftML2 predictions on the test set. (B) Histogram of the of prediction error"
+        },
+        {
+          "bbox": [
+            51.47804260253906,
+            433.35479736328125,
+            555.4800415039062,
+            443.85601806640625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "between ShiftML2 predictions and DFT-computed shieldings for",
+              "bbox": [
+                51.47804260253906,
+                434.8551025390625,
+                276.1018371582031,
+                443.8551025390625
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47804260253906,
+                440.95709228515625
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                276.1018371582031,
+                433.35479736328125,
+                278.5320129394531,
+                442.898681640625
+              ],
+              "size": 6.029799938201904,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                276.1018371582031,
+                440.95709228515625
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                278.5320129394531,
+                433.35479736328125,
+                281.4021911621094,
+                439.38458251953125
+              ],
+              "size": 6.029799938201904,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                278.5320129394531,
+                437.4429931640625
+              ]
+            },
+            {
+              "text": "H environments. Comparison of",
+              "bbox": [
+                281.42401123046875,
+                434.85601806640625,
+                393.4884033203125,
+                443.85601806640625
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                281.42401123046875,
+                440.9580078125
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                393.4884033203125,
+                433.35479736328125,
+                395.9429931640625,
+                442.89959716796875
+              ],
+              "size": 6.029799938201904,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                393.4884033203125,
+                440.9580078125
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                395.9429931640625,
+                433.35479736328125,
+                398.81317138671875,
+                439.38458251953125
+              ],
+              "size": 6.029799938201904,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                395.9429931640625,
+                437.4429931640625
+              ]
+            },
+            {
+              "text": "H (C) chemical shift RMSE and (D) average",
+              "bbox": [
+                398.8349914550781,
+                434.85601806640625,
+                555.4800415039062,
+                443.85601806640625
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                398.8349914550781,
+                440.9580078125
+              ]
+            }
+          ],
+          "text": "between ShiftML2 predictions and DFT-computed shieldings for 1H environments. Comparison of 1H (C) chemical shift RMSE and (D) average"
+        },
+        {
+          "bbox": [
+            51.478179931640625,
+            443.3327941894531,
+            555.4609375,
+            453.8340148925781
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "prediction uncertainties on test structures containing (blue) or lacking (red) a given element. Comparison of DFT-computed",
+              "bbox": [
+                51.478179931640625,
+                444.8334045410156,
+                490.7591552734375,
+                453.8334045410156
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.478179931640625,
+                450.9353942871094
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                490.7591552734375,
+                443.3327941894531,
+                493.6820068359375,
+                452.8769836425781
+              ],
+              "size": 6.029799938201904,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                490.7591552734375,
+                450.9353942871094
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                493.6820068359375,
+                443.3327941894531,
+                496.55218505859375,
+                449.3625793457031
+              ],
+              "size": 6.029799938201904,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                493.6820068359375,
+                447.4209899902344
+              ]
+            },
+            {
+              "text": "H shieldings and",
+              "bbox": [
+                496.572998046875,
+                444.8340148925781,
+                555.4609375,
+                453.8340148925781
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                496.572998046875,
+                450.9360046386719
+              ]
+            }
+          ],
+          "text": "prediction uncertainties on test structures containing (blue) or lacking (red) a given element. Comparison of DFT-computed 1H shieldings and"
+        },
+        {
+          "bbox": [
+            51.477081298828125,
+            454.8114013671875,
+            510.47174072265625,
+            463.8114013671875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "ShiftML2 predictions on (E) relaxed and (F) MD structures in the test set. Black lines in (A, E, and F) show perfect correlations.",
+              "bbox": [
+                51.477081298828125,
+                454.8114013671875,
+                510.47174072265625,
+                463.8114013671875
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.477081298828125,
+                460.91339111328125
+              ]
+            }
+          ],
+          "text": "ShiftML2 predictions on (E) relaxed and (F) MD structures in the test set. Black lines in (A, E, and F) show perfect correlations."
+        }
+      ],
+      "raw_text": "Figure 2. (A) Comparison of DFT-computed 1H shieldings and ShiftML2 predictions on the test set. (B) Histogram of the of prediction error\nbetween ShiftML2 predictions and DFT-computed shieldings for 1H environments. Comparison of 1H (C) chemical shift RMSE and (D) average\nprediction uncertainties on test structures containing (blue) or lacking (red) a given element. Comparison of DFT-computed 1H shieldings and\nShiftML2 predictions on (E) relaxed and (F) MD structures in the test set. Black lines in (A, E, and F) show perfect correlations."
+    },
+    {
+      "source_block_index": 5,
+      "bbox": [
+        51.47710037231445,
+        39.4420166015625,
+        548.4713134765625,
+        49.4420166015625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            51.47710037231445,
+            39.4420166015625,
+            210.37010192871094,
+            49.4420166015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "The Journal of Physical Chemistry C",
+              "bbox": [
+                51.47710037231445,
+                39.4420166015625,
+                210.37010192871094,
+                49.4420166015625
+              ],
+              "size": 10.0,
+              "font": "MyriadPro-Semibold",
+              "flags": 20,
+              "origin": [
+                51.47710037231445,
+                46.9420166015625
+              ]
+            }
+          ],
+          "text": "The Journal of Physical Chemistry C"
+        },
+        {
+          "bbox": [
+            333.2980041503906,
+            40.94209289550781,
+            396.9692077636719,
+            48.94198989868164
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "pubs.acs.org/JPCC",
+              "bbox": [
+                333.2980041503906,
+                40.94209289550781,
+                396.9692077636719,
+                48.94198989868164
+              ],
+              "size": 7.999899864196777,
+              "font": "MyriadPro-Semibold",
+              "flags": 20,
+              "origin": [
+                333.2980041503906,
+                46.9420166015625
+              ]
+            }
+          ],
+          "text": "pubs.acs.org/JPCC"
+        },
+        {
+          "bbox": [
+            526.9595947265625,
+            40.94209289550781,
+            548.4713134765625,
+            48.94198989868164
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Article",
+              "bbox": [
+                526.9595947265625,
+                40.94209289550781,
+                548.4713134765625,
+                48.94198989868164
+              ],
+              "size": 7.999899864196777,
+              "font": "MyriadPro-Regular",
+              "flags": 4,
+              "origin": [
+                526.9595947265625,
+                46.9420166015625
+              ]
+            }
+          ],
+          "text": "Article"
+        }
+      ],
+      "raw_text": "The Journal of Physical Chemistry C\npubs.acs.org/JPCC\nArticle"
+    },
+    {
+      "source_block_index": 6,
+      "bbox": [
+        293.385986328125,
+        764.7186889648438,
+        555.442626953125,
+        778.3626098632812
+      ],
+      "lines": [
+        {
+          "bbox": [
+            453.37298583984375,
+            765.8436279296875,
+            555.427001953125,
+            771.8436279296875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "https://doi.org/10.1021/acs.jpcc.2c03854",
+              "bbox": [
+                453.37298583984375,
+                765.8436279296875,
+                555.427001953125,
+                771.8436279296875
+              ],
+              "size": 6.0,
+              "font": "MyriadPro-Regular",
+              "flags": 4,
+              "origin": [
+                453.37298583984375,
+                770.3436279296875
+              ]
+            }
+          ],
+          "text": "https://doi.org/10.1021/acs.jpcc.2c03854"
+        },
+        {
+          "bbox": [
+            449.9715881347656,
+            772.3626098632812,
+            555.442626953125,
+            778.3626098632812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "J. Phys. Chem. C",
+              "bbox": [
+                449.9715881347656,
+                772.3626098632812,
+                490.5477600097656,
+                778.3626098632812
+              ],
+              "size": 6.0,
+              "font": "MyriadPro-It",
+              "flags": 6,
+              "origin": [
+                449.9715881347656,
+                776.8626098632812
+              ]
+            },
+            {
+              "text": " 2022, 126, 16710",
+              "bbox": [
+                490.5477600097656,
+                772.3626098632812,
+                535.942626953125,
+                778.3626098632812
+              ],
+              "size": 6.0,
+              "font": "MyriadPro-Regular",
+              "flags": 4,
+              "origin": [
+                490.5477600097656,
+                776.8626098632812
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                535.942626953125,
+                772.3626098632812,
+                540.0526123046875,
+                778.3626098632812
+              ],
+              "size": 6.0,
+              "font": "STIXGeneral-Regular",
+              "flags": 4,
+              "origin": [
+                535.942626953125,
+                776.8626098632812
+              ]
+            },
+            {
+              "text": "16720",
+              "bbox": [
+                540.0526123046875,
+                772.3626098632812,
+                555.442626953125,
+                778.3626098632812
+              ],
+              "size": 6.0,
+              "font": "MyriadPro-Regular",
+              "flags": 4,
+              "origin": [
+                540.0526123046875,
+                776.8626098632812
+              ]
+            }
+          ],
+          "text": "J. Phys. Chem. C 2022, 126, 16710−16720"
+        },
+        {
+          "bbox": [
+            293.385986328125,
+            764.7186889648438,
+            313.4857177734375,
+            772.2186279296875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "16714",
+              "bbox": [
+                293.385986328125,
+                764.7186889648438,
+                313.4857177734375,
+                772.2186279296875
+              ],
+              "size": 7.499899864196777,
+              "font": "MyriadPro-Semibold",
+              "flags": 20,
+              "origin": [
+                293.385986328125,
+                770.3436279296875
+              ]
+            }
+          ],
+          "text": "16714"
+        }
+      ],
+      "raw_text": "https://doi.org/10.1021/acs.jpcc.2c03854\nJ. Phys. Chem. C 2022, 126, 16710−16720\n16714"
+    }
+  ]
+}

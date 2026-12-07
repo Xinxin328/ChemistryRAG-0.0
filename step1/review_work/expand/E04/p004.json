@@ -1,0 +1,648 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b001-b020 bbox 在 x=54.0-299.1，右栏 b021-b041 在 x=317.0-562.2；两栏均自 y≈54 排至页底约 y=725。b021（x=373.9-505.2、y=55.0-64.0）是右栏顶部的小节标题。公式片段横向分布在栏内中部：b002/b003 占 x=54.0-302.9、y=163.7-188.0；b015-b019 占 x=81.9-299.1、y=434.9-466.1；b032-b040 占 x=354.4-562.1、y=443.1-494.8，字形碎片左右错落。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "页面无印刷页码；纯双栏正文，含 8 个独立公式 (4)—(11)，均被拆成多个片段 segment。",
+   "b001 以 'weight to all the sub-ensembles' 开头，续接 p003 b017 页底 'assign the same 1/N{λ}'，属跨页续句。",
+   "公式片段 ro 与 bbox 横向顺序多处不一致：如 b010（ro=8）排在 b009（ro=9）之前、b018（ro=15）排在 b017（ro=16）之前。",
+   "公式 (11) 含大型括号碎片 b033/b034/b039，其 text 为空或仅换行，括号字形完全未捕获。",
+   "b004 开头混入公式编号 '(4)'，其后接正文 'where ∆uλ(x) = ...'；b004 未作 formula 处理，按正文判。",
+   "b041 止于 'Once these are chosen, the only'，句子在页底未完，续至 p005。",
+   "本页无图、无表。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (4)",
+    "segments": [
+     "doc_13b0ef8e9a95:p004:b002",
+     "doc_13b0ef8e9a95:p004:b003"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "Pλ(x) 展开式被拆成两行；编号 (4) 落在 b004 段首，未计入本式片段。"
+   },
+   {
+    "label": "Eq. (5)",
+    "segments": [
+     "doc_13b0ef8e9a95:p004:b005",
+     "doc_13b0ef8e9a95:p004:b006"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "∆F(λ) 的定义与编号 (5)，拆成两段。"
+   },
+   {
+    "label": "Eq. (6)",
+    "segments": [
+     "doc_13b0ef8e9a95:p004:b008",
+     "doc_13b0ef8e9a95:p004:b009",
+     "doc_13b0ef8e9a95:p004:b010"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "展开目标分布，求和号被解码成 'X'（b009）。"
+   },
+   {
+    "label": "Eq. (7)",
+    "segments": [
+     "doc_13b0ef8e9a95:p004:b012",
+     "doc_13b0ef8e9a95:p004:b013"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "v(x) = −log[ptg(x)/P0(x)]，拆两段，编号 (7) 在 b013。"
+   },
+   {
+    "label": "Eq. (8)",
+    "segments": [
+     "doc_13b0ef8e9a95:p004:b015",
+     "doc_13b0ef8e9a95:p004:b016",
+     "doc_13b0ef8e9a95:p004:b017",
+     "doc_13b0ef8e9a95:p004:b018",
+     "doc_13b0ef8e9a95:p004:b019"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "偏置势 v(x) 的分式、求和号（b017 为 'X'）与编号 (8)，拆五段。"
+   },
+   {
+    "label": "Eq. (9)",
+    "segments": [
+     "doc_13b0ef8e9a95:p004:b023",
+     "doc_13b0ef8e9a95:p004:b024"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "重加权下 ∆F(λ) 的集合平均式与编号 (9)。"
+   },
+   {
+    "label": "Eq. (10)",
+    "segments": [
+     "doc_13b0ef8e9a95:p004:b026",
+     "doc_13b0ef8e9a95:p004:b027",
+     "doc_13b0ef8e9a95:p004:b028",
+     "doc_13b0ef8e9a95:p004:b029",
+     "doc_13b0ef8e9a95:p004:b030"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "迭代偏置 vn(x) 式，求和号被解码成 'X'（b028），拆五段。"
+   },
+   {
+    "label": "Eq. (11)",
+    "segments": [
+     "doc_13b0ef8e9a95:p004:b032",
+     "doc_13b0ef8e9a95:p004:b033",
+     "doc_13b0ef8e9a95:p004:b034",
+     "doc_13b0ef8e9a95:p004:b035",
+     "doc_13b0ef8e9a95:p004:b036",
+     "doc_13b0ef8e9a95:p004:b037",
+     "doc_13b0ef8e9a95:p004:b038",
+     "doc_13b0ef8e9a95:p004:b039",
+     "doc_13b0ef8e9a95:p004:b040"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "text_missing"
+    ],
+    "note": "∆Fn(λ) 的双重求和式，含大括号碎片 b033/b034/b039，括号字形未捕获（text 为空），拆九段。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p004:b002",
+     "doc_13b0ef8e9a95:p004:b003",
+     "doc_13b0ef8e9a95:p004:b005",
+     "doc_13b0ef8e9a95:p004:b006",
+     "doc_13b0ef8e9a95:p004:b008",
+     "doc_13b0ef8e9a95:p004:b009",
+     "doc_13b0ef8e9a95:p004:b010",
+     "doc_13b0ef8e9a95:p004:b012",
+     "doc_13b0ef8e9a95:p004:b013",
+     "doc_13b0ef8e9a95:p004:b015",
+     "doc_13b0ef8e9a95:p004:b016",
+     "doc_13b0ef8e9a95:p004:b017",
+     "doc_13b0ef8e9a95:p004:b018",
+     "doc_13b0ef8e9a95:p004:b019",
+     "doc_13b0ef8e9a95:p004:b023",
+     "doc_13b0ef8e9a95:p004:b024",
+     "doc_13b0ef8e9a95:p004:b026",
+     "doc_13b0ef8e9a95:p004:b027",
+     "doc_13b0ef8e9a95:p004:b028",
+     "doc_13b0ef8e9a95:p004:b029",
+     "doc_13b0ef8e9a95:p004:b030",
+     "doc_13b0ef8e9a95:p004:b032",
+     "doc_13b0ef8e9a95:p004:b033",
+     "doc_13b0ef8e9a95:p004:b034",
+     "doc_13b0ef8e9a95:p004:b035",
+     "doc_13b0ef8e9a95:p004:b036",
+     "doc_13b0ef8e9a95:p004:b037",
+     "doc_13b0ef8e9a95:p004:b038",
+     "doc_13b0ef8e9a95:p004:b039",
+     "doc_13b0ef8e9a95:p004:b040"
+    ],
+    "finding": "8 个公式的 30 个片段全部被解析为 body_candidate，应为 formula；其中求和号多处丢失为 'X'，公式 (11) 的括号字形完全缺失。"
+   },
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p004:b021"
+    ],
+    "finding": "小节标题 'A. Iterative OPES Scheme' 被解析为 body_candidate，应为 heading。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏上段逐字含 'weight to all the sub-ensembles'、'λ = 0'、'interval ∆λ'、'the OPES scheme'、'p{λ}(x)'；开头承接 p003 页底，行末连字符（impor-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (4) 上段 'Pλ(x) = P0(x) e−uλ(x)+u0(x) Z0'（bbox x=54.0-188.8、y=163.7-181.2），分式上下被拆开，公式不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (4) 下段 'Zλ / = P0(x) e−∆uλ(x)+∆F (λ) ,'（bbox x=177.7-302.9、y=166.3-188.0），与 b002 重叠错位，属公式片段，不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'where ∆uλ(x) = uλ(x) −u0(x) is the potential energy difference and'；减号为 U+2212，公式编号 '(4)' 混入本段开头（版面伪影），正文语义完整、无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (5) 上段 '∆F(λ) = −log Zλ'（bbox x=93.0-172.6、y=225.4-242.1），减号 U+2212 在文本中，但分式被拆开，不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (5) 下段 'Z0 / = −log⟨e−∆uλ⟩u0 , / (5)'（bbox x=161.4-299.1、y=230.3-249.8），编号 (5) 粘在段尾，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'dimensionless free energy difference from the reference system u0'、'ensemble average'、'⟨·⟩u0'、'expanded target'；行末连字符（refer-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (6) 左段 'p{λ}(x) = P0(x) / 1 / N{λ}'（bbox x=84.5-176.7、y=307.0-331.7），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (6) 的求和号被解码成单字母 'X'（bbox x=180.1-194.5、y=311.5-321.4），字形不可解析且公式不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (6) 右段 'λ / e−∆uλ(x)+∆F (λ) . / (6)'（bbox x=184.9-299.1、y=309.7-335.1），ro=8 却先于求和号 b009（ro=9），属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "段落逐字为 'In order to define the target bias, we first rewrite / Eq. (1) as'，bbox x=54.0-299.1、y=342.1-363.6 在左栏，句子完整、无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (7) 上段 'v(x) = −log ptg(x)'（bbox x=131.8-215.7、y=371.2-389.2），减号 U+2212 在文本中，公式分式被拆开，不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (7) 下段 'P0(x) . / (7)'（bbox x=190.1-299.1、y=379.2-396.8），与 b012 重叠，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'the adimensional bias needed to sample the expanded target p{λ}(x) is'；行末连字符（ex-、pan-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (8) 左段 'v(x) = −log'（bbox x=81.9-136.3、y=444.7-454.8），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (8) 的分式 '1 / N{λ}'（bbox x=138.1-168.1、y=434.9-462.8），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b017",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (8) 的求和号被解码成单字母 'X'（bbox x=171.4-185.8、y=442.5-452.5），ro=16 却排在 b018（ro=15）之后。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b018",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (8) 的求和体 'λ / e−∆uλ(x)+∆F (λ) / !'（bbox x=176.3-263.4、y=434.9-466.1），行尾孤立 '!'，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b019",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (8) 的收尾 ', / (8)'（bbox x=266.7-299.1、y=444.8-454.8），属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏末段逐字含 'parallel bias metadynamics[45]'、'expansion collective variables'、'Eq. (5)'、'Eq. (6)'、'Eq. (8)'、'∆uλ(x)'；'N{λ}' 下标压平，行末连字符（par-、expan-、straight-、reweight-）保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b021",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "小节标题文本为 'A. / Iterative OPES Scheme'（解析在序号后断行），bbox x=373.9-505.2、y=55.0-64.0 处于右栏顶部，ro=20。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏上段逐字含 '∆F(λ) defined in Eq. (5)'、'reference unbiased system u0[46]'、'⟨e−∆uλ⟩u0'、'overlap between P0 and e−∆uλ'、'biased ensemble'；行末连字符（aver-）保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b023",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (9) 上段 'e−∆F (λ) = ⟨e−∆uλ⟩u0 = ⟨e−∆uλ+v⟩u0+v'（bbox x=350.0-521.0、y=168.3-188.8），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b024",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (9) 的分母 '⟨ev⟩u0+v / , / (9)'（bbox x=471.1-562.1、y=176.4-194.6），与 b023 重叠，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏段落逐字含 'ensemble average ⟨·⟩u0+v is computed as a time average over a biased trajectory'、'∆F(λ)'、'u0(x) + vn(x)'、'on-the-fly reweighting'；行末连字符保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b026",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (10) 左段 'vn(x) = −log'（bbox x=332.5-391.9、y=337.5-348.4），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b027",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (10) 的分式 '1 / N{λ}'（bbox x=393.7-423.7、y=327.7-355.6），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b028",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (10) 的求和号被解码成单字母 'X'（bbox x=427.1-441.5、y=335.3-345.3），字形不可解析且公式不转写。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b029",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (10) 的求和体 'λ / e−∆uλ(x)+∆Fn(λ) / !'（bbox x=431.9-522.8、y=327.7-358.9），属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b030",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (10) 的收尾 '. / (10)'（bbox x=526.2-562.1、y=337.6-347.6），属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b031",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏段落逐字含 'The reweighted estimate ∆Fn(λ) is updated at every iteration step n'、'fixed short stride'、'the nth step'；行末连字符（it-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b032",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (11) 左段 '∆Fn(λ) = −log'（bbox x=354.4-423.5、y=464.0-474.9），属不转写的公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b033",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (11) 左侧大括号碎片，bbox x=425.3-434.1、y=445.2-455.2，text 为空，括号字形完全未捕获。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b034",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (11) 左侧多层括号碎片，bbox x=425.3-434.1、y=462.8-485.1，text 仅含换行符，无字符内容。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b035",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (11) 的求和限片段被解码成 'nP'（bbox x=437.2-447.8、y=443.1-459.9），符号字形不可解析，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b036",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (11) 的指数体 'k=1 / e−∆u(k) / λ +v(k) / k−1'（bbox x=435.3-506.0、y=445.9-468.5），分组错乱，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b037",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (11) 的第二行求和限片段被解码成 'nP'（bbox x=453.9-464.4、y=469.3-486.1），与 b038 重叠，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b038",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (11) 第二行 'k=1 / ev(k) / k−1'（bbox x=451.9-489.4、y=472.1-494.8），与 b037 交叠，属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b039",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (11) 右侧大括号碎片，bbox x=508.2-516.9、y=445.2-455.2，text 为空，括号字形未捕获。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b040",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (11) 的右侧收尾与编号 '  / , / (11)'（bbox x=508.2-562.1、y=462.8-485.1），属公式片段。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p004:b041",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏末段逐字含 '∆u(k) / λ / ≡∆uλ(xk)'、'v(k) / n / ≡ vn(xk)'、'integrated tempering sampling[30]'、'Eqs. (10) and (11)'、'Eq. (3)'；'xk' 上标压平，行末连字符（sam-、esti-、dif-）保留。"
+  }
+ ]
+}

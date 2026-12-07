@@ -1,0 +1,124 @@
+{
+ "page": {
+  "doc_id": "doc_b7cf3959b951",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_b7cf3959b951-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b008 图注 bbox 横跨 42.5–552.8、位于 y=188.7–216.9；其下 b000–b003 在左栏 x=42.5–292.0，b004–b007 在右栏 x=303.3–552.8，两栏下沿齐平于 y≈728。页顶 y≈49–188 无文本 segment。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页顶 y≈49–188 无文本 segment，为 Fig. 4 图像区；通栏图注 b008 后正文分两栏续排。",
+   "正文承接第 5 页 b001 末尾 'This is of key'，本页 b000 以 'importance particularly for probing the guest diffusion' 接续。",
+   "关键数值保留：'1.5 × 10−9 m2 s−1'、'5 × 10−9 to 5 × 10−8 m2 s−1'、'3.3 kJ mol−1'、'−7.5 kJ mol−1'、'−6.5 kJ mol−1'，指数负号与 ±/× 类符号未丢。",
+   "b003 中 'IRMOF-18 (3.09 kJ mol−1)61 Interestingly It falls' 引用号 61 与数值粘连、其后缺句点且 'It' 大写，属原排版/作者行文。",
+   "全页 fi/fl 连字丢失：'elds'、'nd'、'conrm'、'conrmation'、'rst'。",
+   "页面上未印出页码，printed_page 为 null。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_b7cf3959b951:p006:b008",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注文本完整：'Fig. 4 MLP-GCMC prediction. (a) Simulated H2 adsorption isotherms for Al-soc-MOF-1d ... at 77 K, ranging from 0.01 to 0.4 bar. (b) ... at 0.05 (left) and 0.4 bar (right)'，分项 (a)(b) 与数值齐全。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p006:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'importance particularly for probing the guest diffusion in MOFs' 承接第 5 页断句，'AIMD simulations' 逐字可读，块自身完整。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p006:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "二级标题 'MLP molecular dynamics/Monte Carlo predictions'，单行完整，位于左栏 b000 之下。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p006:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "扩散系数与活化能逐字保留：'Ds of H2 at 77 K is 1.5 × 10−9 m2 s−1'、'5 × 10−9 to 5 × 10−8 m2 s−1'、'3.3 kJ mol−1'、'IRMOF-1 (2.55 kJ mol−1)'、'IRMOF-8 (2.10 kJ mol−1)'，指数负号存在；fi 连字丢失（'eld molecular'）。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p006:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "数值逐字保留：'IRMOF-18 (3.09 kJ mol−1)'、'zeolite NaX (4.0 kJ mol−1)'、'Na+'、'0.01 bar to 0.4 bar'；引用号 61 与数值粘连（'mol−1)61 Interestingly'），fi 连字丢失（'specic'、'eld'）。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p006:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "压力与焓值逐字保留：'0.05 bar'、'0.4 bar'、'−7.5 kJ mol−1'、'In-soc-MOF (−6.5 kJ mol−1)56'、'Fig. S6†'，负号存在；fi 连字丢失（'nd'、'conrm'、'conrmation'）。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p006:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'as well as the DFT-derived binding energy (−7.1 kJ mol−1).' 单句完整，负号与单位逐字保留。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p006:b006",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "一级标题 'Conclusions'，bbox (303.3,515.6,382.2,529.6) 位于右栏、行高 14 pt 大于正文，单独成行。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p006:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "结论段数值逐字保留：'at temperature ranging from 10 K to 80 K'、'at 77 K'、'Al-OMS'；fi 连字丢失（'rst'、'elds'），两端对齐行空隙拆为 '/' token，块在页底 'small' 处续页。"
+  }
+ ]
+}

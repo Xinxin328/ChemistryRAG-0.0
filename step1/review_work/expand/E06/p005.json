@@ -1,0 +1,93 @@
+{
+ "page": {
+  "doc_id": "doc_2a0fe3065ac8",
+  "pdf_page": 5,
+  "image": "step1/corpus_v1/review_images/doc_2a0fe3065ac8-p005.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b003 (x 39.7-294.9, y 420.9-557.4) 与 b004 (x 306.1-561.3, y 420.8-558.1) 左右拼接为图 3 的通栏图注；其下左栏 b000 (y 573.7-742.7)、右栏 b001 (y 573.8-689.2) 与 b002 (y 701.8-742.7) 依次排列。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "页面上半部为图 3 图像区（无文本 segment），图注跨左右栏由 b003→b004 接续。",
+   "ro 顺序 b003(0) → b000(1) → b004(2) → b001(3)：图注后半 b004 被排到左栏正文之后，属页级阅读顺序异常。",
+   "b000 末句 'For the recommended hyperparameter settings, SO3KRATES' 跨栏接到右栏 b001 首句。",
+   "正文引用 '(Table 2)'，但本页无 Table 2 单元格 segment，tables.jsonl 为空。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": [
+     "doc_2a0fe3065ac8:p005:b004"
+    ],
+    "finding": "b004 是图 3 图注的后半（'coefficients αij which weight the value vectors...' 至 'filter vector wij.'），content_role 却标 body_candidate，应与 b003 同判 caption。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2a0fe3065ac8:p005:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "图注 'Fig. 3 | SO3KRATES architecture and building blocks. a The SO3KRATES transformer ... yields attention'，面板字母 a/b/c 与 'Z = {z1, …, zn}'、'T Euclidean transformer blocks' 逐字齐备；'R = f~r1, . . . ,~rng' 的花括号被替换为 f/g，保留 'aggre- gates' 行尾连字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏正文 'For the radial distribution functions (RDFs), we find consistent results ... (Table 2). For the recommended hyperparameter settings, SO3KRATES'；数值 '0.35 for salicylic acid'、'1.02 for naphthalene'、'192 atoms'、'T −1' 逐字齐备（减号为 U+2212），保留 'contra- dictory' 行尾连字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p005:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "图注后半 'coefficients αij which weight the value vectors ... d The interaction block ... e A pairwise difference vector ... filter vector wij.'，面板字母 d/e 齐备；'f Att / i'、'Y l / ij' 上下标扁平化，自身完整但 ro=2 排在 b000 之后。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p005:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏中段 'achieves energy and force accuracies, more than 50% better ... beyond molecular structures.'；'50%'、'one tenth'、'600K'、'Li3PO4'、'Supplementary Fig. 7' 逐字在文本中，引文号 'ref. 53' 正常、'Li3PO4' 下标扁平化。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p005:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "小标题 'Data efficiency, stability and extrapolation' 及其后正文 'Data efficiency and MD stability play an important role for the applicability of a MLFFs... which is a'，句尾在页末断开；bbox (306.1-561.3, y 701.8-742.7) 位于右栏底部。"
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 2,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p002.png",
+  "printed_page": 2,
+  "layout": "single_column",
+  "visual_anchor": "Bold 'INTRODUCTION' heading top left; three full-width paragraphs, the last running off the bottom of the page; page number 2 bottom centre",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Text is segmented one printed line per segment; each line matches the image.",
+   "Printed page number '2' has no segment.",
+   "Last segment b030 ends mid-sentence; continues on PDF p3."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p002-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p002-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p002-03.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p002:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Section heading 'INTRODUCTION' matches the bold heading."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'Density functional theory (DFT) ...' matches the image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line ends 'Ab-initio' as printed (hyphen is part of the term, not a line break)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Line '(AIMD) offers a way...' matches; ends 'com-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'puted at the DFT level...time-scale and' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'a few hundred atoms for a few hundred picoseconds' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'precluding investigation of phase transitions...large-scale' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Line 'molecular dynamics (MD) simulation...' matches; ends 'inter-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Citation range [1–4] verified at 300 dpi; line text matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Line 'larger length and time scales...' matches; ends 'accu-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'racy of ab-initio results...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'worst, deviating from the correct behavior...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'simulations, it would be desirable...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Paragraph end 'of classical interatomic force fields.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'In recent years, machine learning (ML)...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Line matches; ends 'algo-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Citations NN [5–12], MTP [13–15] verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Citations FLARE [16, 17], GAP [18–21], SNAP [22], SchNet [23–25], DeePMD [26–28] verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'All these machine learning potentials...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Paragraph end 'greatly reducing the computational cost compared to DFT.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'However, most machine learning models...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Line 'uncertainty for energy/force predictions...' matches; ends 'gener-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'ally selected from ab-initio calculations...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'reliability of the force fields...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'configurations in the molecular dynamics...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Citations [29, 30] and ANI [11, 31] verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'ensemble disagreement as an uncertainty measure...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'not guaranteed to yield reliable calibrated uncertainty...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'require tens of thousands of data...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b029",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'than analytical force fields. Bayesian models...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p002:b030",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'in atomistic simulations since they have...' matches; sentence continues on next page."
+  }
+ ]
+}

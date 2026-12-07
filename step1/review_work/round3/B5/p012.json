@@ -1,0 +1,445 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 12,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p012.png",
+  "printed_page": 12,
+  "layout": "two_column",
+  "visual_anchor": "Left column lower half holds five centred display equations (1)-(5) with stacked fractions; right column top has Eq. (6) STY = rMeOH x MW and Eq. (7) E_C with large round brackets; bold 'Data availability' heading near bottom of right column.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Seven display equations Eq.1-Eq.7; every fragment held as formula. Eq.3, Eq.4 and Eq.7 printed minus signs are stored as control character 0x02 (dump shows <0x02>); confirms round-2 C-01.",
+   "Eq.1 fraction slashes (A_C2H6 / n^in_C2H6 and A_i/n^in_in) are rendered as '=' in b004; LHS 'Fi =' is a separate block b003 placed after the RHS in ro.",
+   "Eq.7 split into b016 ('!' = large bracket glyph), b015 (fraction), b014 ('EC = 1' + 0x02), b017 (equation number); ro order b016, b015, b014, b017 does not follow the equation.",
+   "Round-2 C-02 confirmed: b003, b010, b012, b017 are unflagged formula fragments; b016 is also unflagged.",
+   "Headings 'Catalyst evaluation', 'Computational details', 'Data availability' are merged into the start of body segments b002, b019, b020.",
+   "Inline exponents with minus are kept in prose: 'gcat / −1' (b002, exponent on next line) and '0.037 Å–1' (b019, en dash for minus); m-ZrO2(−111) appears with U+2013.",
+   "Data availability (b020) continues on PDF 13; judged as body_text.",
+   "Running header/footer not segmented on this page."
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq.1",
+    "segments": [
+     "doc_f5e538c35463:p012:b003",
+     "doc_f5e538c35463:p012:b004"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "sign_or_symbol_lost"
+    ],
+    "note": "Response factor F_i. LHS split from RHS; both fraction slashes appear as '='; sub/superscripts flattened onto separate lines."
+   },
+   {
+    "label": "Eq.2",
+    "segments": [
+     "doc_f5e538c35463:p012:b006"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "n_i^out = A_i x F_i / A_C2H6 x n_C2H6^out; stacked layout flattened line by line. No sign lost."
+   },
+   {
+    "label": "Eq.3",
+    "segments": [
+     "doc_f5e538c35463:p012:b008"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "minus_sign_lost",
+     "math_glyph_unresolved"
+    ],
+    "note": "Conversion X_i; minus in numerator stored as 0x02."
+   },
+   {
+    "label": "Eq.4",
+    "segments": [
+     "doc_f5e538c35463:p012:b009"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "minus_sign_lost",
+     "math_glyph_unresolved"
+    ],
+    "note": "Selectivity S_i; minus in denominator stored as 0x02."
+   },
+   {
+    "label": "Eq.5",
+    "segments": [
+     "doc_f5e538c35463:p012:b010"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "r_MeOH = n_MeOH^out / m_cat; fraction bar lost in flattening; unflagged in pilot_v3."
+   },
+   {
+    "label": "Eq.6",
+    "segments": [
+     "doc_f5e538c35463:p012:b012"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "STY = rMeOH x MW; text readable but a display equation; unflagged in pilot_v3."
+   },
+   {
+    "label": "Eq.7",
+    "segments": [
+     "doc_f5e538c35463:p012:b016",
+     "doc_f5e538c35463:p012:b015",
+     "doc_f5e538c35463:p012:b014",
+     "doc_f5e538c35463:p012:b017"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "minus_sign_lost",
+     "math_glyph_unresolved"
+    ],
+    "note": "Carbon balance E_C; minus after 1 stored as 0x02; large bracket rendered as '!'; split into four blocks out of order; equation number orphaned in b017."
+   }
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p012-01.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p012-02.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p012-03.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p012-04.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p012-05.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p012-06.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p012-07.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p012-08.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p012-09.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p012-10.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p012-11.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "formula_text_loss",
+    "segments": [
+     "doc_f5e538c35463:p012:b008",
+     "doc_f5e538c35463:p012:b009",
+     "doc_f5e538c35463:p012:b014"
+    ],
+    "finding": "Confirms round-2 C-01: printed minus signs in Eq.3 numerator, Eq.4 denominator and Eq.7 (after '1') are stored as control character 0x02."
+   },
+   {
+    "kind": "formula_symbol_substitution",
+    "segments": [
+     "doc_f5e538c35463:p012:b004"
+    ],
+    "finding": "Eq.1: both fraction slashes in numerator and denominator are rendered as '='."
+   },
+   {
+    "kind": "unflagged_formula_fragment",
+    "segments": [
+     "doc_f5e538c35463:p012:b003",
+     "doc_f5e538c35463:p012:b010",
+     "doc_f5e538c35463:p012:b012",
+     "doc_f5e538c35463:p012:b016",
+     "doc_f5e538c35463:p012:b017"
+    ],
+    "finding": "Confirms round-2 C-02 and adds b016 ('!', the large bracket of Eq.7): formula fragments without any quality flag."
+   },
+   {
+    "kind": "heading_merged",
+    "segments": [
+     "doc_f5e538c35463:p012:b002",
+     "doc_f5e538c35463:p012:b019",
+     "doc_f5e538c35463:p012:b020"
+    ],
+    "finding": "Subheadings 'Catalyst evaluation', 'Computational details' and section heading 'Data availability' are glued to the first line of their body segments."
+   }
+  ],
+  "software_versions": [
+   {
+    "software": "Bruker OPUS",
+    "version": "8.2",
+    "segment_id": "doc_f5e538c35463:p012:b001",
+    "quote": "The raw data obtained with Bruker OPUS 8.2 software were processed"
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "code",
+    "pointer": "https://github.com/philpreikschas/operando-ir",
+    "segment_id": "doc_f5e538c35463:p012:b001"
+   },
+   {
+    "kind": "data",
+    "pointer": "Zenodo, entry 8309938, https://doi.org/10.5281/zenodo.8309938",
+    "segment_id": "doc_f5e538c35463:p012:b020"
+   },
+   {
+    "kind": "data",
+    "pointer": "ioChem-BD, https://iochem-bd.iciq.es/browse/review-collection/100/64621/fd52044500da8d298dc081fd",
+    "segment_id": "doc_f5e538c35463:p012:b020"
+   },
+   {
+    "kind": "supplement",
+    "pointer": "Supplementary Information (further data supporting the findings)",
+    "segment_id": "doc_f5e538c35463:p012:b020"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p012:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "DRIFTS cell continuation; verified ZnSe windows, Harrick Scientific, Praying Mantis, 'He (20 cm3' against crop."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Verified 60 min, 1.5 MPa, 573 K, 5 K min−1, 2 cm−1, 128 scans every 30 s, 40 vol%, 20 cm3 min−1, H2 16 / He 4 cm3 min−1, OPUS 8.2; GitHub URL split at a slash by a line break."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Catalyst evaluation paragraph; verified mcat = 0.1 g, 0.2-0.4 mm, 4 mm, 40 cm3 min−1, 5 MPa, 573 K, 24,000 cm3 h−1 gcat−1 (exponent split to next line, minus kept), 20 vol% C2H6, purity 3.5."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "sign_or_symbol_lost"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "RHS of Eq.1: the two fraction slashes printed in numerator and denominator appear as '='; stacked sub/superscripts flattened."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Left-hand side 'Fi =' of display Eq.1, split into its own block and placed after the RHS in ro."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Verified 'average of 5 points' and Eq. (2) reference; inline n_i^in and n_i^out flattened over line breaks but meaning recoverable; no control chars."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "Display Eq.2 (effluent molar flow); multiplication signs kept but fraction structure flattened."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Verified 'known flow of C2H6 at the reactor outlet', Xi, Si, rMeOH and 'Eqs. (3–5)' against crop; inline n_C2H6^out flattened."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "minus_sign_lost",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.3: printed minus between n_i^in and n_i^out is stored as control char 0x02."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "minus_sign_lost",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.4: printed minus in the denominator (n_CO2^in minus n_CO2^out) is stored as 0x02."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "Display Eq.5 r_MeOH = n_MeOH^out/m_cat; fraction flattened; unflagged in pilot_v3."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Verified '32.04 g mol−1' (minus kept), STY, rMeOH, MW, Eq. (6) against crop."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "Display Eq.6 'STY = rMeOH × MW (6)'; display equation, held per rule."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Two-line sentence 'The carbon balance was determined for each experiment according to Eq. (7):' matches crop."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'!' is the large opening bracket glyph of display Eq.7, split into its own block."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fraction part of Eq.7 (n_CO2^out + n_MeOH^out + n_CO^out over n_CO2^in); plus signs kept, structure flattened."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b014",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "minus_sign_lost",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'EC = 1' of Eq.7; printed minus after 1 is stored as control char 0x02."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b017",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "Orphan equation number (7) belonging to Eq.7."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'and was always within a 5% margin.' matches crop."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "author_text_quirk",
+    "glyph_map:–(U+2013)=−"
+   ],
+   "table_ref": null,
+   "basis": "Computational details; verified VASP, PBE, 500 eV, 0.037 Å−1 (en dash for minus), 700 eV, p(1 × 1)/p(2 × 2), p(4 × 4), 15 Å, Ueff 4.00 eV, ± 0.015 Å; m-ZrO2(−111) with en dash. 'Density function theory' printed so."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p012:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Data availability; verified Zenodo entry 8309938, doi 10.5281/zenodo.8309938, ioChem-BD URL .../100/64621/fd52044500da8d298dc081fd character by character; URLs split at line breaks; continues on p13."
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+torsions, ψ182 (from Phe182) and ϕ183 (from Gly183). As discussed
+below, this indicates that the magnitude of the torsional friction is
+sequence-dependent.
+This study presents a rigorous decomposition of the contribu-
+tions to the friction that occurs during a protein conformational
+change (within the pairwise approximation of the force ﬁeld). Our
+ﬁndings reveal that the torsional motions of the loop backbone resist
+the conformational change. In the context of protein folding, time-
+resolved ﬂuorescence anisotropy has been used to show that short-
+range backbone dihedrals cause the friction acting during conforma-
+tional transitions of intrinsically disordered proteins22. Furthermore,
+simulations of peptide and protein folding processes have shown that
+internal friction effects can be ascribed to torsional barriers19,41. In the
+case of the loop opening and closing motion in PTP1B, we have
+demonstrated that barrier crossing takes place under strong internal
+friction due to the accommodation of those torsions that are coupled
+to the conformational change. This coupling can be efﬁciently cap-
+tured as a time-dependent friction acting on a properly chosen reac-
+tion coordinate. It must be emphasized that while friction can account
+for a rate constant reduction roughly by a factor of 10, the barrier
+height remains the main factor controlling loop kinetics.
+Our proposed mechanism for the opening/closing conforma-
+tional change of a loop consists of two types of motions: diffusive
+displacement and activated torsional rearrangement. The torsional
+rearrangement occurs around a speciﬁc peptide group (Asp181-Phe182
+in the WPD-loop of PTP1B). The resistance of the rest of the loop to the
+conformational transition can be considered as a frictional force acting
+on the reaction coordinate. We now demonstrate that this picture is
+general and we show how it applies to other protein loops, ﬁrst for
+another member of the PTP family and then for a different type of
+enzymes.
+The YopH case
+A particularly interesting system is the YopH, another member of the
+PTP family that also contains a WPD-loop, like PTP1B. The WPD-loop of
+YopH also has a β-turn but composed in this case by residues Pro355-
+Asp356-Gln357-Thr358. Another difference between the two enzymes
+is that the catalytic aspartate of YopH (Asp356) forms a salt bridge with
+an arginine (Arg409) only in the closed state (apo form), whereas in the
+open state, Asp356 interacts with Ser289. The main difference in
+conformation between the loop backbones in the open and closed
+forms of the YopH loop is the rotation of the peptide group Asp356-
+Gln357 (see Supplementary Fig. 2). Interestingly, the experimental rate
+constant for loop opening in YopH is about two orders of magnitude
+larger than that of PTP1B25. As explained in the “Methods” section, we
+followed a similar computational protocol to that used in PTP1B to
+estimate the rate and equilibrium constants for the open/closed con-
+formational change of the WPD-loop in YopH. The values obtained for
+the rate and equilibrium constants for the loop change in YopH (see
+Table 1) are in very good agreement with the experimental
+observations.
+To understand the similarities and differences between the con-
+formational changes of the WPD-loop in PTP1B and YopH, we analyze
+the MFEP obtained for the latter in Fig. 5a. The picture obtained for the
+loop conformational change in YopH is very similar to that described
+for PTP1B: the process is a combination of a diffusive displacement of
+the loop and an activated rotation of the Asp356-Gln357 peptide group
+(see evolution of distances and torsional angles in Fig. 5b). After the
+free energy barrier, the open state valley presents a ﬁrst minimum
+corresponding to the formation of a transient salt-bridge interaction
+between residues Asp356 and Lys447, with an average Cγ-Nζ distance
+of 3.6 ± 0.3 Å. Once this interaction is broken, the system evolves
+towards a completely open structure. The free energy barrier in YopH
+is about 3 kcal·mol−1 smaller than in the case of PTP1B, which explains
+the observed increase in the rate constants. One contribution to the
+reduced activation free energy for loop opening in YopH with respect
+to PTP1B is the composition of the β-turn. The residue in the fourth
+position of this β-turn is bulkier in YopH than in the WPD-loop of PTP1B
+(Thr358 in YopH versus Gly183 in PTP1B). This results in a weaker
+hydrogen bond between the carbonyl group of the ﬁrst residue and the
+NH group of the fourth residue of the β-turn in the case of YopH, as
+seen in Supplementary Fig. 2. This difference may be the origin of the
+increased free energy barrier in PTP1B, because this intra-β-turn
+hydrogen bond must be broken at the TS (see Supplementary Fig. 7).
+The time-dependent friction acting on the reaction coordinate for
+the loop change is presented in Fig. 5c. The friction is smaller for YopH
+than in the case of PTP1B, but still corresponds to a caging regime
+where the initial friction is larger than the equilibrium reaction fre-
+quency (see Supplementary Table 6). The transmission coefﬁcient
+obtained for YopH is larger than for PTP1B: 0.24 versus 0.17, reﬂecting
+the smaller friction. This friction in YopH is also dominated by intra-
+molecular contributions to the force ﬁeld, and the role of inter-
+molecular interactions is negligible. The power spectra (Fig. 5d) shows
+that the reduced friction in YopH compared to PTP1B is due to the
+smaller contribution of backbone torsions in YopH, which dominate
+the friction at low frequencies below 50 cm−1, while in PTP1B backbone
+torsions were predominant already at 200 cm−1. The comparison of the
+Fourier transforms of the time evolution of the backbone torsions
+coupled to the reaction coordinate show that the lack of Phe and Gly at
+positions three and four of the β-turn explains the differences
+observed in the friction acting on both enzymes These observations
+suggest that the internal friction arising due to torsional relaxation is
+controlled by the local sequence composition, in agreement with a
+recent experimental study on the origin of friction in the folding of
+intrinsically disordered proteins43.
+Extension to other enzymatic systems
+Our picture of the protein-loop opening mechanism applies to a broad
+range of systems beyond the PTP family. Upon inspection of several
+X-ray structures of enzymes with loops in open and closed con-
+formations, we have observed that the torsional difference between
+the backbones in the two conformations is primarily due to a local
+rotation around a single peptide group. In the case of Triosephosphate
+Isomerase, the open and closed forms of loop 644,45 differ in the
+orientation of the carbonyl and amide groups of the Leu174-Ala175
+peptide group. A similar difference is observed for the loop closing the
+active site in Lactate Dehydrogenase (Arg105-Leu106 peptide group in
+the rabbit version)46. Finally, in the case of the Zika virus helicase47, the
+conformational change of motif V involves the rotation of the Met414-
+Gly415 peptide group48.
+A paradigmatic example for loop conformational changes is the
+M20 loop of E. coli Dihydrofolate Reductase (EcDHFR)49. This loop is
+key for catalysis and it experiences a conformational rearrangement
+from closed-to-open and then to occluded conformations along the
+catalytic cycle. The closed conformation of the M20 loop, found in the
+Michaelis complex, is stabilized by hydrogen bonding to the FG loop.
+After the chemical step, the M20 loop adopts the occluded con-
+formation, stabilized by hydrogen bonds to the neighboring GH loop.
+NMR experiments indicate that the exchange between M20 con-
+formations occurs in the millisecond timescale, being sensitive to the
+presence of different ligands50. We simulated here the closed-to-open
+part of the complete transition using a protocol similar to that applied
+to the members of the PTP family. For the selection of CVs, we ran MD
+simulations of the closed and open states and observed little or no
+overlap for the probability distributions of the ψ17 and ϕ18 torsional
+angles that deﬁne the rotation of the peptide group Glu17-Asn18. We
+also observed no overlap for the probability distributions of the con-
+tiguous ϕ17, indicating a very strong coupling of this torsional angle
+with the rotation of the Glu17-Asn18 peptide group (see Supplemen-
+tary Fig. 8) and then ϕ17 was also included as a CV. This ﬁnding agrees
+Article
+https://doi.org/10.1038/s41467-024-46723-9
+Nature Communications|   (2024) 15:2490 
+7

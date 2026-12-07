@@ -1,0 +1,316 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 36,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p036.png",
+  "printed_page": 6,
+  "layout": "single_column",
+  "visual_anchor": "Compact ruled 7-column grid with group header 'Crystal | Transition | Molten' each spanning I/II sub-columns, 'DFT' row label, then BOP and MGP rows; two-line centred caption ending 'of eV · Å^-1.'; one prose paragraph; printed '6'.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Supplementary Table 4 (force MAE of BOP vs MGP vs DFT I/II across crystal/transition/molten frames) and SI validation prose; round-2 exclusion as references was wrong.",
+   "Table 4 approved as a whole: 4 rows each one segment, 7 columns; all 12 MAE values verified at 300 dpi; unit given in caption (eV·Å−1, exponent kept as '−1' on a separate line).",
+   "Prose states MGP better than BOP 'by at least 50%' and T ≈ 500K; ≈ retained.",
+   "Software named without versions: Quantum Espresso, VASP."
+  ],
+  "tables": [
+   {
+    "table_ref": "Supplementary Table 4",
+    "segments": [
+     "doc_3806d3c18816:p036:b001",
+     "doc_3806d3c18816:p036:b002",
+     "doc_3806d3c18816:p036:b003",
+     "doc_3806d3c18816:p036:b004"
+    ],
+    "complete": true,
+    "structure_ok": true,
+    "values_match_image": true,
+    "note": "Header row 1: Crystal/Transition/Molten (each spans 2 cols, implied by the I/II pattern in row 2); row 2: DFT I II I II I II; BOP 0.254 0.241 0.322 0.376 0.258 0.305; MGP 0.082 0.120 0.148 0.206 0.110 0.139 - all match crop."
+   }
+  ],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p036-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p036-02.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p036:b000",
+     "doc_3806d3c18816:p036:b001",
+     "doc_3806d3c18816:p036:b002",
+     "doc_3806d3c18816:p036:b003",
+     "doc_3806d3c18816:p036:b004",
+     "doc_3806d3c18816:p036:b005",
+     "doc_3806d3c18816:p036:b006",
+     "doc_3806d3c18816:p036:b007",
+     "doc_3806d3c18816:p036:b008",
+     "doc_3806d3c18816:p036:b009",
+     "doc_3806d3c18816:p036:b010",
+     "doc_3806d3c18816:p036:b011",
+     "doc_3806d3c18816:p036:b012",
+     "doc_3806d3c18816:p036:b013",
+     "doc_3806d3c18816:p036:b014",
+     "doc_3806d3c18816:p036:b015",
+     "doc_3806d3c18816:p036:b016",
+     "doc_3806d3c18816:p036:b017",
+     "doc_3806d3c18816:p036:b018",
+     "doc_3806d3c18816:p036:b019",
+     "doc_3806d3c18816:p036:b020",
+     "doc_3806d3c18816:p036:b021"
+    ],
+    "finding": "Supplementary Table 4 heading, cells, caption and SI validation prose labelled references_candidate."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p036:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Bold subheading 'Supplementary Table 4: Accuracy Validation' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b001",
+   "decision": "approved",
+   "content_kind": "table_content",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": "Supplementary Table 4",
+   "basis": "Group header 'Crystal / Transition / Molten' matches crop; each spans two sub-columns."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b002",
+   "decision": "approved",
+   "content_kind": "table_content",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": "Supplementary Table 4",
+   "basis": "Sub-header row 'DFT / I / II / I / II / I / II' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b003",
+   "decision": "approved",
+   "content_kind": "table_content",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": "Supplementary Table 4",
+   "basis": "Row 'BOP 0.254 0.241 0.322 0.376 0.258 0.305' matches crop cell by cell."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b004",
+   "decision": "approved",
+   "content_kind": "table_content",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": "Supplementary Table 4",
+   "basis": "Row 'MGP 0.082 0.120 0.148 0.206 0.110 0.139' matches crop cell by cell."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b005",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Caption line 1 'TABLE 4: Mean absolute error (MAE) of the force prediction compared to DFT, in units' matches; continues in b006."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b006",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Caption line 2 'of eV · Å−1.' matches crop; exponent '−1' kept (on its own line)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'We compare the performance of the MGP against the BOP force field of Ref. [13]. In' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'particular, we validate results using frames of different atomic structures taken from an' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'... melting process of stanene at temperature T ≈' matches crop; ≈ retained."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'500K, which contains 2D crystal lattice, crystal-to-liquid transition state and disordered' matches; 500K verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'liquid configurations. Then we compute the mean absolute error of forces with respect to' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'the DFT prediction. Since the MGP force field is trained with PBEsol exchange-correlation' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'functional, ultra-soft pseudopotential, of the platform Quantum Espresso (labelled as DFT' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'“I”), while the BOP potential is trained with PBE functional, PAW pseudopotential of' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'VASP (labelled as DFT “II”), we make a comparison of the mean absolute error of force' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'prediction with both DFT “I” and “II” as the ground truth. In Table 4 we show that the' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'MGP achieves a better accuracy than the BOP in all of these frames, by at least 50%. As' matches; 50% verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'temperature is increased, and as the deviation from the crystal phase increases, both force' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'fields have larger MAE. This is because the system at high temperature explores many more' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'different configurations, likely different from the training set, nevertheless, the results show' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p036:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'that the MGP has uniformly better accuracy.' matches."
+  }
+ ]
+}

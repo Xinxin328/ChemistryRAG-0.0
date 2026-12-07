@@ -1,0 +1,89 @@
+{
+ "page": {
+  "doc_id": "doc_8e13fbc56035",
+  "pdf_page": 1,
+  "image": "step1/pilot_v3/review_images/doc_8e13fbc56035-p001.png",
+  "printed_page": 1,
+  "layout": "single_column",
+  "visual_anchor": "Nature Communications banner logo top; orange DOI badge with 'OPEN' and 'Check for updates' button; abstract occupies left ~70% width with blank right margin; affiliation footnote above orange footer line",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Title page: article-type label, DOI badge, title, 22-author list, abstract, affiliation footnote. Footer line 'NATURE COMMUNICATIONS | (2022)13:2991 | ...' and printed page number '1' are not segmented.",
+   "b005 merges the affiliation footnote with the corresponding-author email line (same footnote block on the page)."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p001-01.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p001-02.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p001-03.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_8e13fbc56035:p001:b000",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Article-type label 'ARTICLE' above the DOI badge; journal layout element, no content."
+  },
+  {
+   "segment_id": "doc_8e13fbc56035:p001:b004",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Orange DOI badge 'https://doi.org/10.1038/s41467-022-30687-9' plus 'OPEN' access tag; matches image, journal header furniture."
+  },
+  {
+   "segment_id": "doc_8e13fbc56035:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Article title on three lines matches image exactly, including 'combination of 45 elements'."
+  },
+  {
+   "segment_id": "doc_8e13fbc56035:p001:b002",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "All 22 author names and affiliation superscripts (1 for Preferred Networks names, 2 for ENEOS names, envelope on Takamoto and Ibuka) match the 300-dpi crop; superscripts flattened ('Wenwen Li1'), ORCID icons dropped and cause ' / ' breaks."
+  },
+  {
+   "segment_id": "doc_8e13fbc56035:p001:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Abstract matches crop word for word; verified '45 elements', 'LiFeSO4F' (subscript 4 flattened), 'Cu-Au alloys' and 'Fischer–Tropsch'."
+  },
+  {
+   "segment_id": "doc_8e13fbc56035:p001:b005",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Affiliation footnote matches crop: postal codes 100-0004 and 231-0815, '1-6-1 Otemachi', '8 Chidoricho'; also carries the corresponding-author email line (takamoto@preferred.jp; ibuka.takeshi@eneos.com) from the same footnote block."
+  }
+ ]
+}

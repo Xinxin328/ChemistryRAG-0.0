@@ -1,0 +1,139 @@
+Research) for carefully reading over an initial draft of the
+manuscript. J.R. gratefully acknowledges ﬁnancial support from
+the Foundation for Polish Science (FNP). We acknowledge
+using the MPCDF (Max Planck Computing & Data Facility)
+DataShare.
+■REFERENCES
+(1) Abrams, C.; Bussi, G. Enhanced sampling in molecular dynamics
+using metadynamics, replica-exchange, and temperature-acceleration.
+Entropy 2014, 16, 163−199.
+(2) Valsson, O.; Tiwary, P.; Parrinello, M. Enhancing important
+fluctuations: Rare events and metadynamics from a conceptual
+viewpoint. Ann. Rev. Phys. Chem. 2016, 67, 159−184.
+(3) Yang, Y. I.; Shao, Q.; Zhang, J.; Yang, L.; Gao, Y. Q. Enhanced
+sampling in molecular dynamics. J. Chem. Phys. 2019, 151, 070902.
+(4) Bussi, G.; Laio, A. Using metadynamics to explore complex free-
+energy landscapes. Nat. Rev. Phys. 2020, 2, 200−212.
+(5) Noé, F.; Clementi, C. Collective variables for the study of long-
+time kinetics from molecular trajectories: Theory and methods. Curr.
+Opin. Struct. Biol. 2017, 43, 141−147.
+(6) Pietrucci, F. Strategies for the exploration of free energy
+landscapes: Unity in diversity and challenges ahead. Rev. Phys. 2017,
+2, 32−45.
+(7) Rydzewski, J.; Nowak, W. Ligand diffusion in proteins via
+enhanced sampling in molecular dynamics. Phys. Life Rev. 2017, 22−23,
+58−74.
+(8) Fiorin, G.; Klein, M. L.; Hénin, J. Using collective variables to drive
+molecular dynamics simulations. Mol. Phys. 2013, 111, 3345−3362.
+(9) Tribello, G. A.; Bonomi, M.; Branduardi, D.; Camilloni, C.; Bussi,
+G. PLUMED 2: New feathers for an old bird. Comput. Phys. Commun.
+2014, 185, 604−613.
+(10) Sidky, H.; Colón, Y. J.; Helfferich, J.; Sikora, B. J.; Bezik, C.; Chu,
+W.; Giberti, F.; Guo, A. Z.; Jiang, X.; Lequieu, J.; et al. SSAGES:
+Software suite for advanced general ensemble simulations. J. Chem.
+Phys. 2018, 148, 044104.
+(11) Murdoch, W. J.; Singh, C.; Kumbier, K.; Abbasi-Asl, R.; Yu, B.
+Definitions, methods, and applications in interpretable machine
+learning. Proc. Natl. Acad. Sci. U.S.A. 2019, 116, 22071−22080.
+(12) Xie, J.; Gao, R.; Nijkamp, E.; Zhu, S.-C.; Wu, Y. N.
+Representation learning: A statistical perspective. Annu. Rev. Stat.
+Appl. 2020, 7, 303−335.
+(13) Wang, Y.; Lamim Ribeiro, J. M.; Tiwary, P. Machine learning
+approaches for analyzing and enhancing molecular dynamics
+simulations. Curr. Opin. Struct. Biol. 2020, 61, 139−145.
+(14) Noé, F.; Tkatchenko, A.; Müller, K.-R.; Clementi, C. Machine
+learning for molecular simulation. Ann. Rev. Phys. Chem. 2020, 71, 361−
+390.
+(15) Gkeka, P.; Stoltz, G.; Barati Farimani, A.; Belkacemi, Z.; Ceriotti,
+M.; Chodera, J. D.; Dinner, A. R.; Ferguson, A. L.; Maillet, J.-B.;
+Minoux, H.; et al. Machine learning force fields and coarse-grained
+variables in molecular dynamics: Application to materials and biological
+systems. J. Chem. Theory Comput. 2020, 16, 4757−4775.
+(16) Sidky, H.; Chen, W.; Ferguson, A. L. Machine learning for
+collective variable discovery and enhanced sampling in biomolecular
+simulation. Mol. Phys. 2020, 118, No. e1737742.
+(17) Geiger, P.; Dellago, C. Neural networks for local structure
+detection in polymorphic systems. J. Chem. Phys. 2013, 139, 164105.
+(18) Rogal, J.; Schneider, E.; Tuckerman, M. E. Neural-network-based
+path collective variables for enhanced sampling of phase trans-
+formations. Phys. Rev. Lett. 2019, 123, 245701.
+(19) Musil, F.; Grisaﬁ, A.; Bartók, A. P.; Ortner, C.; Csányi, G.;
+Ceriotti, M. Physics-inspired structural representations for molecules
+and materials. 2021, arXiv:2101.04673. arXiv preprint.
+(20) Coifman, R. R.; Lafon, S.; Lee, A. B.; Maggioni, M.; Nadler, B.;
+Warner, F.; Zucker, S. W. Geometric diffusions as a tool for harmonic
+analysis and structure definition of data: Diffusion maps. Proc. Natl.
+Acad. Sci. U.S.A. 2005, 102, 7426−7431.
+(21) Coifman, R. R.; Lafon, S. Diffusion maps. Appl. Comput. Harmon.
+Anal. 2006, 21, 5−30.
+(22) Nadler, B.; Lafon, S.; Coifman, R. R.; Kevrekidis, I. G. Diffusion
+maps, spectral clustering and reaction coordinates of dynamical
+systems. Appl. Comput. Harmon. Anal. 2006, 21, 113−127.
+(23) Coifman, R. R.; Kevrekidis, I. G.; Lafon, S.; Maggioni, M.;
+Nadler, B. Diffusion maps, reduction coordinates, and low dimensional
+representation of stochastic systems. Multiscale Model. Simul. 2008, 7,
+842−864.
+(24) Hinton, G.; Roweis, S. T. Stochastic neighbor embedding. Neural
+Inf. Process. Syst. 2002, 15, 833−840.
+(25) van der Maaten, L.; Hinton, G. Visualizing data using t-SNE. J.
+Mach. Learn. Res. 2008, 9, 2579−2605.
+(26) van der Maaten, L. Learning a parametric embedding by
+preserving local structure. J. Mach. Learn. Res. 2009, 5, 384−391.
+(27) Ceriotti, M.; Tribello, G. A.; Parrinello, M. Simplifying the
+representation of complex free-energy landscapes using sketch-map.
+Proc. Natl. Acad. Sci. U.S.A. 2011, 108, 13023−13028.
+(28) Tribello, G. A.; Ceriotti, M.; Parrinello, M. Using sketch-map
+coordinates to analyze and bias molecular dynamics simulations. Proc.
+Natl. Acad. Sci. U.S.A. 2012, 109, 5196−5201.
+(29) McInnes, L.; Healy, J.; Melville, J. UMAP: Uniform manifold
+approximation and projection for dimension reduction. 2018,
+arXiv:1802.03426. arXiv preprint.
+(30) Ma, A.; Dinner, A. R. Automatic method for identifying reaction
+coordinates in complex systems. J. Phys. Chem. B 2005, 109, 6769−
+6779.
+(31) Chen, W.; Ferguson, A. L. Molecular enhanced sampling with
+autoencoders: On-the-fly collective variable discovery and accelerated
+free energy landscape exploration. J. Comput. Chem. 2018, 39, 2079−
+2102.
+(32) Hernández, C. X.; Wayment-Steele, H. K.; Sultan, M. M.; Husic,
+B. E.; Pande, V. S. Variational encoding of complex dynamics. Phys. Rev.
+E 2018, 97, 062412.
+(33) Ribeiro, J. M. L.; Bravo, P.; Wang, Y.; Tiwary, P. Reweighted
+autoencoded variational Bayes for enhanced sampling (RAVE). J.
+Chem. Phys. 2018, 149, 072301.
+(34) Chen, W.; Tan, A. R.; Ferguson, A. L. Collective variable
+discovery and enhanced sampling using autoencoders: Innovations in
+network architecture and error function design. J. Chem. Phys. 2018,
+149, 072312.
+(35) Wehmeyer, C.; Noé, F. Time-lagged autoencoders: Deep
+learning of slow collective variables for molecular kinetics. J. Chem.
+Phys. 2018, 148, 241703.
+(36) Li, S.-H.; Dong, C.-X.; Zhang, L.; Wang, L. Neural canonical
+transformation with symplectic flows. Phys. Rev. X 2020, 10, 021020.
+(37) Zhang, J.; Chen, M. Unfolding hidden barriers by active
+enhanced sampling. Phys. Rev. Lett. 2018, 121, 010601.
+(38) Lemke, T.; Peter, C. EncoderMap: Dimensionality reduction and
+generation of molecule conformations. J. Chem. Theory Comput. 2019,
+15, 1209−1215.
+(39) van der Maaten, L. Accelerating t-SNE using tree-based
+algorithms. J. Mach. Learn. Res. 2014, 15, 3221−3245.
+(40) Pant, S.; Smith, Z.; Wang, Y.; Tajkhorshid, E.; Tiwary, P.
+Confronting pitfalls of AI-augmented molecular dynamics using
+statistical physics. J. Chem. Phys. 2020, 153, 234118.
+(41) Torrie, G. M.; Valleau, J. P. Nonphysical sampling distributions
+in Monte Carlo free-energy estimation: Umbrella sampling. J. Comput.
+Phys. 1977, 23, 187−199.
+(42) Kästner, J. Umbrella sampling. Wiley Interdiscip. Rev.: Comput.
+Mol. Sci. 2011, 1, 932−942.
+(43) Darve, E.; Pohorille, A. Calculating free energies using average
+force. J. Chem. Phys. 2001, 115, 9169.
+(44) Comer, J.; Gumbart, J. C.; Hénin, J.; Lelièvre, T.; Pohorille, A.;
+Chipot, C. The adaptive biasing force method: Everything you always
+wanted to know but were afraid To ask. J. Phys. Chem. B 2015, 119,
+1129−1151.
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6300

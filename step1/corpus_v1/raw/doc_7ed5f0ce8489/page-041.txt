@@ -1,0 +1,26 @@
+corrections to the d shell of Mn fail to open a significant band gap.
+As these examples illustrate, the success of the orbital-resolved formulation predom-
+inantly originates from the exclusion of hybridized orbitals from the Hubbard manifold.
+From a theoretical perspective, the necessity to exclude hybridized orbitals is rooted in the
+very definition of U as an on-site term. However, practically implementing this definition
+poses challenges, particularly given that many DFT+U investigations rely on atomic-like
+orbitals as Hubbard projectors. This approach can lead to occupancy eigenvalues far from
+0 or 1, especially in compounds featuring covalent bonds. These fractional values, however,
+are not related to the electron self-interaction, as they arise from a one-center projector be-
+ing applied to a two-center phenomenon, namely a molecular orbital. In such scenarios, the
+orbital-resolved approach provides an ad-hoc solution that allows to circumvent the potential
+conflict of on-site corrections with the intricacies of covalently bonded systems.
+In a broader context, it is crucial to emphasize that the refined approach presented in this
+work constitutes just one among various potent (Hubbard) corrections available to DFT. As
+such, its effectiveness and ability to achieve consistent enhancements relies on a thoughtful
+and technically well-executed application. In practical terms, this is achieved by adopting a
+more nuanced strategy for the determination of Hubbard manifolds, tailored to the specific
+Hubbard projectors employed. Such a strategy should consider localized ligand orbitals for
+Hubbard corrections in situations where these act as frontier states. In addition, it might be
+desirable to address the FCE in hybrid (i.e., molecular) orbitals. For this purpose, the use
+of Wannier functions as Hubbard projectors or the adoption of an extended orbital-resolved
+DFT+U+V approach should be contemplated. A pivotal aspect of our future investigations
+will focus on developing a protocol to automate the choice of Hubbard manifolds based on
+measurable criteria. This step aims to streamline and standardize the approach’s application,
+ensuring its systematic and effective use across diverse systems and scenarios.
+41

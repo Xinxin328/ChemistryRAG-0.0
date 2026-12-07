@@ -1,0 +1,195 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+
+<!--Converted with LaTeX2HTML 2002-2-1 (1.71)
+original version by:  Nikos Drakos, CBLU, University of Leeds
+* revised and updated by:  Marcus Hennecke, Ross Moore, Herb Swan
+* with significant contributions from:
+  Jens Lippmann, Marek Rouchal, Martin Wilck and others -->
+<HTML>
+<HEAD>
+<TITLE>GROMACS file support (NAMD 2.14 User's Guide)</TITLE>
+<META NAME="description" CONTENT="GROMACS file support (NAMD 2.14 User's Guide)">
+<META NAME="keywords" CONTENT="ug">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+
+<META NAME="Generator" CONTENT="LaTeX2HTML v2002-2-1">
+<META HTTP-EQUIV="Content-Style-Type" CONTENT="text/css">
+
+<LINK REL="STYLESHEET" HREF="ug.css">
+
+<LINK REL="previous" HREF="node13.html">
+<LINK REL="up" HREF="node10.html">
+<LINK REL="next" HREF="node15.html">
+</HEAD>
+
+<BODY BGCOLOR="WHITE">
+<!--Navigation Panel-->
+<A NAME="tex2html747"
+  HREF="node15.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html741"
+  HREF="node10.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html737"
+  HREF="node13.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html743"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html745"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html748"
+  HREF="node15.html">Creating PSF Structure Files</A>
+<B> Up:</B> <A NAME="tex2html742"
+  HREF="node10.html">Input and Output Files</A>
+<B> Previous:</B> <A NAME="tex2html738"
+  HREF="node13.html">AMBER file and force</A>
+ &nbsp; <B>  <A NAME="tex2html744"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html746"
+  HREF="node121.html">Index</A></B> 
+<BR>
+<BR>
+<!--End of Navigation Panel-->
+
+<H2><A NAME="SECTION00064000000000000000">
+GROMACS file support</A>
+</H2>
+
+<P>
+NAMD has the ability to load GROMACS ASCII topology (.top) and
+coordinate (.gro) files, which allows you to run most GROMACS
+simulations in NAMD.  All simulation output will still be in the
+traditional NAMD formats.
+
+<P>
+
+<UL>
+<LI><B><TT>gromacs </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ use GROMACS format force field? <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2154"></A> 
+<BR><B>Acceptable Values: </B> on or off 
+<BR><B>Default Value: </B> off 
+<BR><B>Description: </B> 
+If <TT>gromacs</TT> is set to on, then <TT>grotopfile</TT> must be defined,
+and <TT>structure</TT> and <TT>parameters</TT> should not be defined.
+
+</LI>
+<LI><B><TT>grotopfile </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ GROMACS format topology/parameter file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2167"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Description: </B> 
+This file contains complete topology and parameter information of
+the system.
+
+
+<P>
+</LI>
+<LI><B><TT>grocoorfile </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ GROMACS format coordinate file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2174"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Description: </B> 
+This file contains the coordinates of all the atoms. Note that
+<TT>coordinates</TT> can also be used for PDB format coordinate
+file. When <TT>gromacs</TT> is set to <TT>on</TT>, either <TT>grocoorfile</TT>
+or <TT>coordinates</TT> must be defined, but not both.
+
+</LI>
+</UL>
+
+<P>
+However, NAMD does not have support for many GROMACS-specific
+options:
+
+<P>
+
+<UL>
+<LI>Dummies (fake atoms with positions generated from the positions
+of real atoms) are not supported.
+</LI>
+<LI>The GROMACS <code>pairs</code> section, where explicit 1-4 parameters
+are given between pairs of atoms, is not supported, since NAMD calculates its 1-4&nbsp;interactions exclusively by type.
+</LI>
+<LI>Similarly, <code>exclusions</code> are not supported.  The biggest
+problem here is that GROMACS RB dihedrals are supposed to imply
+exclusions, but NAMD does not support this.
+</LI>
+<LI>Constraints, restraints, and <code>settles</code> are not
+implemented in NAMD.
+</LI>
+<LI>In some cases, it may not work to override some but not all of
+the parameters for a bond, atom, etc.  In this case, NAMD will
+generate an error and stop.  The parser will sometimes not tolerate
+correct GROMACS files or fail to detect errors in badly formatted
+files.
+</LI>
+<LI>NAMD does not support all the types of bond potentials that
+exist in GROMACS, but approximates them with harmonic or sinusoidal
+potentials.
+</LI>
+<LI>NAMD does not read periodic box lengths in the
+coordinate file. They must be explicitly specified in the NAMD configuration file.
+
+<P>
+</LI>
+</UL>
+
+<P>
+
+<HR>
+<!--Navigation Panel-->
+<A NAME="tex2html747"
+  HREF="node15.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html741"
+  HREF="node10.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html737"
+  HREF="node13.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html743"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html745"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html748"
+  HREF="node15.html">Creating PSF Structure Files</A>
+<B> Up:</B> <A NAME="tex2html742"
+  HREF="node10.html">Input and Output Files</A>
+<B> Previous:</B> <A NAME="tex2html738"
+  HREF="node13.html">AMBER file and force</A>
+ &nbsp; <B>  <A NAME="tex2html744"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html746"
+  HREF="node121.html">Index</A></B> 
+<!--End of Navigation Panel-->
+<ADDRESS>
+http://www.ks.uiuc.edu/Research/namd/
+</ADDRESS>
+</BODY>
+</HTML>

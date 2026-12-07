@@ -1,0 +1,76 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 13,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p013.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b001（y=279.3–319.6）与 b002（y=530.1–570.5）的 bbox 均为 54.0–562.x 全页宽图注；b003（x=123.3–229.7）为居中小标题；页底正文分两栏：b004 左栏 x=54.0–299.1（y=622.1–723.7），b005 右栏 x=317.0–562.1（y=594.3–723.7）。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页面上部有两幅全宽图：b001 为 FIG. 6 图注，b002 为 FIG. 7 图注，二者 bbox 横跨全页宽；图内坐标轴标签与图例文字未进入 segment 列表。",
+   "b003 为 'VIII. CONCLUSION' 小标题，位于左栏顶部；其后 b004 接左栏、b005 接右栏。",
+   "b005 引用 'Tab. I'，该表不在本页。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p013:b001",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注以 'FIG. 6.' 起，逐字给出 'multithermal-multibaric-multiumbrella simulation'、'v(U, V, s)'、'crystallinity CV s' 与面板 (a)(b) 描述；无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p013:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注以 'FIG. 7.' 起，逐字保留 '∆Fliq→bcc'（→ 为 U+2192、∆ 为 U+2206）、'grey dashed line' 与 'Error bars are smaller than the line width'；无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p013:b003",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "bbox 宽 106.4 pt（123.3–229.7）、水平居中于左栏；文本为全大写分节标题 'VIII. CONCLUSION'，无数学符号。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p013:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "左栏正文逐字保留 'OPES'、'bias potential along a set of collective variables' 与 'expanded ensembles'；无控制字符，仅行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p013:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏正文逐字保留 '∆uλ(x)'、'p{λ}(x), Eq. (3)'、'Eq. (5)'、'Eq. (8)' 与 'Tab. I'；∆ 与 λ 齐全，无控制字符。"
+  }
+ ]
+}

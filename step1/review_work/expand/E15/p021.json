@@ -1,0 +1,48 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 21,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p021.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 21,
+  "layout": "single_column",
+  "visual_anchor": "本页第一个 segment b000 的 y 从 252.1 才开始，其上 y≈72—250 无文本块，为 Figure 3 的图形区；b000 是 x=72.0—540.0、y=252.1—321.8 的全宽图注（五行）；b001—b016 为整宽正文，b005 止于 460.8、b006 左端 89.6 为新段首；b017 为版心底居中窄块 (300.1—311.9, y=740.5—752.5)，即印出页码。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页首 y≈72—250 为 Figure 3 的图形区，页内无图内文字 segment；b000 是其图注（“Figure 3: (Fat-)Band structure of pyrite computed using the PBE functional…”）。",
+   "b006 被 corpus 标为 caption_candidate，实为引用 Figure 4 的正文段落首行（“Figure 4 illustrates that…”）。",
+   "b009 提到“Table SI 1”，该表在补充材料，本页无表格段。",
+   "b012 给出 U≈2.0 eV 与 5.0 eV 下带隙偏差约 53%，数值单位完整。",
+   "b017 文本“21”为印出页码，按 page_artifact 排除。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {"kind": "role_misclassified_body", "segments": ["doc_7ed5f0ce8489:p021:b006"], "finding": "“Figure 4 illustrates that…”是正文句，corpus 的 caption_candidate 为误标。"}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_7ed5f0ce8489:p021:b000", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "图注“Figure 3: (Fat-)Band structure of pyrite … Fe-tg … S-3pz character at Γ but Fe-eg … a d-d transition, but a d-p one.”中 Fe-tg、S-3pz、Fe-eg 为下标压平记法，Γ 符号与括号保留；五行以“/”分隔。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“ing for simultaneous adjustments of both ionic positions and cell vectors (setup 3). While”承接上页“allow-”成 allowing；“(setup 3)”条件标记完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“band gaps are fundamentally outside the realm of DFT, DFT+U should improve upon the”完整，DFT/DFT+U 记号保留；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“performance of the uncorrected functional as long as the compound’s frontier states are well-”行末“well-”与 b004“represented”续词；正文完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“represented by the Hubbard manifold.45,57 For this case, one can argue that the Hubbard U”中引文号 45,57 粘在句点后；正文完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“corrections (locally) act in the spirit of a Koopmans-compliant functional.17”中引文号 17 粘连；bbox 止于 460.8 为段末短行。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“Figure 4 illustrates that even when no ionic relaxation is considered (setup 1), the band”左端 89.6 为段首缩进，是引用图 4 的正文句而非图注；文本完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“gap slowly but steadily expands with increasing U values. The shifts in band eigenvalues”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b008", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“this expansion primarily stems from a downshift of the tg orbitals’ KS potential”中 tg 为 t_g 扁平写法，KS 缩写保留；正文完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b009", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“in the valence region (see Table SI 1). On the other hand, the CBM remains largely unaffected”完整，“Table SI 1”“CBM”逐字；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b010", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“by the Hubbard correction with the corresponding eigenvalues showing minimal changes.”完整句；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b011", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“Consistent with previous studies, we find that the experimental band gap is accurately”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b012", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“reproduced at U ≈2.0 eV, but is overestimated by approximately 53% at U = 5.0 eV. This”中约等号、2.0 eV、53%、5.0 eV 逐字完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b013", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“overestimation of the band gap at such moderate values of U is surprising since the CBM,”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b014", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“consisting of S-3pz states, is not included in the Hubbard manifold, and its local deviation”中 S-3pz 下标扁平但含义明确；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b015", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["author_text_quirk"], "table_ref": null, "basis": "“from PWL remains uncorrected. Upon relaxing the ionic positions while keeping the cell”中“PWL”为原页缩写写法（非识别损坏），句子完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b016", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“volume constant (setup 2), the band gap shows a more sensitive response to higher values”完整，条件标记“(setup 2)”保留；bbox 止于 716.7。"},
+  {"segment_id": "doc_7ed5f0ce8489:p021:b017", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "文本仅为“21”，bbox (300.1,740.5)—(311.9,752.5) 为版心底居中窄块，即印出页码。"}
+ ]
+}

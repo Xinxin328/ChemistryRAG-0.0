@@ -1,0 +1,215 @@
+{
+ "page": {
+  "doc_id": "doc_2a0fe3065ac8",
+  "pdf_page": 3,
+  "image": "step1/corpus_v1/review_images/doc_2a0fe3065ac8-p003.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b010 (x 39.7-294.9, y 372.4-409.2) 与 b011 (x 306.1-561.3, 同一 y 带) 左右拼接成通栏图注；b012 (x 39.7-294.8, y 606.7-683.4) 与 b000 (x 39.7-294.8, y 702.3-742.7) 依次位于左栏下段；右栏 b001 起于 y 433.7，其下公式碎片 b002-b009 均在 x 306-561 内。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "页面上半部为图 1、图 2 的图像区（无文本 segment），图注段落以 b010/b011 拼接通栏，b012 为图 2 图注。",
+   "ro 顺序为 b010(0) → b012(1) → b000(2) → b011(3)：图 1 图注的后半 b011 被排到左栏两块之后，与前半 b010 相隔，属页级阅读顺序异常。",
+   "正文自左栏底部 b000 'A message function' 跨栏接到右栏顶部 b001。",
+   "tables.jsonl 为空，本页无表格候选。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (3)",
+    "segments": [
+     "doc_2a0fe3065ac8:p003:b002",
+     "doc_2a0fe3065ac8:p003:b003"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "SO(3) 卷积消息函数，m^LM_ij = Σ_{l1l2m1m2} C^{m1m2M}_{l1l2L} φ(rij) Y^{m1}_{l1}(r̂ij) f^{l2m2}_j；碎片含 flattened 上下标，不转写。"
+   },
+   {
+    "label": "Eq. (4)",
+    "segments": [
+     "doc_2a0fe3065ac8:p003:b007"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "mij = αij f_j，编号 ð4Þ。"
+   },
+   {
+    "label": "Eq. (5)",
+    "segments": [
+     "doc_2a0fe3065ac8:p003:b009"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "m^LM_ij = αij,L Y^M_L(r̂ij)，编号 ð5Þ。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": [
+     "doc_2a0fe3065ac8:p003:b011"
+    ],
+    "finding": "b011 是图 1 图注的后半（'variables (EV)... d The combination...'），content_role 却标 body_candidate，应与 b010 同判 caption。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b010",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "图注开头 'Fig. 1 | Results overview. a Illustration of an invariant convolution. b Illustration of an SO(3) convolution.'，面板字母 a/b 与 'SO3KRATES' 逐字齐备，句末 'equivariant Euclidean' 接到 b011 续完；保留 'mole- cular' 行尾连字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b012",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "图注 'Fig. 2 | Learning on invariants. SO(3) convolutions are constructed as triplet tensor products...' 完整至 'spherical harmonics function.'；上下标 'Cm1m2M / l1l2L'、'Y m / l' 被扁平化但符号可读，'Clebsch-Gordan'、'F times' 逐字在文本中。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "正文 'basis that allows for systematic multipole expansion ... A message function'，与右栏 b001 'performing an SO(3) convolution' 衔接；引文号 'convolutions12' 已粘合，bbox 位于左栏页脚区 y 702.3-742.7。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b011",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "图 1 图注后半 'variables (EV), which interact via self-attention. d The combination of simulation stability...' 至 'on different simulation timescales.'，面板字母 d 齐备；自身完整，但 ro=3 排在左栏 b012/b000 之后，属页级顺序问题。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "单句 'performing an SO(3) convolution can be written as36,42'，接住左栏 b000 的 'A message function'，引文号 '36,42' 粘在 'as' 后；bbox (306.1-505.7, y 433.7-442.8) 为右栏单行。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 'mLM / ij / = / X' 是公式 (3) 左侧与求和号碎片，上标 LM 与下标 ij 已分行拆开，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "公式 (3) 求和项 'l1l2m1m2 / Cm1m2M / l1l2L / ϕl1l2LðrijÞY m1 / l1 ð^rijÞf l2m2 / j , / ð3Þ'，上下标被逐层拆行，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b004",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "sign_or_symbol_lost",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "句子 'the function ϕl1l2 : R7!RF' 中映射箭头被替换为 '!'（R^7 → R^F 的箭头丢失），上下标 R7/RF 被扁平化，符号层不可复原。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b005",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "text_missing"
+   ],
+   "caveats": [
+    "inline_math_garbled",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段落含两处控制字符 'f ½t = 0<0x02> i'、'x½t = 0<0x02> i,LM'（数学字体上标不可读）；另 'in the network Fig. 1b and Fig. 2).' 右括号无左括号配对，疑有字符漏失。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 '1. The message for the invariant components is expressed as'，为引出公式 (4) 的编号列表起始行，句子完整；bbox (310.9-538.7, y 659.5-667.7) 为右栏单行。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 'mij = αijf j, / ð4Þ' 为公式 (4) 及编号，属独立公式段，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单句 'whereas the equivariant parts propagate as'，为引出公式 (5) 的过渡句，文本完整；bbox (306.1-465.1, y 702.3-710.5) 在右栏。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p003:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 'mijLM = αij,LY M / L ð^rijÞ, / ð5Þ' 为公式 (5) 及编号，上下标分行，不转写。"
+  }
+ ]
+}

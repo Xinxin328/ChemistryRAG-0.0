@@ -1,0 +1,335 @@
+{
+ "page": {
+  "doc_id": "doc_04a51f65cf76",
+  "pdf_page": 5,
+  "image": "step1/corpus_v1/review_images/doc_04a51f65cf76-p005.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column_with_two_figure_bands",
+  "visual_anchor": "本页有两处图注带：b016 (39.7—294.8) 与 b017 (306.1—556.4) 上边同为 y=177.4、下边同为 y=214.3；b014 (39.7—294.8) 与 b015 (306.1—561.3) 上边同为 y=365.2、下边同为 y=402.1，均分居左右栏。左栏其下依次为 b000 (y=423.9—464.2)、b001 (y=475.4—646.3)，再接 b002/b003/b005/b006/b004 五个小块挤在 y=662.5—739.8 之间；右栏其下为 b008 (306.1—475.9, 高 11.7)、b009 (y=444.9—592.7)、b010/b011/b012 (y=615.3—641.8)、b013 (y=659.5—742.7)。左栏右界 294.9 与右栏左界 306.1 不重叠。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "ro 0—9 为左栏自顶向下（Fig. 4 图注 b016 → Fig. 5 图注 b014 → 正文 b000 → Methods b001 → 五个公式碎片），ro 10—17 为右栏自顶向下（Fig. 4 图注右半 b017 → Fig. 5 图注右半 b015 → b008 → Metainference 小节 b009 → 公式碎片 b010—b012 → b013），栏内 y 单调递增，属正常栏序读取。",
+   "两条图注都按栏切半：Fig. 4 的 b016 止于 \"indicates that\"、b017 从 \"the disordered regions are not well predicted.\" 续起；Fig. 5 的 b014 同样止于 \"indicates that\"、b015 续起。两对都须拼接使用。",
+   "公式 (1)、(2)、(3) 被解析成 9 个碎片段（b002、b003、b004、b005、b006、b007 属式 (1)(2)，b010、b011、b012 属式 (3)），大字 Σ 被存成 \"X\"、根号被存成 \"ffiffiffi…\" 与 \"v/u/u/t\"，式 (2)、式 (3) 碎片还含 <0x02>—<0x06> 控制字符；这些符号在本环境下无法转写。",
+   "b009 的正文里内嵌一个行间公式 \"E = <0x02> kBT log pMI\" 并带 <0x05>/<0x06> 控制字符，该段因此不能批准。",
+   "b002 与 b003 的 bbox 在 x 方向有重叠（b002 右界 172.6 > b003 左界 161.2），是同一公式的上下层碎片，ro 顺序 4→5 与碎片位置一致。",
+   "版面 y=95—177 与 y=214—365 各有一处无文本带（由两对图注的 y 位置与 bbox 空白推出的两个图区），图注提到的面板 A/B/C 在正文段里没有对应的 figure_text 段，本页 figure_text 计数为 0。",
+   "b001 逐字给出 \"64 bins\"、\"2.15625 to 21.84375 Å\"、\"Model 1.1.1 of AlphaFold\"、\"MMseqs251\"、\"BFD/MGnify3\"、\"Uniclust3052\"；本页无表格候选。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. 1 (predicted distance d_ij)",
+    "segments": [
+     "doc_04a51f65cf76:p005:b002",
+     "doc_04a51f65cf76:p005:b003"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "碎片按 ro=4,5 拼起来是 ^d_ij = Σ(b=1..64) d_b p_b^ij 并带编号 (1)；求和号被存成 \"X\"，上下限被拆成两块，文本层无法转写。"
+   },
+   {
+    "label": "Eq. 2 (standard deviation σ_ij)",
+    "segments": [
+     "doc_04a51f65cf76:p005:b004",
+     "doc_04a51f65cf76:p005:b005",
+     "doc_04a51f65cf76:p005:b006",
+     "doc_04a51f65cf76:p005:b007"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "σ_ij 的根号被存成 \"v/u/u/t\" 与 \"ffiffiffi…\"，被开方式含 <0x02>/<0x03>/<0x04> 控制字符，编号 (2) 由 ð2Þ 给出；符号无法还原。"
+   },
+   {
+    "label": "Eq. 3 (metainference posterior p_MI)",
+    "segments": [
+     "doc_04a51f65cf76:p005:b010",
+     "doc_04a51f65cf76:p005:b011",
+     "doc_04a51f65cf76:p005:b012"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "三段按 ro=14,15,16 拼出 p_MI(X, σ_SEM, σ_B|D) 的连乘式与编号 (3)，其中含 <0x05>/<0x06> 控制字符（疑为括号/竖线一类定界符），文本层无法确定其形状。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "block_split",
+    "segments": [
+     "doc_04a51f65cf76:p005:b016",
+     "doc_04a51f65cf76:p005:b017",
+     "doc_04a51f65cf76:p005:b014",
+     "doc_04a51f65cf76:p005:b015"
+    ],
+    "finding": "Fig. 4 与 Fig. 5 的图注各被栏缝切成左右两半（b016/b017、b014/b015），每半单独取用都是残句，须按对拼接。"
+   },
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_04a51f65cf76:p005:b002",
+     "doc_04a51f65cf76:p005:b003",
+     "doc_04a51f65cf76:p005:b004",
+     "doc_04a51f65cf76:p005:b005",
+     "doc_04a51f65cf76:p005:b006",
+     "doc_04a51f65cf76:p005:b007",
+     "doc_04a51f65cf76:p005:b010",
+     "doc_04a51f65cf76:p005:b011",
+     "doc_04a51f65cf76:p005:b012"
+    ],
+    "finding": "三个行间公式共被切成 9 段，corpus_v1 把这些段全部标成 body_candidate（只有 5 段带 fragmented_formula_table_or_figure），公式本身既未转为 formula 也未给出可用文本。"
+   },
+   {
+    "kind": "math_glyph_loss",
+    "segments": [
+     "doc_04a51f65cf76:p005:b006",
+     "doc_04a51f65cf76:p005:b009",
+     "doc_04a51f65cf76:p005:b010",
+     "doc_04a51f65cf76:p005:b011"
+    ],
+    "finding": "四段含 <0x02>—<0x06> 控制字符，位置都在公式的算符/定界符处（\"b = 1 / db <0x02> ^dij\"、\"E = <0x02> kBT log pMI\"），符号在文本层已丢失。"
+   }
+  ],
+  "software_versions": [
+   {
+    "software": "AlphaFold",
+    "version": "1.1.1",
+    "segment_id": "doc_04a51f65cf76:p005:b001",
+    "quote": "Model 1.1.1 of AlphaFold (default setting)1"
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b016",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "图注左半自 \"Fig. 4 | Structural ensemble of ataxin-3 predicted using AlphaFold-Metainference.\" 起，逐字含 \"predicted local distance difference test (pLDDT) score\"、引文号粘写的 \"AlphaFold46\" 与面板字母 \"A\"；bbox (39.7—294.8, y=177.4—214.3) 覆盖左栏图注带；止于 \"indicates that\" 是栏缝切分，续文在 b017。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b014",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "图注左半自 \"Fig. 5 | Structural ensemble of human prion protein predicted using AlphaFold-Metainference.\" 起，逐字含 \"An individual structure predicted by AlphaFold46\" 与 \"(pLDDT) score\"；bbox (39.7—294.8, y=365.2—402.1) 覆盖左栏第二条图注带；止于 \"indicates that\"，续文在 b015。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "承接第 4 页末句，逐字含 \"NMR spectroscopy, SAXS, and cryo-electron microscopy (cryo-EM)\" 与 \"metainference framework\"，段以句点收尾、内容完整；bbox (39.7—294.8, y=423.9—464.2) 为左栏小块，位于 Fig. 5 图注之下。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段首两级标题 \"Methods\" / \"AlphaFold-predicted distances\" 之后为正文，逐字含 \"distogram head of AlphaFold1\"、\"β carbon\"、\"α carbon\"、\"MMseqs251 (default setting)\"、\"BFD/MGnify3 and Uniclust3052\"、\"Model 1.1.1 of AlphaFold (default setting)1\"、\"64 bins of equal width, covering the range from 2.15625 to 21.84375 Å\"、\"longer than 21.84375 Å\"；b_i^b、p_b^ij、^d_ij、σ_ij 的上下标被压平成 \"pb / ij\"、\"^dij\"、\"σij\" 形式，含义无歧义。bbox (39.7—294.9, y=475.4—646.3) 为左栏 Methods 正文，段末 \"are calculated by\" 直接引出下方公式 (1)。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (1) 的上半碎片：文本只有 \"^dij = / X / 64\"，求和号被存成 \"X\"、上下限被拆散，符号无法在文本层还原；bbox (142.9—172.6, y=662.5—680.7) 居左栏中部的公式区，与 b003 的 x 区间重叠。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "公式 (1) 的下半碎片 \"b = 1 / dbpb / ij / ð1Þ\"，其中 ð1Þ 是编号 \"(1)\"，映射明确；但求和限与 d_b p_b^ij 的上下标结构已散开，公式本体无法转写。bbox (161.2—294.8, y=666.9—687.7) 紧接 b002 右侧并与之重叠，同属一个行间公式。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (2) 的定界碎片：文本为 \"v / u / u / t / ð2Þ\"，根号的四段笔画被拆成四个字母，编号 (2) 由 ð2Þ 表示；根号的覆盖范围无法从文本判断。bbox (139.4—294.8, y=705.4—730.0) 与 b005、b006、b004 在左栏底部同一竖直区间内叠放。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本以 64 个 \"f\" 组成的 \"ffiffiffiffi…\" 起头（根号笔画的字形残留），后面是 \"X / 64\"，即式 (2) 被开方式里的求和；字形与求和限均无法还原。bbox (148.1—211.4, y=705.4—722.9) 位于 b007 的括号之内。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 \"b = 1 / db <0x02> ^dij / <0x03> / <0x04>2 / pb / ij\" 含 <0x02>、<0x03>、<0x04> 三个控制字符，位置都在式 (2) 被开方式的算符/括号处；含控制字符的段不能批准，符号本环境无法读回。bbox (148.5—210.8, y=713.4—739.8) 与 b005 重叠，是同一被开方式的上下层。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "式 (2) 的左端标签 \"σij =\"（σ_ij 的下标被压平），等号右侧内容在 b007—b006 各碎片里；本段自身不含可转写的公式体，按公式碎片处理。bbox (123.1—138.0, y=722.5—732.9) 是式 (2) 最左侧的窄块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b017",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "图注右半以 \"the disordered regions are not well predicted.\" 承接 b016 的残句，之后逐字给出 \"B Structural ensemble of ataxin-3 predicted by AlphaFold-Metainference.\" 与 \"C Comparison between the pairwise distance distributions obtained by SAXS (black)\"，并以 \"(green).\" 收尾；bbox (306.1—556.4, y=177.4—214.3) 与 b016 同带并列右栏，块内文本自足。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b015",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "图注右半以 \"the disordered regions are not well predicted.\" 承接 b014，之后为 \"B Structural ensemble predicted by AlphaFold-Metainference.\" 与 C 面板的曲线颜色说明，止于 \"(green).\"；bbox (306.1—561.3, y=365.2—402.1) 与 b014 同带并列右栏。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "整段只有一句 \"where db represents the central value of bin b.\"，是式 (1)(2) 的记号说明，d_b 的下标被压平但语义无歧义；bbox (306.1—475.9, y=420.4—432.1) 高 11.7，为右栏顶部单行块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b009",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Metainference 小节正文，逐字含 \"maximum entropy principle28\"、\"distogram (or distance map) dAF\"、\"limited sample size of the ensemble28\"，但段内内嵌行间公式 \"E = <0x02> kBT log pMI / <0x05> / <0x06>\"，含 <0x02>、<0x05>、<0x06> 控制字符，算符与定界符在文本层不可读；含控制字符的段不能批准。bbox (306.1—561.4, y=444.9—592.7) 为右栏中部块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (3) 的左半碎片 \"pMI X, σSEM, σBjD / <0x05> / <0x06> / = / Y / NR\"，<0x05>/<0x06> 是定界符位置的控制字符，\"Y\" 疑为连乘号字形，均无法还原。bbox (329.6—415.8, y=615.3—635.0) 位于右栏公式区左端。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (3) 的中段碎片 \"r = 1 / p Xr / <0x05> / <0x06> Y / ND\"，含 <0x05>/<0x06> 控制字符；与 b010 的 x 区间相接（405.5 < 415.8），是同一个连乘式的中间部分。bbox (405.5—450.3, y=615.3—641.7)。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (3) 的右段 \"i = 1 / pðDj X, σSEM i , σB r, iÞpðσr, iÞ / ð3Þ\"，括号由 ð/Þ 表示、编号为 (3)，但积分限、下标与连乘次序在碎片化的文本里无法确定，公式本体不能转写。bbox (440.4—561.3, y=622.1—641.8) 为右栏公式区右端。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p005:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "式 (3) 之后的记号解释，逐字含 \"individual replicas Xr (NR in total)\"、\"σSEM\"、\"σB\"、\"dAF the AlphaFold distogram\"、\"(σi / SEM)\"、\"σr,i / B\"；所有上下标被压平为同行字母，含义由上下文可判；bbox (306.1—561.4, y=659.5—742.7) 为右栏底部块，段末 \"The functional form of the likelihood\" 续次页。"
+  }
+ ]
+}

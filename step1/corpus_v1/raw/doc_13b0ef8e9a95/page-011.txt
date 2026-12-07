@@ -1,0 +1,71 @@
+11
+FIG. 5. Double-well model in the multiumbrella ensemble. (a) Potential energy of the double-well 2D model system, and its
+free energy along the x coordinate. (b) Multiumbrella target distribution, for diﬀerent values of umbrella width σ. The black
+dotted line is the unbiased probability distribution P0(x).
+A.
+Combining Thermodynamic and
+Order Parameter Expansions
+An important characteristic of the present scheme is
+that it allows for a straightforward combination of dif-
+ferent expanded ensembles.
+In particular it allows for
+a rigorous and eﬃcient combination of thermodynamic
+generalized ensembles with enhanced sampling along a
+system-speciﬁc order parameter.
+To understand why this is important one can think
+about a ﬁrst order phase transition, where there is a ki-
+netic bottleneck between the two phases that is responsi-
+ble of an ergodicity problem. Increasing the temperature
+typically changes the relative stability of the two phases,
+but the free energy barrier separating them might remain
+high along the whole coexistence line, thus making con-
+vergence very slow. A possible solution is to identify a
+suitable order parameter and biasing it to increase the
+transition probability.
+Combining the two approaches
+might actually outperform both[71, 72].
+This kind of
+combination can be useful not only for phase transitions,
+for instance also in alchemical free energy calculations an
+open problem is how to properly handle barriers orthog-
+onal to the transformation[73].
+We have already cited some hybrid methods that com-
+bine a replica-exchange approach with metadynamics, in
+order to enhance the sampling both along a thermody-
+namic quantity and an order parameter[10–13, 71].
+A
+non-hybrid approach has been ﬁrst proposed with multi-
+dimensional replica exchange[18], but it has the drawback
+of requiring a sometimes impractical number of parallel
+replicas, due to the multidimensionality of the expan-
+sion. With OPES we can sample the same target distri-
+bution of multidimensional replica exchange, but using
+a bias potential and without requiring a minimum num-
+ber of parallel replicas.
+In developing our method we
+followed the footsteps of another non-hybrid approach
+that has been recently proposed by our group, using the
+VES formalism and a custom target distribution[40, 74].
+Compared to the very ﬂexible and customizable VES ap-
+proach, OPES has the advantage of having much fewer
+free parameters and thus being simpler to set up and use.
+Example: Sodium
+We consider here as an example the calculation of the
+liquid-bcc phase diagram of a model of sodium[75], the
+same studied in Ref. 40. We will sample the liquid and
+solid phase over a range of temperatures and pressures,
+using a recently proposed order parameter s, called envi-
+ronment similarity collective variable[40]. Such CV pro-
+vides a measure of the crystallinity of the system, by
+comparing the local environment of the atoms to a refer-
+ence one. For this reason we will refer to it as crystallinity
+CV, but it is actually more general and can be used to
+describe a variety of phase transitions[74, 76].
+Using LAMMPS patched with PLUMED, we perform
+NPT simulations, u0(x) = β0U(x) + β0p0V (x). We can
+write the OPES equations, Eqs. (10) and Eqs. (11), via
+the following expansion CVs
+∆uβ,p,s(x) = (β −β0)U(x)+(βp−β0p0)V + (s(x) −s)2
+2σ2
+.
+(25)

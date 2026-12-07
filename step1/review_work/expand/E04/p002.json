@@ -1,0 +1,73 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 2,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p002.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b001 节标题 bbox x=104.2-248.9、y=55.0-64.0，位于页面左上、左栏起点之上（ro=0）；其下 b002 bbox x=54.0-299.1、y=80.5-723.7 构成左栏，b003 bbox x=317.0-562.2、y=54.3-723.7 构成右栏，两栏自页顶齐排到底部，栏宽相近，中间留 x=299.1-317.0 的栏间距。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页面无印刷页码；本页为纯双栏正文，无图、无表。",
+   "本页 segment 编号自 b001 起（无 b000），b001 的 bbox 已贴页顶 y=55.0，页眉带无其它 segment，未见上方缺块证据。",
+   "右栏 b003 内含行内公式 'ptg(s) = R δ(s(x) − s) ptg(x) dx'：积分号被解码成字母 'R'，减号字符在文本中为 U+2212（未丢失）；属行内数学乱码，该句同时用文字给出同一约束定义，论断仍可读。",
+   "ptg 是 p_tg 的下标被压平（多处出现），含义无歧义。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "inline_math_garbled",
+    "segments": [
+     "doc_13b0ef8e9a95:p002:b003"
+    ],
+    "finding": "右栏 b003 的 'ptg(s) = R δ(s(x) − s) ptg(x) dx' 中积分号 ∫ 被解码为 'R'，行内公式不完整；该句文字部分另述同一约束，未改文本。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p002:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "文本为 'II. / A UNIFIED APPROACH'（解析在序号后断行），bbox x=104.2-248.9、y=55.0-64.0 处于左栏起点上方，ro=0。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏整段逐字含 'umbrella sampling[5, 6]'、'metadynamics[4]'、'parallel or simulated tempering[7, 8]'、'replica exchange[9]'、'combined[10–13]' 与 's = s(x)'；行末连字符（identi-、ac-、nowa-、tem-）保留，引文号与 '−' 范围号完整，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p002:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "右栏整段逐字含 'ptg(s) = const'、'adaptive umbrella sampling[20]'、'Wang-Landau algorithm[21]'、'1/k ensemble[26]'、'variationally enhanced sampling (VES)[35]'、'OPES[3]'；行内积分式 'R δ(s(x) − s) ptg(x) dx' 的积分号被解码成 'R'，减号为 U+2212 未丢失，句内文字另述同一约束；行末连字符保留。"
+  }
+ ]
+}

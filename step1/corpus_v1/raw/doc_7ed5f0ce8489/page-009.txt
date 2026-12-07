@@ -1,0 +1,60 @@
+applied. For a given spin σ, its elements are computed by projecting the valence KS wave
+functions onto the Hubbard manifold of an atom I:
+nIσ
+mm′ =
+X
+k,ν
+f σ
+k,ν⟨ψσ
+k,ν| ˆP I
+m′m|ψσ
+k,ν⟩,
+(2)
+where m and m′ are the magnetic quantum numbers of the Hubbard manifold, ν represents
+the band labels of the KS wave functions, k indicates points in the first Brillouin zone,
+and f σ
+k,ν are occupations of the KS wave functions ψσ
+k,ν. If atomic-like orbitals (φI
+m) are
+used as projector functions (vide infra), one may define ˆP I
+m′m = |φI
+m′⟩⟨φI
+m|. Note, however,
+that if plane-wave basis sets are used, the expression of ˆP also depends on the type of the
+pseudopotential.52 Applying Hubbard U corrections also modifies the KS potential of the
+target orbitals according to
+ˆV σ
+U =
+X
+I
+U I X
+mm′
+δmm′
+2
+−nIσ
+mm′
+
+|φI
+m⟩⟨φI
+m′|,
+(3)
+where δmm′ is the Kronecker delta. It is evident from Eq. (3) that Hubbard U corrections
+exert a stabilizing influence on fully occupied orbitals, reducing their KS potential by up to
+U/2, while producing the opposite effect on empty orbitals.
+Provided a correct normalization of the Hubbard projector functions, the eigenvalues of
+nIσ
+mm′ express the occupation of the 2l+1 orbitals with numbers between 0 (fully empty) and
+1 (fully occupied). They are obtained by solving the eigenvalue problem8
+nIσvIσ
+i
+= λIσ
+i vIσ
+i ,
+(4)
+where λIσ
+i
+and vIσ
+i
+are the eigenvalues and eigenvectors, respectively, and i is a dummy index
+running from 1 to 2l + 1. This allows us to re-write the EU contribution of Eq. (1) more
+9

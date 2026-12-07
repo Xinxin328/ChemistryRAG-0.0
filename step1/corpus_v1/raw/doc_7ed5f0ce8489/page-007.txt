@@ -1,0 +1,29 @@
+tional because of their “itinerant“ behavior that arises due to the strong σ overlap between
+O-2p and M-eg orbitals. Pickett et al. adopted the cDFT approach to compute the Hub-
+bard parameters of Fe in bulk FeO as a matrix (U) with U values specific to the t2g and
+eg manifolds, respectively.27 Using a different scheme, orbital-resolved Hubbard parameters
+were obtained by mapping shell-averaged U and J parameters onto orbital-dependent inter-
+action and exchange matrices Umm′ and Jmm′ using atomic Slater integrals and Gaunt’s num-
+bers.80–83 Other works focused on the spin-dependence of U, finding that the spin-resolved
+on-site parameters can be pivotal for a physical description of magnetic systems.49,50,84
+Despite these early efforts, orbital-resolved Hubbard U parameters have not gained
+widespread use in the DFT community. This is surprising in light of the fact that orbital-
+specific Hubbard manifolds are quite common in the dynamical mean-field theory (DMFT)
+community.85–88 In the latter, Hubbard U parameters are routinely computed for manifolds
+that range from groups of orbitals (e.g., t2g models) to combinations of multiple shells local-
+ized on different atoms (e.g., d −p models)86 using cRPA in conjunction with various sets of
+Wannier projector functions that encompass the specific manifold of interest.31,32 To date,
+only a few publicly available DFT codes incorporate this capability. For example, DFT
+codes that use Wannier function-based Hubbard projectors (e.g., ONETEP89) indirectly
+facilitate orbital-resolved DFT+U calculations as the Wannier functions can be chosen to
+only represent the desired subset of orbitals, e.g., t2g.55
+In this paper we present a user-friendly yet general implementation of orbital-resolved
+DFT+U that works with any kind of Hubbard projector.
+The numerical values of the
+necessary parameters are extracted from first principles using an orbital-resolved LR-cDFT
+approach.8 We benchmark the orbital-resolved scheme by carrying out calculations of bulk
+pyrite (FeS2), bulk pyrolusite (β-MnO2) and six Fe(II) molecular hexacomplexes of varying
+ligand strength. For all of these strongly covalent compounds, the refined approach leads to
+a substantial improvement in the prediction of structural and energetic properties, aligning
+more closely with experimental observations than conventional DFT+U or even DFT+U +V .
+7

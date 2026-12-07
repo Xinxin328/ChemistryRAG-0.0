@@ -1,0 +1,161 @@
+the envisaged application from about 10−10 to 10−3 V Å−1. Particle
+accelerators typically operate at a ﬁeld strength of up to 5 × 10−3 V Å−1.
+At charged electrodes, ﬁeld strengths on the order of 0.1 V Å−1 6 can be
+found, which also marks the onset of chemical bond activation7 and
+electrofreezing of water8,9. The making and breaking of chemical
+bonds may require more than 1 V Å−110,11.
+Molecular dynamics (MD) or Monte Carlo simulations are the
+most suitable methods to understand and predict the interaction of
+liquids, electrolytes and liquid/solid interfaces with external electric
+ﬁelds because they sample the correct equilibrium distribution of
+molecular conﬁgurations. Many ﬁnite electric ﬁeld simulations12 have
+been carried out with classical force ﬁelds13–15, which typically give a
+good description for pure solvents but tend to perform poorly on
+more complex systems where charge transfer and polarisation effects
+become important, e.g., electrode/electrolyte interfaces. Ab initio MD
+(AIMD) simulations16 solve the electronic structure of the system from
+ﬁrst principles at every MD time step (usually at the density functional
+theory (DFT) level of theory) and thus give the most accurate
+description for such cases. Indeed, AIMD simulations with ﬁnite elec-
+tric ﬁelds have been carried out on a number of systems17, ranging
+from crystals12 and pure liquid water18,19 to electrode/electrolyte
+interfaces13,20–22. A serious disadvantage of AIMD simulations is that
+they are still computationally demanding, with simulation times typi-
+cally limited to a few 10 picoseconds and system sizes limited to a few
+100 atoms depending on the density functional chosen. As such, AIMD
+simulations of important ﬁeld-induced phenomena, such as dielectric
+relaxation, ionic conductivity15, electric double layer formation23 or
+capacitive charging, are prohibitively expensive due to the large
+number of atoms required to faithfully model such processes.
+The advent of machine learning (ML) has transformed the ﬁeld of
+MD simulations. It is now possible to carry out nanosecond MLMD
+simulations at virtually no loss in accuracy compared to AIMD by
+training ML potentials from just a few hundred explicit electronic
+structure calculations24–26. Originally, these ML models were designed
+to calculate potential energies and forces only, including schemes that
+decouple the total energy of the system into internal and environ-
+mental contributions27,28. Over the last years, a full bouquet of ML
+models
+has
+been
+published
+to
+predict
+dipole
+moments
+and
+polarizabilities29–36, as well as other response properties, including
+atomic polar tensors (APT)37. Following these developments, some ML
+models were recently introduced that explicitly describe the interac-
+tion of a molecular system with external electric ﬁelds and were suc-
+cessfully applied to such systems and liquids38–42. In most of these
+approaches, the ﬁeld dependence of the potential energy surface is
+explicitly or implicitly part of the ML potential38–40,42. Hence, the elec-
+tric ﬁeld is an input parameter to the ML potential, and therefore,
+training data for different ﬁeld strengths are required, which is com-
+putationally expensive at the AIMD level.
+Herein, we introduce a simple and robust alternative for MLMD
+with electric ﬁelds that learns the ﬁeld response exclusively from zero-
+ﬁeld molecular conﬁgurations, i.e., it circumvents the need to generate
+training conﬁgurations by running AIMD simulations with electric
+ﬁelds. We start from a standard potential energy surface and account
+for the interaction with the electric ﬁeld in a perturbative manner by a
+series expansion truncated at ﬁrst order, noting that the ﬁrst
+order force term can be written in terms of the APT37,43. Two ML models
+are trained: one standard ML potential for the unperturbed potential
+energy surface (here, a committee neural network potential (c-
+NNP)24,26,44) and one ML model for the APT (here, an equivariant graph
+neural network denoted “APTNN”37). Combined, they form a “per-
+turbed ML potential” (here, “perturbed neural network potential”
+(PNNP)). The two networks have no knowledge of electric ﬁeld effects
+(neither explicitly nor implicitly) because they are both trained
+exclusively on conﬁgurations sampled at zero ﬁeld, and the electric
+ﬁeld itself is not an input of the machine learning models. The
+interaction with the ﬁeld during MD simulation is, therefore, entirely
+due to the ﬁrst-order term in the series expansion given by the product
+of the APT represented by the graph neural network and the external
+ﬁeld. The use of the APT and its ML representation to calculate the
+ﬁeld-induced forces on the atoms has not been explored before, to our
+best knowledge, and represents the major conceptual advance of
+this paper.
+PNNPs are based on rigorous physical principles and follow pre-
+cisely the treatment of electric ﬁelds in quantum chemical calculations,
+where the total energy is expanded at zero ﬁeld45. The accuracy can
+thus be systematically improved by adding higher-order contributions,
+such as polarizabilities and hyperpolarizabilities, in ML representation.
+Since we do not introduce or modify ML models, the advantages and
+accuracies, but also the limitations of the two employed ML models are
+inherited. Importantly, a PNNP follows the spirit of the modern theory
+of polarization46 because the APT relates to a change of polarization
+and is thus not affected by the multivaluedness of the polarization in
+periodic boundary conditions. This makes PNNP applicable to a broad
+range of condensed phase systems typically modelled under periodic
+boundary conditions, including solids, liquids, and interfaces.
+In the following section, we describe the PNNP approach in detail.
+After validation we apply the method to simulate the dielectric
+response of pure liquid water. We demonstrate reversible polarization
+and depolarisation of liquid water as the ﬁeld strength is stepped up
+and down. Then the dielectric relaxation dynamics are analysed in
+detail, followed by the calculation of the dielectric constant from the
+response of polarization with respect to the ﬁeld strength resulting in
+excellent agreement with the experimental value. Moreover, we show
+that PNNP correctly predicts the ﬁeld-induced red shift in the O-H
+stretching mode and the ﬁeld-induced blue shift in the librational
+mode of liquid water, in very good agreement with results from AIMD.
+In the Discussion section, we compare the PNNP to previously intro-
+duced ML methods for the calculation of molecular systems with
+electric
+ﬁelds
+and
+discuss
+current
+limitations
+and
+ways
+to
+overcome them.
+Results
+Perturbed Neural Network Potential (PNNP)
+In our approach, the interaction of the atomistic system with a
+homogeneous external electric ﬁeld E is treated perturbatively via a
+series expansion truncated at ﬁrst order in the ﬁeld13,15,20,45
+HEðrN, pNÞ = H0ðrN, pNÞ  E  MðrNÞ ,
+ð1Þ
+where H0ðrN, pNÞ is the total unperturbed Hamiltonian comprised of
+the kinetic energy of the N nuclei with momenta pN and the electronic
+potential
+energy
+depending
+on
+all
+nuclear
+positions
+rN,
+H0ðrN, pNÞ = EkinðpNÞ + EpotðrNÞ, and
+−E ⋅M(rN) is the perturbation
+induced by the electric ﬁeld E acting on the total dipole moment of the
+system at zero ﬁeld M(rN). The truncation to ﬁrst order in the ﬁeld is
+expected to be accurate for the weak and medium strong electric ﬁelds
+investigated in this work, as will be demonstrated further below. The
+ﬁeld dependence of the dipole moment or, equivalently, higher order
+terms (polarizability, hyperpolarizability) may be added at stronger
+ﬁelds to account for the ﬁeld-dependent perturbation of the electronic
+structure47. Applying Hamilton’s equation of motion, we get the force
+acting on atom i
+Fiξ =  ∂EpotðrNÞ
+∂riξ
++
+X
+ζ
+∂Mζ
+∂riξ
+Eζ ,
+ð2Þ
+where ζ = x, y, z and ξ = x, y, z represent the three Cartesian coordi-
+nates and Eζ is the ζ-component of E. The ﬁrst term is the force on the
+nuclei in the absence of an electric ﬁeld, and the second term is the
+ﬁeld-induced contribution which can be written in terms of the
+Article
+https://doi.org/10.1038/s41467-024-52491-3
+Nature Communications|   (2024) 15:8192 
+2

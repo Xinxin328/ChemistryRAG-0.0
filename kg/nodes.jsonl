@@ -1,0 +1,50 @@
+{"node_id": "sw:LAMMPS", "kind": "software", "name": "LAMMPS", "version": null, "version_uncertain": false}
+{"node_id": "sw:GROMACS", "kind": "software", "name": "GROMACS", "version": null, "version_uncertain": false}
+{"node_id": "sw:GROMACS:2020.369", "kind": "software", "name": "GROMACS", "version": "2020.369", "version_uncertain": false}
+{"node_id": "thr:cut-off:0.9nm", "kind": "threshold", "name": "cut-off 0.9nm", "parameter": "cut-off", "value": "0.9", "unit": "nm"}
+{"node_id": "thr:pressure:1bar", "kind": "threshold", "name": "pressure 1bar", "parameter": "pressure", "value": "1", "unit": "bar"}
+{"node_id": "sw:GROMACS:2021.569", "kind": "software", "name": "GROMACS", "version": "2021.569", "version_uncertain": false}
+{"node_id": "thr:cut-off:0.8nm", "kind": "threshold", "name": "cut-off 0.8nm", "parameter": "cut-off", "value": "0.8", "unit": "nm"}
+{"node_id": "thr:time_step:2fs", "kind": "threshold", "name": "time step 2fs", "parameter": "time step", "value": "2", "unit": "fs"}
+{"node_id": "sw:GROMACS:2021.5", "kind": "software", "name": "GROMACS", "version": "2021.5", "version_uncertain": false}
+{"node_id": "thr:temperature:930K", "kind": "threshold", "name": "temperature 930K", "parameter": "temperature", "value": "930", "unit": "K"}
+{"node_id": "thr:temperature:9a", "kind": "threshold", "name": "temperature 9a", "parameter": "temperature", "value": "9", "unit": "a"}
+{"node_id": "thr:time_step:1fs", "kind": "threshold", "name": "time step 1fs", "parameter": "time step", "value": "1", "unit": "fs"}
+{"node_id": "sw:i-PI", "kind": "software", "name": "i-PI", "version": null, "version_uncertain": false}
+{"node_id": "thr:time_step:0.5fs", "kind": "threshold", "name": "time step 0.5fs", "parameter": "time step", "value": "0.5", "unit": "fs"}
+{"node_id": "sw:CP2K", "kind": "software", "name": "CP2K", "version": null, "version_uncertain": false}
+{"node_id": "sw:CP2K:9.041", "kind": "software", "name": "CP2K", "version": "9.041", "version_uncertain": false}
+{"node_id": "sw:PyMOL:2.5.4", "kind": "software", "name": "PyMOL", "version": "2.5.4", "version_uncertain": false}
+{"node_id": "thr:temperature:200K", "kind": "threshold", "name": "temperature 200K", "parameter": "temperature", "value": "200", "unit": "K"}
+{"node_id": "thr:temperature:500K", "kind": "threshold", "name": "temperature 500K", "parameter": "temperature", "value": "500", "unit": "K"}
+{"node_id": "thr:temperature:50K", "kind": "threshold", "name": "temperature 50K", "parameter": "temperature", "value": "50", "unit": "K"}
+{"node_id": "thr:temperature:300K", "kind": "threshold", "name": "temperature 300K", "parameter": "temperature", "value": "300", "unit": "K"}
+{"node_id": "sw:VASP", "kind": "software", "name": "VASP", "version": null, "version_uncertain": false}
+{"node_id": "sw:Gaussian:1.2", "kind": "software", "name": "Gaussian", "version": "1.2", "version_uncertain": false}
+{"node_id": "sw:GROMACS:2019.2", "kind": "software", "name": "GROMACS", "version": "2019.2", "version_uncertain": false}
+{"node_id": "sw:Gaussian:2.7", "kind": "software", "name": "Gaussian", "version": "2.7", "version_uncertain": false}
+{"node_id": "sw:VASP:5.4.4", "kind": "software", "name": "VASP", "version": "5.4.4", "version_uncertain": false}
+{"node_id": "thr:energy_cutoff:400eV", "kind": "threshold", "name": "energy cutoff 400eV", "parameter": "energy cutoff", "value": "400", "unit": "eV"}
+{"node_id": "thr:energy_cutoff:800eV", "kind": "threshold", "name": "energy cutoff 800eV", "parameter": "energy cutoff", "value": "800", "unit": "eV"}
+{"node_id": "thr:k-point:0.1Å", "kind": "threshold", "name": "k-point 0.1Å", "parameter": "k-point", "value": "0.1", "unit": "Å"}
+{"node_id": "thr:u_value:7.37eV", "kind": "threshold", "name": "u value 7.37eV", "parameter": "u value", "value": "7.37", "unit": "eV"}
+{"node_id": "thr:mae:0.27eV", "kind": "threshold", "name": "mae 0.27eV", "parameter": "mae", "value": "0.27", "unit": "eV"}
+{"node_id": "thr:mae:0.57eV", "kind": "threshold", "name": "mae 0.57eV", "parameter": "mae", "value": "0.57", "unit": "eV"}
+{"node_id": "thr:k-point:1000k", "kind": "threshold", "name": "k-point 1000k", "parameter": "k-point", "value": "1000", "unit": "k"}
+{"node_id": "thr:cutoff:6Å", "kind": "threshold", "name": "cutoff 6Å", "parameter": "cutoff", "value": "6", "unit": "Å"}
+{"node_id": "thr:cutoff:22Å", "kind": "threshold", "name": "cutoff 22Å", "parameter": "cutoff", "value": "22", "unit": "Å"}
+{"node_id": "thr:pressure:19bar", "kind": "threshold", "name": "pressure 19bar", "parameter": "pressure", "value": "19", "unit": "bar"}
+{"node_id": "thr:temperature:10K", "kind": "threshold", "name": "temperature 10K", "parameter": "temperature", "value": "10", "unit": "K"}
+{"node_id": "thr:pressure:0.05bar", "kind": "threshold", "name": "pressure 0.05bar", "parameter": "pressure", "value": "0.05", "unit": "bar"}
+{"node_id": "thr:pressure:0.4bar", "kind": "threshold", "name": "pressure 0.4bar", "parameter": "pressure", "value": "0.4", "unit": "bar"}
+{"node_id": "thr:timestep:0.5fs", "kind": "threshold", "name": "timestep 0.5fs", "parameter": "timestep", "value": "0.5", "unit": "fs"}
+{"node_id": "thr:timestep:2fs", "kind": "threshold", "name": "timestep 2fs", "parameter": "timestep", "value": "2", "unit": "fs"}
+{"node_id": "sys:ZrO2", "kind": "system", "name": "ZrO2"}
+{"node_id": "thr:temperature:573K", "kind": "threshold", "name": "temperature 573K", "parameter": "temperature", "value": "573", "unit": "K"}
+{"node_id": "thr:cut-off:700eV", "kind": "threshold", "name": "cut-off 700eV", "parameter": "cut-off", "value": "700", "unit": "eV"}
+{"node_id": "sw:ioChem-BD", "kind": "software", "name": "ioChem-BD", "version": null, "version_uncertain": false}
+{"node_id": "thr:time_step:0.1fs", "kind": "threshold", "name": "time step 0.1fs", "parameter": "time step", "value": "0.1", "unit": "fs"}
+{"node_id": "thr:time_step:1.5fs", "kind": "threshold", "name": "time step 1.5fs", "parameter": "time step", "value": "1.5", "unit": "fs"}
+{"node_id": "thr:pressure:2GPa", "kind": "threshold", "name": "pressure 2GPa", "parameter": "pressure", "value": "2", "unit": "GPa"}
+{"node_id": "thr:rmse:0.013a", "kind": "threshold", "name": "rmse 0.013a", "parameter": "rmse", "value": "0.013", "unit": "a"}
+{"node_id": "thr:timestep:1ps", "kind": "threshold", "name": "timestep 1ps", "parameter": "timestep", "value": "1", "unit": "ps"}

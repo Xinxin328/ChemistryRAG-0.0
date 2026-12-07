@@ -1,0 +1,161 @@
+{
+ "version": "step2-3.0",
+ "corpus": {
+  "approved_segments": "step1/review_round4/approved_segments.jsonl",
+  "segment_decisions": "step1/review_round4/segment_review_decisions.jsonl",
+  "page_review_log": "step1/review_round4/page_review_log.jsonl",
+  "document_labels": "step1/review_round4/document_labels.jsonl",
+  "software_evidence": "step1/review_round4/software_and_license_evidence.jsonl",
+  "manifest": "step1/review_round4/manifest.jsonl",
+  "documents_dir": "step1/corpus_v1/documents",
+  "contamination_check_only": [
+   "step1/review_v1/development_questions.jsonl",
+   "step3/questions.jsonl"
+  ]
+ },
+ "chunking": {
+  "chunk_version": "step2-chunk-1.0",
+  "tokenizer": "models/Qwen3-Embedding-0.6B/tokenizer.json",
+  "target_tokens": 400,
+  "overlap_tokens": 40,
+  "max_index_tokens": 512,
+  "line_merge": {
+   "indent_pt": 8.0,
+   "skip_excluded_kinds": [
+    "page_artifact",
+    "figure_text",
+    "cover",
+    "front_matter",
+    "back_matter"
+   ]
+  },
+  "abbreviations": [
+   "al",
+   "e.g",
+   "i.e",
+   "Fig",
+   "Figs",
+   "Eq",
+   "Eqs",
+   "Ref",
+   "Refs",
+   "ca",
+   "vs",
+   "approx",
+   "No",
+   "Supplementary Fig",
+   "Tab",
+   "cf",
+   "etc",
+   "resp"
+  ]
+ },
+ "labels": {
+  "label_version": "step2-labels-1.1",
+  "label_source": "rule:scripts/step2/build_chunks.py",
+  "software_names": {
+   "VASP": [
+    "VASP",
+    "Vienna ab initio simulation package",
+    "Vienna Ab-initio Simulation Package"
+   ],
+   "Gaussian": [
+    "Gaussian 16",
+    "Gaussian 09",
+    "Gaussian09",
+    "Gaussian16"
+   ],
+   "CP2K": [
+    "CP2K"
+   ],
+   "RASPA": [
+    "RASPA"
+   ],
+   "Zeo++": [
+    "Zeo++"
+   ],
+   "Quantum ESPRESSO": [
+    "Quantum ESPRESSO",
+    "Quantum Espresso",
+    "QUANTUM ESPRESSO"
+   ],
+   "LAMMPS": [
+    "LAMMPS"
+   ],
+   "FLARE": [
+    "FLARE"
+   ],
+   "i-PI": [
+    "i-PI"
+   ],
+   "librascal": [
+    "librascal"
+   ],
+   "AiiDA": [
+    "AiiDA"
+   ],
+   "ioChem-BD": [
+    "ioChem-BD"
+   ],
+   "Bruker OPUS": [
+    "Bruker OPUS",
+    "OPUS"
+   ],
+   "PFP": [
+    "PFP"
+   ],
+   "Matlantis": [
+    "Matlantis"
+   ],
+   "DREIDING": [
+    "DREIDING"
+   ],
+   "UFF": [
+    "UFF"
+   ],
+   "TraPPE": [
+    "TraPPE"
+   ],
+   "Python": [
+    "Python"
+   ]
+  }
+ },
+ "embedding": {
+  "model_dir": "models/Qwen3-Embedding-0.6B",
+  "model_id": "Qwen/Qwen3-Embedding-0.6B",
+  "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "source": "https://hf-mirror.com (mirror of huggingface.co), files checked against upstream sha256/git oids",
+  "weights_sha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+  "tokenizer_sha256": "def76fb086971c7867b829c23a26261e38d9d74e02139253b38aeb9df8b4b50a",
+  "license": "apache-2.0",
+  "dimension": 1024,
+  "dtype": "float32",
+  "pooling": "last_token",
+  "padding_side": "left",
+  "normalize": "l2",
+  "similarity": "inner_product_on_l2_normalized (cosine)",
+  "document_prefix": "",
+  "query_template": "Instruct: {task}\nQuery:{query}",
+  "query_task": "Given a computational chemistry question, retrieve passages from research papers that contain the evidence needed to answer it",
+  "batch_size": 8
+ },
+ "bm25": {
+  "k1": 0.9,
+  "b": 0.4,
+  "tokenizer_version": "step2-bm25-tok-1.0"
+ },
+ "retrieval": {
+  "bm25_candidates": 40,
+  "vector_candidates": 40,
+  "fusion": "rrf",
+  "rrf_k": 60,
+  "final_k": 5,
+  "dedupe_overlap_ratio": 0.5,
+  "log_path": "step2/logs/retrieval_log_kb_v2.jsonl",
+  "_note": "3C fixed delivery: hybrid RRF (20+20, k=60) + late-interaction rerank over the fused top-20; +14pp Hit@5 on the 50-answerable dev set, ~8x query latency",
+  "card_route": true,
+  "card_candidates": 20
+ },
+ "output_dir": "step2/kb_v2"
+}

@@ -1,0 +1,277 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/classical_md/10.1038_s41467-025-57983-4",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "output": 12,
+  "paper_input": 45,
+  "dataset": 151,
+  "figure_data": 2,
+  "other": 13,
+  "doc": 4
+ },
+ "files_checked": 196,
+ "software_repos": [],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/structure_topology/system_dabbled.psf",
+   "kind": "paper_input",
+   "size": 9841038
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/product.in",
+   "kind": "paper_input",
+   "size": 1883
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/ionized.psf",
+   "kind": "paper_input",
+   "size": 16351900
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/fixha_ann.in",
+   "kind": "paper_input",
+   "size": 1917
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/min.in",
+   "kind": "paper_input",
+   "size": 2052
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/fixbb_heat.in",
+   "kind": "paper_input",
+   "size": 1922
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/fixha_eq.in",
+   "kind": "paper_input",
+   "size": 1833
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/fixha_heat.in",
+   "kind": "paper_input",
+   "size": 1916
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/fixbb_ann.in",
+   "kind": "paper_input",
+   "size": 1917
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/free_heat.in",
+   "kind": "paper_input",
+   "size": 1920
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/fixbb_eq.in",
+   "kind": "paper_input",
+   "size": 1833
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/free_eq.in",
+   "kind": "paper_input",
+   "size": 1830
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65d/fixbb_ann.in",
+   "kind": "paper_input",
+   "size": 1917
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65d/fixbb_heat.in",
+   "kind": "paper_input",
+   "size": 1922
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65d/fixha_heat.in",
+   "kind": "paper_input",
+   "size": 1916
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65d/fixha_ann.in",
+   "kind": "paper_input",
+   "size": 1917
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65d/fixbb_eq.in",
+   "kind": "paper_input",
+   "size": 1833
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65d/product.in",
+   "kind": "paper_input",
+   "size": 1883
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65d/free_eq.in",
+   "kind": "paper_input",
+   "size": 1830
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65d/min.in",
+   "kind": "paper_input",
+   "size": 2052
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65d/ionized.psf",
+   "kind": "paper_input",
+   "size": 16351849
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65d/fixha_eq.in",
+   "kind": "paper_input",
+   "size": 1833
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65d/free_heat.in",
+   "kind": "paper_input",
+   "size": 1920
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose2_K65p/free_heat.in",
+   "kind": "paper_input",
+   "size": 1920
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose2_K65p/free_eq.in",
+   "kind": "paper_input",
+   "size": 1830
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/trajectories_10-ns_stride/10.dcd",
+   "kind": "output",
+   "size": 75088692
+  },
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/trajectories_10-ns_stride/11.dcd",
+   "kind": "output",
+   "size": 70949956
+  },
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/trajectories_10-ns_stride/12.dcd",
+   "kind": "output",
+   "size": 76271188
+  },
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/trajectories_10-ns_stride/9.dcd",
+   "kind": "output",
+   "size": 73314948
+  },
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/trajectories_10-ns_stride/8.dcd",
+   "kind": "output",
+   "size": 73314948
+  },
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/trajectories_10-ns_stride/6.dcd",
+   "kind": "output",
+   "size": 120023540
+  },
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/trajectories_10-ns_stride/7.dcd",
+   "kind": "output",
+   "size": 75679940
+  },
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/trajectories_10-ns_stride/5.dcd",
+   "kind": "output",
+   "size": 111154820
+  },
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/trajectories_10-ns_stride/4.dcd",
+   "kind": "output",
+   "size": 127709764
+  },
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/trajectories_10-ns_stride/1.dcd",
+   "kind": "output",
+   "size": 99329860
+  },
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/trajectories_10-ns_stride/3.dcd",
+   "kind": "output",
+   "size": 121206036
+  },
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/trajectories_10-ns_stride/2.dcd",
+   "kind": "output",
+   "size": 112928564
+  },
+  {
+   "path": "data/10.5281_zenodo.14853893/data.zip!/data/structure_topology/system_dabbled.pdb",
+   "kind": "dataset",
+   "size": 3891906
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/ionized.pdb",
+   "kind": "dataset",
+   "size": 8844757
+  },
+  {
+   "path": "data/10.5281_zenodo.14885834/glpg_md.tar.gz!/input/pose1_K65p/free.pdb",
+   "kind": "dataset",
+   "size": 8844757
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.5281_zenodo.14853893/data.zip",
+   1039570539
+  ],
+  [
+   "data/10.5281_zenodo.14885834/glpg_md.tar.gz",
+   51146166
+  ],
+  [
+   "data/10.6084_m9.figshare.26403124/Active_non_sharpened.mrc",
+   67109888
+  ],
+  [
+   "data/10.6084_m9.figshare.26403124/Active_sharpened.mrc",
+   67109888
+  ],
+  [
+   "data/10.6084_m9.figshare.26403124/FFA2Gi_active.pdb",
+   724711
+  ],
+  [
+   "data/10.6084_m9.figshare.26403124/FFA2_inactive.pdb",
+   177475
+  ],
+  [
+   "data/10.6084_m9.figshare.26403124/Inactive_non_sharpened.mrc",
+   108001024
+  ],
+  [
+   "data/10.6084_m9.figshare.26403124/Inactive_sharpened.mrc",
+   108001024
+  ],
+  [
+   "meta.json",
+   2288
+  ],
+  [
+   "paper.pdf",
+   4867807
+  ],
+  [
+   "si/41467_2025_57983_MOESM1_ESM.pdf",
+   17823708
+  ],
+  [
+   "si/41467_2025_57983_MOESM2_ESM.pdf",
+   2050000
+  ],
+  [
+   "si/41467_2025_57983_MOESM3_ESM.pdf",
+   10939184
+  ],
+  [
+   "si/41467_2025_57983_MOESM4_ESM.xlsx",
+   1705289
+  ]
+ ]
+}

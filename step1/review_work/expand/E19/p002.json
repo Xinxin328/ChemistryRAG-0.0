@@ -1,0 +1,83 @@
+{
+ "page": {
+  "doc_id": "doc_b7cf3959b951",
+  "pdf_page": 2,
+  "image": "step1/corpus_v1/review_images/doc_b7cf3959b951-p002.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000–b002 均在 x=42.5–292.0（左栏），b003–b004 在 x=303.3–552.8（右栏）；左右栏各自从 y≈49 起到底部 (y≈729) 连续排布，栏界清晰无跨栏块。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "ro 先左栏 b000→b001→b002，再右栏 b003→b004，符合两栏自上而下阅读顺序。",
+   "全页系统性丢失 fi/fl 连字：'eld/elds'（field/fields）、'rst'（first）、'purication'、'simplied'、'identication'、'specic'、'tting'、'signicant'、'conned'、'on-the-y'；词义可由上下文恢复。",
+   "b004 中 'The MLP applied to / MOFs / is / therefore / expected' 一类逐词斜杠分隔是两端对齐行的空隙被拆成独立 token，未丢词。",
+   "b000 从句中开始，承接第 1 页 b026 末尾的段落，属跨页续段。",
+   "页面上未印出页码，printed_page 为 null。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_b7cf3959b951:p002:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "数值与化学式逐字保留：'CO2'、'CH4'、'H2O'、'24% of the total EU energy demand'、'MOF-5'、'V2Cl2.8(btdd)'、'V(II)'；fi 连字丢失使 'puriﬁcation' 显示为 'purication'、'rst' 为 'first'，词义可恢复。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "方法名逐字可读：'dispersion-corrected density functional theory (DFT)'、'AIMD'、'pico-second time-scales'、'less than hundreds of atoms'、'Van Speybroeck et al.23'；仅 fi 连字丢失（'eld'、'renement'）。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "术语与量纲逐字保留：'classical force eld (FF)'、'Lorentz Berthelot mixing rules'、'micro-second time scales'、'several nanometer length scales'；本块在页末截断处与下一页续接，自身句子完整到 'between generic'。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p002:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "缩写与专名逐字可读：'universal force eld (UFF)'、'Dreiding'、'MOF-OMS/guest molecule'；'simplied'/'identication'/'specic' 为 fi 连字丢失，句末 'trivial task.32' 引用号齐全。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p002:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "化学式与材料名逐字保留：'Mg(II)-OMS'、'Mg2(dobpdc)'、'UiO-66'、'ZIF-8'、'Mg-MOF-74'、'Behler and Parrinello.33'；两端对齐行的逐词空隙被拆为 '/' 分隔 token，未丢词，fi/fl 连字丢失（'tting'、'conned'、'on-the-y'）。"
+  }
+ ]
+}

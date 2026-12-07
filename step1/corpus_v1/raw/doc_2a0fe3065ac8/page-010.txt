@@ -1,0 +1,133 @@
+Ac-Ala3-NHMe, where less local minima are found per energy unit
+(Supplementary Fig. 11a). The largest observed energy difference
+corresponds to 0.57 eV, where the minima with the largest potential
+energy (top) and the lowest potential energy (bottom) as well as an
+example structure from the intermediate energy regime (middle) are
+shown in Fig. 6c). We ﬁnd the observed geometries to be in line with
+the expectation that higher energy conﬁgurations promote an
+unfolding of the carbon chain.
+Funnels are sets of local minima separated from other sets of local
+minima by large energy barriers. The detection of folding funnels plays
+an important role in protein folding and ﬁnding native states, which
+determine the biological functioning and properties of proteins. The
+combinatorial explosion of the number of minima conﬁgurations
+makes funnel detection unfeasible with ab initio methods or compu-
+tationally expensive MLFFs. We use the visited minima and the tran-
+sition state energies that are estimated from the MD between
+successive minima to create a so-called disconnectivity graph66. It
+allows detect multiple funnels in the PES of DHA, which are separated
+by energy barriers up to 3 eV (Supplementary Fig. 12).
+Ac-Ala-NHMe is a popular example system for bio-molecular
+simulations, as its conformational changes are primarily determined
+by Ramachandran dihedral angles. These dihedral angles also play a
+crucial role in representing important degrees of freedom in sig-
+niﬁcantly larger peptides or proteins67. Here, we go beyond this simple
+example and use the minima hopping algorithm to explore 10k minima
+of Ac-Ala3-NHMe and visualize their locations in a Ramachandran plot
+(green in Fig. 6d) for twoselected backbone angles ϕ and ψ (Fig. 6e).By
+investigating high-density minima regions and comparing them to the
+training data (blue in 6d), we can show that SO3KRATES ﬁnds minima in
+PES regions, which highlights the capability of the model to extra-
+polate beyond known conformations. Extrapolation to unknown parts
+of the PES is inevitable for the application of MLFFs in bio-molecular
+simulations, since the computational cost of DFT only allows to sample
+sub-regions of the PES for increasingly large structures.
+To conﬁrm the physical validity of the found minima, we select
+one equilibrium geometry from each of the four highest density
+regions in the Ramachandran plots (A–D in Fig. 6d). A comparison of
+the corresponding energies predicted by SO3KRATES with DFT single
+point calculations (Fig. 6f) shows excellent agreement with a mean
+deviation of 3.45 meV for this set of four points. Remarkably, the
+minimum in the unsampled region of the PES (gray box in Fig. 6d)
+only deviates by a mere 0.7 meV in energy. We further compare the
+SO3KRATES relaxed structure to structures obtained from a DFT
+relaxation, initiated from the same starting points. For minima A and B,
+we again ﬁnd excellent agreement with an energy error of 2.38 meV
+and 3.57 meV, respectively. The extrapolated minima D shows a
+slightly increased deviation (41.84 meV), which aligns with our expec-
+tation that the model performs optimally within the training data
+regime. Further, minima A, B, and D show good agreement with the
+backbone angles obtained from DFT relaxations (Fig. 6g).
+For minimum C, we ﬁnd the largest energy deviation w. r. t. both,
+DFT single point calculation and DFT relaxation. When comparing the
+relaxed structures, we observe a rotation of 180∘for one methyl group,
+the addition of a hydrogen bond and a stronger steric strain in the
+SO3KRATES prediction. These deviations coincide with a relatively large
+distance in the ϕ-ψ plane (Fig. 6g). To investigate the extend of mini-
+mum 3, we have generated random perturbations of the equilibrium
+geometry from which additional relaxation runs have been initiated.
+All optimizations returned into the original minimum (Supplementary
+Fig. 11b), conﬁrming that it is not an artifact due to a non-smooth or
+noisy PES representation.
+Discussion
+Long-timescale MD simulations are essential to reveal converged
+dynamic and thermodynamic observables of molecular systems60,68–71.
+Despite achieving low test errors, many state-of-the-art MLFFs exhibit
+unpredictable behavior caused by the accumulation of unphysical
+contributions to the output, making it extremely difﬁcult or even
+impossible to reach extended timescales32. This prevents the extrac-
+tion of physically faithful observables at scale. Ongoing research aims
+at improving stability by incorporating physically meaningful induc-
+tive biases via various kinds of symmetry constraints8,11,17,36,37,72,73, but
+the large computational cost of current solutions mitigates many
+practical advantages.
+We overcome the challenging trade-off between stability and
+computational cost by combining two concepts—a Euclidean self-
+attention mechanism and the EV as efﬁcient representation for mole-
+cular geometry—within the equivariant transformer architecture
+SO3KRATES. The exceptional performance of our approach is due to the
+decoupling of invariant and equivariant information, which enables a
+substantial reduction in computational complexity compared to other
+equivariant models.
+Our architecture strategically emphasizes the importance of the
+more signiﬁcant invariant features over equivariant ones, resulting in a
+more efﬁcient allocation of computational resources. While equivar-
+iant features carry important directional information, the core of ML
+inference lies in the invariant features. Only invariant features can be
+subjected to powerful non-linear transformations within the archi-
+tecture, while equivariant features essentially have to be passed-
+through to the output in order to be preserved. In our implementation,
+the computationally cheap invariant parts (l = 0) of the model are
+allowed to use signiﬁcantly more parameters than the costly equivar-
+iant ones (l > 0). Despite this heavy parameter reduction of the
+equivariant components, desirable properties associated with equiv-
+ariant models, such as high data efﬁciency, reliable MD stability, and
+temperature extrapolation, could still be preserved.
+In the context of MD simulations, we found that the equivariant
+network (SO3KRATES with lmax>0) gives smaller force error distributions
+than its invariant counterpart (SO3KRATES with lmax = 0). This effect,
+however, is only visible when the force error is investigated on a per-
+structure and not on the per-atom level. This observation indicates
+that the invariant network over-ﬁts to certain structures. We also found
+the equivariant model to remain stable across a large range of tem-
+peratures, whereas the stability of the invariant model quickly
+decreases with increasing temperature. Since higher temperatures
+increase the probability of out-of-distribution geometries, this may
+hint towards a better extrapolation behavior of the equivariant model.
+Applying the SO3KRATES architecture to different structures from
+the MD22 benchmark, including peptides (Ac-Ala3-NHMe, DHA) and
+supra-molecular structures (AT-AT, buckyball catcher, double walled
+nanotube), yields stable molecular dynamics (MD) simulations with
+remarkable timescales on the order of tens of nanoseconds per day.
+This enables the computation of experimentally relevant observables,
+including power spectra and converged distributions for the radius of
+gyration for small peptides. We have also shown, that SO3KRATES reli-
+ably reveals conformational changes in small bio-molecules on the
+example of DHA and Ac-Ala3-NHMe. To that end, SO3KRATES is able to
+predict physically valid minima conformations that have not been part
+of the training data. The representative nature of Ac-Ala3-NHMe holds
+the potential that a similar behavior can be obtained for much larger
+peptides and proteins. The limited availability of ab-initio data for
+structures at this scale, makes extrapolation to unknown parts of the
+PES a crucial ingredient on the way to large scale bio-molecular
+modeling.
+In a recent line of work, methods have been proposed that aim to
+reduce the computational complexity of SO(3) convolutions74,75. They
+serve as a drop-in replacement for full SO(3) convolutions whereas the
+method presented here allows to fully avoid expensive SO(3) con-
+volutions within the message passing paradigm. This result as well as
+ours demonstrates that the optimization of equivariant interaction is
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+10

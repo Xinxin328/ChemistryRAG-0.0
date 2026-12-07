@@ -1,0 +1,96 @@
+where the total dipole moment, M, is sampled at zero electric ﬁeld and
+ϵ∞= 1.7258 is the optical dielectric constant for liquid water. Indeed,
+sampling the total dipole moment M along zero ﬁeld c-NNP
+trajectories, we obtain a converged value ϵr = 90.6 ± 1.7 only after 3
+ns (see Supplementary Fig. S4), similarly as in previous simulations59.
+The reason for the difference in the dielectric constant from the ﬁeld
+sweep and from zero ﬁeld simulation is not known but could be due to
+a number of reasons. The ﬂuctuations of the polarization are likely to
+be more sensitive to simulation details than the mean values, e.g.,
+thermostat used, ﬁnite system size and remaining inaccuracies of the
+PNNP. Moreover, the approximations made to derive the dielectric
+constant in terms of the polarization ﬂuctuations from Eq. (7)60 could
+also contribute to the difference.
+Field-dependent IR spectra
+The APTs and nuclear velocities along the PNNP trajectories give direct
+accessto the time derivative of the dipolemoment, _M, according to Eq.
+(4), and the frequency (ω)-dependent Beer-Lambert absorption coef-
+ﬁcient of IR spectroscopy, α(ω),
+αðωÞnðωÞ =
+π
+3Vcϵ0kBT
+1
+2π
+Z 1
+1
+dt eiωt
+_Mð0Þ _MðtÞ
+D
+E
+,
+ð9Þ
+where n(ω) is the frequency-dependent refractive index, c is the speed
+of light in vacuum, kB is the Boltzmann constant and T the
+temperature. In Fig. 5 we present the calculated spectrum as obtained
+from c-NNP MD at zero ﬁeld strength and from PNNP MD at ﬁnite ﬁeld
+strengths. The experimental IR spectrum at zero-ﬁeld61 is very well
+reproduced using the RPBE-D3 functional, as reported previously37.
+The spectrum remains remarkably insensitive to the presence of an
+electric ﬁeld in the linear regime and beyond, up to about 0.0514 V Å−1.
+For larger ﬁelds, we observe a systematic red-shift of the intramole-
+cular OH stretching vibration at around 3500 cm−1, by approximately
+100 cm−1 at 0.2057 V Å−1. A redshift of the OH stretch is generally
+ascribed to the formation of stronger intermolecular hydrogen
+bonds62–64, here induced by the external electric ﬁeld. This notion is
+further supported by the systematic blue shift of the librational band at
+around 600 cm−1 by approximately 200 cm−1 at 0.2057 V Å−1 suggesting
+that the interaction with the ﬁeld leads to a stiffening of the potential
+for rotational motion of the water molecules65. This is in line with a
+previous study describing water at these ﬁeld strengths to be more ice-
+like8,9. The trends in the IR spectra agree very well with previously
+published results obtained from other approaches that differ in many
+aspects from our method, e.g., AIMD simulations with external electric
+ﬁelds8 and MLMD simulations using the FIREANN-wF model42. The
+computed band shifts are thus a sensitive ﬁngerprint of the local
+electric ﬁelds. In turn, such calculations may provide a way to estimate
+the local ﬁeld strength in a sample from their measured IR spectrum.
+Discussion
+In this work, we extend MLMD simulations to include the interaction
+with an external electric ﬁeld by adding the ﬁeld-induced perturba-
+tion up to ﬁrst-order to the unperturbed Hamiltonian (Eq. (1)). The
+resulting force equation (Eq. (2)) allows us to separately calculate the
+unperturbed forces from a standard machine learning potential
+(here: a c-NNP) and the ﬁeld-induced forces from the APTNN. The
+force calculation, therefore, rigorously follows the laws of electro-
+statics without any additional approximations.
+The resulting scheme termed PNNP MD has several advantages:
+First, the approach is modular because the electric ﬁeld contribution is
+Fig. 4 | Polarization and dielectric constant. The time-averaged polarization of
+liquid water, 〈Pz〉, is shown as a function of the applied electric ﬁeld along the z-
+direction, Ez. Data points obtained from the ﬁeld sweep in the forward (backward)
+direction, where the ﬁeld is stepped up (down), are depicted in blue (red) triangles.
+Data points in the linear response regime between 0 and 0.0154 V Å−1 are ﬁt to
+straight lines with zero intercept. The data were averaged over the Perturbed
+Neural Network Potential molecular dynamics (PNNP MD) trajectories shown in
+Fig. 3 (Supplementary Fig. S2) for forward (backwards) sweep and converted to
+polarization according to Eq. (6). The number of polarization samples averaged
+over was 180001 in the linear regime and 80001 in the non-linear regime. The
+standard error of the mean (SEM) is displayed and was calculated as the standard
+deviation of the sample divided by the square root of the sample size, adjusted for
+statistical inefﬁciency. To this end, a literature autocorrelation time of 10ps was
+used99. The weighted averages over data from forward and backward sweeps are
+depicted in green circles and ﬁt into a straight line. The linear response regime is
+shown enlarged in the inset. The slope is used to obtain the dielectric constant
+according to Eq. (7). Source data are provided in the Source Data ﬁles.
+Fig. 5 | Field-dependent Infrared (IR) spectrum of liquid water. The product of
+Beer-Lambert absorption coefﬁcient and refractive index, αðeνÞnðeνÞ, Eq. (9), is shown
+as a function of the vibrational wavenumber ~ν for different applied electric ﬁeld
+strengths, as indicated. The time derivative of the polarization is directly obtained
+from the Atomic Polar Tensor Neural Network (APTNN) and the atomic velocities
+sampled along the Perturbed Neural Network Potential molecular dynamics (PNNP
+MD) trajectories via Eq. (4). The experimental spectrum at zero ﬁeld (shown in
+shaded grey) is taken from ref. 61. Source data are provided in the Source Data ﬁles.
+Article
+https://doi.org/10.1038/s41467-024-52491-3
+Nature Communications|   (2024) 15:8192 
+6

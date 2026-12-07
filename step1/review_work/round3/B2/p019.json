@@ -1,0 +1,526 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 19,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p019.png",
+  "printed_page": 19,
+  "layout": "single_column",
+  "visual_anchor": "Wide Eq.(6) near top with large square brackets around exp[-(d_ij^(n))^2 / 2(l^(n))^2] and two-line sum limits; Eqs.(11)-(12) for F_ia and V_ia at page bottom",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Display Eqs.(6)-(12) split into fragments; all held as formula",
+   "Eq.(6) fragment order wrong: right part b008/b010 (ro 4-5) precede left-hand side b004 (ro 6); large brackets emitted as control characters \\x14/\\x15",
+   "Product symbol in Eq.(8) rendered as 'Y', summation as 'X'; varphi_cut rendered as 'ϕ'",
+   "Prose that defines notation with stacked super/subscripts split onto separate text lines (b000 inline fraction, b002, b012) is held; prose where the symbol is incidental is approved with caveats"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq.6",
+    "segments": [
+     "doc_3806d3c18816:p019:b004",
+     "doc_3806d3c18816:p019:b005",
+     "doc_3806d3c18816:p019:b006",
+     "doc_3806d3c18816:p019:b007",
+     "doc_3806d3c18816:p019:b008",
+     "doc_3806d3c18816:p019:b009",
+     "doc_3806d3c18816:p019:b010"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Seven fragments, out of order; brackets as control characters, sums as 'X'."
+   },
+   {
+    "label": "Eq.7",
+    "segments": [
+     "doc_3806d3c18816:p019:b016"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "Quadratic 2-body cutoff; minus signs present, superscript/subscript split."
+   },
+   {
+    "label": "Eq.8",
+    "segments": [
+     "doc_3806d3c18816:p019:b017",
+     "doc_3806d3c18816:p019:b018",
+     "doc_3806d3c18816:p019:b019"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "3-body cutoff as product; product sign rendered as 'Y'."
+   },
+   {
+    "label": "Eq.9",
+    "segments": [
+     "doc_3806d3c18816:p019:b022"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "Covariance matrix definition; sigma_n^2 split onto separate lines."
+   },
+   {
+    "label": "Eq.10",
+    "segments": [
+     "doc_3806d3c18816:p019:b025"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "eta definition with Sigma^-1; inverse exponent kept as 'Σ−1'."
+   },
+   {
+    "label": "Eq.11",
+    "segments": [
+     "doc_3806d3c18816:p019:b032"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "GP mean force; transpose and subscript split onto separate lines."
+   },
+   {
+    "label": "Eq.12",
+    "segments": [
+     "doc_3806d3c18816:p019:b033"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "GP variance; minus present, transpose split."
+   }
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p019-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p019-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p019-03.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p019-04.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p019-05.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p019-06.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p019-07.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p019-08.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "unflagged_formula",
+    "segments": [
+     "doc_3806d3c18816:p019:b004",
+     "doc_3806d3c18816:p019:b005",
+     "doc_3806d3c18816:p019:b006",
+     "doc_3806d3c18816:p019:b007",
+     "doc_3806d3c18816:p019:b009",
+     "doc_3806d3c18816:p019:b016",
+     "doc_3806d3c18816:p019:b017",
+     "doc_3806d3c18816:p019:b018",
+     "doc_3806d3c18816:p019:b019",
+     "doc_3806d3c18816:p019:b022",
+     "doc_3806d3c18816:p019:b025",
+     "doc_3806d3c18816:p019:b032",
+     "doc_3806d3c18816:p019:b033"
+    ],
+    "finding": "Display equation segments of Eqs.(6)-(12) are body_candidate with no quality flag; only b008/b010 carry flags."
+   },
+   {
+    "kind": "reading_order",
+    "segments": [
+     "doc_3806d3c18816:p019:b008",
+     "doc_3806d3c18816:p019:b010",
+     "doc_3806d3c18816:p019:b004"
+    ],
+    "finding": "Eq.(6) right-hand fragments ordered before its left-hand side."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p019:b000",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Sentence defines the operator d/dR_ia; inline fraction emitted as '∂' newline '∂Riα', fraction bar lost, so the defined symbol is not recoverable from text."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('position of atom i. The n-body energy kernel function')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b002",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Opens with k^(n)(rho_i^(n), rho_j^(n)); subscripts i, j emitted on separate lines, the symbol being described is garbled."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop: 'environments ρi and ρj, and is defined as:'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "sigma_sig exp[ -(d_ij)^2 numerator of Eq.(6); left bracket as control char \\x14."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Closing bracket (control char \\x15), phi_cut and equation number (6)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Left-hand side of Eq.(6); sum as 'X'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Middle term k-tilde(n)(p,q) of Eq.(6) with 'X'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Denominator '2(l(n))2' of Eq.(6)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Two-line sum limits of first sum in Eq.(6)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Sum limits of second sum in Eq.(6)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; k-tilde rendered '˜k(n)(p, q)', still readable; claim 'Gaussian kernel function' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b012",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Defines hyperparameters sigma_sig^(n) and l^(n); sigma_sig^(n) emitted as 'σ(n)' newline 'sig', stacked script split."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('signal variance related to the maximum uncertainty and the length scale')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'cutofffunction' spacing lost and varphi_cut^(n) split as 'ϕ(n)' newline 'cut', but claim (smooth cutoff dampens kernel to zero) does not depend on it."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'quadratic form for the cutofffunction', r_cut flattened as 'rcut'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.(7) with number; super/subscripts split."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b017",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Left part of Eq.(8); product sign as 'Y'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b018",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Middle part of Eq.(8) with second product 'Y'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b019",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Right part and number (8) of Eq.(8)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'reference set of NT atomic environments' (N_T)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; '3NT×3NT covariance matrix' with × kept."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b022",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.(9) with number; sigma_n^2 split."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'σn is a noise parameter (indices iα and jβ are grouped together)'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'auxiliary 3NT dimensional vector η'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b025",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.(10) with number."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop ('target structure ρi')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; bold k-bar rendered '¯kiα', readable; '(α = x, y, z)' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; '(¯kiα)jβ := kαβ(ρi, ρj)' readable with flattened subscripts."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b029",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'j = 1, ..., NT, β = x, y, z' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b030",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop ('force Fiα acting on the atom at the center')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b031",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'variance Viα are given by [60]' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b032",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.(11) with number."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p019:b033",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.(12) with number."
+  }
+ ]
+}

@@ -1,0 +1,692 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+
+<!--Converted with LaTeX2HTML 2002-2-1 (1.71)
+original version by:  Nikos Drakos, CBLU, University of Leeds
+* revised and updated by:  Marcus Hennecke, Ross Moore, Herb Swan
+* with significant contributions from:
+  Jens Lippmann, Marek Rouchal, Martin Wilck and others -->
+<HTML>
+<HEAD>
+<TITLE>NAMD configuration file (NAMD 2.14 User's Guide)</TITLE>
+<META NAME="description" CONTENT="NAMD configuration file (NAMD 2.14 User's Guide)">
+<META NAME="keywords" CONTENT="ug">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+
+<META NAME="Generator" CONTENT="LaTeX2HTML v2002-2-1">
+<META HTTP-EQUIV="Content-Style-Type" CONTENT="text/css">
+
+<LINK REL="STYLESHEET" HREF="ug.css">
+
+<LINK REL="previous" HREF="node8.html">
+<LINK REL="up" HREF="node7.html">
+<LINK REL="next" HREF="node10.html">
+</HEAD>
+
+<BODY BGCOLOR="WHITE">
+<!--Navigation Panel-->
+<A NAME="tex2html654"
+  HREF="node10.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html648"
+  HREF="node7.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html644"
+  HREF="node8.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html650"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html652"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html655"
+  HREF="node10.html">Input and Output Files</A>
+<B> Up:</B> <A NAME="tex2html649"
+  HREF="node7.html">Getting Started</A>
+<B> Previous:</B> <A NAME="tex2html645"
+  HREF="node8.html">What is needed</A>
+ &nbsp; <B>  <A NAME="tex2html651"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html653"
+  HREF="node121.html">Index</A></B> 
+<BR>
+<BR>
+<!--End of Navigation Panel-->
+<!--Table of Child-Links-->
+<A NAME="CHILD_LINKS"><STRONG>Subsections</STRONG></A>
+
+<UL>
+<LI><A NAME="tex2html656"
+  HREF="node9.html#SECTION00052100000000000000">Configuration parameter syntax</A>
+<LI><A NAME="tex2html657"
+  HREF="node9.html#SECTION00052200000000000000">Tcl scripting interface and features</A>
+<LI><A NAME="tex2html658"
+  HREF="node9.html#SECTION00052300000000000000">Multiple-copy/replica-exchange scripting interface</A>
+<LI><A NAME="tex2html659"
+  HREF="node9.html#SECTION00052400000000000000">Python scripting interface and features</A>
+<LI><A NAME="tex2html660"
+  HREF="node9.html#SECTION00052500000000000000">Required NAMD configuration parameters</A>
+</UL>
+<!--End of Table of Child-Links-->
+<HR>
+
+<H2><A NAME="SECTION00052000000000000000"></A>
+<A NAME="section:config"></A>
+<BR>
+NAMD configuration file
+</H2>
+
+<P>
+Besides these input and output files, NAMD also uses 
+a file referred to as the <I>configuration file</I>.  
+This file specifies what dynamics options and values that 
+NAMD should use, such as the number of timesteps to perform, 
+initial temperature, etc.  
+The options and values in this file control how 
+the system will be simulated.  
+The NAMD configuration file is specified on the NAMD command line,
+either before or after the various parallel execution options described
+in section <A HREF="node99.html#section:run">19</A>.
+
+<P>
+A NAMD configuration file contains a set of options and values.  
+The options and values specified determine the exact behavior of
+NAMD, what features are active or inactive, how long the simulation
+should continue, etc.  Section <A HREF="#section:configsyntax">2.2.1</A> describes how
+options are specified within a NAMD configuration file.  Section
+<A HREF="#section:requiredparams">2.2.5</A> lists the parameters which are required
+to run a basic simulation.  Section <A HREF="node97.html#section:xplorequiv">17</A>
+describes the relation between specific NAMD and X-PLOR dynamics
+options.  Several sample NAMD configuration files are shown
+in section <A HREF="node98.html#section:sample">18</A>.
+
+<P>
+During execution NAMD will change to the directory containing the
+configuration file so that all file paths in the configuration file
+are relative to the configuration file directory.
+Multiple configuration files may be specified on the command line
+and the will be read in order, but all file paths will be relative
+to the first configuration file to call a ``run'' (or ``minimize'' or ``startup'') command, or
+to the last configuration file if ``run'' is not called.
+
+<P>
+Commands or parameters may also be specified directly on the
+command line via <code>--keyword value</code> argument pairs, for example
+<code>--outputenergies 100</code> <code>--run 100</code> <code>-- checkpoint</code>.
+This may be used to include multiple configuration files without altering the
+working directory via <code>--source /path/to/second.conf</code>.
+Note that escaping or quoting of command line parameter values
+containing spaces may be difficult or impossible on some systems due
+to multiple levels of scripts called during the NAMD parallel launch process
+and because the keyword and value are simply merged into a single string
+that is passed to the Tcl interpreter.
+
+<P>
+If the argument <code>--tclmain</code> is present, all following arguments will
+be passed to the Tcl interpreter as a script file and arguments accessible
+via the standard argc and argv variables.
+Note that Charm++ arguments such as <code>+pemap</code> are processed during
+Charm++ startup and will not be passed to Tcl.
+
+<P>
+If the first argument is <code>+tclsh</code>,
+Charm++ argument parsing and startup are not performed,
+the Tcl interpreter is initialized without NAMD scripting features,
+and all following arguments are passed to Tcl.
+Statically linked packages such as psfgen are available via ``package require ...''.
+
+<P>
+
+<H3><A NAME="SECTION00052100000000000000"></A>
+<A NAME="section:configsyntax"></A>
+<BR>
+Configuration parameter syntax
+</H3>
+Each line
+in the configuration files consists of a <IMG
+ WIDTH="70" HEIGHT="32" ALIGN="MIDDLE" BORDER="0"
+ SRC="img16.png"
+ ALT="$ keyword$">
+ identifying the option
+being specified, and a <IMG
+ WIDTH="46" HEIGHT="15" ALIGN="BOTTOM" BORDER="0"
+ SRC="img17.png"
+ ALT="$ value$">
+ which is a parameter to be used for this
+option.  The keyword and value can be separated by only white space:
+<PRE>
+keyword            value
+</PRE>
+or the keyword and value can be separated by an equal sign and white space:
+<PRE>
+keyword      =     value
+</PRE>
+Blank lines in the configuration file are ignored.  Comments are prefaced by
+a <code>#</code> and may appear on the end of a line with actual values:
+<PRE>
+keyword            value          #  This is a comment
+</PRE>
+or may be at the beginning of a line:
+<PRE>
+#  This entire line is a comment . . .
+</PRE>
+Some keywords require several lines of data.
+These are generally implemented to either allow the data to be read from a file:
+<PRE>
+keyword            filename
+</PRE>
+or to be included inline using Tcl-style braces:
+<PRE>
+keyword {
+  lots of data
+}
+</PRE>
+
+<P>
+The specification of the keywords is case insensitive 
+so that any combination of 
+upper and lower case letters will have the same meaning.  
+Hence, <TT>DCDfile</TT> and <TT>dcdfile</TT> 
+are equivalent.  The capitalization in the values, however, may be important.
+Some values indicate file names, in which capitalization is critical.  
+Other values such as <TT>on</TT> or <TT>off</TT> are case insensitive.
+
+<P>
+
+<H3><A NAME="SECTION00052200000000000000"></A>
+<A NAME="section:tclscripting"></A>
+<BR>
+Tcl scripting interface and features
+</H3>
+
+<P>
+When compiled with Tcl (all released binaries) the config file
+is parsed by Tcl in a fully backwards compatible manner with the
+added bonus that any Tcl command may also be used.  This alone allows:
+
+<UL>
+<LI>the ``source<A NAME="1181"></A>'' command to include other files (works w/o Tcl too!),
+</LI>
+<LI>the ``print<A NAME="1182"></A>'' command to display messages (``puts'' to stdout fails on some platforms),
+</LI>
+<LI>environment variables through the env array (``$env(USER)''), and
+</LI>
+<LI>user-defined variables (``set base sim23'', ``dcdfile $base.dcd'').
+</LI>
+</UL>
+
+<P>
+Additional features include:
+
+<UL>
+<LI>The ``run<A NAME="1183"></A>'' command takes a number of steps to run
+    (overriding the now optional numsteps parameter, which defaults to 0)
+    and can be called repeatedly.  You can ``run 0'' just to get energies.
+    Normally the preceeding timestep is repeated to account for any
+    modifications to the energy function; this can be avoided with
+    ``run norepeat<A NAME="1184"></A>'' followed by the next number of steps to take.
+</LI>
+<LI>The ``minimize<A NAME="1185"></A>'' command is similar to ``run'' and performs
+    minimization for the specified number of force evaluations.
+</LI>
+<LI>The ``callback<A NAME="1186"></A>'' command takes a 2-parameter Tcl procedure
+    which is then called with a list of labels and a list of values, including
+    but not limited to the current step, energies, temperature, pressure and
+    volume, after every ``run'' procedure, allowing analysis, formatting,
+    whatever.  The following example illustrates using callbacks while
+    clarifying use of the earlier commands.
+    A 100-step minimization is first performed, followed by running 1000
+    steps of dynamics, with a Tcl callback function invoked every 100 steps.
+    <PRE>
+    minimize 100
+    proc my_callback_func {labels values} {
+      print $labels
+      print $values
+    }
+    callback my_callback_func
+    run 0
+    for {set i 0} {$i &lt; 1000} {incr i 100} {
+      run norepeat 100
+    }
+</PRE>
+    Note the use of ``run norepeat'' to avoid reevaluating each
+    first step when the coordinates have not changed.
+</LI>
+<LI>The ``startup<A NAME="1187"></A>'' command will trigger simulation startup
+    as would the first ``run'' or ``minimize'' command, but without any force/energy evaluation.
+</LI>
+<LI>Configuration file parameter introspection is supported by
+   invoking a (case-insensitive) parameter keyword with no argument (e.g., ``numsteps'')
+   and by the helper commands ``isset<A NAME="1188"></A>'' and ``istrue<A NAME="1189"></A>''.
+   Note that keywords are not parsed until the first ``run'' command, and
+   before this values are treated as unformatted strings, so for example
+   ``eFieldOn'' and ``eField'' may return ``yes'' and ``1 2 3'' before
+   the first ``run'' command, but ``1'' and ``1.0 2.0 3.0'' after parsing
+   (``istrue eFieldOn'' would return ``1'' in both cases).
+   Similarly, ``isset badparam'' will return ``0'' before parsing
+   but raise an ``unknown parameter'' error after.
+</LI>
+<LI>Between ``run'' commands the reassignTemp<A NAME="1190"></A>,
+    rescaleTemp<A NAME="1191"></A>, and
+    langevinTemp<A NAME="1192"></A> parameters can be changed to allow simulated
+    annealing protocols within a single config file.
+    The useGroupPressure<A NAME="1193"></A>, useFlexibleCell<A NAME="1194"></A>,
+    useConstantArea<A NAME="1195"></A>, useConstantRatio<A NAME="1196"></A>,
+    LangevinPiston<A NAME="1197"></A>, LangevinPistonTarget<A NAME="1198"></A>,
+    LangevinPistonPeriod<A NAME="1199"></A>, LangevinPistonDecay<A NAME="1200"></A>,
+    LangevinPistonTemp<A NAME="1201"></A>, SurfaceTensionTarget<A NAME="1202"></A>,
+    BerendsenPressure<A NAME="1203"></A>, BerendsenPressureTarget<A NAME="1204"></A>,
+    BerendsenPressureCompressibility<A NAME="1205"></A>, and
+    BerendsenPressureRelaxationTime<A NAME="1206"></A>
+    parameters may be changed to allow pressure equilibration.
+    The fixedAtoms<A NAME="1207"></A>, constraintScaling<A NAME="1208"></A>, and
+    nonbondedScaling<A NAME="1209"></A> parameters may be
+    changed to preserve macromolecular conformation during minimization and
+    equilibration (fixedAtoms may only be disabled, and requires that
+    fixedAtomsForces<A NAME="1210"></A> is enabled to do this).
+    The consForceScaling<A NAME="1211"></A> parameter may be changed to vary steering forces
+    or to implement a time-varying electric field that affects specific atoms.
+    The eField<A NAME="1212"></A>, eFieldFreq<A NAME="1213"></A>, and
+    eFieldPhase<A NAME="1214"></A> parameters may be changed to implement
+    at time-varying electric field that affects all atoms.
+    The updateGridforceScale<A NAME="1215"></A> parameter may be called to change the scaling factor applied to gridforces potentials.
+    The alchLambda<A NAME="1216"></A> and alchLambda2<A NAME="1217"></A>
+    parameters may be changed during alchemical free energy runs.
+    The DCDfile<A NAME="1218"></A> may be changed to write binary coordinate trajectory
+    output to separate files.
+    The restartname<A NAME="1219"></A> may be changed to write restart output to separate files.
+</LI>
+<LI>The ``checkpoint<A NAME="1220"></A>'' and ``revert'' commands (no arguments) allow
+    a scripted simulation to save and restore (in memory) to a single prior state.
+    The ``output'' and ``reinitatoms'' commands support multiple saved states using files.
+    Multiple saved states in memory are supported by the commands
+    ``checkpointStore<A NAME="1221"></A>'', ``checkpointLoad<A NAME="1222"></A>'', ``checkpointSwap<A NAME="1223"></A>'', and
+    ``checkpointFree<A NAME="1224"></A>'', all of which take a string key as an argument,
+    plus an optional second argument that is either
+    replica index (the checkpoint is stored asynchronously on the target replica)
+    or the keyword ``global'' (the target replica is computed as a hash of the key).
+</LI>
+<LI>The ``output<A NAME="1225"></A>'' command takes an output file basename and causes
+    .coor, .vel, and .xsc files to be written with that name.
+    Alternatively, ``output withforces<A NAME="1226"></A>'' and
+    ``output onlyforces<A NAME="1227"></A>'' will write a .force file
+    either in addition to or instead of the regular files.
+</LI>
+<LI>The ``reinitatoms<A NAME="1228"></A>'' command reinitializes coordinates,
+    velocities, and periodic cell dimensions to those initially read in
+    (random velocities are generated if they were not read from a file).
+    An optional file basename argument (matching that passed to the output<A NAME="1229"></A> command)
+    causes .coor, .vel, and .xsc files to be read,
+    assuming the format indicated by the binaryoutput<A NAME="1230"></A> parameter.
+</LI>
+<LI>The ``move<A NAME="1231"></A>'' command repositions individual atoms, including fixed atoms.
+    Arguments are a 1-based atom ID, ``to'' or ``by'', and a list of three numbers,
+    e.g., ``move 1 by {0.4 0.2 -0.1}''.
+    Atoms may not be moved by more than a single patch between ``run'' commands.
+</LI>
+<LI>The ``exit<A NAME="1232"></A>'' command writes output files and exits cleanly.
+</LI>
+<LI>The ``abort<A NAME="1233"></A>'' command concatenates its arguments into
+    an error message and exits immediately without writing output files.
+</LI>
+<LI>The ``numPes<A NAME="1234"></A>'', ``numNodes<A NAME="1235"></A>'', and
+    ``numPhysicalNodes<A NAME="1236"></A>'' commands allow performance-tuning
+    parameters to be set based on the parallel execution environment.
+</LI>
+<LI>The ``reinitvels<A NAME="1237"></A>'' command reinitializes velocities to a
+    random distribution based on the given temperature.
+</LI>
+<LI>The ``rescalevels<A NAME="1238"></A>'' command rescales velocities by
+    the given factor.
+</LI>
+<LI>The ``reloadCharges<A NAME="1239"></A>'' command reads new atomic charges from
+    the given file, which should contain one number for each atom, separated
+    by spaces and/or line breaks.
+</LI>
+<LI>The ``consForceConfig<A NAME="1240"></A>'' command takes a list of
+    0-based atom indices and a list of forces which replace the existing
+    set of constant forces (constantForce<A NAME="1241"></A> must be on).
+</LI>
+<LI>The ``measure<A NAME="1242"></A>'' command allows user-programmed calculations to
+    be executed in order to facilitate automated methods.  (For
+    example, to revert or change a parameter.)  A number of measure
+    commands are included in the NAMD binary; the module has been designed
+    to make it easy for users to add additional measure commands.  
+</LI>
+<LI>The ``coorfile<A NAME="1243"></A>'' command allows NAMD to perform force and energy
+    analysis on trajectory files.  ``coorfile open dcd <TT>filename</TT>'' opens
+    the specified DCD file for reading.  ``coorfile read'' reads the next
+    frame in the opened DCD file, replacing NAMD's atom coordinates with the
+    coordinates in the frame, and returns 0 if successful or -1 if  
+    end-of-file was reached.  ``coorfile skip'' skips past one frame in the
+    DCD file; this is significantly faster than reading coordinates and 
+    throwing them away.  ``coorfile close'' closes the file.   
+    The ``coorfile'' command is not available on the Cray T3E.
+
+<P>
+Force and energy analysis are especially useful in the context of 
+    pair interaction calculations; see Sec.&nbsp;<A HREF="node92.html#section:pairinteraction">15.1</A>
+    for details, as well as the example scripts in Sec.&nbsp;<A HREF="node98.html#section:sample">18</A>.
+</LI>
+</UL>
+
+<P>
+Please note that while NAMD has traditionally allowed comments to be
+started by a # appearing anywhere on a line, Tcl only allows comments
+to appear where a new statement could begin.  With Tcl config file
+parsing enabled (all shipped binaries) both NAMD and Tcl comments are
+allowed before the first ``run'' command.  At this point only pure Tcl
+syntax is allowed.  In addition, the ``;#'' idiom for Tcl comments will
+only work with Tcl enabled.  NAMD has also traditionally allowed
+parameters to be specified as ``param=value''.  This is supported, but
+only before the first ``run'' command.  Some examples:
+
+<P>
+<PRE>
+# this is my config file                            &lt;- OK
+reassignFreq 100 ; # how often to reset velocities  &lt;- only w/ Tcl
+reassignTemp 20 # temp to reset velocities to       &lt;- OK before "run"
+run 1000                                            &lt;- now Tcl only
+reassignTemp 40 ; # temp to reset velocities to     &lt;- ";" is required
+</PRE>
+
+<P>
+NAMD has also traditionally allowed parameters to be specified as
+``param=value'' as well as ``param value''.  This is supported, but only
+before the first ``run'' command.  For an easy life, use ``param value''.
+
+<P>
+
+<H3><A NAME="SECTION00052300000000000000"></A>
+<A NAME="section:replicascripting"></A>
+<BR>
+Multiple-copy/replica-exchange scripting interface
+</H3>
+
+<P>
+Multiple-copy (or replica-based) algorithms are supported by the following commands,
+which utilize two-sided semantics modeled on MPI:
+
+<P>
+
+<UL>
+<LI>myReplica<A NAME="1244"></A>
+</LI>
+<LI>numReplicas<A NAME="1245"></A>
+</LI>
+<LI>replicaBarrier<A NAME="1246"></A>
+</LI>
+<LI>replicaSend<A NAME="1247"></A> <EM>data</EM> <EM>dest</EM>
+</LI>
+<LI>replicaRecv<A NAME="1248"></A> <EM>source</EM>
+</LI>
+<LI>replicaSendrecv<A NAME="1249"></A> <EM>data</EM> <EM>dest</EM> <EM>source</EM>
+</LI>
+<LI>replicaAtomSend<A NAME="1250"></A> <EM>dest</EM>
+</LI>
+<LI>replicaAtomRecv<A NAME="1251"></A> <EM>source</EM>
+</LI>
+<LI>replicaAtomSendrecv<A NAME="1252"></A> <EM>dest</EM> <EM>source</EM>
+</LI>
+</UL>
+
+<P>
+The replicaSend/Sendrecv <EM>data</EM> argument may be any string,
+and hence any Tcl object (e.g., a list) that can be represented as a string.
+Data received from the <EM>source</EM> replica is returned by replicaRecv/Sendrecv.
+In order to ensure message ordering, replicaSend/Sendrecv will block
+until the corresponding remote receive call (except when replicaSend
+is called from inside replicaEval, as discussed below).
+
+<P>
+The parameter replicaUniformPatchGrids<A NAME="1253"></A> must be true for 
+atom exchange (replicaAtom...) or remote checkpointing (checkpoint... with a second argument, see below).
+
+<P>
+The following additional commands utilize one-sided semantics,
+and should provide a complete feature set for running a simulation with
+fewer NAMD replica partitions than logical replicas:
+
+<P>
+
+<UL>
+<LI>checkpointStore<A NAME="1254"></A> <EM>key</EM> ?<EM>replica</EM> or global?
+</LI>
+<LI>checkpointLoad<A NAME="1255"></A> <EM>key</EM> ?<EM>replica</EM> or global?
+</LI>
+<LI>checkpointSwap<A NAME="1256"></A> <EM>key</EM> ?<EM>replica</EM> or global?
+</LI>
+<LI>checkpointFree<A NAME="1257"></A> <EM>key</EM> ?<EM>replica</EM> or global?
+</LI>
+<LI>replicaEval<A NAME="1258"></A> <EM>replica</EM> <EM>script</EM>
+</LI>
+<LI>replicaYield<A NAME="1259"></A> ?<EM>seconds</EM>?
+</LI>
+<LI>replicaDcdFile<A NAME="1260"></A> <EM>index</EM>|off ?<EM>filename</EM>?
+</LI>
+</UL>
+
+<P>
+The <EM>key</EM> can be any string.
+By default the checkpoint is stored in the memory of the replica the command is called on.
+If you specify a replica index the checkpoint is stored asynchronously in that replica's memory.
+If you specify ``global'' a hash is computed based on the key to select the replica on which
+to store the checkpoint.
+You can have checkpoints with the same key stored on multiple replicas at once if you really want to.
+The checkpoint... commands will not return until the checkpoint operation has completed.
+
+<P>
+Storing checkpoints is not atomic.
+If two replicas try to store a checkpoint with the same key on the same replica at the same
+time you may end up with a mix of the two (and probably duplicate/missing atoms).
+If one replica tries to load a checkpoint while another replica is storing it the same may happen.
+You cannot store a checkpoint on a replica until that replica has created its own patch data structures.
+This can be guaranteed by calling ``startup'' and ``replicaBarrier'' before any remote checkpoint calls.
+
+<P>
+The replicaEval command asynchronously executes its script in the top-level context
+of the target replica's Tcl interpreter and returns the result or error.
+This should be general enough to build any kind of work scheduler or shared data structure you need.
+If you want to call replicaEval repeatedly, e.g., to check if some value has been set,
+you should call ``replicaYield <EM>seconds</EM>'' in between, as this will introduce a delay but
+still enable processing of asynchronous calls from other replicas.
+Potentially blocking functions such as replicaRecv should not be called from within replicaEval,
+nor should functions such as run, checkpointLoad/Store, and replicaAtomSend/Recv that would
+require the simulation of the remote replica to be halted.
+It is allowed to call replicaSend (but not replicaSendrecv) from within replicaEval, since
+replicaSend is non-blocking and one-sided (but potentially overtaking) in this context.
+Rather than polling a remote replica (e.g., for work) via replicaEval, it is more efficient
+to register a request via replicaEval and then call replicaRecv to wait for notification.
+
+<P>
+The replicaDcdFile command is similar to the dcdFile<A NAME="1261"></A> command in that it changes the
+trajectory output file, but the file is actually opened by a different replica partition
+and may be written to by any other partition that calls replicaDcdFile with the same index
+but no filename argument.  If a filename argument is given, any file currently associated
+with the index is closed and a new file created, even if the new and old filenames are the same.
+The new file is created only when the next trajectory frame is written,
+not during the replicaDcdFile command itself.
+The caller must ensure that an index is not used before it is associated with a filename,
+and that each index is in use by only one replica at a time.
+The keyword ``off'' will return to writing the local trajectory file set by the dcdFile command.
+
+<P>
+
+<H3><A NAME="SECTION00052400000000000000"></A>
+<A NAME="section:pythonscripting"></A>
+<BR>
+Python scripting interface and features
+</H3>
+
+<P>
+NAMD may be compiled with an embedded Python interpreter
+via the config script option <code>--</code>with<code>-</code>python.
+Both Python 2.x and 3.x versions are supported, with 3.x the default if found.
+The config script option <code>--</code>python<code>-</code>prefix can be used to 
+specify the path to the python installation to be used.
+The default embedded Tcl interpreter is also required to enable Python scripting.
+Released NAMD binaries do not support Python scripting at this time
+due to portability issues with the extensive Python library.
+
+<P>
+Python scripting is accessed via the Tcl ``python<A NAME="1262"></A>'' command,
+which functions in either expression mode or script mode.
+When passed a single-line string,
+the Python interpreter will evaluate the expression in the string and return the result.
+Python containers (tuples, lists, etc.) are converted to Tcl lists
+and all other values are converted to their string representation,
+which is typically compatible with Tcl.
+For example, ``[python ( 1 + 1, 'abc' + '123' )]'' evaluates to the Tcl list ``2 abc123''.
+
+<P>
+When the python command is passed a single multi-line string (typically enclosed in braces),
+the Python interpreter will execute the code in the string and return nothing.
+Because of Python's indentation-sensitive syntax the enclosed code can not be indented.
+
+<P>
+Calls to Tcl from Python code are supported by the tcl module functions
+tcl.call()<A NAME="1263"></A>, which takes the Tcl command name and its arguments as separate arguments
+and performs limited container and string conversions as described above,
+and tcl.eval()<A NAME="1264"></A>, which passes a single string unmodified to the Tcl interpreter.
+Both functions return the result as a string, so numerical results must be explicitly
+cast to float or int as appropriate.
+
+<P>
+NAMD simulation parameters and commands are wrapped for convenience by the ``namd'' object.
+Any NAMD simulation parameter may be set by assigning to the corresponding case-insensitive
+attribute of the namd object, e.g., ``namd.timestep = 1.0'', and similarly
+read (as a string) by access, e.g., ``ts = float(namd.TimeStep)''.
+Assignment corresponds exactly to normal config file parsing, i.e., ``timestep 1.0'',
+and hence multiple assignment will generate an error just as would repeated parameters.
+For convenience, multiple parameters may be set at once by passing them as keyword arguments,
+e.g., ``namd(langevin=True, langevinDamping=5., langevinTemp=100.)''.
+NAMD (and other) commands in the Tcl interpreter may be called as a method of the namd object,
+e.g., ``namd.run(1000)'' and ``namd.output('myfile')''.
+
+<P>
+The NAMD 1-4scaling parameter is incompatible with Python syntax, but may be accessed
+several other ways, e.g., ``namd.param('1-4scaling',1.0)'', ``tcl.call('1-4scaling',1.0)'',
+or ``tcl.eval('1-4scaling 1.0')''.
+
+<P>
+The namd object is available as the namd <EM>module</EM>, which can be accessed from user-written
+Python modules by the standard import statement (i.e, ``import namd'').
+
+<P>
+The following example illustrates various aspects of the Python scripting interface:
+<PRE>
+set a 1
+cutoff 12.0
+python {
+# do not indent
+namd.pairlistDist = float(namd.Cutoff) + float(tcl.eval("set a")) # cast strings to float
+b = 2
+namd(switching=True, switchdist = float(namd.cutoff) - b) # case insensitive
+}
+set c [python $a + b]
+</PRE>
+
+<P>
+
+<H3><A NAME="SECTION00052500000000000000"></A>
+<A NAME="section:requiredparams"></A>
+<BR>
+Required NAMD configuration parameters
+</H3>
+
+<P>
+The following parameters are <EM>required</EM> for every
+NAMD simulation:
+
+<P>
+
+<UL>
+<LI><TT>numsteps</TT> (page <A HREF="node37.html#param:numsteps"><IMG  ALIGN="BOTTOM" BORDER="1" ALT="[*]" SRC="crossref.png"></A>),
+
+<P>
+</LI>
+<LI><TT>coordinates</TT> (page <A HREF="node12.html#param:coordinates"><IMG  ALIGN="BOTTOM" BORDER="1" ALT="[*]" SRC="crossref.png"></A>),
+
+<P>
+</LI>
+<LI><TT>structure</TT> (page <A HREF="node12.html#param:structure"><IMG  ALIGN="BOTTOM" BORDER="1" ALT="[*]" SRC="crossref.png"></A>),
+
+<P>
+</LI>
+<LI><TT>parameters</TT> (page <A HREF="node12.html#param:parameters"><IMG  ALIGN="BOTTOM" BORDER="1" ALT="[*]" SRC="crossref.png"></A>),
+
+<P>
+</LI>
+<LI><TT>exclude</TT> (page <A HREF="node25.html#param:exclude"><IMG  ALIGN="BOTTOM" BORDER="1" ALT="[*]" SRC="crossref.png"></A>), 
+
+<P>
+</LI>
+<LI><TT>outputname</TT> (page <A HREF="node12.html#param:outputname"><IMG  ALIGN="BOTTOM" BORDER="1" ALT="[*]" SRC="crossref.png"></A>), 
+
+<P>
+</LI>
+<LI>one of the following three:
+
+<UL>
+<LI><TT>temperature</TT> (page <A HREF="node37.html#param:temperature"><IMG  ALIGN="BOTTOM" BORDER="1" ALT="[*]" SRC="crossref.png"></A>),
+
+<P>
+</LI>
+<LI><TT>velocities</TT> (page <A HREF="node12.html#param:velocities"><IMG  ALIGN="BOTTOM" BORDER="1" ALT="[*]" SRC="crossref.png"></A>),
+
+<P>
+</LI>
+<LI><TT>binvelocities</TT> (page <A HREF="node12.html#param:binvelocities"><IMG  ALIGN="BOTTOM" BORDER="1" ALT="[*]" SRC="crossref.png"></A>).
+</LI>
+</UL>
+
+<P>
+</LI>
+</UL>
+
+<P>
+These required parameters specify the most basic properties of
+the simulation.  In addition, it is highly recommended that 
+<TT>pairlistdist</TT> be specified with a 
+value at least one greater than <TT>cutoff</TT>.
+
+<P>
+
+
+<P>
+<HR>
+<!--Navigation Panel-->
+<A NAME="tex2html654"
+  HREF="node10.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html648"
+  HREF="node7.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html644"
+  HREF="node8.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html650"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html652"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html655"
+  HREF="node10.html">Input and Output Files</A>
+<B> Up:</B> <A NAME="tex2html649"
+  HREF="node7.html">Getting Started</A>
+<B> Previous:</B> <A NAME="tex2html645"
+  HREF="node8.html">What is needed</A>
+ &nbsp; <B>  <A NAME="tex2html651"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html653"
+  HREF="node121.html">Index</A></B> 
+<!--End of Navigation Panel-->
+<ADDRESS>
+http://www.ks.uiuc.edu/Research/namd/
+</ADDRESS>
+</BODY>
+</HTML>

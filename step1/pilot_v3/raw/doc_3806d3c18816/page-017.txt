@@ -1,0 +1,31 @@
+tain a machine learned force ﬁeld that includes its own uncertainty, the ﬁrst realization of a
+fast Bayesian force ﬁeld. The resulting model has near-quantum accuracy and computational
+cost comparable to empirical analytical interatomic potentials. Large scale simulations are
+used as a demonstration to investigate the microscopic details of inter-dimensional transfor-
+mation behavior of 2D stanene into 3D tin. We discover that the transformation proceeds by
+nucleation of bilayer defects, densiﬁcation due to continued disordered multilayer stacking,
+and ﬁnally conversion into either crystalline or molten bulk tin, depending on temperature.
+This application shows that we can actively monitor the uncertainties of force predictions
+during molecular dynamics simulations and iteratively improve the model as the material
+undergoes reorganization, exploring diverse structures in the conﬁguration phase space. The
+ability to reach simulation sizes of over 1 million atoms is promising for application of ma-
+chine learning force ﬁelds to study phase diagrams and transformation dynamics of complex
+systems, while automated active learning of force ﬁelds opens a way to accelerate wide-range
+material design and discovery.
+METHODS
+Background: Gaussian Process Force Field
+In this section, we summarize the GP model introduced in Ref. [16]. From here on, we
+use bold letters to denote matrices/vectors and regular letters for scalars/numbers.
+An atomic conﬁguration is deﬁned by atomic coordinates Rα, a vector of dimension equal
+to the number of atoms Natoms, where α labels the three Cartesian directions α = x, y, z.
+While in general the crystal may contain atoms of diﬀerent species, we here consider only
+a single species case for the sake of simplicity. The results can be extended to the multi-
+component case, which is discussed in Supplementary Method 1.
+The objective of the GP regression model is to predict the forces Fα for an given atomic
+conﬁguration Rα.
+To this aim, we associate the forces of an atom i, Fi,α, to the local
+environment around this atom ρi. Fi,α can then be computed by comparing its environment
+with a training data set of atomic environments with known forces, which is quantiﬁed by
+distance d between the target environment and the training set.
+The atomic environment ρi of the atom i is deﬁned as all the atoms that are within a
+17

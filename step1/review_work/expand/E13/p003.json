@@ -1,0 +1,117 @@
+{
+ "page": {
+  "doc_id": "doc_777432b5efaa",
+  "pdf_page": 3,
+  "image": "step1/corpus_v1/review_images/doc_777432b5efaa-p003.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 bbox x 39.7—294.9：b000 (39.7,48.9,294.9,207.2) 在上，b001 (39.7,218.4,294.9,742.7) 占满余下整栏；右栏 x 306.1—561.4 自上而下为 b002 (49.0—250.0)、b003 (251.6—539.2)、b004 (551.9—742.7)，三块首尾 y 相衔。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b001 顶部把 'Results' 与 'Database generation and training of the general BAS zeolite NNPs' 两个标题并入正文块；b004 顶部同样并入 'Generalization tests and exploration of configuration space' 标题。",
+   "b001 中 'The / computational / procedure / employed' 等词被逐词断行。",
+   "b001 含数据可用性地址 'https://doi.org/10.5281/zenodo.10361794'，已登记为 resource_pointer。",
+   "b001 写 'from 3-membered rings all the way 14-membered rings'，'way' 与 '14' 之间缺 'to'；b003 的 'SCAN-D3(BJ)' 与其他各处的 'SCAN+D3(BJ)' 写法不一致。两处均无法由文本层判定是作者原文还是解析丢失，列入 proposed_corrections 待查。",
+   "b004 末词为 '“Sampling'，句子续于下一页。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "missed_heading",
+    "segments": [
+     "doc_777432b5efaa:p003:b001",
+     "doc_777432b5efaa:p003:b004"
+    ],
+    "finding": "两个二级标题（'Results'、'Database generation and training of the general BAS zeolite NNPs'、'Generalization tests and exploration of configuration space'）被并进正文 segment，未单列。"
+   },
+   {
+    "kind": "possible_text_loss",
+    "segments": [
+     "doc_777432b5efaa:p003:b001"
+    ],
+    "finding": "文本为 'all the way 14-membered rings'，缺少通常出现在 'way' 与 '14' 之间的介词 'to'；文本层无法判定是页面原文如此还是解析丢词。"
+   },
+   {
+    "kind": "symbol_inconsistency",
+    "segments": [
+     "doc_777432b5efaa:p003:b003"
+    ],
+    "finding": "同一页 b002 写 'SCAN+D3(BJ)46'，b003 写 'SCAN-D3(BJ)'；加号/连字符写法不一致，文本层无法判定哪一处是原文。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "https://doi.org/10.5281/zenodo.10361794",
+    "segment_id": "doc_777432b5efaa:p003:b001"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_777432b5efaa:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏上部正文 (39.7—294.9, ro=0) 逐字含 'Supplementary Figs. 1–2'、'Si/Al ratios'、'(Δ-learning)33'、'rare event sampling34'；行末 'con- sistently'、'frame- works'、'configura- tional' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "ligature_or_spacing",
+    "author_text_quirk"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏主块 (39.7,218.4,294.9,742.7) 逐字含 '500 short (10 ps)'、'150 zeolites'、'ten topologies'、'Si/Al ratios (~1–32'、'1200 K to 3600 K'、'14.9–20.5 Si nm−3' 与 zenodo DOI 10.5281/zenodo.10361794，负号与单位完整；'configura- tion / and / chemical / space' 逐词断行，引用号如 'PBE + D3(BJ) level)35–37' 粘在括号后。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p003:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏上部 (306.1,49.0,561.4,250.0) 逐字含 '248,439 structures'、'ensemble of six'、'5.3 meV atom−1 and 186 meV Å−1'、'Supplementary Table 2'；能量/力的数值与单位齐全，负指数以 −1 形式保留。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p003:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "author_text_quirk"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏中部 (306.1,251.6,561.4,539.2) 逐字含 '(meta)GGA'、'few- fold53–55'、't-SNE56'、'Supplementary Fig. 2'；行末 'dif- ferent'、'func- tionals' 连字符保留；'“flavors\"' 的引号左右不配对、'SCAN-D3(BJ)' 与同页 'SCAN+D3(BJ)' 写法不同，均作为原文怪处登记。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p003:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏下部 (306.1,551.9,561.4,742.7) 顶部并入标题 'Generalization tests and exploration of configuration space'，正文逐字含 '(i) MD simula- tions'、'(ii) high-temperature MD'、'nudged-elastic band (NEB)'；段末 '“Sampling' 为页底截断。"
+  }
+ ]
+}

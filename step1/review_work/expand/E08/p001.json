@@ -1,0 +1,119 @@
+{
+ "page": {
+  "doc_id": "doc_2cfa1cc47f52",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_2cfa1cc47f52-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 spans the full text width (x 39.7-561.2, y 94.6-195.2) at the top with ro=0; below it b002 occupies only the right half (x 217.3-561.3, y 279.1-596.1), while b003 and b004 sit side by side as the two columns (x 39.7-294.9 and x 306.1-561.4, y 626.5-689.2) with ro 6 and 7; b005/b006/b007 are short left-margin blocks (x 39.7-157.7) with ro 2, 3, 5; b008 runs the full width at the foot (y 712.0-742.4, ro=8).",
+  "reading_order_ok": true,
+  "page_findings": [
+   "The article-type word 'Article' and the DOI URL https://doi.org/10.1038/s41467-024-52491-3 are in the same segment as the title (b000); the block is still usable as a heading but mixes front-matter strings with the title.",
+   "b001 holds the author line with the affiliation superscripts emitted as separate tokens ('1', '1,2', '3') and the block flagged fragmented_formula_table_or_figure; the names themselves are intact.",
+   "The abstract b002 fills the right half of the page (x 217.3-561.3) while the article body starts in the left column (b003) and continues in the right column (b004) below it.",
+   "No segment carries a page number, journal line or license statement: the running footer of the page is not segmented, so printed_page is left null.",
+   "b005/b006 are the Received/Accepted date lines and b007 is the 'Check for updates' badge; all three are excluded as front/back matter."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2cfa1cc47f52:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Title text reads 'Machine learning the electric field response of condensed phase systems using perturbed neural network potentials' and the DOI 10.1038/s41467-024-52491-3 appears verbatim in the same segment; the bbox (39.7-561.2) spans the full text width. All characters plain, no digits or symbols at risk."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "Author line text contains the four names 'Kit Joll', 'Philipp Schienbein', 'Kevin M. Rosso' and 'Jochen Blumberger' in order, with the affiliation superscripts kept as standalone '1'/'1,2'/'3' tokens and a stranded comma; the parser flag fragmented_formula_table_or_figure reflects that split, not lost name text."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p001:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Short left-margin block 'Received: 28 March 2024' (bbox x 39.7-140.3, y 230.9-239.4); a submission date line, back matter under the Received/Accepted rule."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p001:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Block 'Accepted: 11 September 2024' directly under b005 in the left margin (y 250.7-259.1); acceptance date line, back matter by the same rule."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p001:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Abstract text is continuous and complete; the field strength '0.2 V Å−1' appears in the text with the U+2212 minus sign and the Å glyph, and the three hyphenations are visible as retained line-end hyphens ('spec- trum', 'extra- polate', 'ato- mistic') with both halves of each word otherwise present."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p001:b007",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Tiny left-column block 'Check for updates' (bbox x 51.9-119.7, y 290.9-298.9) with ro=5; publisher navigation text, not article content."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p001:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "Left-column opening paragraph (x 39.7-294.9); citation digits are welded to the preceding words as in the text ('nectar1', 'Venus2', 'catalysis3') and the line-end hyphens in 'pre- sence' are retained; the text breaks at the column foot mid-sentence and continues in b004 ('...selectivities in catalysis3' / 'and to control reactivities4'), which is a normal column break."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p001:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "Right-column continuation (x 306.1-561.4); both field magnitudes appear as '10−6 V Å−15' and '10−5 V Å−11' with the minus sign and exponent intact in the text, the trailing digits being merged citation markers; 'accel- erate' keeps its line-end hyphen."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p001:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Full-width footnote at the page foot (y 712.0-742.4) listing the three affiliations and the e-mail addresses 'p.schienbein@ucl.ac.uk' / 'j.blumberger@ucl.ac.uk'; affiliation and e-mail footnotes are back matter."
+  }
+ ]
+}

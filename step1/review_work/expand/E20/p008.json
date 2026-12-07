@@ -1,0 +1,222 @@
+{
+ "page": {
+  "doc_id": "doc_d23e7f8ece71",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_d23e7f8ece71-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b002 的 bbox 为 x=51.5—555.5、y=313.7—334.2，横跨两栏宽度，ro=1；b003—b015 的 bbox 为 x=51.5—289.5、y=346.7—531.9（左栏表格区），ro=2—14；b000 为 x=51.5—291.5、y=547.0—755.2，b001 为 x=315.4—555.5、y=344.3—755.2；页眉之下 y=49.4—313.7 无 segment。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b016 为页眉 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，ro=0，bbox y=39.4—49.4。",
+   "页顶 y=49.4—313.7 之间没有 segment，对应图 6 的版面区域；b002 是图 6 的图注，bbox 横跨两栏。",
+   "b003 为 Table 2 表注，b004 为多行表头（nucleus / training set size / test set size / RMSE [ppm] / MAE [ppm] / R2），b005—b015 为 11 行数据，各行的 bbox 同宽同高（x=57.3—288.6，每行约 11.3 pt 高），行带整齐。",
+   "tables.jsonl 没有本页 Table 2 的条目，且 b004—b015 的 table_ids 均为空（只有 fragmented_formula_table_or_figure 标记），行列结构无从校验，整表按 hold 处理；表注 b003 按 caption 自身文本单独判。",
+   "b000 末句 'As for 1H, we observe a' 与右栏 b001 首句 'loss of accuracy for sp-hybridized 13C and 15N' 跨栏接续，断句完整。"
+  ],
+  "tables": [
+   {
+    "table_ref": "doc_d23e7f8ece71:p008:table2",
+    "segments": [
+     "doc_d23e7f8ece71:p008:b004",
+     "doc_d23e7f8ece71:p008:b005",
+     "doc_d23e7f8ece71:p008:b006",
+     "doc_d23e7f8ece71:p008:b007",
+     "doc_d23e7f8ece71:p008:b008",
+     "doc_d23e7f8ece71:p008:b009",
+     "doc_d23e7f8ece71:p008:b010",
+     "doc_d23e7f8ece71:p008:b011",
+     "doc_d23e7f8ece71:p008:b012",
+     "doc_d23e7f8ece71:p008:b013",
+     "doc_d23e7f8ece71:p008:b014",
+     "doc_d23e7f8ece71:p008:b015"
+    ],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "表头 6 列、数据 11 行（13C、15N、17O、19F、33S、31P、35Cl、23Na、43Ca、25Mg、39K），文本层每行 6 个值看似可对齐，但 tables.jsonl 无该表条目、table_ids 为空，行列数无法校验，整表 hold。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "missing_table_detection",
+    "segments": [
+     "doc_d23e7f8ece71:p008:b004",
+     "doc_d23e7f8ece71:p008:b005",
+     "doc_d23e7f8ece71:p008:b006",
+     "doc_d23e7f8ece71:p008:b007",
+     "doc_d23e7f8ece71:p008:b008",
+     "doc_d23e7f8ece71:p008:b009",
+     "doc_d23e7f8ece71:p008:b010",
+     "doc_d23e7f8ece71:p008:b011",
+     "doc_d23e7f8ece71:p008:b012",
+     "doc_d23e7f8ece71:p008:b013",
+     "doc_d23e7f8ece71:p008:b014",
+     "doc_d23e7f8ece71:p008:b015"
+    ],
+    "finding": "Table 2 有完整表头与 11 行数据，但 tables.jsonl 未登记，段的 table_ids 为空，只有 b004—b015 被笼统标为 fragmented_formula_table_or_figure，属表格漏检。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b016",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，是期刊页眉，bbox y=39.4—49.4 位于版心之上。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["ligature_or_spacing", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "图注逐字含 'Figure 6. Comparison of DFT-computed and predicted (A)13C, (B) 15N, (C) 19F, and (D) 35Cl chemical shifts in the test set. Black lines show perfect correlation.'，四个面板与同位素标签齐全；'(A)13C' 少一个空格、质量数上标压平，含义无歧义。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "表注逐字为 'Table 2. Training and Test Size, Chemical Shift RMSE, MAE, and R2 Coefficient for ShiftML2 Models Trained on Nuclei beyond 1H'，三项指标与限定语齐全，'1H'、'R2' 上标压平。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b004",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p008:table2",
+   "basis": "多行表头 'nucleus / training set / size / test set / size / RMSE / [ppm] / MAE / [ppm] / R2'，单元格折行；tables.jsonl 无本表条目，列数（6 列）只能由数据行反推，无法校验，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b005",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p008:table2",
+   "basis": "该行文本为 '13C / 65,498 / 60,406 / 4.53 / 3.12 / 0.99'，六个值与表头六列对应；tables.jsonl 无本表条目，单元格边界与列归属无法校验，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b006",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p008:table2",
+   "basis": "该行文本为 '15N / 65,506 / 6514 / 15.02 / 9.99 / 0.98'，六个值齐全，但千位分隔写法不一致（'65,506' 与 '6514'），且 tables.jsonl 无条目可校验，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b007",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p008:table2",
+   "basis": "该行文本为 '17O / 65,488 / 11,330 / 23.18 / 16.21 / 0.98'，六个值齐全；tables.jsonl 无本表条目，无法校验列归属，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b008",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p008:table2",
+   "basis": "该行文本为 '19F / 23,958 / 865 / 9.70 / 6.85 / 0.97'，六个值齐全；tables.jsonl 无本表条目，无法校验，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b009",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p008:table2",
+   "basis": "该行文本为 '33S / 18,509 / 1470 / 57.53 / 35.12 / 0.87'，六个值齐全，但千位分隔写法不一致（'18,509' 与 '1470'）；tables.jsonl 无条目，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b010",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p008:table2",
+   "basis": "该行文本为 '31P / 5337 / 235 / 32.61 / 17.64 / 0.70'，六个值齐全；tables.jsonl 无本表条目，无法校验，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b011",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p008:table2",
+   "basis": "该行文本为 '35Cl / 15,780 / 757 / 23.58 / 17.02 / 0.97'，六个值齐全；tables.jsonl 无本表条目，无法校验，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b012",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p008:table2",
+   "basis": "该行文本为 '23Na / 728 / 14 / 5.77 / 4.58 / 0.57'，六个值齐全；tables.jsonl 无本表条目，无法校验，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b013",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p008:table2",
+   "basis": "该行文本为 '43Ca / 386 / 8 / 13.01 / 10.77 / 0.99'，六个值齐全；tables.jsonl 无本表条目，无法校验，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b014",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p008:table2",
+   "basis": "该行文本为 '25Mg / 186 / 10 / 12.27 / 8.21 / 0.94'，六个值齐全；tables.jsonl 无本表条目，无法校验，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b015",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": ["table_incomplete", "table_structure_broken"],
+   "caveats": [],
+   "table_ref": "doc_d23e7f8ece71:p008:table2",
+   "basis": "该行文本为 '39K / 632 / 9 / 9.33 / 7.07 / 0.39'，六个值齐全，是表体末行；tables.jsonl 无本表条目，无法校验，整表 hold。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "左栏正文逐字含 'We obtain strong correlations (R2 > 0.95) for 13C, 15N, 17O, 19F, and 35Cl'、'for 31P, 23Na, 43Ca, 25Mg, and 39K'、'Figure 4B−G'，不等号、同位素与图段标签齐全；'R2' 上标压平但含义明确；末句 'As for 1H, we observe a' 由右栏 b001 接续。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p008:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "右栏正文逐字含 'loss of accuracy for sp-hybridized 13C and 15N'、'■CONCLUSIONS'、'the chemical diversity covered by the model has been extended from 5 to 12 elements'、'R2 correlation coefficients above 0.95 for 1H, 13C, 15N, 17O, 19F, and 35Cl shifts'、'RMSE below 0.5 ppm for 1H'、'1H (0.47 ppm RMSE)'、'cocaine, form 4 of AZD8329, and AZD5718'，数值与元素表齐全。"
+  }
+ ]
+}

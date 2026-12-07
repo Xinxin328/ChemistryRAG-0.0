@@ -1,0 +1,88 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 2,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p002.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b003 (bbox 39.7—294.8, y 320.3—367.1) 与 b004 (bbox 306.1—561.3, y 320.3—357.2) 处于同一顶部横带的左、右两栏，同为图注文字；正文 b000 在左栏 y 391.8—742.7，b001/b002 在右栏 y 390.9—742.7；y<320 无文本 segment，对应该页图版区；ro 序为 b003(0)→b000(1)→b004(2)→b001(3)→b002(4)，即先读完左栏再读右栏。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页无印刷页码。",
+   "图 1 的图注被拆成两段：b003 起始 'Fig. 1 | Alginate degradation. a …' 止于 '…respectively, and'，续文 'colored in blue. c …' 在右栏的 b004；两段合起来是完整图注，按栏序读取时图注被正文隔断。",
+   "b004 承接 b003 的句子，单独看以 'colored in blue.' 开头。",
+   "正文中 'O'-C4' 处的撇号代替了未明的键位符号，含义不因此改变（仍为 PL 经 β-elimination 断裂糖苷键）。",
+   "b002 中 '…Sp. A1, have been suggested…' 等词间出现异常加宽空格，属两端对齐排版留下的间距痕迹。",
+   "引文上标号被压平进词内（如 'PL1819'、'and PL3620'、'monomer11–13'），语义可辨。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p002:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "图注段逐字含 'Fig. 1 | Alginate degradation.'、'α-L-guluronic acid and β-D-mannuronic acid'、'b Chemical reactions catalyzed by alginate lyases (ALs)'，α/β 字形完整；该段止于 '…respectively, and'，续文在 b004，属分栏拆段而非缺字（b004 以 'colored in blue.' 接上）。"
+  },
+  {
+   "segment_id": "doc_315048085506:p002:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "左栏正文逐字含 'endo-acting'、'exo-acting'、'reducing end (C1)'、'4-deoxy-L-ery- thro-hex-4-enopyranosyluronic acid (denoted as Δ)'、'abstract the H5 proton from the sugar moiety at subsite +1'、'between C4 and C5'，Δ 与 +1 中的加号均在；唯一异常为 'O'-C4' 中撇号代替了键位符号，句子论断（β-elimination 断糖苷键）不依赖该符号。"
+  },
+  {
+   "segment_id": "doc_315048085506:p002:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "图注续段逐字含 'colored in blue.'、'c Structure representation of a PL7 (at the top, PDB 6YWF), a PL18 (in the middle, PDB 4Q8K), and a PL36 (at the bottom, PDB 6KCW)'、'90° over the Y axis'；三个 PDB 编号与度数符号齐全，与 b003 拼合后为完整图注。"
+  },
+  {
+   "segment_id": "doc_315048085506:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏正文逐字含 'endo or exo fashion12,15,17'、'β-jelly roll fold (Fig. 1c and Supplementary Figs. 1 and 2)'、'such as PL1819'（PL18 与引文 19 粘连）、'and PL3620'（PL36 与引文 20 粘连），文字完整、仅上标引文号压平。"
+  },
+  {
+   "segment_id": "doc_315048085506:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "右栏下段逐字含 'Sphingomonas sp. A1'、'Flavobacterium sp. alginate lyase A (FlAlyA)'、'TpPL7A from the fun- gus Trichoderma parareesei23'、'subsites −1 and +1'（U+2212 负号与 + 号均在）、'H125A/Y223A'、'PsAlg7A and PsAlg7C'、'Paradendryphiella salina'；仅存行末断词与 'A1, have been suggested' 一类异常加宽空格。"
+  }
+ ]
+}

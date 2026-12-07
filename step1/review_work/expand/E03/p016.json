@@ -1,0 +1,45 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 16,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p016.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "两栏整页参考文献：b000 的 bbox x=39.7-294.9、ro=0，b001 的 bbox x=306.1-561.4、ro=1，两块均纵向贯通 y=49.1-742.5。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页为参考文献续页：左栏 b000 为编号 69-91，右栏 b001 为编号 92-110。",
+   "编号 69 即 Gromacs 软件引文（'Abraham, MarkJames et al. Gromacs: High performance ...'），与 p013 'Gromacs 2021.5' 对照可确认 p010/p011/p012 的版本号尾部 69 为引文号粘连。",
+   "文献条目含少量原文/解析异样（如 '1.8Åresolution'、's223—-s228'、'rrefinement'），均属参考文献，不影响索引。",
+   "本页无表格、无公式。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p016:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏参考文献 69-91，首条为 '69. Abraham, MarkJames et al. Gromacs: High performance molecular simulations ... SoftwareX 1-2, 19–25 (2015).'，末条为 '91. Rose, P. W. et al. The rcsb protein data bank ...'，属参考文献。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p016:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏参考文献 92-110，含 '93. Mirdita, M. et al. Colabfold ...'、'100. Grudinin, S. ... Pepsi-SAXS ...'、'105. Tesei, G.et al. DEER-PREdict ...'、'110. Petoukhov, M. V. ... ATSAS 2.1 ...'，属参考文献。"
+  }
+ ]
+}

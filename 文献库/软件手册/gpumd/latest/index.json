@@ -1,0 +1,52 @@
+{
+ "software": "GPUMD",
+ "version": "latest",
+ "base_url": "https://gpumd.org/gpumd/",
+ "fetched_at": "2026-12-05T05:18:53+00:00",
+ "pages": [
+  {
+   "page_id": "010_input_files",
+   "url": "https://gpumd.org/gpumd/input_files/index.html",
+   "note": "run.in, model.xyz, Nep input files",
+   "status": 200,
+   "final_url": "https://gpumd.org/gpumd/input_files/index.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 11032,
+   "sha256": "0eb6fff9881fac821bf4f2af038cef9f1cfd21e1757f8b9de52dd258c3a88600",
+   "title": "Input files &mdash; GPUMD documentation"
+  },
+  {
+   "page_id": "020_ensemble",
+   "url": "https://gpumd.org/gpumd/input_parameters/ensemble.html",
+   "note": "ensemble command",
+   "status": 200,
+   "final_url": "https://gpumd.org/gpumd/input_parameters/ensemble.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 25947,
+   "sha256": "319a376ac99589842832eadbd7db862eb716aae705d2e623464edb8a85964981",
+   "title": "ensemble (overview) &mdash; GPUMD documentation"
+  },
+  {
+   "page_id": "030_ensemble_standard",
+   "url": "https://gpumd.org/gpumd/input_parameters/ensemble_standard.html",
+   "note": "NVT/NPT standard ensembles",
+   "status": 200,
+   "final_url": "https://gpumd.org/gpumd/input_parameters/ensemble_standard.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 34932,
+   "sha256": "67edd0328b8867722f558eb2d986f4934017b3f7494c9dac692b688dba2a0147",
+   "title": "ensemble (standard) &mdash; GPUMD documentation"
+  },
+  {
+   "page_id": "040_dump_thermo",
+   "url": "https://gpumd.org/gpumd/input_parameters/dump_thermo.html",
+   "note": "thermodynamic output",
+   "status": 200,
+   "final_url": "https://gpumd.org/gpumd/input_parameters/dump_thermo.html",
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 23053,
+   "sha256": "d6caa724627a68ecf6b2ba26301c9e78f6c075a740c05b944fc49d68cf202aab",
+   "title": "dump_thermo &mdash; GPUMD documentation"
+  }
+ ]
+}

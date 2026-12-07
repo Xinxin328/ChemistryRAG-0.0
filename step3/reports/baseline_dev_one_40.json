@@ -1,0 +1,211 @@
+{
+  "step": "3B",
+  "kind": "baseline",
+  "split": "dev",
+  "kb_path": "step2/kb_v2",
+  "config_path": "C:\\Users\\77\\AppData\\Local\\Temp\\tmpxzuqz3rj\\c.json",
+  "run_at": "2026-11-18T13:00:18.535719+00:00",
+  "oracle_doc": false,
+  "oracle_doc_note": "",
+  "n_questions": 1,
+  "modes": [
+    "hybrid"
+  ],
+  "frozen_on": "2026-11-13",
+  "index_ceiling": 1.0,
+  "ranks_consistent": false,
+  "doc_titles": {
+    "doc_f5e538c35463": "Low-nuclearity CuZn ensembles on ZnZrOx catalyze methanol synthesis from CO2",
+    "doc_a3ea5a9695dd": "Metal-organic frameworks as kinetic modulators for branched selectivity in hydroformylation",
+    "doc_3806d3c18816": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doc_8e13fbc56035": "Towards universal neural network potential for material discovery applicable to arbitrary combination of 45 elements",
+    "doc_feaec166d7fc": "Thermodynamics and dielectric response of BaTiO3 by data-driven modeling"
+  },
+  "storage": {
+    "chunks.jsonl": "5090 KB",
+    "bm25_index.json": "1284 KB",
+    "vectors.npy": "5576 KB",
+    "paragraphs.jsonl": "1519 KB"
+  },
+  "hashes": {
+    "step2/kb_v2/chunks.jsonl": "1b71c89ebeec7371509705a9825aaa9358716a740f789537cb8018c7942c2428",
+    "step2/kb_v2/bm25_index.json": "bf6c4015c0e3255599936301f26c8c08a53df3962584ac416e3f593e6dee2383",
+    "step2/kb_v2/vectors.npy": "3df615e8b1b0121872c3556e7dc16412d1900290435ed950dcbba975dd5b70be",
+    "step3/questions.jsonl": "841d0a46301f046f4f9968cb8d2e6f9007b8fc08f7f4f521070b88e8aa4c736d",
+    "C:\\Users\\77\\AppData\\Local\\Temp\\tmpxzuqz3rj\\c.json": "37a78574d68b3d32bde57679b61164f689b61406c17f116c819a7f901425d547",
+    "scripts/step3/evaluate_retrieval.py": "d7829f4a7afa7a57607953ed18b901daa635634998119df16fe43dc0d017ff48"
+  },
+  "corpus_snapshot": {
+    "chunks": 1394,
+    "parents": 1176,
+    "config_version": "step2-3.0",
+    "chunk_version": "step2-chunk-1.0",
+    "embedding": {
+      "model_id": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+    },
+    "retrieval": {
+      "bm25_candidates": 40,
+      "vector_candidates": 40,
+      "fusion": "rrf",
+      "rrf_k": 60,
+      "final_k": 5,
+      "dedupe_overlap_ratio": 0.5,
+      "rerank": {
+        "method": "late_interaction",
+        "pool": 40
+      },
+      "_note": "3C fixed delivery: hybrid RRF (20+20, k=60) + late-interaction rerank over the fused top-20; +14pp Hit@5 on the 50-answerable dev set, ~8x query latency"
+    },
+    "bm25": {
+      "k1": 0.9,
+      "b": 0.4,
+      "tokenizer_version": "step2-bm25-tok-1.0"
+    }
+  },
+  "determinism": "no stochastic component: BM25 and RRF are deterministic (ties broken by chunk_id), FAISS IndexFlatIP is exact; no seed required",
+  "scoring_convention": {
+    "evidence_unit": "step1 segment_id (chunk-id independent)",
+    "covered": "retrieved chunk location overlaps an annotated evidence segment",
+    "hit@k": "top-k covers at least one annotated evidence segment",
+    "recall@k": "covered evidence segments / annotated evidence segments (union, no double count)",
+    "group_recall@k": "evidence groups with at least one covered segment / evidence groups",
+    "complete@k": "all annotated evidence segments covered",
+    "mrr@k": "1/rank of first evidence-covering result, cutoff k, 0 if none",
+    "display_cutoff": 5,
+    "scoring_pool": 20,
+    "partial": "index-backed evidence only; held/excluded parts are corpus gaps",
+    "no_answer": "not scored as hit/miss; candidates recorded, manual judgment pending"
+  },
+  "per_question": {
+    "hybrid": [
+      {
+        "question_id": "s3_dev_052",
+        "question_family": "shiftml2_krr_sample_cap",
+        "question": "在训练 ShiftML2 的 1H 模型时，为限制核矩阵规模，FPS 选出的训练环境被随机抽取到最多多少个样本？",
+        "mode": "hybrid",
+        "split": "dev",
+        "answerability": "answerable",
+        "language": "zh",
+        "question_type": "parameter_configuration",
+        "scenario": "paper_methods",
+        "linguistic_types": [
+          "cross_lingual"
+        ],
+        "doc_ids": [
+          "doc_d23e7f8ece71"
+        ],
+        "evidence_pages": [
+          3
+        ],
+        "n_evidence_segments": 1,
+        "n_evidence_groups": 1,
+        "ranks_consistent_with_retriever": false,
+        "top20_chunk_ids": [
+          "doc_d23e7f8ece71:c0018",
+          "doc_d23e7f8ece71:c0026",
+          "doc_d23e7f8ece71:c0009",
+          "doc_d23e7f8ece71:c0027",
+          "doc_d23e7f8ece71:c0017",
+          "doc_d23e7f8ece71:c0023",
+          "doc_d23e7f8ece71:c0028",
+          "doc_d23e7f8ece71:c0041",
+          "doc_d23e7f8ece71:c0016",
+          "doc_d23e7f8ece71:c0021",
+          "doc_d23e7f8ece71:c0008",
+          "doc_d23e7f8ece71:c0042",
+          "doc_d23e7f8ece71:c0036",
+          "doc_d23e7f8ece71:c0022",
+          "doc_b7cf3959b951:c0042",
+          "doc_d23e7f8ece71:c0025",
+          "doc_d23e7f8ece71:c0020",
+          "doc_d23e7f8ece71:c0043",
+          "doc_777432b5efaa:c0006",
+          "doc_d23e7f8ece71:c0033"
+        ],
+        "top1_rrf_score": 0.0125,
+        "top1_bm25_score": 12.0637,
+        "top1_vector_cosine": 0.6737,
+        "question_tokens": {
+          "n_bm25_tokens": 68,
+          "n_latin_terms": 3,
+          "pure_cjk": false
+        },
+        "first_hit_rank": 1,
+        "fused_candidate_rank": 29,
+        "ranks": {
+          "bm25": null,
+          "vector": 20
+        },
+        "evidence_chunks_dropped_by_dedupe": [],
+        "failure_stage": "hit_in_top5",
+        "expansion_would_add": [],
+        "traceability": {
+          "scope": "top5_hit",
+          "checked_chunk_id": "doc_d23e7f8ece71:c0018",
+          "pdf_pages": [
+            3
+          ],
+          "printed_pages": [
+            null
+          ],
+          "checks": {
+            "doc_matches_annotation": true,
+            "page_matches_annotation": true,
+            "segment_id_present": true,
+            "printed_page_resolved": false,
+            "doi_link_present": true,
+            "section_path_present": true
+          },
+          "all_checks_pass": false
+        },
+        "version": {
+          "applicable": false,
+          "reason": "no requested software version for this question"
+        },
+        "timing_ms": {
+          "bm25_ms": 0.5,
+          "vector_ms": 39.5,
+          "total_ms": 2604.2
+        },
+        "hit@1": true,
+        "recall@1": 1.0,
+        "group_recall@1": 1.0,
+        "complete@1": true,
+        "parent_hit@1": true,
+        "parent_recall@1": 1.0,
+        "mrr@1": 1.0,
+        "hit@3": true,
+        "recall@3": 1.0,
+        "group_recall@3": 1.0,
+        "complete@3": true,
+        "parent_hit@3": true,
+        "parent_recall@3": 1.0,
+        "mrr@3": 1.0,
+        "hit@5": true,
+        "recall@5": 1.0,
+        "group_recall@5": 1.0,
+        "complete@5": true,
+        "parent_hit@5": true,
+        "parent_recall@5": 1.0,
+        "mrr@5": 1.0,
+        "hit@10": true,
+        "recall@10": 1.0,
+        "group_recall@10": 1.0,
+        "complete@10": true,
+        "parent_hit@10": true,
+        "parent_recall@10": 1.0,
+        "mrr@10": 1.0,
+        "hit@20": true,
+        "recall@20": 1.0,
+        "group_recall@20": 1.0,
+        "complete@20": true,
+        "parent_hit@20": true,
+        "parent_recall@20": 1.0,
+        "mrr@20": 1.0,
+        "mrr_candidates": 0.0345,
+        "mrr_pool": 0.0345
+      }
+    ]
+  }
+}

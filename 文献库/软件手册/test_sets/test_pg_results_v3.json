@@ -1,0 +1,126 @@
+{
+ "summary": {
+  "manual_questions": 8,
+  "k": 5,
+  "hit1": 1.0,
+  "hit3": 1.0,
+  "hitk": 1.0,
+  "paper_questions": 20,
+  "paper_with_manual_in_topk": 0.05,
+  "paper_manual_item_share": 0.010416666666666666
+ },
+ "manual": [
+  {
+   "qid": "alias-01",
+   "expected": "cp2k-2023.1:MGRID/CUTOFF",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "cp2k_2023_1_MGRID_CUTOFF",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "|\nCUTOFF\n|\n|\n| CUTOFF {Real}\n|\n| The cutoff of the finest grid level. Default value for SE or DFTB calculation is 1.0 [Ry].\n|\n|\nThis keyword cannot be repeated\nand it expects\nprecisely one real.\n|\n|\nD"
+  },
+  {
+   "qid": "alias-02",
+   "expected": "vasp-wiki:ENCUT",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "vasp_wiki_ENCUT",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "ENCUT = [real]\n| Default: ENCUT\n| = largest ENMAX in the POTCAR file\n|\nDescription: ENCUT specifies the energy cutoff for the plane-wave basis set in eV.\nAll plane waves with a kinetic energy smaller "
+  },
+  {
+   "qid": "alias-03",
+   "expected": "gromacs-2024.5:dt",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "gromacs_2024_5_dt",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "dt#\n(0.001) [ps]\ntime step for integration (only makes sense for time-based\nintegrators)"
+  },
+  {
+   "qid": "alias-04",
+   "expected": "gromacs-2024.5:tcoupl",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "gromacs_2024_5_tcoupl",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "tcoupl#\nno#\nNo temperature coupling.\nberendsen#\nTemperature coupling with a Berendsen thermostat to a bath with\ntemperature ref-t, with time constant\ntau-t. Several groups can be coupled separately, t"
+  },
+  {
+   "qid": "alias-05",
+   "expected": "gromacs-2024.5:pcoupl",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "gromacs_2024_5_pcoupl",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "pcoupl#\nno#\nNo pressure coupling. This means a fixed box size.\nBerendsen#\nExponential relaxation pressure coupling with time constant\ntau-p. The box is scaled every nstpcouple steps.\nThis barostat doe"
+  },
+  {
+   "qid": "alias-06",
+   "expected": "quantum espresso-7.4:conv_thr",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "quantum_espresso_7_4_conv_thr",
+     "kind": "manual_section"
+    },
+    {
+     "id": "cp2k_2023_1_SCF_EPS_SCF",
+     "kind": "manual_section"
+    },
+    {
+     "id": "vasp_wiki_EDIFF",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "| conv_thr\n| REAL\n| Default:\n| 1.D-6\n|\nConvergence threshold for selfconsistency:\nestimated energy error < conv_thr\n(note that conv_thr is extensive, like the total energy).\nFor non-self-consistent ca"
+  },
+  {
+   "qid": "alias-07",
+   "expected": "lammps-stable:minimize",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "lammps_stable_minimize",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "minimize command — LAMMPS documentation\nCommands\nminimize command\n| Commands\nPrevious\nNext\nminimize command\nAccelerator Variant: minimize/kk\nSyntax\nminimize etol ftol maxiter maxeval\netol = stopping"
+  },
+  {
+   "qid": "alias-08",
+   "expected": "lammps-stable:kspace_style",
+   "rank": 1,
+   "route": "manual",
+   "top": [
+    {
+     "id": "lammps_stable_kspace_style",
+     "kind": "manual_section"
+    }
+   ],
+   "top1_text": "kspace_style command — LAMMPS documentation\nCommands\nkspace_style command\n| Commands\nPrevious\nNext\nkspace_style command\nSyntax\nkspace_style style value\nstyle = none or ewald or ewald/gpu or ewald/di"
+  }
+ ]
+}

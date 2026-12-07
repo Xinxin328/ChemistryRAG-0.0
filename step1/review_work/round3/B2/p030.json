@@ -1,0 +1,71 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 30,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p030.png",
+  "printed_page": 30,
+  "layout": "single_column",
+  "visual_anchor": "Only two reference entries [61]-[62] at top, remainder of page blank; typewriter DOI URL in [62]; page number 30 at bottom",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Main reference list only (refs [61]-[62]); every segment excluded as references",
+   "pilot_v3 content_role=references_candidate is correct for this page",
+   "Printed page number 30 not captured as a segment",
+   "Ref [62] repeats the Materials Cloud DOI 10.24435/materialscloud:qg-99 cited in the Data Availability statement (p024 b022)"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p030:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Reference [61] first line ('Talirz, L. et al. Materials cloud, a pla...'); bibliography entry."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p030:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Continuation line of a bibliography entry ('(2020)....')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p030:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Reference [62] first line ('Xie, Y., Vandermause, J., Sun, L., Cepel...'); bibliography entry."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p030:b003",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Continuation line of a bibliography entry ('from active learning: study of inter-dim...')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p030:b004",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Continuation line of a bibliography entry ('org/10.24435/materialscloud:qg-99....')."
+  }
+ ]
+}

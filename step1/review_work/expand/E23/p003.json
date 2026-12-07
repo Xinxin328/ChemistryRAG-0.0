@@ -1,0 +1,127 @@
+{
+ "page": {
+  "doc_id": "doc_f893717d17f7",
+  "pdf_page": 3,
+  "image": "step1/corpus_v1/review_images/doc_f893717d17f7-p003.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b004（x=39.7—294.9、y=299.3—367.2）与 b005（x=306.1—561.4、y=299.2—366.0）同起于 y≈299，并排占据两栏顶端；b000 在左栏自 y=390.9 通到页底 742.7，右栏 b001/b002/b003 依次起于 y=391.8/498.9/616.3，ro=3/4/5 单调递增；ro 上 b004(0)→b000(1)→b005(2)，与左右栏的物理栏序不一致。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Fig. 2 的整条图注被跨栏切成两块：b004 以 'Fig. 2 | Characterization of the orthosteric ligand pocket…' 开头、止于 '…with similar expression'，b005 以 'levels (ΔpEC50 values)…' 续到 '…exact p-values.'，二者拼合才完整。",
+   "b005 被 parser 标为 body_candidate，实际是图注续段。",
+   "ro 顺序把 b005 排在左栏正文 b000 之后，与图注在两栏顶端并排的实际版位不符。",
+   "b000 首行 'bridge / with / R2557.35' 承接上一页末的 'forms a salt'；b003 末止于 'and the'，续于下一页。",
+   "页面未印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudgment",
+    "segments": [
+     "doc_f893717d17f7:p003:b005"
+    ],
+    "finding": "b005 是 Fig. 2 图注的后半段（起句为 'levels (ΔpEC50 values)…'），却被标为 body_candidate 并按正文排入 ro=2，应并入 b004 的 caption。"
+   },
+   {
+    "kind": "caption_split",
+    "segments": [
+     "doc_f893717d17f7:p003:b004",
+     "doc_f893717d17f7:p003:b005"
+    ],
+    "finding": "一条图注跨两栏被分成两个 segment，各自单独入索引都不完整。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Source Data file",
+    "segment_id": "doc_f893717d17f7:p003:b005"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f893717d17f7:p003:b004",
+   "decision": "hold",
+   "content_kind": "caption",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 由 'Fig. 2 | Characterization of the orthosteric ligand pocket…' 起，到 'The pEC50 values were normalized by that of WT with similar expression' 戛然而止，句子缺后半；其续文 'levels (ΔpEC50 values)…' 在另一 segment b005 内。'Ballesteros–Weinstein numbering22' 与 'pEC50' 的下标形式亦为扁平化。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "左栏三段正文完整：Ballesteros–Weinstein 残基编号 'R2557.35'、'R1805.39'、'Y2386.51'、'H2426.55'、'Y903.33'、'V1444.60'、'F168ECL2'、'L1835.42'、'C1414.57'、'V1474.63'、'V1755.34' 逐字出现；'anion-π interaction23' 上标粘连，'-fold' 与 'over 100-fold' 等量值均在 text 内。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p003:b005",
+   "decision": "hold",
+   "content_kind": "caption",
+   "defects": [
+    "text_missing"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 以 'levels (ΔpEC50 values) (See also Supplementary Fig. 3a).' 开头，缺主语部分（承接 b004 末的 'similar expression'），全段至 '…exact p-values.' 为 Fig. 2 图注的统计说明，单独看句子不完整。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "右栏段文本完整：'12 independent simulations'、'In 4 simula- tions'、'F168ECL2 and V1765.35' 逐字；'TUG- / 1375' 因行末断词被拆成 'TUG-' 与 '1375'，'MD' 与 'molecular dynamics (MD) simulations' 对应。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p003:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "text 承接上段 'or R2557.35' 后以 '(Supplementary Fig. 4b)' 起，逐字含 'F168ECL2 and V1765.35 (Supple- mentary Fig. 4c)'、'bulk solvent (Supplementary Fig. 4d)'；'by / more / transient / interactions' 的逐词断行属解析空格异常。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p003:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "小节标题 'Chain-length selectivity by FFA2' 与其后正文同在 text 内，链长判据 'fewer than 6 carbons'、配体 'TAK-87524'（上标 24 粘连）、'FFA1–GsqiN' 逐字；段末 'and the' 在 bbox 底端 y=742.7 处截断，续于下一页。"
+  }
+ ]
+}

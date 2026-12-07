@@ -1,0 +1,32 @@
+Supplementary Table 4: Accuracy Validation
+Crystal
+Transition
+Molten
+DFT
+I
+II
+I
+II
+I
+II
+BOP 0.254 0.241 0.322 0.376 0.258 0.305
+MGP 0.082 0.120 0.148 0.206 0.110 0.139
+TABLE 4: Mean absolute error (MAE) of the force prediction compared to DFT, in units
+of eV · ˚A
+−1.
+We compare the performance of the MGP against the BOP force ﬁeld of Ref. [13]. In
+particular, we validate results using frames of diﬀerent atomic structures taken from an
+independent MD trajectory simulating a melting process of stanene at temperature T ≈
+500K, which contains 2D crystal lattice, crystal-to-liquid transition state and disordered
+liquid conﬁgurations. Then we compute the mean absolute error of forces with respect to
+the DFT prediction. Since the MGP force ﬁeld is trained with PBEsol exchange-correlation
+functional, ultra-soft pseudopotential, of the platform Quantum Espresso (labelled as DFT
+“I”), while the BOP potential is trained with PBE functional, PAW pseudopotential of
+VASP (labelled as DFT “II”), we make a comparison of the mean absolute error of force
+prediction with both DFT “I” and “II” as the ground truth. In Table 4 we show that the
+MGP achieves a better accuracy than the BOP in all of these frames, by at least 50%. As
+temperature is increased, and as the deviation from the crystal phase increases, both force
+ﬁelds have larger MAE. This is because the system at high temperature explores many more
+diﬀerent conﬁgurations, likely diﬀerent from the training set, nevertheless, the results show
+that the MGP has uniformly better accuracy.
+6

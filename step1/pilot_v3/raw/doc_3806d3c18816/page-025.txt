@@ -1,0 +1,26 @@
+ACKNOWLEDGEMENT
+We thank Steven Torrisi and Simon Batzner for help with the development of the FLARE
+code. We thank Anders Johansson for the development of the KOKKOS GPU acceleration
+of the MGP LAMMPS pair style. We thank Dr. Nicola Molinari, Dr. Aldo Glielmo, Dr.
+Claudio Zeni, Dr. Sebastian Matera, Dr. Christoph Scheurer, Dr. Nakib Protik and Jenny
+Coulter for useful discussions. Y.X. is supported by the US Department of Energy (DOE)
+Oﬃce of Basic Energy Sciences under Award No. DE-SC0020128. L.S. is supported by the
+Integrated Mesoscale Architectures for Sustainable Catalysis (IMASC), an Energy Frontier
+Research Center funded by the US Department of Energy (DOE) Oﬃce of Basic Energy
+Sciences under Award No. DE-SC0012573. A.C. is supported by the Harvard Quantum
+Initiative. J.V. is supported by Robert Bosch LLC and the National Science Foundation
+(NSF), Oﬃce of Advanced Cyberinfrastructure, Award No. 2003725.
+AUTHOR CONTRIBUTIONS
+Y.X. developed the mapped variance method. J.V. led the development of the FLARE
+Bayesian active learning framework, with contributions from L.S. and Y.X. Y.X. imple-
+mented the Bayesian active learning training workﬂow based on the mapped Bayesian force
+ﬁeld. L.S. and Y.X. developed the LAMMPS pair style for the mapped force ﬁelds. Y.X.
+trained the models for stanene and performed molecular dynamics and analysis. A.C. guided
+the setup of DFT calculations. B.K. initiated and supervised the work and contributed to
+algorithm development. Y.X. wrote the manuscript, with contributions from all authors.
+COMPETING INTERESTS
+The authors declare no competing ﬁnancial or non-ﬁnancial interests.
+REFERENCES
+[1] Van Duin, A. C., Dasgupta, S., Lorant, F. & Goddard, W. A. Reaxﬀ: a reactive force ﬁeld
+for hydrocarbons. J. Phys. Chem. A 105, 9396–9409 (2001).
+25

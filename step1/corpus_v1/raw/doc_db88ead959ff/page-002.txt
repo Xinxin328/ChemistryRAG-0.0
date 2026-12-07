@@ -1,0 +1,172 @@
+I
+n the last decades there have been growing efforts to access
+high electron mobility materials, which are essential for
+diverse applications ranging from solar cells to transistors.
+Conventional wisdom targets small effective masses (e.g., InSb1)
+to achieve high mobility. The recent discovery of graphene2 and
+its three-dimensional analogs, topological Dirac semimetals3–5,
+established that record-high mobility can also emerge from
+topologically
+protected
+Dirac
+bands
+with
+linear
+energy-
+momentum relations. This high mobility is a consequence of
+large electron velocities, a signature that reﬂects the electronic
+band structure. Another often-neglected degree of freedom that
+governs the intrinsic limit of electron mobility above cryogenic
+temperatures is the exploration of scattering probabilities—spe-
+ciﬁcally, the electron–phonon interaction (EPI)6. Despite having
+fundamental
+understanding
+of
+how
+EPI
+regulates
+super-
+conductivity7 and polaron formation in conductive polymers8,
+tuning its strength for high charge mobility is still uncharted
+territory.
+Recently, electron transport mechanisms have also attracted
+growing interest in the context of thermoelectric materials9.
+Thermoelectric devices directly convert heat into electricity10.
+Their efﬁciency, as characterized by the material’s ﬁgure of merit
+zT ¼ σS2T
+κ , is largely limited due to the competing nature of the
+transport properties involved9: σ, the electrical conductivity, S, the
+Seebeck coefﬁcient, and k, the thermal conductivity. Signiﬁcant
+progress in reaching higher values of zT has been achieved by
+greatly reducing k11–13. Improving the power factor (σS2), how-
+ever, has been a much more challenging task. One hitherto
+widely-adopted strategy is the “band engineering” approach14–16,
+wherein the electronic band is tuned by composition or tem-
+perature to facilitate a large (or sharply changing) density-of-
+states, which favors enhanced Seebeck coefﬁcients. The Seebeck
+coefﬁcients can also be raised through exploitation of complex
+band structures17 or by crossover between carrier transport
+regimes18. Despite the past progress, reaching large power factors
+has remained demanding because a high electrical conductivity
+must be accompanied by a large Seebeck coefﬁcient, yet these two
+properties are often in competition (e.g., a small effective mass
+favors high σ, but opposes a large S). On the other hand, the EPI
+is a sort of control knob for electron mobility, and tuning it has
+only a weak inﬂuence on the Seebeck coefﬁcient. The EPI is,
+therefore, the ideal choice for resolving the conundrum of high
+conductivity and large Seebeck coefﬁcient. Even so, identifying
+materials with speciﬁc EPI has proven to be a difﬁcult task due to
+lack of understanding of the connection between EPI and crystal
+structures.
+In this work, we uncover the intimate link between EPI and
+orbital interactions facilitated via crystal symmetry, by investi-
+gating electron transport in half-Heusler systems in unprece-
+dented detail. Half-Heusler materials—systems bearing a cubic
+crystal structure with three atoms per unit cell19—are well-known
+for their high-power factors (including the highest value ever
+reported in bulk semiconductor systems above room tempera-
+ture20), but the origin of these power factors has been unclear so
+far. We study ﬁfteen stable half-Heusler compounds based on
+past work21. By using ﬁrst principles computational tools
+(Methods) we reveal that the high-power factors of half-Heusler
+compounds
+originate
+from
+a
+strong
+suppression
+of
+electron–acoustic
+phonon
+couplings,
+which
+contradicts
+the
+common belief that the electron transport in such materials is
+limited by acoustic phonon scattering19. Through orbital analysis
+we determine that this weak acoustic phonon scattering is
+enabled by the non-bonding orbitals—electron states mostly
+resembling single atomic orbitals with vanishing bonding (anti-
+bonding) character—at the band edge. While past simulations
+mostly rely on a constant relaxation time approximation22, we
+employ the Wannier interpolation scheme for EPI23, which
+enables the study of electron transport mechanisms without ad
+hoc parameters (Methods). A key insight we provide is that the
+vanishing bonding (or anti-bonding) character can be protected
+by the crystal symmetry.
+Results
+Electron–phonon interaction. EPIs are often written in the form
+of coupling matrix: hψkj∂qVjψkþqi, representing the transition
+probability between electron states mediated by one phonon23.
+Figure 1a, b shows calculated EPI matrices associated with
+(longitudinal) acoustic and optical phonons for exemplary
+materials in their conduction bands. For small phonon wave
+vectors, the EPI’s are well approximated by straight lines, with the
+slope being deﬁned as the deformation potential (see Methods for
+details),
+which characterizes the electron–phonon coupling
+strength. The polar interactions are excluded for now because
+thermoelectric materials are often so heavily doped that any polar
+effect will be strongly screened by the free carriers (Supplemen-
+tary Note 2 and Supplementary Fig. 15).
+Deformation potential and effective mass are the two key
+parameters that affect the electron mobility. In practice, given the
+effective mass, one can extract the deformation potential from
+experimentally measured mobility, if other scattering mechanisms
+can be excluded24. For half-Heusler materials, a low effective
+deformation potential has been obtained based on experi-
+ments19,25. As polar optical phonon scattering is strongly
+screened at high carrier concentrations, past work has attributed
+the intrinsic origin of such a low deformation potential value to
+acoustic
+phonons19,20,25,
+assuming
+acoustic-phonon-limited
+mobility. However, as seen in Fig. 1c, d, acoustic deformation
+potentials (~1 eV) for conduction band edge states in half-
+Heuslers are much smaller than the optical ones (~4 eV),
+suggesting that the electron–acoustic phonon coupling in half-
+Heuslers is in fact very weak—much weaker than had been
+assumed. We have also computed the deformation potentials for
+valence band edge states as shown in Supplementary Fig. 1. The
+results again indicate that acoustic phonon deformation poten-
+tials in general are much lower than optical phonon ones.
+Accordingly, the experimentally extracted deformation potential
+also involves optical phonons, in contrast to the traditional view
+that it is the acoustic phonons that limit the electron transport in
+half-Heuslers.
+Crystal orbital analysis. The surprisingly weak electron–acoustic
+phonon coupling stimulates us to query the reason behind. As
+originally discussed by Bardeen and Shockley26, the acoustic
+deformation potential, derived from electron–phonon couplings,
+can be linked to the electron energy level change as the lattice is
+strained.
+In
+light
+of
+this
+picture,
+one
+can
+explore
+the
+electron–acoustic phonon couplings from a standpoint of orbital
+interactions that create such energy levels. At equilibrium lattice
+spacing, atomic orbitals from different atomic sites interact and
+form bonding and anti-bonding states. As we expand the lattice,
+due to the weakened coupling between atoms, the bonding state
+will increase its energy while the anti-bonding state lower the
+energy, which translates to positive deformation potential for the
+former and negative values for the latter. A signiﬁcant bonding
+(or anti-bonding) characteristic at the band edge normally
+implies a large acoustic deformation potential, as often found in
+many good thermoelectric materials20.
+Half-Heuslers (denoted ABC, like in ZrNiSn), however, reveal
+a pronounced distinction. Here, we employ the point group
+symmetry (at the band edge) to categorize the orbitals according
+to their group representations (Fig. 2e, Methods) based on a tight-
+ARTICLE
+NATURE COMMUNICATIONS | DOI: 10.1038/s41467-018-03866-w
+2
+NATURE COMMUNICATIONS|  (2018) 9:1721 
+| DOI: 10.1038/s41467-018-03866-w| www.nature.com/naturecommunications

@@ -1,0 +1,379 @@
+{
+ "page": {
+  "doc_id": "doc_04a51f65cf76",
+  "pdf_page": 6,
+  "image": "step1/corpus_v1/review_images/doc_04a51f65cf76-p006.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column_with_figure_band_at_top",
+  "visual_anchor": "y=95—344 之间没有任何 segment，首个块 b019 起于 y=344.9；b019 (39.7—294.8, y=344.9—391.7) 与 b020 (306.1—561.3, y=344.8—381.8) 上边同为 y≈344.9，分居左右栏。左栏其下 b000—b017 覆盖 y=409.1—742.7，其中 b001—b007 是挤在 y=430.4—463.7 内的七个公式碎片、b009—b013 挤在 y=520.9—554.6、b015/b016 挤在 y=592.1—618.6；右栏在 b020 之下只有 b018 一整块 (306.1—561.4, y=412.8—742.7)。两栏 x 区间 39.7—294.9 与 306.1—561.4 不重叠，但公式碎片之间横向互相重叠（如 b001 右界 222.2 > b003 左界 223.5 之外另与 b002 的 227.0 相接）。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "ro 0—18 为左栏自顶向下（Fig. 6 图注左半 b019 → 正文与式 (4)(5)(6) 的碎片），ro 19—20 为右栏（图注右半 b020 → 小节正文 b018），栏内 y 单调递增，属正常栏序读取。",
+   "Fig. 6 图注被栏缝切半：b019 到 \"The proteins shown are CbpD (A), H16 (B), and PC (C).\" 为止，b020 以 \"D Comparison of the Kullback–Leibler distances…\" 续写；两段各自以句点收尾，拼起来才是完整图注。",
+   "式 (4)(5)(6) 共被切成 14 个碎片段（b001—b007、b009—b013、b015、b016），根号被存成 \"ffiffiffi…\" 与 \"666\"/\"777\"/\"2\"/\"3\" 笔画，求和号被存成 \"X\"，多处含 <0x02>—<0x08> 控制字符；本环境无法转写这些公式。",
+   "b018 段内 \"pi, j r ≥21:84 Å <0x03> <0x04> >0:02\" 一处既含控制字符，又把小数点存成冒号（21:84、0:02），同段 \"a Kyte–Doolittle hydropathy score ←1.4\" 中的比较符被替换成箭头 \"←\"。",
+   "b000 与 b008 是公式前的引导句，b014 是式 (5) 的记号说明，三段都是普通正文。",
+   "版面 y=95—344 为无文本带（由图注位置与 bbox 空白推出的图区），图注提到的面板 A–D 与曲线说明在正文段里没有对应的 figure_text 段，本页 figure_text 计数为 0；本页无表格候选。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. 4 (Gaussian likelihood p(d_AF|X))",
+    "segments": [
+     "doc_04a51f65cf76:p006:b001",
+     "doc_04a51f65cf76:p006:b002",
+     "doc_04a51f65cf76:p006:b003",
+     "doc_04a51f65cf76:p006:b004",
+     "doc_04a51f65cf76:p006:b005",
+     "doc_04a51f65cf76:p006:b006",
+     "doc_04a51f65cf76:p006:b007"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "碎片按 ro=5,4,8,3,7,2,6 混排：b001 给主干，b002 给指数项，b003 给分母根式，b004/b005/b006/b007 是根号笔画残留（\"2\"、\"666\"、\"3\"、\"777\"）与编号 ð4Þ；含 <0x02>—<0x04> 控制字符。"
+   },
+   {
+    "label": "Eq. 5 (multi-replica metainference energy E_MI)",
+    "segments": [
+     "doc_04a51f65cf76:p006:b009",
+     "doc_04a51f65cf76:p006:b010",
+     "doc_04a51f65cf76:p006:b011",
+     "doc_04a51f65cf76:p006:b012",
+     "doc_04a51f65cf76:p006:b013"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "b009 给 E_MI = E_MD + kBT/2 骨架且括号内为空（实参在 b010 的 \"X / NR, ND\"、b011 的 \"r, i\"），b012 给平方项、b013 给误差项并带编号 ð5Þ；含 <0x02>—<0x08> 控制字符。"
+   },
+   {
+    "label": "Eq. 6 (error energy E_σ)",
+    "segments": [
+     "doc_04a51f65cf76:p006:b015",
+     "doc_04a51f65cf76:p006:b016"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "b015 为 \"Eσ = kBT / X / NR, ND\"（求和号存成 X），b016 为对数的被加项与编号 ð6Þ，含 <0x02>/<0x05>/<0x06> 控制字符。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_04a51f65cf76:p006:b001",
+     "doc_04a51f65cf76:p006:b002",
+     "doc_04a51f65cf76:p006:b003",
+     "doc_04a51f65cf76:p006:b004",
+     "doc_04a51f65cf76:p006:b005",
+     "doc_04a51f65cf76:p006:b006",
+     "doc_04a51f65cf76:p006:b007",
+     "doc_04a51f65cf76:p006:b009",
+     "doc_04a51f65cf76:p006:b010",
+     "doc_04a51f65cf76:p006:b011",
+     "doc_04a51f65cf76:p006:b012",
+     "doc_04a51f65cf76:p006:b013",
+     "doc_04a51f65cf76:p006:b015",
+     "doc_04a51f65cf76:p006:b016"
+    ],
+    "finding": "三个行间公式被切成 14 段，corpus_v1 全标 body_candidate（仅 6 段带 fragmented_formula_table_or_figure），未产出可用的公式文本。"
+   },
+   {
+    "kind": "sign_or_symbol_lost",
+    "segments": [
+     "doc_04a51f65cf76:p006:b018"
+    ],
+    "finding": "b018 中 \"a Kyte–Doolittle hydropathy score ←1.4\" 的阈值比较符被存成箭头 \"←\"，同一句的 \"≥21:84 Å <0x03> <0x04> >0:02\" 又夹着两个控制字符，且小数点被存成冒号。"
+   },
+   {
+    "kind": "block_split",
+    "segments": [
+     "doc_04a51f65cf76:p006:b019",
+     "doc_04a51f65cf76:p006:b020"
+    ],
+    "finding": "Fig. 6 图注按栏切成两段（b019 讲 A–C 面板，b020 讲 D 面板），须拼接使用。"
+   }
+  ],
+  "software_versions": [
+   {
+    "software": "CALVADOS",
+    "version": "2",
+    "segment_id": "doc_04a51f65cf76:p006:b017",
+    "quote": "which in this case is the CALVADOS-2 force field53"
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b019",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "图注左半自 \"Fig. 6 | Comparison of SAXS-derived and AlphaFold-predicted pairwise distance distributions for partially disordered proteins.\" 起，逐字含 \"A–C\"、三种曲线色标 \"SAXS … in black\"、\"(AF) in purple\"、\"(AF-MI) in green\" 及 \"CbpD (A), H16 (B), and PC (C)\"，以句点收尾；bbox (39.7—294.8, y=344.9—391.7) 覆盖左栏图注带。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "整行 \"p(dAF | X, σi / SEM, σr,i / B) is a Gaussian function\"，是式 (4) 的引导句，σ 的上标下标被压平成同行字母但含义可判；bbox (39.7—193.9, y=409.1—421.4) 为左栏单行块，位于图注下方。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "整段只有一个字符 \"3\"，bbox 仅 4.9×7.4 pt，处在根号笔画位置，是式 (4) 分母根式的字形残留，无法还原为符号。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "整段只有一个字符 \"2\"，bbox 4.8×7.4 pt，同样处在根号笔画位置（y=430.4—437.8 与 b006 同高），是式 (4) 的字形残留而非数字内容。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (4) 的指数项碎片 \"dAF / i, j <0x02> dijðXÞ / 2\"，含 <0x02> 控制字符（位于减号/括号位置）与 ð/Þ 括号映射，指数结构无法确定。bbox (227.0—269.0, y=435.5—448.7)。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (4) 主干 \"p dAFjX, σSEM / i / , σB / r, i / <0x03> / <0x04> / = / 1 / ffiffiffiffiffiffi / 2π … exp <0x02> 1 / 2\"，含 <0x02>/<0x03>/<0x04> 控制字符与根号笔画，虽能看出 1/√(2π) 的骨架，但符号位置不可读，不能转写。bbox (46.4—222.2, y=437.0—463.7) 横跨左栏大半宽度。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "文本为 \"777 / ð4Þ\"，\"777\" 是根号笔画的字形残留，ð4Þ 表示编号 \"(4)\"；bbox (272.9—294.8, y=443.4—459.6) 紧邻右边界，是式 (4) 的编号位置。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "整段只有 \"666\"，bbox 4.8×16.2 pt 的窄竖条，是式 (4) 根号笔画的残留（与 b004 的 \"2\"、b006 的 \"3\" 同列），不构成可转写的公式内容。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (4) 的分母碎片 \"ðσB / r, iÞ / 2 + ðσSEM / i / Þ / 2\"，括号为 ð/Þ、指数 2 与下标散开，可辨认 (σ^B_{r,i})^2+(σ^SEM_i)^2 的骨架但括号层级与根号范围不可确定，按公式碎片处理。bbox (223.5—272.5, y=448.4—462.1) 与 b002 上下相接。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "式 (4) 之后的解释段，逐字含 \"where di,j(X) represents the forward model for data point i,j\"、\"distance calculated in the structural ensemble\"，以 \"the metainference energy function is\" 引出式 (5)；bbox (39.7—294.9, y=479.2—510.6) 为左栏三行块。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (5) 的平方项碎片 \"di <0x02> f i Xr / <0x05> / <0x06> / <0x07> / <0x08>2\"，含 <0x02>/<0x05>—<0x08> 五个控制字符，减号与括号位置全部不可读。bbox (188.2—237.9, y=520.9—537.8)。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (5) 的求和限碎片 \"X / NR, ND\"，\"X\" 是求和号字形、上下限为 N_R,N_D；本段只有算符与限，公式本体在 b009/b012/b013，无法单独转写。bbox (164.0—180.9, y=524.3—534.0)。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (5) 的左端 \"EMI X, σ / ð / Þ = EMD X / ð Þ + kBT / 2\"，两处 ð/Þ 之间为空（实参 \"X, σ\"、\"X\" 被切到相邻碎片），求和号存成 \"X\"，括号层级无法确定。bbox (73.0—161.8, y=526.3—547.5)。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (5) 的误差项与编号 \"σB / r, i / <0x03> / <0x04>2 / + σSEM / i / <0x05> / <0x06>2 + Eσ / ð5Þ\"，含 <0x03>—<0x06> 控制字符，方括号/括号的形状与位置丢失。bbox (182.7—294.8, y=532.0—554.6)。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "整段只有 \"r, i\" 两个下标字符（bbox 6.8×7.0 pt），是式 (5) 求和项的下标残留，不构成可转写内容。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "整行 \"where Eσ corresponds to the energy term associated with the errors\"，E_σ 的下标被压平但语义明确；bbox (39.7—289.5, y=568.5—579.9) 为左栏单行块，位于式 (5) 与式 (6) 之间。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b015",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "式 (6) 的左端 \"Eσ = kBT / X / NR, ND\"，求和号为 \"X\"、上下限 N_R,N_D 被拆开，本段缺被求和项（在 b016），公式无法转写。bbox (75.9—124.8, y=592.1—611.8)。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b016",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)"
+   ],
+   "table_ref": null,
+   "basis": "式 (6) 的被求和项与编号 \"r, i / <0x02> log σB / r, i / <0x05> / <0x06> / + 1 / 2 log / … / h / i / ð6Þ\"，含 <0x02>/<0x05>/<0x06> 控制字符与空的 ð/Þ 位置，符号不可读。bbox (113.2—294.8, y=592.3—618.6) 与 b015 重叠，是同一式的右侧。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "逐字含 \"CALVADOS-2 force field53\"、\"(in this study we used six replicas)\"、\"σr,i / B\"、\"each time step28\"、\"The range of the error sampling was [0.0001,10]\"、\"error perturbation of the Gibbs sampling was 0.1\"、\"window averaging every 200 steps\"，数值与区间括号完整；bbox (39.7—294.9, y=625.6—742.7) 为左栏底部块，段以句点收尾。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b020",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "图注右半 \"D Comparison of the Kullback–Leibler distances between AlphaFold individual structures (AF) and SAXS (purple), CALVADOS-2 with RMSD restraints (RMSD-C2) and SAXS (blue), and AlphaFold-Metainference (AF-MI) and SAXS (green) for the 6 partially disordered proteins shown in Figs. 3–6.\"，面板字母 D 与三种色标齐全，以句点收尾；bbox (306.1—561.3, y=344.8—381.8) 与 b019 同带并列右栏。"
+  },
+  {
+   "segment_id": "doc_04a51f65cf76:p006:b018",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved",
+    "sign_or_symbol_lost"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "小节 \"Selection of AlphaFold-predicted distance restraints\" 的整栏正文，逐字含 \"AlphaFold is not trained to predict distances above 21.84 Å\"、\"(Supplementary Fig. 8)\"、\"6 proteins\"、\"pLDDT) score > 75\"、\"PAE < 10\"、\"PAE < 5\"、\"pLDDT score > 0.75\"，但 \"pi, j r ≥21:84 Å / <0x03> / <0x04> / >0:02\" 处含 <0x03>/<0x04> 控制字符且小数点被存成冒号，\"Kyte–Doolittle hydropathy score ←1.4\" 的阈值比较符被替换成箭头 \"←\"；含控制字符的段不能批准。bbox (306.1—561.4, y=412.8—742.7) 独占右栏。"
+  }
+ ]
+}

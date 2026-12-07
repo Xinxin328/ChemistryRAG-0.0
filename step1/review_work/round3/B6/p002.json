@@ -1,0 +1,44 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 2,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p002.png",
+  "printed_page": null,
+  "layout": "two_column_with_full_width_title_and_abstract",
+  "visual_anchor": "npj computational materials logo top-left; 'ARTICLE' and orange 'OPEN' labels with 'Check for updates' badge; abstract in full-width grey box; green ORCID icons after each author name",
+  "reading_order_ok": true,
+  "page_findings": [
+   "First article page (printed page 1, but no page number is printed).",
+   "Abstract b002 and citation line b003 are tagged table_candidate and overlap a spurious table t00 (the grey abstract box); there is no table on this page.",
+   "Left intro column b004 has single words separated by line breaks (justified-spacing artifact); words themselves are intact."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p002-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p002-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p002-03.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p002-04.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p002-05.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p002-06.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p002-07.png"
+  ],
+  "proposed_corrections": [
+   {"kind": "false_table_candidate", "segments": ["doc_feaec166d7fc:p002:b002", "doc_feaec166d7fc:p002:b003"], "finding": "Table candidate t00 is the grey abstract box; b002 is the abstract (body text) and b003 the journal citation line. Neither is a table; remove table_candidate role and table link."}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p002:b007", "decision": "excluded", "content_kind": "front_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Journal running header 'www.nature.com/npjcompumats' top right; no content."},
+  {"segment_id": "doc_feaec166d7fc:p002:b000", "decision": "approved", "content_kind": "heading", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Title 'Thermodynamics and dielectric response of BaTiO3 by data-driven modeling' matches 300-dpi crop (subscript 3 flattened); the preceding 'ARTICLE' and 'OPEN' labels are printed above the title."},
+  {"segment_id": "doc_feaec166d7fc:p002:b001", "decision": "approved", "content_kind": "heading", "defects": [], "caveats": ["sub_superscript_flattened", "ligature_or_spacing"], "table_ref": null, "basis": "Six authors with affiliation numbers 1,1,2,2,2,1 and envelope mark after Gigli match crop; ORCID icons dropped, line breaks before superscripts."},
+  {"segment_id": "doc_feaec166d7fc:p002:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Abstract complete (13 lines) matches crop: 'barium titanate (BaTiO3)', 'order-disorder transition for the Ti off-centered states', ends 'qualitative experimental behavior.' Not a table despite table_candidate role."},
+  {"segment_id": "doc_feaec166d7fc:p002:b003", "decision": "excluded", "content_kind": "front_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Journal citation line 'npj Computational Materials (2022)8:209; https://doi.org/10.1038/s41524-022-00845-0' below abstract; bibliographic furniture."},
+  {"segment_id": "doc_feaec166d7fc:p002:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing"], "table_ref": null, "basis": "INTRODUCTION heading plus left column match crops: transition temperatures 183 K, 278 K, 393 K and directions <111>, <110>, <100> verified; citations merged ('one9–11'); words split by line breaks and '〈111〉direction' spacing."},
+  {"segment_id": "doc_feaec166d7fc:p002:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened", "ligature_or_spacing"], "table_ref": null, "basis": "Right column matches crops: PES/FES definitions, 'pressure15–18', 'R-O-T-C', 'Monte-Carlo22,23 and molecular dynamics (MD)24–26'; ends '...and polarization of a'."},
+  {"segment_id": "doc_feaec166d7fc:p002:b006", "decision": "approved", "content_kind": "heading", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Affiliation footnote matches crop: 1 COSMO EPFL CH-1015 Lausanne, 2 THEOS and MARVEL EPFL; includes corresponding email lorenzo.gigli@epfl.ch."},
+  {"segment_id": "doc_feaec166d7fc:p002:b008", "decision": "excluded", "content_kind": "front_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Journal footer 'Published in partnership with the Shanghai Institute of Ceramics...' with npj logo; no content."}
+ ]
+}

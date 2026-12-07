@@ -1,0 +1,25 @@
+total) and a 20 ps long MD simulation at a temperature of 50K. Subsequently, we increase the
+temperature of the system at 300K, 500K and 800K by velocity rescaling, and let the system
+evolve for 20, 30 and 30 ps respectively. This way we eﬃciently augment the training set with
+relevant conﬁgurations. During the simulation, DFT was called whenever the uncertainty on
+any single force component exceeded the current optimized noise parameter of the Gaussian
+process, after which the N = 1 atomic environment with the highest force uncertainty was
+added to the training set. Fig.2b shows the mean square displacement (MSD) of atoms
+during the on-the-ﬂy BAL training. As one would expect, the DFT is called multiple times
+at the beginning of the MD simulation, since the model needs to build an initial training
+data set to make force predictions. Additionally, the DFT is called whenever temperature
+is increased, as the trajectory explores new conﬁgurations that have not been visited before.
+Clearly, the variance increases rapidly when temperature is increased.
+a
+b
+FIG. 2. Bayesian active learning of stanene. a. Pristine stanene, top view and front view. b.
+Atomic mean square displacement (MSD) of the on-the-ﬂy training trajectory. The solid black
+line shows the MSD of the 32 atoms, the color blocks indicate time intervals corresponding to
+diﬀerent temperatures, and the red dots represent events when DFT calculations are called as the
+uncertainty predictions exceed the data acquisition decision threshold and new data is added to
+the training set.
+In this small simulation, the stanene monolayer decomposes at 800K, where Sn atoms
+start moving around the simulation cell. This allows us to augment the training set with
+such disordered conﬁgurations. However, the small size of the simulation cell does not yet
+allow us to draw conclusions about the melting process of stanene: for this, we need a larger
+8

@@ -1,0 +1,133 @@
+deprotonation and the distance of the proton from the BAS as a
+function of water loading are in very good agreement with the biased
+AIMD simulations of Grifoni et al. for protonic FAU zeolite17. However,
+the evaluation of the conﬁned water dynamics herein is hindered by
+ﬁnite-size effects, due to a small primitive cell of FAU chosen primarily
+for benchmarking purposes. Hence, we refer the interested reader to
+our preliminary work62 using the NNPs presented here on water dif-
+fusion in FAU using an appropriately sized FAU unit cell (cubic cell with
+edge length of 25 Å) that is prohibitively large for carrying out routine
+DFT calculations. A particularly challenging case is the interaction of
+water with the framework of FAU with Si/Al = 1, owing to the large
+number of BAS and complex water-mediated communication between
+acid sites. Despite the fact that the MD trajectory contains several
+protonation and deprotonation events, the errors of the NNP for this
+challenging case increase only mildly (see Table 1) and are well below
+the test errors for the training database (see above). Thus we conclude
+that the NNP is able to reproduce the solvation behavior of zeolites
+across a wide space of Si/Al ratios and water loadings.
+To check the NNP generality further, we employed the “inverse"
+models to water-loaded zeolites, namely the fragments of zeolites
+(silicic acid Si(OH)4 and aluminum hydroxide Al(OH)3) solvated in
+bulk-like water (using a simulation box containing 96 water mole-
+cules). Such systems are relevant for modeling potential precursors of
+zeolite synthesis or products of zeolite degradation in hot liquid water
+(de-silication and de-alumination)5,9,63,64. Since both processes take
+place under rather harsh hydrothermal conditions (temperature above
+100 °C and pressure above 10 bars), the test simulations were carried
+out at 500 K. In both cases, the NNPs accurately reproduce the SCAN
++D3(BJ) energies and forces. Similar to the previously discussed system
+FAU(Si/Al = 1) + 48H2O, the NNP energy errors (4 meV atom−1) are
+mainly connected to the offset of Er (see Supplementary Fig. 4).
+Besides the generalization tests above, which were based on NNP-
+driven MD simulations subsampled with DFT single points, we also
+considered three other OOD tests, which compared DFT-driven
+simulations (MD and geometry optimizations) with the NNP single
+points and geometry optimizations. First, following the geometry
+optimizations both at the reference DFT (SCAN+D3(BJ)) and the NNP
+level we evaluated their performance in a “head-to-head" fashion for
+multiple properties (energies, densities, average Si-O bond distances,
+lattice parameters) of the small set of purely siliceous zeolites for
+which the corresponding experimental data are known (see Supple-
+mentary Table 4). The average results (based on mean absolute
+deviation (MAD)) show that the NNP provides essentially identical
+values to the reference DFT for lattice parameters and average Si-O
+bond distances, slightly underestimates the density (by 0.1 Si nm−3
+mostly due to a poorer description of the dense silica polymorphs) and
+slightly improves (compared to experimental data) the relative stabi-
+lities (by 0.7 kJ mol−3 Si). This dataset allowed us also to compare the
+performance of the current NNP to our original NNP trained only using
+all-silica data38; despite covering broader chemical space, the current
+NNP show similar performance, which we relate to a more diverse set
+of silicon and oxygen local atomic environments (including those of
+all-silica nature) included in the current database. Next, we tested how
+sensitive is the NNP to a mildly different structural nature of symme-
+trically nonequivalent aluminum sites in an OOD MFI framework in
+protonic form (Si/Al = 95), which we probed by evaluating single water
+adsorption energies on all twelve (T1-T12) symmetrically none-
+quivalent aluminum sites (see Supplementary Fig. 7). The NNP water
+adsorption energies range between −80 and −110 kJ/mol, are char-
+acterized by MAD of about 10 kJ mol−1 with respect to the SCAN+D3(BJ)
+reference and the NNP in most cases follows the relative ordering of
+stabilities observed at the reference level. To put this performance into
+context, the MAD of another DFT exchange-correlation (XC) func-
+tional (PBE+D3(BJ)) with respect to SCAN+D3(BJ) is 12 kJ mol−1, i.e., the
+NNP is at least as good as an approximation to the SCAN+D3(BJ) as
+another “ﬂavor” of the XC DFT functional. Lastly, we carried out MD
+simulations at the reference DFT level for “pinned hydroxonium”
+species (see Supplementary Fig. 6). These species were observed to
+form during the NNP MD simulations of FAU(Si/Al = 1) + 48H2O and in
+similar NNP-based simulations before62. The “pinned hydroxonium”
+species remained stable during 10 ps long SCAN+D3(BJ) AIMD, the
+NNP errors both in energies and forces remain rather small (similar to
+the overall RMSE for the whole database). Besides validating the NNP,
+these results also demonstrate the capacity of the NNP to explore
+hitherto unseen species, such as the “pinned hydroxonium”, which
+may indeed be present in zeolites with very high Al content. In con-
+clusion, the above-presented tests strongly suggest that the NNPs
+developed herein enable us to run reliable large-scale equilibrium MD
+simulations across broad parts of the chemical and conﬁguration
+space of BAS zeolites and water with a level of accuracy that is close-to
+metaGGA DFT.
+NNP performance for highly activated reactive events. Modeling of
+chemical reactions at the BAS zeolite-water interface requires a robust
+interpolation of the relevant transition states. However, MLPs are
+expected to have only limited capability to reliably describe conﬁg-
+urations and energetics in extrapolated or sparsely interpolated
+regions of the potential energy surface22, which often coincide with the
+high-energy transition state conﬁgurations. Therefore, we tested the
+trained NNPs by performing MD simulations at very high temperatures
+(at 1600 and 3000 K) for an unbiased assessment of the NNP quality
+and robustness for modeling reactive processes. We note, that the very
+high-temperature conditions are not applicable to standard applica-
+tions of water-zeolite systems, however, the reactive (rare) events
+observed with increased probability at such conditions are expected to
+be both realistic (see below) and a challenging case to model accu-
+rately. We chose two systems that were not part of the training dataset:
+an interface model comprised of a siliceous MFI slab in interaction with
+bulk-like water and water-loaded GIS with Si/Al = 1. In addition, we
+tested the accuracy of the NNPs using static nudged-elastic band (NEB)
+calculations, which are used to locate speciﬁc transition pathways, for
+four reactions relevant for BAS zeolite-based catalysts (see below).
+Lastly, we evaluated the free energy barrier for a proton jump in the
+water-free CHA model (an in-domain case) both at the NNP and the
+reference SCAN+D3(BJ) level.
+The ﬁrst generalization test was a model for the external interface
+of siliceous MFI with bulk water (see “Methods” for details about the
+slab model employed). This zeolite model resembles 2D-MFI nanosh-
+eets which have been successfully prepared by exfoliation of a multi-
+lamellar MFI zeolite65. To sample reactive events at the external zeolite
+surface, we performed an exploratory MD run at 1600 K for 1 ns. No
+extrapolation was detected using the ensemble of NNPs. As expected,
+signiﬁcantly increased temperature leads to increased probability of
+the highly activated reactive events to take place and we do observe a
+relevant chemical reaction taking place over the course of 5 ps, in
+which a silanol defect is created at the external MFI surface (see
+Fig. 2a). In our previous work15, a fairly similar Si-O bond-breaking
+mechanism involving proton transfer was found to be characterized by
+a free energy of activation amounting to approx. 80 kJ mol−1 (at 450 K).
+The observed reaction starts at the intersection of the bulk water phase
+with the MFI main channel (along the crystallographic b-direction).
+Firstly, a water molecule adsorbs at a surface Si site (Fig. 2b), which is a
+standard precursor for Si-O bond hydrolysis reported in multiple
+publications before15,66–68. The autoprotolysis of a nearby water mole-
+cule leads to the transfer of a proton from the adsorbed water mole-
+cule to the formed hydroxide ion creating an additional surface silanol
+group at the ﬁve-fold coordinated Si atom (Fig. 2c). The remaining
+hydroxonium ion shuttles the excess proton together with the sur-
+rounding water molecules to a framework oxygen bound to the ﬁve-
+fold coordinated Si (Fig. 2d). This process ﬁnally leads to the cleavage
+Article
+https://doi.org/10.1038/s41467-024-48609-2
+Nature Communications|   (2024) 15:4215 
+5

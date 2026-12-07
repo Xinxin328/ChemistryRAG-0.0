@@ -1,0 +1,161 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+
+<!--Converted with LaTeX2HTML 2002-2-1 (1.71)
+original version by:  Nikos Drakos, CBLU, University of Leeds
+* revised and updated by:  Marcus Hennecke, Ross Moore, Herb Swan
+* with significant contributions from:
+  Jens Lippmann, Marek Rouchal, Martin Wilck and others -->
+<HTML>
+<HEAD>
+<TITLE>Creating PSF Structure Files (NAMD 2.14 User's Guide)</TITLE>
+<META NAME="description" CONTENT="Creating PSF Structure Files (NAMD 2.14 User's Guide)">
+<META NAME="keywords" CONTENT="ug">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+
+<META NAME="Generator" CONTENT="LaTeX2HTML v2002-2-1">
+<META HTTP-EQUIV="Content-Style-Type" CONTENT="text/css">
+
+<LINK REL="STYLESHEET" HREF="ug.css">
+
+<LINK REL="next" HREF="node23.html">
+<LINK REL="previous" HREF="node10.html">
+<LINK REL="up" HREF="ug.html">
+<LINK REL="next" HREF="node16.html">
+</HEAD>
+
+<BODY BGCOLOR="WHITE">
+<!--Navigation Panel-->
+<A NAME="tex2html761"
+  HREF="node16.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html755"
+  HREF="ug.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html749"
+  HREF="node14.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html757"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html759"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html762"
+  HREF="node16.html">New commands and Functionalities</A>
+<B> Up:</B> <A NAME="tex2html756"
+  HREF="ug.html">NAMD 2.14 User's Guide</A>
+<B> Previous:</B> <A NAME="tex2html750"
+  HREF="node14.html">GROMACS file support</A>
+ &nbsp; <B>  <A NAME="tex2html758"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html760"
+  HREF="node121.html">Index</A></B> 
+<BR>
+<BR>
+<!--End of Navigation Panel-->
+
+<H1><A NAME="SECTION00070000000000000000"></A>
+<A NAME="section:psfgen"></A>
+<BR>
+Creating PSF Structure Files
+</H1>
+
+<P>
+The <TT>psfgen</TT> structure building tool consists of a portable library
+of structure and file manipulation routines with a Tcl interface.
+Current capabilities include
+
+<UL>
+<LI>reading CHARMM topology files
+</LI>
+<LI>reading psf files in X-PLOR/NAMD format
+</LI>
+<LI>extracting sequence data from single segment PDB files
+</LI>
+<LI>generating a full molecular structure from sequence data
+</LI>
+<LI>applying patches to modify or link different segments
+</LI>
+<LI>writing NAMD and VMD compatible PSF structure files
+</LI>
+<LI>extracting coordinate data from PDB files
+</LI>
+<LI>constructing (guessing) missing atomic coordinates
+</LI>
+<LI>deleting selected atoms from the structure
+</LI>
+<LI>writing NAMD and VMD compatible PDB coordinate files
+</LI>
+</UL>
+
+<P>
+We are currently refining the interface of <TT>psfgen</TT> and adding
+features to create a complete molecular building solution.
+We welcome your feedback on this new tool.
+
+<P>
+<BR><HR>
+<!--Table of Child-Links-->
+<A NAME="CHILD_LINKS"><STRONG>Subsections</STRONG></A>
+
+<UL>
+<LI><A NAME="tex2html763"
+  HREF="node16.html">New commands and Functionalities</A>
+<LI><A NAME="tex2html764"
+  HREF="node17.html">Ordinary Usage</A>
+<UL>
+<LI><A NAME="tex2html765"
+  HREF="node17.html#SECTION00072100000000000000">Preparing separate PDB files</A>
+<LI><A NAME="tex2html766"
+  HREF="node17.html#SECTION00072200000000000000">Deleting unwanted atoms</A>
+</UL>
+<BR>
+<LI><A NAME="tex2html767"
+  HREF="node18.html">BPTI Example</A>
+<UL>
+<LI><A NAME="tex2html768"
+  HREF="node18.html#SECTION00073100000000000000">Building the BPTI structure</A>
+<UL>
+<LI><A NAME="tex2html769"
+  HREF="node18.html#SECTION00073110000000000000">(1) Split input PDB file into segments.</A>
+<LI><A NAME="tex2html770"
+  HREF="node18.html#SECTION00073120000000000000">(2) Embed the psfgen commands in this script.</A>
+<LI><A NAME="tex2html771"
+  HREF="node18.html#SECTION00073130000000000000">(3) Read topology file.</A>
+<LI><A NAME="tex2html772"
+  HREF="node18.html#SECTION00073140000000000000">(4) Build protein segment.</A>
+<LI><A NAME="tex2html773"
+  HREF="node18.html#SECTION00073150000000000000">(5) Patch protein segment.</A>
+<LI><A NAME="tex2html774"
+  HREF="node18.html#SECTION00073160000000000000">(6) Read protein coordinates from PDB file.</A>
+<LI><A NAME="tex2html775"
+  HREF="node18.html#SECTION00073170000000000000">(7) Build water segment.</A>
+<LI><A NAME="tex2html776"
+  HREF="node18.html#SECTION00073180000000000000">(8) Read water coordinates from PDB file.</A>
+<LI><A NAME="tex2html777"
+  HREF="node18.html#SECTION00073190000000000000">(9) Guessing missing coordinates.</A>
+<LI><A NAME="tex2html778"
+  HREF="node18.html#SECTION000731100000000000000">Write structure and coordinate files.</A>
+</UL>
+<LI><A NAME="tex2html779"
+  HREF="node18.html#SECTION00073200000000000000">Using generated files in NAMD.</A>
+</UL>
+<BR>
+<LI><A NAME="tex2html780"
+  HREF="node19.html">Building solvent around a protein</A>
+<LI><A NAME="tex2html781"
+  HREF="node20.html">New Commands in the version 2.0</A>
+<LI><A NAME="tex2html782"
+  HREF="node21.html">List of Commands</A>
+<LI><A NAME="tex2html783"
+  HREF="node22.html">Example of a Session Log</A>
+</UL>
+<!--End of Table of Child-Links-->
+<BR><HR>
+<ADDRESS>
+http://www.ks.uiuc.edu/Research/namd/
+</ADDRESS>
+</BODY>
+</HTML>

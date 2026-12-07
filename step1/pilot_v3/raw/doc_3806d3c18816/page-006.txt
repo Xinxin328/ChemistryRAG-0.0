@@ -1,0 +1,31 @@
+As mentioned above, GP regression cost scales linearly with the training set size, so
+the prediction of forces and uncertainties becomes more expensive as the BAL algorithm
+keeps adding data to the training set, hindering simulations of complex materials systems.
+The MGP approach is an essentially exact mapping of both mean and variance of the
+predicted forces from a full GP model for a ﬁxed training set to a low-dimensional spline
+model. This approach has the ability to accelerate prediction of not only the mean, but
+also GP’s internal uncertainty without loss of accuracy. MGP is incorporated into the BAL
+workﬂow as depicted in Fig.1. In this scheme, the mapping is constructed every time the
+GP model is updated. Atomic forces and their uncertainties for MD are produced by MGP,
+reducing the computational cost of the full original GP prediction by orders of magnitude.
+We stress that not only is the MGP BFF faster than the original GP, but also its speedup
+is more pronounced as the training data set size NT increases. This is especially critical
+in complex systems with multiple atomic and molecular species and phases, where more
+training conﬁgurations are needed.
+In addition, fast evaluation of forces and their variances enables training the force ﬁeld
+model on larger system sizes. Therefore, we can train the BFF using a hierarchical scheme,
+i.e. for diﬀerent system sizes, we can run several iterations of active learning. First, a small
+system size is used to train the BFF using the BAL workﬂow. Then, we perform BAL
+on a larger system size, where DFT calculations are more expensive but are needed less
+frequently, in order to capture potentially new unexplored conﬁgurations such as defects
+that are automatically identiﬁed as high uncertainty by the model of the previous step.
+We note that DFT calculations scale as the 3rd power of the number of electrons in the
+system, so it is eﬃcient to perform most of the training at smaller sizes, and to only require
+re-training on fewer large-scale structures. This way the hierarchical training scheme helps
+to overcome ﬁnite size eﬀects and explore phenomena that cannot be captured with small
+system sizes, such as phase transformations.
+Case Study: 2D to 3D Transformation of Stanene
+To illustrate our method, we apply the mapped on-the-ﬂy workﬂow (Fig.1) to study the
+phase transformation of stanene, a two-dimensional slightly buckled honeycomb lattice of tin.
+This structure has received much attention recently due to its unique topological electronic
+6

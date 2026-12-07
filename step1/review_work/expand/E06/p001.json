@@ -1,0 +1,131 @@
+{
+ "page": {
+  "doc_id": "doc_2a0fe3065ac8",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_2a0fe3065ac8-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 的 bbox 横跨全宽 (39.7-561.3)，ro=0；其后 b003 (x 39.7-294.8) 与 b004 (x 306.1-561.4) 在同一 y 带 (573.8-689.2) 分居左右栏，ro=6/7；b008 又横跨全宽 (39.7-561.3)，ro=8。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "双栏版式：摘要块 b002 位于右半 (x 217.3-561.3, y 257.7-546.6)，左栏同高度只有 Received/Accepted 与 Check for updates 徽标。",
+   "b007 (Check for updates，左栏 y 269.4) 的 ro=5 排在 b002 (ro=4) 之后，徽标与正文的交错属版式顺序问题，不影响正文块自身完整性。",
+   "tables.jsonl 为空，本页无表格候选。",
+   "b004 末句 'In these cases, the geometries' 在右栏底部断开，接续页，非文本缺失。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2a0fe3065ac8:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "标题逐字为 'A Euclidean transformer for fast and stable machine learned force fields'，DOI 为 '10.1038/s41467-024-50620-6'、前缀行 'Article'，版头三段齐全；bbox 横跨全宽、ro=0，为页面首块。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "作者行为 'J. Thorben Frank1,2, Oliver T. Unke3, Klaus-Robert Müller' 与 'Stefan Chmiela'，单位上标粘在姓名后；Müller 的上标 '1,2,3,4,5' 被拆成独立一行送出，属提取顺序怪处，姓名本身无缺失。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p001:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Received: 25 August 2023'，是稿件收发记录行，按手册归 back_matter；bbox 位于左栏顶部 (39.7-142.9, y 209.3-217.8)。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p001:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Accepted: 10 July 2024'，同属收发日期行，归 back_matter。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p001:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "摘要从 'Recent years have seen vast progress' 到 'in the field of biochemistry.' 完整；方法名 'SO3KRATES'、缩写 '(MLFFs)'、'(MD)' 逐字在文本中，文末句号闭合；保留 'representa- tions'、'accu- racy' 的行尾连字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p001:b007",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本只有 'Check for updates'，是出版方的 Crossmark 徽标词，无知识内容；bbox 为左栏窄条 (51.9-119.7, y 269.4-277.4)。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p001:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "左栏正文从 'Atomistic modeling relies on long-timescale molecular dynamics (MD)' 到 'unprecedented flexibility2–27.' 完整；引文号 'scale1'、'flexibility2–27' 粘在词尾，保留 'prohi- bitive'、'unprece- dented' 行尾连字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p001:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏正文从 'The accuracy of MLFFs is traditionally determined' 到 'In these cases, the geometries'，为栏末跨页断开；引文号 'datasets8,28,29'、'research30–33' 已粘合，保留 'provid- ing'、'con- formationally' 行尾连字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p001:b008",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "单位行逐字含 '1Machine Learning Group, TU Berlin'、'2BIFOLD'、'3Google DeepMind'、'4Department of Artificial Intelligence, Korea University'、'5Max Planck Institut für Informatik, Saarbrücken'，与 b001 的上标 1-5 对应；'für'、'Saarbrücken' 变音符保留，单位编号与名称之间无空格属正常排版。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p001:b009",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'e-mail: klaus-robert.mueller@tu-berlin.de; stefan@chmiela.com'，是通讯邮箱脚注，按手册归 back_matter。"
+  }
+ ]
+}

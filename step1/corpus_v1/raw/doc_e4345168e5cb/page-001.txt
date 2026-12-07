@@ -1,0 +1,74 @@
+Article
+https://doi.org/10.1038/s41467-024-46723-9
+Activation and friction in enzymatic loop
+opening and closing dynamics
+Kirill Zinovjev1, Paul Guénon
+1,2, Carlos A. Ramos-Guzmán
+1,3,
+J. Javier Ruiz-Pernía
+1, Damien Laage
+2 & Iñaki Tuñón
+1,2
+Protein loop dynamics have recently been recognized as central to enzymatic
+activity, speciﬁcity and stability. However, the factors controlling loop opening
+and closing kinetics have remained elusive. Here, we combine molecular
+dynamics simulations with string-method determination of complex reaction
+coordinates to elucidate the molecular mechanism and rate-limiting step for
+WPD-loop dynamics in the PTP1B enzyme. While protein conformational
+dynamics is often represented as diffusive motion hindered by solvent visc-
+osity and internal friction, we demonstrate that loop opening and closing is
+activated. It is governed by torsional rearrangement around a single loop
+peptide group and by signiﬁcant friction caused by backbone adjustments,
+which can dynamically trap the loop. Considering both torsional barrier and
+time-dependent friction, our calculated rate constants exhibit very good
+agreement with experimental measurements, reproducing the change in loop
+opening kinetics between proteins. Furthermore, we demonstrate the applic-
+ability of our results to other enzymatic loops, including the M20 DHFR loop,
+thereby offering prospects for loop engineering potentially leading to
+enhanced designs.
+Enzymes are complex and ﬂexible structures that can adopt different
+conformations necessary for their function1,2. Conformational changes
+occur during the enzymatic catalytic cycle and are often required to
+accommodate the substrate in the active site, position the catalytic
+residues correctly for the chemical transformation, and release the
+reaction product into the bulk. In some cases, these conformational
+transitions are the slowest step in the catalytic cycle, limiting the
+enzymatic turnover. Therefore, the mechanism and the factors gov-
+erning the dynamics of enzymatic conformational changes have
+attracted considerable attention in recent years3–7.
+One of the most ubiquitous conformational changes observed
+during the catalytic cycles of enzymes is the closing and opening
+motions of loops that cover active sites. Loop motion is essential for
+catalysis in many natural enzymes, such as Dihydrofolate Reductase8,
+Triosephosphate
+Isomerase9
+or
+Orotidine
+5′-Monophosphate
+Decarboxylase10, to name a few well-known examples. Loop closing
+over active sites ensures substrate sequestration from the solvent11 and
+improves active site preorganization, favoring its desolvation12.
+Experimentally, the structures of the open and closed conformations
+are accessible via X-ray crystallography13, while the loop opening and
+closing kinetics can be measured by NMR relaxation14,15. Loop motions
+are found to occur on a broad range of timescales, typically from
+picoseconds to milliseconds16, and in some cases are the rate-limiting
+step during the catalytic cycle. There is now growing evidence high-
+lighting the tremendous importance of ﬂexible loop dynamics not only
+for the regulation of enzymatic activity17 but also for selectivity and
+thermal stability17,18, and controlling the properties of ﬂexible loops is a
+promising and attractive avenue to obtain enzymes with tailored
+features17.
+However, this requires determining the microscopic factors
+governing both the equilibrium between open and closed forms of
+enzymatic loops and the kinetics of these interstate conversions, and
+Received: 2 August 2023
+Accepted: 4 March 2024
+Check for updates
+1Departamento de Química Física, Universidad de Valencia, 46100 Burjasot, Spain. 2PASTEUR, Département de Chimie, École Normale Supérieure, PSL
+University, Sorbonne Université, CNRS, 75005 Paris, France. 3Instituto de Materiales Avanzados, Universidad Jaume I, 12071 Castelló, Spain.
+e-mail: ignacio.tunon@uv.es
+Nature Communications|   (2024) 15:2490 
+1
+1234567890():,;
+1234567890():,;

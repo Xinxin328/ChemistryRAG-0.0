@@ -1,0 +1,328 @@
+{
+ "summary": {
+  "split": "test",
+  "n": 17,
+  "numeric": {
+   "n": 10,
+   "verdicts": {
+    "wrong": 1,
+    "partial": 1,
+    "correct": 8
+   }
+  },
+  "factual": {
+   "n": 5,
+   "verdicts": {
+    "partial": 1,
+    "correct": 4
+   }
+  },
+  "no_answer": {
+   "n": 2,
+   "verdicts": {
+    "correct": 2
+   }
+  }
+ },
+ "items": [
+  {
+   "qa_id": "qa_dev_007",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_13b0ef8e9a95"
+   ],
+   "question": "In the single-simulation thermodynamic integration, what free energy difference ΔF(TIP4P→LJ), in N k_B T units, was obtained for liquid TIP4P water relative to the reference Lennard-Jones system?",
+   "verdict": "wrong",
+   "detail": "refused",
+   "refused": true,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": null,
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_008",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_13b0ef8e9a95"
+   ],
+   "question": "在结合热力学扩展与晶体序参量（crystallinity CV）的钠液-固相图模拟中，体系一共使用了多少个原子？",
+   "verdict": "partial",
+   "detail": [
+    250.0,
+    13.0,
+    0.0,
+    8000000000.0,
+    95.0,
+    12.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "体系一共使用了 250 个原子。[seg:doc_13b0ef8e9a95:p012:b001]",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_009",
+   "qa_type": "factual",
+   "doc_ids": [
+    "doc_13b0ef8e9a95"
+   ],
+   "question": "For linearly expanded ensembles sampled with OPES, on what quantity does the target bias potential depend?",
+   "verdict": "partial",
+   "detail": "It correctly identifies Δu as the variable, but incorrectly states that the target bias depends on ΔF(λ) rather than only on Δu.",
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "For linearly expanded ensembles, the target bias is a function only of the thermodynamic conjugate variable Δu; defining \\(v=v(\\Delta u)\\) requires estimating the free energy along \\(\\lambda\\), \\(\\Delta F(\\lambda)\\) [seg:doc_13b0ef8e9a95:p006:b011]. The target bias depends on \\(\\Delta F(\\lambda)\\), which is generally unknown and is reached iteratively in OPES by estimating it on the fly via reweighting [seg:doc_13b0ef8e9a95:p004:b020].",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_017",
+   "qa_type": "no_answer",
+   "doc_ids": [
+    "doc_13b0ef8e9a95"
+   ],
+   "question": "What are the exact PLUMED input keywords, their defaults, and the full syntax for configuring an OPES multiumbrella expanded-ensemble run as documented in the PLUMED manual?",
+   "verdict": "correct",
+   "detail": null,
+   "refused": true,
+   "refusal_reason": "question_type_no_support: no manual section in evidence",
+   "answer": null,
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_038",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_db88ead959ff"
+   ],
+   "question": "该文指出，半赫斯勒化合物尽管具有较大的态密度有效质量，其本征室温电子迁移率仍可超过多少？",
+   "verdict": "correct",
+   "detail": [
+    500.0,
+    88.0,
+    959.0,
+    5.0,
+    2.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "该文指出，半赫斯勒化合物尽管具有较大的态密度有效质量，其本征室温电子迁移率仍可超过 500 cm² V⁻¹ s⁻¹。[seg:doc_db88ead959ff:p005:b002]",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_039",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_db88ead959ff"
+   ],
+   "question": "The paper reports that most studied half-Heusler compounds have room-temperature power factors larger than a stated threshold (in µW cm−1 K−2). Express that threshold in W m−1 K−2.",
+   "verdict": "correct",
+   "detail": [
+    50.0,
+    88.0,
+    959.0,
+    6.0,
+    0.0,
+    0.005
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The stated threshold is 50 µW cm⁻¹ K⁻² [seg:doc_db88ead959ff:p006:b000], which equals **0.005 W m⁻¹ K⁻²** (or **5 × 10⁻³ W m⁻¹ K⁻²**).",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_040",
+   "qa_type": "factual",
+   "doc_ids": [
+    "doc_db88ead959ff"
+   ],
+   "question": "半赫斯勒化合物（通式 ABC）的晶胞中含有几个原子？",
+   "verdict": "correct",
+   "detail": "候选答案与参考答案一致，均指出半赫斯勒化合物晶胞含3个原子。",
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "半赫斯勒化合物（通式 ABC）的晶胞中含有 3 个原子 [seg=doc_db88ead959ff:p007:b001]。",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_047",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_fc5c14ec43a2"
+   ],
+   "question": "The well-aligned PFPP chains formed on Au(111) show a pronounced zigzag periodicity along the chain. What is this periodicity?",
+   "verdict": "correct",
+   "detail": [
+    8.8,
+    0.2,
+    5.0,
+    14.0,
+    43.0,
+    2.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The periodicity is 8.8 ± 0.2 Å along the chain [seg:doc_fc5c14ec43a2:p001:b005].",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_048",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_fc5c14ec43a2"
+   ],
+   "question": "XPS 显示 PFPP 链形成时 Br 3p3/2 结合能降低了多少，从而指示 C–Br 键断裂？",
+   "verdict": "correct",
+   "detail": [
+    3.0,
+    3.0,
+    2.0,
+    2.1,
+    5.0,
+    14.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "PFPP 链形成时，Br 3p3/2 结合能降低了 2.1 eV，从而指示 C–Br 键断裂 [seg:doc_fc5c14ec43a2:p002:b000]。",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_049",
+   "qa_type": "factual",
+   "doc_ids": [
+    "doc_fc5c14ec43a2"
+   ],
+   "question": "该文合成的 biphenylene network（BPN）由哪几类碳环组成？",
+   "verdict": "correct",
+   "detail": "候选答案明确给出BPN由四元环、六元环和八元环组成，与参考答案的4-6-8一致。",
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "该文将 BPN 标为“4-6-8”网络，即由四元环、六元环和八元环组成 [seg:doc_fc5c14ec43a2:p002:b007,doc_fc5c14ec43a2:p002:b008]。其中，同手性 PFPP 链间 HF-zipping 的 4-8 型融合会形成四元和八元环 [seg:doc_fc5c14ec43a2:p001:b005]。",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_058",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_3806d3c18816"
+   ],
+   "question": "MGP 大规模分子动力学模拟显示，二维 stanene 单层在多少温度下转变为 bcc 体相 Sn？",
+   "verdict": "correct",
+   "detail": [
+    200.0,
+    3806.0,
+    3.0,
+    18816.0,
+    5.0,
+    0.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "MGP 大规模分子动力学模拟显示，二维 stanene 单层在 200 K 转变为 bcc 体相 Sn [seg:doc_3806d3c18816:p005:b000]；图注也指出单层—体相转变约为 200 K [seg:doc_3806d3c18816:p013:b003]。",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_059",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_3806d3c18816"
+   ],
+   "question": "How many atoms in total are in the 4 × 4 × 1 stanene supercell used in the first Bayesian active learning iteration?",
+   "verdict": "correct",
+   "detail": [
+    4.0,
+    4.0,
+    1.0,
+    32.0,
+    3806.0,
+    3.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The 4 × 4 × 1 stanene supercell used in the first Bayesian active learning iteration contains 32 atoms in total [seg:doc_3806d3c18816:p008:b000].",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_060",
+   "qa_type": "factual",
+   "doc_ids": [
+    "doc_3806d3c18816"
+   ],
+   "question": "作者把 mean-only 映射的 MGP 力场集成到哪个并行分子动力学代码中，用于百万原子级模拟？",
+   "verdict": "correct",
+   "detail": "候选答案明确将 mean-only 映射的 MGP 力场集成到 LAMMPS，与参考答案一致。",
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "作者将 mean-only 映射的 MGP 力场集成到并行分子动力学代码 LAMMPS 中 [seg:doc_3806d3c18816:p004:b019]。该 MGP 力场被用于百万原子级模拟 [seg:doc_3806d3c18816:p004:b020]。",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_061",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_8e13fbc56035"
+   ],
+   "question": "What plane-wave kinetic energy cutoff was used for the PFP crystal-dataset DFT calculations in VASP?",
+   "verdict": "correct",
+   "detail": [
+    520.0,
+    80000000000000.0,
+    56035.0,
+    7.0,
+    4.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "The plane-wave kinetic energy cutoff used for the PFP crystal-dataset DFT calculations in VASP was 520 eV [seg=doc_8e13fbc56035:p007:b004].",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_062",
+   "qa_type": "numeric",
+   "doc_ids": [
+    "doc_8e13fbc56035"
+   ],
+   "question": "为脱除配位水并产生开放金属位点，MOF-74 样品需要在多少温度的退火条件下脱水？",
+   "verdict": "correct",
+   "detail": [
+    -74.0,
+    200.0,
+    80000000000000.0,
+    56035.0,
+    4.0,
+    0.0
+   ],
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "MOF-74 样品需要在 200 °C 的退火条件下脱水，以脱除配位水并产生开放金属位点 [seg:doc_8e13fbc56035:p004:b000]。",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_063",
+   "qa_type": "factual",
+   "doc_ids": [
+    "doc_8e13fbc56035"
+   ],
+   "question": "PFP 的基础神经网络势（NNP）架构是什么？",
+   "verdict": "correct",
+   "detail": "候选答案明确指出 PFP 的基础 NNP 架构采用 TeaNet60，与参考答案一致。",
+   "refused": false,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": "PFP 的基础 NNP 架构采用 TeaNet60 [seg:doc_8e13fbc56035:p007:b006]。TeaNet 将二阶欧氏张量纳入 GNN，并进行标量、向量和张量值的消息传递，以表示高阶几何特征并保持必要的等变性 [seg:doc_8e13fbc56035:p007:b006]。PFP 或其 GNN 架构 TeaNet 具有 E(3) 变换不变性，并且是局部相互作用模型 [seg:doc_8e13fbc56035:p009:b001]。",
+   "n_evidence": 5
+  },
+  {
+   "qa_id": "qa_dev_067",
+   "qa_type": "no_answer",
+   "doc_ids": [
+    "doc_8e13fbc56035"
+   ],
+   "question": "Table 2 中 'PFP molecular dataset (ours)' 一行给出的元素种类数（Elements）和结构数（Structures）分别是多少？",
+   "verdict": "correct",
+   "detail": null,
+   "refused": true,
+   "refusal_reason": "defer_to_generation_selfcheck",
+   "answer": null,
+   "n_evidence": 5
+  }
+ ]
+}

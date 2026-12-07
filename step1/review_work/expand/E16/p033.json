@@ -1,0 +1,431 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 33,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p033.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 33,
+  "layout": "single_column",
+  "visual_anchor": "图 7 分左右两栏：左栏刻度块统一在 x=106.8-125.0 一列（y 79.7→265.4），其旋转纵轴标题 b010 在 x=90.4-106.0；右栏刻度块在 x=320.8-339.0 一列，旋转纵轴标题 b022 在 x=304.4-320.0；b011 在左栏顶部（x 134.6-188.6），b023 在右栏顶部并向下延伸到 y=121.9；b000 横排于左栏下方（x 127.3-304.1）、b012 横排于右栏下方（x 341.3-518.1）；b024 图注 bbox=(72.0,308.9,540.1,352.6) 横跨整栏宽；b025 起回到单栏正文，b029 x0=89.6 为段落首行缩进；b040 位于页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页 ro=0-23 是图 7 左右两个面板的纵轴刻度（0.4 至 −0.4）、旋转纵轴标题 'Edev (eV)'、横轴刻度与 'q +' 标签、以及面板标题/图例，均属图内文字。",
+   "tables.jsonl 的 doc_7ed5f0ce8489:p033:t00（bbox 126.50-323.82, 75.17-270.07）只覆盖左面板绘图区，把图 7 误判为表格；右面板的对应块未包含在内。本页没有真正的表格。",
+   "b011 'LS (S = 0)'、b022 'Edev (eV)' 被标成 table_candidate，其余同类块是 body_candidate，角色判定不一致。",
+   "b024 图注带 ambiguous_line_end_hyphen 标记：'addi- / tion'、'configu- / rations' 两处为行末断词。",
+   "b029 被标成 caption_candidate，但内容是引用图 7 的正文句。",
+   "页底孤立页码 33（b040）。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "false_table_detection",
+    "segments": [
+     "doc_7ed5f0ce8489:p033:b011",
+     "doc_7ed5f0ce8489:p033:b022"
+    ],
+    "finding": "图 7 左面板的坐标轴与面板标题被 corpus_v1 判成 table_candidate（t00），应为 figure_text；tables.jsonl 该条目应移除。"
+   },
+   {
+    "kind": "role_misclassified",
+    "segments": [
+     "doc_7ed5f0ce8489:p033:b029"
+    ],
+    "finding": "b029 是引用 'Figure 7 shows that ...' 的正文句，却被标成 caption_candidate；图注只有 b024。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text='LS (S = 0)'，bbox=(134.6,77.0,188.6,93.8) 高 16.8 pt，位于左面板上方、紧贴刻度列顶部，是图 7 左面板的标题。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'HS (S = 2) / PBE / PBE+U / PBE+Ut2g / PBE+Ut2g + Ueg'，bbox=(348.6,77.0,512.0,121.9) 高 44.9 pt 的竖条，首行是右面板标题、其余四行是曲线图例。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.4'，bbox=(110.3,79.7,125.0,92.2)，为左面板刻度列最上一项，属图 7 纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.4'，bbox=(324.3,79.7,339.0,92.2)，与 b009 同高、x 相差 214 pt，是右面板对应的纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.3'，bbox=(110.3,101.4,125.0,113.8)，位于左面板刻度列第二项（间距 21.7 pt），属图 7 纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.3'，bbox=(324.3,101.4,339.0,113.8)，为右面板刻度列第二项。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.2'，bbox=(110.3,123.1,125.0,135.5)，属左面板纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.2'，bbox=(324.3,123.1,339.0,135.5)，属右面板纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.1'，bbox=(110.3,144.7,125.0,157.1)，属左面板纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.1'，bbox=(324.3,144.7,339.0,157.1)，属右面板纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "flags=rotated_text，text='Edev (eV)'，bbox=(90.4,148.0,106.0,197.2) 宽 15.6 pt、高 49.2 pt，紧贴左面板刻度列左侧，是旋转纵轴标题。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "flags=rotated_text,overlaps_unverified_table，text='Edev (eV)'，bbox=(304.4,148.0,320.0,197.2)，位于右面板刻度列左侧，是右面板的旋转纵轴标题。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.0'，bbox=(110.3,166.4,125.0,178.8)，为左面板纵轴零刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '0.0'，bbox=(324.3,166.4,339.0,178.8)，为右面板纵轴零刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-0.1'，bbox=(106.8,188.0,125.0,200.4) 左缘较正数刻度外扩 3.5 pt 以容纳负号，属左面板纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-0.1'，bbox=(320.8,188.0,339.0,200.4)，属右面板纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-0.2'，bbox=(106.8,209.7,125.0,222.1)，属左面板纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-0.2'，bbox=(320.8,209.7,339.0,222.1)，属右面板纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-0.3'，bbox=(106.8,231.3,125.0,243.8)，属左面板纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-0.3'，bbox=(320.8,231.3,339.0,243.8)，属右面板纵轴刻度。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b001",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-0.4'，bbox=(106.8,253.0,125.0,265.4)，为左面板刻度列最下一项。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '-0.4'，bbox=(320.8,253.0,339.0,265.4)，为右面板刻度列最下一项。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b000",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 '2.0 / 2.2 / 2.4 / 2.6 / 2.8 / 3.0 / q +'，bbox=(127.3,269.1,304.1,294.8) 横排于左面板下方，含六个横轴刻度值与标签 'q +'，属图 7 横轴文字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 '2.0 / 2.2 / 2.4 / 2.6 / 2.8 / 3.0 / q +'，bbox=(341.3,269.1,518.1,294.8)，为右面板的横轴刻度与标签。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b024",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 以 'Figure 7:' 起头，逐字含 'piecewise linearity'、'[Fe(CNH)6](q+)'、'PBE+Ut2g +Ueg'；'addi-'、'configu-' 两处行末断词连字符保留，上下标拍平；bbox=(72.0,308.9,540.1,352.6) 横跨整栏宽、位于图区下方。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'Etot(q = 3). Note that this explicit approach differs from the method employed by Mari-'，与上页句尾衔接、行末 'Mari-' 断词；bbox=(72.0,374.0,540.0,386.9)、ro=25。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'ano et al., who approximate Edev using a cubic interpolation parameterized by the energy'，与 b025 拼合为 'Mariano'，Edev 下标拍平情况见后文；bbox 高 13.8 pt、ro=26。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'difference ∆Eq = Etot(q = 2) −Etot(q = 3) and the HOMO and LUMO eigenvalues of the'，∆ 与减号 '−' 保留、两个 q 值齐全；bbox 高 13.9 pt、ro=27。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'integer-charge system.76'，引文号 76 粘在句号后；bbox=(72.0,444.5,195.1,457.7) 为段末短行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b029",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'Figure 7 shows that while shell-averaged Hubbard U corrections markedly reduce the'，是引用图 7 的正文句而非图注；bbox x0=89.6 为段落首行缩进、ro=29。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b030",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'deviation from PWL of HS [Fe(CNH)6]q+, the global curvature of the LS compound is'，配合物式括号闭合、上下标拍平；bbox 高 14.8 pt、ro=30。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b031",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'not eased. In fact, in the LS case the typical convex-shaped FCE displayed by bare PBE'，'convex-shaped' 连字符保留；bbox 宽 468.0 pt、ro=31。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b032",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'is transformed into a concave one of similar magnitude. In contrast, the orbital-resolved'，拼写与句读完整；bbox 宽 468.1 pt、ro=32。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b033",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'corrections reduce the deviation from PWL by an order of magnitude for both the LS and'，句子未截断；bbox 宽 468.1 pt、ro=33。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b034",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'the HS configurations. It is worth noting that the remaining curvature barely differs between'，句读完整；bbox 宽 468.1 pt、ro=34。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b035",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'manifold I (+Ut2g only) and manifold II (+Ut2g + Ueg). Again, this observation is likely'，括号成对、t2g 下标拍平；bbox 高 14.8 pt、ro=35。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b036",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'related to the low numerical value of the Ueg parameters, which further supports the previous'，Ueg 下标拍平；bbox 高 14.7 pt、ro=36。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b037",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'assumption that the primary contributor to the FCE is the rather localized t2g manifold. For'，句号完整、t2g 下标拍平；bbox 高 13.7 pt、ro=37。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b038",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'applying U corrections to ligand orbitals like C-p is unlikely to significantly'，'C-p' 轨道标签完整；bbox 宽 468.0 pt、ro=38。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b039",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为整句 'affect the FCE.'，bbox=(72.0,708.7,150.7,720.7) 行短符合段末，ro=39。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p033:b040",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '33'，bbox=(300.1,740.5,311.9,752.5) 位于页底居中页脚位置，是孤立页码。"
+  }
+ ]
+}

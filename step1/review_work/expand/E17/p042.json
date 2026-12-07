@@ -1,0 +1,237 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 42,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p042.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 42,
+  "layout": "single_column",
+  "visual_anchor": "b000 bbox=(72.0,70.5,225.1,87.7) 与 b010 bbox=(72.0,351.8,358.3,369.0)、b012 bbox=(72.0,441.8,162.6,459.1) 字形高 17.2 点、左对齐，为三个小节标题；正文行 x=72—540；b013 起的参考文献行缩进至 x=83.7，回行至 104.5；b021 bbox=(300.1,740.5,311.9,752.5) 页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页面上部为致谢段（b000—b009，back_matter），b007 的“NHR@G¨ottingen”中 ö 被编码为分离的 ¨ 字形（G¨ottingen）。",
+   "b010/b011 为“Supporting Information Available”及其说明，指向补充材料。",
+   "b012 起为参考文献列表，条目编号 (1)—(4)，多条目跨行；b013 的页码区间“B864–B871”被拆在 b013/b014。",
+   "b021 页底数字 42 实际是页码，尽管被标为 references_candidate。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_7ed5f0ce8489:p042:b021"],
+    "finding": "页底孤立页码 42 被判为 references_candidate，应为 page_artifact。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "supplement",
+    "pointer": "Supporting Information Available",
+    "segment_id": "doc_7ed5f0ce8489:p042:b010"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b000",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b000“Acknowledgement”字形高 17.2 点，是致谢小节标题，按 back_matter 排除。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b001",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b001“We thank Louis Ponet for fruitful discussions. EM was funded by the Deutsche Forschungs-”是致谢正文，含资助机构名。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b002",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b002“gemeinschaft (DFG, German Research Foundation) – Project No. 286518848 – RTG 2247”为资助声明续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b003",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b003“QM3. IT and NM acknowledge support from the Swiss National Science Foundation (SNSF)”为致谢内容。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b004",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b004“through its National Centre of Competence in Research (NCCR) MARVEL (Grant No.”为致谢续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b005“205602). NM acknowledges funding from the U Bremen Excellence Chair programme. The”为致谢内容。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b006“authors also acknowledge the computing time granted by the Resource Allocation Board”为致谢内容。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b007",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b007“and provided on the supercomputers Lise and Emmy at NHR@ZIB and NHR@G¨ottingen as”为致谢内容，ö 以分离的 ¨ 字形出现。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b008",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b008“part of the NHR infrastructure (project hbc00053) and the Swiss National Supercomputing”为致谢内容。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b009",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b009“Centre (CSCS) under project No. s1073.”为致谢段末尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b010",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b010“Supporting Information Available”字形高 17.2 点、独立成行（bbox=(72.0,351.8,358.3,369.0)），是补充材料可用性小节标题，登记为 supplement 指针。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b011“Shifts of VBM and CBM KS eigenvalues in pyrite due to Hubbard corrections.”逐字完整，描述补充材料内容（VBM/CBM 缩写齐全）。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b012",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b012“References”为参考文献列表标题，字形高 17.2 点。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b013",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b013“(1) Hohenberg, P.; Kohn, W. Inhomogeneous Electron Gas. Phys. Rev. 1964, 136, B864–”为参考文献条目第 1 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b014",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b014“B871.”为第 1 条参考文献跨行后的页码收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b015",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b015“(2) Kohn, W.; Sham, L. J. Self-Consistent Equations Including Exchange and Correlation”为第 2 条参考文献首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b016",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b016“Effects. Phys. Rev. 1965, 140, A1133–A1138.”为第 2 条参考文献收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b017",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b017“(3) Hubbard, J. Electron correlations in narrow energy bands. Proc. R. Soc. A: Math.”为第 3 条参考文献首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b018",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b018“Phys. 1963, 276, 238–257.”为第 3 条参考文献收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b019",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b019“(4) Anisimov, V.; Zaanen, J.; Andersen, O. Band theory and Mott insulators: Hubbard”为第 4 条参考文献首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b020",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b020“U instead of Stoner I. Phys. Rev. B 1991, 44, 943.”为第 4 条参考文献收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p042:b021",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b021 内容仅“42”，bbox=(300.1,740.5,311.9,752.5) 页底居中，是孤立印出页码而非文献条目。"
+  }
+ ]
+}

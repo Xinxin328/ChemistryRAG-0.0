@@ -1,0 +1,113 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 42,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p042.png",
+  "printed_page": 12,
+  "layout": "single_column",
+  "visual_anchor": "Only six lines of prose at the top of the page ending with 'from DOI: 10.24435/materialscloud:qg-99 [15].'; remainder blank; printed '12'.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Continuation of Supplementary Figure 3 discussion (AIMD validation) plus a data-availability pointer for MD videos on Materials Cloud.",
+   "Values verified at 300 dpi: 12.22 Å cell, RDF truncated at 6.1 Å; DOI 10.24435/materialscloud:qg-99 matches.",
+   "No control characters on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p042-01.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p042:b000",
+     "doc_3806d3c18816:p042:b001",
+     "doc_3806d3c18816:p042:b002",
+     "doc_3806d3c18816:p042:b003",
+     "doc_3806d3c18816:p042:b004",
+     "doc_3806d3c18816:p042:b005"
+    ],
+    "finding": "SI prose and the Materials Cloud data pointer labelled references_candidate; b004-b005 are a data availability statement."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "DOI: 10.24435/materialscloud:qg-99 [15] (videos of the phase transformation process from MD simulation)",
+    "segment_id": "doc_3806d3c18816:p042:b005"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p042:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'and compute the radial distribution function from the trajectory. The AIMD cell size is' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p042:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": null,
+   "basis": "Crop: '12.22 Å in each dimension, so the RDF is truncated at 6.1 Å. The result is shown as the'; values match."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p042:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'red dash line, which aligns well with our MD simulation with the MGP force field. This' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p042:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'indicates that the final cluster becomes a 3D disordered dense liquid phase of Sn.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p042:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Data availability sentence 'The videos of the phase transformation process from MD simulation can be downloaded' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p042:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'from DOI: 10.24435/materialscloud:qg-99 [15].' matches crop character by character."
+  }
+ ]
+}

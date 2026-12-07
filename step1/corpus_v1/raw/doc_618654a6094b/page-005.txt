@@ -1,0 +1,207 @@
+CVs, s(x) = fθ(x). The derivatives of fθ(x) with respect to x are
+obtained using backpropagation. Using the chain rule, we can
+then calculate the derivatives of s(x) with respect to the
+microscopic coordinates R, which is needed to calculate the
+biasing force in an enhanced sampling simulation.
+2.3. Weight-Tempered Random Sampling of Land-
+marks. A common way to reduce the size of a training set is to
+employ a landmark selection scheme before performing a
+dimensionality reduction.73−76 The idea is to select a subset of
+the feature samples (i.e., landmarks) representing the underlying
+characteristics of the simulation data.
+We can achieve this by selecting the landmarks randomly or
+with some given frequency in an unbiased simulation. If the
+unbiased simulation has suﬃciently sampled phase space or if we
+use an enhanced sampling method that preserves the
+equilibrium distribution, like parallel tempering (PT),77 the
+landmarks represent the equilibrium Boltzmann distribution.
+However, such a selection of landmarks might give an
+inadequate representation of transient metastable states lying
+higher in free energy, as they are rarely observed in unbiased
+simulations sampling the equilibrium distribution.
+For simulation data resulting from an enhanced sampling
+simulation, we need to account for sampling from a biased
+distribution when selecting the landmarks. Thus, we take the
+statistical weights w(R) into account within the landmark
+selection scheme. Ideally, we want the landmarks obtained from
+the biased simulation to strike a balance between an equilibrium
+representation and capturing higher-lying metastable states.
+Inspired by well-tempered farthest-point sampling (WT-FPS)73
+(see Section S3 in Supporting Information), we achieve this by
+proposing a simple landmark selection scheme appropriate for
+enhanced sampling simulations that we call weight-tempered
+random sampling.
+In weight-tempered random sampling, we start by modifying
+the underlying data density by rescaling the statistical weights of
+the feature samples as w(R) →[w(R)]1/α. Here, α ≥1 is a
+tempering parameter similar in a spirit to the bias factor γ in the
+well-tempered distribution (eq 5). Next, we randomly sample
+landmarks according to the rescaled weights. This procedure
+results in landmarks distributed according to the following
+probability distribution
+∫
+∫
+δ
+=
+[
+]
+[ −
+]
+[
+]
+α
+α
+α
+P
+w
+P
+w
+P
+x
+R
+R
+x
+x R
+R
+R
+R
+R
+( )
+d
+( )
+( )
+( )
+d
+( )
+( )
+V
+V
+1/
+1/
+(17)
+which we can rewrite as a biased ensemble average
+δ
+= ⟨[
+]
+[ −
+]⟩
+⟨[
+]
+⟩
+α
+α
+α
+P
+w
+w
+x
+R
+x
+x R
+R
+( )
+( )
+( )
+( )
+V
+V
+1/
+1/
+(18)
+Similar weight transformations have been used for treating
+weights degeneracy in importance sampling.78
+For α = 1, we recover weighted random sampling,79 where we
+sample landmarks according to their unscaled weights w(R). As
+we can see from eq 17, this should, in principle, give an
+equilibrium representation of landmarks, Pα=1(x) = P(x). By
+employing α > 1, we gradually start to ignore the underlying
+weights when sampling the landmarks and enhance the
+representation of metastable states lying higher in free energy.
+In the limit of α →∞, we ignore the weights (i.e., all are equal to
+unity) and sample the landmarks randomly so that their
+distribution should be equal to the biased feature distribution
+sampled under the inﬂuence of the bias potential, Pα→∞(x) =
+PV(x). Therefore, the tempering parameter α allows us to tune
+the landmark selection between these two limits of equilibrium
+and biased representation. Using α > 1 that is not too large, we
+can obtain a landmark selection that makes a trade-oﬀbetween
+an equilibrium representation and capturing higher-lying
+metastable states.
+To understand better the eﬀect of the tempering parameter α,
+we can look at how the landmarks are distributed in the space of
+the biased CVs for the well-tempered case (eq 5). As shown in
+Section S4 in Supporting Information, we obtain
+∫
+=
+[
+]
+[
+]
+α
+α
+α
+̃
+̃
+P
+P
+P
+s
+s
+s
+s
+( )
+( )
+d
+( )
+1/
+1/
+(19)
+where we introduce an eﬀective tempering parameter α̃ as
+α
+α
+αγ
+γ
+γα
+γ
+α
+̃ =
+−
++
+=
++
+−
+−
+i
+k
+jjjj
+y
+{
+zzzz
+1
+1
+1
+1
+1
+(20)
+that is unity for α = 1 and goes to γ in the limit α →∞. Thus, the
+eﬀect of α is to broaden the CV distribution of the selected
+landmarks. In Figure 3, we show how the eﬀective tempering
+parameter α̃ depends on α for typical bias factor values γ.
+The eﬀect of α on the landmark feature distribution Pα(x) is
+harder to gauge as we cannot write the biased feature
+distribution PV(x) as a closed-form expression. In particular,
+for the well-tempered case, PV(x) is not given by ∝[P(x)]1/γ, as
+Figure 2. NN used to model the parametric embedding function fθ(x).
+The input features x, dim(x) = k are fed into the NN to generate the
+output CVs s, dim(s) = d. The parameters θ represent the weights and
+biases of NN. The input layer is shown in blue, and the output layer is
+depicted in red. The hidden layers (gray) use dropout and leaky ReLU
+activations.
+Figure 3. Eﬀective tempering parameter α̃ in the weight-tempered
+random sampling landmark selection scheme.
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6290

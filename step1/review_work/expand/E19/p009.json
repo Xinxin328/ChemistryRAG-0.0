@@ -1,0 +1,44 @@
+{
+ "page": {
+  "doc_id": "doc_b7cf3959b951",
+  "pdf_page": 9,
+  "image": "step1/corpus_v1/review_images/doc_b7cf3959b951-p009.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 在左栏 x=42.5–292.0（y 49.5–668.2），b001 在右栏 x=303.3–552.8（y 49.5–680.1）；两块均为整栏高度的条块，页底 y≈680–728 无文本 segment。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "全页只有两块参考文献：左栏 26–49、右栏 50–72，承接第 8 页 1–25。",
+   "参考文献条目已含 'arXiv:1412.6980, DOI: 10.48550/arXiv.1412.6980' 等出版信息，但属文献条目，不作资源指针。",
+   "页面上未印出页码，printed_page 为 null。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_b7cf3959b951:p009:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "参考文献条目 26–49，首条 '26 J. Borycz, L.-C. Lin ... J. Phys. Chem. C, 2014, 118, 12230–12240.'，末条 '49 K. Lee ... Chem. Mater., 2015, 27, 668–678.'，属参考文献列表。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p009:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "参考文献条目 50–72，首条 '50 H. Oh ... ACS Nano, 2014, 8, 761–770.'，末条 '72 S. Plimpton, J. Comput. Phys., 1995, 117, 1–19.'，属参考文献列表。"
+  }
+ ]
+}

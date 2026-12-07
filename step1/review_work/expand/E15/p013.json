@@ -1,0 +1,61 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 13,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p013.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 13,
+  "layout": "single_column",
+  "visual_anchor": "b000—b008、b012—b024 的 bbox 均为 x=72.0—540.0 的整宽条块，ro 由 0 单调增至 24；公式块 b009(266.6—540.0)、b016/b017、b025(251.5—540.0) 窄且靠右/居中；b026(300.1—311.9, y=740.5—752.5) 位于版心底部的居中窄块，即印出页码。全页无第二栏块。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "全页单栏正文；b026 文本为印出页码“13”，按 page_artifact 排除。",
+   "公式 (9)、(10)、(11) 及定义 ΛI 的行内公式分散在 b009、b010+b011、b016+b017、b025；b011 带 fragmented_formula_table_or_figure。",
+   "b025 文本含控制字符 <0x00>、<0x01>（数学字形被存成控制字符），不能批准。",
+   "b008 末尾引文号“shell,8”与正文粘连（superscript_citation_merged）。"
+  ],
+  "tables": [],
+  "formulas": [
+   {"label": "(9)", "segments": ["doc_7ed5f0ce8489:p013:b009"], "defects": ["formula_not_transcribed"], "note": "U_I = ∂2E/∂(ΛI)2|q 的拆行版本，符号与上下标未转写。"},
+   {"label": "inline ΛI definition", "segments": ["doc_7ed5f0ce8489:p013:b010", "doc_7ed5f0ce8489:p013:b011"], "defects": ["formula_not_transcribed"], "note": "“ΛI = P σ P2l+1 i λIσ i”跨 b010/b011 拆开，求和与多重下标丢失。"},
+   {"label": "(10)", "segments": ["doc_7ed5f0ce8489:p013:b016", "doc_7ed5f0ce8489:p013:b017"], "defects": ["formula_not_transcribed"], "note": "两个响应矩阵 (χ)IJ、(χ0)IJ 的定义式跨两块拆开。"},
+   {"label": "(11)", "segments": ["doc_7ed5f0ce8489:p013:b025"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "含控制字符 <0x00>/<0x01>，矩阵逆与下标无法转写。"}
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {"kind": "formula_split_across_segments", "segments": ["doc_7ed5f0ce8489:p013:b010", "doc_7ed5f0ce8489:p013:b011"], "finding": "定义 ΛI 的行内公式被切成两个 segment（b010 以“= P”结尾，b011 以“σ / P2l+1…”续），信号为 b011 的 fragmented_formula_table_or_figure；建议整段按公式处理。"}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_7ed5f0ce8489:p013:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "承接上页的完整句“where q represents the charge of the system under consideration. Inspection of Eq. (1) shows”，与 Eq. (1) 语境连贯；bbox 整宽 72—540，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“removing a quadratic term and adding a linear one, scaled by the numerical value of U”逐字完整，无数字/单位丢失；整宽正文块。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“the curvature removed by”与前句“curvature removed”概念一致，句子以“by”收于 b003；无控制字符，整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“is not with respect to the total charge of the system q but instead with respect to the”完整承接 b002/b004，q 为斜体变量但文本层可辨；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“projected local occupation of the Hubbard manifold nIσ”中 nIσ 为 n_{Iσ} 的扁平记法，含义明确；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“the electrons in this localized Hubbard manifold are the most affected by self-interaction”逐字完整；整宽 (72—540) 正文块。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“can be dealt with separately…define the value of”语义完整，与前后的“separately/interpretation”衔接；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“second derivative of the total energy functional becomes”中数学名词与后文 Eq. (9) 的 ∂2E 相呼应；无控制字符，整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b008", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“zero with respect to changes in the occupation of the shell,8”句末的引文号 8 与“shell,”粘连（superscript_citation_merged），文字本身完整；bbox 右端止于 379.2，说明本行到此结束。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b009", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "独立公式段“U I = / ∂2E / ∂(ΛI)2|q , / (9)”，为 Eq. (9) 的拆行版本，上下标与求导符号未转写，按规则判 hold/formula。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b010", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "“where we now use ΛI = P”在“= P”处截断，公式续到 b011（该块带 fragmented_formula_table_or_figure），属被拆开的公式片段，不能作为正文批准。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b011", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "“σ / P2l+1 / i / λIσ / i / to define the local occupation…”是 ΛI 定义式的后半，多重下标与求和符号以行间斜杠碎片呈现，无法转写；flags 为 fragmented_formula_table_or_figure。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b012", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“a direct control of orbital occupations is not tractable in codes that obtain them”完整句首；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b013", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“Lagrange multipliers α are introduced to linearly shift the potential of”中 α 为可读希腊字母；整宽正文块。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b014", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“indirectly control ΛI (see Refs. 7,8,27 for the derivation)”引文编号以正文形式完整列出，无粘连；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b015", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“Then, two response matrices are defined using finite differences:”为纯引导句，bbox 只到 398.8 说明是段末短行；无公式符号。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b016", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "“（χ)IJ = ∆ΛI”是 Eq. (10) 的左半，位于 y=483.3 与 b017 同高、x 从 223.6 起，公式被横向拆开；上下标未转写。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b017", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "“∆αJ , / (χ0)IJ = ∆ΛI / 0 / ∆αJ , / (10)”为 Eq. (10) 的余下部分及编号，分式与上标 0 以斜杠碎片呈现，无法转写。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b018", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“χ represents the self-consistent, screened response of the manifold, whereas χ0 is due”中 χ0 为 χ^0 的扁平记法，含义明确；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b019", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“to the non-interacting, unscreened response coming from the re-hybridization of the atomic”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b020", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“orbital projectors…perturbation. / In many plane-wave codes, these”包含两句话但句界清楚、无截断；整宽正文块。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b021", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“orbital occupations ΛI / 0 can be obtained from the first iteration”的“ΛI / 0”即 Λ_I^0，下标/上标被压平并以斜杠分隔，含义无歧义；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b022", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“self-consistent cycle of the perturbative calculation. Since the response χ0 is unrelated to”完整，χ0 记法与前句一致；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b023", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“electron self-interaction, it must be subtracted from the interacting (i.e., screened) response”逐字完整；整宽 (72—540) 正文块。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b024", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“when computing U:”是引出公式 (11) 的短行，bbox 止于 172.9 符合段末；文本完整无符号丢失。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b025", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Eq. (11) 段文本“U I = / <0x00> / χ−1 / 0 / −χ−1<0x01>II . / (11)”含控制字符 <0x00>、<0x01>（数学字形未映射），flags=unmapped_glyph_or_control，无法转写也不能批准。"},
+  {"segment_id": "doc_7ed5f0ce8489:p013:b026", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "文本仅为“13”，bbox (300.1,740.5)—(311.9,752.5) 是版心底部的居中窄块，即印出页码，非知识内容。"}
+ ]
+}

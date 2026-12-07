@@ -1,0 +1,172 @@
+{
+ "page": {
+  "doc_id": "doc_2a0fe3065ac8",
+  "pdf_page": 13,
+  "image": "step1/corpus_v1/review_images/doc_2a0fe3065ac8-p013.png",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 b000—b007 的 bbox 右界 ≤294.9、ro=0—7；右栏 b008—b013 的 bbox 左界为 306.1、ro=8—13。公式 (29) 的片段（b003、b005、b002、b006、b004）bbox 高度 8—23 pt、x 范围 83.7—294.8，嵌在左栏正文行之间；b013（参考文献）从 y=550.4 延伸到页面底部 742.5，是右栏最长的块。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "公式 (29) 被拆成 5 个片段（b003 'X/n'、b005 'X'、b002 主体、b006 求和项与编号、b004 'k = 1'），其中 b002、b006 含控制字符 0x04/0x05。",
+   "b001 中 'The model for Li4PO3 uses T = 2' 与全篇其余 5 处 'Li3PO4' 不一致。",
+   "b010 'Reporting summary' 是出版方样板（Nature Portfolio Reporting Summary），按 back_matter 排除。",
+   "b013 是参考文献列表起始（第 1—6 条），跨页续排。",
+   "本页无表格。"
+  ],
+  "tables": [],
+  "formulas": [
+   {"label": "Eq. (29)", "segments": ["doc_2a0fe3065ac8:p013:b003", "doc_2a0fe3065ac8:p013:b005", "doc_2a0fe3065ac8:p013:b002", "doc_2a0fe3065ac8:p013:b006", "doc_2a0fe3065ac8:p013:b004"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "能量与力的组合损失式，含 0x04/0x05 控制字符与 ð/Þ 括号映射。"}
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "formula_variant",
+    "segments": ["doc_2a0fe3065ac8:p013:b001"],
+    "finding": "'The model for Li4PO3 uses T = 2, l = {1, 2, 3}' 写作 Li4PO3，与本页 b012 及全篇其余 5 处 Li3PO4 不一致（下标 3/4 位置互换），需核对源 PDF 文本。"
+   },
+   {
+    "kind": "formula_fragments_out_of_order",
+    "segments": ["doc_2a0fe3065ac8:p013:b003", "doc_2a0fe3065ac8:p013:b005", "doc_2a0fe3065ac8:p013:b002", "doc_2a0fe3065ac8:p013:b004"],
+    "finding": "公式 (29) 的求和号、分母、求和指标块 ro 顺序（2、3、4、6）与版面自上而下顺序不一致，属公式内部碎片化。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "code", "pointer": "https://doi.org/10.5281/zenodo.1147365392", "segment_id": "doc_2a0fe3065ac8:p013:b011"},
+   {"kind": "data", "pointer": "http://sgdml.org/#datasets", "segment_id": "doc_2a0fe3065ac8:p013:b012"},
+   {"kind": "data", "pointer": "https://archive.materialscloud.org/record/2022.128", "segment_id": "doc_2a0fe3065ac8:p013:b012"},
+   {"kind": "data", "pointer": "https://github.com/microsoft/AI2BMD/tree/ViSNet/chignolin_data", "segment_id": "doc_2a0fe3065ac8:p013:b012"}
+  ],
+  "review_mode": "text_layer_only"
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "正文逐字含 'around 1k optimizer steps on average'、're-scaled afterwards'、'temperature T0/2'、'RMSD≤10−1 between two minima'、'T0 = 1000 K'、'Ediff = 2 eV'、'~300 K up to ~1300 K'，≤（U+2264）与负号 U+2212 均在；'algo- rithm' 保留行末连字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "author_text_quirk"],
+   "table_ref": null,
+   "basis": "小标题 'Network and training' 与正文逐字含 'feature dimension of F = 132, h = 4 heads'、'rcut = 5 Å'、'l = {0} and l = {0, 1, 2, 3}, T = 3'、'386k'、'311k'、'Per molecule 10,500 conformations are drawn of which 500 are used for validation'、'11k samples'、'10,000 conformations ... 9500 ... 500'；'Li4PO3' 与全篇 5 处 Li3PO4 不一致，按原文写法登记为待核。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (29) 的求和号片段，文本为 'X / n'，bbox=(176.0,647.2,187.8,655.4)，属公式部分，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (29) 的第二个求和号，文本只有 'X'，bbox 宽 11.9 pt，属公式部分，不转写。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": ["glyph_map:ð=(,Þ=)"],
+   "table_ref": null,
+   "basis": "公式 (29) 主体，文本为 'L = ð1 <0x05> βÞ <0x04> ðE <0x05> ~EÞ / 2 + β / 3N'，含 0x04/0x05 控制字符，β 与 μ 类符号不可读。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "caveats": ["glyph_map:ð=(,Þ=)"],
+   "table_ref": null,
+   "basis": "公式 (29) 的力项与编号，文本为 'i2ðx,y,zÞ / ðFi / k <0x05> ~F / i / kÞ / 2 / , / ð29Þ'，含 0x05 控制字符。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (29) 的求和指标，文本为 'k = 1'，bbox=(176.5,666.6,187.4,672.4)，是求和号下限。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "正文逐字含 'We use the ADAM90 optimizer'、'learning rate (LR) of η = 10−3'、'trade-off parameter of β = 0.99'、'decreased by a factor of 0.7 every 100k training steps'、'Training is stopped after 1M steps'，η/β 与负号 U+2212 均在，上标压平。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "正文逐字为 'we use Bs = 1 if ntrain≤1000 and Bs = 10 if ntrain≥1000. All presented models can be trained in less than 12 h on a single NVIDIA A100 GPU.'，≤（U+2264）与 ≥（U+2265）方向未变。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "小标题 'Training step time' 与正文逐字含 'PAINN37 takes ~10 ms'、'VISNET91 takes ~50 ms'、'NEQUIP36 or ALLEGRO53 take ~200 ms for Chignolin (166 atoms)'、'~8 ms measured on an A100GPU'、'factor 1.6–3.4 slower than an A100'、'only 311 k parameters'；'~200 ms for / Chignolin' 与 'A100GPU' 为断行与空格缺失。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b010",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Reporting summary / Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article.'，是出版方说明样板，非知识内容。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "代码可用性声明逐字为 'Code availability / The code for SO3KRATES is available at https://doi.org/10.5281/zenodo. / 1147365392, which contains interfaces for model training and running MD simulations on GPU.'；DOI 因断行被拆成两段，数字 1147365392 完整。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "数据可用性声明逐字含 'MD17 data for stability experiments and MD22 data are freely available from http://sgdml.org/#datasets'、'https://archive.materialscloud.org/record/2022.128'、'https://github.com/microsoft/AI2BMD/ tree/ViSNet/chignolin_data'、'Source data are provided in this paper.'，三个 URL（含 2022.128 版本号）齐全，仅断行处有空格/斜杠拆分。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p013:b013",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本以 'References' 开头，下接编号 1—6 的文献条目（如 'Tuckerman, M. E. ... J. Phys. Condens. Matter 14, R1297 (2002)'），是参考文献列表。"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+where ⊙denotes the entry-wise product and qi= Qfj and kj= Kfj with
+K 2 RF × F and Q 2 RF × F are trainable key and query matrices. The
+attention update of the features (Eq. (15)) is performed for h heads in
+parallel. The features fi of dimension F are split into h feature heads f h
+i
+of dimension (h, F/h). From each feature head, one attention
+coefﬁcient αh
+ij is calculated following Eq. (18) where qi, kj and wij are
+all of dimension F/h. For each head, the attended features are then
+calculated from Eq. (15) with fi replaced by the corresponding head f h
+i .
+Afterwards, the heads are stacked to form again a feature vector of
+dimension fi. Multi-head attention allows the model to focus on
+different sub-spaces in the feature representation, e.g., information
+about distances, angles or atomic types44.
+Interaction Block
+An interaction block (IBLOCK) aims to interchange per-atom infor-
+mation between the invariant and the geometric variables. Reﬁne-
+ments for invariant features and equivariant EV are calculated as
+df i,dxi = IBLOCK f ATT
+i
+,lmax
+l = 0x att
+i,l!0
+
+
+
+,
+ð22Þ
+More speciﬁcally, the reﬁnements are calculated as
+df i = a
+ð23Þ
+and
+dxilm = blxATT
+ilm ,
+ð24Þ
+where a 2 RF and one bl 2 R for each degree l. They are calculated
+from a singled layered MLP as
+a, b = MLP½f + lmax + 1 f ATT
+i
+,lmax
+l = 0x att
+i,l!0
+
+
+ð25Þ
+such that a and b = ½b0, .. . ,blmax contain mixed information about both
+fi and xi. Updates are then calculated as
+f ½t + 1
+i
+= f ATT
+i
++ df i,
+ð26Þ
+x½t + 1
+i
+= xATT
+i
++ dxi,
+ð27Þ
+which builds the relation to the initially stated update equations of the
+ECTBLOCK and concludes the architecture description.
+MD stability
+We deﬁne an MD simulation to be stable when (A) there is no non-
+physical dissociation of the system, and (B) each bond length follows a
+reasonable distribution over time. We refer to failure mode (A) when
+there is a divergence in the predicted velocities resulting in instanta-
+neous dissociation of all or some atoms in the molecule which corre-
+sponds to non-physical behavior (Fig. 7a). In contrast, a physically
+meaningful dissociation happens on reasonable time and kinetic
+energy scales. A decomposition of (parts of) the molecule can be
+detected by a strong peak in MD temperature, which is usually a few
+orders of magnitude larger than the target temperature. We assume a
+bond length to be distributed reasonably, when it does not differ by
+more than 50 % from the equilibrium bond distance at any point of the
+simulation. Criteria (A) has e.g., been used in32 to determine the MD
+stability of different MLFFs. However, in certain cases analyzing MD
+temperature can be an insufﬁcient condition to detect unstable
+behavior, e.g., when single bonds dissociate slowly over time or take on
+non-physical values over a temporarily limited interval (Fig. 7b). Such a
+behavior, however, is easily identiﬁed using criteria (B).
+A stability coefﬁcient cs ∈[0, 1] is then calculated as
+cs = ns
+ntot
+,
+ð28Þ
+where ns is the number of MD steps until an instability occurs and ntot is
+the maximal number of MD steps. When no instability is observed in
+the simulations we set ns= ntot.
+MD Simulations
+For the MD simulation of Li3PO4 we chose the ﬁrst conformation in the
+quenched state as initial starting point. We then run the simulation for
+50 ps with a time step of 2 fs using a Nose-Hoover thermostat at 600 K.
+For MD simulations with molecules from the MD22 data set we ﬁrst
+chose a structure which has not been part of the training data. It is then
+relaxed using the LBFGS optimizer until the maximal force norm per
+atom is smaller than 10−4 eVÅ−1. The relaxed structure serves as starting
+point for the MD simulation. For the comparison of invariant and
+equivariant model, we run three MD simulations per molecule from
+three different initial conformations with a time step of 0.5 fs and a
+total time of 300 ps using the Velocity Verlet algorithm without ther-
+mostat. For the radius of gyration and Ala15 experiments we per-
+formed simulations with 0.5 fs time step at a temperature T = 300 K
+with the system coupled to a heat bath via a Langevin thermostat88 with
+a friction coefﬁcient of γ = 10−3. For the calculation of the spectra, we
+ran MD simulations with a time step of 0.2 fs following61 and a total
+time of 1 ns for the buckyball catcher and the nanotube and 200 ps for
+the MD of DHA at the zero point energy. Temperatures vary between
+molecules and are reported in the main body of the text. Again only the
+Velocity Verlet without thermostat is used. We show in the Supple-
+mentary information, that the performed simulations are energy
+conserving and reach temperature equilibrium. When using the Velo-
+city Verlet algorithm, initial velocities are drawn from a Maxwell
+Boltzmann distribution with a temperature twice as large as the MD
+target temperature. For the MD stability experiments on the MD17
+molecules, we follow32 and run simulations with a Nose-Hoover ther-
+mostat at 500 K and a time step of 0.5 fs for 300 ps.
+Minima hopping algorithm
+For the minima hopping experiments we use the models that have
+been trained on the MD22 data set with 1k training samples. Each
+escape run corresponds to a 1 ps MD simulation with a time step of
+0.5 fs using the Velocity Verlet algorithm. The following structure
+relaxation is performed using the LBFGS optimizer until the maximal
+norm per atomic force vector is smaller than 10−4 eVÅ−1, which took
+Fig. 7 | Potential instabilities that can occur in a molecular dynamics (MD) simulation using machine learning force ﬁelds. a Illustration of an “explosion" during an
+MD simulation. b Illustration of a temporarily limited instability (here the breaking of a covalent bond). The point of time of the instability is marked via a red cross.
+Article
+https://doi.org/10.1038/s41467-024-50620-6
+Nature Communications|   (2024) 15:6539 
+12

@@ -1,0 +1,301 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 4,
+  "layout": "single_column",
+  "visual_anchor": "b000–b026 正文段 bbox 统一为 x=72.0–540.0，行距约 22 pt；b001/b017 段首 bbox 起点 89.6 显示首行缩进；b009/b011 等 bbox 高 16.3 pt 对应上标引文号；b027 页码底部居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为第 1 节正文续页，单栏通排。",
+   "b018、b025 各含两行文本（中间换行）却只占单行高度 bbox，属分行合并；文字本身齐全。",
+   "上标引文号与作者名行内化（18–21、22–30、31–35、36–41、42–50、51,52、53），范围符号 – 保留。",
+   "底部孤立数字 '4' 为印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单字段 'spectrum.' 承接上页末句，bbox=(72.0,74.6,122.5,86.6) 为页首短行，句点保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'A key challenge in DFT+U arises from the (a priori) choice of the value of the on-site'，首行缩进（bbox 起点 89.6 大于正文 72.0），括号内 (a priori) 完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'Hubbard U parameter. Often, U is considered a tunable quantity, adjusted to achieve agree-'，行末连字符保留，下一段接 'ment'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'ment with experimental results for specific properties of interest such as band gaps, lattice' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'parameters, magnetic moments, or formation enthalpies.18–21 However, this empirical proce-'，引文号 18–21 粘在句点后且范围符号 – 保留；行末连字符保留，下一段接 'dure'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'dure possesses limited predictive capabilities due to its reliance on experimental data; not'，分号保留，句义连贯。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'to mention that certain quantities, like band gaps, are not even meant to be predicted by' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'DFT. Alternatively, U values can be computed from first principles. The different methods' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'that have been proposed for this purpose can be classified into three groups: the constrained'，冒号保留，'three groups' 与后文三处方法对应。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'DFT approach (cDFT),22–30 the constrained random phase approximation (cRPA),31–35 and'，两组引文号 22–30、31–35 均行内化且范围符号保留；bbox 高度 16.3 pt 反映上标。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'Hartree-Fock based approaches.36–41 The linear-response formulation of constrained DFT'，引文号 36–41 粘在句点后，Hartree-Fock 连字符保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'(LR-cDFT)8 has become a method of choice for many DFT+U studies.42–50 A recent refor-'，引文号 8 与 42–50 行内化；行末连字符保留，下一段接 'mulation'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'mulation of this method in terms of density-functional perturbation theory (DFPT)51,52 has'，DFPT 缩写与引文号 51,52 逐字可读。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'significantly enhanced its success. This reformulation enables the replacement of computa-'，行末连字符保留，下一段接 'tionally'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'tionally expensive supercells with primitive unit cells, utilizing monochromatic perturbations.'，'monochromatic perturbations' 术语完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'As a result, the computational burden of determining Hubbard parameters is substantially' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单字段 'reduced.' 为 b015 句末，bbox=(72.0,457.1,114.9,469.1) 短行，句点保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'As evident from the large variety of available methods, considerable attention has been'，首行缩进（bbox 起点 89.6），句子完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "文本 'devoted to the numerical evaluation of U for a given manifold.' 与 'However, the question' 两行合并于同一 segment（以换行分隔），bbox 高度 11.9 pt 却含换行，属分行合并的间距异常；文本本身逐字齐全。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'how this manifold must be defined, that is, which electronic states require on-site Hubbard' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'corrections, is a critical yet often overlooked aspect in DFT+U. Recalling that the main' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'motivation of Hubbard U corrections lies in the mitigation of local SIE through recovery of'，SIE 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'PWL of the total energy, the Hubbard manifold should contain those and only those states'，PWL 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'that substantially contribute to the former. Oftentimes, self-interaction occurs in partially' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'occupied d and f shells due to their high electron count and localization; hence, these are'，轨道字母 d/f 与分号保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "文本 'the traditional targets of Hubbard U corrections.' 与 'Nevertheless, self-interaction can also' 两行合并于同一 segment，bbox 高度 11.9 pt，属分行合并的间距异常；词句完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'manifest itself in s and p shells, and even in localized molecular orbitals (MO).53 Moreover,'，MO 缩写与引文号 53 行内化。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p004:b027",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立数字 '4'，bbox=(303.1,740.5,308.9,752.5) 底部居中，为页码。"
+  }
+ ]
+}

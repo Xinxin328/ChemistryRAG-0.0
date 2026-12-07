@@ -1,0 +1,639 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 9,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p009.png",
+  "printed_page": 9,
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 8 full-width 3x3 panel grid (a-f DRIFT spectra with 2874/2828 peak labels, g-i time-on-stream plots with yellow CO2+H2 and grey He+H2 shaded regions) occupying top ~75% of page; caption split across two columns below; two short body paragraphs at bottom.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Running header (Article, DOI) and footer (Nature Communications | (2024)15:3101, page 9) are not segmented on this page.",
+   "Fig. 8 caption is split into two column blocks (b061 left, b062 right); ro places left-column body b000 and an axis-tick fragment b002 between the two caption halves.",
+   "Nine pilot_v3 table candidates t00-t08 are Fig. 8 plot panels, not tables; all segments overlapping them are figure text.",
+   "Caption contains author quirk 'Evolution of evolution' and a line-broken '(C / H3O*' as printed."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p009-01.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p009-02.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p009-03.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p009-04.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "false_table_candidate",
+    "segments": [
+     "doc_f5e538c35463:p009:b023",
+     "doc_f5e538c35463:p009:b012",
+     "doc_f5e538c35463:p009:b022",
+     "doc_f5e538c35463:p009:b050",
+     "doc_f5e538c35463:p009:b051",
+     "doc_f5e538c35463:p009:b009"
+    ],
+    "finding": "pilot_v3 table candidates doc_f5e538c35463:p009:t00-t08 are the nine Fig. 8 plot panels (a-i); overlapping segments are figure labels (role table_candidate is wrong; should be figure text)."
+   },
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_f5e538c35463:p009:b062"
+    ],
+    "finding": "Second half of Fig. 8 caption (right column, starts 'min-1, T = 573 K') has role body_candidate; it is caption text continuing b061."
+   },
+   {
+    "kind": "reading_order",
+    "segments": [
+     "doc_f5e538c35463:p009:b061",
+     "doc_f5e538c35463:p009:b000",
+     "doc_f5e538c35463:p009:b002",
+     "doc_f5e538c35463:p009:b062",
+     "doc_f5e538c35463:p009:b001"
+    ],
+    "finding": "Caption halves b061/b062 are separated in ro by body b000 and axis-tick fragment b002; expected order b061, b062, b000, b001."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p009:b054",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b024",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b026",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b060",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b025",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b027",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b057",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b055",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b050",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b036",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b033",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b029",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b035",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b039",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b041",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b053",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b040",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b042",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b031",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b038",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b037",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b043",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b059",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b044",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b028",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b030",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b032",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b034",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b056",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b051",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b046",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b047",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b048",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b049",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b052",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b058",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b045",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b061",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Compared at 300 dpi: FT = 40 cm3 min−1, T = 573 K, P = 1.5 MPa, H2/CO2 = 4, dwell 90 min all match; minus in min−1 retained. Block ends mid-sentence at '(FT = 40 cm3' as on page; continuation is b062."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Left-column body; verified bands 2874 and 2828 cm−1 (minus retained), Fig. 8g–i, 'ca. 30 min' against crop."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Text inside Fig. 8 plot panels (panel letters, axis labels/ticks, peak labels, legend, scale bars); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b062",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "author_text_quirk",
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "Right-column caption continuation; verified 'min−1, T = 573 K, P = 1.5 MPa, H2/He = 4', 2874 cm−1 orange, 2828 cm−1 purple. 'Evolution of evolution' and '(C / H3O*' line break are printed so on the page."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p009:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Right-column body; verified 'ca. 50 and 70 min', 2874 and 2828 cm−1, Fig. 8d–i against crop."
+  }
+ ]
+}

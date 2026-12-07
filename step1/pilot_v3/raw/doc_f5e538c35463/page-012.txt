@@ -1,0 +1,154 @@
+temperature reaction chamber with ZnSe windows (Harrick Scientiﬁc),
+which was mounted in a Praying Mantis diffuse reﬂection attachment
+(Harrick Scientiﬁc). After purging the sample with ﬂowing He (20 cm3
+min−1, PanGas, 4.6) for 60 min, the reaction chamber was pressurized to
+1.5 MPa and heated to 573 K with a ramp of 5 K min−1. Subsequently,
+spectra were continuously acquired at a spectral resolution of 2 cm−1 by
+accumulating 128 scans every 30 s and were normalized against a KBr
+background taken at 573 K and 1.5 MPa. The gas feed was then switched
+to a mixture of H2 (PanGas, 5.0) and CO2 (40 vol% in H2, Messer, 4.5) with
+a molar H2/CO2 ratio of 4 at a total ﬂow rate of 20 cm3 min−1. After
+90 min under reaction conditions, the CO2 ﬂow was stopped and H2 (16
+cm3 min−1) balanced with He (4 cm3 min−1) was fed into the reaction
+chamber for an additional 90 min. The raw data obtained with Bruker
+OPUS 8.2 software were processed and difference spectra as well as
+intensity proﬁles were generated with a self-coded Python routine,
+available as open-source on GitHub (https://github.com/philpreikschas/
+operando-ir).
+Catalyst evaluation
+The gas-phase hydrogenation of CO2 to methanol was conducted
+using a PID Eng&Tech high-pressure continuous-ﬂow setup compris-
+ing four parallel ﬁxed-bed reactors, as described elsewhere40. Undi-
+luted catalysts (mass, mcat = 0.1 g; particle size = 0.2-0.4 mm) were
+loaded into each reactor tube (internal diameter 4 mm), held in place
+by a quartz-wool bed set on a quartz frit, and purged in ﬂowing He
+(40 cm3 min−1, PanGas, 4.6) for 30 min. Under the same ﬂow, the
+pressure was increased to 5 MPa for a leak test, which was followed by
+heating up the catalyst bed to 573 K (5 K min−1). The reaction was car-
+ried out by feeding a mixture of H2 (PanGas, 5.0), CO2 (40 vol% in H2,
+Messer, 4.5), with a molar H2/CO2 ratio of 4 at 573 K, 5 MPa, and a gas
+hourly space velocity (GHSV) of 24,000 cm3 h−1 gcat
+−1, unless stated
+otherwise. The selectivity of the catalysts was compared at a constant
+degree of CO2 conversion (XCO2) as described in Fig. 3b by adjusting
+the GHSV for each system.
+The efﬂuent streams were analyzed by gas chromatography every
+1 h. Response factors (Fi) for each compound i, respective to the
+internal standard (20 vol% C2H6 in He, Messer, purity 3.5), in the GC
+analysis were determined by Eq. (1):
+Fi =
+AC2H6= nin
+C2H6
+Ai=nin
+in
+ð1Þ
+where Ai is the integrated area determined for the peak of compound i
+and nin
+i is the corresponding known molar ﬂow at the reactor inlet. An
+average of 5 points around the expected analyte concentration was
+used. The unknown efﬂuent molar ﬂow of compound i (nout
+i
+) was
+determined using Eq. (2):
+nout
+i
+= Ai × Fi
+AC2H6
+× nout
+C2H6
+ð2Þ
+where nout
+C2H6 is the known ﬂow of C2H6 at the reactor outlet.
+Conversion (Xi), selectivity (Si), and methanol production rate
+(rMeOH) were calculated using Eqs. (3–5):
+Xi = nin
+i
+ nout
+i
+nin
+i
+ð3Þ
+Si =
+nout
+i
+nin
+CO2  nout
+CO2
+ð4Þ
+rMeOH = nout
+MeOH
+mcat
+ð5Þ
+The methanol space-time yield (STY) is the product of rMeOH and
+the molar weight (MW) of methanol (32.04 g mol−1) as stated in Eq. (6):
+STY = rMeOH × MW
+ð6Þ
+The carbon balance was determined for each experiment
+according to Eq. (7):
+EC =
+1 
+nout
+CO2 + nout
+MeOH + nout
+CO
+nin
+CO2
+ 
+!
+ð7Þ
+and was always within a 5% margin.
+Computational details
+Density function theory (DFT) simulations were conducted with
+Vienna ab initio simulation package (VASP)41 and the Perdew-Burke-
+Ernzerhof (PBE) density functional42,43. Valence electrons were expan-
+ded from a plane-wave basis set with a kinetic cut-off energy of 500 eV
+while core electrons were described with projector augmented-wave
+(PAW) pseudopotentials44,45. The Brillouin zone was sampled with a
+Γ-centered mesh with a reciprocal grid size narrower than 0.037 Å–1,
+which was obtained with the Monkhorst-Pack method46. Lattice para-
+meters for m-ZrO2, Cu, Zn, CuO, ZnO, and Cu5Zn8 were optimized with
+a kinetic energy cut-off of at least 700 eV. Then, slab models for m-
+ZrO2(–111)4,47,48, Cu(111), and Cu5Zn8 (110)49,50 terminations were
+cleaved from the optimized bulks and represented with p(1 × 1)/p(2 ×
+2), p(4 × 4), and with p(1 × 1) expansions, respectively. In all cases, the
+two bottommost layers were kept ﬁxed and the two outermost were
+allowed to relax. We added a vacuum region of 15 Å between slabs and
+a dipole correction along the z axes was applied to account for the
+asymmetry in the relaxations51. The incorporation of Zn and Cu, as well
+as the formation of oxygen vacancies were assessed at different sites of
+m-ZrO2(–111) following the procedure employed in our previous work4.
+Additionally, the deposition of single atoms and small clusters (up to 4
+atoms) of Cu was explored in models of pure and Zn-doped m-ZrO2
+surfaces. The adsorption energies of key molecules (CO2, CO, H2,
+HCOO*, and CH3O*) was carried out in relevant surfaces to rationalize
+the catalytic properties of ZnZrOx, Cu-ZrOx, and Cu-ZnZrOx. Clean
+surfaces and gas-phase CO2, H2, and CO molecules were employed as
+thermodynamic sinks. The adsorptions of HCOO* and CH3O* were
+performed with the adsorption of an H atom in nearby sites as OH or
+MH to avoid the adsorption of fragments with unpaired electrons that
+modify the electronic properties of semiconducting metal-oxides52.
+Furthermore, the effect of weak long-range interactions and the self-
+interaction error on the adsorption energies were evaluated (Supple-
+mentary Tables 8 and 9)53. Dispersion corrections were included via
+Grimme’s D3 approach while a Hubbard correction54 by means of the
+Dudarev approach55 with a Ueff value of 4.00 eV was applied on the d-
+states of Zr atoms56–59.
+Energy proﬁles for CO2 hydrogenation to methanol and the
+competitive RWGS to form CO were computed on selected models of
+the ZnZrOx, Cu-ZrOx, and Cu-ZnZrOx catalysts. Clean surfaces and gas-
+phase CO2, H2, and H2O molecules were used as thermodynamic sinks.
+The climbing image nudged elastic band (CI-NEB60) was employed to
+locate transition states. Their nature was conﬁrmed by computing
+numerical frequencies with a step size of ± 0.015 Å.
+Data availability
+Data presented in the main ﬁgures of the manuscript are publicly
+available through the Zenodo repository (entry: 8309938, link: https://
+doi.org/10.5281/zenodo.8309938)61. Inputs and outputs for all DFT
+simulations can be found online in the ioChem-BD repository62,63, at
+https://iochem-bd.iciq.es/browse/review-collection/100/64621/
+fd52044500da8d298dc081fd. Further data supporting the ﬁndings of
+this study are available in the Supplementary Information and source
+Article
+https://doi.org/10.1038/s41467-024-47447-6
+Nature Communications|   (2024) 15:3101 
+12

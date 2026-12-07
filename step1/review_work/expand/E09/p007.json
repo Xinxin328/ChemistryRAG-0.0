@@ -1,0 +1,110 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "全部五块均为正文：b000 (39.7—294.9, y 49.1—453.5)、b001 (39.7—294.9, y 466.3—678.5)、b002 (39.7—294.9, y 691.1—742.7) 在左栏，b003 (306.1—561.4, y 49.0—314.3)、b004 (306.1—561.4, y 327.1—744.0) 在右栏；ro 序 b000(0)→b001(1)→b002(2)→b003(3)→b004(4) 为左栏自上而下再右栏自上而下；b004 的 bbox 下沿 744.0 略低于其余块的 742.7。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页无印刷页码，也无图注块。",
+   "b000 首句 'hydrogen(deuterium) of Y220…' 承接上一页末句，为跨页续段。",
+   "小节标题 'Product complexes'（b001 段首）、'Conformation of the substrate β-mannurosyl unit at the +1 subsite'（b002 段首）、'Reaction mechanism'（b004 段首）均被并入正文段。",
+   "b000 中 '~1033' 是 '~10' 与引文号 33 粘连所致（pKa 数值与引文号不可从文本层分开核对）。",
+   "b000 出现 'R82 in PsAlgA'（其余处均作 PsAlg7A），疑为原文用词，按原样保留。",
+   "b003 逐字印出软件版本 'Amber 2020'。",
+   "b004 含两处行内公式定义（CV1、CV2），减号以带空格 en dash 书写、数值与减号均齐全。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "structure",
+    "segments": [
+     "doc_315048085506:p007:b001",
+     "doc_315048085506:p007:b002",
+     "doc_315048085506:p007:b004"
+    ],
+    "finding": "三个小节标题被并入正文段首，未单独立为 heading。"
+   }
+  ],
+  "software_versions": [
+   {
+    "software": "Amber",
+    "version": "2020",
+    "segment_id": "doc_315048085506:p007:b003",
+    "quote": "built using Amber 2020 tools (see details in “Methods”)"
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p007:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'H124 holds only one proton (i.e., it is a neutral residue)'、'subsite +1'、'the expected pKa for tyrosine in solution is ~1033'（~10 与引文号 33 粘连）、'C4 epimerases35'、'UDP-apiose/UDP-xylose synthase36'、'Nδ tautomeric form'；数值、希腊字母与上下标号来源清楚，'R82 in PsAlgA' 为原文写法。"
+  },
+  {
+   "segment_id": "doc_315048085506:p007:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "正文逐字含 'DiM and TriM oligosaccharides'、'the substrate spans subsites −3, −2, and −1'、'time-resolved NMR spectroscopy (Fig. 2 and Supplementary Figs. 3–6)'、'both α and β configurations'；U+2212 负号与希腊字母齐全，仅词间异常加宽空格（'within / the / crystals'）。"
+  },
+  {
+   "segment_id": "doc_315048085506:p007:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'PsAlg7A-Y223F soaked with HexaM (PDB ID 7NCZ)'、'molecular dynamics (MD) simulations'、'F223 residue was substituted'，句末 '…substituted for a' 在右栏 b003 接续。"
+  },
+  {
+   "segment_id": "doc_315048085506:p007:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'built using Amber 2020 tools'、'minimized and equilibrated for 750 ns'、'conformational free energy landscape (FEL)'、'QM/MM metadynamics38'、'2SO, which is precisely the conformation of the transition state'、'4C1 is the most stable conformation'；版本号 2020、750 ns、4C1/2SO 编号齐全。"
+  },
+  {
+   "segment_id": "doc_315048085506:p007:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "段落逐字含 'A large QM region (112 atoms)'、'with the CP2K program41,42'、'equilibrated for 7 ps'、'[CV1 = d(O4-C4), where O4 refers to the O’ atom]'、'[CV2 = d(C5-H5) – d(H5-OTyr223) – d(O4-H5)]'、'16.5 kcal·mol−1'、'17.3 kcal·mol−1'、'TriM and unsaturated (ManA)4'；两处自由能数值带 U+2212 上标负号，CV 定义中的减号以 en dash 出现但位置与数目完整。"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+bridge
+with
+R2557.35
+(superscripts
+denote
+Ballesteros–Weinstein
+numbering22), polar interactions with R1805.39, Y2386.51, and H2426.55,
+and an anion-π interaction23 with Y903.33. In addition, the benzoyl
+group forms a hydrogen bond with R1805.39 and hydrophobic inter-
+actions with V1444.60, F168ECL2, and V1765.35, while the thiazolidine, 2-
+chlorophenyl, and dimethylisoxazole groups form extensive hydro-
+phobic interactions with L1835.42, C1414.57/Y165ECL2, and V1474.63/V1755.34,
+respectively (Fig. 2c, d).
+To analyze the functional contribution of these residues, we
+generated eight single-alanine-substituted mutants and evaluated
+their signal activity upon TUG-1375 stimulation. As a control experi-
+ment, we ﬁrst assessed cell-surface expression levels of WT FFA2 and
+these mutants by ﬂow cytometry analysis (Supplementary Fig. 3a). We
+then measured G-protein signaling, normalized by their expression
+levels, using a TGFα shedding assay. In all mutants except for F168ECL2A,
+signaling activities were attenuated more than 3-fold (as assessed by
+EC50 values) (Fig. 2e and Supplementary Fig. 3b, c), indicating that
+most observed interactions contribute to FFA2 activation. Notably, the
+mutations in the polar residues that interact with the carboxyl group of
+TUG-1375 (Y903.33A, R1805.39A, Y2386.51A, H2426.55A, and R2557.35A)
+resulted in reduction of signal activity by over 100-fold, underscoring
+the signiﬁcance of these interactions between the carboxyl group of
+TUG-1375 and the polar residues of FFA2.
+Next, we analyzed the binding mode of endogenous SCFA ligands.
+Given the shared carboxyl group between TUG-1375 and SCFAs, we
+hypothesized that the carboxyl group of SCFAs similarly binds to the
+polar residues (Y903.33, R1805.39, Y2386.51, H2426.55, and R2557.35). To test
+this hypothesis, we evaluated the signaling activity of the mutants
+upon stimulation with the SCFAs propionate and butyrate, observing a
+decrease in signaling activity by over 100-fold in the polar residue
+mutants (Fig. 2f, g and Supplementary Fig. 3b, c). These results
+demonstrate the essential role of these polar residues in FFA2 activa-
+tion by SCFAs as well.
+Interestingly, despite the smaller size of SCFAs compared to
+TUG-1375, the signaling activity was attenuated in all mutants of TUG-
+1375 binding sites we created, leading to an apparent inconsistency,
+as F168ECL2 and V1765.35 are not expected to interact with the SCFAs.
+Thus, to further analyze the contribution of these residues to SCFA
+binding, we performed molecular dynamics (MD) simulations by
+modeling FFA2 bound to propionate (Methods; Supplementary
+Fig. 4). We conducted 12 independent simulations and found that
+propionate is quite dynamic (Supplementary Fig. 4a). In 4 simula-
+tions, propionate stably interacts with Y903.33, R1805.39, or R2557.35
+(Supplementary Fig. 4b). However, in the remaining simulations,
+propionate loses these interactions and transiently interacts with
+other surrounding residues, including F168ECL2 and V1765.35 (Supple-
+mentary Fig. 4c). In one of these simulations, propionate is released
+into the bulk solvent (Supplementary Fig. 4d). Combined with the
+mutagenesis data, these results suggest that the efﬁcient activation
+of the receptor by SCFA ligands is achieved not only by the most
+stable interactions in the orthosteric binding pocket, but also
+by
+more
+transient
+interactions
+associated
+with
+alternative
+binding poses.
+Chain-length selectivity by FFA2
+Next,
+we
+focused
+on
+the
+chain
+length
+selectivity
+of
+FFA2.
+FFA2 selectively recognizes fatty acids whose aliphatic chain has fewer
+than 6 carbons, but the structural basis for this selectivity has
+remained elusive. To understand why FFA2 cannot accept longer fatty
+acids, we compared our TUG-1375-bound FFA2–Gi structure with the
+previously reported structure of FFA1–GsqiN bound to the synthetic
+agonist TAK-87524, because FFA1 is phylogenetically close to FFA2 but
+selectively recognizes LCFAs instead of SCFAs. The structural com-
+parison ﬁrst revealed that the carboxyl groups of both TUG-1375 and
+TAK-875 share similar binding modes (Fig. 3a–c). Both FFA1 and FFA2
+have a shallow and narrow orthosteric binding pocket, and the
+Fig. 2 | Characterization of the orthosteric ligand pocket. a Chemical structure
+of TUG-1375. b–d Overall structure of FFA2 bound to TUG-1375 (b), and enlarged
+views of the ligand pocket focused on TUG-1375 (c, d). Amino acid numbering and
+Ballesteros–Weinstein numbering22 for FFA2 are indicated. e–g Mutagenesis ana-
+lysis of the TUG-1375-binding site using the TGFα shedding assay. The effect on the
+potency of TUG-1375 (e), propionate (f), and butyrate (g) was evaluated by pEC50
+values. The pEC50 values were normalized by that of WT with similar expression
+levels (ΔpEC50 values) (See also Supplementary Fig. 3a). NA represents parameters
+not available owing to a lack of ligand response. Bars and error bars represent the
+mean and SEM, respectively, of three independent experiments, each performed in
+duplicate. ** represents p < 0.01 with one-way ANOVA followed by Dunnett’s test for
+multiple comparison analysis with reference to WT. ns, not signiﬁcantly different
+between the groups. See also the Source Data ﬁle for additional statistics and exact
+p-values.
+Article
+https://doi.org/10.1038/s41467-025-57983-4
+Nature Communications|   (2025) 16:2809 
+3

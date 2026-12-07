@@ -1,0 +1,165 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 13,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p013.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b012 页眉 bbox 60.5—557.5、ro=0；b000—b005 的 x 均为 60.5—300.5（左栏，y 67.7—763.5），b006—b011 的 x 均为 324.5—564.5（右栏，y 68.5—763.5），ro=1—12 先左栏后右栏；b002 的 bbox (88.7,209.0,244.5,223.0) 落在 b001 的 bbox (72.5,205.0,241.7,228.5) 之内，二者为同一公式的叠置碎片；b003 的 bbox 284.6—300.5 贴在左栏右缘，是右对齐的公式编号位。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "左栏顶部为正文，紧接着是 eq 21 的公式区，被切成三段（b001 主体符号、b002 叠在其中的下标碎片、b003 右缘编号 (21)），公式文本不可转写。",
+   "b005 结尾 'better represents' 由右栏顶部 b006 'distances between metastable states...' 接续；b011 结尾 'with a single set of bandwidths,' 续到下一页。",
+   "右栏 b007 是独立小节标题 '5. DISCUSSION AND CONCLUSIONS'。",
+   "本页无表格；doc 的 tables.jsonl 只有 p001 一条记录。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "eq 21 — conditional FES F(Φ1, Φ2 | Φ3 ∈ S)",
+    "segments": [
+     "doc_618654a6094b:p013:b001",
+     "doc_618654a6094b:p013:b002",
+     "doc_618654a6094b:p013:b003"
+    ],
+    "defects": ["formula_not_transcribed", "text_extra_or_interleaved"],
+    "note": "公式被拆成符号流碎片（b001）、叠置的下标碎片（b002）与孤立的编号行 (21)（b003）；b001 文本为 '∫ / β / Φ Φ |Φ ∈ / = − / Φ / β / Φ / − / F / S / ( / , / ) / 1 log / d / e / S'，顺序不可还原。三段全部 hold/formula。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "formula_split_into_fragments",
+    "segments": [
+     "doc_618654a6094b:p013:b001",
+     "doc_618654a6094b:p013:b002",
+     "doc_618654a6094b:p013:b003"
+    ],
+    "finding": "eq 21 被切为三个 segment，且 b002 的 bbox 近乎完全落在 b001 之内，编号 (21) 另立一段；公式区段划分需重新合并。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_618654a6094b:p013:b012",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "期刊页眉 'The Journal of Physical Chemistry A / pubs.acs.org/JPCA / Article'，bbox 位于页顶 y=47.9—57.9、整页宽，非知识内容。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p013:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏正文：'Figure S12 in Supporting Information'、'300 K replica from the PT simulation'、'function of Φ1 and Φ2 conditioned on values of Φ3'、'Figure 13c' 逐字可读，无控制字符，末句 'We define the conditional FES as' 自然引入 b001 公式。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p013:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "text_extra_or_interleaved"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本 '∫ / β / Φ Φ |Φ ∈ / = − / Φ / β / Φ / − / F / S / ( / , / ) / 1 log / d / e / S' 是逐符号拆散的公式主体，算子与积分限顺序已乱，flags 标 fragmented_formula_table_or_figure，无法转写。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p013:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本只有 'F / 1 / 2 / 3 / 3 / ( / )' 的下标碎片，bbox 落在 b001 之内（88.7,209.0,244.5,223.0），是同一公式的下标层，文本层无法确定其在公式中的归属，hold。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p013:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "该段只有 '(21)'，bbox 284.6—300.5 右对齐于左栏右缘，是孤立的公式编号行，按规则一律 hold/formula。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p013:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "正文：'where F(Φ) is the FES obtained from the WT-MetaD simulation (aligned such that its minimum is at zero)'、'Figure 13c'、's1 to s10'、's5, s7, and s8'、'Giberti et al.53' 逐字可读，无控制字符；引文号 53 粘在作者名后，状态下标被拉平。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p013:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "左栏长段：'12 features in total'、'α = 2 to select landmarks'、'Figure 14b,c'、'separation between s9 and s10'、's5−s10' 均逐字出现，无控制字符；'weight- / tempered'、'WT- / MetaD' 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p013:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏顶部短段：以 'distances between metastable states for this system.' 接续 b005 的 'better represents'，后接 'reweighted feature pairwise probability distribution'，文本完整无控制字符。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p013:b007",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单行文本 '5. DISCUSSION AND CONCLUSIONS'，bbox 324.5—488.2、y 114.8—125.3，紧接 b006 之后，是小节标题，字符完整无缺陷。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p013:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "正文：'SNE methods.24−26,39'、'deep NN'、'iteratively improved.33,34,37' 等逐字可读，句子完整，无控制字符或符号丢失。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p013:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "正文含 '“garbage in, garbage out”'、'ref 40'、'maximum caliber principle'、'ref 103'、'feature selection methods104,105'；引文号 40/103/104/105 粘在词上已登记 caveat，无控制字符。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p013:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "inline_math_garbled"],
+   "table_ref": null,
+   "basis": "短段 'is that the user needs to select the bandwidths (i.e., the scale parameters ε) when using the Gaussian kernels. In t-SNE,25,26'；希腊字母 ε 逐字存在，无控制字符，句子完整。"
+  },
+  {
+   "segment_id": "doc_618654a6094b:p013:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "正文：'a parameter called perplexity'、'manifold.25,26'、'perplexity parameter.106'、'Larger perplexity values lead to a larger number of nearest neighbors' 逐字可读，无符号或数字丢失，末句续到下一页。"
+  }
+ ]
+}

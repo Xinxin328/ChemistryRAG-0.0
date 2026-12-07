@@ -1,0 +1,316 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" />
+  <meta name="readthedocs-addons-api-version" content="1"><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced topics &mdash; GPAW</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../_static/gpaw.css?v=36166303" />
+
+  
+    <link rel="shortcut icon" href="../_static/gpaw_favicon.ico"/>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=2688544c"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script>window.MathJax = {"tex": {"macros": {"br": "{\\mathbf r}", "bk": "{\\mathbf k}", "bG": "{\\mathbf G}"}}}</script>
+      <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <script src="../_static/js/versions.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Spin-orbit coupling and non-collinear calculations" href="soc/soc.html" />
+    <link rel="prev" title="Continuum Solvent Model (CSM)" href="extensions/solvation/solvation.html" /> 
+<script async type="text/javascript" src="/_/static/javascript/readthedocs-addons.js"></script><meta name="readthedocs-project-slug" content="gpaw" /><meta name="readthedocs-version-slug" content="latest" /><meta name="readthedocs-resolver-filename" content="/documentation/advanced.html" /><meta name="readthedocs-http-status" content="200" /></head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            GPAW
+          </a>
+              <div class="switch-menus">
+                <div class="version-switch"></div>
+                <div class="language-switch"></div>
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../algorithms.html">Features and algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../install.html">Installation</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="documentation.html">Documentation</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="basic_usage.html">Basic usage</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Advanced topics</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="soc/soc.html">Spin-orbit coupling and non-collinear calculations</a></li>
+<li class="toctree-l3"><a class="reference internal" href="poisson.html">Advanced Poisson solvers</a></li>
+<li class="toctree-l3"><a class="reference internal" href="extensions/solvation/solvation.html">Continuum Solvent Model (CSM)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="cdft/cdft.html">Constrained DFT (cDFT)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dscf/dscf.html">Delta Self-Consistent Field</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dcdft/dcdft.html">DeltaCodesDFT - Comparing Solid State DFT Codes, Basis Sets and Potentials</a></li>
+<li class="toctree-l3"><a class="reference internal" href="external.html">External potential</a></li>
+<li class="toctree-l3"><a class="reference internal" href="grids.html">Grids</a></li>
+<li class="toctree-l3"><a class="reference internal" href="hyperfine.html">Isotropic and anisotropic hyperfine coupling parameters</a></li>
+<li class="toctree-l3"><a class="reference internal" href="lcao/lcao.html">LCAO Mode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mom/mom.html">Maximum Overlap Method</a></li>
+<li class="toctree-l3"><a class="reference internal" href="do/do.html">Excited-State Calculations with Direct Optimization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="do/do_convergence.html">Troubleshooting Excited-State Calculations with Direct Optimization</a></li>
+<li class="toctree-l3"><a class="reference internal" href="do-gmf/do-gmf.html">Excited State Calculations with Direct Optimization and Generalized Mode Following</a></li>
+<li class="toctree-l3"><a class="reference internal" href="smearing.html">Occupation number smearing</a></li>
+<li class="toctree-l3"><a class="reference internal" href="ofdft/ofdft.html">Orbital-free Density Functional Theory (OFDFT)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="scissors/scissors.html">Scissors operator for LCAO mode</a></li>
+<li class="toctree-l3"><a class="reference internal" href="xc/xc.html">XC Functionals</a></li>
+<li class="toctree-l3"><a class="reference internal" href="custom_convergence.html">Custom convergence criteria</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pm/pm.html">Pipek-Mezey Wannier Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sic/sic.html">The Perdew-Zunger Self-Interaction Correction (PZ-SIC)</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="theory.html">Theory</a></li>
+<li class="toctree-l2"><a class="reference internal" href="core.html">Introduction to GPAW internals</a></li>
+<li class="toctree-l2"><a class="reference internal" href="log-file.html">Reading GPAW’s log-file</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cmdline.html">Command line interface</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpu.html">GPU</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpu.html#module-gpaw.gpu">The gpaw.gpu module</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpu.html#module-gpaw.gpu.cpupy">Fake cupy library</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpu.html#cupy-enabled-container-objects">CuPy enabled container objects</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpu.html#building-gpaw-with-magma-support">Building GPAW with MAGMA support</a></li>
+<li class="toctree-l2"><a class="reference internal" href="utilities/utilities.html">Utilities</a></li>
+<li class="toctree-l2"><a class="reference internal" href="utilities/utilities.html#module-gpaw.elf">Electron localization function (ELF)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reports_presentations_and_theses.html">Reports, presentations, and theses using gpaw</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorialsexercises/tutorialsexercises.html">Tutorials and exercises</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../setups/setups.html">Atomic PAW Setups</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../releasenotes.html">Release notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../gallery/gallery.html">Gallery</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ecosystem.html">GPAW ecosystem</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../contact.html">Contact</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../faq.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../devel/devel.html">Development</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../benchmarks/benchmarks.html">Perfomance index benchmarks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../summerschools/summerschools.html">Summer schools</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../workshops/workshops.html">Workshops</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../bugs.html">Bugs!</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../roadmap.html">Roadmap</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">GPAW</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div class=gpawtop>
+<a href=../genindex.html>index</a>
+| <a href=../py-modindex.html>modules</a>
+| <a href=https://gitlab.com/gpaw/gpaw>gitlab</a>
+
+| <a href="https://gitlab.com/gpaw/gpaw/blob/master/doc/documentation/advanced.rst">page source</a>
+
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="advanced-topics">
+<span id="advanced"></span><h1>Advanced topics<a class="headerlink" href="#advanced-topics" title="Link to this heading"></a></h1>
+<p>Here is a list of specific advanced topics and functionalities of the
+GPAW calculator:</p>
+<div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="soc/soc.html">Spin-orbit coupling and non-collinear calculations</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="soc/soc.html#spin-direction-constrained-dft">Spin-direction constrained DFT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="soc/soc.html#d-example">2D example</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="poisson.html">Advanced Poisson solvers</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="poisson.html#multipole-moment-corrections">Multipole moment corrections</a></li>
+<li class="toctree-l2"><a class="reference internal" href="poisson.html#adding-extra-vacuum-to-the-poisson-grid">Adding extra vacuum to the Poisson grid</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="extensions/solvation/solvation.html">Continuum Solvent Model (CSM)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="extensions/solvation/solvation.html#theoretical-background">Theoretical Background</a></li>
+<li class="toctree-l2"><a class="reference internal" href="extensions/solvation/solvation.html#example-ethanol-in-water">Example: Ethanol in Water</a></li>
+<li class="toctree-l2"><a class="reference internal" href="extensions/solvation/solvation.html#dipole-corrections">Dipole Corrections</a></li>
+<li class="toctree-l2"><a class="reference internal" href="extensions/solvation/solvation.html#legacy-gpaw">Legacy GPAW</a></li>
+<li class="toctree-l2"><a class="reference internal" href="extensions/solvation/solvation.html#docstrings">Docstrings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="extensions/solvation/solvation.html#references">References</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="cdft/cdft.html">Constrained DFT (cDFT)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="cdft/cdft.html#introduction">Introduction</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cdft/cdft.html#theoretical-background">Theoretical Background</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cdft/cdft.html#notes-on-using-cdft">Notes on using cDFT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cdft/cdft.html#constructing-diabatic-hamiltonians">Constructing diabatic Hamiltonians</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cdft/cdft.html#example-of-hole-transfer-in-he-2">Example of hole transfer in <span class="math notranslate nohighlight">\(He_2^+\)</span></a></li>
+<li class="toctree-l2"><a class="reference internal" href="cdft/cdft.html#references">References</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="dscf/dscf.html">Delta Self-Consistent Field</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="dscf/dscf.html#linear-expansion-delta-self-consistent-field">Linear expansion Delta Self-Consistent Field</a></li>
+<li class="toctree-l2"><a class="reference internal" href="dscf/dscf.html#simple-molecules">Simple molecules</a></li>
+<li class="toctree-l2"><a class="reference internal" href="dscf/dscf.html#exciting-an-adsorbate">Exciting an adsorbate</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="dcdft/dcdft.html">DeltaCodesDFT - Comparing Solid State DFT Codes, Basis Sets and Potentials</a></li>
+<li class="toctree-l1"><a class="reference internal" href="external.html">External potential</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="external.html#examples">Examples</a></li>
+<li class="toctree-l2"><a class="reference internal" href="external.html#several-potentials">Several potentials</a></li>
+<li class="toctree-l2"><a class="reference internal" href="external.html#your-own-potential">Your own potential</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="grids.html">Grids</a></li>
+<li class="toctree-l1"><a class="reference internal" href="hyperfine.html">Isotropic and anisotropic hyperfine coupling parameters</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="hyperfine.html#python-api-and-cli">Python API and CLI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperfine.html#g-factors">G-factors</a></li>
+<li class="toctree-l2"><a class="reference internal" href="hyperfine.html#hydrogen-21-cm-line">Hydrogen 21 cm line</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="lcao/lcao.html">LCAO Mode</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="lcao/lcao.html#introduction">Introduction</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lcao/lcao.html#basis-set-generation">Basis-set generation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lcao/lcao.html#running-a-calculation">Running a calculation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lcao/lcao.html#example">Example</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lcao/lcao.html#more-on-basis-sets">More on basis sets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lcao/lcao.html#ghost-atoms-and-basis-set-superposition-errors">Ghost atoms and basis set superposition errors</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lcao/lcao.html#notes-on-performance">Notes on performance</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lcao/lcao.html#advanced-basis-generation">Advanced basis generation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lcao/lcao.html#miscellaneous-remarks">Miscellaneous remarks</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lcao/lcao.html#local-orbitals">Local Orbitals</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lcao/lcao.html#augmented-basis-set-generation">Augmented Basis Set Generation</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="mom/mom.html">Maximum Overlap Method</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="mom/mom.html#maximizing-wavefunction-overlaps">Maximizing wavefunction overlaps</a></li>
+<li class="toctree-l2"><a class="reference internal" href="mom/mom.html#maximizing-subspace-projections">Maximizing subspace projections</a></li>
+<li class="toctree-l2"><a class="reference internal" href="mom/mom.html#how-to-use-mom">How to use MOM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="mom/mom.html#excitation-energy-rydberg-state-of-water">Excitation energy Rydberg state of water</a></li>
+<li class="toctree-l2"><a class="reference internal" href="mom/mom.html#geometry-relaxation-excited-state-of-carbon-monoxide">Geometry relaxation excited-state of carbon monoxide</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="do/do.html">Excited-State Calculations with Direct Optimization</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="do/do.html#charge-transfer-excited-state-of-n-phenylpyrrole">Charge transfer excited state of N-phenylpyrrole</a></li>
+<li class="toctree-l2"><a class="reference internal" href="do/do.html#excited-state-of-silicon-using-plane-wave">Excited state of silicon using plane wave</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="do/do_convergence.html">Troubleshooting Excited-State Calculations with Direct Optimization</a></li>
+<li class="toctree-l1"><a class="reference internal" href="do-gmf/do-gmf.html">Excited State Calculations with Direct Optimization and Generalized Mode Following</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="do-gmf/do-gmf.html#generalized-mode-following">Generalized mode following</a></li>
+<li class="toctree-l2"><a class="reference internal" href="do-gmf/do-gmf.html#implementation">Implementation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="do-gmf/do-gmf.html#how-to-use-do-gmf">How to use DO-GMF</a></li>
+<li class="toctree-l2"><a class="reference internal" href="do-gmf/do-gmf.html#estimating-the-saddle-point-order-of-the-target-excited-state">Estimating the saddle point order of the target excited state</a></li>
+<li class="toctree-l2"><a class="reference internal" href="do-gmf/do-gmf.html#example-i-doubly-excited-state-of-ethylene">Example I: Doubly excited state of ethylene</a></li>
+<li class="toctree-l2"><a class="reference internal" href="do-gmf/do-gmf.html#example-ii-charge-transfer-excited-state-of-n-phenylpyrrole">Example II: Charge transfer excited state of N-phenylpyrrole</a></li>
+<li class="toctree-l2"><a class="reference internal" href="do-gmf/do-gmf.html#example-iii-stability-analysis-and-breaking-instability-of-ground-state-dihydrogen">Example III: Stability analysis and breaking instability of ground state dihydrogen</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="smearing.html">Occupation number smearing</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="smearing.html#gpaw.occupations.create_occ_calc"><code class="docutils literal notranslate"><span class="pre">create_occ_calc()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="smearing.html#gpaw.occupations.fermi_dirac"><code class="docutils literal notranslate"><span class="pre">fermi_dirac()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="smearing.html#gpaw.occupations.marzari_vanderbilt"><code class="docutils literal notranslate"><span class="pre">marzari_vanderbilt()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="smearing.html#gpaw.occupations.methfessel_paxton"><code class="docutils literal notranslate"><span class="pre">methfessel_paxton()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="smearing.html#gpaw.occupations.OccupationNumberCalculator"><code class="docutils literal notranslate"><span class="pre">OccupationNumberCalculator</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="smearing.html#gpaw.occupations.FixedOccupationNumbers"><code class="docutils literal notranslate"><span class="pre">FixedOccupationNumbers</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="smearing.html#gpaw.occupations.ParallelLayout"><code class="docutils literal notranslate"><span class="pre">ParallelLayout</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="smearing.html#gpaw.occupations.occupation_numbers"><code class="docutils literal notranslate"><span class="pre">occupation_numbers()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="smearing.html#module-gpaw.tetrahedron">Tetrahedron method</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="ofdft/ofdft.html">Orbital-free Density Functional Theory (OFDFT)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="ofdft/ofdft.html#theoretical-introduction">Theoretical introduction</a></li>
+<li class="toctree-l2"><a class="reference internal" href="ofdft/ofdft.html#running-the-ofdft-gpaw-module">Running the OFDFT GPAW module</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="scissors/scissors.html">Scissors operator for LCAO mode</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="scissors/scissors.html#gpaw.lcao.scissors.non_self_consistent_scissors_shift"><code class="docutils literal notranslate"><span class="pre">non_self_consistent_scissors_shift()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="scissors/scissors.html#ws2-layer-on-top-of-mos2-layer">WS2 layer on top of MoS2 layer</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="xc/xc.html">XC Functionals</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="xc/functionals.html">Exchange and correlation functionals</a></li>
+<li class="toctree-l2"><a class="reference internal" href="xc/exx.html">Exact exchange</a></li>
+<li class="toctree-l2"><a class="reference internal" href="xc/range_separated_functionals.html">Range separated functionals (RSF)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="xc/rpa.html">RPA correlation energy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="xc/tpss.html">TPSS notes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="xc/vdw.html">vdW-DF and BEEF-vdW</a></li>
+<li class="toctree-l2"><a class="reference internal" href="xc/libvdwxc.html">libvdwxc</a></li>
+<li class="toctree-l2"><a class="reference internal" href="xc/vdwcorrection.html">van der Waals correction</a></li>
+<li class="toctree-l2"><a class="reference internal" href="xc/qna.html">Quasi-non-local exchange correlation approximation</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="custom_convergence.html">Custom convergence criteria</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="custom_convergence.html#additional-convergence-keywords">Additional convergence keywords</a></li>
+<li class="toctree-l2"><a class="reference internal" href="custom_convergence.html#changing-criteria-behavior">Changing criteria behavior</a></li>
+<li class="toctree-l2"><a class="reference internal" href="custom_convergence.html#converging-forces">Converging forces</a></li>
+<li class="toctree-l2"><a class="reference internal" href="custom_convergence.html#example-fixed-iterations">Example: fixed iterations</a></li>
+<li class="toctree-l2"><a class="reference internal" href="custom_convergence.html#writing-your-own-criteria">Writing your own criteria</a></li>
+<li class="toctree-l2"><a class="reference internal" href="custom_convergence.html#built-in-criteria">Built-in criteria</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="pm/pm.html">Pipek-Mezey Wannier Functions</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="pm/pm.html#introduction">Introduction</a></li>
+<li class="toctree-l2"><a class="reference internal" href="pm/pm.html#theoretical-background">Theoretical Background</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="sic/sic.html">The Perdew-Zunger Self-Interaction Correction (PZ-SIC)</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="sic/sic.html#example">Example</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sic/sic.html#references">References</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="extensions/solvation/solvation.html" class="btn btn-neutral float-left" title="Continuum Solvent Model (CSM)" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="soc/soc.html" class="btn btn-neutral float-right" title="Spin-orbit coupling and non-collinear calculations" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, GPAW developers.
+      <span class="lastupdated">Last updated on Wed, 02 Dec 2026 08:23:18.
+      </span></p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

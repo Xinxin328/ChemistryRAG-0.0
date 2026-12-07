@@ -1,0 +1,506 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/periodic_dft_aimd/10.1021_acs.jpcc.2c03854",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "doc": 5,
+  "dataset": 665,
+  "other": 184,
+  "output": 464,
+  "paper_input": 464,
+  "figure_data": 19,
+  "code": 22,
+  "script": 12
+ },
+ "files_checked": 1127,
+ "software_repos": [
+  "data/10.24435_materialscloud_a9-4n/ShiftML2.zip!/ShiftML2",
+  "data/10.5281_zenodo.7097427/ShiftML2.zip!/ShiftML2"
+ ],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Flufenamic_acid.relax.scf.in",
+   "kind": "paper_input",
+   "size": 4332,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Penicillin.relax.nmr.in",
+   "kind": "paper_input",
+   "size": 128
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Furosemide.relax.scf.in",
+   "kind": "paper_input",
+   "size": 4669,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Indomethacin-nicotinamide.relax.scf.in",
+   "kind": "paper_input",
+   "size": 7554,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Phenylphosphonic_acid.relax.scf.in",
+   "kind": "paper_input",
+   "size": 4779,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Flutamide.relax.nmr.in",
+   "kind": "paper_input",
+   "size": 127
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Flutamide.relax.scf.in",
+   "kind": "paper_input",
+   "size": 4354,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Phenylphosphonic_acid.relax.nmr.in",
+   "kind": "paper_input",
+   "size": 139
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Furosemide.relax.nmr.in",
+   "kind": "paper_input",
+   "size": 128
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Indomethacin-nicotinamide.relax.nmr.in",
+   "kind": "paper_input",
+   "size": 153
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Flufenamic_acid.relax.nmr.in",
+   "kind": "paper_input",
+   "size": 133
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Penicillin.relax.scf.in",
+   "kind": "paper_input",
+   "size": 5692,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/AZD8329.vc-md_frame_3900.scf.in",
+   "kind": "paper_input",
+   "size": 4445,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/AZD8329.vc-md_frame_3800.scf.in",
+   "kind": "paper_input",
+   "size": 4450,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/AZD8329.vc-md_frame_2000.nmr.in",
+   "kind": "paper_input",
+   "size": 136
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/AZD8329.vc-md_frame_2100.nmr.in",
+   "kind": "paper_input",
+   "size": 136
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/AZD8329.vc-md_frame_200.scf.in",
+   "kind": "paper_input",
+   "size": 4441,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/AZD8329.vc-md_frame_300.scf.in",
+   "kind": "paper_input",
+   "size": 4438,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/Cocaine.vc-md_frame_3400.scf.in",
+   "kind": "paper_input",
+   "size": 3269,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/Cocaine.vc-md_frame_3500.scf.in",
+   "kind": "paper_input",
+   "size": 3270,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/Cocaine.vc-md_frame_4300.scf.in",
+   "kind": "paper_input",
+   "size": 3274,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/Cocaine.vc-md_frame_4200.scf.in",
+   "kind": "paper_input",
+   "size": 3272,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/Cocaine.vc-md_frame_1300.nmr.in",
+   "kind": "paper_input",
+   "size": 136
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/Cocaine.vc-md_frame_1200.nmr.in",
+   "kind": "paper_input",
+   "size": 136
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip!/relax_vs_md/AZD8329.vc-md_frame_800.scf.in",
+   "kind": "paper_input",
+   "size": 4440,
+   "info": {
+    "code": "QE"
+   }
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.24435_materialscloud_71-21/all_crystals.xyz",
+   "kind": "dataset",
+   "size": 20421031,
+   "info": {
+    "atoms_first": 26,
+    "energy": true,
+    "forces": false,
+    "frames": "2707 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_71-21/all_relaxed_molecules.xyz",
+   "kind": "dataset",
+   "size": 4495147,
+   "info": {
+    "atoms_first": 26,
+    "energy": true,
+    "forces": false,
+    "frames": "3242 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_71-21/all_relaxed_molecules_tagged.xyz",
+   "kind": "dataset",
+   "size": 5089585,
+   "info": {
+    "atoms_first": 26,
+    "energy": true,
+    "forces": false,
+    "frames": "3242 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Indomethacin-nicotinamide.relax.nmr.out",
+   "kind": "output",
+   "size": 420515
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Flufenamic_acid.relax.scf.out",
+   "kind": "output",
+   "size": 30013
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Penicillin.relax.nmr.cif",
+   "kind": "dataset",
+   "size": 9658
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Flufenamic_acid.relax.nmr.cif",
+   "kind": "dataset",
+   "size": 7207
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Dimethylimidazole.xyz",
+   "kind": "dataset",
+   "size": 6220,
+   "info": {
+    "atoms_first": 120,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Penicillin.relax.scf.out",
+   "kind": "output",
+   "size": 41481
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Flutamide.relax.nmr.out",
+   "kind": "output",
+   "size": 230814
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Furosemide.relax.nmr.out",
+   "kind": "output",
+   "size": 246087
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Uracil.cif",
+   "kind": "dataset",
+   "size": 3424
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Phenylphosphonic_acid.relax.scf.out",
+   "kind": "output",
+   "size": 32264
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/Furosemide.relax.nmr.xyz",
+   "kind": "dataset",
+   "size": 9276,
+   "info": {
+    "atoms_first": 128,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip!/Experimental_benchmark_nmr/AZD8329.cif",
+   "kind": "dataset",
+   "size": 8075
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.24435_materialscloud_71-21/README.md",
+   1625
+  ],
+  [
+   "data/10.24435_materialscloud_71-21/all_crystals.xyz",
+   20421031
+  ],
+  [
+   "data/10.24435_materialscloud_71-21/all_relaxed_molecules.xyz",
+   4495147
+  ],
+  [
+   "data/10.24435_materialscloud_71-21/all_relaxed_molecules_tagged.xyz",
+   5089585
+  ],
+  [
+   "data/10.24435_materialscloud_71-21/chemiscopes.zip",
+   213807150
+  ],
+  [
+   "data/10.24435_materialscloud_71-21/files_description.md",
+   578
+  ],
+  [
+   "data/10.24435_materialscloud_71-21/pseudo.zip",
+   1513722
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/Experimental_benchmark_nmr.zip",
+   472732
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/README.txt",
+   1274
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML2.zip",
+   56634
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_poly.zip",
+   550092
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_v2_model_C.pk",
+   3552070952
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_v2_model_Ca.pk",
+   26497099
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_v2_model_Cl.pk",
+   989833481
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_v2_model_F.pk",
+   1565464921
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_v2_model_H.pk",
+   3758893985
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_v2_model_K.pk",
+   46686067
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_v2_model_Mg.pk",
+   12002530
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_v2_model_N.pk",
+   3670667122
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_v2_model_Na.pk",
+   54211646
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_v2_model_O.pk",
+   3777679999
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_v2_model_P.pk",
+   380021978
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/ShiftML_v2_model_S.pk",
+   1104021149
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/files_description.md",
+   1693
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/final_training_test_sets.zip",
+   120941801
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/initial_training_test_sets.zip",
+   40844081
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/relax_vs_md.zip",
+   6578532
+  ],
+  [
+   "data/10.24435_materialscloud_a9-4n/training_scripts.zip",
+   2888914
+  ],
+  [
+   "data/10.5281_zenodo.7097427/Experimental_benchmark_nmr.zip",
+   472732
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML2.zip",
+   56634
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_poly.zip",
+   550092
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_v2_model_C.pk",
+   3552070952
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_v2_model_Ca.pk",
+   26497099
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_v2_model_Cl.pk",
+   989833481
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_v2_model_F.pk",
+   1565464921
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_v2_model_H.pk",
+   3758893985
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_v2_model_K.pk",
+   46686067
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_v2_model_Mg.pk",
+   12002530
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_v2_model_N.pk",
+   3670667122
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_v2_model_Na.pk",
+   54211646
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_v2_model_O.pk",
+   3777679999
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_v2_model_P.pk",
+   380021978
+  ],
+  [
+   "data/10.5281_zenodo.7097427/ShiftML_v2_model_S.pk",
+   1104021149
+  ],
+  [
+   "data/10.5281_zenodo.7097427/final_training_test_sets.zip",
+   120941801
+  ],
+  [
+   "data/10.5281_zenodo.7097427/initial_training_test_sets.zip",
+   40844081
+  ],
+  [
+   "data/10.5281_zenodo.7097427/relax_vs_md.zip",
+   6578532
+  ],
+  [
+   "data/10.5281_zenodo.7097427/training_scripts.zip",
+   2886081
+  ],
+  [
+   "meta.json",
+   1605
+  ],
+  [
+   "paper.pdf",
+   5027930
+  ],
+  [
+   "si/jp2c03854_si_001.pdf",
+   3660355
+  ]
+ ]
+}

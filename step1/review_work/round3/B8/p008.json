@@ -1,0 +1,45 @@
+{
+ "page": {
+  "doc_id": "doc_a3ea5a9695dd",
+  "pdf_page": 8,
+  "image": "step1/pilot_v3/review_images/doc_a3ea5a9695dd-p008.png",
+  "printed_page": 8,
+  "layout": "two_column",
+  "visual_anchor": "Page filled only in its upper ~55%: references 52-60 then bold 'Acknowledgements' and 'Author contributions' in the left column; 'Competing interests', 'Additional information' and a CC BY license badge beside 'Open Access' in the right column; lower half blank",
+  "reading_order_ok": true,
+  "page_findings": [
+   "End-matter page: references 52-60, acknowledgements, author contributions (split across columns b002/b003), competing interests, SI pointer, reprint/peer-review/publisher notes, CC BY 4.0 license, copyright line. All excluded.",
+   "License printed: Creative Commons Attribution 4.0 International (http://creativecommons.org/licenses/by/4.0/), recorded in license_statements.",
+   "Supplementary information pointer https://doi.org/10.1038/s41467-020-14828-6 recorded as supplement resource pointer (segment excluded as publisher boilerplate, not a Data/Code availability statement).",
+   "Funding/project identifiers in acknowledgements (CSCS project s765, ERC grant 666983 MaGic, NCCR MARVEL) are back matter, not indexed."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p008-01.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [
+   {"text": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License ... To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.", "segment_id": "doc_a3ea5a9695dd:p008:b010"},
+   {"text": "© The Author(s) 2020", "segment_id": "doc_a3ea5a9695dd:p008:b011"}
+  ],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "https://doi.org/10.1038/s41467-020-14828-6 (Supplementary information is available for this paper at)", "segment_id": "doc_a3ea5a9695dd:p008:b005"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_a3ea5a9695dd:p008:b000", "decision": "excluded", "content_kind": "references", "defects": [], "caveats": [], "table_ref": null, "basis": "Bibliography entries 52-60 (Ongari ... Willems) at top of left column."},
+  {"segment_id": "doc_a3ea5a9695dd:p008:b001", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Acknowledgements heading and funding/thanks text (CSCS s765, ERC 666983, NCCR MARVEL); back matter."},
+  {"segment_id": "doc_a3ea5a9695dd:p008:b002", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Author contributions heading and first lines (left column); back matter, continues in b003."},
+  {"segment_id": "doc_a3ea5a9695dd:p008:b003", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Continuation of Author contributions at top of right column (who did synthesis, ICP-MS, DFT, Monte Carlo, kinetics); back matter."},
+  {"segment_id": "doc_a3ea5a9695dd:p008:b004", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Competing interests statement 'The authors declare no competing interests.'; back matter."},
+  {"segment_id": "doc_a3ea5a9695dd:p008:b005", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "'Additional information' publisher block pointing to Supplementary information at https://doi.org/10.1038/s41467-020-14828-6 (matches crop); pointer recorded in resource_pointers."},
+  {"segment_id": "doc_a3ea5a9695dd:p008:b006", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Correspondence line 'addressed to M.R.'; back matter."},
+  {"segment_id": "doc_a3ea5a9695dd:p008:b007", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Reprints and permission boilerplate (http://www.nature.com/reprints)."},
+  {"segment_id": "doc_a3ea5a9695dd:p008:b008", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Journal peer review information boilerplate."},
+  {"segment_id": "doc_a3ea5a9695dd:p008:b009", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Publisher's note (Springer Nature neutrality) boilerplate."},
+  {"segment_id": "doc_a3ea5a9695dd:p008:b010", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Open Access CC BY 4.0 license text, matches crop incl. http://creativecommons.org/licenses/by/4.0/; recorded in license_statements."},
+  {"segment_id": "doc_a3ea5a9695dd:p008:b011", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "Copyright line '© The Author(s) 2020'; recorded in license_statements."}
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "page": {
+  "doc_id": "doc_2cfa1cc47f52",
+  "pdf_page": 2,
+  "image": "step1/corpus_v1/review_images/doc_2cfa1cc47f52-p002.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 fills the whole left column (x 39.7-294.9, y 45.6-742.7, ro=0); b001-b008 stack in the right column (x 306.1-561.4); equation blocks sit indented inside the right column, b003 at x 368.6-561.3 (ro=3), and b005 (x 377.1-459.6) / b007 (x 461.0-561.3) flank the lone subscript b006 (x 452.1-454.6, y 688.0-693.7) at the same baseline y 668-692.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 is a single very large left-column block (y 45.6-742.7) that merges about six paragraphs; the text runs continuously without duplications or interleaving.",
+   "Equation (1) (b003) and the force expression (2) (split over b005, b006, b007) carry control characters <0x02>-<0x04> where the operators sit; all four are held.",
+   "b002 merges the section heading 'Results' and the subsection heading 'Perturbed Neural Network Potential (PNNP)' with the first paragraph of the new section; treated as body_text.",
+   "Some justification-stretched lines are emitted one word per line ('models / has / been / published / to / predict / dipole / moments', 'electric / fields / and / discuss'), recorded as a spacing caveat.",
+   "The right column breaks mid-sentence at the page foot ('...which can be written in terms of the'), continuing to p003.",
+   "b004 mixes prose with inline formulas whose parentheses are replaced by ð and Þ; the mapping is unambiguous and both occurrences of '−E ⋅M(rN)' keep the minus and dot."
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "eq. (1)",
+    "segments": [
+     "doc_2cfa1cc47f52:p002:b003"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Perturbed Hamiltonian expression; the text carries <0x02> and <0x03> in place of two operators, so the equation cannot be transcribed from the text layer."
+   },
+   {
+    "label": "eq. (2)",
+    "segments": [
+     "doc_2cfa1cc47f52:p002:b005",
+     "doc_2cfa1cc47f52:p002:b006",
+     "doc_2cfa1cc47f52:p002:b007"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Force expression split into a left part with <0x02> and a summation sign, a bare 'ζ' subscript, and the right part; not transcribable."
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "formula_segmentation",
+    "segments": [
+     "doc_2cfa1cc47f52:p002:b003",
+     "doc_2cfa1cc47f52:p002:b005",
+     "doc_2cfa1cc47f52:p002:b006",
+     "doc_2cfa1cc47f52:p002:b007"
+    ],
+    "finding": "Equations (1) and (2) are fragmented into small blocks with control-character glyphs standing in for the operators; re-extraction is needed before any formula text can enter the index."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2cfa1cc47f52:p002:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Full left-column text; the field values '10−10 to 10−3 V Å−1', '5 × 10−3 V Å−1', '0.1 V Å−1' and '1 V Å−110,11' appear with minus signs, exponents and the × sign intact in the text, and the citation digits are welded to the preceding words ('water8,9', 'force fields13–15'). One justified line is emitted as separate one-word lines ('models / has / been / published'), but no words are lost."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "Right-column prose from 'interaction with the field during MD simulation...' to '...ways to overcome them'; citation markers are merged into the preceding words ('zero field45', 'polarization46') and 'pre- cisely' / 'intro- duced' retain line-end hyphens with both halves present."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Block begins with the headings 'Results' and 'Perturbed Neural Network Potential (PNNP)' followed by the opening paragraph, ending at '...truncated at first order in the field13,15,20,45' where it hands over to equation (1); the heading words and the body sentence are both complete, no symbol at risk."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p002:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Equation (1) line: text is 'HEðrN, pNÞ = H0ðrN, pNÞ <0x02> E <0x03> MðrNÞ , (1)'. The two control characters stand where the operators sit and their identity is unreadable in the text layer; the equation is not transcribed."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p002:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "glyph_map:ð=(,Þ=)",
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "Explanatory paragraph after eq. (1); with the ð/Þ mapping applied the inline expressions read 'H0(rN, pN) = Ekin(pN) + Epot(rN)' and '−E ⋅M(rN)', and both the U+2212 minus and the ⋅ dot appear verbatim in the text; superscripts N and i are flattened onto the preceding letter, which is unambiguous here."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p002:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Left part of equation (2): 'Fiξ = <0x02> ∂EpotðrNÞ ∂riξ + X'. The <0x02> replaces an operator and 'X' is the summation sign; the fragment cannot be transcribed."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p002:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bare 'ζ' in a 2.5 pt-wide box (x 452.1-454.6, y 688.0-693.7) sitting under the summation of equation (2); a detached formula fragment with no standalone transcribable content."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p002:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Right part of equation (2): '∂Mζ ∂riξ Eζ , (2)'. It is the remainder of the force expression after the summation and is not transcribable as text."
+  },
+  {
+   "segment_id": "doc_2cfa1cc47f52:p002:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Right-column paragraph 'where ζ = x, y, z and ξ = x, y, z represent the three Cartesian coordi- nates...' with 'coordi- nates' kept as a line-end hyphen with both halves present; it ends at the page foot mid-sentence and continues on p003."
+  }
+ ]
+}

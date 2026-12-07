@@ -1,0 +1,141 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 12,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p012.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏只有两块：b000 (x 39.7–294.9, y 49.1–217.9, ro=0) 与 b001 (x 39.7–294.9, y 230.6–742.7, ro=1)；右栏为 b002–b007，bbox x 306.1–561.4、ro 2–7，自上而下 y 48.5→742.5。左栏 b001 的 bbox 高度（512 pt）远大于右栏任何一块（最长 b006 约 214 pt），说明左栏是一个被拉长的单块正文。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 接 p011 b010 的断句（“and 5000 steps of conjugate gradient minimization”）。",
+   "同一物理量在 b000 写作 “50 kcal mol−1 Å−2” 与 “5 kcal mol-1Å-2” 两种形式（后者为 ASCII 连字符且缺空格），负号仍在、只指数标记被压平，文本层无法判定是否属排版差异，未计缺陷。",
+   "b001 的 “CP2K v9.041,42” 版本号与引文上标粘连（无法确定版本号到哪一位为止），b003 的 “PDB2PQR v. 3.6.194”、“LigPlot+ v.2.297” 同理，这三处版本号未登记。",
+   "b002 末尾的 Zenodo 链接被换行拆成 “https://doi. / org/10.5281/zenodo.14536694”。",
+   "b004 是 b003 末句的续文（“… LigPlot+ v.2.297 and PyMOL v. 2.5.4 (Schrödinger) were used to analyze hydrogen bonds.”），被拆成逐词多行；flags 标为 fragmented_formula_table_or_figure 但内容完整。",
+   "b005 “Reporting summary” 及所附说明是出版方说明，按 back_matter 排除。",
+   "b006 数据可用性列出 27 个 X-ray 结构名与 27 个 PDB 号（6YWF…8R43），另有中子结构的 9G98、9G99，数量一一对应；但结构名 “PsAlg7C-H110N” 与 p010 方法中的 “PsAlg7C-H124N” 不一致，同段还有 “tertaM” 拼写异常，文本层无法判定何者正确。",
+   "b007 参考文献从右栏底部开始（条目 1–3）。",
+   "本页没有印出页码，没有独立公式块，也没有表格；该文档的 tables.jsonl 为空。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "naming_inconsistency",
+    "segments": [
+     "doc_315048085506:p012:b006"
+    ],
+    "finding": "数据可用性块写作 “PsAlg7C-H110N”（含 -hexaM/-pentaM/-tertaM/-triM 变体），而 p010 b000 的 Methods 写作 “PsAlg7C-H124N”；两处至少一处有误，文本层无法判定，未改动原文。"
+   }
+  ],
+  "software_versions": [
+   {"software": "PyMOL", "version": "2.5.4", "segment_id": "doc_315048085506:p012:b003", "quote": "PyMOL v. 2.5.4"},
+   {"software": "APBS", "version": "3.4.1", "segment_id": "doc_315048085506:p012:b003", "quote": "APBS v. 3.4.1"}
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "data", "pointer": "https://doi.org/10.5281/zenodo.14536694", "segment_id": "doc_315048085506:p012:b002"},
+   {"kind": "code", "pointer": "https://server.poissonboltzmann.org/", "segment_id": "doc_315048085506:p012:b003"},
+   {"kind": "data", "pointer": "RCSB PDB 6YWF, 7P25, 7ORY, 7P90, 7OOF, 7PBF, 7NL3, 7NCZ, 7NPP, 7NY3, 7O6H, 7NM6, 8C3X, 8PC8, 8PC3, 8PCX, 8PED, 8PDT, 8C0M, 8BJO, 8BXZ, 8P6O, 8RBI, 8QMJ, 8QIZ, 8QLI, 8R43, 9G98, 9G99", "segment_id": "doc_315048085506:p012:b006"}
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p012:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "ligature_or_spacing",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "左栏首块（y 49.1–217.9），文本逐字含 “5000 steps of conjugate gradient minimization”、“15,000 steps of steepest descend and conjugate gradients (7500 each)”、“308 K”、“1.0 ps”、“50 kcal mol−1 Å−2”（− 与 Å 均在）、“5 kcal mol-1Å-2”、“1000 ps”、“250 ns”、“50 ns”、“200 ns”、“SHAKE algorithm87”、“2 fs”、“Supplementary fig. 15”；“allbonds” 为词间距粘连（ligature_or_spacing），两处 kcal mol 指数写法不同但负号都在、只压平了上标；行尾连字符（Subse-/quently）为换行连字符。"
+  },
+  {
+   "segment_id": "doc_315048085506:p012:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "左栏长块（y 230.6–742.7），文本逐字含 “QM/MM MD simulations of the β-elimination reaction”、“112 atoms”、“+1 and −1 subsites”、“+2 and −2 subsites”（负号 − 均在）、“17.63 × 17.68 × 23.39 Å3”、“CP2K v9.041,42”、“330 Ry”、“7 ps”、“10 fs”、“0.5 fs”、“50 fs”、“30 kcal mol−1”、“nTS = 50”、“nR = 2000, nP = 2000”、“VMD91”、“PLUMED92”、“Matplotlib93”；Å3 的 3 为上标压平，行尾 “force-/field”、“resi-/dues”、“char-/ges” 为换行连字符。"
+  },
+  {
+   "segment_id": "doc_315048085506:p012:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "ligature_or_spacing",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏首块（y 48.5–228.6），文本逐字含 “QM/MM conformational analysis of the sugar at the +1 subsite”、“ManAC7 substrate”、“60 MD steps (30 fs)”、“0.05 Å”、“0.03 Å”、“0.4 kcal/mol”、“0.1 kcal/mol”、“6789 Gaussians”、“203.65 ps”、Zenodo 链接；qx/qy/qz 下标压平，DOI 被换行拆成两段（“https://doi.” + “org/10.5281/zenodo.14536694”），拆开后可无歧义复原。"
+  },
+  {
+   "segment_id": "doc_315048085506:p012:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏第二块（y 241.4–335.7），文本逐字含 “Structural alignments were obtained using PyMOL v. 2.5.4”、“https://server.poissonboltzmann.org/”、“APBS v. 3.4.1 and PDB2PQR v. 3.6.194”、“color_h.py script”、“Eisenberg hydrophobicity scale95”、“ProBiS H2O”、“LigPlot+ v.2.297”；版本号与引文号 94/96/97 粘连处（v. 3.6.194、v.2.297）无法确定版本号边界，未登记这两个版本；行尾 “Schrö-/dinger” 为换行连字符。"
+  },
+  {
+   "segment_id": "doc_315048085506:p012:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "右栏短块（y 338.2–357.1），文本为 “and PyMOL v. 2.5.4 (Schrödinger) were used to analyze hydrogen bonds.”，每词被拆成单独一行（ligature_or_spacing）；它是 b003 末句 “LigPlot+ v.2.297” 的续文，词序与句意完整。"
+  },
+  {
+   "segment_id": "doc_315048085506:p012:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 “Reporting summary / Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article.”，属出版方说明，不含知识内容，按 back_matter 排除。"
+  },
+  {
+   "segment_id": "doc_315048085506:p012:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "数据可用性声明，属知识内容；文本逐字给出 27 个结构名与 27 个 PDB 号（起于 “6YWF, 7P25, 7ORY …” 止于 “… 8QLI and 8R43, respectively”），另列 “9G98 and 9G99” 对应两个中子结构，数量与 “respectively” 吻合；Zenodo 链接与 “Source data are provided with this paper.” 均在。结构名列表被拆成逐词多行（ligature_or_spacing），行尾 “PsAlg7A- / Y223F-hexaM”、“PsAlg7C- / H110N-pentaM” 这类断行是名称本身的连字符被换行切开。"
+  },
+  {
+   "segment_id": "doc_315048085506:p012:b007",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "块首为 “References”，随后是编号 1–3 的文献条目（Aarstad、Kloareg、Ertesvåg），属参考文献列表，按 references 排除；条目文本本身可读（如 “Biomacromolecules 13, 106–116 (2012)”）。"
+  }
+ ]
+}

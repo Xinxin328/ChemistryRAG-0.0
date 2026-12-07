@@ -1,0 +1,210 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 12,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p012.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "两栏：左栏 b000-b011 的 bbox x=39.7-294.9、ro=0-11；右栏 b012-b015 的 bbox x=306.1-561.4、ro=12-15。公式 (3) 的碎片 b003(x=179.8-294.8)、b001(x=107.1-144.8)、b002(x=130.2-212.6) 同处 y≈85-113 的水平带；公式 (5) 的 b009(x=182.7-294.8) 与 b008(x=119.9-208.0) 同处 y≈502-530。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "公式 (3) 由 b001 'Ka = / Z rmax'、b002 'rmin / 4πr2 exp …'、b003 '… dr / ð3Þ' 三块组成，ro 顺序(b003→b001→b002)与横向 x 位置不一致，块内顺序异常。",
+   "公式 (4) b005 与公式 (5) b008/b009 均含控制字符（<0x01>/<0x03>/<0x04>/<0x05>/<0x06>），无法转写。",
+   "b011 末句 'equilibrated for 10 ns with a 2 fs time step using the' 由右栏顶部 b012 'Berendsen thermostat...' 接续。",
+   "软件版本号尾数疑为引文号粘连：'GROMACS 2021.569'(b014)、'ColabFold v1.5.293'(b013)、'DSSP84' 同型，69/93 是 Gromacs 与 ColabFold 的引文号；按解析文本原样记录，未改文本。",
+   "同一页 'Parinello-Rahman'(b012) 与 'Parrinello-Rahman'(b014) 两种拼写并存，属原文或解析不一致。",
+   "本页无表格，tables.jsonl 为空文件。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "(3)",
+    "segments": ["doc_0b7f41f5a422:p012:b001", "doc_0b7f41f5a422:p012:b002", "doc_0b7f41f5a422:p012:b003"],
+    "defects": ["math_glyph_unresolved", "text_extra_or_interleaved"],
+    "note": "Ka 的积分表达式被拆成三块：'Ka = / Z rmax'、'rmin / 4πr2 exp <0x01>ΔGðr） / RT'、'<0x03> / <0x04> / dr / ð3Þ'；含控制字符，且块顺序与横向位置不符。"
+   },
+   {
+    "label": "(4)",
+    "segments": ["doc_0b7f41f5a422:p012:b005"],
+    "defects": ["math_glyph_unresolved"],
+    "note": "'ΔG0 = <0x01> RT ln KaC0 / <0x05> / <0x06> / ð4Þ'，三个控制字符代替符号，无法转写。"
+   },
+   {
+    "label": "(5)",
+    "segments": ["doc_0b7f41f5a422:p012:b008", "doc_0b7f41f5a422:p012:b009"],
+    "defects": ["math_glyph_unresolved"],
+    "note": "'ΔGCHEX<0x01>W = RT ln ρCHEX / ρW' 与碎片 '<0x03> / <0x04> / ð5Þ'，含控制字符，无法转写。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "formula_not_flagged",
+    "segments": ["doc_0b7f41f5a422:p012:b001", "doc_0b7f41f5a422:p012:b005", "doc_0b7f41f5a422:p012:b008"],
+    "finding": "公式 (3)(4)(5) 的多块被标为 body_candidate，仅部分带 unmapped_glyph_or_control，应整体改标为公式段。"
+   },
+   {
+    "kind": "superscript_citation_merged",
+    "segments": ["doc_0b7f41f5a422:p012:b013", "doc_0b7f41f5a422:p012:b014"],
+    "finding": "'ColabFold v1.5.293' 与 'GROMACS 2021.569' 的尾数 93/69 与同页引文号同型，疑为版本号与引文上标粘连，需回原文确认后再定版本号。"
+   }
+  ],
+  "software_versions": [
+   {
+    "software": "GROMACS",
+    "version": "2021.569",
+    "segment_id": "doc_0b7f41f5a422:p012:b014",
+    "quote": "performed with GROMACS 2021.569"
+   },
+   {
+    "software": "ColabFold",
+    "version": "v1.5.293",
+    "segment_id": "doc_0b7f41f5a422:p012:b013",
+    "quote": "using ColabFold v1.5.293"
+   }
+  ],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "接 p011 b013 的公式 (2) 符号说明：'distance, R is the gas constant, and T is the temperature. The second term is an entropic correction.'，并引出 'association constant, Ka'，文本完整无缺字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "table_ref": null,
+   "basis": "公式 (3) 的积分尾部碎片 '<0x03> / <0x04> / dr / ð3Þ'，含两个控制字符与 ð 括号字形，符号不可读。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "table_ref": null,
+   "basis": "公式 (3) 左端 'Ka = / Z rmax'，积分号与上下限碎片，属公式一部分，不转写。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "table_ref": null,
+   "basis": "公式 (3) 被积函数 'rmin / 4πr2 exp <0x01>ΔGðr） / RT'，含控制字符 <0x01>，指数符号与括号字形不可读。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (3) 的符号说明：'where rmin and rmax define the boundaries of the bound state ... encompass the first negative free-energy well of ΔG(r) as shown in Supplementary Fig. 10.'，'first negative' 等文字完整，无缺字。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "table_ref": null,
+   "basis": "公式 (4) 'ΔG0 = <0x01> RT ln KaC0 / <0x05> / <0x06> / ð4Þ'，含三个控制字符与控制字形，无法转写。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "逐字含 'C0 is a standard concentration of (1/1.66) nm−3'、'C0 = 1 M'、'Ka-values of 0.4 M−1 for Phe-Phe'、'0.6 M−1 for Phe-Tyr'、'0.31 M−1 for Lys-Asp'、'0.37 M−1 for Arg-Asp'，负指数符号与数值逐一齐全；'buty- lammonium' 行末连字符，引文号 ('Tucker45' 'Haake42') 粘连。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "cyclohexane/water 分配小节，逐字含 '716 copies of Martini 3 cyclohexane (CHEX)'、'λPW = 1.10'、'100 μs at 300 K'、'ρW and ρCHEX'、'Supplementary Fig. 9'，数值与符号完整。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "table_ref": null,
+   "basis": "公式 (5) 的尾部碎片 '<0x03> / <0x04> / ð5Þ'，含控制字符与 ð 括号字形。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed", "math_glyph_unresolved"],
+   "table_ref": null,
+   "basis": "公式 (5) 'ΔGCHEX<0x01>W = RT ln ρCHEX / ρW'，箭头/连字符位置被控制字符 <0x01> 取代，符号不可读。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "逐字含 'the pearsonr function in SciPy stats'、'bootstrapping using the bootstrap function in SciPy stats with 9999 resamples90'，软件函数名与 9999 重采样数完整。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "逐字含变体串 '(-10R, -10R+10K, -12F+12Y, -6R+6K, +7F-7Y, +7K+12D)'，正负号全部在位；'λPP = 0.92 or λPP = 0.88'、'SAXS experiments54' 亦完整；段末 'using the' 由右栏 b012 接续。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "author_text_quirk"],
+   "table_ref": null,
+   "basis": "逐字含 '100 μs with a 20 fs time step'、'150 mM NaCl at 298 K and 1 bar'、'barostat85' 'barostat72'，数值单位完整；'Parinello-Rahman' 与同页 b014 'Parrinello-Rahman' 拼写不一致。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Peripheral membrane protein simulations 小节，逐字含 'Supplementary Table 9'、'λPP = 0.88'、'λPW = 1.10'、'ColabFold v1.5.293'、'16-residues long (ATGAFETVKGFFPFGK)'、'residues 2–134'、'A0A1D5PXA5'、'PDB:3IVF'、'missing residues (134–172)'、'700 kJ mol-1 nm-2'，编号与序列完整。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "逐字含 'cut-off of 0.8 nm'、'20 nm × 20 nm'（乘号保留）、'SAP2_45 lipids96'、'minimum distance of 3 nm'、'water layer of 1.5 nm'、'200 ps'、'3 μs with a time step of 20 fs'、'10,000 steps'、'10 μs with a 20 fs'、'GROMACS 2021.569'、'initial 100 ns'，数值与单位齐全。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p012:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Simulations of transmembrane protein self-association 小节开头：'the transmembrane domains of two protein dimers from the RTK family'，句末于本页自然断至下页，无缺字。"
+  }
+ ]
+}

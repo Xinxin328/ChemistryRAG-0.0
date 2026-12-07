@@ -1,0 +1,77 @@
+GLPG0974 is accommodated within the extracellular binding site,
+but surprisingly, there is no overlap with the TUG-1375 binding site
+(Fig. 4b–d). While the binding site of TUG-1375 is mainly formed by
+TMs 3-5, the binding site of GLPG0974 is mainly formed by TMs 2, 3,
+and 7 (Fig. 4c). Thus, we term this binding site of GLPG0974 as allos-
+teric site 1.
+In allosteric site 1, GLPG0974 exhibits hydrophobic or van der
+Waals interactions with L612.56, L622.57, V813.24, C823.25, T853.28, S863.29,
+F893.32, T163ECL2, C164ECL2, E166ECL2, Y2386.51, R2557.35, and V2597.39, a
+cation-π interaction with K652.60 and an anion-π interaction with E682.63
+(Fig. 4e–g). Interestingly, K652.60 has been shown to play a critical role
+in the species selectivity of GLPG097427. While GLPG0974 inhibits
+human FFA2, it does not inhibit the phylogenetically close mouse
+FFA2. This species selectivity has been attributed to the presence of a
+lysine residue in human FFA2, as previous research has demonstrated
+that swapping this lysine with the arginine found in mouse FFA2
+completely compromises the binding ability of GLPG0974 to human
+FFA227. Our structure provides a possible explanation for this species
+selectivity, suggesting that the size difference between Lys and Arg
+contributes to the selectivity, as the K-to-R substitution in this pocket
+would cause a steric clash (Fig. 4f).
+In addition to species selectivity, GLPG0974 also exhibits subtype
+selectivity. It speciﬁcally inhibits human FFA2 among human FFA
+receptors and does not inhibit the phylogenetically close human
+FFA327. Notably, human FFA3 also has an arginine residue at the same
+position as mouse FFA2 (Supplementary Fig. 5k). This suggests that
+GLPG0974 likely employs the same mechanism for both species and
+subtype selectivity, relying on the presence of a lysine residue at
+position 652.60 in human FFA2.
+Another notable feature is observed in the environment sur-
+rounding the carboxyl group of GLPG0974. To our knowledge, all
+reported orthosteric agonists, whether endogenous or synthetic, have
+a carboxyl group at one end8,26. This carboxyl group isassumed to form
+a salt bridge with the functionally important arginine residue, R2557.35,
+an idea supported by our structural study of TUG-1375 (Fig. 2c).
+GLPG0974 also shares the carboxyl group, so a previous docking study
+predicted direct interactions between the carboxyl group and the
+arginine residue27. However, our GLPG0974-bound structure reveals
+that the carboxyl group does not form a strong direct interaction with
+any residue in the receptor (Fig. 4f, g). While our MD simulations show
+a transient interaction with R2557.35 via water molecules (Supplemen-
+tary Fig. 5l), this interaction should be signiﬁcantly weaker than a direct
+salt bridge. This explains the results in the previous study showing that
+the mutation to R2557.35 only modestly affects the GLPG0974 binding16
+and that the attachment of a ﬂuorophore to the carboxyl group of
+GLPG0974 does not affect the binding of the GLPG0974-based ﬂuor-
+escent tracer28. These ﬁndings suggest that, unlike the role of the
+carboxyl group in orthosteric agonists, the carboxyl group of
+GLPG0974 is not a major contributor to its binding and activity.
+The unique binding manner of GLPG0974 also suggests an
+unexpected mechanism of action for this antagonist. As mentioned
+above, the binding site of GLPG0974 does not overlap with that of
+TUG-1375 but is positioned just next to it (Fig. 4b–d). Moreover,
+GLPG0974 binding induces a conformational change in Y903.33, the
+tyrosine residue dividing the two binding sites, causing it to be pushed
+towards the TUG-1375 binding site (Fig. 4h). In the TUG-1375-bound
+structure, Y903.33 actively participates in the recognition of the TUG-
+1375 agonist (Fig. 2c). However, in the GLPG0974-bound structure, due
+to the conformational change induced by GLPG0974, Y903.33 collapses
+the space for the binding of the carboxyl group of TUG-1375, pre-
+sumably restricting the accessibility of both synthetic and endogenous
+agonists (Fig. 4h and Supplementary Fig. 5m). These results explain
+why GLPG0974 can inhibit the binding of orthosteric agonists16 despite
+the lack of overlap between their binding sites. Moreover, these
+Fig. 4 | Recognition of GLPG0974. a Chemical structure of GLPG0974.
+b, c Superimposed images of active FFA2 bound to TUG-1375 (purple, orange) and
+inactive FFA2 bound to GLPG0974 (beige, pink). d Cross-section representation of
+inactive FFA2 bound to GLPG0974 (left) and active FFA2 bound to TUG-1375 (right).
+e–g Overall structure of FFA2 bound to GLPG0974 (e), and enlarged views of the
+ligand pocket focused on GLPG0974 (f, g). h Superimposed image of active FFA2
+bound to TUG-1375 (purple, orange) and inactive FFA2 bound to GLPG0974 (beige,
+pink) focused on the ligands. The blue dashed circle indicates a steric clash site
+between TUG-1375 and inactive FFA2.
+Article
+https://doi.org/10.1038/s41467-025-57983-4
+Nature Communications|   (2025) 16:2809 
+5

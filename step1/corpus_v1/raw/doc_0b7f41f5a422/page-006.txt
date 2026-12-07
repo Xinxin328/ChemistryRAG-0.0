@@ -1,0 +1,70 @@
+molecule partitioning may have a much larger effect on protein-
+protein interactions and the ensemble properties of ﬂexible proteins,
+highlighting the importance of a direct comparison with experiments
+that report on protein structure.
+Simulations of the dimerization of side chain analogues have
+previously been used to shed light on similarities and differences
+across force ﬁelds41. We therefore also performed simulations of the
+self-association of Phe-Phe, Tyr-Phe, Tyr-Tyr, Lys-Asp, and Arg-Asp side
+chain analogues. Here λPP = 0.88 and λPW = 1.10 both result in a
+small decrease in self-association when compared with unmodiﬁed
+Martini 3 (Supplementary Fig. 10). The two rescaling approaches also
+give comparable free energy proﬁles along the center-of-mass (COM)
+distance, despite the fact that λPP = 0.88 results in a rebalancing of the
+Coulomb and Lennard-Jones potentials in the Lys-Asp and Arg-Asp
+interactions. Comparing with experimentally measured afﬁnities
+shows that Martini 3 correctly ranks Arg-Asp interactions as stronger
+than Lys-Asp, and this behaviour is preserved with both λPP = 0.88 and
+λPW = 1.1042. The ranking of Tyr-Tyr, Tyr-Phe, and Phe-Phe is consistent
+with previous analyses of Martini41 and show Phe-Phe to be the stron-
+gest in all three versions of Martini 3. In contrast, previous analyses of
+experimental data on IDPs suggest that Tyr-Tyr interactions should be
+stronger than Tyr-Phe and Phe-Phe43,44, and measurements of vapour
+pressure show that benzene-phenol interactions are stronger than
+benzene-benzene interactions45. These results suggest that a rebalan-
+cing of aromatic-aromatic interactions in Martini 3 maybe necessary to
+better capture sequence-speciﬁc effects in IDPs and multidomain
+proteins. Additionally, the self-association of Phe-Phe, Tyr-Phe, Lys-
+Asp, and Arg-Asp side chain analogues is slightly overestimated with all
+three versions of the force ﬁeld when compared with the experimen-
+tally measured afﬁnities.
+Protein-membrane interactions
+In the simulations described above, we found that the effects of
+increasing protein-water interactions or decreasing protein-protein
+interactions were very similar. We, however, hypothesized that these
+two force ﬁeld modiﬁcations could have substantially different effects
+on systems in which proteins interact with other classes of molecules
+that are not protein or water. We expected that increased protein-
+water interactions would result in lower afﬁnity for other molecules,
+which bind in competition with solvation, while decreased protein-
+protein interactions would not affect the afﬁnity to the same extent,
+barring any effects of altering the conformational ensemble.
+To examine the effect of rescaling the Lennard-Jones interaction
+parameters on the afﬁnity of proteins for different biomolecules, we
+Fig. 5 | Protein self-association in solution. a Fraction bound calculated from MD
+simulations of two copies of the folded proteins ubiquitin and villin HP36, and two
+copies of the IDPs α-synuclein, p15PAF, hTau40, and FUS LCD, with unmodiﬁed
+Martini 3 (blue), Martini 3 with protein-water interactions rescaled by λPW = 1.10
+(orange) (taken from Thomasen et al.7), and Martini 3 with protein-protein inter-
+actions rescaled by λPP = 0.88 (green). Box plots show the results of 10 replica
+simulations. The bound fraction in agreement with Kd = 4.9 mM for ubiquitin self-
+association is shown as a dashed line37. The bound fraction in agreement with
+Kd > 1.5 mM for villin HP36 self-association is shown as a shaded gray area38. α-
+synuclein, p15PAF, and hTau40 should not self-associate under the given condi-
+tions based on PRE34,35 or SEC-MALLS39 data, while FUS LCD should transiently self-
+associate based on PRE data33. Boxplots show the ﬁrst quartile, median, and third
+quartile; whiskers extend from the box to the farthest data point lying within
+1.5 times the inter-quartile range from the box, and points outside the whiskers are
+shown individually. b Interchain PREs calculated from the simulations of two copies
+of FUS LCD from panel a and comparison with experimental PREs (black)33. PREs are
+shown for the three spin-label sites at residues 16, 86, and 142 marked with dashed
+black lines. The rotational correlation time, τc, was selected individually for each λ
+to minimize χ2
+r . Error bars represent the standard error of the mean over 10 replica
+simulations. c χ2
+r between calculated and experimental PRE data for two copies of
+FUS LCD shown in panel (b). Source data are provided as a Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Nature Communications|   (2024) 15:6645 
+6

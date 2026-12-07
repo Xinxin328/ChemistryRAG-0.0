@@ -1,0 +1,62 @@
+We now shift our focus from conventional equilibrium properties to investigate the un-
+derlying reasons behind the substantial influence of shell-averaged U corrections on these
+bonds, which can be elucidated by examining the occupations of the individual orbitals.
+Table 1 presents the eigenvalues of the Fe-d occupation matrix and the corresponding Hub-
+bard energies EU for an illustrative case with U = 3.0 eV, both prior to and after complete
+structural relaxation. As the eigenvalues of the tg orbitals (dxy, dxz, dyz) approach idem-
+potency, this manifold is responsible for the smaller share of the overall Hubbard energy,
+approximately 33%. In contrast, the eg orbitals (dx2−y2 and dz2) contribute to nearly 66%
+of the total Hubbard energy due to possessing occupation eigenvalues far from either 0 or
+1. Structural relaxation induces both intra-shell and inter-shell charge transfers that allow
+for a 6% reduction of the total Hubbard energy. At the intra-shell level, the occupation
+of tg orbitals grows at the expense of eg. Even more significantly, the overall d-occupancy
+slightly drops from 6.996 to 6.970, indicating a migration of some eg electrons into adjacent
+S-p orbitals. This transfer of charge effectively enhances the S–S bond order and leads to
+the observed contraction of dS−S. Thus, the unexpectedly potent influence of the value of U
+on the band gap is rooted in the correction of the eg manifold.
+Table 1: Occupation eigenvalues λ and corresponding Hubbard energies EU obtained for the
+Fe-d orbitals in FeS2 using PBE+U with U = 3.0 eV. Results are shown for the fixed PBE
+structure (setup 1, a = 5.406 ˚A
+and a S–S distance of 2.195 ˚A, top) and after structural
+relaxation (setup 3, a = 5.469 ˚A and a S–S distance of 2.132 ˚A, bottom). The last column
+shows the total occupations (2 P λ) and Hubbard energies (2 P EU), which correspond to
+twice the sum (due to spin degeneracy) of the individual contributions.
+Orbital
+dx2−y2
+dz2
+dxy
+dxz
+dyz
+2Σ
+setup 1
+λ
+0.383
+0.383
+0.901
+0.901
+0.930
+6.996
+EU (meV)
+354
+354
+134
+134
+98
+2148
+setup 3
+λ
+0.359
+0.359
+0.915
+0.915
+0.937
+6.970
+EU (meV)
+343
+343
+117
+117
+89
+2018
+We recall that the eigenvalues listed in Table 1 are not universal quantities but the result
+23

@@ -1,0 +1,168 @@
+{
+ "page": {
+  "doc_id": "doc_d23e7f8ece71",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_d23e7f8ece71-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b004 摘要 bbox x=51.5—529.8 越过页面中线（约 300），ro=5；其后 b005/b006（x=51.5—291.5）与 b007/b008/b009（x=315.4—555.5）分居左右栏，ro 依次 6—11；b014 的 bbox y=762.6—775.1 位于页底，ro=13。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "ACS JPCC 首页版式：b011 为期刊页眉 'Article / pubs.acs.org/JPCC'，b002 为 'Cite This: J. Phys. Chem. C 2022, 126, 16710−16720 / Read Online'，b003 为 'ACCESS / Metrics & More / Article Recommendations / Supporting Information' 徽标行，b012 为版权行，b014 为页脚 DOI 与引用行，均非知识内容。",
+   "b004 摘要在末尾粘上节标题 '■INTRODUCTION'，■ 为 U+25A0 节标记；摘要正文本身完整，含 '13 molecular solids'、'0.47 ppm'、'0.35 ppm'、'1H' 等数值。",
+   "左栏 b005/b006 与右栏 b007—b009 的 ro 连续；b006 以 'root-mean-' 结尾，b007 以 'square error (RMSE)' 开头，跨栏断句完整。",
+   "table 候选 t00 仅含 'Received: June 3, 2022 / Revised: August 24, 2022 / Published: September 23, 2022'，tables.jsonl 为 1 行 2 列且第二列为空，是出版日期戳不是数据表，对应段 b010 按 back_matter 排除。",
+   "b012 版权行 ro=8 排在右栏 b007(ro=9) 之前，但其 bbox 位于左栏底部 y=758.0—770.0，属页级顺序插入，不影响正文各栏自身完整。"
+  ],
+  "tables": [
+   {
+    "table_ref": "doc_d23e7f8ece71:p001:t00",
+    "segments": ["doc_d23e7f8ece71:p001:b010"],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 仅 1 行 2 列，第二列单元格为空；内容为 Received/Revised/Published 出版日期戳，不是可入索引的数据表，b010 已按 back_matter 排除。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [
+   {
+    "statement": "© 2022 The Authors. Published by American Chemical Society",
+    "segment_id": "doc_d23e7f8ece71:p001:b012"
+   }
+  ],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b011",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Article' 与 'pubs.acs.org/JPCC'，是期刊页眉与网站名，bbox y=85.4—93.4 位于版心之上、标题 b000 之前，按 front_matter 排除。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文章标题逐字为 'A Machine Learning Model of Chemical Shifts for Chemically and Structurally Diverse Molecular Solids'，跨两行，无控制字符、无缺字，可作为出处信息入索引；bbox y=111.2—146.2 位于页眉之下。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": ["author_text_quirk"],
+   "table_ref": null,
+   "basis": "作者行逐字保留 'Manuel Cordova, Edgar A. Engel, Artur Stefaniuk, Federico Paruzzo, Albert Hofstetter, Michele Ceriotti, and Lyndon Emsley*'，姓名完整、通讯作者星号保留；段落中未见单位上标数字，属作者行版面怪处。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b002",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Cite This: J. Phys. Chem. C 2022, 126, 16710−16720 / Read Online'，是期刊引用与在线阅读提示行，属版式元素而非知识内容。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b003",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'ACCESS / Metrics & More / Article Recommendations / * / sı / Supporting Information'，是 ACS 页面徽标与链接标签的堆叠，'sı' 为图标旁的孤立字符，不构成正文。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "摘要逐字含 'For a benchmark set of 13 molecular solids'、'root-mean-squared error of 0.47 ppm'、'0.35 ppm for explicit DFT calculations'、'over four orders of magnitude'，数值与单位齐全；'1H' 的上标 1 被压平但含义无歧义；段尾附带节标题 '■INTRODUCTION'，正文句本身完整。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "左栏正文逐字含 'X-ray diffraction (XRD)'、'Solid-state nuclear magnetic resonance (NMR)'、引用号 'structures,1−4'、'pharmaceuticals5−7'，词句完整；行末 'determina- / tion' 保留连字符，属正常断词。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "左栏末段逐字含 'A key step in NMR crystallography is the computation of chemical shifts' 与引用号 'shifts.15−19'，句意完整；段末 'root-mean-' 在栏末断开，由右栏 b007 的 'square error (RMSE)' 接续。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b012",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": ["reading_order_page_level"],
+   "table_ref": null,
+   "basis": "文本为 '© 2022 The Authors. Published by / American Chemical Society'，是版权/出版方说明，按 back_matter 排除；其 ro=8 排在右栏 b007 之前而 bbox 在左栏底部，属页级顺序异常，本块自身完整。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏首段逐字含 'square error (RMSE) between the experiment and calculation'、'1.5 ppm for 13C and 0.2 ppm for 1H'，数值、单位与同位素标签齐全（'13C'/'1H' 上标压平但含义明确）；引用号 '1H.2,18,20−22' 粘在词后。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏正文逐字含 'gauge including projected augmented wave (GIPAW)'、'formalism23−25'、'NMR chemical shifts have been modeled using kernel methods27−29 and neural networks.30−35'，术语与引用区间完整；行末 'computa- / tional' 保留连字符。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏末段逐字含 'We have previously introduced ShiftML,15,36'、'for 3,546 structures from the Cambridge structural database'，数值 3,546 与软件名 ShiftML 完整；'machine- / learning' 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b010",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'Received: / June 3, 2022 / Revised: / August 24, 2022 / Published: September 23, 2022'，是出版流程日期戳；tables.jsonl 该候选仅 1 行 2 列且第二列空，不构成数据表，按 back_matter 排除。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p001:b014",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'https://doi.org/10.1021/acs.jpcc.2c03854' 与 'J. Phys. Chem. C 2022, 126, 16710−16720'，是页脚 DOI 与期刊引用行，bbox y=762.6—775.1 在页底，属版式元素。"
+  }
+ ]
+}

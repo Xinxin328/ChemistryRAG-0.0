@@ -1,0 +1,245 @@
+Inspired by the seminal work of Ma and Dinner,30 several such
+techniques recently applied to ﬁnding CVs include variational
+autoencoders,31−34 time-lagged autoencoders,35 symplectic
+ﬂows,36 stochastic kinetic embedding,37 and encoder map.38
+This work proposes a novel technique called multiscale
+reweighted stochastic embedding (MRSE) that uniﬁes
+dimensionality reduction via deep NNs and enhanced sampling
+methods. The method constructs a low-dimensional represen-
+tation of CVs by learning a parametric embedding from a high-
+dimensional feature space to a low-dimensional latent space.
+Our work builds upon various SNE methods.24−26,39 We
+introduce several new aspects to SNE that makes MRSE
+particularly suitable for enhanced sampling simulations:
+1. Weight-tempered random sampling as a landmark
+selection scheme to obtain training data sets that strike
+a balance between equilibrium representation and
+capturing important metastable states lying higher in
+free energy.
+2. Multiscale representation of the high-dimensional feature
+space via a Gaussian mixture probability model.
+3. Reweighting procedure to account for the sampling of the
+training data from a biased probability distribution.
+We note that the overall objective of our research is to employ
+MRSE within an enhanced sampling scheme and improve the
+learned CVs iteratively. However, we focus mainly on the
+learning procedure for training data from enhanced sampling
+simulations in this work. Therefore, to eliminate the inﬂuence of
+possible incomplete sampling, we employ idealistic sampling
+conditions that are generally not achievable in practice.40 To
+gauge the performance of the learning procedure and the quality
+of the resulting embeddings, we apply MRSE to three model
+systems (the Müller-Brown potential, alanine dipeptide, and
+alanine tetrapeptide) and provide a thorough analysis of the
+results.
+2. METHODS
+2.1. CV-Based Enhanced Sampling. We start by giving a
+theoretical background on CV-based enhanced sampling
+methods. We consider a molecular system, described by
+microscopic coordinates R and a potential energy function
+U(R), which we want to study using MD or Monte Carlo
+simulations. Without loss of generality, we limit our discussion
+to the canonical ensemble (NVT). At equilibrium, the
+microscopic coordinates follow the Boltzmann distribution,
+P(R) = e−βU(R)/∫dR e−βU(R), where β = (kBT)−1 is the inverse of
+the thermal energy.
+In CV-based enhanced sampling methods, we identify a small
+set of coarse-grained order parameters that correspond to the
+essential slow degrees of freedom, referred to as CVs. The CVs
+are deﬁned as s(R) = [s1(R), s2(R),..., sd(R)], where d is the
+number of CVs (i.e., the dimension of the CV space), and the
+dependence on R can be either explicit or implicit. Having
+deﬁned the CVs, we obtain their equilibrium marginal
+distribution by integrating out all other degrees of freedom
+∫
+δ
+=
+[ −
+]
+P
+P
+s
+R
+s
+s R
+R
+( )
+d
+( )
+( )
+(1)
+where δ[·] is the Dirac delta function. The integral in eq 1 is
+equivalent to ⟨δ[s −s(R)]⟩, where ⟨·⟩denotes an ensemble
+average. Up to an unimportant constant, the free energy surface
+(FES) is given by F(s) = −β−1 log P(s). In systems plagued by
+sampling problems, the FES consists of many metastable states
+separated by free energy barriers much larger than the thermal
+energy kBT. Therefore, on the timescales we can simulate, the
+system stays kinetically trapped and is unable to explore the full
+CV space. In other words, barrier crossings between metastable
+states are rare events.
+CV-based enhanced sampling methods overcome the
+sampling problem by introducing an external bias potential
+V(s(R)) acting in CV space. This leads to sampling according to
+a biased distribution
+∫
+=
+β
+β
+−[
++
+]
+−[
++
+]
+P R
+R
+( )
+e
+d
+e
+V
+U
+V
+U
+V
+R
+s R
+R
+s R
+( )
+( ( ))
+( )
+( ( ))
+(2)
+We can trace this idea of non-Boltzmann sampling back to the
+seminal work by Torrie and Valleau published in 1977.41 Most
+CV-based methods adaptively construct the bias potential on-
+the-ﬂy during the simulation to reduce free energy barriers or
+even completely ﬂatten them. At convergence, the CVs follow a
+biased distribution
+∫
+∫
+δ
+=
+[ −
+]
+=
+β
+β
+−[
++
+]
+−[
++
+]
+P
+P
+s
+R
+s
+s R
+R
+s
+( )
+d
+( )
+( )
+e
+d e
+V
+V
+F
+V
+F
+V
+s
+s
+s
+s
+( )
+( )
+( )
+( )
+(3)
+that is easier to sample. CV-based methods diﬀer in how they
+construct the bias potential and which kind of biased CV
+sampling they obtain at convergence. A non-exhaustive list of
+modern CV-based enhanced sampling techniques includes
+multiple windows umbrella sampling,42 adaptive biasing
+force,43−45 Gaussian-mixture umbrella sampling,46 metadynam-
+ics,2,47,48 variationally enhanced sampling,49,50 on-the-ﬂy
+probability-enhanced sampling,51,52 and ATLAS.53 In the
+following, we focus on well-tempered metadynamics (WT-
+MetaD).2,48 However, we can use MRSE with almost any CV-
+based enhanced sampling approach.
+In WT-MetaD, the time-dependent bias potential is
+constructed by periodically depositing repulsive Gaussian
+kernels at the current location in CV space. Based on the
+previously deposited bias, the Gaussian height is scaled such that
+it gradually decreases over time.48 In the long-time limit, the
+Gaussian height goes to zero. As has been proven,54 the bias
+potential at convergence is related to the free energy by
+γ
+→∞= −
+−
+i
+k
+jjjj
+y
+{
+zzzz
+V
+t
+F
+s
+s
+( ,
+)
+1
+1
+( )
+(4)
+and we obtain a so-called well-tempered distribution for the CVs
+∫
+=
+[
+]
+[
+]
+γ
+γ
+P
+P
+P
+s
+s
+s
+s
+( )
+( )
+d
+( )
+V
+1/
+1/
+(5)
+where γ > 1 is a parameter called bias factor that determines how
+much we enhance CV ﬂuctuations. The limit γ →1 corresponds
+to the unbiased ensemble, while the limit γ →∞corresponds to
+conventional (non-well-tempered) metadynamics.47 If we take
+the logarithm of both sides of eq 5, we can see that sampling the
+well-tempered distribution is equivalent to sampling an eﬀective
+FES, Fγ(s) = F(s)/γ, where the barriers of the original FES are
+reduced by a factor of γ. In general, one should select a bias factor
+γ such that eﬀective free energy barriers are on the order of the
+thermal energy kBT.
+Due to the external bias potential, each microscopic
+conﬁguration R carries an additional statistical weight w(R)
+that needs to be taken into account when calculating equilibrium
+The Journal of Physical Chemistry A
+pubs.acs.org/JPCA
+Article
+https://doi.org/10.1021/acs.jpca.1c02869
+J. Phys. Chem. A 2021, 125, 6286−6302
+6287

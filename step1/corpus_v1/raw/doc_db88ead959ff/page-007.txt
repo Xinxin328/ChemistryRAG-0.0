@@ -1,0 +1,191 @@
+according to which they should have acoustic-phonon-limited
+electron transport. The understanding of these couplings provides
+a strategy for a material to have simultaneously large density-of
+states (beneﬁcial for a large power factor, but often associated
+with low mobility) and high electron mobility. Our ﬁnding
+foresees that there is signiﬁcant room to improve the thermo-
+electric performance of half-Heusler systems. These new insights
+will stimulate not only the discovery of novel high-performance
+thermoelectric materials, but also the development of high-
+mobility
+materials
+for
+microelectronic
+and
+optoelectronic
+applications.
+Methods
+Material selection. A half-Heusler material consists of three atoms in the unit cell
+(denoted as ABC). The crystal structure of half-Heusler materials has only one
+parameter—the lattice constant a. Given this number, the positions of the three
+atoms (denoted as ABC, where B occupies the tetrahedral site AB forms the
+zincblende structure while C is the main group element, for example in ZrNiSn) in
+the unit cell can be labeled by rA = (0,0,0)a, rB = (1/4,1/4,1/4)a, and rC = (1/2,
+1/2,1/2)a, respectively (atomic arrangement as given in the inset of Fig. 1a, b). The
+selection of half-Heuslers for our calculation is based on a recent material genome
+search21, which examines all stable half-Heusler compounds for B=Co or Ni, as
+also conﬁrmed by their experimental studies. From the list, we select all com-
+pounds but excluding those with rare elements (Ru, Os, Rh, Ir, Pd, Pt, Ag, and Au),
+adding up to 14 compositions in total. Half-Heuslers with other element types for B
+were not studied in this material search, but are known to have good power factor
+from experiments. One example is NbFeSb (B=Fe), which possesses highest
+reported power factor in semiconductors above room temperature and has also
+been included in our calculation20. Therefore a total number of 15 half-Heusler
+compounds are examined. This selection does not present any bias towards par-
+ticular composition.
+Electronic structure calculation. The equilibrium properties of electrons are
+calculated from ﬁrst principles using the QUANTUM ESPRESSO package35. We
+use the generalized gradient approximation (GGA) of Perdew, Burke, and Ern-
+zerhof36 with the Trouiller-Martins-type norm-conserving semilocal pseudopo-
+tential (corresponding to pbe-mt.UPF in the QUANTUM ESPRESSO
+pseudopotential library). A cutoff energy of 120 Rydberg and a 6 × 6 × 6 k-mesh are
+used to determine the equilibrium lattice constant for half-Heusler materials, as
+given in Supplementary Table 1. These are also the same parameters used to
+calculate the band structure (Fig. 2a, c)and to feed into the electron–phonon
+interpolation procedure (require band energies and electronic wavefunctions).
+Half-Heusler materials involve heavy elements, and spin-orbit couplings (SOC)
+could potentially affect the band shapes near the band edge and thus alter the
+electron transport. For this we have checked the band structures calculated with
+and without SOC (Supplementary Fig. 10). The results indicate that the SOC only
+has negligible effects on the band shapes near the band edges. To facilitate the
+computation, the results reported are, therefore, obtained without including the
+SOC effect. We also note that these materials are not magnetic, as the electronic
+structure calculation by starting from non-zero atomic magnetizations have
+eventually converged to a state with zero magnetization, which indicates that non-
+magnetic state is the ground state of the system. The total energies between non-
+zero and zero starting magnetizations also lead to almost the same values
+(Supplementary Table 8). In the transport calculation, we have thus assumed non-
+spin polarized conﬁguration.
+Deformation potential. For acoustic phonons it can be shown that at the long
+wavelength limit the electron–phonon coupling matrix vanishes with the phonon
+wave vector q in a linear fashion:
+hψkj∂qVjψkþqi
+
+  Ξq
+ð1Þ
+The proportionality factor Ξ is deﬁned as the acoustic deformation potential. We
+note that such a deformation potential is uniquely deﬁned based on the EPI, and
+directly relates to the electron transport. An alternative deﬁnition regards the
+deformation potential as the band energy change when the lattice is strained (as
+originally suggested by Bardeen and Shockley26), and often used to study band
+alignment at interfaces. However, this deﬁnition suffers from the problem of ill-
+deﬁned energy reference in the ﬁrst principles framework, and therefore not
+employed in our work.
+For non-polar optical phonons, the electron–phonon coupling matrix in general
+does not vanish at the long wavelength limit. However, based on the group
+theory37, the coupling matrix for nondegenerate electron states is zero if the
+representations of the optical phonon do not contain identity representation. For
+half-Heusler materials, the optical phonons at q = 0 are threefold degenerate
+(neglecting the long-range effect, i.e., the LO-TO splitting), corresponding to the T2
+representation of group Td. At the conduction band edge at the X-point with group
+D2d, T2 reduces to B2 + E. The decomposed representations do not contain identity
+representation, and therefore the electron–optical phonon coupling vanishes at
+q = 0 for EPI matrix with initial electron at the X-point. For small wave vectors we
+found that a linear behavior ﬁts well for the coupling matrix, and in similar fashion
+as acoustic phonons we deﬁne the deformation potential for non-polar optical
+phonons (in unit of energy), which characterizes the strength of electron–optical
+phonon scattering, as shown in Fig. 1d.
+Symmetry analysis. The symmetry analysis based on group theory for analyzing
+the interaction between atomic orbitals and their formation into molecular (or
+crystal, in the case of solids) orbitals can categorize the atomic orbitals into dif-
+ferent symmetry representations27. One ﬁrst determines the symmetry group
+associated with the crystal structure. For the electron energy at a given k point, we
+then reduce the crystal symmetry group to the so-called small group of k (the
+collection of the symmetry operations in the crystal symmetry group that do not
+alter the wave vector k), which governs the orbital interactions at k. For X-point the
+small group is D2d while for L-point it is C3v.
+In a tight-binding model (or LCAOs), one writes the crystal wavefunction as
+superpositions of atomic orbitals:
+ψ ¼
+X
+iα
+ciαφiα
+ð2Þ
+where φ represents each atomic orbital ϕ summed into its Bloch form (for our
+study, the ‘‘atomic orbital’’ is understood as in its Bloch summation form) and the
+indices iand α denote different atomic sites and orbital types, respectively.
+φiα rð Þ ¼
+1ﬃﬃﬃﬃ
+N
+p
+X
+Ri
+eikRiϕiαðr  RiÞ
+ð3Þ
+To obtain the band structure, one usually solves the eigenvalue problem (obtain the
+prefactor ciα), which relies on the interaction between different atomic orbitals
+through the Hamiltonian Ĥ - 〈φiα|Ĥ|φjβ〉. The application of group theory is to
+ﬁnd certain coupling matrix that is zero when the atomic orbitals belong to
+different representations. To characterize the representations particularly for the
+crystal orbitals as given by Eq. 3, we note that they are in the form of product of
+two terms, with one being the phase factor eikRi and the other being the true
+atomic orbital ϕiα on a single atomic site. The representation is, therefore, described
+by the product representation of these two, which can be derived from group
+theory. Detailed derivation can be found in Supplementary Note 4 and
+Supplementary Table 9–11.
+Crystal orbital overlap population. The crystal orbital overlap population
+(COHP) was developed to visualize energy-resolved chemical bonding for solids,
+by partitioning the band structure energy into contributions from each orbital
+pair30. Following the tight-binding model as given in Eqs. 2 and 3, the COHP can
+be deﬁned as:
+COHP ¼
+X
+iα;jβ
+c
+iαcjβhφiαj^Hjφjβi
+ð4Þ
+The product c
+iαcjβ characterizes whether the orbitals are in phase or not, indicating
+their bonding character. The Hamiltonian matrix element further takes into
+account the differences in the bond strength. This is important because the
+deformation potential depends on the energetic scales and s–s with greater bonds
+(therefore larger overlap) should behave differently than p–p interactions. To
+evaluate COHP’s based on ﬁrst principles calculations, one needs to construct an
+effective tight-binding model. This is achieved by projecting the wavefunctions
+onto the local atomic orbitals. In this sense the COHP’s as calculated should be
+more strictly referred to as pCOHP (p means ‘‘projected’’). More details in the
+numerical implementation of COHP and its derivation can be found in Supple-
+mentary Note 5.
+Thermoelectric transport calculation. Here, we elaborate procedures to calculate
+the thermoelectric transport properties from ﬁrst principles. For electrons at
+normal temperatures, their intrinsic scattering rates (or inverse of relaxation times)
+are governed by EPIs, and can be derived based on Fermi’s Golden rule31,
+1
+τkn
+¼
+π
+m0Nq
+X
+m;qλ
+1
+ωqλ
+hψknj∂qλVjψkþqmi
+
+
+2
+´
+nqλ þ fkþqm
+
+
+δ Ekn  Ekþqm þ hωqλ
+
+
+h
+þ nqλ þ 1  fkþqm
+
+
+δ Ekn  Ekþqm  hωqλ
+
+i
+ð5Þ
+where the band indices (n, m, λ) are speciﬁed for the electron–phonon coupling
+matrix, m0 is the unit cell mass, Nq is the number of points for the phonon mesh, E
+is the electron energy, ω is the phonon frequency, f is the Fermi-Dirac distribution
+function for electrons and n is the Bose-Einstein distribution function for phonons.
+Direct ﬁrst principles simulation of electron transport has been formidable in the
+past due to the large phase space involved in the scattering rate calculation, which
+NATURE COMMUNICATIONS | DOI: 10.1038/s41467-018-03866-w
+ARTICLE
+NATURE COMMUNICATIONS|  (2018) 9:1721 
+| DOI: 10.1038/s41467-018-03866-w| www.nature.com/naturecommunications
+7

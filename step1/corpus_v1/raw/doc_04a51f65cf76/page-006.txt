@@ -1,0 +1,143 @@
+p(dAF | X, σi
+SEM, σr,i
+B) is a Gaussian function
+p dAFjX, σSEM
+i
+, σB
+r, i
+
+
+=
+1
+ﬃﬃﬃﬃﬃﬃ
+2π
+p
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+ðσB
+r, iÞ
+2 + ðσSEM
+i
+Þ
+2
+q
+exp  1
+2
+dAF
+i, j  dijðXÞ
+2
+ðσB
+r, iÞ
+2 + ðσSEM
+i
+Þ
+2
+2
+666
+3
+777
+ð4Þ
+where di,j(X) represents the forward model for data point i,j, namely the
+i,j distance calculated in the structural ensemble. For multiple replicas,
+the metainference energy function is
+EMI X, σ
+ð
+Þ = EMD X
+ð Þ + kBT
+2
+X
+NR, ND
+r, i
+di  f i Xr
+
+
+
+2
+σB
+r, i
+
+2
++ σSEM
+i
+
+2 + Eσ
+ð5Þ
+where Eσ corresponds to the energy term associated with the errors
+Eσ = kBT
+X
+NR, ND
+r, i
+ log σB
+r, i
+
+
++ 1
+2 log
+σB
+r, i
+
+2 + σSEM
+i
+
+2
+h
+i
+ð6Þ
+Finally, EMD corresponds to the potential energy function of the
+molecular dynamics force ﬁeld, which in this case is the CALVADOS-2
+force ﬁeld53. While the space of conformations Xr is sampled through
+multi-replica simulations (in this study we used six replicas) the error
+parameters for each datapoint σr,i
+B are sampled through a Gibbs
+sampling scheme at each time step28. The range of the error sampling
+was [0.0001,10] and the associated trial move error perturbation of the
+Gibbs sampling was 0.1. The error parameter due to the limited num-
+ber of replicas used to estimate the forward model (σSEM) was calcu-
+lated on the ﬂy by window averaging every 200 steps of molecular
+dynamics.
+Selection of AlphaFold-predicted distance restraints
+The AlphaFold-predicted distance maps corresponding to the pro-
+teins presented in the main text are shown in Supplementary Fig. 3.
+Since AlphaFold is not trained to predict distances above 21.84 Å, we
+excluded distances with pi, j r ≥21:84 Å
+
+
+>0:02. For the selected dis-
+tances, there is a good correlation between the AlphaFold-predicted
+distances with those back-calculated from molecular dynamics
+simulations and from CALVADOS-2 (Supplementary Fig. 1). In addi-
+tion, we further selected the distances using the predicted alignment
+error (PAE) of AlphaFold, which provides a metric of accuracy for
+predicted distances (Supplementary Fig. 8). For this purpose, we used
+as benchmarking comparison a subset of 6 proteins for which
+CALVADOS-2 results in relatively large deviations from the experi-
+mental Rg values54 (Supplementary Fig. 7). This approach led us to
+deﬁne the following distance selection criterion. For hydrophilic
+proteins (as measured by a Kyte–Doolittle hydropathy score ←1.4),
+which tend to be more disordered, with at least a 5-residue stretch
+with a predicted local distance difference test (pLDDT) score > 75,
+AlphaFold-predicted distances with PAE < 10 are selected. Otherwise,
+distances with PAE < 5 are selected. Furthermore, as the CALVADOS-2
+coarse-grained model used in the AlphaFold-Metainference simula-
+tions does not maintain the secondary structure, we employed the
+pLDDT score to select the inter-residue distances corresponding to
+structured regions. Sequence regions of at least two consecutive
+residues with a pLDDT score > 0.75 were considered structured
+regions, and restrained to the AlphaFold-predicted structure by using
+an upper root mean square distance (RMSD) wall. The residue dis-
+tances corresponding to these structured regions were excluded
+from the distance restraints set. This selection may not be necessary if
+one uses all-atom force ﬁelds that are able to maintain the protein
+secondary structure.
+Fig. 6 | Comparison of SAXS-derived and AlphaFold-predicted pairwise dis-
+tance distributions for partially disordered proteins. A–C Experimental pairwise
+distance distributions obtained by SAXS are shown in black, by AlphaFold indivi-
+dual structures (AF) in purple, and by AlphaFold-Metainference structural ensem-
+bles (AF-MI) in green. The proteins shown are CbpD (A), H16 (B), and PC (C).
+D Comparison of the Kullback–Leibler distances between AlphaFold individual
+structures (AF) and SAXS (purple), CALVADOS-2 with RMSD restraints (RMSD-C2)
+and SAXS (blue), and AlphaFold-Metainference (AF-MI) and SAXS (green) for the 6
+partially disordered proteins shown in Figs. 3–6.
+Article
+https://doi.org/10.1038/s41467-025-56572-9
+Nature Communications|   (2025) 16:1632 
+6

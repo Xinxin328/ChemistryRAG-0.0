@@ -1,0 +1,58 @@
+Article
+https://doi.org/10.1038/s41467-024-52491-3
+Machine learning the electric ﬁeld response
+of condensed phase systems using perturbed
+neural network potentials
+Kit Joll
+1, Philipp Schienbein
+1,2
+, Kevin M. Rosso
+3 &
+Jochen Blumberger
+1
+The interaction of condensed phase systems with external electric ﬁelds is of
+major importance in a myriad of processes in nature and technology, ranging
+from the ﬁeld-directed motion of cells (galvanotaxis), to geochemistry and the
+formation of ice phases on planets, to ﬁeld-directed chemical catalysis and
+energy storage and conversion systems including supercapacitors, batteries
+and solar cells. Molecular simulation in the presence of electric ﬁelds would
+give important atomistic insight into these processes but applications of the
+most accurate methods such as ab-initio molecular dynamics (AIMD) are
+limited in scope by their computational expense. Here we introduce Perturbed
+Neural Network Potential Molecular Dynamics (PNNP MD) to push back the
+accessible time and length scales of such simulations. We demonstrate that
+important dielectric properties of liquid water including the ﬁeld-induced
+relaxation dynamics, the dielectric constant and the ﬁeld-dependent IR spec-
+trum can be machine learned up to surprisingly high ﬁeld strengths of about
+0.2 V Å−1 without loss in accuracy when compared to ab-initio molecular
+dynamics. This is remarkable because, in contrast to most previous approa-
+ches, the two neural networks on which PNNP MD is based are exclusively
+trained on molecular conﬁgurations sampled from zero-ﬁeld MD simulations,
+demonstrating that the networks not only interpolate but also reliably extra-
+polate the ﬁeld response. PNNP MD is based on rigorous theory yet it is simple,
+general, modular, and systematically improvable allowing us to obtain ato-
+mistic insight into the interaction of a wide range of condensed phase systems
+with external electric ﬁelds.
+Electric ﬁelds are omnipresent in nature and technology. Their pre-
+sence guides bumblebees to ﬁnd nectar1, and they are believed to
+cause a superionic ice VII phase on Venus2. They play a central role in a
+myriad of electronic and energy conversion devices, including ﬁeld
+effect transistors, (super-)capacitors, batteries and solar cells. In
+chemistry, electric ﬁelds can be used to steer selectivities in catalysis3
+and to control reactivities4, whilst, in physics, they are used to accel-
+erate particles close to the speed of light. The ﬁeld strengths in these
+examples span an extraordinarily large range. Atmospheric ﬁelds in
+fair weather are on the order of 10−6 V Å−15, and electric ﬁelds acting as
+ﬂoral cues can be as large as 10−5 V Å−11. In electrical components, the
+ﬁeld strength can vary signiﬁcantly depending on the actual design and
+Received: 28 March 2024
+Accepted: 11 September 2024
+Check for updates
+1Department of Physics and Astronomy and Thomas Young Centre, University College London, London, UK. 2Department of Physics, Imperial College London,
+South Kensington, London, UK. 3Paciﬁc Northwest National Laboratory, Richland, Washington, UK.
+e-mail: p.schienbein@ucl.ac.uk;
+j.blumberger@ucl.ac.uk
+Nature Communications|   (2024) 15:8192 
+1
+1234567890():,;
+1234567890():,;

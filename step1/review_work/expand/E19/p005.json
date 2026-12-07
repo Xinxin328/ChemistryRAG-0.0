@@ -1,0 +1,60 @@
+{
+ "page": {
+  "doc_id": "doc_b7cf3959b951",
+  "pdf_page": 5,
+  "image": "step1/corpus_v1/review_images/doc_b7cf3959b951-p005.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b002 图注 bbox 横跨 42.5–552.8、位于页上部 y=346.7–424.6；其下 b000 在左栏 x=42.5–292.0、b001 在右栏 x=303.3–552.8，两者下沿齐平于 y≈725。页顶 y≈49–346 无任何文本 segment。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页面上部 y≈49–346 无文本 segment，为 Fig. 3 图像区；图注 b002 紧接其下，正文从 y≈453 起分两栏。",
+   "正文承接第 4 页 b005 末尾 'the low intensity peaks to'，本页 b000 以 'be captured at 3.5 and 4.2 Å' 接续。",
+   "负号在 '(−7.1 kJ mol−1)' 中保留；距离 '3.5 和 4.2 Å'、'5 至 7 Å'、'8.5–9.5 Å'、温度 '10 K 至 80 K' 均逐字可读。",
+   "fi/ft 连字丢失：'rst'（first）、'nely'（finely）、'conrms'（confirms）、'a tiny shi towards'（shift 的 ft 丢失）。",
+   "页面上未印出页码，printed_page 为 null。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_b7cf3959b951:p005:b002",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "图注文本完整：'Fig. 3 MLP-MD validation/prediction for H2@Al-soc-MOF-1d ...'，分项 (a)–(d) 齐全，数值 '2.7 Å'、'10 K'、'55, 66, 77, and 80 K'、'0 K'、'Fig. S5†' 逐字可读，无截断。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "距离数值逐字保留：'3.5 and 4.2 Å'、'the 5 to 7 Å range'、'8.5–9.5 Å'、'from 10 K to 80 K'；fi/ft 连字丢失（'rst'、'nely'、'a tiny shi towards'），块在页底 'pores' 处续到右栏 b001。"
+  },
+  {
+   "segment_id": "doc_b7cf3959b951:p005:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "数值与符号逐字保留：'(−7.1 kJ mol−1)' 负号存在、'>1000 times faster'、'ns vs. ps scale'、'Fig. S4†'；fi 连字丢失（'conrms'、'nely'），两段在页末 'This is of key' 处截断并续页。"
+  }
+ ]
+}

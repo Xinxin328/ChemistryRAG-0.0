@@ -1,0 +1,172 @@
+{
+ "page": {
+  "doc_id": "doc_d23e7f8ece71",
+  "pdf_page": 3,
+  "image": "step1/corpus_v1/review_images/doc_d23e7f8ece71-p003.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 与 b008 的 bbox 均为 x=51.5—291.5（左栏），ro=1 与 ro=9；公式 (3) 的碎片 b001—b007 的 bbox 全部落在 x=72.0—291.5、y=180.5—212.3 带内，ro=2—8；b009—b011 的 bbox 为 x=315.4—555.5（右栏），ro=10—12。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b012 为页眉 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，ro=0，bbox y=39.4—49.4。",
+   "左栏 b000 正文后接公式 (3)，公式被拆成 b001—b007 共 7 段，仅 b001 带 fragmented_formula_table_or_figure 标记；b002—b007 均未标记。",
+   "b008 左栏末段在 'increasing the distance threshold in each' 处截断，右栏 b009 以 'batch by steps of 10−3' 接续，跨栏断句完整。",
+   "b009 末尾粘上节标题 '■RESULTS AND DISCUSSION'；右栏正文自 b010 'Training Set Selection and Model Training.' 开始新的小节。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "(3)",
+    "segments": [
+     "doc_d23e7f8ece71:p003:b001",
+     "doc_d23e7f8ece71:p003:b002",
+     "doc_d23e7f8ece71:p003:b003",
+     "doc_d23e7f8ece71:p003:b004",
+     "doc_d23e7f8ece71:p003:b005",
+     "doc_d23e7f8ece71:p003:b006",
+     "doc_d23e7f8ece71:p003:b007"
+    ],
+    "defects": ["formula_not_transcribed"],
+    "note": "左栏 y=180—212 带内的公式碎片：b001 为 '= / + / M / M / M / N / s / 1 / 3 / 1 / 1 / ( / )'，b002 为 'i'，b003 为 'i / i'，b004 为 'i / test / test'，b005 与 b006 为 '2'，b007 为编号 '(3)'。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "under_flagged_formula",
+    "segments": [
+     "doc_d23e7f8ece71:p003:b002",
+     "doc_d23e7f8ece71:p003:b003",
+     "doc_d23e7f8ece71:p003:b004",
+     "doc_d23e7f8ece71:p003:b005",
+     "doc_d23e7f8ece71:p003:b006",
+     "doc_d23e7f8ece71:p003:b007"
+    ],
+    "finding": "公式 (3) 的 6 个碎片段 quality_flags 为 '-'，其中 b007 是孤立的公式编号行，应按 fragmented_formula_table_or_figure 或公式编号补标。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b012",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'The Journal of Physical Chemistry C / pubs.acs.org/JPCC / Article'，是期刊页眉，bbox y=39.4—49.4 位于版心之上。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "逐字含 'a committee of M = 32 KRR models,57'、'two-fold splits of the training data'、'the standard deviation si of the prediction of each model'，数值 M = 32 与符号保留；σ̂i 的组合符号粘连，引用号 '57' 粘在 'given by' 后，均不影响句意。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅为 '2'，bbox (226.9,180.5)—(230.2,187.5) 位于公式 (3) 的 y 带顶端，是上标碎片，无法转写。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 '= / + / M / M / M / N / s / 1 / 3 / 1 / 1 / ( / )'，flag 为 fragmented_formula_table_or_figure，是公式 (3) 的主体碎片，符号顺序已乱。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'i / i'，bbox (202.3,187.6)—(223.1,194.6) 落在公式 (3) 区域内，是下标碎片，无法转写。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅为 '2'，bbox (212.7,195.6)—(216.0,202.6) 与 b005 相隔约 8 pt，是另一处上标碎片，无法转写。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'i / test / test'，bbox (159.3,202.2)—(213.3,210.8) 位于公式 (3) 底部，是结构化 'Ntest' 类下标碎片，无法转写。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅为公式编号 '(3)'，bbox (279.9,203.3)—(291.5,212.3) 位于公式行右端，按规则孤立公式编号行 hold/formula。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": ["formula_not_transcribed"],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅为孤立字符 'i'，bbox (173.1,203.9)—(174.8,210.9) 位于公式 (3) 内，是下标碎片，无法转写。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "左栏长段逐字含 'where Ntest is the size of the test set'、'smooth overlap of atomic positions (SOAP) power spectra43 as implemented in librascal.58'、'1H environments of a subset of 1000 training structures'、'a total of 27,802 1H environments'、'batches of 50,000 samples'、'reached 10−2 for 1H and 10−3 for all other elements'，指数 10−2/10−3 与数值齐全；'computa- / tionally'、'FPS- / selected' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "右栏长段逐字含 'a maximum of 216 samples'、'a committee of eight KRR models'、'32 KRR models were trained'、'the RDKit60 Python package'、'atomic types of 6,960 out of the 10,593 final training structures and 1,443 out of the 1,759 test structures'、'plane-wave DFT calculations for 13 structures'，数值与软件名齐全；'environ- / ments' 连字符保留；段尾粘上节标题 '■RESULTS AND DISCUSSION'。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "逐字含 'Training Set Selection and Model Training.'、'we trained the model on shielding values computed by DFT, as was done previously for ShiftML1.15,36'，软件名 ShiftML1 与引用号完整，句意清楚。"
+  },
+  {
+   "segment_id": "doc_d23e7f8ece71:p003:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "逐字含 'This ensures both consistency in the training data'、'high-throughput computations'、'we use the two terms interchangeably'，词句完整无符号或数字；末句 'has a linear time and memory' 在页底截断，下一页续接。"
+  }
+ ]
+}

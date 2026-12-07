@@ -1,0 +1,83 @@
+{
+ "page": {
+  "doc_id": "doc_777432b5efaa",
+  "pdf_page": 5,
+  "image": "step1/corpus_v1/review_images/doc_777432b5efaa-p005.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "左栏 x 39.7—294.9：b000 (49.1—528.5) 与 b001 (531.0—742.7) 上下相衔；右栏 x 306.1—561.4：b002 (48.9—217.9) 在上，b003 (231.0—742.7) 占满余下整栏。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b001 的 'the relative stabilities (by 0.7 kJ mol−3 Si)' 使用 kJ mol−3，而同页其它能量单位均为 kJ mol−1（如 '10 kJ mol−1'、'12 kJ mol−1'）；文本层无法判定是页面原文还是指数解析错误，b001 因此 hold。",
+   "b000 末词 'Si nm−3' 在栏底截断，b001 以 'mostly due to…' 续接。",
+   "b001 末词 'as'、b003 末词 'cleavage' 均为分页截断。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "unit_or_exponent_suspicious",
+    "segments": [
+     "doc_777432b5efaa:p005:b001"
+    ],
+    "finding": "相对稳定性变化写作 '0.7 kJ mol−3 Si'，单位指数与其他能量值的 'kJ mol−1' 不一致，需人工核对页面原文。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_777432b5efaa:p005:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏上部 (39.7,49.1,294.9,528.5) 逐字含 'edge length of 25 Å'、'Si/Al = 1'、'96 water mole- cules'、'above 10 bars'、'at 500 K'、'4 meV atom−1'、'0.1 Si nm−3'，负号与单位完整；行末 'dif- fusion'、'de- alumination' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p005:b001",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "digits_or_units_wrong"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "左栏下部 (39.7,531.0,294.9,742.7) 写 'relative stabilities (by 0.7 kJ mol−3 Si)'，单位为 kJ mol−3，与同段 'MAD of about 10 kJ mol−1'、'12 kJ mol−1' 及 '−80 and −110 kJ/mol' 均不一致，无法确认单位是否正确。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p005:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏上部 (306.1,48.9,561.4,217.9) 逐字含 'FAU(Si/Al = 1) + 48H2O'、'during 10 ps long SCAN+D3(BJ) AIMD'、'“pinned hydroxonium”'、'before62'；'In con- clusion' 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p005:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏下部 (306.1,231.0,561.4,742.7) 逐字含 '(at 1600 and 3000 K)'、'for 1 ns'、'over the course of 5 ps'、'approx. 80 kJ mol−1 (at 450 K)'、'Si/Al = 1' 与图引用 'Fig. 2a'—'Fig. 2d'；行末 'config- urations'、'nanosh- eets' 连字符保留。"
+  }
+ ]
+}

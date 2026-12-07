@@ -1,0 +1,320 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 20,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p020.png",
+  "printed_page": 20,
+  "layout": "single_column",
+  "visual_anchor": "Bold subsection heading 'Mapped Force Field' at about y=443 px after a blank gap; italic 'Methods' and 'weights' in prose",
+  "reading_order_ok": true,
+  "page_findings": [
+   "No display equations or tables; prose with inline math",
+   "Inline definitions with stacked scripts (b018 kernel component, b027 bond vector r_p^s := R^s - R^i, b028 unit vector) are split across text lines and held",
+   "Author text refers to 'the Methods section' although this page is already within METHODS (author_text_quirk, not a parse error)"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p020-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p020-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p020-03.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p020-04.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p020:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('two major computational bottlenecks')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; bold k-bar_ia rendered '¯kiα', readable; ends 'predic-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; '¯kiα' readable; 'evaluation of the kernel between the' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'NT calls to the Gaussian kernel' (N_T)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'speed up the evaluation of ¯kiα. Second, every variance calculation'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('matrix-vector multiplication that is computationally expensive')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop 'further discussed in the Methods section.'; self-reference to Methods is on the page."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b007",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bold subsection heading 'Mapped Force Field' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('kernel function is used to build weights')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('contribute with a larger')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('dissimilar training data contributes less')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('force on an atom in its local environment')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'all the NT training set data points'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('weighted average of the training labels')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; 'In Eq. 11' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; '3NT-dimensional vector ¯kiα' readable."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'test atomic environment ρi ... training atomic environments ρj'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('specific subset size n, capturing n-body atomic')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b018",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Inline definition (k-bar_ia^(n))_jb = k_ab^(n)(rho_i^(n), rho_j^(n)) emitted with superscripts/subscripts on separate text lines; the stated identity is not readable."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('summed over the mappings of all “n”s')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; reference 'Eq.5' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image; 'Ref. [34]' and '(Eq.6)' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('contributions from n-atom subsets')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches image ('pairs of n-atom subsets')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'atomic environments ρi can be decom-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop ('n-atom subsets in ρi ... n-atom subset p')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; 'n −1 neighbor atoms' with minus present."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b027",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Defines bond vector r_p^s := R^s - R^i; superscript s and subscript p of r split onto separate lines and bold lost, so the definition is not reliably readable."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p020:b028",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Defines unit vector r-hat_p^s := r_p^s / r_p^s; each symbol's scripts split onto separate lines, definition unreadable; 'n −1' minus present."
+  }
+ ]
+}

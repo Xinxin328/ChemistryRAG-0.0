@@ -1,0 +1,73 @@
+predicted and experimentally measured shifts for this set. We
+obtain a RMSE of 0.47 ppm, compared to 0.35 ppm using
+DFT. For reference, the RMSE obtained on the experimental
+benchmark set for ShiftML1 (containing the six first molecular
+solids mentioned previously) is 0.41 ppm for ShiftML2,
+compared to 0.39 ppm for ShiftML1 and 0.36 for DFT. This
+further highlights that the accuracy of ShiftML1 for relaxed
+structures has been retained by ShiftML2, while extending the
+capabilities of the model to predict shifts for more chemically
+and structurally diverse structures. Notably, within the limits of
+the small experimental set used here, the accuracy against
+experimental shifts is found to decrease when including
+structures containing F, Cl, P, or K atoms, while DFT
+remained at the same level of accuracy. Because no such
+deterioration is observed for the structures in the test set (see
+Figure 2C), we attribute this to the chemical environments in
+the experimental set, which are not well represented in the
+training data.
+Computing DFT chemical shifts for the 13 structures
+required over 56 CPU days, while ShiftML2 required less than
+20 CPU minutes to predict the shifts of all atoms in the
+structures considered. If only 1H chemical shifts are required,
+this time is reduced to less than four CPU minutes, which
+corresponds to a more than 24,000-fold speedup compared to
+DFT shift computation.
+The ability to determine the correct structure from among a
+set of candidates based on comparison between experimental
+and computed shifts is key to NMR crystallography. Figure
+5B−D shows the RMSE between experimental and predicted
+1H shifts for different sets of candidate structures for cocaine,
+form 4 of AZD8329, and AZD5718. The correct candidates
+systematically yielded a chemical shift RMSE below 0.6 ppm
+and corresponded to the lowest RMSE among the sets of
+candidates for form 4 of AZD8329 and AZD5718 and to the
+second lowest RMSE for cocaine.
+Models for Other Nuclei. In addition to
+1H, we
+constructed models for all the other nuclei present in the
+Figure 3. Comparison of DFT-computed 1H shieldings and predictions using ShiftML1 (A, C, E) or ShiftML2 (B, D, F) on (A, B) the ShiftML1
+test set, (C, D) relaxed structures containing only H, C, N, O, and S in the ShiftML2 test set, and (E, F) MD structures containing only H, C, N, O,
+and S in the ShiftML2 test set. Black lines show perfect correlations.
+Table 1. Chemical Shift Root-Mean-Square Error (RMSE),
+Mean Absolute Error (MAE), and R2 Coefficient of
+ShiftML1 and ShiftML2 Compared to DFT-Computed
+Shieldingsa
+test set
+RMSE [ppm]
+MAE [ppm]
+R2
+ShiftML1
+0.48/0.46
+0.37/0.35
+0.98/0.98
+ShiftML2, relaxed only
+0.51/0.47
+0.38/0.35
+0.98/0.98
+ShiftML2, MD only
+0.98/0.53
+0.71/0.40
+0.91/0.97
+ShiftML2, all
+0.78/0.50
+0.54/0.38
+0.94/0.98
+aThe values are given for ShiftML1 and ShiftML2, separated by a
+slash.
+The Journal of Physical Chemistry C
+pubs.acs.org/JPCC
+Article
+https://doi.org/10.1021/acs.jpcc.2c03854
+J. Phys. Chem. C 2022, 126, 16710−16720
+16715

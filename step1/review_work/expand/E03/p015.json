@@ -1,0 +1,44 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 15,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p015.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "两栏整页参考文献：b000 的 bbox x=39.7-295.0、ro=0，b001 的 bbox x=306.1-561.4、ro=1，两块均纵向贯通 y=49.1-742.5。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页为参考文献列表续页：左栏 b000 为编号 27 末句至 47，右栏 b001 为编号 48 至 68。",
+   "编号单独成行（'28. /'、'48. /' …），条目内期刊卷页完整，未做纠正。",
+   "本页无表格、无公式、无可用性声明。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p015:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "参考文献条目续列，左栏自编号 27 残句 'polymorphic protein-binding domain in myosin-binding protein C. Structure 24, 2000–2007 (2016).' 起至 '47. Naughton, F. B. ...' ，属参考文献，不入索引。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p015:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏参考文献，编号 48（'Marrink, S. J. & Tieleman, D. P. ... Chem. Soc. Rev. 42, 6801–6822 (2013).'）至 68（'Yamada, T. et al. ... 19, 8967–8977 (2023).'），属参考文献。"
+  }
+ ]
+}

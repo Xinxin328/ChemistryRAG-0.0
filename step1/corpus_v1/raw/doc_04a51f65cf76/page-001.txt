@@ -1,0 +1,75 @@
+Article
+https://doi.org/10.1038/s41467-025-56572-9
+AlphaFold prediction of structural
+ensembles of disordered proteins
+Z. Faidon Brotzakis
+1,2,3, Shengyu Zhang1,3, Mhd Hussein Murtada
+1,3 &
+Michele Vendruscolo
+1
+Deep learning methods of predicting protein structures have reached an
+accuracy comparable to that of high-resolution experimental methods. It is
+thus possible to generate accurate models of the native states of hundreds of
+millions of proteins. An open question, however, concerns whether these
+advances can be translated to disordered proteins, which should be repre-
+sented as structural ensembles because of their heterogeneous and dynamical
+nature. To address this problem, we introduce the AlphaFold-Metainference
+method to use AlphaFold-derived distances as structural restraints in mole-
+cular dynamics simulations to construct structural ensembles of ordered and
+disordered proteins. The results obtained using AlphaFold-Metainference
+illustrate the possibility of making predictions of the conformational proper-
+ties of disordered proteins using deep learning methods trained on the large
+structural databases available for folded proteins.
+The application of deep learning methods to the protein folding pro-
+blem has transformed our ability to generate accurate models of the
+native states of proteins from the knowledge of their amino acid
+sequences1–5. The initial predictions of the native structures of proteins
+have also been recently extended to protein complexes5–7.
+These advances have prompted the question of whether it is
+possible to use this type of approach for the prediction of the con-
+formational ﬂuctuations of the native states of folded proteins8–16, and
+more generally for the characterisation of the structural properties of
+the native states of disordered proteins17–20. Support for this idea
+comes from the observation that AlphaFold performs as well as cur-
+rent state-of-the-art predictors of protein disorder21,22. It has also been
+reported that the predicted aligned error (PAE) maps from AlphaFold
+are correlated with the distance variation matrices from molecular
+dynamics simulations9, suggesting that AlphaFold provides informa-
+tion about the dynamics of proteins in addition to their structures.
+Since the native states of disordered proteins can be represented in
+terms of ensembles of conformations with statistical weights obeying
+the Boltzmann distribution17,19,23,24, a relevant goal is to extend AlphaFold
+to predict structural ensembles. In this work, we propose an approach to
+perform this task. We base this approach on the observation that
+AlphaFold can predict inter-residue distances even for disordered pro-
+teins, despite having been trained on folded proteins.
+The possibility of performing predictions about disordered pro-
+teins based on the information available for ordered proteins is
+important. This is because it enables the transfer to disordered pro-
+teins of inter-residue distance information derived from folded pro-
+teins. For the training of deep learning methods, large numbers of
+high-resolution structures of folded proteins are available in the Pro-
+tein Data Bank (PDB)25. By contrast structural ensembles of disordered
+proteins have been determined in much lower numbers and with less
+accuracy23, making it challenging to use them to train deep learning
+methods. As an alternative, training on model structural ensembles
+derived from molecular simulations has been reported26,27.
+In the AlphaFold pipeline, the predicted inter-residue distances
+are provided in the form of a distance map (or distogram), from which
+the structure of a protein can be constructed1. Currently, however,
+structure predictions by AlphaFold for disordered proteins are not
+fully consistent with small-angle X-ray scattering (SAXS) data18. This is
+because, for a disordered protein, the prediction problem consists in
+the translation of the predicted distance map into a structural
+ensemble, rather than a single structure. There are many well-
+Received: 6 March 2023
+Accepted: 23 January 2025
+Check for updates
+1Centre for Misfolding Diseases, Yusuf Hamied Department of Chemistry, University of Cambridge, Cambridge, UK. 2Institute for Bioinnovation, Biomedical
+Sciences Research Center “Alexander Fleming”, 16672 Vari, Greece. 3These authors contributed equally: Z. Faidon Brotzakis, Shengyu Zhang, Mhd Hussein
+Murtada.
+e-mail: mv245@cam.ac.uk
+Nature Communications|   (2025) 16:1632 
+1
+1234567890():,;
+1234567890():,;

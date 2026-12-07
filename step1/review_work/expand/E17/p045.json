@@ -1,0 +1,257 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 45,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p045.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 45,
+  "layout": "single_column",
+  "visual_anchor": "b000—b023 均为参考文献行：编号行 x 起 77.9，回行 x 起 104.5，右止 540；y 自 74.6 递增至 716.1；b024 bbox=(300.1,740.5,311.9,752.5) 页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为参考文献条目 (24)—(32)。",
+   "b003“Schl¨uter”与 b012 后文中的变音字母以分离 ¨ 字形出现；b004/b022 的 La2CuO4、3d 下标压平。",
+   "b024 页底数字 45 是页码，却被标为 references_candidate。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_7ed5f0ce8489:p045:b024"],
+    "finding": "页底孤立页码 45 被判为 references_candidate，应为 page_artifact。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b000“(24) Gunnarsson, O.; Andersen, O.; Jepsen, O.; Zaanen, J. Density-functional calculation”为第 24 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b001“of the parameters in the Anderson model: Application to Mn in CdTe. Phys. Rev. B”为第 24 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b002“1989, 39, 1708.”为第 24 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b003",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b003“(25) Hybertsen, M.; Schl¨uter, M.; Christensen, N. Calculation of Coulomb-interaction pa-”为第 25 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b004",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b004“rameters for La2CuO4 using a constrained-density-functional approach. Phys. Rev. B”为第 25 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b005",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b005“1989, 39, 9028.”为第 25 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b006",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b006“(26) Gunnarsson, O. Calculation of parameters in model Hamiltonians. Phys. Rev. B 1990,”为第 26 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b007",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b007“41, 514.”为第 26 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b008",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b008“(27) Pickett, W. E.; Erwin, S. C.; Ethridge, E. C. Reformulation of the LDA + U method”为第 27 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b009",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b009“for a local-orbital basis. Phys. Rev. B 1998, 58, 1201–1209.”为第 27 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b010",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b010“(28) Solovyev, I.; Imada, M. Screening of Coulomb interactions in transition metals. Phys.”为第 28 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b011",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b011“Rev. B 2005, 71, 045103.”为第 28 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b012",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b012“(29) Nakamura, K.; Arita, R.; Yoshimoto, Y.; Tsuneyuki, S. First-principles calculation”为第 29 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b013",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b013“of effective onsite Coulomb interactions of 3d transition metals: Constrained local”为第 29 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b014",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b014“density functional approach with maximally localized Wannier functions. Phys. Rev.”为第 29 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b015",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b015“B 2006, 74, 235113.”为第 29 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b016",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b016“(30) Shishkin, M.; Sato, H. Self-consistent parametrization of DFT + U framework using”为第 30 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b017",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b017“linear response approach: Application to evaluation of redox potentials of battery”为第 30 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b018",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b018“cathodes. Phys. Rev. B 2016, 93, 085135.”为第 30 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b019",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b019“(31) Springer, M.; Aryasetiawan, F. Frequency-dependent screened interaction in Ni within”为第 31 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b020",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b020“the random-phase approximation. Phys. Rev. B 1998, 57, 4364.”为第 31 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b021",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b021“(32) Kotani, T. Ab initio random-phase-approximation calculation of the frequency-”为第 32 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b022",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b022“dependent effective interaction between 3d electrons: Ni, Fe, and MnO. J. Phys.”为第 32 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b023",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b023“Condens. Matter 2000, 12, 2413.”为第 32 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p045:b024",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b024 内容仅“45”，bbox=(300.1,740.5,311.9,752.5) 页底居中，是孤立印出页码。"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "page": {
+  "doc_id": "doc_e4345168e5cb",
+  "pdf_page": 3,
+  "image": "step1/corpus_v1/review_images/doc_e4345168e5cb-p003.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "页面 y≈337 以上无 segment，图 2 所在区域被剔除；图注分两段：b003（x=39.7—294.9, y=337.7—385.2）与 b004（x=306.1—553.8, y=337.6—374.5）；正文 b000/b001 在左栏（x 39.7—294.9），b002 在右栏（x=306.1—561.4）一直延伸到 y=742.7。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "图 2 图注再次跨栏拆分：b003 结尾 'The two dihedral angles that' 由右栏 b004 的 'clearly distinguish the open and closed states are ψ181, ϕ182' 接续。",
+   "b001 把章节标题 'Results'、小节标题 'MD simulations of the open/closed state and identification of order parameters' 与正文并入同一 segment，文本本身完整。",
+   "本页含多个 Å 数值（4.3/11.5、7.8/4.0、2.68、5.22），Å 字符在文本层完好。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_e4345168e5cb:p003:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["reading_order_page_level"],
+   "table_ref": null,
+   "basis": "图注前半段逐字含 '10 × 100 ns MD simulations'、'Cγ atom of Asp181'、'Cζ atoms of Arg221 (d1) and Arg112 (d2)'，乘号与下标符号保留；'corre-'/'sponding' 连字符保留，句末在 segment 边界中断而续文见 b004。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "引言收尾段逐字含 'E. coli Dihydrofolate Reductase'，句子完整、无控制字符；'applic-'/'ability' 连字符保留。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "含 'Results' 与小节标题及正文，正文逐字有 '10 independent 100 ns long MD simulations'、'4.3/11.5 and 7.8/4.0 Å'、'ψ181 and ϕ182'、'Supplementary Fig. 1'，数值、Å 与希腊字母完整，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p003:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["reading_order_page_level"],
+   "table_ref": null,
+   "basis": "图注后半段逐字含 'ψ181, ϕ182'、'Asp181-Phe182 peptide bond'，并给出图注 a/b/c 三个面板说明，文本完整，与 b003 拼接成完整图注。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p003:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏主体逐字含 'Pro180-Asp181-Phe182-Gly183'、'type II conformation35'、'2.68 Å'、'5.22 Å'、'Gly183N-Pro180O'，数值与残基编号完整；'β-'/'turn'、'dis-'/'tance' 连字符保留，无控制字符。"
+  }
+ ]
+}

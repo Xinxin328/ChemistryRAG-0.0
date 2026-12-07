@@ -1,0 +1,592 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 39,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p039.png",
+  "printed_page": 9,
+  "layout": "single_column_with_full_width_figure",
+  "visual_anchor": "Supplementary Figure 2: left panel a red line-with-dots log-scale MAE vs grid number 2^3...128^3; right panel b magma heat map (grid number vs rank m) with 'M > full rank' white region and a 10^-0...10^-7 colour bar; 3-line caption; printed '9'.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Supplementary Figure 2 (convergence of MGP vs GP) with caption and methods prose; round-2 exclusion as references was wrong.",
+   "Figure text (ro 1-30) interleaves the two panels; log-axis tick labels lose their negative exponents in text ('10 / 1' for 10^-1, '10 / 0' for 10^-0) and superscript cubes ('23' for 2^3); excluded as figure_text so no index impact.",
+   "Spurious table candidate p039:t00 detected over the heat map of panel b.",
+   "Prose b047 '3NT = 300 ... NT = 100' (subscript T flattened) matches crop; no control characters on this page."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p039-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p039-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p039-03.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_3806d3c18816:p039:b000",
+     "doc_3806d3c18816:p039:b031",
+     "doc_3806d3c18816:p039:b032",
+     "doc_3806d3c18816:p039:b033",
+     "doc_3806d3c18816:p039:b034",
+     "doc_3806d3c18816:p039:b035",
+     "doc_3806d3c18816:p039:b036",
+     "doc_3806d3c18816:p039:b037",
+     "doc_3806d3c18816:p039:b038",
+     "doc_3806d3c18816:p039:b039",
+     "doc_3806d3c18816:p039:b040",
+     "doc_3806d3c18816:p039:b041",
+     "doc_3806d3c18816:p039:b042",
+     "doc_3806d3c18816:p039:b043",
+     "doc_3806d3c18816:p039:b044",
+     "doc_3806d3c18816:p039:b045",
+     "doc_3806d3c18816:p039:b046",
+     "doc_3806d3c18816:p039:b047"
+    ],
+    "finding": "Supplementary Figure 2 heading, caption and SI methods prose labelled references_candidate."
+   },
+   {
+    "kind": "spurious_table",
+    "segments": [
+     "doc_3806d3c18816:p039:b020"
+    ],
+    "finding": "Table candidate p039:t00 is the heat-map panel of Supplementary Figure 2."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p039:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Bold subheading 'Supplementary Figure 2: Convergence' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('a'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('b'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b029",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 0'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('23'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('Grid number of 3-body map (G)'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('M > full rank'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 1'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b028",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 1'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b030",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('MAE of uncertainties (eV/A)'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('43'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('MAE of forces (eV/A)'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b027",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 2'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 2'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('83'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b026",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 3'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('163'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 3'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b025",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 4'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('323'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b024",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 5'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 4'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('643'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 6'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('1283'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 5'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('10 / 7'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b001",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('23 / 43 / 83 / 163 323 643 1283'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('50 / 100 150 200 250'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('Rank (m)'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Text inside Supplementary Figure 2 plot area ('Grid number of 3-body map (G)'): panel letter / tick label / axis label / annotation."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b031",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Caption line 'FIG. 2: a. Convergence of the MGP force w.r.t. the GP forces with different grid numbers' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b032",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Caption line '(G). b. Convergence of the MGP uncertainty prediction w.r.t. the GP uncertainty with' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b033",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Caption end 'different grid numbers (G) and SVD ranks (m)' matches crop."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b034",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'As a demonstration of the accuracy of the mapping method, a training set of 100 atomic' matches; 100 verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b035",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'environments from the stanene system is used to build up the Gaussian Process model, based' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b036",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'on which the MGP with mapped force and uncertainty is constructed. Then the GP and' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b037",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'MGP are used to predict both the forces and uncertainties for a testing configuration, and' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b038",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'the mean absolute error (MAE) of the MGP predictions with respect to the GP predictions' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b039",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'are computed.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b040",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'The Gaussian process model uses 2+3-body kernel functions with optimized hyperpa-' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b041",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'rameters. The 2-body component and the 3-body component are mapped separately and' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b042",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'summed over in prediction. The uncertainty mapping for the 2-body component is cheap in' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b043",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'... and is fixed using 144 grid' matches; 144 verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b044",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'points and full rank 144. The uncertainty mapping for the 3-body component is constructed' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b045",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'ranging from 2 × 2 × 2 to 128 × 128 × 128' with × retained; matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b046",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement"
+   ],
+   "table_ref": null,
+   "basis": "'the y-axis of Fig.2b. For each grid number, different ranks are used for prediction, ranging' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p039:b047",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "embedded_supplement",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Crop: 'from 5 to 3N_T = 300 (the full rank with N_T = 100 training points)'; text '3NT = 300 ... NT = 100' with subscript flattened; values match."
+  }
+ ]
+}

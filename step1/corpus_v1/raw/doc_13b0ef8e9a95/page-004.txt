@@ -1,0 +1,153 @@
+4
+weight to all the sub-ensembles, but it is also possible to
+add some λ-dependent weights and give diﬀerent impor-
+tance to diﬀerent Pλ(x).
+Without loss of generality, one can consider λ = 0 to
+be inside the desired interval ∆λ. It is then possible to
+run a simulation at λ = 0 and use the OPES scheme
+to iteratively optimize a bias that allows one to sample
+p{λ}(x). Before proceeding to explicitly write the target
+distribution and the bias potential, we express Pλ(x) as
+Pλ(x) = P0(x) e−uλ(x)+u0(x) Z0
+Zλ
+= P0(x) e−∆uλ(x)+∆F (λ) ,
+(4)
+where ∆uλ(x) = uλ(x) −u0(x) is the potential energy
+diﬀerence and
+∆F(λ) = −log Zλ
+Z0
+= −log⟨e−∆uλ⟩u0 ,
+(5)
+is the dimensionless free energy diﬀerence from the refer-
+ence system u0, that can be expressed also as an ensemble
+average, indicated with the notation ⟨·⟩u0. Our expanded
+target thus becomes
+p{λ}(x) = P0(x)
+1
+N{λ}
+X
+λ
+e−∆uλ(x)+∆F (λ) .
+(6)
+In order to deﬁne the target bias, we ﬁrst rewrite
+Eq. (1) as
+v(x) = −log ptg(x)
+P0(x) .
+(7)
+Finally the adimensional bias needed to sample the ex-
+panded target p{λ}(x) is:
+v(x) = −log
+ 
+1
+N{λ}
+X
+λ
+e−∆uλ(x)+∆F (λ)
+!
+,
+(8)
+that bears some resemblance to the one adopted in par-
+allel bias metadynamics[45].
+Note that in writing the bias in this way P0(x) can-
+cels out.
+It follows that the bias potential v(x) de-
+pends on the coordinates x only through the N{λ} quan-
+tities ∆uλ(x).
+We shall refer to these ∆uλ as expan-
+sion collective variables. The expansion CVs completely
+characterize the expansion, since not only the bias, but
+also ∆F(λ), Eq. (5), and the expanded target distribu-
+tion p{λ}(x), Eq. (6), are unambiguously deﬁned through
+these quantities. We will see how, by properly choosing
+the expansion CVs ∆uλ(x), it is possible to sample dif-
+ferent kinds of expanded ensembles. For each of them we
+will also highlight the connection between these expan-
+sion CVs and more traditional CVs that have a straight-
+forward physical interpretation.
+Our target bias, Eq. (8), depends on the free energy
+along the λ parameter, ∆F(λ), that is in general un-
+known. In the OPES spirit we will reach the target bias
+iteratively, by estimating on the ﬂy ∆F(λ) via a reweight-
+ing procedure, and using such estimate to deﬁne the ap-
+plied bias.
+A.
+Iterative OPES Scheme
+The free energy diﬀerence ∆F(λ) deﬁned in Eq. (5) can
+be written using an ensemble average over the reference
+unbiased system u0[46]. However, estimating ⟨e−∆uλ⟩u0
+from an unbiased trajectory is practically impossible due
+to the extremely small overlap between P0 and e−∆uλ.
+For this reason we use reweighting to write it as an aver-
+age over the biased ensemble
+e−∆F (λ) = ⟨e−∆uλ⟩u0 = ⟨e−∆uλ+v⟩u0+v
+⟨ev⟩u0+v
+,
+(9)
+where the ensemble average ⟨·⟩u0+v is computed as a time
+average over a biased trajectory. In this way, one can
+obtain a much more accurate estimate of ∆F(λ).
+The problem with this procedure is that the target
+bias v, Eq. (8), is itself a function of ∆F(λ). Therefore
+we set up an iterative scheme that consists in running
+a biased simulation whose bias is based on the estimate
+of the free energy diﬀerence that we obtain via on-the-ﬂy
+reweighting. At step n the simulation runs with potential
+u0(x) + vn(x), where
+vn(x) = −log
+ 
+1
+N{λ}
+X
+λ
+e−∆uλ(x)+∆Fn(λ)
+!
+.
+(10)
+The reweighted estimate ∆Fn(λ) is updated at every it-
+eration step n. In between the iteration steps there is a
+ﬁxed short stride where the simulation proceeds and both
+∆Fn(λ) and the bias vn(x) are kept constant. The free
+energy estimate at the nth step can be explicitly written
+as
+∆Fn(λ) = −log
+
+
+
+
+nP
+k=1
+e−∆u(k)
+λ +v(k)
+k−1
+nP
+k=1
+ev(k)
+k−1
+
+
+
+,
+(11)
+where we use the notation ∆u(k)
+λ
+≡∆uλ(xk) and v(k)
+n
+≡
+vn(xk), with xk the conﬁguration at the kth simulation
+step.
+As the bias approaches convergence, the ensemble sam-
+pled approaches the target one, and the ∆Fn(λ) esti-
+mates become more and more accurate. Thus not only
+do we obtain the target bias, but we also have an esti-
+mate of the free energy as a function of the λ parameter,
+i.e. ∆F(λ). Our iterative scheme is similar in spirit to
+the one used in integrated tempering sampling[30], but
+the two diﬀer both in their implementation and in their
+applications.
+Eqs. (10) and (11) are the explicit OPES iterative
+equations used for sampling the expanded ensemble de-
+ﬁned by the target distribution p{λ}(x), Eq. (3), and are
+at the heart of our method. In the following sections we
+will show how these equations can be used to sample dif-
+ferent expanded ensembles, simply by specifying diﬀerent
+expansion CVs ∆uλ(x). Once these are chosen, the only

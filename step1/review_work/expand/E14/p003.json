@@ -1,0 +1,296 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 3,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p003.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 3,
+  "layout": "single_column",
+  "visual_anchor": "b000–b026 全部正文段 bbox 统一为 x=72.0–540.0 通栏单列，行距约 22 pt；b027 页码 (303.1,740.5,308.9,752.5) 底部居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为第 1 节正文续页，单栏通排，无标题、图、表。",
+   "上标引文号行内化（12、13、14、8,15、16,17 等），已逐条登记 caveat。",
+   "b000/b021/b024 行末连字符保留，跨段拼合为 localized / behavior / system。",
+   "底部孤立数字 '3' 为印出页码。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'to a strong (one-electron) self-interaction component. This is particularly severe for local-'，行末连字符保留，下一段接 'ized'，拼合为 'localized'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'ized electrons, that over-delocalize and over-hybridize with their ligands. So, the DFT+U'，over-delocalize 连字符逐字保留，DFT+U 记号完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'correction should be seen as a self-interaction correction, providing an approximate screened' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Fock-like contribution; this was stated early on, highlighting how even for molecular systems'，'Fock-like' 连字符与分号保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'containing only one site (i.e., one TM atom) the electronic-structure description provided'，括号与 'electronic-structure' 连字符完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "句末 'by DFT+U is greatly improved, both qualitatively and quantitatively.12 In other words,'，引文号 12 粘在句点后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'while the original Hubbard model was concerned with the correlation effects that appear' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'on a lattice, where each site can only contain 0, 1 or 2 electrons, the functional form that'，数字 0、1、2 与前一句的 'one site' 一致，无数字丢失。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'the model inspires, once applied to the continuum of the electron gas of approximate DFT,' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'does not any more account for correlations between sites, but counteracts the tendency of' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'strongly localized electrons to hybridize with their ligands, driven by incomplete cancellation' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'in the Hartree term of the one-electron self-interaction. This can be easily argued not only' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'by applying DFT+U to molecules,12 but also by the simple observation that changing the'，引文号 12 随 'molecules,' 输出。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'value of U changes the charge transfer to/from the ligands,13 but does not transfer charge'，引文号 13 随 'ligands,' 输出，'to/from' 斜杠保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'to the Hubbard manifolds on the other sites, highlighting the completely different physics of' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'the Hubbard Hamiltonian on a lattice, and the Hubbard U correction in the continuum of' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Kohn-Sham electrons. Incidentally, strongly correlated materials have almost invariably very'，Kohn-Sham 连字符完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'localized d or f electrons, so do benefit from DFT+U – but not because the latter improves'，轨道字母 d/f 保留，破折号 – 保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'the treatment of correlations, but just because it decreases the self-interaction errors (SIE).'，SIE 缩写在括号内完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'It is important to iterate that PWL is a property that a system must obey on the global'，PWL 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'scale, i.e., with respect to the changes in the total number of electrons.14 DFT+U, on the'，引文号 14 粘在句点后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'other hand, seeks to eliminate the curvature locally by restoring the piece-wise linear behav-'，行末连字符保留，下一段接 'ior'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'ior in a subspace known as the Hubbard manifold.8,15 The relation between self-interaction'，引文号 8,15 粘在句点后。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'and piecewise linearity in many-electron systems is somewhat confusing; in fact, Koopmans'，分号与 'many-electron' 连字符完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "'functionals16,17 impose (very accurately) piecewise linearity on each orbital in a given sys-'，引文号 16,17 粘在 'functionals' 后；行末连字符保留，下一段接 'tem'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'tem, but do not correct self-interaction; the integer Koopmans functional (KI) provides the'，KI 缩写与分号完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'same exact total energy of the base functional (LDA or GGA), but a completely different'，LDA/GGA 缩写逐字。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p003:b027",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立数字 '3'，bbox=(303.1,740.5,308.9,752.5) 底部居中，为页码。"
+  }
+ ]
+}

@@ -1,0 +1,365 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/multiscale/10.1038_s41524-022-00845-0",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "doc": 23,
+  "dataset": 462,
+  "script": 2,
+  "other": 520,
+  "figure_data": 158,
+  "output": 460,
+  "paper_input": 86
+ },
+ "files_checked": 558,
+ "software_repos": [],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/cubic_DFT/bto.in",
+   "kind": "paper_input",
+   "size": 1025,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/cubic_DFT/supercell-002.in",
+   "kind": "paper_input",
+   "size": 21237
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/cubic_DFT/supercell.in",
+   "kind": "paper_input",
+   "size": 21237
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/cubic_DFT/supercell-001.in",
+   "kind": "paper_input",
+   "size": 21237
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/cubic_DFT/bto-002.in",
+   "kind": "paper_input",
+   "size": 3426,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/cubic_DFT/supercell-003.in",
+   "kind": "paper_input",
+   "size": 21237
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/cubic_DFT/bto-003.in",
+   "kind": "paper_input",
+   "size": 3426,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/cubic_DFT/bto-001.in",
+   "kind": "paper_input",
+   "size": 3426,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/rhombo.in",
+   "kind": "paper_input",
+   "size": 1016,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/rhombo-003.in",
+   "kind": "paper_input",
+   "size": 21645,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/rhombo-005.in",
+   "kind": "paper_input",
+   "size": 21645,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/supercell-005.in",
+   "kind": "paper_input",
+   "size": 21248
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/supercell-008.in",
+   "kind": "paper_input",
+   "size": 21248
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/supercell.in",
+   "kind": "paper_input",
+   "size": 21248
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/rhombo-006.in",
+   "kind": "paper_input",
+   "size": 21645,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/supercell-007.in",
+   "kind": "paper_input",
+   "size": 21248
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/supercell-001.in",
+   "kind": "paper_input",
+   "size": 21248
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/rhombo-008.in",
+   "kind": "paper_input",
+   "size": 21645,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/rhombo-002.in",
+   "kind": "paper_input",
+   "size": 21645,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/rhombo-007.in",
+   "kind": "paper_input",
+   "size": 21645,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/rhombo-001.in",
+   "kind": "paper_input",
+   "size": 21645,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/supercell-004.in",
+   "kind": "paper_input",
+   "size": 21248
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/supercell-003.in",
+   "kind": "paper_input",
+   "size": 21248
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/rhombo-004.in",
+   "kind": "paper_input",
+   "size": 21645,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Phonons/rhombo_DFT/supercell-002.in",
+   "kind": "paper_input",
+   "size": 21248
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/FEP/Tetra_170K.xyz",
+   "kind": "dataset",
+   "size": 870262,
+   "info": {
+    "atoms_first": 320,
+    "energy": false,
+    "forces": false,
+    "frames": "50 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/FEP/Cubic_194K.xyz",
+   "kind": "dataset",
+   "size": 870280,
+   "info": {
+    "atoms_first": 320,
+    "energy": false,
+    "forces": false,
+    "frames": "50 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/FEP/Tetra_194K.xyz",
+   "kind": "dataset",
+   "size": 870279,
+   "info": {
+    "atoms_first": 320,
+    "energy": false,
+    "forces": false,
+    "frames": "50 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/FEP/Cubic_170K.xyz",
+   "kind": "dataset",
+   "size": 870274,
+   "info": {
+    "atoms_first": 320,
+    "energy": false,
+    "forces": false,
+    "frames": "50 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Dipole_rotation/BTO_111_path1.xyz",
+   "kind": "dataset",
+   "size": 36980,
+   "info": {
+    "atoms_first": 40,
+    "energy": false,
+    "forces": false,
+    "frames": "31 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Dipole_rotation/BTO_111_path2.xyz",
+   "kind": "dataset",
+   "size": 36980,
+   "info": {
+    "atoms_first": 40,
+    "energy": false,
+    "forces": false,
+    "frames": "31 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Dipole_rotation/DFT_calculations/BTO_111_path2.cif",
+   "kind": "dataset",
+   "size": 90975
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/MDsimulations/Sims_5x5x5/NST/Atmo_press/50K/BaTiO3_cubic_5x5x5.extxyz",
+   "kind": "dataset",
+   "size": 19221,
+   "info": {
+    "atoms_first": 625,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/MDsimulations/Sims_5x5x5/NST/Atmo_press/50K/BaTiO3_MD.out",
+   "kind": "output",
+   "size": 20855
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/MLframework/Polarization/all_pol_geoms.xyz",
+   "kind": "dataset",
+   "size": 1941131,
+   "info": {
+    "atoms_first": 40,
+    "energy": false,
+    "forces": false,
+    "frames": "840 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/MDsimulations/Sims_5x5x5/NST/Atmo_press/50K/BaTiO3_MD.xc.xyz",
+   "kind": "dataset",
+   "size": 1236642,
+   "info": {
+    "atoms_first": 625,
+    "energy": false,
+    "forces": false,
+    "frames": "41 frames",
+    "lattice": false
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/Validation/Dipole_rotation/DFT_calculations/BTO_111_path1.cif",
+   "kind": "dataset",
+   "size": 90975
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/MDsimulations/Sims_5x5x5/NST/P_30GPa/250K/BaTiO3_cubic_5x5x5.extxyz",
+   "kind": "dataset",
+   "size": 19221,
+   "info": {
+    "atoms_first": 625,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/MLframework/GAP/Training_set.xyz",
+   "kind": "dataset",
+   "size": 6433234,
+   "info": {
+    "atoms_first": 40,
+    "energy": true,
+    "forces": true,
+    "frames": "1458 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip!/BaTiO3_MaterialsCloud/MDsimulations/Sims_5x5x5/NST/Atmo_press/328K/BaTiO3_cubic_5x5x5.extxyz",
+   "kind": "dataset",
+   "size": 19221,
+   "info": {
+    "atoms_first": 625,
+    "energy": false,
+    "forces": false,
+    "frames": "1 frames",
+    "lattice": true
+   }
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.24435_materialscloud_xq-rg/BaTiO3_MaterialsCloud.zip",
+   709199544
+  ],
+  [
+   "data/10.24435_materialscloud_xq-rg/DFT_trainingset_validation-002.aiida",
+   2491747996
+  ],
+  [
+   "data/10.24435_materialscloud_xq-rg/files_description.md",
+   390
+  ],
+  [
+   "meta.json",
+   1459
+  ],
+  [
+   "paper.pdf",
+   1850123
+  ]
+ ]
+}

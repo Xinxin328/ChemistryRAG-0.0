@@ -1,0 +1,84 @@
+{
+ "page": {
+  "doc_id": "doc_db88ead959ff",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_db88ead959ff-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "single_column",
+  "visual_anchor": "b000 (y=128.1-142.1) 与 b004 (y=149.5-159.9) 为顶部窄条，起点 x=43.6/46.6；b001 标题 bbox 宽 486.6pt（43.6-530.2）横跨整版，b003 摘要 bbox 宽 464.7pt，b005 脚注 bbox 宽 508.1pt（43.6-551.7）；ro 0-5 与 bbox 自上而下单调一致，无左右分栏",
+  "reading_order_ok": true,
+  "page_findings": [
+   "首页为期刊文章页：顶部 ARTICLE 标签（b000）与 DOI/OPEN 行（b004）属期刊页眉。",
+   "b005 位于页面最底部，为单位与通讯作者邮箱脚注，同时含 6 个单位地址和 correspondence 邮箱行。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_db88ead959ff:p001:b000",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 'ARTICLE'，是期刊栏目标签，不是知识内容；bbox y=128.1-142.1 位于页面顶部标题之上。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p001:b004",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'DOI: 10.1038/s41467-018-03866-w / OPEN'，是期刊页眉的 DOI 与开放获取标识；bbox y=149.5-159.9 紧接 ARTICLE 标签下方。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "标题逐字为 'Large thermoelectric power factor from crystal symmetry-protected non-bonding orbital in half-Heuslers'，'half-' 与 'Heuslers' 间为原词连字符的换行，未丢字符；bbox 宽 486.6pt 居版面上部。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p001:b002",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "作者行含姓名与单位上标数字（如 'Hangtian Zhu2'、'Bolin Liao5'），上标被压平为同行数字，姓名本身逐字完整；换行以 ' / ' 标记，未混入正文。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p001:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "摘要段文本完整，破折号与连字符（'material—the combination'、'electron–acoustic phonon'）逐字保留，无控制字符；bbox y=326.3-503.1、宽 364.7pt，为整段正文。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p001:b005",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "单位脚注文本逐字完整，可读出 'Massachusetts Institute of Technology, Cambridge, MA 02139'、'Helmholtzstraße 20, 01069 Dresden' 等地址与单位编号 1-6；末尾为通讯邮箱行（zren@uh.edu、gchen2@mit.edu）；bbox y=688.0-738.8 位于页面底部。"
+  }
+ ]
+}

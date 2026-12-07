@@ -1,0 +1,177 @@
+use here is given in Section 3 of ref. 73. With these features deﬁned, we
+detail how the potential energy surface and the polarization models are
+constructed. Turning our attention to the speciﬁcs of modeling BaTiO3, we
+report the training and validation of our ML model. Furthermore, we
+develop physically-inspired order parameters, which we use to characterize
+and interpret our results from subsection “Thermodynamics of BaTiO3”.
+Finally, we report the computational details of the ML-MD simulations.
+Symmetry-adapted features
+To construct the family of features that are relevant for this paper, we
+make use of the atom-centered density-correlation framework118. The
+starting point is the deﬁnition of a set of features, namely 〈anlm∣A; ρi〉, from
+an expansion of the atomic density for an environment i of structure A, as
+in Equation (31) of ref. 118. The different indices in the bra identify the
+chemical species (a), radial function (n), and angular momentum (l, m), the
+latter being especially important to track the symmetry of the features.
+Symmetry-adapted descriptors can be obtained as a symmetrized
+average (referred to by an overline decoration) of the tensor product of ν
+sets of expansion coefﬁcients, resulting in density-correlation features
+hqjρν
+i ; λμi. While the generic index q only enumerates the features, the
+other indices encode the physical meaning of these descriptors. There are
+two fundamental parameters: (a) the body-order exponent ν, which
+indicates that the features describe the relative position of ν neighbors of
+the central atom and (b) the λ, μ coefﬁcients, which determine how the
+descriptor transforms under rotations—namely as spherical harmonics Yμ
+λ.
+This framework allows us to build features that are not only invariant to
+rotations but also explicitly covariant (more generally called equivariant)
+features of any tensor order. Such equivariant features were ﬁrst
+introduced by ref. 119, for vector features, and in ref. 35 for tensors of
+arbitrary order. Equivariant features are now
+gaining considerable
+popularity, especially for graph convolutional neural networks to predict
+scalar and tensor properties61,120–123. In this work we only deal with
+spherical invariants or SOAP descriptors74—corresponding to λ = 0, μ = 0
+and λ = 1, μ = (−1, 0, +1) features, representing spherical equivariants of
+order 1. For instance, SOAP power spectrum features, which are invariant
+under rotations, are obtained from the contraction of two sets of
+coefﬁcients (ν = 2):
+han; a0n0; ljA; ρ2
+i
+; 00i 
+X
+m
+hanlmjA; ρiihA; ρija0n0lmi:
+(8)
+These features can thus be written as hqjA; ρ2
+i
+i.
+Similarly, the simplest example of equivariant features only encodes
+information on the radial distribution of neighbors. They are equivalent to
+the density coefﬁcients themselves:
+hq ¼ ðanÞjA; ρ1
+i
+; λμi ¼ hanλμjA; ρii;
+(9)
+An extension of this construction allows one to build symmetry-adapted
+tensors of arbitrary rank and body order65.
+Given that, in order to learn dipole moments and polarizations, we
+only need the special case of vector-valued features, we ﬁnd it
+convenient to exploit the relationship between real-valued spherical
+harmonics of order λ = 1 and the Cartesian coordinates α = (x, y, z) to
+deﬁne Cartesian equivariants
+hqjA; ρν
+i ; α ¼ ðx; y; zÞi  hqjA; ρν
+i ; λ ¼ 1 μ ¼ ð1; 1; 0Þi;
+(10)
+The Cartesian equivariants of Equation (10) now explicitly transform as a
+3-vector under rotations:
+hqj^RA; ρν
+i ; αi ¼
+X
+α0
+Rαα0hqjA; ρν
+i ; α0i:
+(11)
+^RA indicates an arbitrary rotation of a structure A, while Rαα0 is its
+representation as a 3 × 3 Cartesian matrix. We use this family of features to
+model the polarization of a BaTiO3 structure and to build an order
+parameter to distinguish the R-O-T-C phases (see Results, subsection
+“Thermodynamics of BaTiO3”). We refer the reader to refs. 70,73 and the
+documentation of librascal124 for implementation details.
+Potential energy surface
+A Gaussian approximation potential (GAP) is constructed by linear
+regression of energies E and atomic force components
+fr
+f gN
+r¼1, where N
+is the number of atoms, in the space of the kernels of these descriptors,
+representing the degree of correlation between the structures.
+In order to control the computational cost of the calculation of energies
+and forces, we also construct a sparse set of representative atomic
+environments J that are used to deﬁne a basis of kernels k(⋅, Jj) in order to
+approximate the structure-energy relation. This is discussed further in
+subsection “Training the ML model for BaTiO3”.
+We write the target properties as a sum of kernel contributions:
+E ¼ P
+i2A
+P
+j2J
+bjkðAi; JjÞ
+fr ¼ ∇rE;
+(12)
+where the kernel is built as a function of a set of atom-centered invariant
+features 〈q∣Ai〉, the index j runs over all environments Jj in the sparse set J
+and bj are the weights on each sparse environment to be determined via
+ridge regression. Here we use SOAP power spectrum features, hqjA; ρ2
+i
+i,
+and we compute the kernel between atomic environments as a scalar
+product raised to an integer power kðAi; A0
+i0Þ ¼ ðP
+qhAijqihqjA0
+i0iÞζ, using
+ζ = 4 here, to introduce nonlinear behavior.
+Polarization model
+Besides this potential energy model, we construct a fully ﬂexible,
+conformationally sensitive dipole moment surface for the material by
+employing the symmetry-adapted Gaussian process regression (SA-GPR)
+framework35, previously benchmarked in the context of molecules in
+ref. 125 and proven to extend to the condensed phase in ref. 81. Even
+though the cell polarization (or dipole) is not uniquely deﬁned in periodic
+boundary conditions97,98, we can still make a model for only a single
+branch of this polarization manifold with suitable pre-processing of the
+training data, detailed in Supplementary Note 3. This branch choice is
+essentially equivalent to ﬁxing the polarization to be a single continuous
+function whose linearization about P = 0 is the product of Born effective
+charges and displacement from some non-polar reference structure, in the
+spirit of ref. 126.
+As with existing SA-GPR approaches, the total dipole of the cell is
+decomposed into vector-valued atomic contributions. In analogy to
+Equation (12), we express the total dipole M and polarization P of a
+structure A as:
+MðAÞ ¼
+X
+i2A
+X
+j2J0
+bjkðAi; JjÞ;
+(13)
+PðAÞ ¼ MðAÞ
+VA
+:
+(14)
+Our model works with total dipoles rather than polarizations as only the
+former are size extensive. A key advantage of this model is that we
+represent the dipole moment as a sum of atom-centered contributions
+(effectively, “partial dipoles”, in analogy to partial charges), giving us a
+spatially resolved, atomistic picture of how the different parts of
+the system contribute to the total polarization. Note that in contrast to
+the model described in ref. 125, we do not deﬁne an additional partial-
+charge model, since such a model would depend on the choice of the unit-
+cell and be incompatible with the modern theory of polarization. The only
+situation in which we use nonzero partial charges is in the linearized
+effective-charge model used to shift the training-set polarizations to the
+same branch; these effective charges are not used in the production
+model. As already remarked in ref. 96 and later in ref. 125, this information
+can give us a much deeper insight into the physics of the system than
+predicting the total dipole alone. In this study, we use this information to
+deﬁne Ti-centered unit-cell dipoles by an appropriate sum of atomic partial
+dipoles. The dipole of the Ti-atom is added to the dipoles from
+neighboring O and Ba atoms, with the neighboring contributions weighted
+(by 1/2 for O and 1/8 for Ba) so that the sum of the unit-cell dipoles is still
+equal to the total cell dipole. These unit-cell dipoles were used to make
+Figs. 1 and 2.
+The model is trained on the same set of structures as the potential
+energy surface from subsection “Potential energy surface” but uses
+different training data and, generally, a different sparse set J0 each with a
+different set of weights {b}. These weights take the form of 3-component
+vectors, corresponding to the kernel kðAi; A0
+i0Þ, which is now a rank-2
+Cartesian tensor (i.e., a 3 × 3 matrix) for any pair of environments. This
+kernel is computed, as in the scalar case, as an inner product of
+L. Gigli et al.
+11
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences
+npj Computational Materials (2022)  209 

@@ -1,0 +1,62 @@
+{
+ "page": {
+  "doc_id": "doc_8e13fbc56035",
+  "pdf_page": 7,
+  "image": "step1/pilot_v3/review_images/doc_8e13fbc56035-p007.png",
+  "printed_page": 7,
+  "layout": "two_column",
+  "visual_anchor": "Top of left column is large-font Discussion text; below the bold 'Methods' heading the rest of the page switches to smaller Methods font; right column has bold run-in headings 'Training with multiple datasets', 'DFT calculation conditions', 'Trained properties', 'Neural network architecture'; no figures",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Re-reviewed independently of round 2 (which passed all 7 segments). Two segments are now held. b001 drops the overbar in the space group F-43m (printed F with barred 4, 3m) and gives 'F43m'. b002 renders '~6 × 10^4 GPU days' as '~6 × 104 GPU days', losing the exponent.",
+   "Pm3m and Fm3m are printed without an overbar on this page (checked at 600 dpi), so only F-43m loses a symbol.",
+   "The 'U−J' minus is preserved as U+2212 in b004; ωB97X-D, Γ-point and GGA+U are intact.",
+   "b001 starts with the section heading 'Methods' merged into the first Methods paragraph."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p007-01.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p007-02.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p007-03.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p007-04.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p007-05.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p007-06.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p007-07.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "exponent_lost",
+    "segments": ["doc_8e13fbc56035:p007:b002"],
+    "finding": "Compute budget is printed as '~6 × 10^4 GPU days' (superscript 4); the text reads '~6 × 104 GPU days', i.e. 624 instead of 60,000. Round 2 passed this segment."
+   },
+   {
+    "kind": "sign_or_symbol_lost",
+    "segments": ["doc_8e13fbc56035:p007:b001"],
+    "finding": "Zincblende space group printed as italic F with overbarred 4, then 3m; the text gives '(F43m)', which drops the bar (a different space-group symbol). Round 2 passed this segment."
+   }
+  ],
+  "software_versions": [
+   {"software": "Gaussian", "version": "16", "segment_id": "doc_8e13fbc56035:p007:b004", "quote": "implemented in Gaussian 16"},
+   {"software": "VASP (Vienna Ab-initio Simulation Package)", "version": "5.4.4", "segment_id": "doc_8e13fbc56035:p007:b004", "quote": "(VASP), version 5.4.4, with GPU acceleration"}
+  ],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "Supplementary Data 1 (simulation script files and output data)", "segment_id": "doc_8e13fbc56035:p007:b000"},
+   {"kind": "data", "pointer": "HME21 (high-temperature multi-element 2021) dataset, a portion of the PFP dataset (citation 52); Supplementary Note 17", "segment_id": "doc_8e13fbc56035:p007:b002"},
+   {"kind": "code", "pointer": "Supplementary Data 2 (corresponding code for HME21 benchmark)", "segment_id": "doc_8e13fbc56035:p007:b006"},
+   {"kind": "supplement", "pointer": "Supplementary Notes 7, 10, 19 (dataset)", "segment_id": "doc_8e13fbc56035:p007:b001"},
+   {"kind": "supplement", "pointer": "Supplementary Note 20 (additional benchmark)", "segment_id": "doc_8e13fbc56035:p007:b003"},
+   {"kind": "supplement", "pointer": "Supplementary Notes 18, 1, 9 (HME21 benchmark, OC20 benchmark, invariance comparison)", "segment_id": "doc_8e13fbc56035:p007:b006"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_8e13fbc56035:p007:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "Discussion continuation matches crop: 'Supplementary Data 1', the three numbered properties (1)-(3), 'significantly faster speed than that of DFT'."},
+  {"segment_id": "doc_8e13fbc56035:p007:b001", "decision": "hold", "content_kind": "body_text", "defects": ["sign_or_symbol_lost"], "caveats": ["superscript_citation_merged", "reading_order_page_level"], "table_ref": null, "basis": "Methods dataset text otherwise matches crops (nine elements H...Br, 'maximum of eight atoms', 'H–Kr', '45 elements', 'ANI−114' = ANI−1 plus citation 14). But the zincblende space group printed with an overbarred 4 is given as '(F43m)', losing the bar."},
+  {"segment_id": "doc_8e13fbc56035:p007:b002", "decision": "hold", "content_kind": "body_text", "defects": ["exponent_lost"], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "'H–Bi', 'HME21', 'Supplementary Note 17' match, but the printed '~6 × 10^4 GPU days' (superscript 4) reads '~6 × 104 GPU days' in text, which changes the number."},
+  {"segment_id": "doc_8e13fbc56035:p007:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "'Training with multiple datasets' paragraphs match crop: OC20 dataset as additional training data, DFT-condition labels, 'Supplementary Note 20'."},
+  {"segment_id": "doc_8e13fbc56035:p007:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "line_end_hyphen_retained"], "table_ref": null, "basis": "Matches 300-dpi crop: ωB97X-D / 6-31G(d) / 'Gaussian 1663' (version 16 + citation 63), PBE, VASP version 5.4.4, PAW, 520 eV cutoff, 1000 k-points per reciprocal atom, Γ-point, 0.05 eV smearing, Dudarev GGA+U, 'U−J' with U+2212 minus kept."},
+  {"segment_id": "doc_8e13fbc56035:p007:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "'Trained properties' paragraph matches crop: energy, atomic forces and atomic charges, with charges as supplementary data."},
+  {"segment_id": "doc_8e13fbc56035:p007:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged", "line_end_hyphen_retained"], "table_ref": null, "basis": "'Neural network architecture' paragraph matches crop: 'TeaNet60', second-order Euclidean tensor in GNN, Supplementary Note 18, Supplementary Data 2, Supplementary Notes 1 and 9."}
+ ]
+}

@@ -1,0 +1,69 @@
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Rescaling protein-protein interactions
+improves Martini 3 for ﬂexible proteins in
+solution
+F. Emil Thomasen
+1,4
+, Tórur Skaalum1,4, Ashutosh Kumar
+2,3,
+Sriraksha Srinivasan2, Stefano Vanni
+2,3
+& Kresten Lindorff-Larsen
+1
+Multidomain proteins with ﬂexible linkers and disordered regions play
+important roles in many cellular processes, but characterizing their con-
+formational ensembles is difﬁcult. We have previously shown that the coarse-
+grained model, Martini 3, produces too compact ensembles in solution, that
+may in part be remedied by strengthening protein–water interactions. Here,
+we show that decreasing the strength of protein–protein interactions leads to
+improved agreement with experimental data on a wide set of systems. We
+show that the ‘symmetry’ between rescaling protein–water and
+protein–protein interactions breaks down when studying interactions with or
+within membranes; rescaling protein-protein interactions better preserves the
+binding speciﬁcity of proteins with lipid membranes, whereas rescaling
+protein-water interactions preserves oligomerization of transmembrane heli-
+ces. We conclude that decreasing the strength of protein–protein interactions
+improves the accuracy of Martini 3 for IDPs and multidomain proteins, both in
+solution and in the presence of a lipid membrane.
+Intrinsically disordered proteins (IDPs), folded proteins with long
+disordered tails, and multidomain proteins with folded domains con-
+nected by ﬂexible linkers, are characterized by their high level of
+conformational dynamics. Molecular dynamics (MD) simulations pro-
+vide a valuable tool for studying IDPs and multidomain proteins, as
+they can be used to determine full conformational ensembles at
+atomic resolution1. However, there are two central challenges that
+must be overcome for MD simulations to provide a useful description
+of such systems: the force ﬁeld describing all the bonded and non-
+bonded interactions between atoms in the system must be sufﬁciently
+accurate and the conformational space of the protein must be sufﬁ-
+ciently sampled2.
+One way to address the challenge of sufﬁcient sampling is to use
+coarse-grained (CG) MD simulations in which groups of atoms are
+represented as single beads3. Martini is a widely used CG model in
+which 2–4 non-hydrogen atoms are represented by a single bead4,5. An
+attractive aspect of Martini is its modular structure and high degree of
+transferability, which allows the simulation of complex systems con-
+taining several different classes of biomolecules. The current version
+of Martini, Martini 3, shows improvements over previous versions in
+areas such as molecular packing, transmembrane helix interactions,
+protein aggregation, and DNA base pairing6.
+We have previously shown that Martini 3 simulations of IDPs
+produce overly compact conformational ensembles, resulting in poor
+agreement with small-angle X-ray scattering (SAXS) and paramagnetic
+relaxation enhancement (PRE) experiments7. Using an approach
+inspired by previous work on assessing and rebalancing non-bonded
+interactions in Martini8–17 and atomistic force ﬁelds18, we found that
+agreement with SAXS and PRE data could be signiﬁcantly improved by
+uniformly increasing the strength of non-bonded Lennard-Jones
+Received: 29 May 2023
+Accepted: 15 July 2024
+Check for updates
+1Linderstrøm-Lang Centre for Protein Science, Department of Biology, University of Copenhagen, DK-2200 Copenhagen N, Denmark. 2Department of Biology,
+University of Fribourg, Fribourg, Switzerland. 3Swiss National Center for Competence in Research (NCCR) Bio-inspired Materials, University of Fribourg,
+Chemin des Verdiers 4, CH-1700 Fribourg, Switzerland. 4These authors contributed equally: F. Emil Thomasen, Tórur Skaalum.
+e-mail: fe.thomasen@bio.ku.dk; stefano.vanni@unifr.ch; lindorff@bio.ku.dk
+Nature Communications|   (2024) 15:6645 
+1
+1234567890():,;
+1234567890():,;

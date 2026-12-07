@@ -1,0 +1,81 @@
+sphere of a cutoﬀradius rcut centered at the atom i. We proceed by partitioning this atomic
+environment ρi into a set of n-atom subsets, denoted by ρ(n)
+i . A distance d(n) can be deﬁned
+to quantify the diﬀerence between environments. We show examples of n = 2 and n = 3 on
+the construction of ρ(n)
+i
+and d(n). For n = 2, ρ(2)
+i
+is a set of pairs p, between central atom i
+and another atom i′ in ρi,
+ρ(2)
+i
+= {p = (i, i′); i′ ∈ρi, i′ ̸= i};
+(1)
+To each atomic pair p we associate an interatomic distance rp between the two atoms. The
+distance metric between two pairs p and q is then deﬁned as (rp −rq)2. And the distance
+metric between two atomic environments ρ(2)
+i
+and ρ(2)
+j
+is deﬁned as
+(d(2)
+ij )2 =
+X
+p∈ρ(2)
+i
+,q∈ρ(2)
+j
+(rp −rq)2.
+(2)
+This distance d(2) will be used to determine the two-body contribution to the atomic forces,
+for the purposes of constructing the kernel function.
+This construction can be extended to higher order interatomic interactions. In this work,
+we also include three-body interactions, corresponding to n = 3. Similar to the two-body
+case, the set ρ(3)
+i
+of triplets p between the central atom i and two other atoms i′ and i′′ in ρi
+is deﬁned as,
+ρ(3)
+i
+= {p = (i, i′, i′′); i′, i′′ ∈ρi, i′ ̸= i, i′′ ̸= i, i′ ̸= i′′} .
+(3)
+This time, each triplet p is characterized by a vector rp = {rp,1, rp,2, rp,3}, which represents
+the three interatomic distances of this atomic triplet p. Including permutation, the distance
+metric between two triplets p and q can be deﬁned as P
+u,v(rp,u −rq,v)2. And the 3-body
+distance metric between two atomic environments ρ(3)
+i
+and ρ(3)
+j
+is
+(d(3)
+ij )2 =
+X
+p∈ρ(3)
+i
+,q∈ρ(3)
+j
+X
+u,v
+(rp,u −rq,v)2 .
+(4)
+Having now deﬁned a distance between atomic environments, we can build a GP re-
+gression model for atomic forces. We deﬁne the equivariant force-force kernel function to
+compare two atomic environments as
+kαβ(ρi, ρj) =
+X
+n
+k(n)
+αβ (ρ(n)
+i , ρ(n)
+j ) =
+X
+n
+∂2k(n)(ρ(n)
+i , ρ(n)
+j )
+∂Riα∂Riβ
+,
+(5)
+18

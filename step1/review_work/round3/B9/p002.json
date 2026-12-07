@@ -1,0 +1,93 @@
+{
+ "page": {
+  "doc_id": "doc_8e13fbc56035",
+  "pdf_page": 2,
+  "image": "step1/pilot_v3/review_images/doc_8e13fbc56035-p002.png",
+  "printed_page": 2,
+  "layout": "two_column",
+  "visual_anchor": "Large orange drop-cap 'F' at top of left column; bold 'Results' heading at mid right column followed by bold run-in 'Lithium diffusion.'",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Drop-cap 'F' of 'Finding' is parsed as its own segment b000; b001 starts 'inding new and useful materials'.",
+   "b003 loses the overbar of the space group P-1 (printed as P with overbarred 1): text reads 'LiFeSO4F (P1)', which names a different space group.",
+   "b003 begins with the section heading 'Results' merged into the body paragraph.",
+   "Running header 'ARTICLE | NATURE COMMUNICATIONS | doi' and footer with printed page '2' are not segmented."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p002-01.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p002-02.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p002-03.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p002-04.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p002-05.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "sign_or_symbol_lost",
+    "segments": ["doc_8e13fbc56035:p002:b003"],
+    "finding": "Space group printed as italic P with overbarred 1 (P-1, triclinic with inversion); parsed text gives '(P1)', dropping the overbar and changing the space group."
+   },
+   {
+    "kind": "drop_cap_split",
+    "segments": ["doc_8e13fbc56035:p002:b000", "doc_8e13fbc56035:p002:b001"],
+    "finding": "Drop-cap 'F' is a separate segment; b001 begins 'inding'. Merge b000 into the start of b001."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_8e13fbc56035:p002:b000",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone orange drop-cap letter 'F' at top-left; it is the first letter of 'Finding' in b001, no standalone content."
+  },
+  {
+   "segment_id": "doc_8e13fbc56035:p002:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "Full left column (5 paragraphs) matches crops; verified 'Open Catalyst 2020 (OC20) dataset19,20', 'QM9 dataset12,13', 'H, C, N, and O'. Only the drop-cap 'F' of 'Finding' sits in b000 (benign layout split); justified-line breaks and 'applica- tions' hyphens retained."
+  },
+  {
+   "segment_id": "doc_8e13fbc56035:p002:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Right column top three paragraphs match crop; verified '45 elements', items (i)-(iv), 'Cu–Au alloy order–disorder transi- tion', 'domain21,22'."
+  },
+  {
+   "segment_id": "doc_8e13fbc56035:p002:b003",
+   "decision": "hold",
+   "content_kind": "body_text",
+   "defects": [
+    "sign_or_symbol_lost"
+   ],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Text otherwise matches crop ('3.6 V29', 'CI-NEB)28'), but the space group printed as P with an overbarred 1 is rendered '(P1)', losing the bar and naming a different space group."
+  }
+ ]
+}

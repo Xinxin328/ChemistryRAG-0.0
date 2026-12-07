@@ -1,0 +1,22 @@
+{
+  "version": "step1-1.0",
+  "pilots": {
+    "10.1038/s41467-024-47447-6": {"review_pages": [12], "reason": "唯一原分子量子化学分组文献；检查VASP计算设置、公式及ioChem-BD平台区分"},
+    "10.1038/s41467-020-14828-6": {"review_pages": [6], "reason": "周期性DFT分组；同页含跨栏表格、双栏正文与分子模拟方法"},
+    "10.1038/s41524-021-00510-y": {"review_pages": [31, 33], "reason": "经典MD分组；检验内嵌补充材料、超参数表及DFT设置"},
+    "10.1038/s41467-022-30687-9": {"review_pages": [7], "reason": "机器学习势分组；分子与晶体数据分别使用不同计算条件"},
+    "10.1038/s41524-022-00845-0": {"review_pages": [1, 15], "reason": "跨尺度分组；封面与印刷页码错位、方法/公式混排"}
+  },
+  "document_overrides": {
+    "10.1038/s41524-021-00510-y": {
+      "embedded_supplement_start_page": 31,
+      "status": "assistant_text_inspection_not_expert_approval",
+      "evidence": "PDF第31页为Supplementary Materials目录；第32页为SUPPLEMENTARY METHODS，第44页为SUPPLEMENTARY REFERENCES"
+    },
+    "10.1038/s41524-022-00845-0": {
+      "cover_pages": [1],
+      "status": "assistant_text_inspection_not_expert_approval",
+      "evidence": "PDF第1页为White Rose Research Online仓储封面，论文正文从第2页开始"
+    }
+  }
+}

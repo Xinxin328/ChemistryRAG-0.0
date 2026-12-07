@@ -1,0 +1,71 @@
+{
+ "page": {
+  "doc_id": "doc_e4345168e5cb",
+  "pdf_page": 8,
+  "image": "step1/corpus_v1/review_images/doc_e4345168e5cb-p008.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "页面 y≈394 以上无 segment（图 5 区域）；图注跨栏，b003 x=39.7—294.9、y=394.2—461.7，b004 x=306.1—561.3、y=394.2—451.0；正文左栏仅 b000（y=488.1—742.7），右栏 b001（y=488.1—549.9）与 b002（y=561.1—742.7）上下相接。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "图 5 图注跨栏拆分：b003 结尾 'c Time-dependent friction'，右栏 b004 以 'acting on the reaction coordinate...' 接续。",
+   "b002 首段含 'The WPD-loop loop contains' 一词重复，文本层如此，未改动。",
+   "b001 首句 'intermediate.' 承接左栏 b000 末 'the existence of a high-energy'，跨栏断句完整。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_e4345168e5cb:p008:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["reading_order_page_level"],
+   "table_ref": null,
+   "basis": "图注前半段逐字含 'closed-to-open conformational change of the WPD-loop in YopH'、'95% CI'、'ψ357, ϕ358'、'Asp356Cγ-Arg409Cζ (d1)'、'Asp356Cγ-Ser289 Oγ (d2)'、'Asp356Cα-Gly408Cα (d3)'，符号与编号完整，续文见 b004。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p008:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "正文逐字含 'Asn18Cγ-His45Cα'、'Asn18Cγ-Glu120Cα'、'set of 5 CVs'、'free energy of 6.5 kcal·mol−1'、'Fig. 6'、'Supplementary Fig. 8c'，数值与原子对完整，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p008:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["reading_order_page_level"],
+   "table_ref": null,
+   "basis": "图注后半段逐字给（c）（d）说明，含 'Power spectra of the total friction'、'backbone (ϕ and ψ)'，文本完整，与 b003 拼接；无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p008:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "正文以 'intermediate.' 接续左栏末句，逐字含 'EcDHFR M20 loop'、'Supplementary Fig. 9'、'tens of ns'，句意完整，无控制字符。"
+  },
+  {
+   "segment_id": "doc_e4345168e5cb:p008:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "含章节标题 'Discussion'，逐字有 'PTP1B and YopH, and of the M20 loop in EcDHFR'、'Asp181 or Asp356'、'path-collective variable'；文本层出现 'The WPD-loop loop contains' 的词重复，已在 page_findings 登记，其余文本完整，无控制字符。"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+0.5
+1.0
+1.5
+2.0
+band gap (eV)
+(a)
+setup 3
+setup 2
+setup 1
+Expt.
+0
+1
+2
+3
+4
+5
+U (eV)
+2.10
+2.12
+2.14
+2.16
+2.18
+dS
+S (Å)
+(b)
+1
+3
+5
+5.4
+5.5
+5.6
+a (Å)
+Figure 4: (a) calculated band gaps and (b) S–S bond lengths computed with PBE+U using
+three setups: at fixed cell and ionic positions (setup 1); at constant cell volume relaxing the
+ionic positions (setup 2); and relaxing both the ionic positions and the cell volume (setup 3).
+The inset in the bottom panel shows the dependence of the lattice parameter on U during
+volume relaxations. Red dashed horizontal lines correspond to the experimental values.118,130
+of U. The experimental band gap is already achieved at U ≈1.5 eV and is overestimated
+by 115% at U = 5.0 eV. This trend becomes even more pronounced when relaxation of
+the cell vectors is enabled (setup 3), resulting in a band gap overestimation of 147% at
+U = 5.0 eV. As shown in Figure 4(b), the additional expansion following ionic relaxations
+is correlated with a significant contraction of the S–S bonds.
+This aligns well with the
+findings of Eyert et al., who pointed out that the S–S bond length governs the band gap, as
+it controls the dispersion of the lowest conduction band around the Γ point.121 Remarkably,
+in variable-cell calculations (setup 3) the S–S bonds continue to contract with increasing
+values of U, despite the simultaneous growth of the lattice parameter (inset of Figure 4(b)).
+The differences observed between relaxed and fixed structure calculations reveal that shell-
+averaged U corrections modify the band gap through two distinct mechanisms: first, through
+the expected downshift of the valence band eigenvalues, and second by causing pronounced
+contractions of the S–S bonds.
+22

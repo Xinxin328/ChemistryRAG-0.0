@@ -1,0 +1,263 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 39,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p039.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 39,
+  "layout": "single_column",
+  "visual_anchor": "b000—b018、b020—b024 均为 x=72（或缩进 89.6）至 540 的通栏正文行，y 自 74.6 递增至 702.6；b019 bbox=(72.0,555.1,201.4,572.3) 高 17.2 点、左对齐且宽度仅 129 点，为章节标题行；b025 bbox=(300.1,740.5,311.9,752.5) 页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 以“ert precise control”开头，承接上一页末尾“could ex-”的跨页断词。",
+   "b001 的“V IJ / ij”在文本里被拆成三行（bbox 高 15.3 点），是 V 的双下标排版被压平。",
+   "b010 一个 segment 内含两个文本行（“……preparatory effort.”与“Desirable will be……”）。",
+   "b019 标题“6 / Conclusions”两行合并在一个 segment；b020 出现“et al..”双句点。",
+   "b011/b018 的上标引文号粘在词后（AiiDA.142,143；coupling.50,62,…）。",
+   "b025 为页底孤立数字 39。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b000“ert precise control over electron localization on molecular orbitals, which could be achieved”位于页顶首行（bbox y=74.6），开头“ert”是上一页“could ex-”的跨页断词后半。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened", "inline_math_garbled"],
+   "table_ref": null,
+   "basis": "b001“……through individual Hubbard V IJ / ij / parameters. Moreover, such highly tailored but still fully”中 V 的双下标 IJ、ij 被拆成独立行，bbox 高 15.3 点（正常行约 12 点）；句子论断不依赖这处下标。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b002“……potential conflicts arising from the si-”行末连字符接 b003“multaneous”，为断词。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b003“multaneous treatment of orbitals by both U and V terms. With regard to the compounds”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "b004“……the orbital-resolved U corrections of the localized tg/t2g or-”中 tg/t2g 下标压平，行末 or- 接 b005“bitals”，为断词。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "b005“bitals could be augmented by V terms specific to the interaction of eg with neighboring”中 eg 下标压平，词句完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b006“ligand orbitals. Note that orbital-resolved inter-site V parameters are readily obtained as a”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b007“by-product of the calculation of U parameters within the generalized LR-cDFT approach.”中 LR-cDFT 方法名逐字存在。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b008“However, practical calculations with this fully-resolved approach would require the a priori”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b009“assignment of two-center occupation numbers to specific MOs, which involves additional”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "b010 含两个文本行“preparatory effort.”与“Desirable will be the conception and implementation of appropriate”，bbox 为单行高，属段末并入下一段首句，词句无缺失。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "b011“……automation workflows in supporting tools such as AiiDA.142,143 Alternatively, a simplified”中软件名 AiiDA 后的上标引文 142,143 粘在句点上，bbox 高 16.3 点符合上标行高。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b012“approach could involve using the Hubbard V correction in its current (averaged) form while”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b013“retaining the orbital-dependence of U. This would serve as a pragmatic ad-hoc solution to”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b014“the issues of U at the expense of consistency.”段末短行，bbox 仅到 x=302.7，文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b015 首行缩进（x 起 89.6）“Another avenue for extension pertains to Hund’s J corrections, whose combination with”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b016“the orbital-resolved U should be straightforward. Such ‘unlike-spin’ terms play a pivotal role”文本完整，引号成对。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b017“in addressing the fractional spin error that occurs in systems characterized by significant”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "b018“magnetic coupling.50,62,75,84,132,144,145”是 b017 句末引用串，bbox=(72.0,503.7,255.3,516.9) 高 13.2 点，七条上标引文数完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b019",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": ["ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "b019“6 / Conclusions”为两行合并的章节标题，bbox=(72.0,555.1,201.4,572.3) 高 17.2 点、明显大于正文行，编号 6 与标题文字齐全。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["author_text_quirk"],
+   "table_ref": null,
+   "basis": "b020“In this study, we have introduced an orbital-resolved generalization of the DFT+U functional”文本完整；下一段 b021 的“Dudarev et al..”双句点属原文排版。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["author_text_quirk"],
+   "table_ref": null,
+   "basis": "b021“originally formulated by Dudarev et al.. Our implementation is agnostic about the specific”中“et al..”双句点在文本里逐字出现，无字符缺失。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "b022“……maintains full invariance against basis vec-”行末连字符接 b023“tor rotations”，为断词。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b023“tor rotations. As a result, calculations involving forces and stresses require no adjustments”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b024“stemming from this expansion. The true potential of the scheme emerges when the required”文本完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p039:b025",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b025 内容仅“39”，bbox=(300.1,740.5,311.9,752.5) 页底居中，为孤立印出页码。"
+  }
+ ]
+}

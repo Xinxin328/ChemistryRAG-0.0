@@ -1,0 +1,248 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 43,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p043.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 43,
+  "layout": "single_column",
+  "visual_anchor": "b000—b022 均为参考文献行：首行 x 起 83.7（编号 (10)—(12) 起 77.9），回行 x 起 104.5，右止 540；y 从 74.6 递增到 682.3；b023 bbox=(300.1,740.5,311.9,752.5) 页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为参考文献条目 (5)—(12)，每条占 2—3 行，回行缩进至 x=104.5。",
+   "b000 的“Czy˙zyk”中 ż 的点被编码为分离的 ˙ 字形。",
+   "b023 页底数字 43 是页码，却被标为 references_candidate。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_7ed5f0ce8489:p043:b023"],
+    "finding": "页底孤立页码 43 被判为 references_candidate，应为 page_artifact。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b000“(5) Anisimov, V. I.; … Sawatzky, G. A.”为参考文献第 5 条作者行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b001“Density-functional theory and NiO photoemission spectra. Phys. Rev. B 1993, 48,”为第 5 条题名与出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b002“16929–16934.”为第 5 条页码收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b003",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b003“(6) Liechtenstein, A. I.; Anisimov, V. I.; Zaanen, J. …”为参考文献第 6 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b004",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b004“……Phys. Rev. B 1995, 52,”为第 6 条出处续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b005",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b005“R5467–R5470.”为第 6 条页码收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b006",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b006“(7) Cococcioni, M. A LDA+U Study of Selected Iron Compounds. Ph.D. thesis, Interna-”为第 7 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b007",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b007“tional School for Advanced Studies (SISSA), Trieste, 2002.”为第 7 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b008",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b008“(8) Cococcioni, M.; de Gironcoli, S. Linear response approach to the calculation of the”为第 8 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b009",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b009“effective interaction parameters in the LDA + U method. Phys. Rev. B 2005, 71,”为第 8 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b010",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b010“035105.”为第 8 条文章编号收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b011",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b011“(9) Dudarev, S. L.; Botton, G. A.; Savrasov, S. Y.; Humphreys, C. J.; Sutton, A. P.”为第 9 条作者行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b012",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b012“Electron-energy-loss spectra and the structural stability of nickel oxide: An LSDA+U”为第 9 条题名续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b013",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b013“study. Phys. Rev. B 1998, 57, 1505–1509.”为第 9 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b014",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b014“(10) Perdew, J. P.; Parr, R. G.; Levy, M.; Balduz, J. L. Density-Functional Theory for”为第 10 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b015",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b015“Fractional Particle Number: Derivative Discontinuities of the Energy. Phys. Rev. Lett.”为第 10 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b016",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b016“1982, 49, 1691–1694.”为第 10 条页码收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b017",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b017“(11) Yang, W.; Zhang, Y.; Ayers, P. W. …”为第 11 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b018",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b018“ber of Electrons in Density and Reduced Density Matrix Functional Theory. Phys.”为第 11 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b019",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b019“Rev. Lett. 2000, 84, 5172–5175.”为第 11 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b020",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b020“(12) Kulik, H. J.; Cococcioni, M.; Scherlis, D. A.; Marzari, N. …”为第 12 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b021",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b021“in Transition-Metal Chemistry: A Self-Consistent Hubbard U Approach. Phys. Rev.”为第 12 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b022",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b022“Lett. 2006, 97, 103001.”为第 12 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p043:b023",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b023 内容仅“43”，bbox=(300.1,740.5,311.9,752.5) 页底居中，是孤立印出页码。"
+  }
+ ]
+}

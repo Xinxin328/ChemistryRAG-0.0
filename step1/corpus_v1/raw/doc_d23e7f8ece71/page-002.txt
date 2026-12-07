@@ -1,0 +1,173 @@
+(CSD),37 allowing fast and accurate predictions of chemical
+shifts for any molecular solid containing C, H, N, O, and S
+atoms. We have further demonstrated how this model can be
+used to enable new approaches in NMR crystallography. It has
+enabled structure determination of amorphous materials
+through chemical shift computations of molecular dynamics
+(MD) snapshots containing thousands of atoms14 and enabled
+accounting for the effects of thermal and quantum-mechanical
+nuclear motion on the experimentally observable chemical
+shifts of crystalline solids based on path-integral molecular
+dynamics (PIMD) simulations.19 Moreover, it has allowed on-
+the-fly chemical shift calculations in a chemical shift-driven
+direct structure determination protocol.38 ShiftML also opens
+up the possibility to transform databases of crystal structures
+into databases of chemical shifts, which we have used, for
+example, to build a Bayesian framework to assign the NMR
+spectra of organic crystals.39
+Although ShiftML constitutes a powerful method for
+computing chemical shifts with high accuracy and at a low
+computational cost, two important limitations prevent its more
+widespread use. First, the model is currently limited to
+compounds containing only C, H, N, O, and S atoms. While
+these elements are among the most prevalent in the CSD,
+numerous organic crystals contain elements outside of this set,
+leaving them beyond the scope of ShiftML. Second, the
+training set of ShiftML only contains structures that were
+geometry-optimized using DFT, resulting in lower accuracy for
+predictions on finite temperature or distorted structures, or for
+structures that are geometry-optimized using other methods
+(such as semi-empirical electronic structure calculations40,41).
+Here, we present ShiftML2, an updated version of ShiftML,
+trained on GIPAW DFT chemical shifts for an extended set of
+over 14,000 structures containing any of 12 common elements
+(H, C, N, O, S, F, P, Cl, Na, Ca, Mg, and K) and composed of
+roughly equal amounts of relaxed and thermally perturbed
+structures of crystals extracted from the CSD. ShiftML2 shows
+slight improvements over the previous versions of ShiftML on
+DFT-relaxed structures (1H RMSE of 0.47 ppm against 0.51
+ppm for the ShiftML model described in ref 15, which we refer
+to as ShiftML1 here). More importantly, it effectively retains
+this accuracy for distorted structures, for which the perform-
+ance of ShiftML1 degrades dramatically, while additionally
+allowing chemical shift computations for more chemically
+diverse structures.
+■METHODS
+Configurational Sampling. In order to construct suitable
+reference data for an accurate and robust ShiftML2 model, we
+first extracted all crystal structures from the CSD with unit cells
+containing no more than 200 atoms (for which high-
+throughput first-principles calculations are comparatively
+affordable) and including H and C, but no additional elements
+other than N, O, S, F, P, Cl, Na, Ca, Mg, and K. We note that
+we initially allowed the presence of Br and I atoms but later
+discarded the structures containing these atoms due to the
+need for relativistic corrections to obtain accurate shieldings
+for atoms in their vicinity. After extracting a random selection
+of 1,000 molecular crystals as a test set, the selection of the
+training set was performed by farthest point sampling (FPS)42
+of the remaining 140,373 structures based on the kernel-
+induced pairwise distances.
+=
++
+D X X
+k X X
+k X
+X
+k X X
+(
+,
+)
+(
+,
+)
+(
+,
+)
+2 (
+,
+)
+i
+j
+i
+i
+j
+j
+i
+j
+(1)
+Here, the kernel function k( · , · ) = (Xi · Xj)2 measures the
+similarity of the average smooth overlap of atomic positions
+(SOAP) power spectra43 of the constituent atoms within a
+crystal structure, Xi, computed using the hyperparameters
+specified in Supplementary Table S1. The first 10,000 FPS-
+sorted (most structurally diverse) structures were selected as
+the training set.
+All training and test structures were relaxed using DFT-fixed
+cell geometry optimizations using the Quantum ESPRESSO
+(QE) electronic structure package44,45 with the PBE density
+functional,46 a Grimme D2 dispersion correction,47,48 wave-
+function and charge density energy cut-offs of 60 and 240 Ry,
+respectively, and ultrasoft pseudopotentials with GIPAW
+reconstruction.49,50 To render this computation efficient,
+only the Gamma point was accounted for. Further details
+may be found in the SI.
+Subsequently, short constant-volume MD simulations of 500
+fs were performed using i-PI51,52 to drive the dynamics, and the
+above QE setup to evaluate energies and forces. We used a
+timestep of 1 fs and a Generalized Langevin equation
+thermostat53,54 to equilibrate the system at 300 K.
+Finally, we collected two structures for each molecular
+crystal in the training and test sets, the relaxed structure, and a
+thermalized MD structure (the last in the trajectory) and
+proceeded to compute the associated GIPAW-DFT chemical
+shieldings for all 22,000 resulting structures.
+GIPAW-DFT Chemical Shieldings. The GIPAW NMR
+calculations were performed using the QE code with the same
+DFT parameters as for the structure relaxation above but using
+refined plane wave and charge density energy cut-offs of 100
+and 400 Ry, respectively, a Monkhorst−Pack k-point grid55
+with a maximum spacing of 0.06 Å−1, and the ultrasoft
+pseudopotentials with GIPAW reconstruction from the USSP
+pseudopotential database v1.0.0.
+Finally, all structures were discarded, which displayed at least
+one outlier shift (defined as being outside the range of
+chemical shifts between the 1st and 99th percentile of all shifts
+of that element by at least 1.5 times that range), or where the
+calculation failed. Overall, 2650 structures were discarded
+because the self-consistent loop did not reach the high level of
+convergence needed for reliable GIPAW calculations, we
+removed 3313 additional structures containing Br or I atoms,
+and we discarded 24 structures that displayed outlier
+shieldings. This led to final training and test sets containing
+14,254 and 1759 structures, respectively.
+Machine Learning Model. We use kernel ridge regression
+(KRR)56 to predict the isotropic chemical shielding of an atom
+based on its local atomic environment as follows:
+=
+=
+·
+X
+wk X X
+w X X
+( )
+( ,
+)
+(
+)
+i
+N
+i
+i
+i
+N
+i
+T
+i
+(2)
+where X and Xi are symmetry-adapted descriptors, which
+encode the local atomic environment around the atom of
+interest and those in the training set, respectively, and wi
+denotes the regression weight associated with training sample i.
+k(·,·) is the kernel function that defines the similarity between
+two atomic environments. Here, we measure the similarity
+between two environments as the scalar product between the
+vectors corresponding to their descriptor, raised to a power ζ.
+Training a KRR model involves determining the weights wi
+such that eq 2 is best satisfied for the training data, with an
+The Journal of Physical Chemistry C
+pubs.acs.org/JPCC
+Article
+https://doi.org/10.1021/acs.jpcc.2c03854
+J. Phys. Chem. C 2022, 126, 16710−16720
+16711

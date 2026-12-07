@@ -1,0 +1,81 @@
+{
+ "page": {
+  "doc_id": "doc_a3ea5a9695dd",
+  "pdf_page": 6,
+  "image": "step1/pilot_v3/review_images/doc_a3ea5a9695dd-p006.png",
+  "printed_page": 6,
+  "layout": "two_column_with_full_width_table",
+  "visual_anchor": "Full-width Table 3 in beige-headed box occupying the top 45% of the page: reaction scheme (olefin + CO + H2, [Co2(CO)8] 1.5 mol%, MOF, 30 bar, 17 h -> branched 1, 2, 3 and linear) above a 5-entry table whose Olefin column is drawn as skeletal structures tagged [e]-[i] (entry 5 'Ph'); bold sans-serif 'Methods' heading in right column",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Round-2 correction C-03 confirmed: cross-column Table 3 has no tables.jsonl record; its header is split over 6 segments (b020-b025) and its 5 data rows are in one segment (b026).",
+   "Table 3 Olefin column is drawn as skeletal structures with footnote tags [e]-[i]; none of this is in the text, so the table is incomplete in text and footnotes e-i cannot be linked to entries. All Table 3 cell segments held.",
+   "Table 3 cell values in b026 all match the 300-dpi crop, including '61/38|>99 [95]' (entry 4, No MOF; does not sum to 100 but is printed so) and footnote markers j, k, l.",
+   "Reaction scheme inside Table 3 (b008-b019 except table cells) excluded as figure text, consistent with Fig. 1a on p2; its conditions (1.5 mol%, 30 bar, 17 h) are also in footnote b.",
+   "Author text quirks printed on the page: 'Co2CO8 (1.5 mol%)' without parentheses and '35 bar' in b000 (table/methods say 30 bar); 'for Mg, Co, Ni and Mg' in b005.",
+   "Software named without versions: CP2K, RASPA, Zeo++ (also PBEsol, REPEAT, DREIDING, UFF, TraPPE); no version numbers printed, so software_versions is empty."
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 3",
+    "segments": ["doc_a3ea5a9695dd:p006:b020", "doc_a3ea5a9695dd:p006:b022", "doc_a3ea5a9695dd:p006:b024", "doc_a3ea5a9695dd:p006:b021", "doc_a3ea5a9695dd:p006:b023", "doc_a3ea5a9695dd:p006:b025", "doc_a3ea5a9695dd:p006:b026"],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": true,
+    "note": "Header split into 6 segments (column titles b020/b022/b024, sub-headers 'B/L|Conv. (%) [Oxo yield (%)]' b021/b023/b025); all 5 rows x 3 value cells in b026 with values verified at 300 dpi; Olefin column (skeletal drawings with tags [e]-[i]) absent from text. Caption b007 and footnotes b027 judged separately. No record in tables.jsonl (C-03)."
+   }
+  ],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p006-01.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p006-02.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p006-03.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p006-04.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p006-05.png",
+   "step1/review_work/round3/crops/doc_a3ea5a9695dd-p006-06.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "table_not_detected",
+    "segments": ["doc_a3ea5a9695dd:p006:b020", "doc_a3ea5a9695dd:p006:b021", "doc_a3ea5a9695dd:p006:b022", "doc_a3ea5a9695dd:p006:b023", "doc_a3ea5a9695dd:p006:b024", "doc_a3ea5a9695dd:p006:b025", "doc_a3ea5a9695dd:p006:b026"],
+    "finding": "Confirms C-03: Table 3 has no table record and no flags; header split over 6 segments, rows in one segment, Olefin column (structure drawings with footnote tags [e]-[i]) missing from text. Transcribe from the page image."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "supplement", "pointer": "Supplementary Information (detailed experimental methods)", "segment_id": "doc_a3ea5a9695dd:p006:b003"},
+   {"kind": "supplement", "pointer": "Supplementary Information (detailed procedures for molecular simulations)", "segment_id": "doc_a3ea5a9695dd:p006:b005"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_a3ea5a9695dd:p006:b007", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Table 3 caption matches 300-dpi crop word for word ('...comparison with the homogeneously catalysed reactiona,b'); footnote markers a,b flattened."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b009", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Reaction-scheme label over the arrow '[Co2(CO)8] (1.5 mol%)' inside the Table 3 box; scheme text, conditions repeated in footnote b."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b012", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Scheme label 'CHO' on product 1 in the Table 3 reaction scheme."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b008", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Scheme reactant labels 'R / CO / H2' in the Table 3 reaction scheme."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b011", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Scheme substituent label 'R' (product 1)."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b013", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Scheme substituent label 'R1' (product 2)."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b014", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Scheme label 'CHO' on product 2."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b016", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Scheme label 'CHO' on product 3."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b018", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Scheme label 'CHO' on the linear product."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b017", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Scheme substituent label 'R' (linear product)."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b015", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Scheme substituent label 'R2' (product 3)."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b019", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Scheme compound numbers '1 / 2 / 3' and labels 'Branched (B) / Linear (L)'."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b010", "decision": "excluded", "content_kind": "figure_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Scheme conditions under the arrow 'MOF / 30 bar / 17 h'; also stated in footnote b."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b020", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "table_incomplete"], "caveats": ["sub_superscript_flattened"], "table_ref": "Table 3", "basis": "Header 'Entry / Olefin / MixUMCM-1-NH2 (28%)a,c' matches crop, but it is one of 6 header fragments and the Olefin column body (structure drawings, tags [e]-[i]) is absent from text."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b022", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "table_incomplete"], "caveats": ["sub_superscript_flattened"], "table_ref": "Table 3", "basis": "Column header 'MOF-74(Zn)a,d' matches crop; separate header fragment of the broken Table 3."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b024", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "table_incomplete"], "caveats": ["sub_superscript_flattened"], "table_ref": "Table 3", "basis": "Column header 'No MOFa' matches crop; separate header fragment of the broken Table 3."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b021", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "table_incomplete"], "caveats": [], "table_ref": "Table 3", "basis": "Sub-header 'B/L|Conv. (%) [Oxo yield (%)]' of the MixUMCM column matches crop; detached from its column title."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b023", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "table_incomplete"], "caveats": [], "table_ref": "Table 3", "basis": "Sub-header 'B/L|Conv. (%) [Oxo yield (%)]' of the MOF-74(Zn) column; detached fragment."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b025", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "table_incomplete"], "caveats": [], "table_ref": "Table 3", "basis": "Sub-header 'B/L|Conv. (%) [Oxo yield (%)]' of the No MOF column; detached fragment."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b026", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "table_incomplete"], "caveats": ["sub_superscript_flattened", "author_text_quirk"], "table_ref": "Table 3", "basis": "All 15 value cells match crop (e.g. 90/10|85 [70], 61/38|>99 [95] as printed, 81/19|49 [40]k), but each row lacks its Olefin cell (drawing + tag [e]-[i]) and all rows sit in one segment."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b027", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Table 3 footnotes a-l complete and match crop: 500 µL, 30 bar, 100 °C, 17 h, molMOF/molCo = 0.4 and 3.3, 1:2:3 ratios 3:1:0, 2:1:0, 7:2:1, 7:2:1, 6:2:2, 7:1.5:1.5; footnote letters fused to following token."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "author_text_quirk"], "table_ref": null, "basis": "Matches crop: 1-hexene to 1-nonene, but-3-en-1-ylbenzene, 100 °C, 35 bar, 1.5 mol%, up to 90%, 17 h, 30 and 40% increase; 'Co2CO8' without parentheses is printed so on the page."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "Run-in heading 'Using microporous materials to achieve high selectivity' and two paragraphs match crop incl. criteria (a) and (b) and 'selectivity-determining reactant(s)'."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Two-line paragraph end 'therefore an extremely powerful tool ... fine chemical industry' matches image."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "superscript_citation_merged"], "table_ref": null, "basis": "Methods heading + MOF-74(Zn) synthesis match crop: 200 mg; 1.01 mmol, Zn(acac)2⋅H2O 568 mg; 2.02 mmol, DMF 19 mL, H2O 1 mL, 130 °C 60 min, Biotage Initiator+, 388 mg (81%)."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"], "table_ref": null, "basis": "Procedure matches crop: Co2(CO)8 1.5 mol%, 500 µL, 1 mL crimp vial, 50 mL Premex® autoclave, CO:H2 1:1 30 bar, 100 °C 17 h, 15 min, GC-FID with p-cymene."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "author_text_quirk"], "table_ref": null, "basis": "Matches crop: CP2K package56, PBEsol57, REPEAT58, RASPA59, DREIDING45, UFF47, TraPPE48,49, Zeo++60; 'for Mg, Co, Ni and Mg' is printed so on the page."},
+  {"segment_id": "doc_a3ea5a9695dd:p006:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "superscript_citation_merged", "sub_superscript_flattened"], "table_ref": null, "basis": "Run-in heading 'Kinetic analysis' and three lines match crop ('reported elsewhere30', 1-hexene, CO and H2); continues on p7."}
+ ]
+}

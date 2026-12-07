@@ -1,0 +1,132 @@
+polytetrauoroethylene (PTFE). The vial was then placed in
+a pre-heated oven at 150 °C for duration of 3 days, resulting in
+the formation of pure orange crystals. The as-synthesized crys-
+tals were washed 3 times with DMF (10 mL). Subsequently, the
+crystal solution was exchanged with acetonitrile (10 mL) for 6
+days in a 65 °C oven. The nal product, Al-soc-MOF-1d, was
+activated under vacuum aer 240 °C activation for 12 h
+(Fig. S6†). Low pressure gas adsorption measurements for H2
+were performed on a 3-Flex surface characterization analyzer
+(Micromeritics) at relative pressures up to 1 bar. The tempera-
+ture bath for the H2 sorption was controlled using liquid
+nitrogen at 77 K.
+Data availability
+Additional data can be found in the ESI.† The derived MLP
+potential and related data can be found at https://doi.org/
+10.5281/zenodo.10686480.
+This
+link
+includes
+the
+DFT
+calculation input les, all the AIMD simulation datasets, the
+MLP training input, the nal trained MLP le, as well as the
+MLP-GCMC simulation scripts.
+Author contributions
+M. E. and G. M. designed the research. S. L. carried out the DFT
+calculations, D. F. performed the MLP training and MLP-MD
+simulations. R. D. realized the MLP-GCMC simulations. S. B.
+synthesized the MOF sample, M. B. and P. B. performed the
+adsorption measurements. All authors participated in the writing
+of the manuscript. M. E. and G. M. supervised the research.
+Conﬂicts of interest
+There are no conicts to declare.
+Acknowledgements
+The computational work was performed using HPC resources
+from GENCI-CINES (Grant A0140907613) and nancial support
+was from KAUST-ARAMCO grant (RGC/3/4530-01) and KAUST-
+grant (CNRS-ORA-2022-5170.2).
+References
+1 H. Li, M. Eddaoudi, M. O'Keeﬀe and O. M. Yaghi, Nature,
+1999, 402, 276–279.
+2 O. M. Yaghi, M. O'Keeﬀe, N. W. Ockwig, H. K. Chae,
+M. Eddaoudi and J. Kim, Nature, 2003, 423, 705–714.
+3 H. Furukawa, K. E. Cordova, M. O'Keeﬀe and O. M. Yaghi,
+Science, 2013, 341, 1230444.
+4 M. Eddaoudi, J. Kim, N. Rosi, D. Vodak, J. Wachter,
+M. O'Keeﬀe and O. M. Yaghi, Science, 2002, 295, 469–472.
+5 G. Maurin, C. Serre, A. Cooper and G. F´erey, Chem. Soc. Rev.,
+2017, 46, 3104–3107.
+6 M. Ding, R. W. Flaig, H.-L. Jiang and O. M. Yaghi, Chem. Soc.
+Rev., 2019, 48, 2783–2828.
+7 H.-F. Wang, L. Chen, H. Pang, S. Kaskel and Q. Xu, Chem.
+Soc. Rev., 2020, 49, 1414–1448.
+8 P. Behera, S. Subudhi, S. P. Tripathy and K. Parida, Coord.
+Chem. Rev., 2022, 456, 214392.
+9 B. Chen, N. W. Ockwig, A. R. Millward, D. S. Contreras and
+O. M. Yaghi, Angew. Chem., Int. Ed., 2005, 117, 4823–4827.
+10 ¨U. Kökçam-Demir, A. Goldman, L. Esrali, M. Gharib,
+A. Morsali, O. Weingart and C. Janiak, Chem. Soc. Rev.,
+2020, 49, 2751–2798.
+11 J. Ha, M. Jung, J. Park, H. Oh and H. R. Moon, ACS Appl.
+Mater. Interfaces, 2022, 14, 30946–30951.
+12 R.
+L.
+Siegelman,
+T.
+M.
+McDonald,
+M.
+I.
+Gonzalez,
+J. D. Martell, P. J. Milner, J. A. Mason, A. H. Berger,
+A. S. Bhown and J. R. Long, J. Am. Chem. Soc., 2017, 139,
+10526–10538.
+13 J. W. Yoon, H. Chang, S.-J. Lee, Y. K. Hwang, D.-Y. Hong,
+S.-K. Lee, J. S. Lee, S. Jang, T.-U. Yoon, K. Kwac, Y. Jung,
+R. S. Pillai, F. Faucher, A. Vimont, M. Daturi, G. F´erey,
+C. Serre, G. Maurin, Y.-S. Bae and J.-S. Chang, Nat. Mater.,
+2017, 16, 526–531.
+14 Y. Liu, J. F. Eubank, A. J. Cairns, J. Eckert, V. C. Kravtsov,
+R. Luebke and M. Eddaoudi, Angew. Chem., Int. Ed., 2007,
+119, 3342–3347.
+15 G. S. Seck, E. Hache, J. Sabathier, F. Guedes, G. A. Reigstad,
+J. Straus, O. Wolfgang, J. A. Ouassou, M. Askeland, I. Hjorth,
+H. Skjelbred, L. E. Andserson, S. Douguet, M. Villavicencio,
+J. Trüby, J. Brauer and C. Cabat, Renewable Sustainable
+Energy Rev., 2022, 167, 112779.
+16 H. Nazir, N. Muthuswamy, C. Louis, S. Jose, J. Prakash,
+M. E. Buan, C. Flox, S. Chavan, X. Shi, P. Kauranen,
+T. Kallio, G. Maia, K. Tammeveski, N. Lymperopoulos,
+E. Carcadea, E. Veziroglu, A. Iranzo and A. M. Kannan, Int.
+J. Hydrogen Energy, 2020, 45, 20693–20708.
+17 N. L. Rosi, J. Eckert, M. Eddaoudi, D. T. Vodak, J. Kim,
+M. O'Keeﬀe and O. M. Yaghi, Science, 2003, 300, 1127–1129.
+18 D. E. Jaramillo, H. Z. H. Jiang, H. A. Evans, R. Chakraborty,
+H.
+Furukawa,
+C.
+M.
+Brown,
+M.
+Head-Gordon
+and
+J. R. Long, J. Am. Chem. Soc., 2021, 143, 6248–6256.
+19 A. Samanta, T. Furuta and J. Li, J. Chem. Phys., 2006, 125,
+084714.
+20 M. Dixit, T. A. Maark and S. Pal, Int. J. Hydrogen Energy, 2011,
+36, 10816–10827.
+21 M. Fischer, Microporous Mesoporous Mater., 2016, 219, 249–
+257.
+22 D. Antypov, A. Shkurenko, P. M. Bhatt, Y. Belmabkhout,
+K.
+Adil,
+A.
+Cadiau,
+M.
+Suyetin,
+M.
+Eddaoudi,
+M. J. Rosseinsky and M. S. Dyer, Nat. Commun., 2020, 11, 6099.
+23 V. Van Speybroeck, S. Vandenhaute, A. E. J. Hoﬀman and
+S. M. J. Rogge, Trends Chem., 2021, 3, 605–619.
+24 L.-C. Lin, K. Lee, L. Gagliardi, J. B. Neaton and B. Smit, J.
+Chem. Theory Comput., 2014, 10, 1477–1488.
+25 R. Mercado, B. Vlaisavljevich, L.-C. Lin, K. Lee, Y. Lee,
+J. A. Mason, D. J. Xiao, M. I. Gonzalez, M. T. Kapelewski,
+J. B. Neaton and B. Smit, J. Phys. Chem. C, 2016, 120,
+12590–12604.
+© 2024 The Author(s). Published by the Royal Society of Chemistry
+Chem. Sci., 2024, 15, 5294–5302 | 5301
+Edge Article
+Chemical Science

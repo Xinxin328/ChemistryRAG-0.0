@@ -1,0 +1,78 @@
+{
+ "page": {
+  "doc_id": "doc_feaec166d7fc",
+  "pdf_page": 12,
+  "image": "step1/pilot_v3/review_images/doc_feaec166d7fc-p012.png",
+  "printed_page": 11,
+  "layout": "two_column",
+  "visual_anchor": "Display equations (8)-(11) in left column with overlined rho^(tensor nu) bra-ket features; Eqs.(12)-(14) in right column; bold subsection headings 'Symmetry-adapted features', 'Potential energy surface', 'Polarization model'",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Running header 'L. Gigli et al.' and footer have no segments.",
+   "Seven display equations (8)-(14) are split into 1-5 fragments each; many fragments (b003, b010, b014-b017, b021-b025) carry no quality flag.",
+   "The tensor-product symbol (circled times) is stored as control char <0x04>, the equivalence sign as <0x05>, and minus signs in Eq.10 and Eq.12 as <0x02>; prose segments b001, b004, b019 contain <0x04> and are held.",
+   "Primes are rendered as '0' throughout (A0 i0 for A'_i', J0 for J', a0n0 for a'n', alpha0 for alpha').",
+   "Subsection headings are merged into the following body segments (b001, b012, b020)."
+  ],
+  "tables": [],
+  "formulas": [
+   {"label": "Eq.8", "segments": ["doc_feaec166d7fc:p012:b002", "doc_feaec166d7fc:p012:b003"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "SOAP power spectrum definition; tensor-product glyph as <0x04>, equivalence sign as <0x05>; b003 unflagged."},
+   {"label": "Eq.9", "segments": ["doc_feaec166d7fc:p012:b005"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "Equivariant density coefficients; <0x04> for tensor-product symbol, ¼ ð Þ glyphs."},
+   {"label": "Eq.10", "segments": ["doc_feaec166d7fc:p012:b007"], "defects": ["formula_not_transcribed", "math_glyph_unresolved", "minus_sign_lost"], "note": "Cartesian equivariants; image mu = (1, -1, 0), text stores the minus as <0x02>; equivalence as <0x05>."},
+   {"label": "Eq.11", "segments": ["doc_feaec166d7fc:p012:b009", "doc_feaec166d7fc:p012:b010"], "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "note": "Rotation of Cartesian equivariants; <0x04> in b009; sum and prime glyphs flattened; b010 unflagged."},
+   {"label": "Eq.12", "segments": ["doc_feaec166d7fc:p012:b014", "doc_feaec166d7fc:p012:b016", "doc_feaec166d7fc:p012:b017", "doc_feaec166d7fc:p012:b018", "doc_feaec166d7fc:p012:b015"], "defects": ["formula_not_transcribed", "math_glyph_unresolved", "minus_sign_lost"], "note": "E = double sum b_j k(A_i, J_j); f_r = -nabla_r E with minus stored as <0x02> (b018); split into five fragments, four unflagged."},
+   {"label": "Eq.13", "segments": ["doc_feaec166d7fc:p012:b021", "doc_feaec166d7fc:p012:b023", "doc_feaec166d7fc:p012:b024", "doc_feaec166d7fc:p012:b022"], "defects": ["formula_not_transcribed"], "note": "M(A) double sum over i in A, j in J'; split into four unflagged fragments."},
+   {"label": "Eq.14", "segments": ["doc_feaec166d7fc:p012:b025"], "defects": ["formula_not_transcribed"], "note": "P(A) = M(A)/V_A; fraction flattened, unflagged."}
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p012-01.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p012-02.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p012-03.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p012-04.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p012-05.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p012-06.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p012-07.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p012-08.png",
+   "step1/review_work/round3/crops/doc_feaec166d7fc-p012-09.png"
+  ],
+  "proposed_corrections": [
+   {"kind": "unflagged_formula", "segments": ["doc_feaec166d7fc:p012:b003", "doc_feaec166d7fc:p012:b010", "doc_feaec166d7fc:p012:b014", "doc_feaec166d7fc:p012:b016", "doc_feaec166d7fc:p012:b017", "doc_feaec166d7fc:p012:b015", "doc_feaec166d7fc:p012:b021", "doc_feaec166d7fc:p012:b023", "doc_feaec166d7fc:p012:b024", "doc_feaec166d7fc:p012:b022", "doc_feaec166d7fc:p012:b025"], "finding": "Display-equation fragments of Eqs.8, 11, 12, 13, 14 carry no formula/fragment flag."},
+   {"kind": "control_char_in_prose", "segments": ["doc_feaec166d7fc:p012:b001", "doc_feaec166d7fc:p012:b004", "doc_feaec166d7fc:p012:b019"], "finding": "Inline feature notation with the tensor-product symbol stored as <0x04>; body segments not indexable as-is."},
+   {"kind": "heading_merged_into_body", "segments": ["doc_feaec166d7fc:p012:b001", "doc_feaec166d7fc:p012:b012", "doc_feaec166d7fc:p012:b020"], "finding": "Subsection headings 'Symmetry-adapted features', 'Potential energy surface', 'Polarization model' are the first tokens of body segments."},
+   {"kind": "page_number_role", "segments": ["doc_feaec166d7fc:p012:b028"], "finding": "Lone printed page number '11' labelled body_candidate."}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_feaec166d7fc:p012:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Intro paragraph of Methods matches crop: 'Section 3 of ref. 73', ML-MD simulations; BaTiO3 subscript flattened."},
+  {"segment_id": "doc_feaec166d7fc:p012:b001", "decision": "hold", "content_kind": "body_text", "defects": ["math_glyph_unresolved"], "caveats": ["superscript_citation_merged", "sub_superscript_flattened"], "table_ref": null, "basis": "Heading plus two paragraphs; inline feature <q|rho_i^(tensor nu); lambda mu> stored as 'hqjρ<0x04>ν / i ; λμi' with a control char. Remaining text (refs 118/119/35/61,120-123/74, λ = 0, μ = (−1, 0, +1), ν = 2) matches the crop."},
+  {"segment_id": "doc_feaec166d7fc:p012:b002", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Left fragment of display Eq.(8) with <0x04> and <0x05> control chars and bra-ket glyphs h/j/i."},
+  {"segment_id": "doc_feaec166d7fc:p012:b003", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Right fragment of Eq.(8) (sum over m of bra-kets) and equation number (8); unflagged."},
+  {"segment_id": "doc_feaec166d7fc:p012:b004", "decision": "hold", "content_kind": "body_text", "defects": ["math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Inline <q|A; rho_i^(tensor 2)> stored as 'hqjA; ρ<0x04>2 / i / i' with a control char; the following two sentences match the image."},
+  {"segment_id": "doc_feaec166d7fc:p012:b005", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Display Eq.(9) with <0x04> control char and ¼ ð Þ glyphs."},
+  {"segment_id": "doc_feaec166d7fc:p012:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "Matches crop: 'body order65', 'order λ = 1', 'α = (x, y, z)', 'define Cartesian equivariants'."},
+  {"segment_id": "doc_feaec166d7fc:p012:b007", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved", "minus_sign_lost"], "caveats": [], "table_ref": null, "basis": "Display Eq.(10); image shows mu = (1, −1, 0), text stores the minus as <0x02> and the equivalence sign as <0x05>."},
+  {"segment_id": "doc_feaec166d7fc:p012:b008", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "'The Cartesian equivariants of Equation (10) now explicitly transform as a 3-vector under rotations:' matches the image."},
+  {"segment_id": "doc_feaec166d7fc:p012:b009", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved"], "caveats": [], "table_ref": null, "basis": "Left fragment of display Eq.(11) with <0x04> control char and hat/bra-ket glyphs."},
+  {"segment_id": "doc_feaec166d7fc:p012:b010", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Right fragment of Eq.(11) (sum over alpha', R term) and number (11); primes rendered as 0; unflagged."},
+  {"segment_id": "doc_feaec166d7fc:p012:b011", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["inline_math_garbled", "superscript_citation_merged", "sub_superscript_flattened"], "table_ref": null, "basis": "Matches crop: '3 × 3 Cartesian matrix', R-O-T-C phases, 'refs. 70,73', 'librascal124'; inline R-hat A and R_alpha alpha' rendered '^RA' and 'Rαα0' (prime as 0), notation only."},
+  {"segment_id": "doc_feaec166d7fc:p012:b012", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["inline_math_garbled", "glyph_map:¼==", "sub_superscript_flattened"], "table_ref": null, "basis": "Heading 'Potential energy surface' plus GAP sentence matches image (linear regression of energies E and force components, N number of atoms); inline {f_r}_{r=1}^N mangled to 'fr / f gN / r¼1' but the claim does not depend on it."},
+  {"segment_id": "doc_feaec166d7fc:p012:b028", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "Lone printed page number '11' at top right under the npj logo."},
+  {"segment_id": "doc_feaec166d7fc:p012:b013", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Matches crop: sparse set J, basis of kernels 'k(⋅, Jj)', subsection 'Training the ML model for BaTiO3'."},
+  {"segment_id": "doc_feaec166d7fc:p012:b014", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Fragment 'E ¼ P' of display Eq.(12); unflagged."},
+  {"segment_id": "doc_feaec166d7fc:p012:b016", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Lone summation glyph 'P' of Eq.(12); unflagged."},
+  {"segment_id": "doc_feaec166d7fc:p012:b017", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Fragment 'j2J / bjkðAi; JjÞ' (sum index j in J and kernel term) of Eq.(12); unflagged."},
+  {"segment_id": "doc_feaec166d7fc:p012:b018", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed", "math_glyph_unresolved", "minus_sign_lost"], "caveats": [], "table_ref": null, "basis": "Second line of Eq.(12) f_r = −nabla_r E; minus stored as <0x02>; includes equation number (12)."},
+  {"segment_id": "doc_feaec166d7fc:p012:b015", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Summation index 'i2A' (i in A) of Eq.(12); unflagged."},
+  {"segment_id": "doc_feaec166d7fc:p012:b019", "decision": "hold", "content_kind": "body_text", "defects": ["math_glyph_unresolved"], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "Inline SOAP feature stored with <0x04> control char and inline kernel definition flattened ('kðAi; A0 / i0Þ ¼ ðP / q...Þζ'); 'ζ = 4' and ridge regression match the image."},
+  {"segment_id": "doc_feaec166d7fc:p012:b020", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "Heading 'Polarization model' plus paragraphs match crop: SA-GPR framework35, refs 125/81/97,98/126, 'Supplementary Note 3', 'P = 0', Born effective charges, Equation (12)."},
+  {"segment_id": "doc_feaec166d7fc:p012:b021", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Fragment 'MðAÞ ¼ / X' of display Eq.(13); unflagged."},
+  {"segment_id": "doc_feaec166d7fc:p012:b023", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Lone summation glyph 'X' of Eq.(13); unflagged."},
+  {"segment_id": "doc_feaec166d7fc:p012:b024", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Fragment 'j2J0 / bjkðAi; JjÞ; / (13)' of Eq.(13), J' rendered J0; unflagged."},
+  {"segment_id": "doc_feaec166d7fc:p012:b022", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Summation index 'i2A' of Eq.(13); unflagged."},
+  {"segment_id": "doc_feaec166d7fc:p012:b025", "decision": "hold", "content_kind": "formula", "defects": ["formula_not_transcribed"], "caveats": [], "table_ref": null, "basis": "Display Eq.(14) P(A) = M(A)/V_A flattened to 'PðAÞ ¼ MðAÞ / VA / : / (14)'; unflagged."},
+  {"segment_id": "doc_feaec166d7fc:p012:b026", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["inline_math_garbled", "glyph_map:ð=(,Þ=)", "line_end_hyphen_retained"], "table_ref": null, "basis": "Matches crop: '(by 1/2 for O and 1/8 for Ba)', 'Figs. 1 and 2', refs 125/96, '3 × 3 matrix', rank-2 Cartesian tensor; inline k(A_i, A'_i') and J' rendered with primes as 0 ('A0 / i0', 'J0')."}
+ ]
+}

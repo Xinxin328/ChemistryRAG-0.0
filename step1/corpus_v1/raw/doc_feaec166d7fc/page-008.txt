@@ -1,0 +1,100 @@
+of the critical temperatures by an effective Hamiltonian model was
+related to the approximations made in the construction of the PES.
+This sensitivity of the relative free energies on the equilibrium
+volume shows how it is possible to tune the applied pressure to
+obtain a better agreement with the experiment. Moreover, while
+the use of external pressure is a common strategy to improve the
+accuracy of ab initio MD—including in the recent ML-driven study
+by ref. 93, to correct the so-called supertetragonality problem—our
+strategy opens up other avenues for improvement. For instance,
+since our ML potential is trained on a relatively small set of 1458
+self-consistent energy calculations, one could systematically test
+more accurate and demanding electronic structure approxima-
+tions30–33, by running them on the existing dataset to improve the
+quantitative agreement between simulations and experiment.
+So far, we have shown the capability of the GAP of both
+qualitatively describing the emergence of ferroelectric states in
+BaTiO3 and reproducing the correct phase sequence. Seeing,
+however, the substantial disagreement between the critical
+temperature predictions of the ML model with the experiments,
+we shall now assess its accuracy as compared to the underlying
+DFT method. A compelling test in this direction is provided by the
+free-energy perturbation (FEP) method. From the collected MD
+trajectories, we extract a validation set of 50 tetragonal and cubic
+structures just below (170 K) and above (194 K) the Curie point
+and recompute their energies with self-consistent DFT calcula-
+tions. This allows us to compute how the error of the GAP-
+predicted energies on the test set propagates to the error of the
+chemical potential estimate at a given temperature.
+The FEP on the chemical potentials is ﬁrst computed as a
+correction on the Gibbs free energy Gk of phase k = T, C:
+ΔGk
+FEPðTÞ ¼ kBT ln
+exp  Ek
+GAP  Ek
+DFT
+kBT
+
+
+
+
+(2)
+where 〈⋅〉represent the average over the test set structures,
+Ek
+GAP  Ek
+DFT the deviation between GAP and DFT total energies in
+phase k, and T the temperature. The FEP on the Gibbs free
+energies can then be translated into a correction on the chemical
+potential differences as follows:
+μk
+FEP ¼ Gk
+GAP þ ΔGk
+FEP
+N
+;
+(3)
+where N is the number of atoms. Equation (2) represents an
+average of Boltzmann factors: if the energy deviations between
+the DFT and GAP estimates are small compared to the thermal
+ﬂuctuations at temperature T for both the tetragonal and cubic
+phases, the correction on the corresponding chemical potential is
+negligible, due to the exponential factors. This propagation of
+errors can, however become signiﬁcant or even dominant if the
+energy deviations are of the same order of magnitude or larger
+than the thermal ﬂuctuations.
+Panel (f) of Fig. 6 shows the effect of the FEP correction on the
+estimate of the chemical potentials for the two selected
+temperatures. The GAP shows good performance in the predic-
+tion of both tetragonal and cubic structures (compared to kBT)
+and the FEP correction is one order of magnitude smaller than
+the actual prediction of Δμ and is still well within the error bars
+computed with the MD runs. The correction is hence negligible
+and no shift in the Curie point is observed, providing strong
+numerical evidence of the DFT accuracy of the GAP in free-energy
+predictions.
+Dielectric response of BaTiO3
+Let us now turn our attention to using the polarization model
+developed and described in Methods, subsection “Polarization
+model” to compute experimentally measurable quantities. As
+previously mentioned in ref. 96 and elsewhere in the literature on
+the modern theory of polarization97,98, the polarization of a
+condensed-phase system is well deﬁned only modulo the quantum
+of polarization; however, we can still compute experimentally
+observable quantities as changes and ﬂuctuations in its value.
+The ﬁrst of these experimentally relevant quantities is the static
+dielectric constant, which can be computed directly from the
+Fig. 6
+Phase diagram of BaTiO3 at ambient pressure. Panels a–c show the R-O, O-T, and T-C clusters in the (s1, s2) plane across the
+coexistence regions. Each conﬁguration generated in the MD is a point in this plane, colored according to its probability P. The latter is
+computed via the probabilistic analysis of molecular motifs (PAMM)139 algorithm (see Methods, subsection “Physically-inspired order
+parameters” for additional details). P is smoothly increasing in the [0, 1] interval while going from R to O (panel a), then from O to T (panel b),
+and ﬁnally from T to C (panel c). Panels d–f show the temperature-dependent chemical potential differences across the R-O (d), O-T (e), and
+T-C (f) transitions. Blue error bars represent standard deviations computed across multiple MD runs, the cyan line the best linear ﬁt across the
+coexistence regions, and the purple error bars the propagated errors on the critical temperatures. In addition, the orange triangles in panel f
+show the free-energy perturbed chemical potentials, using 50 reference tetragonal and cubic structures just below (170 K) and above (194 K)
+the Curie point. 6× magniﬁed insets corresponding to these two temperatures show how the FEP-corrected chemical potentials consistently
+fall within the error bars due to the MD sampling, conﬁrming the DFT accuracy of the GAP (see subsection “Thermodynamics of BaTiO3”).
+L. Gigli et al.
+7
+Published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences
+npj Computational Materials (2022)  209 

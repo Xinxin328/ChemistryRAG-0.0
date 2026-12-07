@@ -1,0 +1,6488 @@
+{
+  "width": 595.2760009765625,
+  "height": 790.8660278320312,
+  "blocks": [
+    {
+      "source_block_index": 0,
+      "bbox": [
+        39.6834716796875,
+        49.05106735229492,
+        294.9334411621094,
+        207.22445678710938
+      ],
+      "lines": [
+        {
+          "bbox": [
+            39.685001373291016,
+            49.05106735229492,
+            294.7779846191406,
+            57.27016830444336
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "requires simulation durations at the same order of magnitude to",
+              "bbox": [
+                39.685001373291016,
+                49.05106735229492,
+                294.7779846191406,
+                57.27016830444336
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                55.50244140625
+              ]
+            }
+          ],
+          "text": "requires simulation durations at the same order of magnitude to"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            59.76633834838867,
+            294.8018493652344,
+            67.98543548583984
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "observe a converged distribution of the ROG. Thus, the MLFF must be",
+              "bbox": [
+                39.685001373291016,
+                59.76633834838867,
+                294.8018493652344,
+                67.98543548583984
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                66.21771240234375
+              ]
+            }
+          ],
+          "text": "observe a converged distribution of the ROG. Thus, the MLFF must be"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            70.48155212402344,
+            294.7886962890625,
+            78.70064544677734
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "robust enough to yield stable dynamics for hundreds of nanoseconds",
+              "bbox": [
+                39.685001373291016,
+                70.48155212402344,
+                294.7886962890625,
+                78.70064544677734
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                76.93292236328125
+              ]
+            }
+          ],
+          "text": "robust enough to yield stable dynamics for hundreds of nanoseconds"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            81.0728530883789,
+            242.17404174804688,
+            89.41585540771484
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "while being computationally ef",
+              "bbox": [
+                39.685001373291016,
+                81.19676208496094,
+                153.5968017578125,
+                89.41585540771484
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                87.64813232421875
+              ]
+            },
+            {
+              "text": "ﬁ",
+              "bbox": [
+                153.4685821533203,
+                81.0728530883789,
+                158.26031494140625,
+                89.29195404052734
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+fb",
+              "flags": 4,
+              "origin": [
+                153.4685821533203,
+                87.64813232421875
+              ]
+            },
+            {
+              "text": "cient at the same time.",
+              "bbox": [
+                158.1173095703125,
+                81.19676208496094,
+                242.17404174804688,
+                89.41585540771484
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                158.1173095703125,
+                87.64813232421875
+              ]
+            }
+          ],
+          "text": "while being computationally efﬁcient at the same time."
+        },
+        {
+          "bbox": [
+            56.69279479980469,
+            91.85423278808594,
+            294.78790283203125,
+            100.0743637084961
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Here we showcase the potential of the proposed SO3",
+              "bbox": [
+                56.69279479980469,
+                91.85527038574219,
+                249.24832153320312,
+                100.0743637084961
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                56.69279479980469,
+                98.306640625
+              ]
+            },
+            {
+              "text": "KRATES",
+              "bbox": [
+                249.1085968017578,
+                93.7897720336914,
+                269.6838073730469,
+                99.54297637939453
+              ],
+              "size": 5.753200054168701,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                249.1085968017578,
+                98.30560302734375
+              ]
+            },
+            {
+              "text": " model",
+              "bbox": [
+                269.6838073730469,
+                91.85423278808594,
+                294.78790283203125,
+                100.07332611083984
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                269.6838073730469,
+                98.30560302734375
+              ]
+            }
+          ],
+          "text": "Here we showcase the potential of the proposed SO3KRATES model"
+        },
+        {
+          "bbox": [
+            39.6834716796875,
+            102.56944274902344,
+            294.76654052734375,
+            110.78853607177734
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "for such applications by using it to calculate a converged distribution",
+              "bbox": [
+                39.6834716796875,
+                102.56944274902344,
+                294.76654052734375,
+                110.78853607177734
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.6834716796875,
+                109.02081298828125
+              ]
+            }
+          ],
+          "text": "for such applications by using it to calculate a converged distribution"
+        },
+        {
+          "bbox": [
+            39.6834716796875,
+            113.28465270996094,
+            294.9334411621094,
+            121.50374603271484
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "of the ROG for Ac-Ala3-NHMe from 100 ns long MD simulations at",
+              "bbox": [
+                39.6834716796875,
+                113.28465270996094,
+                294.9334411621094,
+                121.50374603271484
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.6834716796875,
+                119.73602294921875
+              ]
+            }
+          ],
+          "text": "of the ROG for Ac-Ala3-NHMe from 100 ns long MD simulations at"
+        },
+        {
+          "bbox": [
+            39.6834716796875,
+            123.99986267089844,
+            294.76251220703125,
+            132.21896362304688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "300 K (Fig.",
+              "bbox": [
+                39.6834716796875,
+                123.99986267089844,
+                80.201171875,
+                132.21896362304688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.6834716796875,
+                130.45123291015625
+              ]
+            },
+            {
+              "text": " 5",
+              "bbox": [
+                80.201171875,
+                123.99986267089844,
+                87.01891326904297,
+                132.21896362304688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                80.201171875,
+                130.45123291015625
+              ]
+            },
+            {
+              "text": "b). With a time step of 0.5 fs such a simulation requires",
+              "bbox": [
+                86.90877532958984,
+                123.99986267089844,
+                294.76251220703125,
+                132.21896362304688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                86.90877532958984,
+                130.45123291015625
+              ]
+            }
+          ],
+          "text": "300 K (Fig. 5b). With a time step of 0.5 fs such a simulation requires"
+        },
+        {
+          "bbox": [
+            39.6834716796875,
+            134.7140350341797,
+            294.7897644042969,
+            142.93417358398438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "200M force evaluations. The SO3",
+              "bbox": [
+                39.6834716796875,
+                134.71507263183594,
+                163.80752563476562,
+                142.93417358398438
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.6834716796875,
+                141.16644287109375
+              ]
+            },
+            {
+              "text": "KRATES",
+              "bbox": [
+                163.72909545898438,
+                136.6495819091797,
+                184.12417602539062,
+                142.40277099609375
+              ],
+              "size": 5.753200054168701,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                163.72909545898438,
+                141.1654052734375
+              ]
+            },
+            {
+              "text": " model enables us to perform",
+              "bbox": [
+                184.12417602539062,
+                134.7140350341797,
+                294.7897644042969,
+                142.93313598632812
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                184.12417602539062,
+                141.1654052734375
+              ]
+            }
+          ],
+          "text": "200M force evaluations. The SO3KRATES model enables us to perform"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            145.42930603027344,
+            294.7971496582031,
+            153.64840698242188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "such simulations within 5 days on a single A100 GPU. By analyzing the",
+              "bbox": [
+                39.68452453613281,
+                145.42930603027344,
+                294.7971496582031,
+                153.64840698242188
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                151.88067626953125
+              ]
+            }
+          ],
+          "text": "such simulations within 5 days on a single A100 GPU. By analyzing the"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            156.14451599121094,
+            294.8984069824219,
+            164.36361694335938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "ROG distribution as a function of simulation time (different colors in",
+              "bbox": [
+                39.68452453613281,
+                156.14451599121094,
+                294.8984069824219,
+                164.36361694335938
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                162.59588623046875
+              ]
+            }
+          ],
+          "text": "ROG distribution as a function of simulation time (different colors in"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            166.73580932617188,
+            294.8005676269531,
+            175.07882690429688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Fig.",
+              "bbox": [
+                39.68452453613281,
+                166.85972595214844,
+                52.894264221191406,
+                175.07882690429688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                173.31109619140625
+              ]
+            },
+            {
+              "text": " 5",
+              "bbox": [
+                52.894264221191406,
+                166.85972595214844,
+                59.29694366455078,
+                175.07882690429688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                52.894264221191406,
+                173.31109619140625
+              ]
+            },
+            {
+              "text": "b) we",
+              "bbox": [
+                59.186805725097656,
+                166.85972595214844,
+                79.65155029296875,
+                175.07882690429688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                59.186805725097656,
+                173.31109619140625
+              ]
+            },
+            {
+              "text": " ﬁ",
+              "bbox": [
+                79.65155029296875,
+                166.73580932617188,
+                86.71257019042969,
+                174.9549102783203
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+fb",
+              "flags": 4,
+              "origin": [
+                79.65155029296875,
+                173.31109619140625
+              ]
+            },
+            {
+              "text": "nd such timescales to be necessary for convergence. We",
+              "bbox": [
+                86.5695571899414,
+                166.85972595214844,
+                294.8005676269531,
+                175.07882690429688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                86.5695571899414,
+                173.31109619140625
+              ]
+            }
+          ],
+          "text": "Fig. 5b) we ﬁnd such timescales to be necessary for convergence. We"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            177.45101928710938,
+            294.8005676269531,
+            185.79403686523438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "ﬁ",
+              "bbox": [
+                39.68452453613281,
+                177.45101928710938,
+                44.476261138916016,
+                185.6701202392578
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+fb",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                184.02630615234375
+              ]
+            },
+            {
+              "text": "nd characteristic peaks in the distribution, which correspond to the",
+              "bbox": [
+                44.333248138427734,
+                177.57493591308594,
+                294.8005676269531,
+                185.79403686523438
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                44.333248138427734,
+                184.02630615234375
+              ]
+            }
+          ],
+          "text": "ﬁnd characteristic peaks in the distribution, which correspond to the"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            188.29014587402344,
+            294.90576171875,
+            196.50924682617188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "folded and unfolded conformation, respectively. Details on the MD",
+              "bbox": [
+                39.68452453613281,
+                188.29014587402344,
+                294.90576171875,
+                196.50924682617188
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                194.74151611328125
+              ]
+            }
+          ],
+          "text": "folded and unfolded conformation, respectively. Details on the MD"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            198.88143920898438,
+            224.5436248779297,
+            207.22445678710938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "simulation can be found in the",
+              "bbox": [
+                39.68452453613281,
+                199.00535583496094,
+                152.62648010253906,
+                207.22445678710938
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                205.45672607421875
+              ]
+            },
+            {
+              "text": " “",
+              "bbox": [
+                152.62648010253906,
+                198.88143920898438,
+                158.1653289794922,
+                207.1005401611328
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+20",
+              "flags": 4,
+              "origin": [
+                152.62648010253906,
+                205.45672607421875
+              ]
+            },
+            {
+              "text": "Methods",
+              "bbox": [
+                158.06011962890625,
+                199.00535583496094,
+                190.58969116210938,
+                207.22445678710938
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                158.06011962890625,
+                205.45672607421875
+              ]
+            },
+            {
+              "text": "”",
+              "bbox": [
+                190.48858642578125,
+                198.88143920898438,
+                193.73513793945312,
+                207.1005401611328
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+20",
+              "flags": 4,
+              "origin": [
+                190.48858642578125,
+                205.45672607421875
+              ]
+            },
+            {
+              "text": " section.",
+              "bbox": [
+                193.73513793945312,
+                199.00535583496094,
+                224.5436248779297,
+                207.22445678710938
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                193.73513793945312,
+                205.45672607421875
+              ]
+            }
+          ],
+          "text": "simulation can be found in the “Methods” section."
+        }
+      ],
+      "raw_text": "requires simulation durations at the same order of magnitude to\nobserve a converged distribution of the ROG. Thus, the MLFF must be\nrobust enough to yield stable dynamics for hundreds of nanoseconds\nwhile being computationally efﬁcient at the same time.\nHere we showcase the potential of the proposed SO3KRATES model\nfor such applications by using it to calculate a converged distribution\nof the ROG for Ac-Ala3-NHMe from 100 ns long MD simulations at\n300 K (Fig. 5b). With a time step of 0.5 fs such a simulation requires\n200M force evaluations. The SO3KRATES model enables us to perform\nsuch simulations within 5 days on a single A100 GPU. By analyzing the\nROG distribution as a function of simulation time (different colors in\nFig. 5b) we ﬁnd such timescales to be necessary for convergence. We\nﬁnd characteristic peaks in the distribution, which correspond to the\nfolded and unfolded conformation, respectively. Details on the MD\nsimulation can be found in the “Methods” section."
+    },
+    {
+      "source_block_index": 1,
+      "bbox": [
+        39.68285369873047,
+        219.97203063964844,
+        294.9554443359375,
+        464.21234130859375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            39.685001373291016,
+            219.97203063964844,
+            173.58253479003906,
+            228.68942260742188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Generalization to larger peptides",
+              "bbox": [
+                39.685001373291016,
+                219.97203063964844,
+                173.58253479003906,
+                228.68942260742188
+              ],
+              "size": 8.717399597167969,
+              "font": "AdvOT70e1938e",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                226.82830810546875
+              ]
+            }
+          ],
+          "text": "Generalization to larger peptides"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            231.0919647216797,
+            294.9554443359375,
+            239.31106567382812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Generalization to larger structures and unknown conformations is an",
+              "bbox": [
+                39.685001373291016,
+                231.0919647216797,
+                294.9554443359375,
+                239.31106567382812
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                237.5433349609375
+              ]
+            }
+          ],
+          "text": "Generalization to larger structures and unknown conformations is an"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            241.80723571777344,
+            294.8971862792969,
+            250.02633666992188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "inevitable requirement for scaling MLFFs to realistic simulations in",
+              "bbox": [
+                39.685001373291016,
+                241.80723571777344,
+                294.8971862792969,
+                250.02633666992188
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                248.25860595703125
+              ]
+            }
+          ],
+          "text": "inevitable requirement for scaling MLFFs to realistic simulations in"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            252.52244567871094,
+            294.78948974609375,
+            260.7415466308594
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "biochemistry. Here, we showcase that by only using 1k training points",
+              "bbox": [
+                39.685001373291016,
+                252.52244567871094,
+                294.78948974609375,
+                260.7415466308594
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                258.97381591796875
+              ]
+            }
+          ],
+          "text": "biochemistry. Here, we showcase that by only using 1k training points"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            263.2367248535156,
+            294.7947692871094,
+            271.4567565917969
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "of a small peptide (42 atoms), SO3",
+              "bbox": [
+                39.685001373291016,
+                263.2376403808594,
+                164.60464477539062,
+                271.4567565917969
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                269.68902587890625
+              ]
+            },
+            {
+              "text": "KRATES",
+              "bbox": [
+                164.46609497070312,
+                265.1722717285156,
+                184.86117553710938,
+                270.92547607421875
+              ],
+              "size": 5.753200054168701,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                164.46609497070312,
+                269.6881103515625
+              ]
+            },
+            {
+              "text": " can generalize to much larger",
+              "bbox": [
+                184.86117553710938,
+                263.2367248535156,
+                294.7947692871094,
+                271.4558410644531
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                184.86117553710938,
+                269.6881103515625
+              ]
+            }
+          ],
+          "text": "of a small peptide (42 atoms), SO3KRATES can generalize to much larger"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            273.95196533203125,
+            294.7824401855469,
+            282.17108154296875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "peptides (151 atoms) without the need of any additional training data.",
+              "bbox": [
+                39.68452453613281,
+                273.95196533203125,
+                294.7824401855469,
+                282.17108154296875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                280.4033508300781
+              ]
+            }
+          ],
+          "text": "peptides (151 atoms) without the need of any additional training data."
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            284.6672058105469,
+            294.7890930175781,
+            292.8863220214844
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Despite the locality of the model, we observe folding into a helical",
+              "bbox": [
+                39.68452453613281,
+                284.6672058105469,
+                294.7890930175781,
+                292.8863220214844
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                291.11859130859375
+              ]
+            }
+          ],
+          "text": "Despite the locality of the model, we observe folding into a helical"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            295.3824462890625,
+            294.80059814453125,
+            303.6015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structure, illustrating the extrapolation capabilities of the learned",
+              "bbox": [
+                39.68452453613281,
+                295.3824462890625,
+                294.80059814453125,
+                303.6015625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                301.8338317871094
+              ]
+            }
+          ],
+          "text": "structure, illustrating the extrapolation capabilities of the learned"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            306.0976867675781,
+            172.71397399902344,
+            314.3168029785156
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "representations to larger structures.",
+              "bbox": [
+                39.68452453613281,
+                306.0976867675781,
+                172.71397399902344,
+                314.3168029785156
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                312.549072265625
+              ]
+            }
+          ],
+          "text": "representations to larger structures."
+        },
+        {
+          "bbox": [
+            56.69230651855469,
+            316.81292724609375,
+            294.7906799316406,
+            325.03204345703125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "We use the same model as for the ROG experiment from section II",
+              "bbox": [
+                56.69230651855469,
+                316.81292724609375,
+                294.7906799316406,
+                325.03204345703125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                56.69230651855469,
+                323.2643127441406
+              ]
+            }
+          ],
+          "text": "We use the same model as for the ROG experiment from section II"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            327.4714660644531,
+            294.7972412109375,
+            335.6905822753906
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "D. As already illustrated, the obtained model is able to perform long",
+              "bbox": [
+                39.68452453613281,
+                327.4714660644531,
+                294.7972412109375,
+                335.6905822753906
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                333.9228515625
+              ]
+            }
+          ],
+          "text": "D. As already illustrated, the obtained model is able to perform long"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            338.18670654296875,
+            294.790771484375,
+            346.40582275390625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "and stable dynamics for the structure it has been trained on. To further",
+              "bbox": [
+                39.68452453613281,
+                338.18670654296875,
+                294.790771484375,
+                346.40582275390625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                344.6380920410156
+              ]
+            }
+          ],
+          "text": "and stable dynamics for the structure it has been trained on. To further"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            348.9019470214844,
+            294.7585754394531,
+            357.1210632324219
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "increase the complexity of the task, we use the model without any",
+              "bbox": [
+                39.68452453613281,
+                348.9019470214844,
+                294.7585754394531,
+                357.1210632324219
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                355.35333251953125
+              ]
+            }
+          ],
+          "text": "increase the complexity of the task, we use the model without any"
+        },
+        {
+          "bbox": [
+            39.68452453613281,
+            359.4932861328125,
+            294.8005676269531,
+            367.8363037109375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "modi",
+              "bbox": [
+                39.68452453613281,
+                359.6171875,
+                58.94516372680664,
+                367.8363037109375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68452453613281,
+                366.0685729980469
+              ]
+            },
+            {
+              "text": "ﬁ",
+              "bbox": [
+                58.846534729003906,
+                359.4932861328125,
+                63.63827133178711,
+                367.71240234375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+fb",
+              "flags": 4,
+              "origin": [
+                58.846534729003906,
+                366.0685729980469
+              ]
+            },
+            {
+              "text": "cation to investigate the dynamics of Ala15, starting from the",
+              "bbox": [
+                63.49525833129883,
+                359.6171875,
+                294.8005676269531,
+                367.8363037109375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                63.49525833129883,
+                366.0685729980469
+              ]
+            }
+          ],
+          "text": "modiﬁcation to investigate the dynamics of Ala15, starting from the"
+        },
+        {
+          "bbox": [
+            39.6837043762207,
+            370.3324279785156,
+            294.9089660644531,
+            378.5515441894531
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "extended structure (most left structure in Fig.",
+              "bbox": [
+                39.6837043762207,
+                370.3324279785156,
+                217.0585174560547,
+                378.5515441894531
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.6837043762207,
+                376.7838134765625
+              ]
+            },
+            {
+              "text": " 5",
+              "bbox": [
+                217.0585174560547,
+                370.3324279785156,
+                224.78358459472656,
+                378.5515441894531
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                217.0585174560547,
+                376.7838134765625
+              ]
+            },
+            {
+              "text": "c). Our analysis of",
+              "bbox": [
+                224.61672973632812,
+                370.3324279785156,
+                294.9089660644531,
+                378.5515441894531
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                224.61672973632812,
+                376.7838134765625
+              ]
+            }
+          ],
+          "text": "extended structure (most left structure in Fig. 5c). Our analysis of"
+        },
+        {
+          "bbox": [
+            39.683685302734375,
+            380.92376708984375,
+            294.92620849609375,
+            389.26678466796875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the end-to-end distance between the carbonyl carbon of the",
+              "bbox": [
+                39.683685302734375,
+                381.04766845703125,
+                276.32470703125,
+                389.26678466796875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.683685302734375,
+                387.4990539550781
+              ]
+            },
+            {
+              "text": " ﬁ",
+              "bbox": [
+                276.32470703125,
+                380.92376708984375,
+                285.08135986328125,
+                389.14288330078125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+fb",
+              "flags": 4,
+              "origin": [
+                276.32470703125,
+                387.4990539550781
+              ]
+            },
+            {
+              "text": "rst",
+              "bbox": [
+                284.99505615234375,
+                381.04766845703125,
+                294.92620849609375,
+                389.26678466796875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                284.99505615234375,
+                387.4990539550781
+              ]
+            }
+          ],
+          "text": "the end-to-end distance between the carbonyl carbon of the ﬁrst"
+        },
+        {
+          "bbox": [
+            39.683685302734375,
+            391.7629089355469,
+            294.80047607421875,
+            399.9820251464844
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "residue and the last residue (green spheres in Fig.",
+              "bbox": [
+                39.683685302734375,
+                391.7629089355469,
+                222.55628967285156,
+                399.9820251464844
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.683685302734375,
+                398.21429443359375
+              ]
+            },
+            {
+              "text": " 5",
+              "bbox": [
+                222.55628967285156,
+                391.7629089355469,
+                228.92189025878906,
+                399.9820251464844
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                222.55628967285156,
+                398.21429443359375
+              ]
+            },
+            {
+              "text": "c) reveals that the",
+              "bbox": [
+                228.75503540039062,
+                391.7629089355469,
+                294.80047607421875,
+                399.9820251464844
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                228.75503540039062,
+                398.21429443359375
+              ]
+            }
+          ],
+          "text": "residue and the last residue (green spheres in Fig. 5c) reveals that the"
+        },
+        {
+          "bbox": [
+            39.682861328125,
+            402.4781494140625,
+            294.818603515625,
+            410.697265625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "peptide rapidly folds into the secondary, helical structure (most right",
+              "bbox": [
+                39.682861328125,
+                402.4781494140625,
+                294.818603515625,
+                410.697265625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.682861328125,
+                408.9295349121094
+              ]
+            }
+          ],
+          "text": "peptide rapidly folds into the secondary, helical structure (most right"
+        },
+        {
+          "bbox": [
+            39.682861328125,
+            413.1933898925781,
+            294.89666748046875,
+            421.4125061035156
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structure in Fig.",
+              "bbox": [
+                39.682861328125,
+                413.1933898925781,
+                101.80117797851562,
+                421.4125061035156
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.682861328125,
+                419.644775390625
+              ]
+            },
+            {
+              "text": " 5",
+              "bbox": [
+                101.80117797851562,
+                413.1933898925781,
+                110.09259796142578,
+                421.4125061035156
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                101.80117797851562,
+                419.644775390625
+              ]
+            },
+            {
+              "text": "c). A comparison to the end-to-end distance in",
+              "bbox": [
+                109.92575073242188,
+                413.1933898925781,
+                294.89666748046875,
+                421.4125061035156
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                109.92575073242188,
+                419.644775390625
+              ]
+            }
+          ],
+          "text": "structure in Fig. 5c). A comparison to the end-to-end distance in"
+        },
+        {
+          "bbox": [
+            39.68285369873047,
+            423.90863037109375,
+            294.7972412109375,
+            432.12774658203125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Ac-Ala3-NHMe (dashed horizontal line) reveals the generalization",
+              "bbox": [
+                39.68285369873047,
+                423.90863037109375,
+                294.7972412109375,
+                432.12774658203125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68285369873047,
+                430.3600158691406
+              ]
+            }
+          ],
+          "text": "Ac-Ala3-NHMe (dashed horizontal line) reveals the generalization"
+        },
+        {
+          "bbox": [
+            39.68285369873047,
+            434.61944580078125,
+            294.78839111328125,
+            442.8429870605469
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "capabilities of SO3",
+              "bbox": [
+                39.68285369873047,
+                434.6238708496094,
+                109.13176727294922,
+                442.8429870605469
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68285369873047,
+                441.07525634765625
+              ]
+            },
+            {
+              "text": "KRATES",
+              "bbox": [
+                109.02040100097656,
+                436.55499267578125,
+                129.41551208496094,
+                442.3081970214844
+              ],
+              "size": 5.753200054168701,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                109.02040100097656,
+                441.0708312988281
+              ]
+            },
+            {
+              "text": " towards conformational changes on length-",
+              "bbox": [
+                129.41551208496094,
+                434.61944580078125,
+                294.78839111328125,
+                442.83856201171875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                129.41551208496094,
+                441.0708312988281
+              ]
+            }
+          ],
+          "text": "capabilities of SO3KRATES towards conformational changes on length-"
+        },
+        {
+          "bbox": [
+            39.68468475341797,
+            445.2779846191406,
+            294.7695007324219,
+            453.4971008300781
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "scales that go beyond the ones present in the training data (gray",
+              "bbox": [
+                39.68468475341797,
+                445.2779846191406,
+                294.7695007324219,
+                453.4971008300781
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68468475341797,
+                451.7293701171875
+              ]
+            }
+          ],
+          "text": "scales that go beyond the ones present in the training data (gray"
+        },
+        {
+          "bbox": [
+            39.68468475341797,
+            455.99322509765625,
+            121.80253601074219,
+            464.21234130859375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "dashed line in Fig.",
+              "bbox": [
+                39.68468475341797,
+                455.99322509765625,
+                106.39336395263672,
+                464.21234130859375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68468475341797,
+                462.4446105957031
+              ]
+            },
+            {
+              "text": " 5",
+              "bbox": [
+                106.39336395263672,
+                455.99322509765625,
+                112.75906372070312,
+                464.21234130859375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                106.39336395263672,
+                462.4446105957031
+              ]
+            },
+            {
+              "text": "c).",
+              "bbox": [
+                112.64892578125,
+                455.99322509765625,
+                121.80253601074219,
+                464.21234130859375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                112.64892578125,
+                462.4446105957031
+              ]
+            }
+          ],
+          "text": "dashed line in Fig. 5c)."
+        }
+      ],
+      "raw_text": "Generalization to larger peptides\nGeneralization to larger structures and unknown conformations is an\ninevitable requirement for scaling MLFFs to realistic simulations in\nbiochemistry. Here, we showcase that by only using 1k training points\nof a small peptide (42 atoms), SO3KRATES can generalize to much larger\npeptides (151 atoms) without the need of any additional training data.\nDespite the locality of the model, we observe folding into a helical\nstructure, illustrating the extrapolation capabilities of the learned\nrepresentations to larger structures.\nWe use the same model as for the ROG experiment from section II\nD. As already illustrated, the obtained model is able to perform long\nand stable dynamics for the structure it has been trained on. To further\nincrease the complexity of the task, we use the model without any\nmodiﬁcation to investigate the dynamics of Ala15, starting from the\nextended structure (most left structure in Fig. 5c). Our analysis of\nthe end-to-end distance between the carbonyl carbon of the ﬁrst\nresidue and the last residue (green spheres in Fig. 5c) reveals that the\npeptide rapidly folds into the secondary, helical structure (most right\nstructure in Fig. 5c). A comparison to the end-to-end distance in\nAc-Ala3-NHMe (dashed horizontal line) reveals the generalization\ncapabilities of SO3KRATES towards conformational changes on length-\nscales that go beyond the ones present in the training data (gray\ndashed line in Fig. 5c)."
+    },
+    {
+      "source_block_index": 2,
+      "bbox": [
+        39.68336486816406,
+        477.01763916015625,
+        294.9109802246094,
+        742.6881713867188
+      ],
+      "lines": [
+        {
+          "bbox": [
+            39.685001373291016,
+            477.01763916015625,
+            97.31922149658203,
+            485.73504638671875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Power spectra",
+              "bbox": [
+                39.685001373291016,
+                477.01763916015625,
+                97.31922149658203,
+                485.73504638671875
+              ],
+              "size": 8.717399597167969,
+              "font": "AdvOT70e1938e",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                483.8739318847656
+              ]
+            }
+          ],
+          "text": "Power spectra"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            488.1375427246094,
+            294.9053955078125,
+            496.3566589355469
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Power spectra of the atom velocities are an important tool to relate MD",
+              "bbox": [
+                39.685001373291016,
+                488.1375427246094,
+                294.9053955078125,
+                496.3566589355469
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                494.58892822265625
+              ]
+            }
+          ],
+          "text": "Power spectra of the atom velocities are an important tool to relate MD"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            498.852783203125,
+            294.7994079589844,
+            507.0718994140625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "simulations to real world experimental data. They are calculated as the",
+              "bbox": [
+                39.685001373291016,
+                498.852783203125,
+                294.7994079589844,
+                507.0718994140625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                505.3041687011719
+              ]
+            }
+          ],
+          "text": "simulations to real world experimental data. They are calculated as the"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            509.5680236816406,
+            294.7887878417969,
+            517.787109375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Fourier transform of the velocity auto-correlation function for systems",
+              "bbox": [
+                39.685001373291016,
+                509.5680236816406,
+                294.7887878417969,
+                517.787109375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                516.0194091796875
+              ]
+            }
+          ],
+          "text": "Fourier transform of the velocity auto-correlation function for systems"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            520.2832641601562,
+            294.7903137207031,
+            528.5023193359375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "ranging from small peptides up to host-guest systems and nanos-",
+              "bbox": [
+                39.685001373291016,
+                520.2832641601562,
+                294.7903137207031,
+                528.5023193359375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                526.734619140625
+              ]
+            }
+          ],
+          "text": "ranging from small peptides up to host-guest systems and nanos-"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            530.99853515625,
+            294.7862548828125,
+            539.2175903320312
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "tructures. To achieve a correct description for such systems, the model",
+              "bbox": [
+                39.685001373291016,
+                530.99853515625,
+                294.7862548828125,
+                539.2175903320312
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                537.4498901367188
+              ]
+            }
+          ],
+          "text": "tructures. To achieve a correct description for such systems, the model"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            541.7138061523438,
+            294.74176025390625,
+            549.932861328125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "must describe both covalent and non-covalent bonding correctly. For",
+              "bbox": [
+                39.685001373291016,
+                541.7138061523438,
+                294.74176025390625,
+                549.932861328125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                548.1651611328125
+              ]
+            }
+          ],
+          "text": "must describe both covalent and non-covalent bonding correctly. For"
+        },
+        {
+          "bbox": [
+            39.685001373291016,
+            552.4273071289062,
+            294.79058837890625,
+            560.6480712890625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the largest structure with 370 atoms, 5M MD steps with SO3",
+              "bbox": [
+                39.685001373291016,
+                552.4290161132812,
+                253.89614868164062,
+                560.6480712890625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                558.88037109375
+              ]
+            },
+            {
+              "text": "KRATES",
+              "bbox": [
+                253.7574005126953,
+                554.3628540039062,
+                274.1524963378906,
+                560.1160278320312
+              ],
+              "size": 5.753200054168701,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                253.7574005126953,
+                558.878662109375
+              ]
+            },
+            {
+              "text": " takes",
+              "bbox": [
+                274.1524963378906,
+                552.4273071289062,
+                294.79058837890625,
+                560.6463623046875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                274.1524963378906,
+                558.878662109375
+              ]
+            }
+          ],
+          "text": "the largest structure with 370 atoms, 5M MD steps with SO3KRATES takes"
+        },
+        {
+          "bbox": [
+            39.68370056152344,
+            563.0858154296875,
+            183.4390869140625,
+            571.3048706054688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "20 h simulation time ( ~15 ms per step).",
+              "bbox": [
+                39.68370056152344,
+                563.0858154296875,
+                183.4390869140625,
+                571.3048706054688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68370056152344,
+                569.5371704101562
+              ]
+            }
+          ],
+          "text": "20 h simulation time ( ~15 ms per step)."
+        },
+        {
+          "bbox": [
+            56.69148254394531,
+            573.801025390625,
+            294.7964782714844,
+            582.0200805664062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "We train an individual model for each structure in the MD22 data",
+              "bbox": [
+                56.69148254394531,
+                573.801025390625,
+                294.7964782714844,
+                582.0200805664062
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                56.69148254394531,
+                580.2523803710938
+              ]
+            }
+          ],
+          "text": "We train an individual model for each structure in the MD22 data"
+        },
+        {
+          "bbox": [
+            39.68370056152344,
+            584.5155639648438,
+            294.9106750488281,
+            592.7353515625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "set and compare it to the",
+              "bbox": [
+                39.68370056152344,
+                584.5162963867188,
+                136.1734619140625,
+                592.7353515625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68370056152344,
+                590.9676513671875
+              ]
+            },
+            {
+              "text": " S",
+              "bbox": [
+                136.1734619140625,
+                586.4511108398438,
+                142.13006591796875,
+                592.2050170898438
+              ],
+              "size": 5.753200054168701,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                136.1734619140625,
+                590.9676513671875
+              ]
+            },
+            {
+              "text": "GDML model (Table",
+              "bbox": [
+                142.0157012939453,
+                584.5155639648438,
+                217.45716857910156,
+                592.734619140625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                142.0157012939453,
+                590.9669189453125
+              ]
+            },
+            {
+              "text": " 3",
+              "bbox": [
+                217.45716857910156,
+                584.5155639648438,
+                224.7557373046875,
+                592.734619140625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                217.45716857910156,
+                590.9669189453125
+              ]
+            },
+            {
+              "text": "). A comparison of",
+              "bbox": [
+                224.61766052246094,
+                584.5155639648438,
+                294.9106750488281,
+                592.734619140625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                224.61766052246094,
+                590.9669189453125
+              ]
+            }
+          ],
+          "text": "set and compare it to the SGDML model (Table 3). A comparison of"
+        },
+        {
+          "bbox": [
+            39.68461608886719,
+            595.2308349609375,
+            294.8015441894531,
+            603.4498901367188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "training time to other neural network architectures is given in the",
+              "bbox": [
+                39.68461608886719,
+                595.2308349609375,
+                294.8015441894531,
+                603.4498901367188
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68461608886719,
+                601.6821899414062
+              ]
+            }
+          ],
+          "text": "training time to other neural network architectures is given in the"
+        },
+        {
+          "bbox": [
+            39.68461608886719,
+            605.8221435546875,
+            294.79815673828125,
+            614.1651000976562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "“",
+              "bbox": [
+                39.68461608886719,
+                605.8221435546875,
+                43.02157211303711,
+                614.0411987304688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+20",
+              "flags": 4,
+              "origin": [
+                39.68461608886719,
+                612.3973999023438
+              ]
+            },
+            {
+              "text": "Methods",
+              "bbox": [
+                42.85965347290039,
+                605.946044921875,
+                75.44673919677734,
+                614.1651000976562
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                42.85965347290039,
+                612.3973999023438
+              ]
+            },
+            {
+              "text": "”",
+              "bbox": [
+                75.28811645507812,
+                605.8221435546875,
+                78.53466033935547,
+                614.0411987304688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+20",
+              "flags": 4,
+              "origin": [
+                75.28811645507812,
+                612.3973999023438
+              ]
+            },
+            {
+              "text": " section IV I. To that end, we decided to train the model on",
+              "bbox": [
+                78.53466033935547,
+                605.946044921875,
+                294.79815673828125,
+                614.1651000976562
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                78.53466033935547,
+                612.3973999023438
+              ]
+            }
+          ],
+          "text": "“Methods” section IV I. To that end, we decided to train the model on"
+        },
+        {
+          "bbox": [
+            39.68461990356445,
+            616.6613159179688,
+            294.8113708496094,
+            624.88037109375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "two different sets of training data sizes: (A) On structure depended",
+              "bbox": [
+                39.68461990356445,
+                616.6613159179688,
+                294.8113708496094,
+                624.88037109375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68461990356445,
+                623.1126708984375
+              ]
+            }
+          ],
+          "text": "two different sets of training data sizes: (A) On structure depended"
+        },
+        {
+          "bbox": [
+            39.68461990356445,
+            626.4976196289062,
+            294.7726745605469,
+            635.5955810546875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "sizes (600 to 8k) as reported in",
+              "bbox": [
+                39.68461990356445,
+                627.3765258789062,
+                159.13282775878906,
+                635.5955810546875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68461990356445,
+                633.827880859375
+              ]
+            },
+            {
+              "text": "61",
+              "bbox": [
+                159.0236053466797,
+                626.4976196289062,
+                163.9993896484375,
+                631.4290161132812
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                159.0236053466797,
+                630.368408203125
+              ]
+            },
+            {
+              "text": ", and (B) on structure independent",
+              "bbox": [
+                163.84249877929688,
+                627.3753662109375,
+                294.7726745605469,
+                635.5944213867188
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                163.84249877929688,
+                633.8267211914062
+              ]
+            }
+          ],
+          "text": "sizes (600 to 8k) as reported in61, and (B) on structure independent"
+        },
+        {
+          "bbox": [
+            39.68395233154297,
+            638.0906372070312,
+            294.81964111328125,
+            646.3096923828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "sizes of 1k training points per structure. Since some settings might",
+              "bbox": [
+                39.68395233154297,
+                638.0906372070312,
+                294.81964111328125,
+                646.3096923828125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68395233154297,
+                644.5419921875
+              ]
+            }
+          ],
+          "text": "sizes of 1k training points per structure. Since some settings might"
+        },
+        {
+          "bbox": [
+            39.68395233154297,
+            648.8058471679688,
+            294.9084777832031,
+            657.02490234375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "require accurate predictions when trained on a smaller number of",
+              "bbox": [
+                39.68395233154297,
+                648.8058471679688,
+                294.9084777832031,
+                657.02490234375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68395233154297,
+                655.2572021484375
+              ]
+            }
+          ],
+          "text": "require accurate predictions when trained on a smaller number of"
+        },
+        {
+          "bbox": [
+            39.68395233154297,
+            659.5210571289062,
+            294.7974853515625,
+            667.7401123046875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "training data points, we chose to include setting (B) into our analysis.",
+              "bbox": [
+                39.68395233154297,
+                659.5210571289062,
+                294.7974853515625,
+                667.7401123046875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68395233154297,
+                665.972412109375
+              ]
+            }
+          ],
+          "text": "training data points, we chose to include setting (B) into our analysis."
+        },
+        {
+          "bbox": [
+            39.68395233154297,
+            670.2351684570312,
+            294.9068908691406,
+            678.4553833007812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "The approximation accuracies achievable with SO3",
+              "bbox": [
+                39.68395233154297,
+                670.236328125,
+                237.62213134765625,
+                678.4553833007812
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68395233154297,
+                676.6876831054688
+              ]
+            },
+            {
+              "text": "KRATES",
+              "bbox": [
+                237.48660278320312,
+                672.1707153320312,
+                257.8816833496094,
+                677.9238891601562
+              ],
+              "size": 5.753200054168701,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                237.48660278320312,
+                676.6865234375
+              ]
+            },
+            {
+              "text": " compare",
+              "bbox": [
+                257.8816833496094,
+                670.2351684570312,
+                294.9068908691406,
+                678.4542236328125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                257.8816833496094,
+                676.6865234375
+              ]
+            }
+          ],
+          "text": "The approximation accuracies achievable with SO3KRATES compare"
+        },
+        {
+          "bbox": [
+            39.68409729003906,
+            680.9501953125,
+            294.7590026855469,
+            689.1694946289062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "favorably to the ones that have been observed with the",
+              "bbox": [
+                39.68409729003906,
+                680.950439453125,
+                264.17974853515625,
+                689.1694946289062
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68409729003906,
+                687.4017944335938
+              ]
+            },
+            {
+              "text": " S",
+              "bbox": [
+                264.17974853515625,
+                682.8857421875,
+                271.7867736816406,
+                688.63916015625
+              ],
+              "size": 5.753200054168701,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                264.17974853515625,
+                687.4017944335938
+              ]
+            },
+            {
+              "text": "GDML",
+              "bbox": [
+                271.6723937988281,
+                680.9501953125,
+                294.7590026855469,
+                689.1692504882812
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                271.6723937988281,
+                687.4015502929688
+              ]
+            }
+          ],
+          "text": "favorably to the ones that have been observed with the SGDML"
+        },
+        {
+          "bbox": [
+            39.68336486816406,
+            688.2068481445312,
+            294.8538513183594,
+            699.8277587890625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "model",
+              "bbox": [
+                39.68336486816406,
+                691.6087036132812,
+                63.195743560791016,
+                699.8277587890625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68336486816406,
+                698.06005859375
+              ]
+            },
+            {
+              "text": "35",
+              "bbox": [
+                63.04249954223633,
+                690.7874145507812,
+                68.22540283203125,
+                695.7188110351562
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                63.04249954223633,
+                694.658203125
+              ]
+            },
+            {
+              "text": ",",
+              "bbox": [
+                68.08831024169922,
+                690.7874145507812,
+                69.41978454589844,
+                695.7188110351562
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                68.08831024169922,
+                694.658203125
+              ]
+            },
+            {
+              "text": "61",
+              "bbox": [
+                69.33546447753906,
+                690.7874145507812,
+                74.31124877929688,
+                695.7188110351562
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                69.33546447753906,
+                694.658203125
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                74.31124877929688,
+                688.2068481445312,
+                76.08190155029297,
+                696.4259033203125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                74.31124877929688,
+                694.658203125
+              ]
+            },
+            {
+              "text": "(Table",
+              "bbox": [
+                76.08190155029297,
+                691.6083984375,
+                99.38141632080078,
+                699.8274536132812
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                76.08190155029297,
+                698.0597534179688
+              ]
+            },
+            {
+              "text": " 3",
+              "bbox": [
+                99.38141632080078,
+                691.6083984375,
+                105.64353942871094,
+                699.8274536132812
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                99.38141632080078,
+                698.0597534179688
+              ]
+            },
+            {
+              "text": "). Even for setting (B) the force errors on the test set",
+              "bbox": [
+                105.50546264648438,
+                691.6083984375,
+                294.8538513183594,
+                699.8274536132812
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                105.50546264648438,
+                698.0597534179688
+              ]
+            }
+          ],
+          "text": "model35,61 (Table 3). Even for setting (B) the force errors on the test set"
+        },
+        {
+          "bbox": [
+            39.6844482421875,
+            698.7411499023438,
+            294.9068298339844,
+            710.5426635742188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "are below 1 kcal mol",
+              "bbox": [
+                39.6844482421875,
+                702.3236083984375,
+                113.34485626220703,
+                710.5426635742188
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.6844482421875,
+                708.7749633789062
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                113.10230255126953,
+                701.3712768554688,
+                115.92306518554688,
+                706.3026733398438
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3+22",
+              "flags": 5,
+              "origin": [
+                113.10230255126953,
+                705.31640625
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                115.88015747070312,
+                701.4456176757812,
+                117.9316177368164,
+                706.3770141601562
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                115.88015747070312,
+                705.31640625
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                117.9316177368164,
+                698.7411499023438,
+                119.4520034790039,
+                710.4185180664062
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+21",
+              "flags": 5,
+              "origin": [
+                117.9316177368164,
+                705.31640625
+              ]
+            },
+            {
+              "text": "Å",
+              "bbox": [
+                119.4520034790039,
+                702.199462890625,
+                124.84373474121094,
+                710.4185180664062
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+21",
+              "flags": 4,
+              "origin": [
+                119.4520034790039,
+                708.7747192382812
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                124.72440338134766,
+                701.3712768554688,
+                127.545166015625,
+                706.3026733398438
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3+22",
+              "flags": 5,
+              "origin": [
+                124.72440338134766,
+                705.31640625
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                127.44554901123047,
+                701.4456176757812,
+                129.49700927734375,
+                706.3770141601562
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                127.44554901123047,
+                705.31640625
+              ]
+            },
+            {
+              "text": ". We use the SO3",
+              "bbox": [
+                129.42990112304688,
+                702.3233642578125,
+                190.68272399902344,
+                710.5424194335938
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                129.42990112304688,
+                708.7747192382812
+              ]
+            },
+            {
+              "text": "KRATES",
+              "bbox": [
+                190.5447998046875,
+                704.2589111328125,
+                211.119384765625,
+                710.0120849609375
+              ],
+              "size": 5.753200054168701,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                190.5447998046875,
+                708.7747192382812
+              ]
+            },
+            {
+              "text": " FF to run 1 ns long MD",
+              "bbox": [
+                211.119384765625,
+                702.3233642578125,
+                294.9068298339844,
+                710.5424194335938
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                211.119384765625,
+                708.7747192382812
+              ]
+            }
+          ],
+          "text": "are below 1 kcal mol−1 Å−1. We use the SO3KRATES FF to run 1 ns long MD"
+        },
+        {
+          "bbox": [
+            39.68400573730469,
+            713.0386352539062,
+            294.7925109863281,
+            721.2576904296875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "simulations, from which we calculate the power spectra, enabling a",
+              "bbox": [
+                39.68400573730469,
+                713.0386352539062,
+                294.7925109863281,
+                721.2576904296875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68400573730469,
+                719.489990234375
+              ]
+            }
+          ],
+          "text": "simulations, from which we calculate the power spectra, enabling a"
+        },
+        {
+          "bbox": [
+            39.68400573730469,
+            723.7538452148438,
+            294.7999572753906,
+            731.972900390625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "comparison to experimental data from IR spectroscopy. Although the",
+              "bbox": [
+                39.68400573730469,
+                723.7538452148438,
+                294.7999572753906,
+                731.972900390625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68400573730469,
+                730.2052001953125
+              ]
+            }
+          ],
+          "text": "comparison to experimental data from IR spectroscopy. Although the"
+        },
+        {
+          "bbox": [
+            39.68400573730469,
+            734.4691162109375,
+            294.9109802246094,
+            742.6881713867188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "frequencies in these systems do not require such simulation lengths,",
+              "bbox": [
+                39.68400573730469,
+                734.4691162109375,
+                294.9109802246094,
+                742.6881713867188
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                39.68400573730469,
+                740.9204711914062
+              ]
+            }
+          ],
+          "text": "frequencies in these systems do not require such simulation lengths,"
+        }
+      ],
+      "raw_text": "Power spectra\nPower spectra of the atom velocities are an important tool to relate MD\nsimulations to real world experimental data. They are calculated as the\nFourier transform of the velocity auto-correlation function for systems\nranging from small peptides up to host-guest systems and nanos-\ntructures. To achieve a correct description for such systems, the model\nmust describe both covalent and non-covalent bonding correctly. For\nthe largest structure with 370 atoms, 5M MD steps with SO3KRATES takes\n20 h simulation time ( ~15 ms per step).\nWe train an individual model for each structure in the MD22 data\nset and compare it to the SGDML model (Table 3). A comparison of\ntraining time to other neural network architectures is given in the\n“Methods” section IV I. To that end, we decided to train the model on\ntwo different sets of training data sizes: (A) On structure depended\nsizes (600 to 8k) as reported in61, and (B) on structure independent\nsizes of 1k training points per structure. Since some settings might\nrequire accurate predictions when trained on a smaller number of\ntraining data points, we chose to include setting (B) into our analysis.\nThe approximation accuracies achievable with SO3KRATES compare\nfavorably to the ones that have been observed with the SGDML\nmodel35,61 (Table 3). Even for setting (B) the force errors on the test set\nare below 1 kcal mol−1 Å−1. We use the SO3KRATES FF to run 1 ns long MD\nsimulations, from which we calculate the power spectra, enabling a\ncomparison to experimental data from IR spectroscopy. Although the\nfrequencies in these systems do not require such simulation lengths,"
+    },
+    {
+      "source_block_index": 3,
+      "bbox": [
+        306.14007568359375,
+        49.04795455932617,
+        561.3787231445312,
+        432.126708984375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            306.14227294921875,
+            49.04795455932617,
+            561.2467041015625,
+            57.26705551147461
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "we chose them to illustrate computational feasibility as well as simu-",
+              "bbox": [
+                306.14227294921875,
+                49.04795455932617,
+                561.2467041015625,
+                57.26705551147461
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.14227294921875,
+                55.49932861328125
+              ]
+            }
+          ],
+          "text": "we chose them to illustrate computational feasibility as well as simu-"
+        },
+        {
+          "bbox": [
+            306.14227294921875,
+            59.76316452026367,
+            561.2565307617188,
+            67.98226165771484
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "lation stability. We start by analyzing two supra-molecular structures in",
+              "bbox": [
+                306.14227294921875,
+                59.76316452026367,
+                561.2565307617188,
+                67.98226165771484
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.14227294921875,
+                66.21453857421875
+              ]
+            }
+          ],
+          "text": "lation stability. We start by analyzing two supra-molecular structures in"
+        },
+        {
+          "bbox": [
+            306.14227294921875,
+            70.47837829589844,
+            561.2244873046875,
+            78.69747161865234
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "form of a host-guest system and a small nanomaterial. The former play",
+              "bbox": [
+                306.14227294921875,
+                70.47837829589844,
+                561.2244873046875,
+                78.69747161865234
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.14227294921875,
+                76.92974853515625
+              ]
+            }
+          ],
+          "text": "form of a host-guest system and a small nanomaterial. The former play"
+        },
+        {
+          "bbox": [
+            306.14227294921875,
+            81.19358825683594,
+            561.2623291015625,
+            89.41268157958984
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "an important role for a wide range of systems in chemistry and",
+              "bbox": [
+                306.14227294921875,
+                81.19358825683594,
+                561.2623291015625,
+                89.41268157958984
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.14227294921875,
+                87.64495849609375
+              ]
+            }
+          ],
+          "text": "an important role for a wide range of systems in chemistry and"
+        },
+        {
+          "bbox": [
+            306.14227294921875,
+            91.03327941894531,
+            561.2476196289062,
+            100.07332611083984
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "biology",
+              "bbox": [
+                306.14227294921875,
+                91.85209655761719,
+                333.8299560546875,
+                100.0711898803711
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.14227294921875,
+                98.303466796875
+              ]
+            },
+            {
+              "text": "26",
+              "bbox": [
+                333.69439697265625,
+                91.03327941894531,
+                339.2865905761719,
+                95.96467590332031
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                333.69439697265625,
+                94.904052734375
+              ]
+            },
+            {
+              "text": ",",
+              "bbox": [
+                339.1366882324219,
+                91.03327941894531,
+                340.4681701660156,
+                95.96467590332031
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                339.1366882324219,
+                94.904052734375
+              ]
+            },
+            {
+              "text": "62",
+              "bbox": [
+                340.38385009765625,
+                91.03327941894531,
+                345.9760437011719,
+                95.96467590332031
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                340.38385009765625,
+                94.904052734375
+              ]
+            },
+            {
+              "text": ", whereas the latter offer promises for the design of mate-",
+              "bbox": [
+                345.8266906738281,
+                91.85423278808594,
+                561.2476196289062,
+                100.07332611083984
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                345.8266906738281,
+                98.30560302734375
+              ]
+            }
+          ],
+          "text": "biology26,62, whereas the latter offer promises for the design of mate-"
+        },
+        {
+          "bbox": [
+            306.1416015625,
+            101.69148254394531,
+            561.2562866210938,
+            110.78853607177734
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "rials with so far unprecedented properties",
+              "bbox": [
+                306.1416015625,
+                102.56944274902344,
+                462.31085205078125,
+                110.78853607177734
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1416015625,
+                109.02081298828125
+              ]
+            },
+            {
+              "text": "63",
+              "bbox": [
+                462.1604919433594,
+                101.69148254394531,
+                467.752685546875,
+                106.62287902832031
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                462.1604919433594,
+                105.562255859375
+              ]
+            },
+            {
+              "text": ". Here, we investigate the",
+              "bbox": [
+                467.60308837890625,
+                102.56913757324219,
+                561.2562866210938,
+                110.7882308959961
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                467.60308837890625,
+                109.0205078125
+              ]
+            }
+          ],
+          "text": "rials with so far unprecedented properties63. Here, we investigate the"
+        },
+        {
+          "bbox": [
+            306.1405029296875,
+            113.28404235839844,
+            561.3643188476562,
+            121.50350189208984
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "applicability of the SO3",
+              "bbox": [
+                306.1405029296875,
+                113.28440856933594,
+                392.11065673828125,
+                121.50350189208984
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1405029296875,
+                119.73577880859375
+              ]
+            },
+            {
+              "text": "KRATES",
+              "bbox": [
+                391.9747009277344,
+                115.2195816040039,
+                412.5499267578125,
+                120.97278594970703
+              ],
+              "size": 5.753200054168701,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                391.9747009277344,
+                119.73541259765625
+              ]
+            },
+            {
+              "text": " FF to such structures on the example of",
+              "bbox": [
+                412.5499267578125,
+                113.28404235839844,
+                561.3643188476562,
+                121.50313568115234
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                412.5499267578125,
+                119.73541259765625
+              ]
+            }
+          ],
+          "text": "applicability of the SO3KRATES FF to such structures on the example of"
+        },
+        {
+          "bbox": [
+            306.1408996582031,
+            123.99925231933594,
+            541.217041015625,
+            132.21835327148438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the buckyball catcher and the double walled nanotube (Fig.",
+              "bbox": [
+                306.1408996582031,
+                123.99925231933594,
+                525.0846557617188,
+                132.21835327148438
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1408996582031,
+                130.45062255859375
+              ]
+            },
+            {
+              "text": " 6",
+              "bbox": [
+                525.0846557617188,
+                123.99925231933594,
+                532.1751708984375,
+                132.21835327148438
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                525.0846557617188,
+                130.45062255859375
+              ]
+            },
+            {
+              "text": "a).",
+              "bbox": [
+                532.0634155273438,
+                123.99925231933594,
+                541.217041015625,
+                132.21835327148438
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                532.0634155273438,
+                130.45062255859375
+              ]
+            }
+          ],
+          "text": "the buckyball catcher and the double walled nanotube (Fig. 6a)."
+        },
+        {
+          "bbox": [
+            323.148681640625,
+            134.59054565429688,
+            561.2517700195312,
+            142.93356323242188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "For both systems under investigation, one",
+              "bbox": [
+                323.148681640625,
+                134.71446228027344,
+                476.32879638671875,
+                142.93356323242188
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                323.148681640625,
+                141.16583251953125
+              ]
+            },
+            {
+              "text": " ﬁ",
+              "bbox": [
+                476.32879638671875,
+                134.59054565429688,
+                482.8260803222656,
+                142.8096466064453
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+fb",
+              "flags": 4,
+              "origin": [
+                476.32879638671875,
+                141.16583251953125
+              ]
+            },
+            {
+              "text": "nds notable peaks for",
+              "bbox": [
+                482.7397766113281,
+                134.71446228027344,
+                561.2517700195312,
+                142.93356323242188
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                482.7397766113281,
+                141.16583251953125
+              ]
+            }
+          ],
+          "text": "For both systems under investigation, one ﬁnds notable peaks for"
+        },
+        {
+          "bbox": [
+            306.14007568359375,
+            141.9707489013672,
+            561.2600708007812,
+            153.64877319335938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "C-C vibrations (500 cm",
+              "bbox": [
+                306.14007568359375,
+                145.42967224121094,
+                390.1976318359375,
+                153.64877319335938
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.14007568359375,
+                151.88104248046875
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                389.9338073730469,
+                144.4770050048828,
+                392.75457763671875,
+                149.4084014892578
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3+22",
+              "flags": 5,
+              "origin": [
+                389.9338073730469,
+                148.422119140625
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                392.711669921875,
+                144.5513458251953,
+                394.76312255859375,
+                149.4827423095703
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                392.711669921875,
+                148.422119140625
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                394.76312255859375,
+                141.9707489013672,
+                396.5101013183594,
+                150.18984985351562
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                394.76312255859375,
+                148.422119140625
+              ]
+            },
+            {
+              "text": "and 1500 cm",
+              "bbox": [
+                396.5101013183594,
+                145.42893981933594,
+                442.9266662597656,
+                153.64804077148438
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                396.5101013183594,
+                151.88031005859375
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                442.82818603515625,
+                144.4770050048828,
+                445.6489562988281,
+                149.4084014892578
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3+22",
+              "flags": 5,
+              "origin": [
+                442.82818603515625,
+                148.422119140625
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                445.5493469238281,
+                144.5513458251953,
+                447.6007995605469,
+                149.4827423095703
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                445.5493469238281,
+                148.422119140625
+              ]
+            },
+            {
+              "text": "), C-H bending ( ~900 cm",
+              "bbox": [
+                447.5338134765625,
+                145.42893981933594,
+                538.1180419921875,
+                153.64804077148438
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                447.5338134765625,
+                151.88031005859375
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                538.015625,
+                144.4770050048828,
+                540.8363647460938,
+                149.4084014892578
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3+22",
+              "flags": 5,
+              "origin": [
+                538.015625,
+                148.422119140625
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                540.7367553710938,
+                144.5513458251953,
+                542.7882080078125,
+                149.4827423095703
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                540.7367553710938,
+                148.422119140625
+              ]
+            },
+            {
+              "text": ") and",
+              "bbox": [
+                542.7211303710938,
+                145.42893981933594,
+                561.2600708007812,
+                153.64804077148438
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                542.7211303710938,
+                151.88031005859375
+              ]
+            }
+          ],
+          "text": "C-C vibrations (500 cm−1 and 1500 cm−1), C-H bending ( ~900 cm−1) and"
+        },
+        {
+          "bbox": [
+            306.14007568359375,
+            155.19190979003906,
+            561.3787231445312,
+            164.36325073242188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "for high frequency C-H stretching ( ~3000 cm",
+              "bbox": [
+                306.14007568359375,
+                156.14414978027344,
+                473.25341796875,
+                164.36325073242188
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.14007568359375,
+                162.59552001953125
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                472.9888916015625,
+                155.19190979003906,
+                475.8096618652344,
+                160.12330627441406
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3+22",
+              "flags": 5,
+              "origin": [
+                472.9888916015625,
+                159.13702392578125
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                475.7667541503906,
+                155.26625061035156,
+                477.8182067871094,
+                160.19764709472656
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                475.7667541503906,
+                159.13702392578125
+              ]
+            },
+            {
+              "text": "). Both systems exhibit",
+              "bbox": [
+                477.7510986328125,
+                156.1439666748047,
+                561.3787231445312,
+                164.36306762695312
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                477.7510986328125,
+                162.5953369140625
+              ]
+            }
+          ],
+          "text": "for high frequency C-H stretching ( ~3000 cm−1). Both systems exhibit"
+        },
+        {
+          "bbox": [
+            306.1404113769531,
+            165.9812774658203,
+            561.2474975585938,
+            175.07833862304688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "covalent and non-covalent interactions",
+              "bbox": [
+                306.1404113769531,
+                166.85923767089844,
+                450.41192626953125,
+                175.07833862304688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1404113769531,
+                173.31060791015625
+              ]
+            },
+            {
+              "text": "62",
+              "bbox": [
+                450.2550048828125,
+                165.9812774658203,
+                455.8471984863281,
+                170.9126739501953
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                450.2550048828125,
+                169.85205078125
+              ]
+            },
+            {
+              "text": ",",
+              "bbox": [
+                455.6972961425781,
+                165.9812774658203,
+                457.0287780761719,
+                170.9126739501953
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                455.6972961425781,
+                169.85205078125
+              ]
+            },
+            {
+              "text": "64",
+              "bbox": [
+                457.00115966796875,
+                165.9812774658203,
+                462.80047607421875,
+                170.9126739501953
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                457.00115966796875,
+                169.85205078125
+              ]
+            },
+            {
+              "text": ", where e.g., van-der-Waals",
+              "bbox": [
+                462.6141052246094,
+                166.8589324951172,
+                561.2474975585938,
+                175.07803344726562
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                462.6141052246094,
+                173.310302734375
+              ]
+            }
+          ],
+          "text": "covalent and non-covalent interactions62,64, where e.g., van-der-Waals"
+        },
+        {
+          "bbox": [
+            306.1405029296875,
+            177.57420349121094,
+            561.2571411132812,
+            185.79330444335938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "interactions hold the inner tube within the outer one. Although small in",
+              "bbox": [
+                306.1405029296875,
+                177.57420349121094,
+                561.2571411132812,
+                185.79330444335938
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1405029296875,
+                184.02557373046875
+              ]
+            }
+          ],
+          "text": "interactions hold the inner tube within the outer one. Although small in"
+        },
+        {
+          "bbox": [
+            306.1405029296875,
+            188.16549682617188,
+            561.249755859375,
+            196.50851440429688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "magnitude, we",
+              "bbox": [
+                306.1405029296875,
+                188.28941345214844,
+                361.0178527832031,
+                196.50851440429688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1405029296875,
+                194.74078369140625
+              ]
+            },
+            {
+              "text": " ﬁ",
+              "bbox": [
+                361.0178527832031,
+                188.16549682617188,
+                368.475830078125,
+                196.3845977783203
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+fb",
+              "flags": 4,
+              "origin": [
+                361.0178527832031,
+                194.74078369140625
+              ]
+            },
+            {
+              "text": "nd the MLFF to yield a correct description for both",
+              "bbox": [
+                368.3327941894531,
+                188.28941345214844,
+                561.249755859375,
+                196.50851440429688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                368.3327941894531,
+                194.74078369140625
+              ]
+            }
+          ],
+          "text": "magnitude, we ﬁnd the MLFF to yield a correct description for both"
+        },
+        {
+          "bbox": [
+            306.1405029296875,
+            199.00462341308594,
+            561.2571411132812,
+            207.22372436523438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "interaction classes, such that the largest degree of freedom for the",
+              "bbox": [
+                306.1405029296875,
+                199.00462341308594,
+                561.2571411132812,
+                207.22372436523438
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1405029296875,
+                205.45599365234375
+              ]
+            }
+          ],
+          "text": "interaction classes, such that the largest degree of freedom for the"
+        },
+        {
+          "bbox": [
+            306.1405029296875,
+            209.6631317138672,
+            561.2012939453125,
+            217.88223266601562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "double walled nanotube corresponds to the rotation of the tubes w. r.",
+              "bbox": [
+                306.1405029296875,
+                209.6631317138672,
+                561.2012939453125,
+                217.88223266601562
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1405029296875,
+                216.114501953125
+              ]
+            }
+          ],
+          "text": "double walled nanotube corresponds to the rotation of the tubes w. r."
+        },
+        {
+          "bbox": [
+            306.1405029296875,
+            219.4993438720703,
+            470.9872741699219,
+            228.59750366210938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "t. each other, in line with the",
+              "bbox": [
+                306.1405029296875,
+                220.37840270996094,
+                412.14886474609375,
+                228.59750366210938
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1405029296875,
+                226.82977294921875
+              ]
+            },
+            {
+              "text": " ﬁ",
+              "bbox": [
+                412.14886474609375,
+                220.25448608398438,
+                419.15972900390625,
+                228.4735870361328
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+fb",
+              "flags": 4,
+              "origin": [
+                412.14886474609375,
+                226.82977294921875
+              ]
+            },
+            {
+              "text": "ndings from",
+              "bbox": [
+                419.0166931152344,
+                220.37840270996094,
+                464.124755859375,
+                228.59750366210938
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                419.0166931152344,
+                226.82977294921875
+              ]
+            },
+            {
+              "text": "61",
+              "bbox": [
+                464.0314025878906,
+                219.4993438720703,
+                469.0071716308594,
+                224.4307403564453
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                464.0314025878906,
+                223.3701171875
+              ]
+            },
+            {
+              "text": ".",
+              "bbox": [
+                468.8503112792969,
+                220.37693786621094,
+                470.9872741699219,
+                228.59603881835938
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                468.8503112792969,
+                226.82830810546875
+              ]
+            }
+          ],
+          "text": "t. each other, in line with the ﬁndings from61."
+        },
+        {
+          "bbox": [
+            323.148681640625,
+            231.09214782714844,
+            561.244384765625,
+            239.31124877929688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "For DHA, we further analyze the evolution of the power spectrum",
+              "bbox": [
+                323.148681640625,
+                231.09214782714844,
+                561.244384765625,
+                239.31124877929688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                323.148681640625,
+                237.54351806640625
+              ]
+            }
+          ],
+          "text": "For DHA, we further analyze the evolution of the power spectrum"
+        },
+        {
+          "bbox": [
+            306.1408996582031,
+            241.68344116210938,
+            561.284912109375,
+            250.02645874023438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "with temperature and",
+              "bbox": [
+                306.1408996582031,
+                241.80735778808594,
+                388.0565490722656,
+                250.02645874023438
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1408996582031,
+                248.25872802734375
+              ]
+            },
+            {
+              "text": " ﬁ",
+              "bbox": [
+                388.0565490722656,
+                241.68344116210938,
+                395.80224609375,
+                249.9025421142578
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+fb",
+              "flags": 4,
+              "origin": [
+                388.0565490722656,
+                248.25872802734375
+              ]
+            },
+            {
+              "text": "nd non-trivial shifts in the spectrum hinting",
+              "bbox": [
+                395.6592102050781,
+                241.80735778808594,
+                561.284912109375,
+                250.02645874023438
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                395.6592102050781,
+                248.25872802734375
+              ]
+            }
+          ],
+          "text": "with temperature and ﬁnd non-trivial shifts in the spectrum hinting"
+        },
+        {
+          "bbox": [
+            306.140869140625,
+            252.52256774902344,
+            561.2451782226562,
+            260.7416687011719
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "towards the capability of the model to learn non-harmonic contribu-",
+              "bbox": [
+                306.140869140625,
+                252.52256774902344,
+                561.2451782226562,
+                260.7416687011719
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.140869140625,
+                258.97393798828125
+              ]
+            }
+          ],
+          "text": "towards the capability of the model to learn non-harmonic contribu-"
+        },
+        {
+          "bbox": [
+            306.140869140625,
+            262.359130859375,
+            561.2456665039062,
+            271.4568786621094
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "tions of the PES (",
+              "bbox": [
+                306.140869140625,
+                263.2377624511719,
+                369.3539123535156,
+                271.4568786621094
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.140869140625,
+                269.68914794921875
+              ]
+            },
+            {
+              "text": "6",
+              "bbox": [
+                369.183837890625,
+                263.2377624511719,
+                374.0577697753906,
+                271.4568786621094
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                369.183837890625,
+                269.68914794921875
+              ]
+            },
+            {
+              "text": "b). As pointed out in",
+              "bbox": [
+                373.94598388671875,
+                263.2377624511719,
+                449.89794921875,
+                271.4568786621094
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                373.94598388671875,
+                269.68914794921875
+              ]
+            },
+            {
+              "text": "65",
+              "bbox": [
+                449.801513671875,
+                262.359130859375,
+                455.2408447265625,
+                267.29052734375
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                449.801513671875,
+                266.22991943359375
+              ]
+            },
+            {
+              "text": ", FFs that only rely on (learn)",
+              "bbox": [
+                455.07391357421875,
+                263.2367248535156,
+                561.2456665039062,
+                271.4558410644531
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                455.07391357421875,
+                269.6881103515625
+              ]
+            }
+          ],
+          "text": "tions of the PES (6b). As pointed out in65, FFs that only rely on (learn)"
+        },
+        {
+          "bbox": [
+            306.1405334472656,
+            273.95196533203125,
+            561.2522583007812,
+            282.17108154296875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "harmonic bond and angle approximations fail to predict changing",
+              "bbox": [
+                306.1405334472656,
+                273.95196533203125,
+                561.2522583007812,
+                282.17108154296875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1405334472656,
+                280.4033508300781
+              ]
+            }
+          ],
+          "text": "harmonic bond and angle approximations fail to predict changing"
+        },
+        {
+          "bbox": [
+            306.1405334472656,
+            284.6672058105469,
+            561.2347412109375,
+            292.8863220214844
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "population or temperature shifts in the middle to high frequency",
+              "bbox": [
+                306.1405334472656,
+                284.6672058105469,
+                561.2347412109375,
+                292.8863220214844
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1405334472656,
+                291.11859130859375
+              ]
+            }
+          ],
+          "text": "population or temperature shifts in the middle to high frequency"
+        },
+        {
+          "bbox": [
+            306.1405334472656,
+            295.3824462890625,
+            561.35986328125,
+            303.6015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "regime. To further showcase the anharmonicity of the spectra",
+              "bbox": [
+                306.1405334472656,
+                295.3824462890625,
+                561.35986328125,
+                303.6015625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1405334472656,
+                301.8338317871094
+              ]
+            }
+          ],
+          "text": "regime. To further showcase the anharmonicity of the spectra"
+        },
+        {
+          "bbox": [
+            306.1405334472656,
+            305.9727478027344,
+            561.2469482421875,
+            314.3168029785156
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "obtained with SO3",
+              "bbox": [
+                306.1405334472656,
+                306.0976867675781,
+                374.09686279296875,
+                314.3168029785156
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1405334472656,
+                312.549072265625
+              ]
+            },
+            {
+              "text": "KRATES",
+              "bbox": [
+                373.9464111328125,
+                308.0321960449219,
+                394.34149169921875,
+                313.785400390625
+              ],
+              "size": 5.753200054168701,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                373.9464111328125,
+                312.54803466796875
+              ]
+            },
+            {
+              "text": ", we",
+              "bbox": [
+                394.2424011230469,
+                306.0966491699219,
+                409.0227966308594,
+                314.3157653808594
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                394.2424011230469,
+                312.54803466796875
+              ]
+            },
+            {
+              "text": " ﬁ",
+              "bbox": [
+                409.0227966308594,
+                305.9727478027344,
+                415.75836181640625,
+                314.1918640136719
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+fb",
+              "flags": 4,
+              "origin": [
+                409.0227966308594,
+                312.54803466796875
+              ]
+            },
+            {
+              "text": "rst identify the global minimum of DHA",
+              "bbox": [
+                415.6153259277344,
+                306.0966491699219,
+                561.2469482421875,
+                314.3157653808594
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                415.6153259277344,
+                312.54803466796875
+              ]
+            }
+          ],
+          "text": "obtained with SO3KRATES, we ﬁrst identify the global minimum of DHA"
+        },
+        {
+          "bbox": [
+            306.1410217285156,
+            316.8118896484375,
+            561.2603149414062,
+            325.031005859375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "(using the minima hopping results from section II G). For the found",
+              "bbox": [
+                306.1410217285156,
+                316.8118896484375,
+                561.2603149414062,
+                325.031005859375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1410217285156,
+                323.2632751464844
+              ]
+            }
+          ],
+          "text": "(using the minima hopping results from section II G). For the found"
+        },
+        {
+          "bbox": [
+            306.1410217285156,
+            327.4704284667969,
+            561.2332153320312,
+            335.6895446777344
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "conformation, we calculate harmonic frequencies as well as the zero",
+              "bbox": [
+                306.1410217285156,
+                327.4704284667969,
+                561.2332153320312,
+                335.6895446777344
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1410217285156,
+                333.92181396484375
+              ]
+            }
+          ],
+          "text": "conformation, we calculate harmonic frequencies as well as the zero"
+        },
+        {
+          "bbox": [
+            306.1410217285156,
+            338.1856689453125,
+            561.2160034179688,
+            346.40478515625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "point energy (ZPE) from harmonic approximation. The ZPE is",
+              "bbox": [
+                306.1410217285156,
+                338.1856689453125,
+                561.2160034179688,
+                346.40478515625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1410217285156,
+                344.6370544433594
+              ]
+            }
+          ],
+          "text": "point energy (ZPE) from harmonic approximation. The ZPE is"
+        },
+        {
+          "bbox": [
+            306.1410217285156,
+            348.9009094238281,
+            561.2568969726562,
+            357.1200256347656
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "12.979 eV, which corresponds to a temperature of roughly 930 K. We",
+              "bbox": [
+                306.1410217285156,
+                348.9009094238281,
+                561.2568969726562,
+                357.1200256347656
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1410217285156,
+                355.352294921875
+              ]
+            }
+          ],
+          "text": "12.979 eV, which corresponds to a temperature of roughly 930 K. We"
+        },
+        {
+          "bbox": [
+            306.1410217285156,
+            359.49224853515625,
+            561.2422485351562,
+            367.83526611328125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "ﬁ",
+              "bbox": [
+                306.1410217285156,
+                359.49224853515625,
+                310.9327697753906,
+                367.71136474609375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+fb",
+              "flags": 4,
+              "origin": [
+                306.1410217285156,
+                366.0675354003906
+              ]
+            },
+            {
+              "text": "nd that our method yields stable dynamics, even though the simu-",
+              "bbox": [
+                310.78973388671875,
+                359.61614990234375,
+                561.2422485351562,
+                367.83526611328125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                310.78973388671875,
+                366.0675354003906
+              ]
+            }
+          ],
+          "text": "ﬁnd that our method yields stable dynamics, even though the simu-"
+        },
+        {
+          "bbox": [
+            306.1410217285156,
+            370.3313903808594,
+            561.2454223632812,
+            378.5505065917969
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "lation temperature is almost twice as high as the one used for gen-",
+              "bbox": [
+                306.1410217285156,
+                370.3313903808594,
+                561.2454223632812,
+                378.5505065917969
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1410217285156,
+                376.78277587890625
+              ]
+            }
+          ],
+          "text": "lation temperature is almost twice as high as the one used for gen-"
+        },
+        {
+          "bbox": [
+            306.1410217285156,
+            381.046630859375,
+            561.2462768554688,
+            389.2657470703125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "erating the training data (500 K). The emergence of non-trivial shifts",
+              "bbox": [
+                306.1410217285156,
+                381.046630859375,
+                561.2462768554688,
+                389.2657470703125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1410217285156,
+                387.4980163574219
+              ]
+            }
+          ],
+          "text": "erating the training data (500 K). The emergence of non-trivial shifts"
+        },
+        {
+          "bbox": [
+            306.1410217285156,
+            391.7618713378906,
+            561.2568969726562,
+            399.9809875488281
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "between the spectra from the NVE (blue curve) with the harmonic",
+              "bbox": [
+                306.1410217285156,
+                391.7618713378906,
+                561.2568969726562,
+                399.9809875488281
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1410217285156,
+                398.2132568359375
+              ]
+            }
+          ],
+          "text": "between the spectra from the NVE (blue curve) with the harmonic"
+        },
+        {
+          "bbox": [
+            306.1410217285156,
+            402.47711181640625,
+            561.2240600585938,
+            410.69622802734375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "frequencies (dashed red lines) illustrates the non-trivial anharmonicity",
+              "bbox": [
+                306.1410217285156,
+                402.47711181640625,
+                561.2240600585938,
+                410.69622802734375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1410217285156,
+                408.9284973144531
+              ]
+            }
+          ],
+          "text": "frequencies (dashed red lines) illustrates the non-trivial anharmonicity"
+        },
+        {
+          "bbox": [
+            306.1410217285156,
+            413.1923522949219,
+            561.3629150390625,
+            421.4114685058594
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "that our proposed method is able to model. Similar results are",
+              "bbox": [
+                306.1410217285156,
+                413.1923522949219,
+                561.3629150390625,
+                421.4114685058594
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1410217285156,
+                419.64373779296875
+              ]
+            }
+          ],
+          "text": "that our proposed method is able to model. Similar results are"
+        },
+        {
+          "bbox": [
+            306.1410217285156,
+            423.9075927734375,
+            495.2493591308594,
+            432.126708984375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "obtained for Ac-Ala3-NHMe (Supplementary Fig. 2).",
+              "bbox": [
+                306.1410217285156,
+                423.9075927734375,
+                495.2493591308594,
+                432.126708984375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1410217285156,
+                430.3589782714844
+              ]
+            }
+          ],
+          "text": "obtained for Ac-Ala3-NHMe (Supplementary Fig. 2)."
+        }
+      ],
+      "raw_text": "we chose them to illustrate computational feasibility as well as simu-\nlation stability. We start by analyzing two supra-molecular structures in\nform of a host-guest system and a small nanomaterial. The former play\nan important role for a wide range of systems in chemistry and\nbiology26,62, whereas the latter offer promises for the design of mate-\nrials with so far unprecedented properties63. Here, we investigate the\napplicability of the SO3KRATES FF to such structures on the example of\nthe buckyball catcher and the double walled nanotube (Fig. 6a).\nFor both systems under investigation, one ﬁnds notable peaks for\nC-C vibrations (500 cm−1 and 1500 cm−1), C-H bending ( ~900 cm−1) and\nfor high frequency C-H stretching ( ~3000 cm−1). Both systems exhibit\ncovalent and non-covalent interactions62,64, where e.g., van-der-Waals\ninteractions hold the inner tube within the outer one. Although small in\nmagnitude, we ﬁnd the MLFF to yield a correct description for both\ninteraction classes, such that the largest degree of freedom for the\ndouble walled nanotube corresponds to the rotation of the tubes w. r.\nt. each other, in line with the ﬁndings from61.\nFor DHA, we further analyze the evolution of the power spectrum\nwith temperature and ﬁnd non-trivial shifts in the spectrum hinting\ntowards the capability of the model to learn non-harmonic contribu-\ntions of the PES (6b). As pointed out in65, FFs that only rely on (learn)\nharmonic bond and angle approximations fail to predict changing\npopulation or temperature shifts in the middle to high frequency\nregime. To further showcase the anharmonicity of the spectra\nobtained with SO3KRATES, we ﬁrst identify the global minimum of DHA\n(using the minima hopping results from section II G). For the found\nconformation, we calculate harmonic frequencies as well as the zero\npoint energy (ZPE) from harmonic approximation. The ZPE is\n12.979 eV, which corresponds to a temperature of roughly 930 K. We\nﬁnd that our method yields stable dynamics, even though the simu-\nlation temperature is almost twice as high as the one used for gen-\nerating the training data (500 K). The emergence of non-trivial shifts\nbetween the spectra from the NVE (blue curve) with the harmonic\nfrequencies (dashed red lines) illustrates the non-trivial anharmonicity\nthat our proposed method is able to model. Similar results are\nobtained for Ac-Ala3-NHMe (Supplementary Fig. 2)."
+    },
+    {
+      "source_block_index": 4,
+      "bbox": [
+        306.139892578125,
+        444.8728332519531,
+        561.3896484375,
+        742.6915283203125
+      ],
+      "lines": [
+        {
+          "bbox": [
+            306.1416931152344,
+            444.8728332519531,
+            443.7684326171875,
+            453.5902404785156
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Potential energy surface topology",
+              "bbox": [
+                306.1416931152344,
+                444.8728332519531,
+                443.7684326171875,
+                453.5902404785156
+              ],
+              "size": 8.717399597167969,
+              "font": "AdvOT70e1938e",
+              "flags": 4,
+              "origin": [
+                306.1416931152344,
+                451.7291259765625
+              ]
+            }
+          ],
+          "text": "Potential energy surface topology"
+        },
+        {
+          "bbox": [
+            306.1416931152344,
+            455.9926452636719,
+            561.2559814453125,
+            464.2117614746094
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "The accurate description of conformational changes remains one of the",
+              "bbox": [
+                306.1416931152344,
+                455.9926452636719,
+                561.2559814453125,
+                464.2117614746094
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1416931152344,
+                462.44403076171875
+              ]
+            }
+          ],
+          "text": "The accurate description of conformational changes remains one of the"
+        },
+        {
+          "bbox": [
+            306.1416931152344,
+            466.7078857421875,
+            561.2517700195312,
+            474.927001953125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "hardest challenges in molecular biophysics. Every conformation is",
+              "bbox": [
+                306.1416931152344,
+                466.7078857421875,
+                561.2517700195312,
+                474.927001953125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1416931152344,
+                473.1592712402344
+              ]
+            }
+          ],
+          "text": "hardest challenges in molecular biophysics. Every conformation is"
+        },
+        {
+          "bbox": [
+            306.1416931152344,
+            477.4231262207031,
+            561.282470703125,
+            485.6422424316406
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "associated with a local minimum on the PES, and the count of these",
+              "bbox": [
+                306.1416931152344,
+                477.4231262207031,
+                561.282470703125,
+                485.6422424316406
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1416931152344,
+                483.87451171875
+              ]
+            }
+          ],
+          "text": "associated with a local minimum on the PES, and the count of these"
+        },
+        {
+          "bbox": [
+            306.1416931152344,
+            488.13836669921875,
+            333.2885437011719,
+            496.35748291015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "minima",
+              "bbox": [
+                306.1416931152344,
+                488.13836669921875,
+                333.2885437011719,
+                496.35748291015625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1416931152344,
+                494.5897521972656
+              ]
+            }
+          ],
+          "text": "minima"
+        },
+        {
+          "bbox": [
+            341.17230224609375,
+            488.13836669921875,
+            374.1407775878906,
+            496.35748291015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "increases",
+              "bbox": [
+                341.17230224609375,
+                488.13836669921875,
+                374.1407775878906,
+                496.35748291015625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                341.17230224609375,
+                494.5897521972656
+              ]
+            }
+          ],
+          "text": "increases"
+        },
+        {
+          "bbox": [
+            381.9752197265625,
+            488.13836669921875,
+            430.4860534667969,
+            496.35748291015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "exponentially",
+              "bbox": [
+                381.9752197265625,
+                488.13836669921875,
+                430.4860534667969,
+                496.35748291015625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                381.9752197265625,
+                494.5897521972656
+              ]
+            }
+          ],
+          "text": "exponentially"
+        },
+        {
+          "bbox": [
+            438.3443298339844,
+            488.13836669921875,
+            454.0074768066406,
+            496.35748291015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "with",
+              "bbox": [
+                438.3443298339844,
+                488.13836669921875,
+                454.0074768066406,
+                496.35748291015625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                438.3443298339844,
+                494.5897521972656
+              ]
+            }
+          ],
+          "text": "with"
+        },
+        {
+          "bbox": [
+            461.8328857421875,
+            488.13836669921875,
+            487.0540466308594,
+            496.35748291015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "system",
+              "bbox": [
+                461.8328857421875,
+                488.13836669921875,
+                487.0540466308594,
+                496.35748291015625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                461.8328857421875,
+                494.5897521972656
+              ]
+            }
+          ],
+          "text": "system"
+        },
+        {
+          "bbox": [
+            494.8917541503906,
+            488.13836669921875,
+            510.5269775390625,
+            496.35748291015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "size.",
+              "bbox": [
+                494.8917541503906,
+                488.13836669921875,
+                510.5269775390625,
+                496.35748291015625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                494.8917541503906,
+                494.5897521972656
+              ]
+            }
+          ],
+          "text": "size."
+        },
+        {
+          "bbox": [
+            518.3679809570312,
+            488.13836669921875,
+            533.60205078125,
+            496.35748291015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "This",
+              "bbox": [
+                518.3679809570312,
+                488.13836669921875,
+                533.60205078125,
+                496.35748291015625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                518.3679809570312,
+                494.5897521972656
+              ]
+            }
+          ],
+          "text": "This"
+        },
+        {
+          "bbox": [
+            541.4364624023438,
+            488.13836669921875,
+            561.2674560546875,
+            496.35748291015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "limits",
+              "bbox": [
+                541.4364624023438,
+                488.13836669921875,
+                561.2674560546875,
+                496.35748291015625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                541.4364624023438,
+                494.5897521972656
+              ]
+            }
+          ],
+          "text": "limits"
+        },
+        {
+          "bbox": [
+            306.1416931152344,
+            498.8536071777344,
+            561.2191772460938,
+            507.0727233886719
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the applicability of ab-initio methods or computationally expensive",
+              "bbox": [
+                306.1416931152344,
+                498.8536071777344,
+                561.2191772460938,
+                507.0727233886719
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1416931152344,
+                505.30499267578125
+              ]
+            }
+          ],
+          "text": "the applicability of ab-initio methods or computationally expensive"
+        },
+        {
+          "bbox": [
+            306.1416931152344,
+            509.5688781738281,
+            561.2494506835938,
+            517.7879638671875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "MLFFs, since even the sampling of sub-regions of the PES involves the",
+              "bbox": [
+                306.1416931152344,
+                509.5688781738281,
+                561.2494506835938,
+                517.7879638671875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1416931152344,
+                516.020263671875
+              ]
+            }
+          ],
+          "text": "MLFFs, since even the sampling of sub-regions of the PES involves the"
+        },
+        {
+          "bbox": [
+            306.1416931152344,
+            520.2841186523438,
+            345.1816101074219,
+            528.503173828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "calculation",
+              "bbox": [
+                306.1416931152344,
+                520.2841186523438,
+                345.1816101074219,
+                528.503173828125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1416931152344,
+                526.7354736328125
+              ]
+            }
+          ],
+          "text": "calculation"
+        },
+        {
+          "bbox": [
+            351.9862060546875,
+            520.2841186523438,
+            359.6011962890625,
+            528.503173828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "of",
+              "bbox": [
+                351.9862060546875,
+                520.2841186523438,
+                359.6011962890625,
+                528.503173828125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                351.9862060546875,
+                526.7354736328125
+              ]
+            }
+          ],
+          "text": "of"
+        },
+        {
+          "bbox": [
+            366.38604736328125,
+            520.2841186523438,
+            403.68597412109375,
+            528.503173828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "thousands",
+              "bbox": [
+                366.38604736328125,
+                520.2841186523438,
+                403.68597412109375,
+                528.503173828125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                366.38604736328125,
+                526.7354736328125
+              ]
+            }
+          ],
+          "text": "thousands"
+        },
+        {
+          "bbox": [
+            410.50042724609375,
+            520.2841186523438,
+            418.3167724609375,
+            528.503173828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "to",
+              "bbox": [
+                410.50042724609375,
+                520.2841186523438,
+                418.3167724609375,
+                528.503173828125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                410.50042724609375,
+                526.7354736328125
+              ]
+            }
+          ],
+          "text": "to"
+        },
+        {
+          "bbox": [
+            425.1443786621094,
+            520.2841186523438,
+            453.5232849121094,
+            528.503173828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "millions",
+              "bbox": [
+                425.1443786621094,
+                520.2841186523438,
+                453.5232849121094,
+                528.503173828125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                425.1443786621094,
+                526.7354736328125
+              ]
+            }
+          ],
+          "text": "millions"
+        },
+        {
+          "bbox": [
+            460.2810363769531,
+            520.2841186523438,
+            467.9248046875,
+            528.503173828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "of",
+              "bbox": [
+                460.2810363769531,
+                520.2841186523438,
+                467.9248046875,
+                528.503173828125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                460.2810363769531,
+                526.7354736328125
+              ]
+            }
+          ],
+          "text": "of"
+        },
+        {
+          "bbox": [
+            474.70965576171875,
+            520.2841186523438,
+            516.2293090820312,
+            528.503173828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "equilibrium",
+              "bbox": [
+                474.70965576171875,
+                520.2841186523438,
+                516.2293090820312,
+                528.503173828125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                474.70965576171875,
+                526.7354736328125
+              ]
+            }
+          ],
+          "text": "equilibrium"
+        },
+        {
+          "bbox": [
+            523.0462036132812,
+            520.2841186523438,
+            561.2477416992188,
+            528.503173828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structures.",
+              "bbox": [
+                523.0462036132812,
+                520.2841186523438,
+                561.2477416992188,
+                528.503173828125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                523.0462036132812,
+                526.7354736328125
+              ]
+            }
+          ],
+          "text": "structures."
+        },
+        {
+          "bbox": [
+            306.1416931152344,
+            530.9993286132812,
+            561.2139892578125,
+            539.2183837890625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Here, we explore 10k minima for two small bio-molecules, which",
+              "bbox": [
+                306.1416931152344,
+                530.9993286132812,
+                561.2139892578125,
+                539.2183837890625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1416931152344,
+                537.45068359375
+              ]
+            }
+          ],
+          "text": "Here, we explore 10k minima for two small bio-molecules, which"
+        },
+        {
+          "bbox": [
+            306.1416931152344,
+            541.714599609375,
+            335.64007568359375,
+            549.9336547851562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "requires",
+              "bbox": [
+                306.1416931152344,
+                541.714599609375,
+                335.64007568359375,
+                549.9336547851562
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1416931152344,
+                548.1659545898438
+              ]
+            }
+          ],
+          "text": "requires"
+        },
+        {
+          "bbox": [
+            344.4953308105469,
+            541.714599609375,
+            561.2181396484375,
+            549.9336547851562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "~30M FF evaluations per simulation. This analysis would",
+              "bbox": [
+                344.4953308105469,
+                541.714599609375,
+                561.2181396484375,
+                549.9336547851562
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                344.4953308105469,
+                548.1659545898438
+              ]
+            }
+          ],
+          "text": "~30M FF evaluations per simulation. This analysis would"
+        },
+        {
+          "bbox": [
+            306.1416931152344,
+            552.4298706054688,
+            561.2296142578125,
+            560.64892578125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "require more than a year with DFT and more than a month with previous",
+              "bbox": [
+                306.1416931152344,
+                552.4298706054688,
+                561.2296142578125,
+                560.64892578125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1416931152344,
+                558.8812255859375
+              ]
+            }
+          ],
+          "text": "require more than a year with DFT and more than a month with previous"
+        },
+        {
+          "bbox": [
+            306.1416931152344,
+            563.08837890625,
+            561.2808227539062,
+            571.3074340820312
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "equivariant architectures, whereas we are able to perform it in ~2 days.",
+              "bbox": [
+                306.1416931152344,
+                563.08837890625,
+                561.2808227539062,
+                571.3074340820312
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1416931152344,
+                569.5397338867188
+              ]
+            }
+          ],
+          "text": "equivariant architectures, whereas we are able to perform it in ~2 days."
+        },
+        {
+          "bbox": [
+            323.14947509765625,
+            572.9795532226562,
+            561.2583618164062,
+            582.0226440429688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "We employ the minima hopping algorithm",
+              "bbox": [
+                323.14947509765625,
+                573.8035888671875,
+                481.0499572753906,
+                582.0226440429688
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                323.14947509765625,
+                580.2549438476562
+              ]
+            },
+            {
+              "text": "46",
+              "bbox": [
+                480.9259033203125,
+                572.9795532226562,
+                486.7252197265625,
+                577.9109497070312
+              ],
+              "size": 4.931399822235107,
+              "font": "AdvOTdd63dae3",
+              "flags": 5,
+              "origin": [
+                480.9259033203125,
+                576.850341796875
+              ]
+            },
+            {
+              "text": ", which explores the",
+              "bbox": [
+                486.59521484375,
+                573.8005981445312,
+                561.2583618164062,
+                582.0196533203125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                486.59521484375,
+                580.251953125
+              ]
+            }
+          ],
+          "text": "We employ the minima hopping algorithm46, which explores the"
+        },
+        {
+          "bbox": [
+            306.1407470703125,
+            584.5158081054688,
+            561.2318725585938,
+            592.73486328125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "PES based on short MD simulations (escapes) that are followed by",
+              "bbox": [
+                306.1407470703125,
+                584.5158081054688,
+                561.2318725585938,
+                592.73486328125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1407470703125,
+                590.9671630859375
+              ]
+            }
+          ],
+          "text": "PES based on short MD simulations (escapes) that are followed by"
+        },
+        {
+          "bbox": [
+            306.1407470703125,
+            595.2310180664062,
+            561.2655029296875,
+            603.4500732421875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structure relaxations. The MD temperature is determined dynamically,",
+              "bbox": [
+                306.1407470703125,
+                595.2310180664062,
+                561.2655029296875,
+                603.4500732421875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1407470703125,
+                601.682373046875
+              ]
+            }
+          ],
+          "text": "structure relaxations. The MD temperature is determined dynamically,"
+        },
+        {
+          "bbox": [
+            306.1407470703125,
+            605.9462890625,
+            561.2213745117188,
+            614.1653442382812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "based on the history of minima already found. In that way low energy",
+              "bbox": [
+                306.1407470703125,
+                605.9462890625,
+                561.2213745117188,
+                614.1653442382812
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1407470703125,
+                612.3976440429688
+              ]
+            }
+          ],
+          "text": "based on the history of minima already found. In that way low energy"
+        },
+        {
+          "bbox": [
+            306.1407470703125,
+            616.6615600585938,
+            561.2556762695312,
+            624.880615234375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "regions are explored and high energy (temperature) barriers can be",
+              "bbox": [
+                306.1407470703125,
+                616.6615600585938,
+                561.2556762695312,
+                624.880615234375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1407470703125,
+                623.1129150390625
+              ]
+            }
+          ],
+          "text": "regions are explored and high energy (temperature) barriers can be"
+        },
+        {
+          "bbox": [
+            306.1407470703125,
+            627.3767700195312,
+            561.2797241210938,
+            635.5958251953125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "crossed as soon as no new minima are found. This necessitates a fast",
+              "bbox": [
+                306.1407470703125,
+                627.3767700195312,
+                561.2797241210938,
+                635.5958251953125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1407470703125,
+                633.828125
+              ]
+            }
+          ],
+          "text": "crossed as soon as no new minima are found. This necessitates a fast"
+        },
+        {
+          "bbox": [
+            306.1407470703125,
+            638.0919799804688,
+            561.3660888671875,
+            646.31103515625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "MLFF, since each escape and structure relaxation process consists of",
+              "bbox": [
+                306.1407470703125,
+                638.0919799804688,
+                561.3660888671875,
+                646.31103515625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1407470703125,
+                644.5433349609375
+              ]
+            }
+          ],
+          "text": "MLFF, since each escape and structure relaxation process consists of"
+        },
+        {
+          "bbox": [
+            306.1407470703125,
+            648.8072509765625,
+            561.3462524414062,
+            657.0263061523438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "up to a few thousands of steps.At the same time, the adaptive nature of",
+              "bbox": [
+                306.1407470703125,
+                648.8072509765625,
+                561.3462524414062,
+                657.0263061523438
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1407470703125,
+                655.2586059570312
+              ]
+            }
+          ],
+          "text": "up to a few thousands of steps.At the same time, the adaptive nature of"
+        },
+        {
+          "bbox": [
+            306.1407470703125,
+            659.5225219726562,
+            561.2573852539062,
+            667.7415771484375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the MD temperature, can result in temperatures larger than the",
+              "bbox": [
+                306.1407470703125,
+                659.5225219726562,
+                561.2573852539062,
+                667.7415771484375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1407470703125,
+                665.973876953125
+              ]
+            }
+          ],
+          "text": "the MD temperature, can result in temperatures larger than the"
+        },
+        {
+          "bbox": [
+            306.1407470703125,
+            670.2377319335938,
+            561.2312622070312,
+            678.456787109375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "training temperature (Supplementary Fig. 9a) which requires stability",
+              "bbox": [
+                306.1407470703125,
+                670.2377319335938,
+                561.2312622070312,
+                678.456787109375
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1407470703125,
+                676.6890869140625
+              ]
+            }
+          ],
+          "text": "training temperature (Supplementary Fig. 9a) which requires stability"
+        },
+        {
+          "bbox": [
+            306.1407470703125,
+            680.9529418945312,
+            451.7053527832031,
+            689.1719970703125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "towards out-of-distribution geometries.",
+              "bbox": [
+                306.1407470703125,
+                680.9529418945312,
+                451.7053527832031,
+                689.1719970703125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1407470703125,
+                687.404296875
+              ]
+            }
+          ],
+          "text": "towards out-of-distribution geometries."
+        },
+        {
+          "bbox": [
+            323.1485290527344,
+            691.6115112304688,
+            561.3896484375,
+            699.83056640625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "We start by exploring the PES of DHA and analyze the minima that",
+              "bbox": [
+                323.1485290527344,
+                691.6115112304688,
+                561.3896484375,
+                699.83056640625
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                323.1485290527344,
+                698.0628662109375
+              ]
+            }
+          ],
+          "text": "We start by exploring the PES of DHA and analyze the minima that"
+        },
+        {
+          "bbox": [
+            306.1407470703125,
+            702.2028198242188,
+            561.3552856445312,
+            710.5457763671875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "are visited during the optimization (Fig.",
+              "bbox": [
+                306.1407470703125,
+                702.3267211914062,
+                457.4363708496094,
+                710.5457763671875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.1407470703125,
+                708.778076171875
+              ]
+            },
+            {
+              "text": " 6",
+              "bbox": [
+                457.4363708496094,
+                702.3267211914062,
+                465.4466247558594,
+                710.5457763671875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                457.4363708496094,
+                708.778076171875
+              ]
+            },
+            {
+              "text": "c). We",
+              "bbox": [
+                465.27813720703125,
+                702.3267211914062,
+                489.3149108886719,
+                710.5457763671875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                465.27813720703125,
+                708.778076171875
+              ]
+            },
+            {
+              "text": " ﬁ",
+              "bbox": [
+                489.3149108886719,
+                702.2028198242188,
+                497.2825012207031,
+                710.421875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3+fb",
+              "flags": 4,
+              "origin": [
+                489.3149108886719,
+                708.778076171875
+              ]
+            },
+            {
+              "text": "nd many minima",
+              "bbox": [
+                497.13946533203125,
+                702.3267211914062,
+                561.3552856445312,
+                710.5457763671875
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                497.13946533203125,
+                708.778076171875
+              ]
+            }
+          ],
+          "text": "are visited during the optimization (Fig. 6c). We ﬁnd many minima"
+        },
+        {
+          "bbox": [
+            306.139892578125,
+            713.0419921875,
+            561.2549438476562,
+            721.2610473632812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "close in energy that are associated with different foldings of the carbon",
+              "bbox": [
+                306.139892578125,
+                713.0419921875,
+                561.2549438476562,
+                721.2610473632812
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.139892578125,
+                719.4933471679688
+              ]
+            }
+          ],
+          "text": "close in energy that are associated with different foldings of the carbon"
+        },
+        {
+          "bbox": [
+            306.139892578125,
+            723.7572021484375,
+            561.2575073242188,
+            731.9762573242188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "chain due to van-der-Waals interactions. This is in contrast to the",
+              "bbox": [
+                306.139892578125,
+                723.7572021484375,
+                561.2575073242188,
+                731.9762573242188
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.139892578125,
+                730.2085571289062
+              ]
+            }
+          ],
+          "text": "chain due to van-der-Waals interactions. This is in contrast to the"
+        },
+        {
+          "bbox": [
+            306.139892578125,
+            734.4724731445312,
+            561.3544311523438,
+            742.6915283203125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "minimum energies found for other chainlike molecules such as",
+              "bbox": [
+                306.139892578125,
+                734.4724731445312,
+                561.3544311523438,
+                742.6915283203125
+              ],
+              "size": 8.219099998474121,
+              "font": "AdvOTdd63dae3",
+              "flags": 4,
+              "origin": [
+                306.139892578125,
+                740.923828125
+              ]
+            }
+          ],
+          "text": "minimum energies found for other chainlike molecules such as"
+        }
+      ],
+      "raw_text": "Potential energy surface topology\nThe accurate description of conformational changes remains one of the\nhardest challenges in molecular biophysics. Every conformation is\nassociated with a local minimum on the PES, and the count of these\nminima\nincreases\nexponentially\nwith\nsystem\nsize.\nThis\nlimits\nthe applicability of ab-initio methods or computationally expensive\nMLFFs, since even the sampling of sub-regions of the PES involves the\ncalculation\nof\nthousands\nto\nmillions\nof\nequilibrium\nstructures.\nHere, we explore 10k minima for two small bio-molecules, which\nrequires\n~30M FF evaluations per simulation. This analysis would\nrequire more than a year with DFT and more than a month with previous\nequivariant architectures, whereas we are able to perform it in ~2 days.\nWe employ the minima hopping algorithm46, which explores the\nPES based on short MD simulations (escapes) that are followed by\nstructure relaxations. The MD temperature is determined dynamically,\nbased on the history of minima already found. In that way low energy\nregions are explored and high energy (temperature) barriers can be\ncrossed as soon as no new minima are found. This necessitates a fast\nMLFF, since each escape and structure relaxation process consists of\nup to a few thousands of steps.At the same time, the adaptive nature of\nthe MD temperature, can result in temperatures larger than the\ntraining temperature (Supplementary Fig. 9a) which requires stability\ntowards out-of-distribution geometries.\nWe start by exploring the PES of DHA and analyze the minima that\nare visited during the optimization (Fig. 6c). We ﬁnd many minima\nclose in energy that are associated with different foldings of the carbon\nchain due to van-der-Waals interactions. This is in contrast to the\nminimum energies found for other chainlike molecules such as"
+    },
+    {
+      "source_block_index": 5,
+      "bbox": [
+        39.685001373291016,
+        23.519609451293945,
+        561.2734375,
+        33.482208251953125
+      ],
+      "lines": [
+        {
+          "bbox": [
+            39.685001373291016,
+            23.519609451293945,
+            71.13693237304688,
+            33.482208251953125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Article",
+              "bbox": [
+                39.685001373291016,
+                23.519609451293945,
+                71.13693237304688,
+                33.482208251953125
+              ],
+              "size": 9.962599754333496,
+              "font": "AdvOT13119950",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                31.464599609375
+              ]
+            }
+          ],
+          "text": "Article"
+        },
+        {
+          "bbox": [
+            394.752685546875,
+            25.09343719482422,
+            561.2734375,
+            33.063636779785156
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "https://doi.org/10.1038/s41467-024-50620-6",
+              "bbox": [
+                394.752685546875,
+                25.09343719482422,
+                561.2734375,
+                33.063636779785156
+              ],
+              "size": 7.970200061798096,
+              "font": "AdvOT89719618",
+              "flags": 4,
+              "origin": [
+                394.752685546875,
+                31.464599609375
+              ]
+            }
+          ],
+          "text": "https://doi.org/10.1038/s41467-024-50620-6"
+        }
+      ],
+      "raw_text": "Article\nhttps://doi.org/10.1038/s41467-024-50620-6"
+    },
+    {
+      "source_block_index": 6,
+      "bbox": [
+        39.685001373291016,
+        763.5702514648438,
+        561.2740478515625,
+        771.5454711914062
+      ],
+      "lines": [
+        {
+          "bbox": [
+            39.685001373291016,
+            763.5752563476562,
+            186.60533142089844,
+            771.5454711914062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Nature Communications",
+              "bbox": [
+                39.685001373291016,
+                763.5752563476562,
+                128.8348388671875,
+                771.5454711914062
+              ],
+              "size": 7.970200061798096,
+              "font": "AdvOT89719618",
+              "flags": 4,
+              "origin": [
+                39.685001373291016,
+                769.9464111328125
+              ]
+            },
+            {
+              "text": "|   (2024) 15:6539 ",
+              "bbox": [
+                129.99693298339844,
+                763.5752563476562,
+                186.60533142089844,
+                771.5454711914062
+              ],
+              "size": 7.970200061798096,
+              "font": "AdvOT89719618",
+              "flags": 4,
+              "origin": [
+                129.99693298339844,
+                769.9464111328125
+              ]
+            }
+          ],
+          "text": "Nature Communications|   (2024) 15:6539 "
+        },
+        {
+          "bbox": [
+            556.0455932617188,
+            763.5702514648438,
+            561.2740478515625,
+            771.5404663085938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "8",
+              "bbox": [
+                556.0455932617188,
+                763.5702514648438,
+                561.2740478515625,
+                771.5404663085938
+              ],
+              "size": 7.970200061798096,
+              "font": "AdvOT511ca30e.B",
+              "flags": 4,
+              "origin": [
+                556.0455932617188,
+                769.9464111328125
+              ]
+            }
+          ],
+          "text": "8"
+        }
+      ],
+      "raw_text": "Nature Communications|   (2024) 15:6539 \n8"
+    }
+  ]
+}

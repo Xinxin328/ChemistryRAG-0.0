@@ -1,0 +1,266 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/ml_potential/10.1038_s41467-024-50620-6",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "code": 1728,
+  "doc": 374,
+  "figure_data": 67,
+  "repo_example_input": 2,
+  "other": 5,
+  "dataset": 95,
+  "script": 39,
+  "paper_input": 25,
+  "model": 2
+ },
+ "files_checked": 161,
+ "software_repos": [
+  "data/10.5281_zenodo.11473653/thorben-frank/mlff-v0.3.0.zip!/thorben-frank-mlff-eae3c0b",
+  "data/github/google__jax.zip!/jax-HEAD",
+  "data/github/google__jax.zip!/jax-HEAD/docs/401/ffi",
+  "data/github/google__jax.zip!/jax-HEAD/docs/ffi",
+  "data/github/google__jax.zip!/jax-HEAD/examples/ffi"
+ ],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/mm.in",
+   "kind": "paper_input",
+   "size": 178
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/AA.prmtop",
+   "kind": "paper_input",
+   "size": 18762
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/AN.prmtop",
+   "kind": "paper_input",
+   "size": 13941
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/ANAN.prmtop",
+   "kind": "paper_input",
+   "size": 8188
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/CC.prmtop",
+   "kind": "paper_input",
+   "size": 21526
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/CYX.prmtop",
+   "kind": "paper_input",
+   "size": 35800
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/DD.prmtop",
+   "kind": "paper_input",
+   "size": 21041
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/EE.prmtop",
+   "kind": "paper_input",
+   "size": 22710
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/FF.prmtop",
+   "kind": "paper_input",
+   "size": 24671
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/GG.prmtop",
+   "kind": "paper_input",
+   "size": 17257
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/HH.prmtop",
+   "kind": "paper_input",
+   "size": 25006
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/HID.prmtop",
+   "kind": "paper_input",
+   "size": 25441
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/II.prmtop",
+   "kind": "paper_input",
+   "size": 25303
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/KK.prmtop",
+   "kind": "paper_input",
+   "size": 24767
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/LL.prmtop",
+   "kind": "paper_input",
+   "size": 24118
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/MM.prmtop",
+   "kind": "paper_input",
+   "size": 23714
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/NN.prmtop",
+   "kind": "paper_input",
+   "size": 22029
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/PP.prmtop",
+   "kind": "paper_input",
+   "size": 22007
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/QQ.prmtop",
+   "kind": "paper_input",
+   "size": 23861
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/RR.prmtop",
+   "kind": "paper_input",
+   "size": 25588
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/SS.prmtop",
+   "kind": "paper_input",
+   "size": 21646
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/TT.prmtop",
+   "kind": "paper_input",
+   "size": 24281
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/VV.prmtop",
+   "kind": "paper_input",
+   "size": 22450
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/WW.prmtop",
+   "kind": "paper_input",
+   "size": 28737
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/prmtop/YY.prmtop",
+   "kind": "paper_input",
+   "size": 26564
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/github/google__jax.zip!/jax-HEAD/examples/k8s/example.yaml",
+   "kind": "repo_example_input",
+   "size": 1232
+  },
+  {
+   "path": "data/github/google__jax.zip!/jax-HEAD/examples/k8s/svc-acct.yaml",
+   "kind": "repo_example_input",
+   "size": 635
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/examples/abd.pdb",
+   "kind": "dataset",
+   "size": 60461
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/examples/chig.pdb",
+   "kind": "dataset",
+   "size": 14281
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/examples/chig_preprocessed/chig-preeq-nowat.pdb",
+   "kind": "dataset",
+   "size": 14246
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/examples/chig_preprocessed/chig-preeq.pdb",
+   "kind": "dataset",
+   "size": 1448513
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/examples/trpcage.pdb",
+   "kind": "dataset",
+   "size": 22796
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/examples/ww.pdb",
+   "kind": "dataset",
+   "size": 46286
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/bondlen/AA.npz",
+   "kind": "dataset",
+   "size": 1322
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/bondlen/AN.npz",
+   "kind": "dataset",
+   "size": 1082
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/bondlen/ANAN.npz",
+   "kind": "dataset",
+   "size": 1082
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/bondlen/CC.npz",
+   "kind": "dataset",
+   "size": 1346
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/bondlen/DD.npz",
+   "kind": "dataset",
+   "size": 1370
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/bondlen/EE.npz",
+   "kind": "dataset",
+   "size": 1442
+  },
+  {
+   "path": "data/github/microsoft__AI2BMD.zip!/AI2BMD-HEAD/src/Fragmentation/bondlen/FF.npz",
+   "kind": "dataset",
+   "size": 1586
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.5281_zenodo.11473653/thorben-frank/mlff-v0.3.0.zip",
+   3451943
+  ],
+  [
+   "data/github/google__jax.zip",
+   23271270
+  ],
+  [
+   "data/github/microsoft__AI2BMD.zip",
+   35636057
+  ],
+  [
+   "meta.json",
+   2043
+  ],
+  [
+   "paper.pdf",
+   2872531
+  ],
+  [
+   "si/41467_2024_50620_MOESM1_ESM.pdf",
+   6040080
+  ],
+  [
+   "si/41467_2024_50620_MOESM2_ESM.pdf",
+   4496899
+  ],
+  [
+   "si/41467_2024_50620_MOESM3_ESM.pdf",
+   105339
+  ],
+  [
+   "si/41467_2024_50620_MOESM4_ESM.zip",
+   48585793
+  ]
+ ]
+}

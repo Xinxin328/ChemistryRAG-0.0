@@ -1,0 +1,86 @@
+performed simulations of our set of IDPs and multidomain proteins in
+which we rescaled ϵ in the Lennard-Jones potential between all protein
+backbone and water beads by a factor λPW-BB, scanning different values
+of this parameter, and found λPW-BB = 1.22 to provide the best agree-
+ment with experiments (Supplementary Fig. 1). However, the simula-
+tions of the IDPs and multidomain proteins with λPW-BB = 1.22 showed
+similar agreement with experiments as when rescaling all protein-
+water
+interactions
+or
+protein-protein
+interactions
+(Supplemen-
+tary Fig. 6–7).
+We also compared the ensembles produced with λPW-BB = 1.22 to
+the other force ﬁelds using Rg distributions (Supplementary Fig. 2-3)
+and analyses of the pairwise distances between backbone beads
+(Supplementary Fig. 4-5 and Supplementary Table 1-2). The results
+show that ensembles produced with λPW-BB = 1.22, λPW = 1.10, and
+λPP = 0.88 have a comparable level of similarity to unmodiﬁed Martini
+3. The ensembles produced with λPW = 1.10 and λPP = 0.88 are slightly
+more similar to each other than to λPW-BB = 1.22, possibly due to the
+rebalancing of backbone versus side chain interactions in the
+λPW-BB = 1.22 force ﬁeld. Given that rescaling of only protein backbone-
+water interactions did not show any substantial improvement in the
+agreement with the experimental data or higher similarity to unmo-
+diﬁed Martini 3 with respect to the previous approaches, and that the
+strong interactions between the protein backbone and water may have
+undesirable effects on the behaviour of the hydration shell, we decided
+not to pursue this approach further.
+Amino acid side chain analogues
+We wished to further investigate the symmetry between rescaling
+protein-water and protein-protein interactions using simulations of
+oil/water partitioning, as this was a central approach in the original
+parameterization of non-bonded interactions in Martini. Inspired by
+the initial parameterization of Martini proteins, we performed simu-
+lations of the cyclohexane/water partitioning of amino acid side chain
+analogues5. As rescaling protein-protein interactions should not sub-
+stantially affect the interactions of amino acids with water or cyclo-
+hexane, we ran a single set of simulations to represent both
+unmodiﬁed Martini 3 and λPP = 0.88, as well as a set of simulations with
+protein-water interactions rescaled by λPW = 1.10. We calculated the
+transfer free energy from cyclohexane to water, ΔGCHEX-W, from our
+simulations and compared them with experimentally determined
+ΔGCHEX-W-values (Supplementary Fig. 8-9)5,40. The results show that
+rescaling protein-water interactions by λPW = 1.10 slightly increases
+partitioning to the water phase, as would be expected, but the effect is
+small when compared with the overall discrepancy between simulation
+and experiment. The two rescaling approaches also provide compar-
+able Pearson correlations with the experimental ΔGCHEX-W-values
+(rPearson = 0.92 ± 0.04 and rPearson = 0.94 ± 0.03 for λPP = 0.88 and
+λPW = 1.10 respectively). We conclude that the results from the oil/
+water partitioning simulations do not clearly favour one rescaling
+approach over the other. However, the results illustrate thatchanges in
+the non-bonded interactions which have a very modest effect on small
+Fig. 4 | Agreement between simulations and SAXS or PRE data for IDPs. Mean
+radii of gyration (Rg) calculated from simulations plotted against Rg determined
+from Guinier ﬁts to SAXS data for (a) simulations with unmodiﬁed Martini 3, (b)
+simulations with protein-water interactions in Martini 3 rescaled by λPW = 1.10, and
+(c) simulations with protein-protein interactions in Martini 3 rescaled by λPP = 0.88.
+Error bars on the experimental Rg-values were determined using Atsas AUTORG
+and represent a ﬁtting error from the Guinier ﬁt plus a standard deviation over
+possible selections of the Guinier region. The diagonal is shown as a dashed line and
+a linear ﬁt with intercept 0 weighted by experimental errors is shown as a solid line.
+Pearson correlation coefﬁcients (rP) with standard error of the mean from boot-
+strapping with 9999 resamples are shown on the plots. d Reduced χ2 to experi-
+mental SAXS intensities given by SAXS intensities calculated from unmodiﬁed
+Martini 3 simulations (blue) and Martini 3 simulations with protein-water
+interactions rescaled by λPW = 1.10 (orange) or protein-protein interactions rescaled
+by λPP = 0.88 (green). Mean and standard error of the mean over all 12 proteins are
+shown on the plot. Note the logarithmic scale for χ2
+r . e Reduced χ2 to experimental
+PRE NMR data given by unmodiﬁed Martini 3 simulations (blue) and Martini
+3 simulations with protein-water interactions rescaled by λPW = 1.10 (orange) or
+protein-protein interactions rescaled by λPP = 0.88 (green). Note the logarithmic
+scale for χ2
+r . f Representative conformation of TauK25 with an Rg corresponding to
+the average Rg in (blue) simulations with unmodiﬁed Martini 3, (orange) simula-
+tions with protein-water interactions in Martini 3 rescaled by λPW = 1.10, and (green)
+simulations with protein-protein interactions in Martini 3 rescaled by λPP = 0.88. All
+simulations with λPW=1.10 were taken from Thomasen et al.7. Source data are pro-
+vided as a Source Data ﬁle.
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Nature Communications|   (2024) 15:6645 
+5

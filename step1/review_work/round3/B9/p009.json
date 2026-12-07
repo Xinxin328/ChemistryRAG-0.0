@@ -1,0 +1,53 @@
+{
+ "page": {
+  "doc_id": "doc_8e13fbc56035",
+  "pdf_page": 9,
+  "image": "step1/pilot_v3/review_images/doc_8e13fbc56035-p009.png",
+  "printed_page": 9,
+  "layout": "two_column",
+  "visual_anchor": "Left column: bold 'NNP characteristics' run-in heading, then large bold 'Data availability' and 'Code availability' headings with blue links (figshare DOI, matlantis.com), Received/Accepted/Published lines, then 'References' 1-3; right column is references 4-33 only",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Data availability b002: citation 52 is glued onto the figshare DOI, so the text reads '...m9.figshare.1965853852' while the printed DOI is '...m9.figshare.19658538' with superscript 52. The resource identifier is corrupted, so the segment is held.",
+   "b004 contains only 'Received: 21 August 2021; Accepted: 10 May 2022;'. The printed next line 'Published online: 30 May 2022' is not in any segment (back matter, excluded anyway).",
+   "References 1-33 (b005 with the 'References' heading, b006) are excluded."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p009-01.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p009-02.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p009-03.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "digits_or_units_wrong",
+    "segments": ["doc_8e13fbc56035:p009:b002"],
+    "finding": "The HME21 figshare DOI is printed as https://doi.org/10.6084/m9.figshare.19658538 followed by superscript citation 52; the text merges them into 'm9.figshare.1965853852', which is an invalid identifier. Split the superscript off."
+   },
+   {
+    "kind": "text_missing",
+    "segments": ["doc_8e13fbc56035:p009:b004"],
+    "finding": "The printed line 'Published online: 30 May 2022' below Received/Accepted is not captured in any segment (back matter; low priority)."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "data", "pointer": "figshare (open access repository), https://doi.org/10.6084/m9.figshare.19658538 (printed with superscript citation 52 appended), HME21 dataset", "segment_id": "doc_8e13fbc56035:p009:b002"},
+   {"kind": "supplement", "pointer": "Supplementary Data 1 (simulation script files and output data)", "segment_id": "doc_8e13fbc56035:p009:b002"},
+   {"kind": "code", "pointer": "Supplementary Data 2 (NNP architecture benchmark code using HME21, TeaNet implementation with trained parameters)", "segment_id": "doc_8e13fbc56035:p009:b003"},
+   {"kind": "code", "pointer": "PFP via proprietary software-as-a-service Matlantis, https://matlantis.com/ (code and trained parameters not open-source)", "segment_id": "doc_8e13fbc56035:p009:b003"},
+   {"kind": "supplement", "pointer": "Supplementary Notes 1, 3, 4, 8 (OC20 benchmark); Supplementary Notes 2 and 5 (regression score)", "segment_id": "doc_8e13fbc56035:p009:b001"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_8e13fbc56035:p009:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Continuation paragraph matches crop: charges computed by the GNN forward path; the explicit Coulombic interaction term was not included; two stated purposes."},
+  {"segment_id": "doc_8e13fbc56035:p009:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["ligature_or_spacing"], "table_ref": null, "basis": "'NNP characteristics' section matches crops: E(3) invariance, 5 GNN layers, cutoffs '3, 3, 4, 6, and 6 Å', '22 Å' summed range, 'π-bonds', Supplementary Notes 1, 3, 4, 8, 2 and 5."},
+  {"segment_id": "doc_8e13fbc56035:p009:b002", "decision": "hold", "content_kind": "body_text", "defects": ["digits_or_units_wrong"], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "The Data availability statement matches the crop in wording (Supplementary Data 1, HME21, figshare), but superscript 52 is merged into the DOI, giving 'm9.figshare.1965853852' instead of the printed DOI ending .19658538. The identifier is corrupted."},
+  {"segment_id": "doc_8e13fbc56035:p009:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Code availability matches crop: Supplementary Data 2 (TeaNet implementation with trained parameters), PFP in proprietary software Matlantis, URL 'https://matlantis.com/' intact, code and trained parameters not open-source."},
+  {"segment_id": "doc_8e13fbc56035:p009:b004", "decision": "excluded", "content_kind": "back_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "'Received: 21 August 2021; Accepted: 10 May 2022;' editorial dates line (the 'Published online' line is not captured)."},
+  {"segment_id": "doc_8e13fbc56035:p009:b005", "decision": "excluded", "content_kind": "references", "defects": [], "caveats": [], "table_ref": null, "basis": "'References' heading and bibliography entries 1-3 (Reymond, Jones, Daw & Baskes)."},
+  {"segment_id": "doc_8e13fbc56035:p009:b006", "decision": "excluded", "content_kind": "references", "defects": [], "caveats": [], "table_ref": null, "basis": "Right column: bibliography entries 4-33 (Finnis & Sinclair ... Groom et al. CSD)."}
+ ]
+}

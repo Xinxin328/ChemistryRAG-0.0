@@ -1,0 +1,263 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/classical_md/10.1103_physrevx.10.041034",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "doc": 3,
+  "other": 186,
+  "output": 20,
+  "script": 28,
+  "paper_input": 16,
+  "dataset": 1,
+  "figure_data": 2
+ },
+ "files_checked": 45,
+ "software_repos": [],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/alanine.zip!/plumed.dat",
+   "kind": "paper_input",
+   "size": 545
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/chignolin.zip!/plumed.dat",
+   "kind": "paper_input",
+   "size": 921
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/model.zip!/plumed.dat",
+   "kind": "paper_input",
+   "size": 505
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/sodium.zip!/input.lmp",
+   "kind": "paper_input",
+   "size": 2080,
+   "info": {
+    "refs": [
+     "restart${p_id}bcc",
+     "Na_MendelevM_2014.eam.fs"
+    ]
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/sodium.zip!/plumed.dat",
+   "kind": "paper_input",
+   "size": 985
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/water.zip!/in.box",
+   "kind": "paper_input",
+   "size": 27,
+   "info": {
+    "refs": [
+     "water.data"
+    ]
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/water.zip!/in.dump",
+   "kind": "paper_input",
+   "size": 91,
+   "info": {
+    "refs": []
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/water.zip!/in.pressure",
+   "kind": "paper_input",
+   "size": 91,
+   "info": {
+    "refs": []
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/water.zip!/in.seed",
+   "kind": "paper_input",
+   "size": 27,
+   "info": {
+    "refs": []
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/water.zip!/in.setup",
+   "kind": "paper_input",
+   "size": 290,
+   "info": {
+    "refs": [
+     "in.tip4p"
+    ]
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/water.zip!/in.temp",
+   "kind": "paper_input",
+   "size": 62,
+   "info": {
+    "refs": []
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/water.zip!/in.tip4p",
+   "kind": "paper_input",
+   "size": 446,
+   "info": {
+    "refs": []
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/water.zip!/plumed.dat",
+   "kind": "paper_input",
+   "size": 424
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/water.zip!/restart2.lmp",
+   "kind": "paper_input",
+   "size": 182352,
+   "info": {
+    "refs": []
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/water.zip!/restart.lmp",
+   "kind": "paper_input",
+   "size": 182352,
+   "info": {
+    "refs": []
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/water.zip!/start.lmp",
+   "kind": "paper_input",
+   "size": 431,
+   "info": {
+    "refs": [
+     "in.temp",
+     "in.pressure",
+     "in.seed",
+     "in.box",
+     "in.setup"
+    ]
+   }
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/alanine.zip!/alanine.edr",
+   "kind": "output",
+   "size": 247552
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/alanine.zip!/alanine.log",
+   "kind": "output",
+   "size": 279735
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/alanine.zip!/alanine.out",
+   "kind": "output",
+   "size": 2862
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/alanine.zip!/alanine.xtc",
+   "kind": "output",
+   "size": 859312
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/chignolin.zip!/chignolin.0.edr",
+   "kind": "output",
+   "size": 348001544
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/chignolin.zip!/chignolin.0.log",
+   "kind": "output",
+   "size": 4146168
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/chignolin.zip!/chignolin.0.xtc",
+   "kind": "output",
+   "size": 364947492
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/chignolin.zip!/chignolin.1.xtc",
+   "kind": "output",
+   "size": 365272496
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/chignolin.zip!/chignolin.2.xtc",
+   "kind": "output",
+   "size": 365075676
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/chignolin.zip!/chignolin.3.xtc",
+   "kind": "output",
+   "size": 365781748
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/chignolin.zip!/chignolin.4.xtc",
+   "kind": "output",
+   "size": 365337284
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/chignolin.zip!/chignolin.5.xtc",
+   "kind": "output",
+   "size": 365550796
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/chignolin.zip!/chignolin.6.xtc",
+   "kind": "output",
+   "size": 365287120
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/chignolin.zip!/chignolin.7.xtc",
+   "kind": "output",
+   "size": 365296760
+  },
+  {
+   "path": "data/10.24435_materialscloud_gr-w3/chignolin.zip!/chignolin.8.xtc",
+   "kind": "output",
+   "size": 365284456
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.24435_materialscloud_gr-w3/README.md",
+   580
+  ],
+  [
+   "data/10.24435_materialscloud_gr-w3/alanine.zip",
+   2601394
+  ],
+  [
+   "data/10.24435_materialscloud_gr-w3/chignolin.zip",
+   4266811573
+  ],
+  [
+   "data/10.24435_materialscloud_gr-w3/figures.zip",
+   21637163
+  ],
+  [
+   "data/10.24435_materialscloud_gr-w3/files_description.md",
+   708
+  ],
+  [
+   "data/10.24435_materialscloud_gr-w3/model.zip",
+   6794428
+  ],
+  [
+   "data/10.24435_materialscloud_gr-w3/sodium.zip",
+   157882256
+  ],
+  [
+   "data/10.24435_materialscloud_gr-w3/water.zip",
+   4235715
+  ],
+  [
+   "meta.json",
+   1358
+  ],
+  [
+   "paper.pdf",
+   5500133
+  ]
+ ]
+}

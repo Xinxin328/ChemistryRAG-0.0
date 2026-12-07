@@ -1,0 +1,28 @@
+hybridization plays an eminent role. This method augments DFT+U by an inter-site Hub-
+bard V term, and so acts on combinations of projectors located on different sites, enhancing
+accuracy and transferability.41,54,64–73 Finally, many open-shell systems require unlike-spin
+terms such as Hund’s J. In DFT+U+J, these terms introduce anisotropy in the Hubbard
+correction with respect to the spin channels, while also reducing the effective value of the U
+parameter.48,60,62,74,75 On the other hand, it is unlikely that multi-reference configurations,
+as common in open-shell systems, might be described well with any +U or U+J correction.
+What is striking about the aforementioned approaches is that the d shell Hubbard man-
+ifold is either extended by additional states (U on ligands or V on molecular orbitals) or
+internally rebalanced (DFT+U+J). But what if the practice of including the entire d shell
+is, in itself, problematic? Recent work by Mariano et al. suggests that this might indeed
+occur in some cases. Their study revealed that applying U corrections to the d shells of
+Fe in strong-field Fe(II) hexacomplexes leads to a spurious suppression of LS states due to
+what appears to be an over-correction of hybridized eg orbitals.76,77 Furthermore, the use of
+ab initio Hubbard U parameters derived from LR-cDFT led to a significant decrease in the
+overall accuracy of the spin-state energies when compared to empirical U values. These and
+other observations suggest a critical analysis of the current practice of how (shell-averaged)
+Hubbard U corrections are applied to DFT. After all, the correction of all magnetic quan-
+tum orbitals within a given shell using the same scalar U parameter is inherently a simplistic
+approximation.78
+Therefore, it is worthwhile to investigate whether departing from the shell-averaged ap-
+proximation can improve DFT+U calculations concerning energetic, structural, and mag-
+netic properties. This possibility has been explored in a few works. For example, Solovyev
+et al. showed that a selective application of U corrections to the t2g manifolds of LaMO3
+perovskites (M––Ti–Cu) significantly improves the agreement of band gaps and magnetic or-
+derings with experiments compared to both uncorrected LDA and shell-averaged LDA+U.79
+The authors argue that eg electrons are reasonably described by the uncorrected LDA func-
+6

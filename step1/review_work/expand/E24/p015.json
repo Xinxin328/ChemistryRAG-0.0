@@ -1,0 +1,43 @@
+{
+ "page": {
+  "doc_id": "doc_f893717d17f7",
+  "pdf_page": 15,
+  "image": "step1/corpus_v1/review_images/doc_f893717d17f7-p015.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000(ro=0) 的 x 为 39.7-295.0、b001(ro=1) 的 x 为 306.1-561.4，两块 y 均为 49.1-742.5，各占满一栏；ro 0→1 与左栏到右栏一致",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为参考文献：b000 条目 44-68（左栏），b001 条目 69-90（右栏），编号连续",
+   "条目含期刊、卷页与年份，部分条目含 DOI（如 '68. Betz, R. Dabble. https://doi.org/10.5281/zenodo.836914 (2017).'）"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f893717d17f7:p015:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "参考文献条目 44-68，编号连续并与 p014 的 1-43 衔接，逐条含卷页年份（如 '44. Louet, M. et al. ... Elife 10, https://doi.org/10.7554/eLife.63201 (2021).'、'68. Betz, R. Dabble. https://doi.org/10.5281/zenodo.836914 (2017).'）；b000 占左栏全高。"
+  },
+  {
+   "segment_id": "doc_f893717d17f7:p015:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "参考文献条目 69-90，编号连续，逐条含卷页年份（如 '69. Klauda, J. B. et al. ... J. Phys. Chem. B 114, 7830-7843 (2010).'、'90. Inoue, A. et al. ... Cell 177, 1933-1947 (2019).'）；b001 占右栏全高。"
+  }
+ ]
+}

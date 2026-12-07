@@ -1,0 +1,154 @@
+equilibrium properties" and “NNP robustness at high temperatures"
+below. The systems considered in generalization tests sample the
+chemical and structural space of (water-loaded) BAS zeolites (see
+Fig. 1b) varying in water and aluminum content, as well as in the zeolite
+topology (FAU, GIS, and MFI zeolite frameworks which are not seen
+during the training) and dimensionality of the BAS systems (three-
+dimensional crystal, zeolite layer or a zeolitic molecular fragment
+interacting with bulk water). Here, we focus on the overall perfor-
+mance of our trained NNP in these generalization tests. To quantify the
+NNP accuracy and generalization capability, we use two energy error
+metrics to compare NNP (and ReaxFF) energies with DFT: a reaction
+energy error ΔEr and a relative energy error ΔΔE. Firstly, we deﬁne the
+reaction energy Er of the hypothetical formation reaction:
+xSiO2 + y
+2 Al2O3 + z
+2 H2OðgÞ ! SixAlyHzO2x + 1:5y + 0:5z
+ð1Þ
+with α-quartz, corundum (α-Al2O3), and a single water molecule in the
+gas phase as reference structures. This reaction energy is used for
+calculation of the NNP (and ReaxFF) error ΔEr with respect to the DFT
+reference level (here: SCAN+D3(BJ)) using the DFT SP calculations of
+the subsampled NNP trajectories. Adoption of ΔEr allows for bench-
+marking methods across a broader (BAS zeolite) chemical space, as
+exempliﬁed by Hautier et al.57. Alternatively, we also used relative
+energies ΔE with respect to a reference conﬁguration with the same
+chemical composition, e.g., the initial structure of an MD trajectory or
+NEB calculation (see Supplementary Table 3), to deﬁne the relative
+energy error ΔΔE. This metric only quantiﬁes energy errors within the
+same system but not across the chemical space. Obviously, the force
+errors as intensive properties are independent of the reference and can
+be compared directly across the chemical space. Table 1 summarizes
+the RMSEs of energies and forces for all test cases (2700 structures in
+total) of the NNP with respect to SCAN+D3(BJ) reference and Fig. 1c
+shows the total energy error ΔEr distribution (see Supplementary Fig. 4
+for ΔEr and ΔΔE distributions for each system separately). Fig. 1c (and
+Supplementary Table 3) also show the performance of the standard
+reactive analytical force ﬁeld ReaxFF specialized for water-loaded BAS
+zeolite systems58.
+The total NNP errors are similar to other state-of-the-art (rota-
+tionally invariant) MLPs38,42,44 for the modeling of reactive events. More
+importantly, the NNP calculated reaction energies Er are consistent
+over the entire range of chemical BAS zeolite compositions and con-
+ﬁgurations. Only in the case of GIS(T = 3000K) + 24H2O, the energy
+and force errors about twice as high compared to the other test cases.
+Such higher errors were also obtained for MLPs when applied to
+simulations with a large number of reactive events at extreme
+temperatures38,42. To put these NNP errors in context, note that stan-
+dard GGA-level DFT functionals show, for 27 formation reactions that
+involve silica, an RMSE of about 28 meV atom−1 with respect to
+experiment57. Therefore, the NNPs safely retain the metaGGA-level DFT
+quality for the description of the water-loaded BAS zeolite systems. In
+addition, we have also tested, whether the NNP reproduces the DFT
+potential energy surface consistently across the conﬁgurational space.
+For this purpose, we evaluated the covariance between the force
+(energy) errors and the total forces (and energies) from the explicit
+DFT calculations (see Supplementary Table 3). The average covariance
+(averaged overall generalizations tests) between the actual forces (at
+DFT) and the NNP error in forces is small (0.13), which indicates that
+errors in forces are mostly random (the largest force covariance was
+obtained for FAU(Si/Al = 1) + 48H2O system reaching 0.24), and largely
+independent of the conﬁgurations sampled. This shows that the NNP is
+not expected to bias the sampling of the conﬁgurational space,
+representing correctly the (average) curvature (structure) of the
+reference potential energy surface. We also note that MLPs with about
+the same force accuracy were shown to accurately reproduce equili-
+brium properties such as vibrational density of states38,42.
+Sampling of equilibrium properties. The dynamic behavior of zeolite-
+conﬁned water-containing solvated protons is of high interest due to
+the (potential) applications of zeolites in water puriﬁcation10,59, heat
+storage60 or reaction optimization under humid conditions (such as
+biomass conversion)7. The ability to realistically model the (water-
+loaded) BAS systems close-to equilibrium is crucial for understanding
+of many of their signature properties such as acidity, (water) adsorp-
+tion and diffusion, or relative stability as a function of topology, water
+content, and aluminum distribution and concentration.
+The role of water loading and aluminum concentration was pro-
+bed using equilibrium MD simulations of water-loaded zeolite with
+FAU (faujasite) topology (see “Methods” section for details about the
+model generation) - an industrially important zeolite topology unseen
+in the NNP training - under standard conditions (300 K). We con-
+sidered model systems with the (theoretically) lowest and highest
+possible Si/Al ratios in a (primitive) FAU unit cell, namely, a single
+Brønsted acid site (BAS) with Si/Al = 47 and Si/Al = 1 according to
+Löwenstein’s rule that prohibits the formation of Al–O–Al pairs. In the
+case of Si/Al = 47 (FAU(Si/Al = 47) + nH2O), three water loadings n were
+tested, fromsinglewater through a water tetramer to fullwater loading
+of FAU with 48 water molecules (approximate water density of
+1 g cm−3). For Si/Al = 1, full water loading with 48 molecules per FAU
+unit cell was chosen to focus onextensive sampling of BAS protonation
+and deprotonation events, a key reactive event characterizing these
+strong solid acids.
+In the case of the FAU (Si/Al = 47) model, the single water mole-
+cule (n = 1) remains adsorbed at the BAS throughout the 1 ns MD
+simulation, in line with the very strong interaction between BAS and
+water molecule. This strong binding is characterized by the water
+adsorption energy of approx. −79 kJ mol−1 calculated here using NNP
+(evaluated as an average over the MD trajectory) - this strong stabili-
+zation is in qualitative agreement with the static single water adsorp-
+tion energies in CHA zeolite reported in the literature ranging from
+−50 to almost −100 kJ mol−1 depending on the type of exchange-
+correlation DFT functional adopted61. We also quantiﬁed the degree of
+solvation by calculating the minimum distance of Al-OFW-Si framework
+oxygens to all hydrogen atoms (see Supplementary Fig. 5). The proton
+was considered solvated if it is closer to a water oxygen than to Al-OFW-
+Si. Only very few solvated states (less than 3% of the trajectory) were
+observed during the 1 ns run, in line with previous (shorter) AIMD
+simulations at the DFT level for FAU and CHA zeolite17,45. However, the
+water tetramer (n=4) is already able to deprotonate the BAS, but
+similarly to single water, the tetramer stays close to the framework Al
+during the 1 ns MD trajectory (on average 3.1 Å between Al and the
+cluster center-of-mass, see Supplementary Fig. 5). At full water loading
+(n = 48), the proton rapidly leaves the BAS and stays solvated with an
+average distance of 7.3 Å (ranging from 3 to 10 Å) from the Al-OFW-Si
+(see
+Supplementary
+Fig.
+5).
+Importantly,
+both
+the
+degree
+of
+Table 1 | Root mean square errors of the NNP reaction ener-
+gies ΔEr (see Eq 1) [meV atom−1] and forces [eV Å−1] with
+respect to the SCAN+D3(BJ) reference for the test cases
+shown in Fig. 2
+Generalization test case
+Energy
+Forces
+FAU(Si/Al = 1) + 48H2O
+0.9
+0.11
+FAU(Si/Al = 47) + nH2O
+2.4
+0.07
+Si(OH)4 + 96H2O
+4.1
+0.12
+Al(OH)3 + 96H2O
+4.1
+0.12
+GIS(T = 3000K) + 24H2O
+10.0
+0.28
+MFI(2D) + 165H2O
+1.4
+0.16
+Average
+3.8
+0.11
+Article
+https://doi.org/10.1038/s41467-024-48609-2
+Nature Communications|   (2024) 15:4215 
+4

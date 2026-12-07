@@ -1,0 +1,125 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "full_width_header_then_two_column",
+  "visual_anchor": "b000 标题块 bbox=(39.7,94.6,561.3,195.2) 横跨整幅页宽、ro=0；b001 作者块 bbox 右端点 553.2、左端点 217.3、ro=1；b005/b006 日期行 bbox 左端点 39.7、宽约 105—108 pt、ro=2/3，b007 宽约 68 pt、ro=4，三者均在报头左侧窄区内；摘要 b002 bbox=(217.3,304.7,561.3,495.9) 横跨左右栏宽度、ro=5，其后 b003 (39.7—294.9) 与 b004 (306.1—561.4) 分居左右栏、ro=6/7；b008 单位脚注块 bbox=(39.7,658.4,561.4,742.4) 横跨两栏、ro=8 位于页底。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页无印刷页码，ro=8 的单位脚注块为页底最后一块。",
+   "'Received: 15 January 2024' 与 'Accepted: 29 January 2025' 是出版方日期行（back_matter），不属正文。",
+   "'Check for updates' 是期刊报头区的更新提醒标记，非知识内容。",
+   "解析把正文中的引文/单位上标号压平进词内（如 'applications5–7'、'(G)1'、'million8,9'、'Ca2+'），语义无歧义。",
+   "页脚脚注块除单位 1–10 外，还含 present address 行与两个通讯邮箱（c.rovira@ub.edu；cpwk@novonordisk.com）。",
+   "摘要 b002 的 bbox 右对齐到页右边距、左端点 217.3，说明它避开了左侧报头区而非通栏排版。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本段逐字含 'Article'、DOI '10.1038/s41467-025-56754-5' 与三行标题 'Unraveling the molecular mechanism of polysaccharide lyases for efficient alginate degradation'，无缺字或乱码；bbox=(39.7,94.6,561.3,195.2) 横跨全宽、ro=0，是页面首块标题。"
+  },
+  {
+   "segment_id": "doc_315048085506:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "作者段逐字含 'José Pablo Rivas-Fernández'、'Marlene Vuillemin'、'Leesa J. Klau'、'Carme Rovira'、'Casper Wilkens' 等全名；单位上标号被压平到姓名后（'Casper Wilkens2,10'、'Carme Rovira1,7'、'Leesa J. Klau3,8'），姓名文本无丢失；bbox 位于标题之下右侧、ro=1。"
+  },
+  {
+   "segment_id": "doc_315048085506:p001:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本逐字为 'Received: 15 January 2024'，bbox=(39.7,230.9,144.2,239.4) 宽约 105 pt、位于报头左区、ro=2，属出版方收稿日期行，非知识内容。"
+  },
+  {
+   "segment_id": "doc_315048085506:p001:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本逐字为 'Accepted: 29 January 2025'，bbox 与 b005 左对齐（x0=39.7）、ro=3 紧随其后，属出版方录用日期行。"
+  },
+  {
+   "segment_id": "doc_315048085506:p001:b007",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本逐字为 'Check for updates'，bbox=(51.9,290.9,119.7,298.9) 宽约 68 pt、处于报头左侧窄区、ro=4，属期刊版面标记而非论文内容。"
+  },
+  {
+   "segment_id": "doc_315048085506:p001:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "摘要段逐字含 'polysaccharide lyases (PL7)'、'time-resolved NMR, X-ray, neutron crystallography, and QM/MM simulations'、'endolytic and asynchronous syn β-elimination reaction'、'Brønsted base and acid'，β 与连字符完整、无数值缺漏；仅保留行末断词连字符（'snap- shots'、'invol- ving'）。"
+  },
+  {
+   "segment_id": "doc_315048085506:p001:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "左栏正文逐字含 '1,4-linked β-D-man- nuronic acid (M)'、'C5-epimer α-L-guluronic acid (G)'、'10–45% of the dry weight'、'Ca2+ (and other divalent ions)'；β/α 字形、en dash 与百分号在文本中均在，'man- nuronic' 为行末断词。"
+  },
+  {
+   "segment_id": "doc_315048085506:p001:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "右栏正文逐字含 '45,000 metric tons of alginates'、'US$900 million'、'17 of the 44 polysaccharide lyase (PL) families'、'Carbohydrate Active enZyme database (CAZy)'；千分位、美元符号与数字均完整。"
+  },
+  {
+   "segment_id": "doc_315048085506:p001:b008",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "脚注块逐字含单位 1–10（如 'Universitat de Barcelona'、'Novo Nordisk Pharmatech A/S, Køge, Denmark'）与邮箱 'c.rovira@ub.edu'、'cpwk@novonordisk.com'；上标号压平成 '1Departament…'、'10Present address:…' 形式；bbox=(39.7,658.4,561.4,742.4) 横跨页底全宽、ro=8。"
+  }
+ ]
+}

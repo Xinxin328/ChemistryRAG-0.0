@@ -1,0 +1,384 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 24,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p024.png",
+  "printed_page": 24,
+  "layout": "single_column",
+  "visual_anchor": "Eq.(23) with large parentheses squared around a triple sum; bold 'DATA AVAILABILITY' and 'CODE AVAILABILITY' headings in lower half with typewriter-font GitHub URLs",
+  "reading_order_ok": false,
+  "page_findings": [
+   "End of Methods: display Eqs.(22),(23) held as formula; Eq.(23) large parentheses stored as control chars 0x12/0x13 (b004, b010)",
+   "Eq.(23) fragments out of order: closing part b010 (ro 5) precedes the sum signs b006/b008 and summand b009",
+   "DATA AVAILABILITY and CODE AVAILABILITY statements present and approved as body_text; FLARE URL https://github.com/mir-group/flare is split across b025/b026 because the page breaks it across lines",
+   "No software version numbers printed (FLARE named without version)"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq.22",
+    "segments": [
+     "doc_3806d3c18816:p024:b001"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "MGP variance weight; minus present, scripts split."
+   },
+   {
+    "label": "Eq.23",
+    "segments": [
+     "doc_3806d3c18816:p024:b004",
+     "doc_3806d3c18816:p024:b010",
+     "doc_3806d3c18816:p024:b006",
+     "doc_3806d3c18816:p024:b008",
+     "doc_3806d3c18816:p024:b009",
+     "doc_3806d3c18816:p024:b005",
+     "doc_3806d3c18816:p024:b007"
+    ],
+    "defects": [
+     "formula_not_transcribed",
+     "math_glyph_unresolved"
+    ],
+    "note": "Total variance; big parentheses as control chars <0x12>/<0x13>; sums as 'X'; out of order."
+   }
+  ],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p024-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p024-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p024-03.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "unflagged_formula",
+    "segments": [
+     "doc_3806d3c18816:p024:b005",
+     "doc_3806d3c18816:p024:b006",
+     "doc_3806d3c18816:p024:b007",
+     "doc_3806d3c18816:p024:b008"
+    ],
+    "finding": "Eq.(23) sum signs and limits are body_candidate without any quality flag."
+   },
+   {
+    "kind": "reading_order",
+    "segments": [
+     "doc_3806d3c18816:p024:b010",
+     "doc_3806d3c18816:p024:b006"
+    ],
+    "finding": "Eq.(23) closing parenthesis/number fragment ordered before the sums and summand."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Materials Cloud Archive, DOI: 10.24435/materialscloud:qg-99",
+    "segment_id": "doc_3806d3c18816:p024:b022"
+   },
+   {
+    "kind": "code",
+    "pointer": "Materials Cloud Archive, DOI: 10.24435/materialscloud:qg-99 (code used to generate results)",
+    "segment_id": "doc_3806d3c18816:p024:b022"
+   },
+   {
+    "kind": "code",
+    "pointer": "https://github.com/mir-group/flare (FLARE open-source package)",
+    "segment_id": "doc_3806d3c18816:p024:b025"
+   },
+   {
+    "kind": "code",
+    "pointer": "https://github.com/YuuuXie/Stanene_FLARE (python scripts for stanene force field and MD)",
+    "segment_id": "doc_3806d3c18816:p024:b028"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p024:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop 'Therefore, the MGP prediction of the variance is given by'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Display Eq.(22) with number."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('multiplication between two matrices of size')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'm × 3NT.' with × kept, N_T flattened."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "LHS of Eq.(23) with minus; opening big parenthesis stored as control char <0x12>."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Closing big parenthesis as control char <0x13>, square and number (23)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone sum 'X' of Eq.(23)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b008",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed",
+    "math_glyph_unresolved"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone sum 'X' of Eq.(23)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Summand V-bar phi-hat r-hat of Eq.(23)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Lone sum index 'n' of Eq.(23)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b007",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Sum limit 'p∈ρ(n)' of Eq.(23)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('second term in the variance still scales with the data set')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'size NT, since the size of ¯V(n) depends on NT' readable."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; 'self-kernel function (the 1st term' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; 'in Eq.22)' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('only weakly depends on the training set size')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('PCA rank m')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop 'flexibility of this model.'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('convergence of the accuracy of mapped forces and uncertainty')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; 'Supplementary Figure 2' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b020",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bold heading 'DATA AVAILABILITY' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Data availability statement line matches crop ('code used to generate results ... related data are published in')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; DOI '10.24435/materialscloud:qg-99' and refs [61], [62] verified character by character."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b023",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bold heading 'CODE AVAILABILITY' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Code availability line matches crop ('MGP and mapped Bayesian active learning has been implemented')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; 'open-source package FLARE [16]' and URL start 'https://github.' (URL continues in b026, as printed across the line break)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop 'com/mir-group/flare.'; continuation of the URL broken at the line end on the page."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop ('python scripts for generating the stanene force field and MD simulations')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p024:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Matches crop; URL 'https://github.com/YuuuXie/Stanene_FLARE' verified including underscore."
+  }
+ ]
+}

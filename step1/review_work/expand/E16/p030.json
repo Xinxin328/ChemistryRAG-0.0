@@ -1,0 +1,349 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 30,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p030.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 30,
+  "layout": "single_column",
+  "visual_anchor": "b000 的 bbox=(72.0,72.8,540.0,113.6) 高 40.8 pt，是占三行的表题块；b001-b007 的 bbox 为 x=120.5-487.1/487.7、y=128.3-261.0 的七条等宽横带（行距 19 pt、带高 15-17 pt），是表 3 的表头与六个数据行，每行合并成一个块；b008 起 bbox 回到 x=72.0-540.0 的单栏正文，b024 x0=89.6 为段落首行缩进；b026 位于页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "表 3 在本页顶部：表头 b001 + 六个配合物行 b002-b007，每行合并成单个 segment，单元格之间只靠 ' / ' 分隔。",
+   "tables.jsonl 共 7 条记录（页 20、22、31、33、37），没有 pdf_page=30 的条目，表 3 无行列结构数据，整表 hold。",
+   "表头 b001 有 9 段（Complex、manifold I、manifold II、U LS/t2g、U LS、U HS、eg、U LS、U HS），数据行只有 8 段，列对齐无法确定。",
+   "表内的 [Fe(H2O)6]2+ 等化学式的下标 6、上标 2+ 均拍平。",
+   "页底孤立页码 30（b026）。"
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 3",
+    "segments": [
+     "doc_7ed5f0ce8489:p030:b001",
+     "doc_7ed5f0ce8489:p030:b002",
+     "doc_7ed5f0ce8489:p030:b003",
+     "doc_7ed5f0ce8489:p030:b004",
+     "doc_7ed5f0ce8489:p030:b005",
+     "doc_7ed5f0ce8489:p030:b006",
+     "doc_7ed5f0ce8489:p030:b007"
+    ],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 无本页条目；表头与数据行段数不一致，每行合并为单块，列归属只能凭 ' / ' 猜测。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "missing_table_structure",
+    "segments": [
+     "doc_7ed5f0ce8489:p030:b001",
+     "doc_7ed5f0ce8489:p030:b002",
+     "doc_7ed5f0ce8489:p030:b003",
+     "doc_7ed5f0ce8489:p030:b004",
+     "doc_7ed5f0ce8489:p030:b005",
+     "doc_7ed5f0ce8489:p030:b006",
+     "doc_7ed5f0ce8489:p030:b007"
+    ],
+    "finding": "表 3 在 corpus_v1 里只是 body_candidate 行块，tables.jsonl 未收录；需补表格结构后才能入库。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b000",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 以 'Table 3:' 起头，逐字含 'calculated on-site parameters in eV'、'For t2g the same parameter was applied to LS and HS complexes'；t2g 的下标 2 拍平，单位 eV 保留；bbox=(72.0,72.8,540.0,113.6) 横跨整栏宽。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b001",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "text 为表头 'Complex / manifold I / manifold II / U LS / t2g / U LS / U HS / eg / U LS / U HS'，共 9 段，而数据行只有 8 段；tables.jsonl 无本页条目，多级表头的列归属无法确定。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b002",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "text 为 '[Fe(H2O)6]2+ / eg / — / — / 4.28 / 2.69 / 5.71 / 4.13'，整行合并成一块、8 段与表头 9 段不对应；化学式上下标拍平；无 tables.jsonl 结构可核。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b003",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "text 为 '[Fe(NH3)6]2+ / eg / — / — / 3.64 / 3.07 / 6.14 / 4.43'，行内两个破折号占位、单元格边界仅由 ' / ' 表示；无 tables.jsonl 结构可核。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b004",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "text 为 '[Fe(NCH)6]2+ / t2g / t2g+eg / 7.05 / 2.12 / 1.87 / 6.76 / 5.53'，8 段与表头 9 段不齐；tables.jsonl 无本页条目。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b005",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "text 为 '[Fe(PH3)6]2+ / t2g / t2g+eg / 4.13 / 2.29 / 2.12 / 6.88 / 4.78'，整行单块；无行列结构可核，数值归属无法确认。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b006",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "text 为 '[Fe(CO)6]2+ / t2g / t2g+eg / 4.63 / 1.92 / 1.89 / 7.16 / 5.43'，整行单块；tables.jsonl 无本页条目。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b007",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 3",
+   "basis": "text 为 '[Fe(CNH)6]2+ / t2g / t2g+eg / 4.64 / 2.13 / 1.72 / 7.43 / 5.79'，整行单块，与 b002/b003 的 8 段结构不同（少两个破折号）；无结构数据可核。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 含 '∆EH−L for all six octahedrally coordinated Fe(II)-'，∆ 与下标 H−L 保留、数字 six 完整，行末 'Fe(II)-' 断词；bbox=(72.0,286.1,540.0,299.8)、ro=8。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'hexacomplexes studied in Ref. 76'，与 b008 拼合为 'Fe(II)-hexacomplexes'，行末 'cor-' 断词；bbox 宽 468.0 pt、ro=9。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'rected CASPT2 (CASPT2/CC)131 values' 与 'Ref. 76'，引文号 131 粘在右括号后，CC 缩写完整；bbox 高 16.3 pt、ro=10。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'the performance of two distinct Hubbard manifolds. In manifold I, Hubbard corrections'，'two' 与 'manifold I' 完整；bbox 宽 468.0 pt、ro=11。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 '([Fe(H2O)6]2+ and [Fe(NH3)6]2+)' 与 'only t2g states'，括号成对、上下标拍平；bbox 高 18.8 pt、ro=12。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 '([Fe(NCH)6]2+, [Fe(PH3)6]2+, [Fe(CO)6]2+, [Fe(CNH)6]2+). While it would be desirable to'，四个配合物式与括号闭合完整，上下标拍平。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'obtain t2g-specific Hubbard parameters for the former two compounds, this proves elusive'，'t2g-specific' 连字符与下标拍平；bbox 高 12.9 pt、ro=14。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'fully occupied in the numerical sense (λ ≥0.997)'，希腊字母 λ 与 '≥' 符号保留、数值 0.997 完整、括号闭合；bbox 高 13.9 pt、ro=15。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'respond non-linearly to perturbations.104' 与 'no U HS / t2g parameters'，引文号 104 粘连；bbox 高 20.4 pt、ro=16。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'could be computed for the HS complexes either. Therefore, all Hubbard corrections to t2g'，句号完整；bbox x1=539.2 略窄、ro=17。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'states utilize the U LS / t2g value. In manifold II, both t2g and eg orbitals are corrected simul-'，行末 'simul-' 断词；bbox 高 17.3 pt、ro=18。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'taneously. When comparing the present work with Ref. 76, it is important to note that'，与 b018 拼合为 'simultaneously'，'Ref. 76' 完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'we use OAO projector functions and self-consistent procedures for geometry relaxations and'，'OAO' 与 'self-consistent' 完整；bbox 宽 468.0 pt、ro=20。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'determination of Hubbard terms. A comprehensive list of all complexes, the Hubbard man-'，行末 'man-' 断词保留；bbox 宽 468.0 pt、ro=21。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'ifolds considered and the corresponding orbital-resolved and shell-averaged U parameters is'，与 b021 拼合为 'manifolds'；bbox 宽 468.0 pt、ro=22。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为整句 'provided in Table 3.'，表号 'Table 3' 逐字保留；bbox=(72.0,644.7,175.1,656.7) 行短符合段末。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'visualized in Figure 6.' 与下一行 'Addition-'，图号 6 保留、行末断词连字符保留；bbox x0=89.6 为段落首行缩进。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'ally, Table 4 lists the mean absolute error (MAE) of the different corrections against the'，与 b024 拼合为 'Additionally'，表号 Table 4 与缩写 MAE 完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p030:b026",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '30'，bbox=(300.1,740.5,311.9,752.5) 位于页底居中页脚位置，是孤立页码。"
+  }
+ ]
+}

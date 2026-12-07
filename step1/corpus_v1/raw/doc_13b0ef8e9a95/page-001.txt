@@ -1,0 +1,84 @@
+A Uniﬁed Approach to Enhanced Sampling
+Michele Invernizzi,1, 2, ∗Pablo M. Piaggi,3 and Michele Parrinello4, 2, †
+1Department of Physics, ETH Zurich, c/o Universit`a della Svizzera italiana,
+Via Giuseppe Buﬃ13, 6900 Lugano, Switzerland
+2Facolt`a di Informatica, Institute of Computational Science,
+National Center for Computational Design and Discovery of Novel Materials (MARVEL),
+Universit`a della Svizzera italiana, Via Giuseppe Buﬃ13, 6900 Lugano, Switzerland
+3Department of Chemistry, Princeton University, Princeton, New Jersey 08540, USA
+4Department of Chemistry and Applied Biosciences,
+ETH Zurich, c/o Universit`a della Svizzera italiana,
+Via Giuseppe Buﬃ13, 6900 Lugano, Switzerland,
+and Italian Institute of Technology, Via Morego 30, 16163 Genova, Italy
+(Dated: August 10, 2020)
+The sampling problem lies at the heart of atomistic simulations and over the years many dif-
+ferent enhanced sampling methods have been suggested towards its solution. These methods are
+often grouped into two broad families. On the one hand methods such as umbrella sampling and
+metadynamics that build a bias potential based on few order parameters or collective variables. On
+the other hand, tempering methods such as replica exchange that combine diﬀerent thermodynamic
+ensembles in one single expanded ensemble.
+We instead adopt a unifying perspective, focusing
+on the target probability distribution sampled by the diﬀerent methods. This allows us to intro-
+duce a new class of collective-variables-based bias potentials that can be used to sample any of the
+expanded ensembles normally sampled via replica exchange. We also provide a practical implemen-
+tation, by properly adapting the iterative scheme of the recently developed on-the-ﬂy probability
+enhanced sampling method [Invernizzi and Parrinello, J. Phys. Chem. Lett. 11.7 (2020)], which
+was originally introduced for metadynamics-like sampling. The resulting method is very general
+and can be used to achieve diﬀerent types of enhanced sampling. It is also reliable and simple to
+use, since it presents only few and robust external parameters and has a straightforward reweighting
+scheme. Furthermore, it can be used with any number of parallel replicas. We show the versatil-
+ity of our approach with applications to multicanonical and multithermal-multibaric simulations,
+thermodynamic integration, umbrella sampling, and combinations thereof.
+I.
+INTRODUCTION
+Sampling is one of the main challenges in atomistic
+simulations. In fact even the most accurate models can-
+not produce high quality results if the phase space is not
+properly sampled. The sampling issue is due to the large
+gap between the physical macroscopic timescales and the
+actual time that can be explored in standard atomistic
+simulations. This results in an ergodicity problem that
+can be encountered in ﬁelds as varied as materials sci-
+ence, chemistry, and biology. One facet of this problem
+is the existence of diﬀerent metastable states separated
+by kinetic bottlenecks, that make the transition from one
+state to another a rare event. Enhanced sampling meth-
+ods are a possible solution to this problem. Instead of
+extracting conﬁgurations from the relevant physical en-
+semble, these methods create an ad hoc modiﬁed ensem-
+ble in which the probability of sampling rare events is
+greatly enhanced. One kind of such target ensembles is
+obtained by combining multiple sub-ensembles that diﬀer
+only for the temperature or some other quantity, a typ-
+ical example being parallel tempering[1]. We shall refer
+to these ensembles as expanded ensembles[2].
+∗michele.invernizzi@phys.chem.ethz.ch
+† parrinello@phys.chem.ethz.ch
+In the present paper we formulate the problem of gen-
+erating such expanded ensembles in a way that allows us
+to use collective-variables-based methods. We ﬁnd that
+the recently developed on-the-ﬂy probability enhanced
+sampling[3] (OPES), can be adapted to the scope and
+provides and eﬃcient implementation. This method was
+introduced as an evolution of metadynamics[4], since it
+can provide the same type of enhanced sampling, but
+presents in most cases a faster convergence and has only
+few and robust adjustable parameters. These properties
+of OPES are retained when it is applied to sample ex-
+panded ensembles. This provides us with a general and
+reliable method, that can be easily applied to sample
+many diﬀerent ensembles.
+We accompany this paper with a number of gen-
+eral considerations (Secs. II and VII), but the reader
+mostly interested in the method itself and its prac-
+tical implementation can go directly to Sec. IV. Sec-
+tion III brieﬂy recalls OPES in its original formula-
+tion for metadynamics-like sampling.
+We also present
+a variety of simulations to show the versatility of
+the new scheme, in particular (Sec. V) multicanon-
+ical, multithermal-multibaric, thermodynamic integra-
+tion, but also (Sec. VI) enhanced sampling based on an
+order parameter, both alone and in combination with the
+previous ensembles.
+arXiv:2007.03055v3  [physics.comp-ph]  7 Aug 2020

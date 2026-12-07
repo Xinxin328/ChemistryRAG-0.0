@@ -1,0 +1,375 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 6,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p006.png",
+  "printed_page": "6",
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 5 DFT model network at top: circular slab snapshots (Cu-ZrOx, Zn5ZrOx, Cu-Zn5ZrOx, Cu2-Zn5ZrOx, Cu5Zn8(110), Cu/ZrO2, m-ZrO2 centre, Cu@ZrOx, ZnZrOx, Cu/Zn4ZrOx, Cu2/Zn5ZrOx) linked by dashed/solid arrows labelled 'ΔE = ...'; legend line on top; caption split across columns.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "28 of 33 segments are Fig. 5 figure text. Ten of them (b003,b005,b006,b008-b011,b013,b015,b030) and b021 contain control chars: Δ stored as <0x04>, minus as <0x02> (e.g. b005 '<0x04>E = <0x02>0.50' = image 'ΔE = −0.50'; b010 'ΔE = −0.04'; b021 'm-ZrO2(−111)'). All excluded as figure_text; the ΔE = −0.50 eV value for Cu2-Zn5ZrOx appears only in the figure, not in prose.",
+   "Body text b001/b002 uses box-drawing glyphs for EPR tensor subscripts: '║' (U+2551) for ∥ and '┴' (U+2534) for ⊥; mapping unambiguous, values g = 2.003, 1.959, 1.977 intact.",
+   "Vacancy charge superscripts are kept: 'VO −-p', 'VO 2−', 'VO −-f' (U+2212), one instance 'VO –-p' with en dash (U+2013); Zr3+, Zr4+, Cu2+, Cu+ charges present.",
+   "b001 merges subheading 'Mechanistic insights into oxygen vacancy formation and dynamics' with its paragraph.",
+   "Fig. 5 caption split: b031 left (caption_candidate), b032 right (body_candidate)."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p006-01.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p006-02.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p006-03.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p006-04.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p006-05.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p006-06.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_f5e538c35463:p006:b032"
+    ],
+    "finding": "b032 ('represent the incorporation of n Zn or Cu atoms ... O vacancies (doted white circles).') is the right-column continuation of the Fig. 5 caption, labelled body_candidate; should be caption joined with b031."
+   },
+   {
+    "kind": "heading_merged_into_body",
+    "segments": [
+     "doc_f5e538c35463:p006:b001"
+    ],
+    "finding": "Subheading 'Mechanistic insights into oxygen vacancy formation and dynamics' merged into the paragraph segment."
+   },
+   {
+    "kind": "unreadable_sign_in_figure_text",
+    "segments": [
+     "doc_f5e538c35463:p006:b005",
+     "doc_f5e538c35463:p006:b010",
+     "doc_f5e538c35463:p006:b021"
+    ],
+    "finding": "Fig. 5 energy labels store Δ as 0x04 and minus as 0x02 ('ΔE = −0.50', 'ΔE = −0.04', '(−111)'); excluded figure text, but any figure-text extraction from this parse would lose these signs."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p006:b029",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 legend line 'nZn incorporated + nOvac / nCu incorporated + nOvac / nCu deposited'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'Zn5ZrOx / Cu-Zn5ZrOx / Cu2-Zn5ZrOx'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'Cu-ZrOx'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'Cu(111)'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b025",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'Cu'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'm-ZrO2(<0x02>111)'. Contains control chars (<0x04> = Δ, <0x02> = minus per image); figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b026",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'Zr'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b030",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '<0x04>E in eV'. Contains control chars (<0x04> = Δ, <0x02> = minus per image); figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '<0x04>E = 1.20 / +5Zn / +nCu'. Contains control chars (<0x04> = Δ, <0x02> = minus per image); figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '+Cu'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '<0x04>E = 2.63'. Contains control chars (<0x04> = Δ, <0x02> = minus per image); figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b027",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'Zn / Zr'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '+Cu / +Cu'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b028",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'Cu'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '<0x04>E = 1.32'. Contains control chars (<0x04> = Δ, <0x02> = minus per image); figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '<0x04>E = <0x02>0.50'. Contains control chars (<0x04> = Δ, <0x02> = minus per image); figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '<0x04>E = <0x02>0.04 / +4Zn'. Contains control chars (<0x04> = Δ, <0x02> = minus per image); figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'm-ZrO2 / Cu@Zn4ZrOx'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '<0x04>E = 1.86 / +Cu'. Contains control chars (<0x04> = Δ, <0x02> = minus per image); figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'Cu/ZrO2'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '<0x04>E = 2.08 / +Cu'. Contains control chars (<0x04> = Δ, <0x02> = minus per image); figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'Cu5Zn8(110)'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '+Cu'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '+Cu'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '<0x04>E = 2.23'. Contains control chars (<0x04> = Δ, <0x02> = minus per image); figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label '<0x04>E = 0.16'. Contains control chars (<0x04> = Δ, <0x02> = minus per image); figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b024",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'ZnZrOx / Cu/Zn4ZrOx / Cu2/Zn5ZrOx'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 5 DFT-network label 'Cu@ZrOx'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b031",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 5 caption first part matches crop: 'relative potential energy, ΔE with respect to Cu and Zn bulk energies and m-ZrO2 surface', 'light blue, gray, and purple'; Δ is a proper U+0394. Continues in b032."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Left column paragraph matches crop: '5 Zn atoms', '5 oxygen vacancies', 'Cu5Zn8 (110) surface', '3 or 4 atoms', 'over 150 structures', 'Supplementary Fig. 17-21', 'Cu2-Zn5ZrOx'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "ligature_or_spacing",
+    "glyph_map:║=∥,┴=⊥"
+   ],
+   "table_ref": null,
+   "basis": "Subheading + paragraph match crop: 'g = 2.003', 'g∥ = 1.959, g⊥ = 1.977' (as ║/┴), 'VO−-p' minus kept (U+2212), 'Zr3+'; justified line split one word per line but complete."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b032",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 5 caption continuation matches crop: 'n Zn or Cu atoms (blue and light pink...)', 'Zn5Cu2 pattern found in Cu2-Zn5ZrOx and Cu5Zn8(110)', colour code list; mislabelled body_candidate."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p006:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened",
+    "glyph_map:║=∥",
+    "glyph_map:–=−"
+   ],
+   "table_ref": null,
+   "basis": "Right column matches crops: 'Zr3+ is reoxidized to Zr4+', 'VO 2−', 'VO −-f', 'Cu2+', 'EPR-silent Cu+', 'g = 2', 'Pd-In2O3-ZrO2'; all charge signs present (one 'VO –-p' as en dash)."
+  }
+ ]
+}

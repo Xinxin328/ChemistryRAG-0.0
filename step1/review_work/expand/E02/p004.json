@@ -1,0 +1,78 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "Fig. 3 图注占 y 330.4—439.9 的横贯带：b003 为左半（x 39.7—294.9）、b004 为右半（x 306.1—561.3）；正文 b000 占左栏 x 39.7—294.9、y 465.8—742.7，b001/b002 占右栏 x 306.1—561.4、y 466.6—742.7。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Fig. 3 图注被分栏拆成 b003（左栏，句末悬于 \"d Reduced\"）与 b004（右栏，续 \"χ2 to experimental SAXS intensities...\"）。",
+   "b000 末句 \"...while the interactions with the\" 由右栏 b001 开头 \"central region seem to be overestimated...\" 续接。",
+   "b002 末句 \"We therefore\" 悬置，续到下一页。",
+   "b004 末尾的 \"Source data are provided as a Source Data file.\" 是数据可用性语句，被并入图注块。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {
+    "kind": "data",
+    "pointer": "Source Data file",
+    "segment_id": "doc_0b7f41f5a422:p004:b004"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p004:b003",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "Fig. 3 图注左半逐字完整：\"Fig. 3 | Agreement between simulations and SAXS data for multidomain proteins.\"；参数与数值可读：\"λPW = 1.10\"、\"λPP = 0.88\"、\"Atsas AUTORG\"、\"9999 resamples\"、\"Pearson correlation coefficients (rP)\"；\"pro- / teins\"、\"stan- / dard\" 行末连字符保留，Rg/rP 下标压平。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "左栏正文完整，句首 \"conditions based on PRE data33.\" 承接上一页；参数与数值逐字可读：\"λPP = 0.88\"、\"λPW = 1.10\"、\"residue 16/142/86\"、\"χ2r\"、\"Fig. 5a\"、\"Fig. 5b-c\"；行末连字符 \"simu- / lations\"、\"unmo- / dified\" 保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p004:b004",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "Fig. 3 图注右半（面板 d、e 说明）完整，终结于数据可用性句 \"Source data are provided as a Source Data file.\"；数值可读：\"λPW = 1.10\"、\"λPP = 0.88\"、\"all 15 proteins\"、\"χ2r\"；\"protein- / water\" 行末连字符保留，引文号 \"Thomasen et al.7\" 可对应。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "右栏正文完整，承接 b000；数值逐个可读：\"unmodified force field (1 ns)\"、\"λPW = 1.10 (8 ns)\"、\"λPP = 0.88 (9 ns)\"、\"τc\"（希腊字母保留）、\"λPW = 1.10\"；\"rota- / tional\"、\"protein- / water\" 行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p004:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "右栏末段完整并含小标题 \"Rescaling protein-water interactions for backbone beads only\"；句子 \"...retaining the interactions of the amino acid side chains as originally parameterized. We therefore\" 与 bbox 一致地止于栏底；\"sequence- / specific\" 行末连字符保留。"
+  }
+ ]
+}

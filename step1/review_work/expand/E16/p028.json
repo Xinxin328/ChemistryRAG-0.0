@@ -1,0 +1,331 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 28,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p028.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 28,
+  "layout": "single_column",
+  "visual_anchor": "b000 的 bbox=(72.0,72.8,540.0,128.1) 高 55.3 pt，是占四行的表题块；b001-b006 的 bbox 为 x≈112.7-494.9、y=146.6-267.5 的六条横向长带（每条高约 15 pt，行间距 19-20 pt），是表 2 的表头与五行数据，每行合并成一个块；b007 起 bbox 回到 x=72.0-540.0 的单栏正文；b025 位于页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "表 2 在本页顶部：表头 b001 + 五行 b002-b006，每行数据被合并成单个 segment，单元格之间只靠 ' / ' 分隔。",
+   "tables.jsonl 中该文档共 7 条记录，没有 pdf_page=28 的条目，表 2 完全没有行列结构数据，故整表 hold。",
+   "b004/b005/b006 行末的 '5.42118'、'2.16118'、'0.95130' 是数值与上标引文号粘连（5.421+18、2.161+18、0.951+30），无法从文本层拆开。",
+   "表题与正文中的 dS−S、Eg、U1、U2、FeS2 下标均拍平为平排字符。",
+   "页底孤立页码 28（b025）。"
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 2",
+    "segments": [
+     "doc_7ed5f0ce8489:p028:b001",
+     "doc_7ed5f0ce8489:p028:b002",
+     "doc_7ed5f0ce8489:p028:b003",
+     "doc_7ed5f0ce8489:p028:b004",
+     "doc_7ed5f0ce8489:p028:b005",
+     "doc_7ed5f0ce8489:p028:b006"
+    ],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "tables.jsonl 无本页条目，行列与单元格归属无从校验；每行数据合并成单块，表头 7 段、数据行 8 段，列对齐只能凭 ' / ' 猜测。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "missing_table_structure",
+    "segments": [
+     "doc_7ed5f0ce8489:p028:b001",
+     "doc_7ed5f0ce8489:p028:b002",
+     "doc_7ed5f0ce8489:p028:b003",
+     "doc_7ed5f0ce8489:p028:b004",
+     "doc_7ed5f0ce8489:p028:b005",
+     "doc_7ed5f0ce8489:p028:b006"
+    ],
+    "finding": "表 2 的六行全部按 body_candidate/fragmented_formula_table_or_figure 混在正文流里，tables.jsonl 未收录，需要补表格结构后才能入库。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b000",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 以 'Table 2:' 起头，逐字含 'dS−S'、'Eg'、'U1 and U2'、'PBE+U+V'、'inter-site'；下标全部拍平，编号与单位无丢失；bbox=(72.0,72.8,540.0,128.1) 横跨整栏宽、ro=0，位于表上方。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b001",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 2",
+   "basis": "text 为表头 'PBE / +U / +U +V / +U emp / +Utg + Ueg / +Utg / Expt.'，只有 7 段而数据行有 8 段；tables.jsonl 无本页条目，无法确认列数与前导空列。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b002",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 2",
+   "basis": "text 为 'U1 (eV) / — / 6.47 / 6.73 / 1.50 / 3.29 / 3.01 / —'，整行合并为一个块，8 段与表头 7 段不对齐；tables.jsonl 无本页条目。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b003",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [],
+   "table_ref": "Table 2",
+   "basis": "text 为 'U2 or V (eV) / — / — / 0.62 / — / 2.16 / — / —'，含多处破折号占位，行内单元格边界仅由 ' / ' 表示；无 tables.jsonl 结构可核对。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b004",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": "Table 2",
+   "basis": "text 为 'a (˚A) / 5.41 / 5.63 / 5.51 / 5.43 / 5.46 / 5.44 / 5.42118'，末格数值与上标引文号粘成 '5.42118'，无法判断是 5.421 还是 5.42 加 118；Å 拆成 '˚A'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b005",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "superscript_citation_merged",
+    "angstrom_glyph_split"
+   ],
+   "table_ref": "Table 2",
+   "basis": "text 为 'dS−S (˚A) / 2.20 / 2.10 / 2.12 / 2.16 / 2.13 / 2.14 / 2.16118'，末格同样数值与引文号粘连，Å 拆成 '˚A'，行内列界无法确认。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b006",
+   "decision": "hold",
+   "content_kind": "table_content",
+   "defects": [
+    "table_incomplete",
+    "table_structure_broken"
+   ],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": "Table 2",
+   "basis": "text 为 'Eg (eV) / 0.41 / 2.63 / 2.06 / 1.00 / 1.70 / 1.45 / 0.95130'，末格 '0.95130' 数值与引文号粘连不可拆；tables.jsonl 无本页条目。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'still surpasses that of shell-averaged PBE+U, where the lattice parameter deviates by 4%.'，百分数 4% 与句号完整；bbox 宽 468.0 pt、ro=7。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'band gap amounting to 177%'，数值与百分号齐全；bbox 宽 468.1 pt、ro=8。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'mitigated to 53% when switching to Utg'，53% 保留、Utg 下标拍平；bbox 高 13.5 pt、ro=9。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'DFT+U +V approach yields noticeable improvements compared to the traditional +U ap-'，行末 'ap-' 断词保留，下块接 'proach'；bbox 宽 468.0 pt、ro=10。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'proach; however, it appears that the inter-site V term lacks the strength to fully restore'，与 b010 拼合完整；bbox 宽 468.0 pt、ro=11。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'the hybridization between Fe and S that is suppressed by the shell-averaged on-site term.'，化学符号 Fe、S 与句号齐全；bbox 宽 468.0 pt、ro=12。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'Therefore, the estimation of the lattice parameters and the band gap still remains notably'，句块完整；bbox 宽 468.1 pt、ro=13。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为整句 'worse than for the orbital-resolved PBE+U approach.'，bbox=(72.0,461.6,348.5,473.5) 行短符合段末，ro=14。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'These results underscore the critical importance of the choice of the Hubbard manifold in'，bbox=(89.6,485.5,540.0,497.4) 的 x0 缩进说明是新段落首行；ro=15。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'FeS2 polymorph pyrite. Under the shell-averaged approxima-'，FeS2 下标拍平，行末 'approxima-' 断词保留；bbox 高 13.7 pt、ro=16。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'tion, the ground-state properties are extremely sensitive to the numerical value of U. This'，与 b016 的 'approxima-' 拼合为 'approximation'；bbox 宽 468.0 pt、ro=17。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 以 'More-' 结尾、前句 'the hybridized eg part of the d shell.' 完整，行末断词连字符保留；bbox 高 13.8 pt、ro=18。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'over, the shell-averaged Hubbard parameter derived from LR-cDFT lacks full screening, as'，与 b018 拼合为 'Moreover'；bbox 宽 468.0 pt、ro=19。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 含 'the intra-shell screening channel (tg ↔eg) is deactivated during the concurrent perturbation'，双向箭头 '↔' 保留、括号闭合；bbox 高 13.7 pt、ro=20。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'of both manifolds. On the other hand, the orbital-resolved approach accounts for intra-shell'，句读完整；bbox 宽 468.1 pt、ro=21。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "text 为 'screening during perturbative calculations, resulting in significantly smaller Hubbard param-'，行末 'param-' 断词保留；bbox 宽 468.1 pt、ro=22。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "text 含 'eters. We have shown that correcting the localized Fe-tg manifold alone suffices to obtain'，与 b022 拼合为 'parameters'，Fe-tg 连字符与下标拍平情况已登记；bbox 高 13.8 pt、ro=23。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 为 'structural properties in very good agreement with experimental data, all without requiring'，句子未完但行完整、无截断；bbox 高 11.9 pt、ro=24。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p028:b025",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 仅 '28'，bbox=(300.1,740.5,311.9,752.5) 位于页底居中页脚位置，是孤立页码。"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+Supplementary Figure 3: Phase Transition Process
+0
+10
+20
+30
+40
+g(r)
+bcc bulk phase from MGP MD
+perfect bcc bulk reference
+0
+2
+4
+6
+8
+10
+Pair separation distance (A)
+0
+1
+2
+3
+4
+g(r)
+MGP LAMMPS MD
+Ab initio MD
+FIG. 3: Radial distribution function (RDF) of 3D slab and liquid
+The radial distribution function (RDF) of the slab conﬁguration from 200K MD simu-
+lation is shown in Fig.3 (top), corresponding to the conﬁguration at 2ns in Fig.4(a) of the
+main text. The black dash line is the RDF of the perfect bcc lattice of tin [14]. As shown
+in Fig.4(a)-2ns, besides the orange atoms which are identiﬁed as bcc sites by the common
+neighbor analysis, the atoms near the surfaces and grain boundaries are not recognized as
+any known crystal lattice sites. Therefore, the RDF of this conﬁguration does not match
+with the bcc phase perfectly.
+The radial distribution function of 600 ps frame (the liquid phase conﬁguration) in the
+melting process simulation is shown in Fig.3 (bottom), which shows a peak at ∼3.1 ˚A and
+a tail that converges to a uniform density. To validate this liquid phase, we run an ab-initio
+molecular dynamics simulation of a small system (64 atoms) in the liquid phase for 10 ps,
+11

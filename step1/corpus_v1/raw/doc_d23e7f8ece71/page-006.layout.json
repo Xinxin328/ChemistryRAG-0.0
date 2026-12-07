@@ -1,0 +1,2765 @@
+{
+  "width": 607.4080200195312,
+  "height": 800.9010009765625,
+  "blocks": [
+    {
+      "source_block_index": 0,
+      "bbox": [
+        51.47710037231445,
+        624.156005859375,
+        291.4801330566406,
+        755.1940307617188
+      ],
+      "lines": [
+        {
+          "bbox": [
+            51.47710037231445,
+            624.156005859375,
+            291.43310546875,
+            634.156005859375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "predicted and experimentally measured shifts for this set. We",
+              "bbox": [
+                51.47710037231445,
+                624.156005859375,
+                291.43310546875,
+                634.156005859375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                630.93603515625
+              ]
+            }
+          ],
+          "text": "predicted and experimentally measured shifts for this set. We"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            635.1539916992188,
+            291.4671325683594,
+            645.1539916992188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "obtain a RMSE of 0.47 ppm, compared to 0.35 ppm using",
+              "bbox": [
+                51.47710037231445,
+                635.1539916992188,
+                291.4671325683594,
+                645.1539916992188
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                641.9340209960938
+              ]
+            }
+          ],
+          "text": "obtain a RMSE of 0.47 ppm, compared to 0.35 ppm using"
+        },
+        {
+          "bbox": [
+            51.47711944580078,
+            646.1519775390625,
+            291.4801330566406,
+            656.1519775390625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "DFT. For reference, the RMSE obtained on the experimental",
+              "bbox": [
+                51.47711944580078,
+                646.1519775390625,
+                291.4801330566406,
+                656.1519775390625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47711944580078,
+                652.9320068359375
+              ]
+            }
+          ],
+          "text": "DFT. For reference, the RMSE obtained on the experimental"
+        },
+        {
+          "bbox": [
+            51.47711944580078,
+            657.1510009765625,
+            291.4721374511719,
+            667.1510009765625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "benchmark set for ShiftML1 (containing the six first molecular",
+              "bbox": [
+                51.47711944580078,
+                657.1510009765625,
+                291.4721374511719,
+                667.1510009765625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47711944580078,
+                663.9310302734375
+              ]
+            }
+          ],
+          "text": "benchmark set for ShiftML1 (containing the six first molecular"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            668.1489868164062,
+            291.4551086425781,
+            678.1489868164062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "solids mentioned previously) is 0.41 ppm for ShiftML2,",
+              "bbox": [
+                51.47710037231445,
+                668.1489868164062,
+                291.4551086425781,
+                678.1489868164062
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                674.9290161132812
+              ]
+            }
+          ],
+          "text": "solids mentioned previously) is 0.41 ppm for ShiftML2,"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            679.2039794921875,
+            291.4681396484375,
+            689.2039794921875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "compared to 0.39 ppm for ShiftML1 and 0.36 for DFT. This",
+              "bbox": [
+                51.47710037231445,
+                679.2039794921875,
+                291.4681396484375,
+                689.2039794921875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                685.9840087890625
+              ]
+            }
+          ],
+          "text": "compared to 0.39 ppm for ShiftML1 and 0.36 for DFT. This"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            690.2020263671875,
+            291.44012451171875,
+            700.2020263671875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "further highlights that the accuracy of ShiftML1 for relaxed",
+              "bbox": [
+                51.47710037231445,
+                690.2020263671875,
+                291.44012451171875,
+                700.2020263671875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                696.9820556640625
+              ]
+            }
+          ],
+          "text": "further highlights that the accuracy of ShiftML1 for relaxed"
+        },
+        {
+          "bbox": [
+            51.47711944580078,
+            701.2009887695312,
+            291.4711608886719,
+            711.2009887695312
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structures has been retained by ShiftML2, while extending the",
+              "bbox": [
+                51.47711944580078,
+                701.2009887695312,
+                291.4711608886719,
+                711.2009887695312
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47711944580078,
+                707.9810180664062
+              ]
+            }
+          ],
+          "text": "structures has been retained by ShiftML2, while extending the"
+        },
+        {
+          "bbox": [
+            51.47711944580078,
+            712.198974609375,
+            291.4681701660156,
+            722.198974609375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "capabilities of the model to predict shifts for more chemically",
+              "bbox": [
+                51.47711944580078,
+                712.198974609375,
+                291.4681701660156,
+                722.198974609375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47711944580078,
+                718.97900390625
+              ]
+            }
+          ],
+          "text": "capabilities of the model to predict shifts for more chemically"
+        },
+        {
+          "bbox": [
+            51.47711944580078,
+            723.197021484375,
+            291.45611572265625,
+            733.197021484375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "and structurally diverse structures. Notably, within the limits of",
+              "bbox": [
+                51.47711944580078,
+                723.197021484375,
+                291.45611572265625,
+                733.197021484375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47711944580078,
+                729.97705078125
+              ]
+            }
+          ],
+          "text": "and structurally diverse structures. Notably, within the limits of"
+        },
+        {
+          "bbox": [
+            51.47711944580078,
+            734.196044921875,
+            291.4771423339844,
+            744.196044921875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the small experimental set used here, the accuracy against",
+              "bbox": [
+                51.47711944580078,
+                734.196044921875,
+                291.4771423339844,
+                744.196044921875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47711944580078,
+                740.97607421875
+              ]
+            }
+          ],
+          "text": "the small experimental set used here, the accuracy against"
+        },
+        {
+          "bbox": [
+            51.47713851928711,
+            745.1940307617188,
+            291.46014404296875,
+            755.1940307617188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "experimental shifts is found to decrease when including",
+              "bbox": [
+                51.47713851928711,
+                745.1940307617188,
+                291.46014404296875,
+                755.1940307617188
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.47713851928711,
+                751.9740600585938
+              ]
+            }
+          ],
+          "text": "experimental shifts is found to decrease when including"
+        }
+      ],
+      "raw_text": "predicted and experimentally measured shifts for this set. We\nobtain a RMSE of 0.47 ppm, compared to 0.35 ppm using\nDFT. For reference, the RMSE obtained on the experimental\nbenchmark set for ShiftML1 (containing the six first molecular\nsolids mentioned previously) is 0.41 ppm for ShiftML2,\ncompared to 0.39 ppm for ShiftML1 and 0.36 for DFT. This\nfurther highlights that the accuracy of ShiftML1 for relaxed\nstructures has been retained by ShiftML2, while extending the\ncapabilities of the model to predict shifts for more chemically\nand structurally diverse structures. Notably, within the limits of\nthe small experimental set used here, the accuracy against\nexperimental shifts is found to decrease when including"
+    },
+    {
+      "source_block_index": 1,
+      "bbox": [
+        315.4371032714844,
+        479.0800476074219,
+        555.4830932617188,
+        755.1948852539062
+      ],
+      "lines": [
+        {
+          "bbox": [
+            315.4371337890625,
+            479.0800476074219,
+            555.4711303710938,
+            489.0800476074219
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structures containing F, Cl, P, or K atoms, while DFT",
+              "bbox": [
+                315.4371337890625,
+                479.0800476074219,
+                555.4711303710938,
+                489.0800476074219
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4371337890625,
+                485.86004638671875
+              ]
+            }
+          ],
+          "text": "structures containing F, Cl, P, or K atoms, while DFT"
+        },
+        {
+          "bbox": [
+            315.4371643066406,
+            490.1350402832031,
+            555.4451293945312,
+            500.1350402832031
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "remained at the same level of accuracy. Because no such",
+              "bbox": [
+                315.4371643066406,
+                490.1350402832031,
+                555.4451293945312,
+                500.1350402832031
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4371643066406,
+                496.9150390625
+              ]
+            }
+          ],
+          "text": "remained at the same level of accuracy. Because no such"
+        },
+        {
+          "bbox": [
+            315.4371337890625,
+            501.1900329589844,
+            555.443115234375,
+            511.1900329589844
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "deterioration is observed for the structures in the test set (see",
+              "bbox": [
+                315.4371337890625,
+                501.1900329589844,
+                555.443115234375,
+                511.1900329589844
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4371337890625,
+                507.97003173828125
+              ]
+            }
+          ],
+          "text": "deterioration is observed for the structures in the test set (see"
+        },
+        {
+          "bbox": [
+            315.4371337890625,
+            512.2449951171875,
+            555.4830932617188,
+            522.2449951171875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Figure 2",
+              "bbox": [
+                315.4371337890625,
+                512.2449951171875,
+                347.7501525878906,
+                522.2449951171875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4371337890625,
+                519.0250244140625
+              ]
+            },
+            {
+              "text": "C), we attribute this to the chemical environments in",
+              "bbox": [
+                347.7501220703125,
+                512.2449951171875,
+                555.4830932617188,
+                522.2449951171875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                347.7501220703125,
+                519.0250244140625
+              ]
+            }
+          ],
+          "text": "Figure 2C), we attribute this to the chemical environments in"
+        },
+        {
+          "bbox": [
+            315.4371337890625,
+            523.300048828125,
+            555.4310913085938,
+            533.300048828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "the experimental set, which are not well represented in the",
+              "bbox": [
+                315.4371337890625,
+                523.300048828125,
+                555.4310913085938,
+                533.300048828125
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4371337890625,
+                530.080078125
+              ]
+            }
+          ],
+          "text": "the experimental set, which are not well represented in the"
+        },
+        {
+          "bbox": [
+            315.4371337890625,
+            534.3550415039062,
+            366.2191467285156,
+            544.3550415039062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "training data.",
+              "bbox": [
+                315.4371337890625,
+                534.3550415039062,
+                366.2191467285156,
+                544.3550415039062
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4371337890625,
+                541.1350708007812
+              ]
+            }
+          ],
+          "text": "training data."
+        },
+        {
+          "bbox": [
+            324.45111083984375,
+            545.35400390625,
+            555.47607421875,
+            555.35400390625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Computing DFT chemical shifts for the 13 structures",
+              "bbox": [
+                324.45111083984375,
+                545.35400390625,
+                555.47607421875,
+                555.35400390625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                324.45111083984375,
+                552.134033203125
+              ]
+            }
+          ],
+          "text": "Computing DFT chemical shifts for the 13 structures"
+        },
+        {
+          "bbox": [
+            315.4371032714844,
+            556.4090576171875,
+            555.4720458984375,
+            566.4090576171875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "required over 56 CPU days, while ShiftML2 required less than",
+              "bbox": [
+                315.4371032714844,
+                556.4090576171875,
+                555.4720458984375,
+                566.4090576171875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4371032714844,
+                563.1890869140625
+              ]
+            }
+          ],
+          "text": "required over 56 CPU days, while ShiftML2 required less than"
+        },
+        {
+          "bbox": [
+            315.4371032714844,
+            567.4640502929688,
+            555.4310913085938,
+            577.4640502929688
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "20 CPU minutes to predict the shifts of all atoms in the",
+              "bbox": [
+                315.4371032714844,
+                567.4640502929688,
+                555.4310913085938,
+                577.4640502929688
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4371032714844,
+                574.2440795898438
+              ]
+            }
+          ],
+          "text": "20 CPU minutes to predict the shifts of all atoms in the"
+        },
+        {
+          "bbox": [
+            315.4371337890625,
+            576.8434448242188,
+            555.4429931640625,
+            588.51904296875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "structures considered. If only",
+              "bbox": [
+                315.4371337890625,
+                578.51904296875,
+                428.8080749511719,
+                588.51904296875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4371337890625,
+                585.299072265625
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                428.8080749511719,
+                576.8434448242188,
+                432.22698974609375,
+                587.4564208984375
+              ],
+              "size": 6.699900150299072,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                428.8080749511719,
+                585.299072265625
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                432.22698974609375,
+                576.8434448242188,
+                435.4161376953125,
+                583.5433349609375
+              ],
+              "size": 6.699900150299072,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                432.22698974609375,
+                581.385986328125
+              ]
+            },
+            {
+              "text": "H chemical shifts are required,",
+              "bbox": [
+                435.4010009765625,
+                578.5179443359375,
+                555.4429931640625,
+                588.5179443359375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                435.4010009765625,
+                585.2979736328125
+              ]
+            }
+          ],
+          "text": "structures considered. If only 1H chemical shifts are required,"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            589.5729370117188,
+            555.4620361328125,
+            599.5729370117188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "this time is reduced to less than four CPU minutes, which",
+              "bbox": [
+                315.44000244140625,
+                589.5729370117188,
+                555.4620361328125,
+                599.5729370117188
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                596.3529663085938
+              ]
+            }
+          ],
+          "text": "this time is reduced to less than four CPU minutes, which"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            600.5709228515625,
+            555.4550170898438,
+            610.5709228515625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "corresponds to a more than 24,000-fold speedup compared to",
+              "bbox": [
+                315.44000244140625,
+                600.5709228515625,
+                555.4550170898438,
+                610.5709228515625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                607.3509521484375
+              ]
+            }
+          ],
+          "text": "corresponds to a more than 24,000-fold speedup compared to"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            611.6259155273438,
+            407.8290100097656,
+            621.6259155273438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "DFT shift computation.",
+              "bbox": [
+                315.44000244140625,
+                611.6259155273438,
+                407.8290100097656,
+                621.6259155273438
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                618.4059448242188
+              ]
+            }
+          ],
+          "text": "DFT shift computation."
+        },
+        {
+          "bbox": [
+            324.4540100097656,
+            622.6809692382812,
+            555.4530029296875,
+            632.6809692382812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "The ability to determine the correct structure from among a",
+              "bbox": [
+                324.4540100097656,
+                622.6809692382812,
+                555.4530029296875,
+                632.6809692382812
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                324.4540100097656,
+                629.4609985351562
+              ]
+            }
+          ],
+          "text": "The ability to determine the correct structure from among a"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            633.7359619140625,
+            555.4429931640625,
+            643.7359619140625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "set of candidates based on comparison between experimental",
+              "bbox": [
+                315.44000244140625,
+                633.7359619140625,
+                555.4429931640625,
+                643.7359619140625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                640.5159912109375
+              ]
+            }
+          ],
+          "text": "set of candidates based on comparison between experimental"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            644.7339477539062,
+            555.4310302734375,
+            654.7339477539062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "and computed shifts is key to NMR crystallography.",
+              "bbox": [
+                315.44000244140625,
+                644.7339477539062,
+                526.6749877929688,
+                654.7339477539062
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                651.5139770507812
+              ]
+            },
+            {
+              "text": " Figure",
+              "bbox": [
+                526.6749877929688,
+                644.7339477539062,
+                555.4310302734375,
+                654.7339477539062
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                526.6749877929688,
+                651.5139770507812
+              ]
+            }
+          ],
+          "text": "and computed shifts is key to NMR crystallography. Figure"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            655.0689697265625,
+            555.43896484375,
+            665.7889404296875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "5",
+              "bbox": [
+                315.44000244140625,
+                655.7889404296875,
+                320.20001220703125,
+                665.7889404296875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                662.5689697265625
+              ]
+            },
+            {
+              "text": "B",
+              "bbox": [
+                320.1999816894531,
+                655.7889404296875,
+                325.92999267578125,
+                665.7889404296875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                320.1999816894531,
+                662.5689697265625
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                325.92999267578125,
+                655.0689697265625,
+                332.7799987792969,
+                665.0689697265625
+              ],
+              "size": 10.0,
+              "font": "STIXGeneral-Regular",
+              "flags": 4,
+              "origin": [
+                325.92999267578125,
+                662.5689697265625
+              ]
+            },
+            {
+              "text": "D shows the RMSE between experimental and predicted",
+              "bbox": [
+                332.7799987792969,
+                655.7889404296875,
+                555.43896484375,
+                665.7889404296875
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                332.7799987792969,
+                662.5689697265625
+              ]
+            }
+          ],
+          "text": "5B−D shows the RMSE between experimental and predicted"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            665.3974609375,
+            555.447998046875,
+            677.0149536132812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "1",
+              "bbox": [
+                315.4389953613281,
+                665.3974609375,
+                318.6281433105469,
+                672.0973510742188
+              ],
+              "size": 6.699900150299072,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4389953613281,
+                669.9400024414062
+              ]
+            },
+            {
+              "text": "H shifts for different sets of candidate structures for cocaine,",
+              "bbox": [
+                318.6709899902344,
+                667.0149536132812,
+                555.447998046875,
+                677.0149536132812
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                318.6709899902344,
+                673.7949829101562
+              ]
+            }
+          ],
+          "text": "1H shifts for different sets of candidate structures for cocaine,"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            678.9199829101562,
+            555.4740600585938,
+            688.9199829101562
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "form 4 of AZD8329, and AZD5718. The correct candidates",
+              "bbox": [
+                315.44000244140625,
+                678.9199829101562,
+                555.4740600585938,
+                688.9199829101562
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                685.7000122070312
+              ]
+            }
+          ],
+          "text": "form 4 of AZD8329, and AZD5718. The correct candidates"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            689.9749755859375,
+            555.45703125,
+            699.9749755859375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "systematically yielded a chemical shift RMSE below 0.6 ppm",
+              "bbox": [
+                315.44000244140625,
+                689.9749755859375,
+                555.45703125,
+                699.9749755859375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                696.7550048828125
+              ]
+            }
+          ],
+          "text": "systematically yielded a chemical shift RMSE below 0.6 ppm"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            701.0299682617188,
+            555.4750366210938,
+            711.0299682617188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "and corresponded to the lowest RMSE among the sets of",
+              "bbox": [
+                315.44000244140625,
+                701.0299682617188,
+                555.4750366210938,
+                711.0299682617188
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                707.8099975585938
+              ]
+            }
+          ],
+          "text": "and corresponded to the lowest RMSE among the sets of"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            712.0279541015625,
+            555.4330444335938,
+            722.0279541015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "candidates for form 4 of AZD8329 and AZD5718 and to the",
+              "bbox": [
+                315.44000244140625,
+                712.0279541015625,
+                555.4330444335938,
+                722.0279541015625
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                718.8079833984375
+              ]
+            }
+          ],
+          "text": "candidates for form 4 of AZD8329 and AZD5718 and to the"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            723.0829467773438,
+            446.14501953125,
+            733.0829467773438
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "second lowest RMSE for cocaine.",
+              "bbox": [
+                315.44000244140625,
+                723.0829467773438,
+                446.14501953125,
+                733.0829467773438
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.44000244140625,
+                729.8629760742188
+              ]
+            }
+          ],
+          "text": "second lowest RMSE for cocaine."
+        },
+        {
+          "bbox": [
+            325.4740295410156,
+            733.41796875,
+            517.7410278320312,
+            744.137939453125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Models for Other Nuclei.",
+              "bbox": [
+                325.4740295410156,
+                733.41796875,
+                447.677001953125,
+                743.41796875
+              ],
+              "size": 10.0,
+              "font": "MyriadPro-Semibold",
+              "flags": 20,
+              "origin": [
+                325.4740295410156,
+                740.91796875
+              ]
+            },
+            {
+              "text": " In addition to",
+              "bbox": [
+                447.677001953125,
+                734.137939453125,
+                517.7410278320312,
+                744.137939453125
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                447.677001953125,
+                740.91796875
+              ]
+            }
+          ],
+          "text": "Models for Other Nuclei. In addition to"
+        },
+        {
+          "bbox": [
+            524.6929931640625,
+            732.465576171875,
+            555.4520263671875,
+            744.139892578125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "1",
+              "bbox": [
+                524.6929931640625,
+                732.465576171875,
+                527.8821411132812,
+                739.1654663085938
+              ],
+              "size": 6.699900150299072,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                524.6929931640625,
+                737.0081176757812
+              ]
+            },
+            {
+              "text": "H, we",
+              "bbox": [
+                528.0380249023438,
+                734.139892578125,
+                555.4520263671875,
+                744.139892578125
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                528.0380249023438,
+                740.919921875
+              ]
+            }
+          ],
+          "text": "1H, we"
+        },
+        {
+          "bbox": [
+            315.4410400390625,
+            745.1948852539062,
+            555.4340209960938,
+            755.1948852539062
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "constructed models for all the other nuclei present in the",
+              "bbox": [
+                315.4410400390625,
+                745.1948852539062,
+                555.4340209960938,
+                755.1948852539062
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                315.4410400390625,
+                751.9749145507812
+              ]
+            }
+          ],
+          "text": "constructed models for all the other nuclei present in the"
+        }
+      ],
+      "raw_text": "structures containing F, Cl, P, or K atoms, while DFT\nremained at the same level of accuracy. Because no such\ndeterioration is observed for the structures in the test set (see\nFigure 2C), we attribute this to the chemical environments in\nthe experimental set, which are not well represented in the\ntraining data.\nComputing DFT chemical shifts for the 13 structures\nrequired over 56 CPU days, while ShiftML2 required less than\n20 CPU minutes to predict the shifts of all atoms in the\nstructures considered. If only 1H chemical shifts are required,\nthis time is reduced to less than four CPU minutes, which\ncorresponds to a more than 24,000-fold speedup compared to\nDFT shift computation.\nThe ability to determine the correct structure from among a\nset of candidates based on comparison between experimental\nand computed shifts is key to NMR crystallography. Figure\n5B−D shows the RMSE between experimental and predicted\n1H shifts for different sets of candidate structures for cocaine,\nform 4 of AZD8329, and AZD5718. The correct candidates\nsystematically yielded a chemical shift RMSE below 0.6 ppm\nand corresponded to the lowest RMSE among the sets of\ncandidates for form 4 of AZD8329 and AZD5718 and to the\nsecond lowest RMSE for cocaine.\nModels for Other Nuclei. In addition to\n1H, we\nconstructed models for all the other nuclei present in the"
+    },
+    {
+      "source_block_index": 2,
+      "bbox": [
+        51.47710037231445,
+        436.75579833984375,
+        555.4654541015625,
+        467.2694091796875
+      ],
+      "lines": [
+        {
+          "bbox": [
+            51.47710037231445,
+            436.75579833984375,
+            555.4537963867188,
+            447.25701904296875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Figure 3.",
+              "bbox": [
+                51.47710037231445,
+                438.25701904296875,
+                83.75830078125,
+                447.25701904296875
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Smbd",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                444.3590087890625
+              ]
+            },
+            {
+              "text": " Comparison of DFT-computed",
+              "bbox": [
+                83.75830078125,
+                438.25701904296875,
+                194.65179443359375,
+                447.25701904296875
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                83.75830078125,
+                444.3590087890625
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                194.65179443359375,
+                436.75579833984375,
+                197.17799377441406,
+                446.30059814453125
+              ],
+              "size": 6.029799938201904,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                194.65179443359375,
+                444.3590087890625
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                197.17799377441406,
+                436.75579833984375,
+                200.0481719970703,
+                442.78558349609375
+              ],
+              "size": 6.029799938201904,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                197.17799377441406,
+                440.843994140625
+              ]
+            },
+            {
+              "text": "H shieldings and predictions using ShiftML1 (A, C, E) or ShiftML2 (B, D, F) on (A, B) the ShiftML1",
+              "bbox": [
+                200.06900024414062,
+                438.25701904296875,
+                555.4537963867188,
+                447.25701904296875
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                200.06900024414062,
+                444.3590087890625
+              ]
+            }
+          ],
+          "text": "Figure 3. Comparison of DFT-computed 1H shieldings and predictions using ShiftML1 (A, C, E) or ShiftML2 (B, D, F) on (A, B) the ShiftML1"
+        },
+        {
+          "bbox": [
+            51.477203369140625,
+            448.2911071777344,
+            555.4654541015625,
+            457.2911071777344
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "test set, (C, D) relaxed structures containing only H, C, N, O, and S in the ShiftML2 test set, and (E, F) MD structures containing only H, C, N, O,",
+              "bbox": [
+                51.477203369140625,
+                448.2911071777344,
+                555.4654541015625,
+                457.2911071777344
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.477203369140625,
+                454.3930969238281
+              ]
+            }
+          ],
+          "text": "test set, (C, D) relaxed structures containing only H, C, N, O, and S in the ShiftML2 test set, and (E, F) MD structures containing only H, C, N, O,"
+        },
+        {
+          "bbox": [
+            51.477203369140625,
+            458.2694091796875,
+            292.88330078125,
+            467.2694091796875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "and S in the ShiftML2 test set. Black lines show perfect correlations.",
+              "bbox": [
+                51.477203369140625,
+                458.2694091796875,
+                292.88330078125,
+                467.2694091796875
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.477203369140625,
+                464.37139892578125
+              ]
+            }
+          ],
+          "text": "and S in the ShiftML2 test set. Black lines show perfect correlations."
+        }
+      ],
+      "raw_text": "Figure 3. Comparison of DFT-computed 1H shieldings and predictions using ShiftML1 (A, C, E) or ShiftML2 (B, D, F) on (A, B) the ShiftML1\ntest set, (C, D) relaxed structures containing only H, C, N, O, and S in the ShiftML2 test set, and (E, F) MD structures containing only H, C, N, O,\nand S in the ShiftML2 test set. Black lines show perfect correlations."
+    },
+    {
+      "source_block_index": 3,
+      "bbox": [
+        51.47710037231445,
+        479.7019958496094,
+        290.8860778808594,
+        522.6969604492188
+      ],
+      "lines": [
+        {
+          "bbox": [
+            51.47710037231445,
+            479.7019958496094,
+            290.8860778808594,
+            489.7019958496094
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Table 1. Chemical Shift Root-Mean-Square Error (RMSE),",
+              "bbox": [
+                51.47710037231445,
+                479.7019958496094,
+                290.8860778808594,
+                489.7019958496094
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Smbd",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                486.48199462890625
+              ]
+            }
+          ],
+          "text": "Table 1. Chemical Shift Root-Mean-Square Error (RMSE),"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            486.78900146484375,
+            260.6600036621094,
+            500.70098876953125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Mean Absolute Error (MAE), and",
+              "bbox": [
+                51.47710037231445,
+                490.6999816894531,
+                189.57009887695312,
+                500.6999816894531
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Smbd",
+              "flags": 4,
+              "origin": [
+                51.47710037231445,
+                497.47998046875
+              ]
+            },
+            {
+              "text": " R",
+              "bbox": [
+                189.57009887695312,
+                490.6999816894531,
+                199.0041046142578,
+                500.6999816894531
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-SmbdItalic",
+              "flags": 6,
+              "origin": [
+                189.57009887695312,
+                497.47998046875
+              ]
+            },
+            {
+              "text": "2",
+              "bbox": [
+                198.99200439453125,
+                489.0264587402344,
+                202.3218536376953,
+                495.72637939453125
+              ],
+              "size": 6.699900150299072,
+              "font": "ArnoPro-Smbd",
+              "flags": 5,
+              "origin": [
+                198.99200439453125,
+                493.5690002441406
+              ]
+            },
+            {
+              "text": " ",
+              "bbox": [
+                202.3218536376953,
+                486.78900146484375,
+                205.6820068359375,
+                500.70098876953125
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Smbd",
+              "flags": 5,
+              "origin": [
+                202.3218536376953,
+                493.5690002441406
+              ]
+            },
+            {
+              "text": "Coefficient of",
+              "bbox": [
+                205.6820068359375,
+                490.70098876953125,
+                260.6600036621094,
+                500.70098876953125
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Smbd",
+              "flags": 4,
+              "origin": [
+                205.6820068359375,
+                497.4809875488281
+              ]
+            }
+          ],
+          "text": "Mean Absolute Error (MAE), and R2 Coefficient of"
+        },
+        {
+          "bbox": [
+            51.47900390625,
+            501.698974609375,
+            273.44000244140625,
+            511.698974609375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "ShiftML1 and ShiftML2 Compared to DFT-Computed",
+              "bbox": [
+                51.47900390625,
+                501.698974609375,
+                273.44000244140625,
+                511.698974609375
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Smbd",
+              "flags": 4,
+              "origin": [
+                51.47900390625,
+                508.4789733886719
+              ]
+            }
+          ],
+          "text": "ShiftML1 and ShiftML2 Compared to DFT-Computed"
+        },
+        {
+          "bbox": [
+            51.47901916503906,
+            510.5355224609375,
+            97.34950256347656,
+            522.6969604492188
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Shieldings",
+              "bbox": [
+                51.47901916503906,
+                512.6969604492188,
+                92.57902526855469,
+                522.6969604492188
+              ],
+              "size": 10.0,
+              "font": "ArnoPro-Smbd",
+              "flags": 4,
+              "origin": [
+                51.47901916503906,
+                519.4769897460938
+              ]
+            },
+            {
+              "text": "a",
+              "bbox": [
+                92.57949829101562,
+                510.5355224609375,
+                97.34950256347656,
+                517.201416015625
+              ],
+              "size": 8.164496421813965,
+              "font": "ArnoPro-SmbdItalic",
+              "flags": 7,
+              "origin": [
+                92.57949829101562,
+                515.0549926757812
+              ]
+            }
+          ],
+          "text": "Shieldingsa"
+        }
+      ],
+      "raw_text": "Table 1. Chemical Shift Root-Mean-Square Error (RMSE),\nMean Absolute Error (MAE), and R2 Coefficient of\nShiftML1 and ShiftML2 Compared to DFT-Computed\nShieldingsa"
+    },
+    {
+      "source_block_index": 4,
+      "bbox": [
+        83.16850280761719,
+        529.6761474609375,
+        274.960205078125,
+        539.0050048828125
+      ],
+      "lines": [
+        {
+          "bbox": [
+            83.16850280761719,
+            531.0050659179688,
+            105.13302612304688,
+            539.0050048828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "test set",
+              "bbox": [
+                83.16850280761719,
+                531.0050659179688,
+                105.13302612304688,
+                539.0050048828125
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                83.16850280761719,
+                536.4290161132812
+              ]
+            }
+          ],
+          "text": "test set"
+        },
+        {
+          "bbox": [
+            145.6437225341797,
+            531.0050659179688,
+            188.40878295898438,
+            539.0050048828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "RMSE [ppm]",
+              "bbox": [
+                145.6437225341797,
+                531.0050659179688,
+                188.40878295898438,
+                539.0050048828125
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                145.6437225341797,
+                536.4290161132812
+              ]
+            }
+          ],
+          "text": "RMSE [ppm]"
+        },
+        {
+          "bbox": [
+            201.59901428222656,
+            531.0050659179688,
+            240.45294189453125,
+            539.0050048828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "MAE [ppm]",
+              "bbox": [
+                201.59901428222656,
+                531.0050659179688,
+                240.45294189453125,
+                539.0050048828125
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                201.59901428222656,
+                536.4290161132812
+              ]
+            }
+          ],
+          "text": "MAE [ppm]"
+        },
+        {
+          "bbox": [
+            267.7590026855469,
+            529.6761474609375,
+            274.960205078125,
+            539.0050048828125
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "R",
+              "bbox": [
+                267.7590026855469,
+                531.0050659179688,
+                272.3989562988281,
+                539.0050048828125
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Italic",
+              "flags": 6,
+              "origin": [
+                267.7590026855469,
+                536.4290161132812
+              ]
+            },
+            {
+              "text": "2",
+              "bbox": [
+                272.40899658203125,
+                529.6761474609375,
+                274.960205078125,
+                535.0358276367188
+              ],
+              "size": 5.3597002029418945,
+              "font": "ArnoPro-Regular",
+              "flags": 5,
+              "origin": [
+                272.40899658203125,
+                533.3099975585938
+              ]
+            }
+          ],
+          "text": "R2"
+        }
+      ],
+      "raw_text": "test set\nRMSE [ppm]\nMAE [ppm]\nR2"
+    },
+    {
+      "source_block_index": 5,
+      "bbox": [
+        51.47710037231445,
+        543.9310302734375,
+        291.4831848144531,
+        608.0950927734375
+      ],
+      "lines": [
+        {
+          "bbox": [
+            58.677101135253906,
+            543.9310302734375,
+            87.88473510742188,
+            551.9309692382812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "ShiftML1",
+              "bbox": [
+                58.677101135253906,
+                543.9310302734375,
+                87.88473510742188,
+                551.9309692382812
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                58.677101135253906,
+                549.35498046875
+              ]
+            }
+          ],
+          "text": "ShiftML1"
+        },
+        {
+          "bbox": [
+            152.1631317138672,
+            543.9310302734375,
+            181.91476440429688,
+            551.9309692382812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "0.48/0.46",
+              "bbox": [
+                152.1631317138672,
+                543.9310302734375,
+                181.91476440429688,
+                551.9309692382812
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                152.1631317138672,
+                549.35498046875
+              ]
+            }
+          ],
+          "text": "0.48/0.46"
+        },
+        {
+          "bbox": [
+            206.13446044921875,
+            543.9310302734375,
+            235.88607788085938,
+            551.9309692382812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "0.37/0.35",
+              "bbox": [
+                206.13446044921875,
+                543.9310302734375,
+                235.88607788085938,
+                551.9309692382812
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                206.13446044921875,
+                549.35498046875
+              ]
+            }
+          ],
+          "text": "0.37/0.35"
+        },
+        {
+          "bbox": [
+            256.4770202636719,
+            543.9310302734375,
+            286.2286376953125,
+            551.9309692382812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "0.98/0.98",
+              "bbox": [
+                256.4770202636719,
+                543.9310302734375,
+                286.2286376953125,
+                551.9309692382812
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                256.4770202636719,
+                549.35498046875
+              ]
+            }
+          ],
+          "text": "0.98/0.98"
+        },
+        {
+          "bbox": [
+            58.677101135253906,
+            554.8724975585938,
+            129.67861938476562,
+            562.8724365234375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "ShiftML2, relaxed only",
+              "bbox": [
+                58.677101135253906,
+                554.8724975585938,
+                129.67861938476562,
+                562.8724365234375
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                58.677101135253906,
+                560.2964477539062
+              ]
+            }
+          ],
+          "text": "ShiftML2, relaxed only"
+        },
+        {
+          "bbox": [
+            152.1631317138672,
+            554.8724975585938,
+            181.91476440429688,
+            562.8724365234375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "0.51/0.47",
+              "bbox": [
+                152.1631317138672,
+                554.8724975585938,
+                181.91476440429688,
+                562.8724365234375
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                152.1631317138672,
+                560.2964477539062
+              ]
+            }
+          ],
+          "text": "0.51/0.47"
+        },
+        {
+          "bbox": [
+            206.13446044921875,
+            554.8724975585938,
+            235.88607788085938,
+            562.8724365234375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "0.38/0.35",
+              "bbox": [
+                206.13446044921875,
+                554.8724975585938,
+                235.88607788085938,
+                562.8724365234375
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                206.13446044921875,
+                560.2964477539062
+              ]
+            }
+          ],
+          "text": "0.38/0.35"
+        },
+        {
+          "bbox": [
+            256.4770202636719,
+            554.8724975585938,
+            286.2286376953125,
+            562.8724365234375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "0.98/0.98",
+              "bbox": [
+                256.4770202636719,
+                554.8724975585938,
+                286.2286376953125,
+                562.8724365234375
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                256.4770202636719,
+                560.2964477539062
+              ]
+            }
+          ],
+          "text": "0.98/0.98"
+        },
+        {
+          "bbox": [
+            58.677101135253906,
+            565.81396484375,
+            120.60752868652344,
+            573.8139038085938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "ShiftML2, MD only",
+              "bbox": [
+                58.677101135253906,
+                565.81396484375,
+                120.60752868652344,
+                573.8139038085938
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                58.677101135253906,
+                571.2379150390625
+              ]
+            }
+          ],
+          "text": "ShiftML2, MD only"
+        },
+        {
+          "bbox": [
+            152.1631317138672,
+            565.81396484375,
+            181.91476440429688,
+            573.8139038085938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "0.98/0.53",
+              "bbox": [
+                152.1631317138672,
+                565.81396484375,
+                181.91476440429688,
+                573.8139038085938
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                152.1631317138672,
+                571.2379150390625
+              ]
+            }
+          ],
+          "text": "0.98/0.53"
+        },
+        {
+          "bbox": [
+            206.13446044921875,
+            565.81396484375,
+            235.88607788085938,
+            573.8139038085938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "0.71/0.40",
+              "bbox": [
+                206.13446044921875,
+                565.81396484375,
+                235.88607788085938,
+                573.8139038085938
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                206.13446044921875,
+                571.2379150390625
+              ]
+            }
+          ],
+          "text": "0.71/0.40"
+        },
+        {
+          "bbox": [
+            256.4770202636719,
+            565.81396484375,
+            286.2286376953125,
+            573.8139038085938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "0.91/0.97",
+              "bbox": [
+                256.4770202636719,
+                565.81396484375,
+                286.2286376953125,
+                573.8139038085938
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                256.4770202636719,
+                571.2379150390625
+              ]
+            }
+          ],
+          "text": "0.91/0.97"
+        },
+        {
+          "bbox": [
+            58.677101135253906,
+            576.7554321289062,
+            99.12619018554688,
+            584.75537109375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "ShiftML2, all",
+              "bbox": [
+                58.677101135253906,
+                576.7554321289062,
+                99.12619018554688,
+                584.75537109375
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                58.677101135253906,
+                582.1793823242188
+              ]
+            }
+          ],
+          "text": "ShiftML2, all"
+        },
+        {
+          "bbox": [
+            152.1631317138672,
+            576.7554321289062,
+            181.91476440429688,
+            584.75537109375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "0.78/0.50",
+              "bbox": [
+                152.1631317138672,
+                576.7554321289062,
+                181.91476440429688,
+                584.75537109375
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                152.1631317138672,
+                582.1793823242188
+              ]
+            }
+          ],
+          "text": "0.78/0.50"
+        },
+        {
+          "bbox": [
+            206.13446044921875,
+            576.7554321289062,
+            235.88607788085938,
+            584.75537109375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "0.54/0.38",
+              "bbox": [
+                206.13446044921875,
+                576.7554321289062,
+                235.88607788085938,
+                584.75537109375
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                206.13446044921875,
+                582.1793823242188
+              ]
+            }
+          ],
+          "text": "0.54/0.38"
+        },
+        {
+          "bbox": [
+            256.4770202636719,
+            576.7554321289062,
+            286.2286376953125,
+            584.75537109375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "0.94/0.98",
+              "bbox": [
+                256.4770202636719,
+                576.7554321289062,
+                286.2286376953125,
+                584.75537109375
+              ],
+              "size": 7.999899864196777,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                256.4770202636719,
+                582.1793823242188
+              ]
+            }
+          ],
+          "text": "0.94/0.98"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            587.1265258789062,
+            291.4831848144531,
+            598.0609741210938
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "a",
+              "bbox": [
+                51.47710037231445,
+                587.1265258789062,
+                55.527099609375,
+                593.125732421875
+              ],
+              "size": 7.3479790687561035,
+              "font": "ArnoPro-Italic",
+              "flags": 6,
+              "origin": [
+                51.47710037231445,
+                591.1939697265625
+              ]
+            },
+            {
+              "text": "The values are given for ShiftML1 and ShiftML2, separated by a",
+              "bbox": [
+                55.50230026245117,
+                589.0609741210938,
+                291.4831848144531,
+                598.0609741210938
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                55.50230026245117,
+                595.1629638671875
+              ]
+            }
+          ],
+          "text": "aThe values are given for ShiftML1 and ShiftML2, separated by a"
+        },
+        {
+          "bbox": [
+            51.477508544921875,
+            599.0950927734375,
+            69.71150970458984,
+            608.0950927734375
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "slash.",
+              "bbox": [
+                51.477508544921875,
+                599.0950927734375,
+                69.71150970458984,
+                608.0950927734375
+              ],
+              "size": 9.0,
+              "font": "ArnoPro-Regular",
+              "flags": 4,
+              "origin": [
+                51.477508544921875,
+                605.1970825195312
+              ]
+            }
+          ],
+          "text": "slash."
+        }
+      ],
+      "raw_text": "ShiftML1\n0.48/0.46\n0.37/0.35\n0.98/0.98\nShiftML2, relaxed only\n0.51/0.47\n0.38/0.35\n0.98/0.98\nShiftML2, MD only\n0.98/0.53\n0.71/0.40\n0.91/0.97\nShiftML2, all\n0.78/0.50\n0.54/0.38\n0.94/0.98\naThe values are given for ShiftML1 and ShiftML2, separated by a\nslash."
+    },
+    {
+      "source_block_index": 6,
+      "bbox": [
+        51.47710037231445,
+        39.4420166015625,
+        548.4713134765625,
+        49.4420166015625
+      ],
+      "lines": [
+        {
+          "bbox": [
+            51.47710037231445,
+            39.4420166015625,
+            210.37010192871094,
+            49.4420166015625
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "The Journal of Physical Chemistry C",
+              "bbox": [
+                51.47710037231445,
+                39.4420166015625,
+                210.37010192871094,
+                49.4420166015625
+              ],
+              "size": 10.0,
+              "font": "MyriadPro-Semibold",
+              "flags": 20,
+              "origin": [
+                51.47710037231445,
+                46.9420166015625
+              ]
+            }
+          ],
+          "text": "The Journal of Physical Chemistry C"
+        },
+        {
+          "bbox": [
+            333.2980041503906,
+            40.94209289550781,
+            396.9692077636719,
+            48.94198989868164
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "pubs.acs.org/JPCC",
+              "bbox": [
+                333.2980041503906,
+                40.94209289550781,
+                396.9692077636719,
+                48.94198989868164
+              ],
+              "size": 7.999899864196777,
+              "font": "MyriadPro-Semibold",
+              "flags": 20,
+              "origin": [
+                333.2980041503906,
+                46.9420166015625
+              ]
+            }
+          ],
+          "text": "pubs.acs.org/JPCC"
+        },
+        {
+          "bbox": [
+            526.9595947265625,
+            40.94209289550781,
+            548.4713134765625,
+            48.94198989868164
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "Article",
+              "bbox": [
+                526.9595947265625,
+                40.94209289550781,
+                548.4713134765625,
+                48.94198989868164
+              ],
+              "size": 7.999899864196777,
+              "font": "MyriadPro-Regular",
+              "flags": 4,
+              "origin": [
+                526.9595947265625,
+                46.9420166015625
+              ]
+            }
+          ],
+          "text": "Article"
+        }
+      ],
+      "raw_text": "The Journal of Physical Chemistry C\npubs.acs.org/JPCC\nArticle"
+    },
+    {
+      "source_block_index": 7,
+      "bbox": [
+        293.385986328125,
+        764.7186889648438,
+        555.442626953125,
+        778.3626098632812
+      ],
+      "lines": [
+        {
+          "bbox": [
+            453.37298583984375,
+            765.8436279296875,
+            555.427001953125,
+            771.8436279296875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "https://doi.org/10.1021/acs.jpcc.2c03854",
+              "bbox": [
+                453.37298583984375,
+                765.8436279296875,
+                555.427001953125,
+                771.8436279296875
+              ],
+              "size": 6.0,
+              "font": "MyriadPro-Regular",
+              "flags": 4,
+              "origin": [
+                453.37298583984375,
+                770.3436279296875
+              ]
+            }
+          ],
+          "text": "https://doi.org/10.1021/acs.jpcc.2c03854"
+        },
+        {
+          "bbox": [
+            449.9715881347656,
+            772.3626098632812,
+            555.442626953125,
+            778.3626098632812
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "J. Phys. Chem. C",
+              "bbox": [
+                449.9715881347656,
+                772.3626098632812,
+                490.5477600097656,
+                778.3626098632812
+              ],
+              "size": 6.0,
+              "font": "MyriadPro-It",
+              "flags": 6,
+              "origin": [
+                449.9715881347656,
+                776.8626098632812
+              ]
+            },
+            {
+              "text": " 2022, 126, 16710",
+              "bbox": [
+                490.5477600097656,
+                772.3626098632812,
+                535.942626953125,
+                778.3626098632812
+              ],
+              "size": 6.0,
+              "font": "MyriadPro-Regular",
+              "flags": 4,
+              "origin": [
+                490.5477600097656,
+                776.8626098632812
+              ]
+            },
+            {
+              "text": "−",
+              "bbox": [
+                535.942626953125,
+                772.3626098632812,
+                540.0526123046875,
+                778.3626098632812
+              ],
+              "size": 6.0,
+              "font": "STIXGeneral-Regular",
+              "flags": 4,
+              "origin": [
+                535.942626953125,
+                776.8626098632812
+              ]
+            },
+            {
+              "text": "16720",
+              "bbox": [
+                540.0526123046875,
+                772.3626098632812,
+                555.442626953125,
+                778.3626098632812
+              ],
+              "size": 6.0,
+              "font": "MyriadPro-Regular",
+              "flags": 4,
+              "origin": [
+                540.0526123046875,
+                776.8626098632812
+              ]
+            }
+          ],
+          "text": "J. Phys. Chem. C 2022, 126, 16710−16720"
+        },
+        {
+          "bbox": [
+            293.385986328125,
+            764.7186889648438,
+            313.4857177734375,
+            772.2186279296875
+          ],
+          "dir": [
+            1.0,
+            0.0
+          ],
+          "spans": [
+            {
+              "text": "16715",
+              "bbox": [
+                293.385986328125,
+                764.7186889648438,
+                313.4857177734375,
+                772.2186279296875
+              ],
+              "size": 7.499899864196777,
+              "font": "MyriadPro-Semibold",
+              "flags": 20,
+              "origin": [
+                293.385986328125,
+                770.3436279296875
+              ]
+            }
+          ],
+          "text": "16715"
+        }
+      ],
+      "raw_text": "https://doi.org/10.1021/acs.jpcc.2c03854\nJ. Phys. Chem. C 2022, 126, 16710−16720\n16715"
+    }
+  ]
+}

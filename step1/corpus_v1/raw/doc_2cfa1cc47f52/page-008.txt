@@ -1,0 +1,139 @@
+As with any method, our current implementation of PNNP MD has
+some limitations, which we would like to discuss in the following. First,
+the itinerant cell dipole moment is obtained by integrating the current
+density according to Eq. (5). Therefore, cell dipole moments are only
+indirectly obtained by numerical integration, in contrast to previously
+published techniques39,40,42. To compensate for the accumulation of
+integration errors, the integration is restarted periodically by explicitly
+calculating the dipole moment by the underlying electronic structure
+method (Fig. 1F). While this signiﬁcantly reduces the amount of elec-
+tronic structure calculations required, the additional DFT calculations
+may become performance-limiting for very large system sizes that can
+no longer be routinely treated at DFT level (e.g., 1000s of water
+molecules). Yet, the DFT calculations do not restrict the accessible
+time scale that can be accessed by PNNP MD. As we show in Fig. 1F, it is
+sufﬁcient to carry out DFT calculations in periodic intervals (10 ps) on
+the time scale accessible to PNNP MD simulations (tens of ns). Notably,
+these DFT calculations are only post-processing of the PNNP MD such
+that they can be calculated in parallel. Moreover, many relevant
+properties do not require knowledge of the itinerant cell dipole
+moment, e.g., vibrational spectra, or transport properties, where the
+current density (Eq. (4)) is sufﬁcient. The latter is readily available in
+the PNNP scheme and does not require numerical integration.
+While the APT rigorously accounts for all long-range electrostatics
+and non-local charge transfer effects, our neural network representa-
+tion of the APT (APTNN) only uses local descriptors, i.e., it does not
+contain explicit long-range electrostatics information. This is similar in
+spirit to the 2nd generation c-NNP used here to represent the intera-
+tomic potential. ML models with local descriptors are bound to fail for
+vapour phases or apolar media where long-range electrostatics are no
+longer effectively screened, or in situations where the electric ﬁeld
+induces a long-range charge transfer. Yet, this is where the modularity
+of our PNNP approach offers a distinct advantage because it allows us
+to replace the underlying ML models as required. For example, the 2nd
+generation c-NNP currently modelling the interatomic potential can be
+replaced by a 4th generation c-NNP26,71,72 which explicitly takes long-
+range electrostatics and non-local charge transfer into account. Simi-
+larly, the APTNN with local descriptors could eventually be replaced
+with a version including non-local descriptors. The idea introduced
+here to perturb an interatomic potential with an electric ﬁeld using the
+APT is generally valid. It is a matter of the underlying machine learning
+models to incorporate non-locality when needed.
+We also note that the perturbation series expansion in the
+electric ﬁeld Eq. (4) only contains the dipolar term. The low relative
+RMSE in the ﬁeld-induced force contribution suggests that higher
+order terms (dipole polarizabilities and hyperpolarizabilities) are
+not needed up to high ﬁeld strengths of about 0.2 V Å−1 (Fig. 1E). Yet,
+the RMSE slowly but steadily increases at this point indicating that
+dipole polarizability becomes increasingly important in this electric
+ﬁeld regime. In principle, the polarizability tensor can be learned in
+a similar way as the APT, and we are currently exploring efﬁcient
+schemes for this purpose. Finally, another limitation of the current
+scheme is that we only considered homogeneous electric ﬁelds. For
+simulation under inhomogeneous ﬁelds induced, e.g., by an STM tip
+or an electrode interface, one would need to supplement the mul-
+tipole expansion Eq. (4) with the quadrupolar interaction terms
+(since ﬁeld gradients interact with quadrupole moments). This
+could be done using the Born charges obtained from the APT for the
+calculations of the quadrupole moment.
+In conclusion, we have implemented an ML methodology, deno-
+ted PNNP, to run MD simulations in the presence of an external
+homogeneous electric ﬁeld. Key to this development is the APT, which
+is trained by an ML model and used to compute the ﬁeld induced
+forces. The latter are combined with the forces obtained from a stan-
+dard ML potential describing the interatomic potential. The method is
+modular, it makes use of the APT which is well deﬁned in periodic
+boundary conditions, it does not require training as a function of the
+applied electric ﬁeld and it is systematically improvable.
+We performed PNNP simulations at several different ﬁeld
+strengths and compared our results against reference AIMD calcula-
+tions and experimental literature data. In general, we found very good
+to excellent agreement for all properties investigated. We demon-
+strated reversible orientational polarization and depolarisation of the
+water molecules as the electric ﬁeld is stepped up and down, with
+orientational relaxation times within the statistical accuracy of the
+AIMD data (Fig. 2). This permitted successful calculation of the relative
+permittivity, ϵr, on simulation time scales that are an order of magni-
+tude shorter than in more standard approaches that suffer from the
+very slow convergence of the polarization ﬂuctuations at zero ﬁeld
+(Fig. 4). The value obtained was in good agreement with experiment
+validating our approach in the linear response (low electric ﬁeld)
+regime. We also calculated the IR spectra and compared them with
+previous explicit AIMD simulations8. The systematic peak shifts for
+libration and intramolecular OH stretch vibration at high electric ﬁelds
+match AIMD reference data very well, thereby validating our approach
+also for the non-linear response (high electric ﬁeld) regime.
+We expect PNNP MD to become a useful tool for the ab initio-level
+simulation of a wide range of condensed phase systems interacting
+with external electric ﬁelds and for the calculation of electric ﬁeld-
+dependent properties not investigated in this work, including ionic
+conductivity and capacitance. The implementation of higher-order
+terms in the energy expansion with respect to the electric ﬁeld will
+enable accurate simulations at even higher ﬁeld strengths and give
+access to Raman and Sum-Frequency-Generation spectra of con-
+densed phase systems within the APT framework. Moreover, owing to
+the modularity of our approach, one can readily take advantage of
+future developments in non-local ML potentials, which might be
+necessary for simulation in media where dielectric screening is not as
+strong as in water.
+Methods
+Implementation of PNNP
+The unperturbed potential energy, Epot, and the corresponding forces,
+the ﬁrst term on the right-hand side of Eq. (2), are modelled by a
+committee of 2nd generation high-dimensional Neural Network
+potentials24,26,
+as
+recently
+implemented
+in
+the
+cp2k
+software
+package44. The ﬁeld-dependent force contribution related to the APT,
+the second term on the right-hand side of Eq. (2), is modelled by an
+APTNN, which is based on the E(3)-equivariant graph neural network
+e3nn73 based on the PyTorch library74. A new force evaluation envir-
+onment was added to cp2k, linking the Fortran-based cp2k and the
+Python/C++ based PyTorch in a client/server approach. Inspired by
+the i-PI implementation75cp2k launches and connects to a Python
+server that waits to receive conﬁgurations and sends back APTs pre-
+dicted by the APTNN model. The APTs are then used in cp2k, to
+evaluate the corresponding force contributions. They are added to the
+c-NNP forces using the built-in mixing force environment to obtain
+the total forces for propagation of the atoms using the velocity-Verlet
+algorithm.
+Training of c-NNP and APTNN
+The committee members of the c-NNP were trained using n2p276. The
+parameters for the neural network were taken from a previous ML
+potential study on liquid water59, in conjunction with generic sym-
+metry functions44. The c-NNP is trained on the energies and forces
+obtained from DFT calculations at the level of RPBE-D3, as detailed
+further below using the active learning procedure reported in ref. 44.
+With regard to the APT, we use the recently published APTNN devel-
+oped by one of us37 containing APTs from only 27 snapshots of an
+equilibrated 128 water molecule box in its training set at the level of
+RPBE-D337. The resultant 10,368 APTs were obtained by single-point
+Article
+https://doi.org/10.1038/s41467-024-52491-3
+Nature Communications|   (2024) 15:8192 
+8

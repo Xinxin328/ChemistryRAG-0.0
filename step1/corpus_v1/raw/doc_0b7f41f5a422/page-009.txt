@@ -1,0 +1,149 @@
+suggesting that the agreement is within the expected variation
+between force ﬁelds.
+Next we wished to perform a similar test for a multidomain pro-
+tein. We used the same approach to quantify the similarity between
+our unmodiﬁed and λPP = 0.88 Martini 3 simulations of hnRNPA1 with
+an ensemble that was generated based on data from double electron-
+electron resonance (DEER) electron paramagnetic resonance, PRE, and
+SAXS experiments60. Again, the comparison shows that the Martini
+3 simulation with λPP = 0.88 is more similar to the experimentally
+derived atomistic ensemble (Table 2). The results from these two test
+cases suggest that our proposed force ﬁeld modiﬁcation of λPP = 0.88
+also improves the agreement with higher resolution simulations and
+experimentally derived ensemble models.
+Protein self-association in the membrane
+To test the effect of rescaling protein-protein and protein-water
+interactions on protein behaviour in a lipid membrane environment,
+we performed simulations of the homo-dimerization of the trans-
+membrane domain of both EphA1 and ErbB1 from the receptor tyr-
+osine kinase (RTK) domain family, which were used as test systems for
+Martini 36. RTKs are a well-studied protein class for protein-protein
+interactions in a membrane environment and, for both proteins,
+experimental free energies of association have been determined by
+Förster resonance energy transfer (FRET)61,62. Our results show that
+unmodiﬁed Martini 3 and Martini 3 with λPW = 1.10 produce compar-
+able potentials of mean force (PMFs) (Fig. 8), resulting in over-
+estimated ΔG of association by ~4 kJ/mol for EphA1 and reasonable
+agreement with the experimental ΔG for ErbB1, consistent with the
+results from Souza et al.6. Rescaling protein-protein interactions by
+λPP = 0.88 results in a complete loss of self-association as the PMF
+proﬁles becomes repulsive for both proteins (Fig. 8). These results
+suggest that, while unmodiﬁed Martini 3 and Martini 3 with λPW = 1.10
+may slightly overestimate protein-protein interactions in the mem-
+brane environment, λPP = 0.88 results in a substantial underestimation
+of protein-protein interactions in the membrane, and is likely not a
+suitable force ﬁeld modiﬁcation for studying oligomerization of
+transmembrane protein systems.
+Discussion
+We have previously shown that simulations with Martini 3 under-
+estimate the global dimensions of IDPs, and that increasing the
+strength of protein-water interactions by 10% results in more expan-
+ded ensembles and substantially improves the agreement with SAXS
+data7. Here, we expanded this approach to a set of 15 multidomain
+proteins for which SAXS data have been recorded. Our results show
+that Martini 3 on average provides too compact ensembles of these
+multidomain proteins, and that, as was the case for IDPs, rescaling
+protein-water interactions by 10% substantially improves the agree-
+ment with SAXS data. We also show that decreasing the strength of
+interactions between protein beads by 12% results in the same
+expansion of the ensembles and improved agreement with experi-
+ments. We also tested the effect of increasing the strength of inter-
+actions between only the protein backbone beads and water, but did
+not ﬁnd that this provides any further improvement in the agreement
+with the experimental data. While the different rescaling approaches
+provide essentially the same results for proteins in solution, we show
+that rescaling protein-protein interactions is the preferable option in
+order to best retain the speciﬁcity and strength of protein-membrane
+interactions as originally parameterized in Martini 3. We note, how-
+ever, that this change to the force ﬁeld leads to decreased dimerization
+of proteins within a membrane environment, and a signiﬁcant under-
+estimation of free energies of dimerization. Therefore, we suggest that
+decreasing the strength of protein-protein interactions by 12% is sui-
+table for systems with ﬂexible proteins in solution and in proximity to
+membranes, but likely not for systems with speciﬁc protein-protein
+interactions in the membrane. An important outcome of our work is
+also the curation of a set of multidomain proteins with available SAXS
+data and starting structures for simulations, which can be used for
+future research in force ﬁeld assessment and development.
+One of the challenges when running Martini 3 simulations of
+multidomain proteins is selecting which regions to keep folded with
+the elastic network model and which regions to leave unrestrained. In
+this work, we manually selected the folded domains in the structures
+using domain annotations and intuition. It is, however, difﬁcult to
+know a priori whether distinct domains should act as single structural
+modules due to speciﬁc interactions or move freely with respectto one
+another. Recently, it has been proposed to use the pairwise alignment
+error output from AlphaFold2 predictions to assign automatically the
+elastic network restraints63. In future work, this may provide a more
+accurate distinction between domains that should be relatively rigid or
+dynamic with respect to each other. Additionally, replacing the elastic
+network model with a more ﬂexible structure-based model64 may
+provide the ability to sample both the bound and unbound state in
+cases where folded domains have speciﬁc interactions65. In stronger
+and more speciﬁc interdomain interactions, the resolution of Martini 3
+may also play a more important role. For example, water-mediated
+hydrogen-bonding networks would not be captured with the 4–1
+mapping of water beads. As most of the proteins presented in this
+work likely do not have very speciﬁc interactions between domains,
+the lack of structured water is presumably not an issue.
+Although the simple approach of decreasing the strength of
+protein-protein interactions uniformly by 12% shows an improvement
+over unmodiﬁed Martini 3 in reproducing the global dimensions of IDPs
+and multidomain proteins, we note that the agreement with the SAXS
+data is still not perfect (χ2
+r > 1 in most cases), and there are systematic
+Table 1 | Jensen-Shannon divergence based on Cα RMSD
+between α-synuclein ensembles from Martini simulations and
+atomistic simulations
+Martini 3
+Martini 3
+λPP=0.88
+A03ws
+A99SB-disp
+Martini 3
+0.0
+0.043
+0.049
+0.065
+Martini 3
+λPP=0.88
+0.0
+0.039
+0.040
+A03ws
+0.0
+0.048
+A99SB-disp
+0.0
+Comparison of unmodiﬁed Martini 3 and Martini 3 λPP = 0.88 simulations of α-synuclein with a
+20 μs simulation with the Amber03ws force ﬁeld and a 73 μs simulation with the Amber99SB-
+disp force ﬁeld from Robustelli et al.58. The values shown are the Jensen-Shannon divergence
+calculated with the DRES approach in Encore56,57 based on dimensionality reduction of the Cα
+RMSD between structures in the two ensembles. The lower bound is 0, corresponding to two
+identical ensembles, and the upper bound is ln(2) (~0.69).
+Table 2 | Jensen-Shannon divergence based on Cα RMSD
+between hnRNPA1 ensembles from Martini simulations and
+an integrative atomistic model
+Martini 3
+Martini 3
+λPP=0.88
+Expt. ensemble
+Martini 3
+0.0
+0.030
+0.087
+Martini 3 λPP=0.88
+0.0
+0.077
+Expt. ensemble
+0.0
+Comparison of unmodiﬁed Martini 3 and Martini 3 λPP = 0.88 simulations of hnRNPA1 with an
+atomistic ensemble from Ritsch et al.60 generated based on DEER, PRE, and SAXS data (Protein
+Ensemble Database PED00212). The values shown are the Jensen-Shannon divergence calcu-
+lated with the DRES approach in Encore56,57 based on dimensionality reduction of the Cα RMSD
+between structures in the two ensembles. The lower bound is 0, corresponding to two identical
+ensembles, and the upper bound is ln(2) (~0.69).
+Article
+https://doi.org/10.1038/s41467-024-50647-9
+Nature Communications|   (2024) 15:6645 
+9

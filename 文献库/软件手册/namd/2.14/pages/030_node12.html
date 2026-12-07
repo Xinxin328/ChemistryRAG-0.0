@@ -1,0 +1,759 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+
+<!--Converted with LaTeX2HTML 2002-2-1 (1.71)
+original version by:  Nikos Drakos, CBLU, University of Leeds
+* revised and updated by:  Marcus Hennecke, Ross Moore, Herb Swan
+* with significant contributions from:
+  Jens Lippmann, Marek Rouchal, Martin Wilck and others -->
+<HTML>
+<HEAD>
+<TITLE>NAMD configuration parameters (NAMD 2.14 User's Guide)</TITLE>
+<META NAME="description" CONTENT="NAMD configuration parameters (NAMD 2.14 User's Guide)">
+<META NAME="keywords" CONTENT="ug">
+<META NAME="resource-type" CONTENT="document">
+<META NAME="distribution" CONTENT="global">
+
+<META NAME="Generator" CONTENT="LaTeX2HTML v2002-2-1">
+<META HTTP-EQUIV="Content-Style-Type" CONTENT="text/css">
+
+<LINK REL="STYLESHEET" HREF="ug.css">
+
+<LINK REL="next" HREF="node13.html">
+<LINK REL="previous" HREF="node11.html">
+<LINK REL="up" HREF="node10.html">
+<LINK REL="next" HREF="node13.html">
+</HEAD>
+
+<BODY BGCOLOR="WHITE">
+<!--Navigation Panel-->
+<A NAME="tex2html718"
+  HREF="node13.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html712"
+  HREF="node10.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html706"
+  HREF="node11.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html714"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html716"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html719"
+  HREF="node13.html">AMBER file and force</A>
+<B> Up:</B> <A NAME="tex2html713"
+  HREF="node10.html">Input and Output Files</A>
+<B> Previous:</B> <A NAME="tex2html707"
+  HREF="node11.html">File formats</A>
+ &nbsp; <B>  <A NAME="tex2html715"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html717"
+  HREF="node121.html">Index</A></B> 
+<BR>
+<BR>
+<!--End of Navigation Panel-->
+<!--Table of Child-Links-->
+<A NAME="CHILD_LINKS"><STRONG>Subsections</STRONG></A>
+
+<UL>
+<LI><A NAME="tex2html720"
+  HREF="node12.html#SECTION00062100000000000000">Input files</A>
+<LI><A NAME="tex2html721"
+  HREF="node12.html#SECTION00062200000000000000">Output files</A>
+<LI><A NAME="tex2html722"
+  HREF="node12.html#SECTION00062300000000000000">Standard output</A>
+</UL>
+<!--End of Table of Child-Links-->
+<HR>
+
+<H2><A NAME="SECTION00062000000000000000"></A>
+<A NAME="section:file_config"></A>
+<BR>
+NAMD configuration parameters
+</H2>
+
+<P>
+
+<H3><A NAME="SECTION00062100000000000000">
+Input files</A>
+</H3>
+
+<P>
+
+<UL>
+<LI><B><TT>coordinates </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ coordinate PDB file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1799"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Description: </B> <A NAME="param:coordinates"></A>The PDB file containing initial position coordinate data.  
+Note that path names can be either absolute or relative.  
+Only one value may be specified.
+
+<P>
+</LI>
+<LI><B><TT>structure </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ PSF file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1807"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Description: </B> <A NAME="param:structure"></A>The X-PLOR format PSF file describing the molecular 
+system to be simulated.  
+Only one value may be specified.
+
+<P>
+</LI>
+<LI><B><TT>parameters </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ parameter file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1815"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Description: </B> <A NAME="param:parameters"></A>A CHARMM19, CHARMM22, or CHARMM27 parameter file that defines all or part 
+of the parameters necessary for the molecular system to be simulated.  
+At least one parameter file must be specified for each simulation.  
+Multiple definitions (but only one file per definition)
+are allowed for systems that require more than one parameter file.
+The files will be read 
+in the order that they appear in the configuration file.  If duplicate
+parameters are read, a warning message is printed and the last
+parameter value read is used.  Thus, the order that files are read 
+can be important in cases where duplicate values appear in 
+separate files.
+
+<P>
+</LI>
+<LI><B><TT>paraTypeXplor </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ Is the parameter file in X-PLOR format? <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1823"></A> 
+<BR><B>Acceptable Values: </B> <TT>on</TT> or <TT>off</TT> 
+<BR><B>Default Value: </B> <TT>on</TT> 
+<BR><B>Description: </B> Specifies whether or not the parameter file(s) are in X-PLOR format.
+ X-PLOR format is the default for parameter files!
+ Caveat: The PSF file should be also constructed with X-PLOR in
+ case of an X-PLOR parameter file because X-PLOR stores information
+ about the multiplicity of dihedrals in the PSF file. See the X-PLOR
+ manual for details.
+
+<P>
+</LI>
+<LI><B><TT>paraTypeCharmm </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ Is the parameter file in CHARMM format? <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1835"></A> 
+<BR><B>Acceptable Values: </B> <TT>on</TT> or <TT>off</TT> 
+<BR><B>Default Value: </B> <TT>off</TT> 
+<BR><B>Description: </B> Specifies whether or not the parameter file(s) are in CHARMM format.
+ X-PLOR format is the default for parameter files!
+ Caveat: The information about multiplicity of dihedrals will be
+ obtained directly from the parameter file, and the full multiplicity
+ will be used (same behavior as in CHARMM). If the PSF file originates
+ from X-PLOR, consecutive multiple entries for the same dihedral 
+ (indicating the dihedral multiplicity for X-PLOR) will be ignored.
+
+<P>
+</LI>
+<LI><B><TT>velocities </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ velocity PDB file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1847"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Description: </B> <A NAME="param:velocities"></A>The PDB file containing the initial velocities for all 
+atoms in the simulation.  
+This is typically a restart file or final velocity file written 
+by NAMD during a previous simulation.  
+Either the <TT>temperature</TT> 
+or the <TT>velocities</TT>/<TT>binvelocities</TT> 
+option must be defined to determine an initial set of velocities.  
+Both options cannot be used together.
+
+<P>
+</LI>
+<LI><B><TT>binvelocities </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ binary velocity file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1858"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Description: </B> <A NAME="param:binvelocities"></A>The binary file containing initial velocities for all 
+atoms in the simulation.  
+A binary velocity file is created as output from NAMD 
+by activating the <TT>binaryrestart</TT> or <TT>binaryoutput</TT> options.  
+The <TT>binvelocities</TT> option should be used as 
+an alternative to <TT>velocities</TT>.  
+Either the <TT>temperature</TT> 
+or the <TT>velocities</TT>/<TT>binvelocities</TT> 
+option must be defined to determine an initial set of velocities.  
+Both options cannot be used together.  
+
+
+<P>
+</LI>
+<LI><B><TT>bincoordinates </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ binary coordinate restart file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1873"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Description: </B> 
+The binary restart file containing initial position 
+coordinate data.  
+A binary coordinate restart file is created as output from NAMD 
+by activating the <TT>binaryrestart</TT> or <TT>binaryoutput</TT> options.  
+Note that, in the current implementation at least, 
+the <TT>bincoordinates</TT> option must be used in addition 
+to the <TT>coordinates</TT> option, 
+but the positions specified by <TT>coordinates</TT> will then be ignored.  
+
+
+<P>
+</LI>
+<LI><B><TT>cwd </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ default directory <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1885"></A> 
+<BR><B>Acceptable Values: </B> UNIX directory name 
+<BR><B>Description: </B> The default directory for input and output files.  
+If a value is given, all filenames that 
+do not begin with a / are assumed to be in this directory.  
+For example, if <TT>cwd</TT> is set to <TT>/scr</TT>, then a
+filename of <TT>outfile</TT> would be modified to <TT>/scr/outfile</TT>
+while a filename of <TT>/tmp/outfile</TT> would remain unchanged.
+If no value for <TT>cwd</TT> is specified, than all filenames are 
+left unchanged <EM>but are assumed to be relative to the directory
+which contains the configuration file given on the command line</EM>.
+
+<P>
+</LI>
+</UL>
+
+<P>
+
+<H3><A NAME="SECTION00062200000000000000">
+Output files</A>
+</H3>
+
+<P>
+
+<UL>
+<LI><B><TT>outputname </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ output file prefix <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1899"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename prefix 
+<BR><B>Description: </B> <A NAME="param:outputname"></A>At the end of every simulation, NAMD writes two files, one 
+containing the final coordinates and another containing 
+the final velocities of all atoms in the simulation.  
+This option specifies the file prefix for these two files as
+well as the default prefix for trajectory and restart files.  
+The position coordinates will be saved to a file named as this prefix 
+with <TT>.coor</TT> appended.  
+The velocities will be saved to a file 
+named as this prefix with <TT>.vel</TT> appended.  
+For example, 
+if the prefix specified using this option was <TT>/tmp/output</TT>, 
+then the two files 
+would be <TT>/tmp/output.coor</TT> and <TT>/tmp/output.vel</TT>.
+
+<P>
+</LI>
+<LI><B><TT>binaryoutput </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ use binary output files? <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1912"></A> 
+<BR><B>Acceptable Values: </B> <TT>yes</TT> or <TT>no</TT> 
+<BR><B>Default Value: </B> <TT>yes</TT> 
+<BR><B>Description: </B> 
+Enables the use of binary output files.  
+If this option is not set to <TT>no</TT>, then the final output files 
+will be written in binary rather than PDB format.  
+Binary files preserve more accuracy between NAMD restarts 
+than ASCII PDB files, 
+but the binary files are not guaranteed to be transportable 
+between computer architectures. (The atom count record is used
+to detect wrong-endian files, which works for most atom counts.
+The utility program <TT>flipbinpdb</TT> is provided
+to reformat these files if necessary.)
+
+
+<P>
+</LI>
+<LI><B><TT>restartname </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ restart files prefix <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1926"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename prefix 
+<BR><B>Default Value: </B> <I>outputname</I><TT>.restart</TT> 
+<BR><B>Description: </B> 
+The prefix to use for restart filenames.  
+NAMD produces restart files 
+that store the current positions and velocities of all 
+atoms at some step of the simulation.  
+This option specifies the prefix to use for restart 
+files in the same way that <TT>outputname</TT> 
+specifies a filename prefix for the final
+positions and velocities.  
+If <TT>restartname</TT> is defined then
+the parameter <TT>restartfreq</TT> must also be defined.
+
+<P>
+</LI>
+<LI><B><TT>restartfreq </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ frequency of restart file generation <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1940"></A> 
+<BR><B>Acceptable Values: </B> positive integer 
+<BR><B>Description: </B> 
+The number of timesteps between the generation of restart files.  
+
+
+<P>
+</LI>
+<LI><B><TT>restartsave </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ use timestep in restart filenames? <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1947"></A> 
+<BR><B>Acceptable Values: </B> <TT>yes</TT> or <TT>no</TT> 
+<BR><B>Default Value: </B> <TT>no</TT> 
+<BR><B>Description: </B> 
+Appends the current timestep to the restart filename prefix, producing
+a sequence of restart files rather than only the last version written.
+
+
+<P>
+</LI>
+<LI><B><TT>binaryrestart </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ use binary restart files? <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1959"></A> 
+<BR><B>Acceptable Values: </B> <TT>yes</TT> or <TT>no</TT> 
+<BR><B>Default Value: </B> <TT>yes</TT> 
+<BR><B>Description: </B> 
+Enables the use of binary restart files.  
+If this option is not set to <TT>no</TT>, then the restart files 
+will be written in binary rather than PDB format.  
+Binary files preserve more accuracy between NAMD restarts 
+than ASCII PDB files, 
+but the binary files are not guaranteed to be transportable 
+between computer architectures. (The atom count record is used
+to detect wrong-endian files, which works for most atom counts.
+The utility program <TT>flipbinpdb</TT> is provided
+to reformat these files if necessary.)
+
+
+<P>
+</LI>
+<LI><B><TT>DCDfile </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ coordinate trajectory output file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1973"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Default Value: </B> <I>outputname</I><TT>.dcd</TT> 
+<BR><B>Description: </B> 
+The binary DCD position coordinate trajectory filename.  
+This file stores the trajectory of all atom position coordinates 
+using the same format (binary DCD) as X-PLOR.  
+If <TT>DCDfile</TT> is defined, then <TT>DCDfreq</TT> must also be defined.  
+
+
+<P>
+</LI>
+<LI><B><TT>DCDfreq </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ timesteps between writing coordinates to trajectory file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1986"></A> 
+<BR><B>Acceptable Values: </B> positive integer 
+<BR><B>Description: </B> 
+The number of timesteps between the writing of position coordinates 
+to the trajectory file.  
+The initial positions will not be included in the trajectory file.
+Positions in DCD files are stored in &#197;.
+
+
+<P>
+</LI>
+<LI><B><TT>DCDUnitCell </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ write unit cell data to dcd file? <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="1993"></A> 
+<BR><B>Acceptable Values: </B> <TT>yes</TT> or <TT>no</TT> 
+<BR><B>Default Value: </B> <TT>yes</TT> if periodic cell 
+<BR><B>Description: </B> 
+If this option is set to <TT>yes</TT>, then DCD files will contain unit
+cell information in the style of Charmm DCD files.
+By default this option is enabled if the simulation cell is periodic
+in all three dimensions and disabled otherwise.
+
+
+<P>
+</LI>
+<LI><B><TT>velDCDfile </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ velocity trajectory output file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2006"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Default Value: </B> <I>outputname</I><TT>.veldcd</TT> 
+<BR><B>Description: </B> 
+The binary DCD velocity trajectory filename.  
+This file stores the trajectory of 
+all atom velocities using the same format (binary DCD) as X-PLOR.  
+If <TT>velDCDfile</TT> is defined, then <TT>velDCDfreq</TT> must also 
+be defined.  
+
+
+<P>
+</LI>
+<LI><B><TT>velDCDfreq </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ timesteps between writing velocities to trajectory file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2019"></A> 
+<BR><B>Acceptable Values: </B> positive integer 
+<BR><B>Description: </B> 
+The number of timesteps between the writing of 
+velocities to the trajectory file.  
+The initial velocities will not be included in the trajectory file.
+Velocities in DCD files are stored in NAMD internal
+<A NAME="2024"></A>
+units and must be multiplied by PDBVELFACTOR=20.45482706
+to convert to &#197;/ps.
+
+
+<P>
+</LI>
+<LI><B><TT>forceDCDfile </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ force trajectory output file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2027"></A> 
+<BR><B>Acceptable Values: </B> UNIX filename 
+<BR><B>Default Value: </B> <I>outputname</I><TT>.forcedcd</TT> 
+<BR><B>Description: </B> 
+The binary DCD force trajectory filename.  
+This file stores the trajectory of 
+all atom forces using the same format (binary DCD) as X-PLOR.  
+If <TT>forceDCDfile</TT> is defined, then <TT>forceDCDfreq</TT> must also 
+be defined.  
+
+
+<P>
+</LI>
+<LI><B><TT>forceDCDfreq </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ timesteps between writing force to trajectory file <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2040"></A> 
+<BR><B>Acceptable Values: </B> positive integer 
+<BR><B>Description: </B> 
+The number of timesteps between the writing of 
+forces to the trajectory file.  
+The initial forces will not be included in the trajectory file.
+Forces in DCD files are stored in kcal/mol/&#197;.
+<EM>In the current implementation only those forces that are
+evaluated during the timestep that a frame is written are
+included in that frame.  This is different from the behavior
+of TclForces and is likely to change based on user feedback.
+For this reason it is strongly recommended that forceDCDfreq
+be a multiple of fullElectFrequency.</EM>
+
+
+<P>
+</LI>
+</UL>
+
+<P>
+
+<H3><A NAME="SECTION00062300000000000000">
+Standard output</A>
+</H3>
+
+<P>
+NAMD logs a variety of summary information to standard output.
+The standard units used by NAMD are
+<A NAME="1646"></A>
+Angstroms for length, kcal/mol for energy,
+Kelvin for temperature, and bar for pressure.
+Wallclock or CPU times are given in seconds unless otherwise noted.
+
+<P>
+<A NAME="1647"></A>
+BOUNDARY energy is from spherical boundary conditions and harmonic restraints,
+<A NAME="1648"></A>
+while MISC energy is from external electric fields and various steering forces.
+TOTAL is the sum of the various potential energies, and the KINETIC energy.
+<A NAME="1649"></A>
+TOTAL2 uses a slightly different kinetic energy that is better conserved
+during equilibration in a constant energy ensemble.
+<A NAME="1650"></A>
+TOTAL3 is another variation with much smaller short-time fluctuations that
+is also adjusted to have the same running average as TOTAL2.
+Defects in constant energy simulations are much easier to spot in TOTAL3
+than in TOTAL or TOTAL2.
+
+<P>
+PRESSURE is the pressure calculated based on individual atoms, while
+<A NAME="1651"></A>
+GPRESSURE incorporates hydrogen atoms into the heavier atoms to which
+they are bonded, producing smaller fluctuations.
+<A NAME="1652"></A>
+<A NAME="1653"></A>
+<A NAME="1654"></A>
+The TEMPAVG, PRESSAVG, and GPRESSAVG are the average of temperature and
+pressure values since the previous ENERGY output; for the first step
+in the simulation they will be identical to TEMP, PRESSURE, and GPRESSURE.
+
+<P>
+
+<UL>
+<LI><B><TT>outputEnergies </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ timesteps between energy output <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2048"></A> 
+<BR><B>Acceptable Values: </B> positive integer 
+<BR><B>Default Value: </B> 1 
+<BR><B>Description: </B> 
+The number of timesteps between each energy output of NAMD.  
+This value
+specifies how often NAMD should output the current energy 
+values to <B>stdout</B> (which can be redirected to a file).  
+By default, this is done every step.  
+For long simulations, 
+the amount of output generated by NAMD can be greatly reduced 
+by outputting the energies only occasionally.  
+
+
+<P>
+</LI>
+<LI><B><TT>mergeCrossterms </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ add crossterm energy to dihedral? <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2058"></A> 
+<BR><B>Acceptable Values: </B> yes or no 
+<BR><B>Default Value: </B> yes 
+<BR><B>Description: </B> 
+If crossterm (or CMAP) terms are present in the potential,
+the energy is added to the dihedral energy to avoid altering
+the energy output format.
+Disable this feature to add a separate ``CROSS'' field to the output.
+
+
+<P>
+</LI>
+<LI><B><TT>outputMomenta </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ timesteps between momentum output <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2067"></A> 
+<BR><B>Acceptable Values: </B> nonnegative integer 
+<BR><B>Default Value: </B> 0 
+<BR><B>Description: </B> 
+The number of timesteps between each momentum output of NAMD.
+If specified and nonzero, linear and angular momenta will be
+output to <B>stdout</B>.
+
+
+<P>
+</LI>
+<LI><B><TT>outputPressure </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ timesteps between pressure output <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2077"></A> 
+<BR><B>Acceptable Values: </B> nonnegative integer 
+<BR><B>Default Value: </B> 0 
+<BR><B>Description: </B> 
+The number of timesteps between each pressure output of NAMD.
+If specified and nonzero, atomic and group pressure tensors
+will be output to <B>stdout</B>.
+
+
+<P>
+</LI>
+<LI><B><TT>outputTiming </TT></B> <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img18.png"
+ ALT="$ &lt;$">
+ timesteps between timing output <IMG
+ WIDTH="18" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img19.png"
+ ALT="$ &gt;$">
+ <A NAME="2087"></A> 
+<BR><B>Acceptable Values: </B> nonnegative integer 
+<BR><B>Default Value: </B> the greater of <TT>firstLdbStep</TT> or <IMG
+ WIDTH="35" HEIGHT="30" ALIGN="MIDDLE" BORDER="0"
+ SRC="img20.png"
+ ALT="$ 10 \times$">
+ <TT>outputEnergies</TT> 
+<BR><B>Description: </B> 
+The number of timesteps between each timing output of NAMD.
+If nonzero, CPU and wallclock times and memory usage will be
+output to <B>stdout</B>.
+These data are from node 0 only; CPU times and memory usage for other nodes
+may vary.
+
+
+<P>
+</LI>
+</UL>
+
+<P>
+<HR>
+<!--Navigation Panel-->
+<A NAME="tex2html718"
+  HREF="node13.html">
+<IMG WIDTH="37" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="next" SRC="next.png"></A> 
+<A NAME="tex2html712"
+  HREF="node10.html">
+<IMG WIDTH="26" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="up" SRC="up.png"></A> 
+<A NAME="tex2html706"
+  HREF="node11.html">
+<IMG WIDTH="63" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="previous" SRC="prev.png"></A> 
+<A NAME="tex2html714"
+  HREF="node2.html">
+<IMG WIDTH="65" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="contents" SRC="contents.png"></A> 
+<A NAME="tex2html716"
+  HREF="node121.html">
+<IMG WIDTH="43" HEIGHT="24" ALIGN="BOTTOM" BORDER="0" ALT="index" SRC="index.png"></A> 
+<BR>
+<B> Next:</B> <A NAME="tex2html719"
+  HREF="node13.html">AMBER file and force</A>
+<B> Up:</B> <A NAME="tex2html713"
+  HREF="node10.html">Input and Output Files</A>
+<B> Previous:</B> <A NAME="tex2html707"
+  HREF="node11.html">File formats</A>
+ &nbsp; <B>  <A NAME="tex2html715"
+  HREF="node2.html">Contents</A></B> 
+ &nbsp; <B>  <A NAME="tex2html717"
+  HREF="node121.html">Index</A></B> 
+<!--End of Navigation Panel-->
+<ADDRESS>
+http://www.ks.uiuc.edu/Research/namd/
+</ADDRESS>
+</BODY>
+</HTML>

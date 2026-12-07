@@ -1,0 +1,32 @@
+representation as this allows to use existing implementations of density mixing as well as the
+calculation of forces and stresses with no further adaption.
+A crucial aspect for a successful application of Hubbard corrections lies in finding a
+suitable projector function for the target manifold, as this controls the occupation eigenvalues
+λIσ
+i
+(Eq. (2)) which govern the corrective Hubbard energy. The next subsection offers a
+concise introduction to the prevailing and commonly utilized approaches.
+2.2
+Hubbard projector functions
+There are many ways to define Hubbard projector functions within the DFT+U approach,
+and the reader is referred to Ref. 91 and references therein for a more comprehensive
+overview.
+For electronic-structure codes employing a localized basis set, natural choices
+for Hubbard occupations are either Mulliken or L¨owdin population matrices.92 In contrast,
+codes based on plane-wave basis sets often use atomic orbitals as projectors,8,93 whose lo-
+calized functions are parameterized with free-atom calculations and then stored in the pseu-
+dopotentials. During the generation of pseudopotentials, the atomic orbitals are chosen to be
+orthonormal to all other orbitals centered on the same atom. However, this cannot guarantee
+orthogonality to orbitals localized on other sites during practical calculations. Hence, these
+projector functions are referred to as nonorthogonalized atomic orbitals (NAO).54 While
+straightforward to implement and use, NAO may display spatially extended ‘tails’, poten-
+tially resulting in the same domain being tackled twice by Hubbard corrections if the atomic
+orbitals of two neighboring atoms overlap.
+Truncation spheres93 provide a means of ruling out such double counting by cutting off
+possible tails. 1 However, the radius of these spheres represents an additional parameter that
+affects the obtained occupation numbers.94 The value of this parameter varies depending on
+the code utilized and may require manual adjustment (e.g., muffin-tin radius in the linearized
+augmented plane-wave approach) or can be embedded within the pseudopotential (typical
+1Note that this “double counting” must not be confused with the double counting term in DFT+U energy
+functionals derived from the Hubbard model.
+11

@@ -1,0 +1,38 @@
+We notice that this formulation has two major computational bottlenecks, that we intend
+to address in this work. First, the vector ¯kiα needs to be constructed for every force predic-
+tion; for each atom, the evaluation of ¯kiα requires the evaluation of the kernel between the
+atomic environment and the entire training data set, i.e. NT calls to the Gaussian kernel.
+We discuss an approach to speed up the evaluation of ¯kiα. Second, every variance calculation
+requires a matrix-vector multiplication that is computationally expensive, and thus will be
+further discussed in the Methods section.
+Mapped Force Field
+In GP regression, a kernel function is used to build weights that depend on the distance
+from training data: training data that are similar to the test data contribute with a larger
+weight, and vice versa, dissimilar training data contributes less. To make a prediction on a
+data point (force on an atom in its local environment), the GP regression model requires the
+evaluation of the kernel between such point and all the NT training set data points. The GP
+mean prediction is a weighted average of the training labels, using the distances as measured
+by the kernel function as weights. In Eq. 11, we notice that the predictive mean requires the
+evaluation of a 3NT-dimensional vector ¯kiα, which quantitatively weighs the contribution to
+the test atomic environment ρi coming from the training atomic environments ρj.
+In the following discussion, we consider a speciﬁc subset size n, capturing n-body atomic
+structure information, i.e. (¯k(n)
+iα )jβ = k(n)
+αβ (ρ(n)
+i , ρ(n)
+j ) without loss of generality. The same
+treatment below can be implemented on each n and summed over the mappings of all “n”s
+to get the ﬁnal prediction if we are using a kernel function of the form of Eq.5.
+Starting with the idea introduced in Ref. [34], the kernel deﬁnition (Eq.6) allows us to
+decompose the force prediction into contributions from n-atom subsets, and to decompose
+the variance into contributions from pairs of n-atom subsets.
+To see this, we ﬁrst note that the kernel vector of atomic environments ρi can be decom-
+posed into the kernel of all the n-atom subsets in ρi, and the kernel of an n-atom subset p
+can be further decomposed into the contributions from all the n −1 neighbor atoms (except
+for the center atom i). We denote rs
+p := Rs−Ri as a bond in p, where s labels the remaining
+n −1 neighbor atoms, and introduce the unit vector ˆrs
+p := rs
+p/rs
+p denoting the direction of
+20

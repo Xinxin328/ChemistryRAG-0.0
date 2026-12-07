@@ -1,0 +1,1507 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" />
+  <meta name="readthedocs-addons-api-version" content="1"><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atomic PAW Setups &mdash; GPAW</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="../_static/gpaw.css?v=36166303" />
+
+  
+    <link rel="shortcut icon" href="../_static/gpaw_favicon.ico"/>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=2688544c"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/js/theme.js"></script>
+    <script src="../_static/js/versions.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Ag" href="Ag.html" />
+    <link rel="prev" title="Frequently asked exercise questions" href="../tutorialsexercises/faeq.html" /> 
+<script async type="text/javascript" src="/_/static/javascript/readthedocs-addons.js"></script><meta name="readthedocs-project-slug" content="gpaw" /><meta name="readthedocs-version-slug" content="latest" /><meta name="readthedocs-resolver-filename" content="/setups/setups.html" /><meta name="readthedocs-http-status" content="200" /></head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            GPAW
+          </a>
+              <div class="switch-menus">
+                <div class="version-switch"></div>
+                <div class="language-switch"></div>
+              </div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../algorithms.html">Features and algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../install.html">Installation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../documentation/documentation.html">Documentation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../tutorialsexercises/tutorialsexercises.html">Tutorials and exercises</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Atomic PAW Setups</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#setup-releases">Setup releases</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#periodic-table">Periodic table</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="Ag.html">Ag</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Al.html">Al</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ar.html">Ar</a></li>
+<li class="toctree-l3"><a class="reference internal" href="As.html">As</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Au.html">Au</a></li>
+<li class="toctree-l3"><a class="reference internal" href="B.html">B</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ba.html">Ba</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Be.html">Be</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Bi.html">Bi</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Br.html">Br</a></li>
+<li class="toctree-l3"><a class="reference internal" href="C.html">C</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ca.html">Ca</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Cd.html">Cd</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ce.html">Ce</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Cl.html">Cl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Co.html">Co</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Cr.html">Cr</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Cs.html">Cs</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Cu.html">Cu</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Dy.html">Dy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Er.html">Er</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Eu.html">Eu</a></li>
+<li class="toctree-l3"><a class="reference internal" href="F.html">F</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Fe.html">Fe</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ga.html">Ga</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Gd.html">Gd</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ge.html">Ge</a></li>
+<li class="toctree-l3"><a class="reference internal" href="H.html">H</a></li>
+<li class="toctree-l3"><a class="reference internal" href="He.html">He</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Hf.html">Hf</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Hg.html">Hg</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ho.html">Ho</a></li>
+<li class="toctree-l3"><a class="reference internal" href="I.html">I</a></li>
+<li class="toctree-l3"><a class="reference internal" href="In.html">In</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ir.html">Ir</a></li>
+<li class="toctree-l3"><a class="reference internal" href="K.html">K</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Kr.html">Kr</a></li>
+<li class="toctree-l3"><a class="reference internal" href="La.html">La</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Li.html">Li</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Lu.html">Lu</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Mg.html">Mg</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Mn.html">Mn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Mo.html">Mo</a></li>
+<li class="toctree-l3"><a class="reference internal" href="N.html">N</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Na.html">Na</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Nb.html">Nb</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Nd.html">Nd</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ne.html">Ne</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ni.html">Ni</a></li>
+<li class="toctree-l3"><a class="reference internal" href="O.html">O</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Os.html">Os</a></li>
+<li class="toctree-l3"><a class="reference internal" href="P.html">P</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Pb.html">Pb</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Pd.html">Pd</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Pm.html">Pm</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Pr.html">Pr</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Pt.html">Pt</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Rb.html">Rb</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Re.html">Re</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Rh.html">Rh</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Rn.html">Rn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ru.html">Ru</a></li>
+<li class="toctree-l3"><a class="reference internal" href="S.html">S</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Sb.html">Sb</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Sc.html">Sc</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Se.html">Se</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Si.html">Si</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Sm.html">Sm</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Sn.html">Sn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Sr.html">Sr</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ta.html">Ta</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Tb.html">Tb</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Te.html">Te</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Ti.html">Ti</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Tl.html">Tl</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Tm.html">Tm</a></li>
+<li class="toctree-l3"><a class="reference internal" href="V.html">V</a></li>
+<li class="toctree-l3"><a class="reference internal" href="W.html">W</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Xe.html">Xe</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Y.html">Y</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Yb.html">Yb</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Zn.html">Zn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="Zr.html">Zr</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#installation-of-paw-datasets">Installation of PAW datasets</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#where-gpaw-looks-for-paw-datasets">Where GPAW looks for PAW datasets</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#runtime-modification-in-python">Runtime modification in Python</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#advanced-topics">Advanced topics</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="generation_of_setups.html">Setup generation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pawxml.html">XML specification for atomic PAW datasets</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#acwf-benchmark">ACWF-benchmark</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../releasenotes.html">Release notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../gallery/gallery.html">Gallery</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ecosystem.html">GPAW ecosystem</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../contact.html">Contact</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../faq.html">Frequently Asked Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../devel/devel.html">Development</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../benchmarks/benchmarks.html">Perfomance index benchmarks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../summerschools/summerschools.html">Summer schools</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../workshops/workshops.html">Workshops</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../bugs.html">Bugs!</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../roadmap.html">Roadmap</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">GPAW</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div class=gpawtop>
+<a href=../genindex.html>index</a>
+| <a href=../py-modindex.html>modules</a>
+| <a href=https://gitlab.com/gpaw/gpaw>gitlab</a>
+
+| <a href="https://gitlab.com/gpaw/gpaw/blob/master/doc/setups/setups.rst">page source</a>
+
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="atomic-paw-setups">
+<span id="datasets"></span><span id="setups"></span><h1>Atomic PAW Setups<a class="headerlink" href="#atomic-paw-setups" title="Link to this heading"></a></h1>
+<p>A setup is to the PAW method what a pseudo-potential is to the
+pseudo-potential method.  All available setups are contained in
+<a class="reference internal" href="#setup-releases"><span class="std std-ref">tar-files</span></a>.  There are setups for the LDA,
+PBE, revPBE, RPBE and GLLBSC functionals.  Install them as described
+in the <a class="reference internal" href="#installation-of-paw-datasets"><span class="std std-ref">Installation of PAW datasets</span></a> section.  The setups are stored as
+compressed <a class="reference internal" href="pawxml.html#pawxml"><span class="std std-ref">XML specification for atomic PAW datasets</span></a> files.</p>
+<section id="setup-releases">
+<span id="id1"></span><h2>Setup releases<a class="headerlink" href="#setup-releases" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Date</p></th>
+<th class="head"><p>Tarfile</p></th>
+<th class="head"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Aug 31 2026</p></td>
+<td><p>26.8.0</p></td>
+<td><p>New PAW potential for flourine added (softer and more accurate).
+You can use it by
+specifying <code class="docutils literal notranslate"><span class="pre">setups={'F':</span> <span class="pre">'v2'}</span></code> (see also <a class="reference internal" href="../documentation/basic.html#manual-setups"><span class="std std-ref">PAW datasets or pseudopotentials</span></a>).
+It has been generated with the following command:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ gpaw dataset F -fPBE -w -t v2 -b
+</pre></div>
+</div>
+<p>There is also an LDA version.</p>
+</td>
+</tr>
+<tr class="row-odd"><td><p>Nov 27 2024</p></td>
+<td><p><a class="reference external" href="https://wiki.fysik.dtu.dk/gpaw-files/gpaw-setups-24.11.0.tar.gz">24.11.0</a></p></td>
+<td><p>PAW potentials for lanthanides added.
+They have been generated with the following command:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ gpaw dataset La -sw -r2.2 -P5s,6s,5p,6p,5d,d,4f,f,G -fPBE -b
+</pre></div>
+</div>
+<p>and similarly for Ce, Pr, Nd, Pm, Sm, Eu, Gd,
+Tb, Dy, Ho, Er, Tm, Yb and Lu.
+There are also LDA versions of the potentials.</p>
+</td>
+</tr>
+<tr class="row-even"><td><p>Feb 22 2024</p></td>
+<td><p><a class="reference external" href="https://wiki.fysik.dtu.dk/gpaw-files/gpaw-setups-24.1.0.tar.gz">24.1.0</a></p></td>
+<td><p>New 14 electron Cr PAW potential added.
+For high accuracy, it is recommended over the old 6-electron version
+(which is still the default).  You can use it by
+specifying <code class="docutils literal notranslate"><span class="pre">setups={'Cr':</span> <span class="pre">'14'}</span></code> (see also <a class="reference internal" href="../documentation/basic.html#manual-setups"><span class="std std-ref">PAW datasets or pseudopotentials</span></a>).
+It has been generated with the following command:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ gpaw dataset Cr -sw -r2.0 -P3s,4s,3p,4p,3d,d,F -fPBE -t 14 -b
+</pre></div>
+</div>
+<p>There is also an LDA version of the potential.</p>
+</td>
+</tr>
+<tr class="row-odd"><td><p>Mar 22 2016</p></td>
+<td><p><a class="reference external" href="https://wiki.fysik.dtu.dk/gpaw-files/gpaw-setups-0.9.20000.tar.gz">0.9.20000</a></p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>Mar 27 2014</p></td>
+<td><p><a class="reference external" href="https://wiki.fysik.dtu.dk/gpaw-files/gpaw-setups-0.9.11271.tar.gz">0.9.11271</a></p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>Oct 26 2012</p></td>
+<td><p><a class="reference external" href="https://wiki.fysik.dtu.dk/gpaw-files/gpaw-setups-0.9.9672.tar.gz">0.9.9672</a></p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>Apr 13 2011</p></td>
+<td><p><a class="reference external" href="https://wiki.fysik.dtu.dk/gpaw-files/gpaw-setups-0.8.7929.tar.gz">0.8.7929</a></p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>Apr 19 2010</p></td>
+<td><p><a class="reference external" href="https://wiki.fysik.dtu.dk/gpaw-files/gpaw-setups-0.6.6300.tar.gz">0.6.6300</a></p></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p>Jul 22 2009</p></td>
+<td><p><a class="reference external" href="https://wiki.fysik.dtu.dk/gpaw-files/gpaw-setups-0.5.3574.tar.gz">0.5.3574</a></p></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="periodic-table">
+<span id="id2"></span><h2>Periodic table<a class="headerlink" href="#periodic-table" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference external" href="H.html">H</a></p></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td><p><a class="reference external" href="He.html">He</a></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference external" href="Li.html">Li</a></p></td>
+<td><p><a class="reference external" href="Be.html">Be</a></p></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td><p><a class="reference external" href="B.html">B</a></p></td>
+<td><p><a class="reference external" href="C.html">C</a></p></td>
+<td><p><a class="reference external" href="N.html">N</a></p></td>
+<td><p><a class="reference external" href="O.html">O</a></p></td>
+<td><p><a class="reference external" href="F.html">F</a></p></td>
+<td><p><a class="reference external" href="Ne.html">Ne</a></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference external" href="Na.html">Na</a></p></td>
+<td><p><a class="reference external" href="Mg.html">Mg</a></p></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td><p><a class="reference external" href="Al.html">Al</a></p></td>
+<td><p><a class="reference external" href="Si.html">Si</a></p></td>
+<td><p><a class="reference external" href="P.html">P</a></p></td>
+<td><p><a class="reference external" href="S.html">S</a></p></td>
+<td><p><a class="reference external" href="Cl.html">Cl</a></p></td>
+<td><p><a class="reference external" href="Ar.html">Ar</a></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference external" href="K.html">K</a></p></td>
+<td><p><a class="reference external" href="Ca.html">Ca</a></p></td>
+<td><p><a class="reference external" href="Sc.html">Sc</a></p></td>
+<td><p><a class="reference external" href="Ti.html">Ti</a></p></td>
+<td><p><a class="reference external" href="V.html">V</a></p></td>
+<td><p><a class="reference external" href="Cr.html">Cr</a></p></td>
+<td><p><a class="reference external" href="Mn.html">Mn</a></p></td>
+<td><p><a class="reference external" href="Fe.html">Fe</a></p></td>
+<td><p><a class="reference external" href="Co.html">Co</a></p></td>
+<td><p><a class="reference external" href="Ni.html">Ni</a></p></td>
+<td><p><a class="reference external" href="Cu.html">Cu</a></p></td>
+<td><p><a class="reference external" href="Zn.html">Zn</a></p></td>
+<td><p><a class="reference external" href="Ga.html">Ga</a></p></td>
+<td><p><a class="reference external" href="Ge.html">Ge</a></p></td>
+<td><p><a class="reference external" href="As.html">As</a></p></td>
+<td><p><a class="reference external" href="Se.html">Se</a></p></td>
+<td><p><a class="reference external" href="Br.html">Br</a></p></td>
+<td><p><a class="reference external" href="Kr.html">Kr</a></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference external" href="Rb.html">Rb</a></p></td>
+<td><p><a class="reference external" href="Sr.html">Sr</a></p></td>
+<td><p><a class="reference external" href="Y.html">Y</a></p></td>
+<td><p><a class="reference external" href="Zr.html">Zr</a></p></td>
+<td><p><a class="reference external" href="Nb.html">Nb</a></p></td>
+<td><p><a class="reference external" href="Mo.html">Mo</a></p></td>
+<td><p>Tc</p></td>
+<td><p><a class="reference external" href="Ru.html">Ru</a></p></td>
+<td><p><a class="reference external" href="Rh.html">Rh</a></p></td>
+<td><p><a class="reference external" href="Pd.html">Pd</a></p></td>
+<td><p><a class="reference external" href="Ag.html">Ag</a></p></td>
+<td><p><a class="reference external" href="Cd.html">Cd</a></p></td>
+<td><p><a class="reference external" href="In.html">In</a></p></td>
+<td><p><a class="reference external" href="Sn.html">Sn</a></p></td>
+<td><p><a class="reference external" href="Sb.html">Sb</a></p></td>
+<td><p><a class="reference external" href="Te.html">Te</a></p></td>
+<td><p><a class="reference external" href="I.html">I</a></p></td>
+<td><p><a class="reference external" href="Xe.html">Xe</a></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference external" href="Cs.html">Cs</a></p></td>
+<td><p><a class="reference external" href="Ba.html">Ba</a></p></td>
+<td></td>
+<td><p><a class="reference external" href="Hf.html">Hf</a></p></td>
+<td><p><a class="reference external" href="Ta.html">Ta</a></p></td>
+<td><p><a class="reference external" href="W.html">W</a></p></td>
+<td><p><a class="reference external" href="Re.html">Re</a></p></td>
+<td><p><a class="reference external" href="Os.html">Os</a></p></td>
+<td><p><a class="reference external" href="Ir.html">Ir</a></p></td>
+<td><p><a class="reference external" href="Pt.html">Pt</a></p></td>
+<td><p><a class="reference external" href="Au.html">Au</a></p></td>
+<td><p><a class="reference external" href="Hg.html">Hg</a></p></td>
+<td><p><a class="reference external" href="Tl.html">Tl</a></p></td>
+<td><p><a class="reference external" href="Pb.html">Pb</a></p></td>
+<td><p><a class="reference external" href="Bi.html">Bi</a></p></td>
+<td><p>Po</p></td>
+<td><p>At</p></td>
+<td><p><a class="reference external" href="Rn.html">Rn</a></p></td>
+</tr>
+<tr class="row-odd"><td><p></p></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="row-even"><td><p></p></td>
+<td></td>
+<td><p><a class="reference external" href="La.html">La</a></p></td>
+<td><p><a class="reference external" href="Ce.html">Ce</a></p></td>
+<td><p><a class="reference external" href="Pr.html">Pr</a></p></td>
+<td><p><a class="reference external" href="Nd.html">Nd</a></p></td>
+<td><p><a class="reference external" href="Pm.html">Pm</a></p></td>
+<td><p><a class="reference external" href="Sm.html">Sm</a></p></td>
+<td><p><a class="reference external" href="Eu.html">Eu</a></p></td>
+<td><p><a class="reference external" href="Gd.html">Gd</a></p></td>
+<td><p><a class="reference external" href="Tb.html">Tb</a></p></td>
+<td><p><a class="reference external" href="Dy.html">Dy</a></p></td>
+<td><p><a class="reference external" href="Ho.html">Ho</a></p></td>
+<td><p><a class="reference external" href="Er.html">Er</a></p></td>
+<td><p><a class="reference external" href="Tm.html">Tm</a></p></td>
+<td><p><a class="reference external" href="Yb.html">Yb</a></p></td>
+<td><p><a class="reference external" href="Lu.html">Lu</a></p></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<div class="toctree-wrapper compound">
+</div>
+<p><a class="extlink-xkcd reference external" href="https://xkcd.com/2975">Old PAW-potentials</a> (no longer in use).</p>
+</section>
+<section id="installation-of-paw-datasets">
+<span id="id3"></span><h2>Installation of PAW datasets<a class="headerlink" href="#installation-of-paw-datasets" title="Link to this heading"></a></h2>
+<p>A basic PAW dataset has been installed as part of the default
+installation;
+additional PAW datasets can be installed automatically or manually.</p>
+<p>To install them automatically, run <strong class="command">gpaw install-data
+--{&lt;dataset&gt;} {&lt;dir&gt;}</strong>.  This downloads and unpacks the newest package
+into <code class="file docutils literal notranslate"><em><span class="pre">&lt;dir&gt;</span></em><span class="pre">/</span><em><span class="pre">&lt;name&gt;</span></em><span class="pre">-</span><em><span class="pre">&lt;version&gt;</span></em></code>.  When prompted, answer
+yes (y) to register the path in the GPAW configuration file.</p>
+<p>To manually install the setups, do as follows:</p>
+<ol class="arabic">
+<li><p>Get the tar file <code class="file docutils literal notranslate"><span class="pre">gpaw-setups-</span><em><span class="pre">&lt;version&gt;</span></em><span class="pre">.tar.gz</span></code>
+of the &lt;version&gt; of PAW datasets from the <a class="reference internal" href="#setups"><span class="std std-ref">Atomic PAW Setups</span></a> page
+and unpack it somewhere, preferably in <code class="docutils literal notranslate"><span class="pre">$HOME</span></code>
+(<code class="docutils literal notranslate"><span class="pre">cd;</span> <span class="pre">tar</span> <span class="pre">-xf</span> <span class="pre">gpaw-setups-&lt;version&gt;.tar.gz</span></code>) - it could
+also be somewhere global where
+many users can access it like in <code class="file docutils literal notranslate"><span class="pre">/usr/share/gpaw-setups/</span></code>.
+There will now be a subdirectory <code class="file docutils literal notranslate"><span class="pre">gpaw-setups-</span><em><span class="pre">&lt;version&gt;</span></em><span class="pre">/</span></code>
+containing all the atomic data for the most commonly used functionals.</p></li>
+<li><p>Set the environment variable <span class="target" id="index-0"></span><a class="reference internal" href="#envvar-GPAW_SETUP_PATH"><code class="xref std std-envvar docutils literal notranslate"><span class="pre">GPAW_SETUP_PATH</span></code></a>
+to point to the directory
+<code class="file docutils literal notranslate"><span class="pre">gpaw-setups-</span><em><span class="pre">&lt;version&gt;</span></em><span class="pre">/</span></code>, e.g. for bash users, you would put into
+<code class="file docutils literal notranslate"><span class="pre">~/.bashrc</span></code>:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">export</span> <span class="n">GPAW_SETUP_PATH</span><span class="o">=~/</span><span class="n">gpaw</span><span class="o">-</span><span class="n">setups</span><span class="o">-&lt;</span><span class="n">version</span><span class="o">&gt;</span>
+</pre></div>
+</div>
+<p>Refer to <a class="reference internal" href="generation_of_setups.html#using-your-own-setups"><span class="std std-ref">Using your own setups</span></a> for alternative way of
+setting the location of PAW datasets.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>In case of several locations of PAW datasets the first found setup
+file is used.</p>
+</div>
+</li>
+</ol>
+<dl class="std envvar">
+<dt class="sig sig-object std" id="envvar-GPAW_SETUP_PATH">
+<span class="sig-name descname"><span class="pre">GPAW_SETUP_PATH</span></span><a class="headerlink" href="#envvar-GPAW_SETUP_PATH" title="Link to this definition"></a></dt>
+<dd><p>Colon-separated paths to folders containing the PAW datasets.</p>
+</dd></dl>
+
+<p>See also <a class="reference external" href="https://physics.nist.gov/PhysRefData/DFTdata/Tables/ptable.html">NIST Atomic Reference Data</a>.</p>
+<section id="where-gpaw-looks-for-paw-datasets">
+<h3>Where GPAW looks for PAW datasets<a class="headerlink" href="#where-gpaw-looks-for-paw-datasets" title="Link to this heading"></a></h3>
+<p>When running a calculation, GPAW searches for PAW setup datasets in the
+directories listed in the Python list <code class="docutils literal notranslate"><span class="pre">gpaw.setup_paths</span></code>.</p>
+<p>GPAW constructs this search list at startup with the following priority order:</p>
+<ol class="arabic simple">
+<li><p><strong>The environment variable :envvar:`GPAW_SETUP_PATH`:</strong>
+Directories specified in this colon-separated shell environment variable are
+prepended to the front of <code class="docutils literal notranslate"><span class="pre">gpaw.setup_paths</span></code>, giving them the highest
+precedence.</p></li>
+<li><p><strong>User configuration (:file:`~/.gpaw/rc.py`):</strong>
+Directories configured or appended to <code class="docutils literal notranslate"><span class="pre">gpaw.setup_paths</span></code> via the user
+rc file (typically created or updated when running <strong class="command">gpaw install-data</strong>).</p></li>
+<li><p><strong>The ``gpaw-data`` Python package:</strong>
+If installed, setups provided by the <code class="docutils literal notranslate"><span class="pre">gpaw-data</span></code> package serve as the
+default fallback at the end of the list.</p></li>
+</ol>
+<section id="runtime-modification-in-python">
+<h4>Runtime modification in Python<a class="headerlink" href="#runtime-modification-in-python" title="Link to this heading"></a></h4>
+<p>You can inspect or modify the search paths dynamically inside a Python script:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">gpaw</span>
+
+<span class="c1"># Inspect current paths</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">gpaw</span><span class="o">.</span><span class="n">setup_paths</span><span class="p">)</span>
+
+<span class="c1"># Prepend a custom directory to give it top priority</span>
+<span class="n">gpaw</span><span class="o">.</span><span class="n">setup_paths</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s1">'/path/to/custom/setups'</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>When GPAW needs a setup for an element, it iterates through <code class="docutils literal notranslate"><span class="pre">gpaw.setup_paths</span></code>
+in order and uses the first matching setup file it finds.</p>
+</section>
+</section>
+</section>
+<section id="advanced-topics">
+<h2>Advanced topics<a class="headerlink" href="#advanced-topics" title="Link to this heading"></a></h2>
+<div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="generation_of_setups.html">Setup generation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="pawxml.html">XML specification for atomic PAW datasets</a></li>
+</ul>
+</div>
+</section>
+<section id="acwf-benchmark">
+<span id="id4"></span><h2>ACWF-benchmark<a class="headerlink" href="#acwf-benchmark" title="Link to this heading"></a></h2>
+<p>Equation-of-state calculations for the 10 reference systems from
+the <a class="reference external" href="https://acwf-verification.materialscloud.org/">AiiDA common workflows (ACWF) benchmark</a>:
+DIAMOND, FCC, SC, BCC, XO3, XO, X4O6, XO2, X4O10, X2O.</p>
+<p>See <a class="reference external" href="https://gitlab.com/gpaw/gpaw/blob/master/gpaw/utilities/acwf.py">gpaw/utilities/acwf.py</a> for how to run these calculation.</p>
+<p>The following table shows the errors in lattice constant in %
+compared to accurate Wien2k results.  Calculations are done for:</p>
+<ul class="simple">
+<li><p>PW-mode calculations with <code class="docutils literal notranslate"><span class="pre">ecut=1000</span></code> (columns 3-5)</p></li>
+<li><p>LCAO-mode calculations with <code class="docutils literal notranslate"><span class="pre">h=0.12</span></code> (columns 6-8)</p></li>
+</ul>
+<p>The columns are:</p>
+<ol class="arabic simple">
+<li><p>atomic number</p></li>
+<li><p>PAW-potential name</p></li>
+<li><p>number of errors (out of the 10 systems) (PW)</p></li>
+<li><p>maximum absolute error (PW)</p></li>
+<li><p>mean absolute error (PW)</p></li>
+<li><p>number of errors (out of the 10 systems) (LCAO)</p></li>
+<li><p>maximum absolute error (LCAO)</p></li>
+<li><p>mean absolute error (LCAO)</p></li>
+</ol>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>number</p></th>
+<th class="head"><p>name</p></th>
+<th class="head"><p>errors</p></th>
+<th class="head"><p>max</p></th>
+<th class="head"><p>mean</p></th>
+<th class="head"><p>errors</p></th>
+<th class="head"><p>max</p></th>
+<th class="head"><p>mean</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>8</p></td>
+<td><p>O</p></td>
+<td><p>0</p></td>
+<td><p>0.03</p></td>
+<td><p>0.02</p></td>
+<td><p>0</p></td>
+<td><p>0.86</p></td>
+<td><p>0.33</p></td>
+</tr>
+<tr class="row-odd"><td><p>5</p></td>
+<td><p>B</p></td>
+<td><p>0</p></td>
+<td><p>0.05</p></td>
+<td><p>0.02</p></td>
+<td><p>0</p></td>
+<td><p>0.57</p></td>
+<td><p>0.33</p></td>
+</tr>
+<tr class="row-even"><td><p>6</p></td>
+<td><p>C</p></td>
+<td><p>0</p></td>
+<td><p>0.07</p></td>
+<td><p>0.03</p></td>
+<td><p>0</p></td>
+<td><p>0.65</p></td>
+<td><p>0.26</p></td>
+</tr>
+<tr class="row-odd"><td><p>1</p></td>
+<td><p>H</p></td>
+<td><p>0</p></td>
+<td><p>0.10</p></td>
+<td><p>0.02</p></td>
+<td><p>0</p></td>
+<td><p>0.56</p></td>
+<td><p>0.20</p></td>
+</tr>
+<tr class="row-even"><td><p>12</p></td>
+<td><p>Mg</p></td>
+<td><p>0</p></td>
+<td><p>0.10</p></td>
+<td><p>0.05</p></td>
+<td><p>0</p></td>
+<td><p>0.87</p></td>
+<td><p>0.39</p></td>
+</tr>
+<tr class="row-odd"><td><p>17</p></td>
+<td><p>Cl</p></td>
+<td><p>0</p></td>
+<td><p>0.11</p></td>
+<td><p>0.03</p></td>
+<td><p>0</p></td>
+<td><p>1.52</p></td>
+<td><p>0.79</p></td>
+</tr>
+<tr class="row-even"><td><p>42</p></td>
+<td><p>Mo</p></td>
+<td><p>0</p></td>
+<td><p>0.11</p></td>
+<td><p>0.06</p></td>
+<td><p>0</p></td>
+<td><p>1.17</p></td>
+<td><p>0.63</p></td>
+</tr>
+<tr class="row-odd"><td><p>10</p></td>
+<td><p>Ne</p></td>
+<td><p>0</p></td>
+<td><p>0.11</p></td>
+<td><p>0.05</p></td>
+<td><p>2</p></td>
+<td><p>25.83</p></td>
+<td><p>10.35</p></td>
+</tr>
+<tr class="row-even"><td><p>19</p></td>
+<td><p>K</p></td>
+<td><p>0</p></td>
+<td><p>0.12</p></td>
+<td><p>0.04</p></td>
+<td><p>0</p></td>
+<td><p>3.31</p></td>
+<td><p>1.19</p></td>
+</tr>
+<tr class="row-odd"><td><p>78</p></td>
+<td><p>Pt</p></td>
+<td><p>0</p></td>
+<td><p>0.14</p></td>
+<td><p>0.06</p></td>
+<td><p>0</p></td>
+<td><p>1.56</p></td>
+<td><p>0.55</p></td>
+</tr>
+<tr class="row-even"><td><p>73</p></td>
+<td><p>Ta</p></td>
+<td><p>0</p></td>
+<td><p>0.15</p></td>
+<td><p>0.05</p></td>
+<td><p>0</p></td>
+<td><p>0.60</p></td>
+<td><p>0.35</p></td>
+</tr>
+<tr class="row-odd"><td><p>74</p></td>
+<td><p>W</p></td>
+<td><p>0</p></td>
+<td><p>0.15</p></td>
+<td><p>0.07</p></td>
+<td><p>0</p></td>
+<td><p>0.73</p></td>
+<td><p>0.39</p></td>
+</tr>
+<tr class="row-even"><td><p>7</p></td>
+<td><p>N</p></td>
+<td><p>0</p></td>
+<td><p>0.17</p></td>
+<td><p>0.03</p></td>
+<td><p>0</p></td>
+<td><p>0.23</p></td>
+<td><p>0.11</p></td>
+</tr>
+<tr class="row-odd"><td><p>75</p></td>
+<td><p>Re</p></td>
+<td><p>0</p></td>
+<td><p>0.18</p></td>
+<td><p>0.09</p></td>
+<td><p>0</p></td>
+<td><p>0.78</p></td>
+<td><p>0.42</p></td>
+</tr>
+<tr class="row-even"><td><p>44</p></td>
+<td><p>Ru</p></td>
+<td><p>0</p></td>
+<td><p>0.18</p></td>
+<td><p>0.08</p></td>
+<td><p>0</p></td>
+<td><p>1.05</p></td>
+<td><p>0.53</p></td>
+</tr>
+<tr class="row-odd"><td><p>47</p></td>
+<td><p>Ag</p></td>
+<td><p>0</p></td>
+<td><p>0.19</p></td>
+<td><p>0.07</p></td>
+<td><p>0</p></td>
+<td><p>0.92</p></td>
+<td><p>0.36</p></td>
+</tr>
+<tr class="row-even"><td><p>2</p></td>
+<td><p>He</p></td>
+<td><p>0</p></td>
+<td><p>0.19</p></td>
+<td><p>0.08</p></td>
+<td><p>3</p></td>
+<td><p>18.69</p></td>
+<td><p>6.69</p></td>
+</tr>
+<tr class="row-odd"><td><p>57</p></td>
+<td><p>La</p></td>
+<td><p>0</p></td>
+<td><p>0.19</p></td>
+<td><p>0.10</p></td>
+<td><p>0</p></td>
+<td><p>13.16</p></td>
+<td><p>2.80</p></td>
+</tr>
+<tr class="row-even"><td><p>30</p></td>
+<td><p>Zn</p></td>
+<td><p>0</p></td>
+<td><p>0.20</p></td>
+<td><p>0.09</p></td>
+<td><p>0</p></td>
+<td><p>1.70</p></td>
+<td><p>0.47</p></td>
+</tr>
+<tr class="row-odd"><td><p>72</p></td>
+<td><p>Hf</p></td>
+<td><p>0</p></td>
+<td><p>0.20</p></td>
+<td><p>0.10</p></td>
+<td><p>0</p></td>
+<td><p>0.49</p></td>
+<td><p>0.29</p></td>
+</tr>
+<tr class="row-even"><td><p>28</p></td>
+<td><p>Ni.10</p></td>
+<td><p>0</p></td>
+<td><p>0.21</p></td>
+<td><p>0.11</p></td>
+<td><p>0</p></td>
+<td><p>1.55</p></td>
+<td><p>0.82</p></td>
+</tr>
+<tr class="row-odd"><td><p>16</p></td>
+<td><p>S</p></td>
+<td><p>0</p></td>
+<td><p>0.22</p></td>
+<td><p>0.05</p></td>
+<td><p>0</p></td>
+<td><p>2.57</p></td>
+<td><p>0.62</p></td>
+</tr>
+<tr class="row-even"><td><p>39</p></td>
+<td><p>Y</p></td>
+<td><p>0</p></td>
+<td><p>0.23</p></td>
+<td><p>0.13</p></td>
+<td><p>0</p></td>
+<td><p>0.44</p></td>
+<td><p>0.15</p></td>
+</tr>
+<tr class="row-odd"><td><p>77</p></td>
+<td><p>Ir</p></td>
+<td><p>0</p></td>
+<td><p>0.23</p></td>
+<td><p>0.13</p></td>
+<td><p>0</p></td>
+<td><p>1.29</p></td>
+<td><p>0.51</p></td>
+</tr>
+<tr class="row-even"><td><p>24</p></td>
+<td><p>Cr.14</p></td>
+<td><p>0</p></td>
+<td><p>0.24</p></td>
+<td><p>0.14</p></td>
+<td><p>0</p></td>
+<td><p>1.43</p></td>
+<td><p>0.62</p></td>
+</tr>
+<tr class="row-odd"><td><p>34</p></td>
+<td><p>Se</p></td>
+<td><p>0</p></td>
+<td><p>0.25</p></td>
+<td><p>0.06</p></td>
+<td><p>0</p></td>
+<td><p>1.99</p></td>
+<td><p>0.33</p></td>
+</tr>
+<tr class="row-even"><td><p>9</p></td>
+<td><p>F</p></td>
+<td><p>0</p></td>
+<td><p>0.25</p></td>
+<td><p>0.04</p></td>
+<td><p>0</p></td>
+<td><p>2.43</p></td>
+<td><p>1.43</p></td>
+</tr>
+<tr class="row-odd"><td><p>46</p></td>
+<td><p>Pd</p></td>
+<td><p>0</p></td>
+<td><p>0.26</p></td>
+<td><p>0.12</p></td>
+<td><p>0</p></td>
+<td><p>1.68</p></td>
+<td><p>0.43</p></td>
+</tr>
+<tr class="row-even"><td><p>18</p></td>
+<td><p>Ar</p></td>
+<td><p>0</p></td>
+<td><p>0.27</p></td>
+<td><p>0.06</p></td>
+<td><p>2</p></td>
+<td><p>21.07</p></td>
+<td><p>5.89</p></td>
+</tr>
+<tr class="row-odd"><td><p>50</p></td>
+<td><p>Sn</p></td>
+<td><p>0</p></td>
+<td><p>0.29</p></td>
+<td><p>0.19</p></td>
+<td><p>0</p></td>
+<td><p>0.55</p></td>
+<td><p>0.28</p></td>
+</tr>
+<tr class="row-even"><td><p>40</p></td>
+<td><p>Zr</p></td>
+<td><p>0</p></td>
+<td><p>0.29</p></td>
+<td><p>0.18</p></td>
+<td><p>0</p></td>
+<td><p>0.60</p></td>
+<td><p>0.29</p></td>
+</tr>
+<tr class="row-odd"><td><p>22</p></td>
+<td><p>Ti</p></td>
+<td><p>0</p></td>
+<td><p>0.31</p></td>
+<td><p>0.18</p></td>
+<td><p>0</p></td>
+<td><p>1.26</p></td>
+<td><p>0.46</p></td>
+</tr>
+<tr class="row-even"><td><p>41</p></td>
+<td><p>Nb</p></td>
+<td><p>0</p></td>
+<td><p>0.32</p></td>
+<td><p>0.20</p></td>
+<td><p>0</p></td>
+<td><p>0.70</p></td>
+<td><p>0.38</p></td>
+</tr>
+<tr class="row-odd"><td><p>76</p></td>
+<td><p>Os</p></td>
+<td><p>0</p></td>
+<td><p>0.32</p></td>
+<td><p>0.23</p></td>
+<td><p>0</p></td>
+<td><p>0.70</p></td>
+<td><p>0.35</p></td>
+</tr>
+<tr class="row-even"><td><p>11</p></td>
+<td><p>Na</p></td>
+<td><p>0</p></td>
+<td><p>0.33</p></td>
+<td><p>0.09</p></td>
+<td><p>0</p></td>
+<td><p>0.81</p></td>
+<td><p>0.30</p></td>
+</tr>
+<tr class="row-odd"><td><p>32</p></td>
+<td><p>Ge</p></td>
+<td><p>0</p></td>
+<td><p>0.34</p></td>
+<td><p>0.20</p></td>
+<td><p>0</p></td>
+<td><p>1.08</p></td>
+<td><p>0.58</p></td>
+</tr>
+<tr class="row-even"><td><p>83</p></td>
+<td><p>Bi</p></td>
+<td><p>0</p></td>
+<td><p>0.34</p></td>
+<td><p>0.13</p></td>
+<td><p>0</p></td>
+<td><p>1.52</p></td>
+<td><p>0.32</p></td>
+</tr>
+<tr class="row-odd"><td><p>51</p></td>
+<td><p>Sb</p></td>
+<td><p>0</p></td>
+<td><p>0.35</p></td>
+<td><p>0.22</p></td>
+<td><p>0</p></td>
+<td><p>1.08</p></td>
+<td><p>0.25</p></td>
+</tr>
+<tr class="row-even"><td><p>71</p></td>
+<td><p>Lu</p></td>
+<td><p>0</p></td>
+<td><p>0.36</p></td>
+<td><p>0.18</p></td>
+<td><p>1</p></td>
+<td><p>3.27</p></td>
+<td><p>1.79</p></td>
+</tr>
+<tr class="row-odd"><td><p>13</p></td>
+<td><p>Al</p></td>
+<td><p>0</p></td>
+<td><p>0.39</p></td>
+<td><p>0.12</p></td>
+<td><p>0</p></td>
+<td><p>1.03</p></td>
+<td><p>0.61</p></td>
+</tr>
+<tr class="row-even"><td><p>15</p></td>
+<td><p>P</p></td>
+<td><p>0</p></td>
+<td><p>0.39</p></td>
+<td><p>0.12</p></td>
+<td><p>0</p></td>
+<td><p>1.58</p></td>
+<td><p>1.00</p></td>
+</tr>
+<tr class="row-odd"><td><p>21</p></td>
+<td><p>Sc</p></td>
+<td><p>0</p></td>
+<td><p>0.39</p></td>
+<td><p>0.10</p></td>
+<td><p>0</p></td>
+<td><p>1.03</p></td>
+<td><p>0.38</p></td>
+</tr>
+<tr class="row-even"><td><p>12</p></td>
+<td><p>Mg.2</p></td>
+<td><p>0</p></td>
+<td><p>0.40</p></td>
+<td><p>0.15</p></td>
+<td><p>1</p></td>
+<td><p>9.85</p></td>
+<td><p>2.27</p></td>
+</tr>
+<tr class="row-odd"><td><p>20</p></td>
+<td><p>Ca</p></td>
+<td><p>0</p></td>
+<td><p>0.40</p></td>
+<td><p>0.20</p></td>
+<td><p>0</p></td>
+<td><p>0.58</p></td>
+<td><p>0.24</p></td>
+</tr>
+<tr class="row-even"><td><p>49</p></td>
+<td><p>In</p></td>
+<td><p>0</p></td>
+<td><p>0.41</p></td>
+<td><p>0.22</p></td>
+<td><p>0</p></td>
+<td><p>0.70</p></td>
+<td><p>0.27</p></td>
+</tr>
+<tr class="row-odd"><td><p>38</p></td>
+<td><p>Sr</p></td>
+<td><p>0</p></td>
+<td><p>0.43</p></td>
+<td><p>0.24</p></td>
+<td><p>0</p></td>
+<td><p>2.38</p></td>
+<td><p>0.65</p></td>
+</tr>
+<tr class="row-even"><td><p>14</p></td>
+<td><p>Si</p></td>
+<td><p>0</p></td>
+<td><p>0.47</p></td>
+<td><p>0.20</p></td>
+<td><p>0</p></td>
+<td><p>1.49</p></td>
+<td><p>0.85</p></td>
+</tr>
+<tr class="row-odd"><td><p>48</p></td>
+<td><p>Cd</p></td>
+<td><p>0</p></td>
+<td><p>0.48</p></td>
+<td><p>0.27</p></td>
+<td><p>0</p></td>
+<td><p>1.51</p></td>
+<td><p>0.65</p></td>
+</tr>
+<tr class="row-even"><td><p>82</p></td>
+<td><p>Pb</p></td>
+<td><p>0</p></td>
+<td><p>0.49</p></td>
+<td><p>0.31</p></td>
+<td><p>0</p></td>
+<td><p>0.98</p></td>
+<td><p>0.23</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>Be</p></td>
+<td><p>0</p></td>
+<td><p>0.50</p></td>
+<td><p>0.31</p></td>
+<td><p>0</p></td>
+<td><p>1.31</p></td>
+<td><p>0.63</p></td>
+</tr>
+<tr class="row-even"><td><p>23</p></td>
+<td><p>V</p></td>
+<td><p>0</p></td>
+<td><p>0.50</p></td>
+<td><p>0.34</p></td>
+<td><p>0</p></td>
+<td><p>1.99</p></td>
+<td><p>1.11</p></td>
+</tr>
+<tr class="row-odd"><td><p>27</p></td>
+<td><p>Co</p></td>
+<td><p>0</p></td>
+<td><p>0.53</p></td>
+<td><p>0.26</p></td>
+<td><p>0</p></td>
+<td><p>0.80</p></td>
+<td><p>0.47</p></td>
+</tr>
+<tr class="row-even"><td><p>45</p></td>
+<td><p>Rh</p></td>
+<td><p>0</p></td>
+<td><p>0.56</p></td>
+<td><p>0.36</p></td>
+<td><p>0</p></td>
+<td><p>1.89</p></td>
+<td><p>1.00</p></td>
+</tr>
+<tr class="row-odd"><td><p>25</p></td>
+<td><p>Mn</p></td>
+<td><p>0</p></td>
+<td><p>0.56</p></td>
+<td><p>0.38</p></td>
+<td><p>0</p></td>
+<td><p>1.60</p></td>
+<td><p>1.21</p></td>
+</tr>
+<tr class="row-even"><td><p>86</p></td>
+<td><p>Rn</p></td>
+<td><p>0</p></td>
+<td><p>0.58</p></td>
+<td><p>0.20</p></td>
+<td><p>3</p></td>
+<td><p>6.17</p></td>
+<td><p>1.96</p></td>
+</tr>
+<tr class="row-odd"><td><p>81</p></td>
+<td><p>Tl</p></td>
+<td><p>0</p></td>
+<td><p>0.64</p></td>
+<td><p>0.37</p></td>
+<td><p>0</p></td>
+<td><p>1.17</p></td>
+<td><p>0.32</p></td>
+</tr>
+<tr class="row-even"><td><p>52</p></td>
+<td><p>Te</p></td>
+<td><p>0</p></td>
+<td><p>0.65</p></td>
+<td><p>0.39</p></td>
+<td><p>0</p></td>
+<td><p>2.70</p></td>
+<td><p>0.45</p></td>
+</tr>
+<tr class="row-odd"><td><p>28</p></td>
+<td><p>Ni</p></td>
+<td><p>0</p></td>
+<td><p>0.66</p></td>
+<td><p>0.45</p></td>
+<td><p>0</p></td>
+<td><p>1.58</p></td>
+<td><p>1.02</p></td>
+</tr>
+<tr class="row-even"><td><p>33</p></td>
+<td><p>As</p></td>
+<td><p>0</p></td>
+<td><p>0.67</p></td>
+<td><p>0.11</p></td>
+<td><p>0</p></td>
+<td><p>1.30</p></td>
+<td><p>0.27</p></td>
+</tr>
+<tr class="row-odd"><td><p>54</p></td>
+<td><p>Xe</p></td>
+<td><p>0</p></td>
+<td><p>0.70</p></td>
+<td><p>0.25</p></td>
+<td><p>1</p></td>
+<td><p>11.94</p></td>
+<td><p>4.24</p></td>
+</tr>
+<tr class="row-even"><td><p>37</p></td>
+<td><p>Rb</p></td>
+<td><p>0</p></td>
+<td><p>0.70</p></td>
+<td><p>0.17</p></td>
+<td><p>0</p></td>
+<td><p>8.56</p></td>
+<td><p>2.00</p></td>
+</tr>
+<tr class="row-odd"><td><p>58</p></td>
+<td><p>Ce</p></td>
+<td><p>0</p></td>
+<td><p>0.70</p></td>
+<td><p>0.26</p></td>
+<td><p>0</p></td>
+<td><p>18.88</p></td>
+<td><p>3.03</p></td>
+</tr>
+<tr class="row-even"><td><p>29</p></td>
+<td><p>Cu</p></td>
+<td><p>0</p></td>
+<td><p>0.73</p></td>
+<td><p>0.41</p></td>
+<td><p>0</p></td>
+<td><p>0.87</p></td>
+<td><p>0.38</p></td>
+</tr>
+<tr class="row-odd"><td><p>35</p></td>
+<td><p>Br</p></td>
+<td><p>0</p></td>
+<td><p>0.73</p></td>
+<td><p>0.19</p></td>
+<td><p>0</p></td>
+<td><p>1.41</p></td>
+<td><p>0.70</p></td>
+</tr>
+<tr class="row-even"><td><p>80</p></td>
+<td><p>Hg</p></td>
+<td><p>1</p></td>
+<td><p>0.77</p></td>
+<td><p>0.30</p></td>
+<td><p>1</p></td>
+<td><p>6.69</p></td>
+<td><p>1.40</p></td>
+</tr>
+<tr class="row-odd"><td><p>36</p></td>
+<td><p>Kr</p></td>
+<td><p>0</p></td>
+<td><p>0.88</p></td>
+<td><p>0.19</p></td>
+<td><p>0</p></td>
+<td><p>23.30</p></td>
+<td><p>7.58</p></td>
+</tr>
+<tr class="row-even"><td><p>68</p></td>
+<td><p>Er</p></td>
+<td><p>0</p></td>
+<td><p>0.90</p></td>
+<td><p>0.56</p></td>
+<td><p>1</p></td>
+<td><p>11.42</p></td>
+<td><p>2.10</p></td>
+</tr>
+<tr class="row-odd"><td><p>69</p></td>
+<td><p>Tm</p></td>
+<td><p>0</p></td>
+<td><p>0.91</p></td>
+<td><p>0.52</p></td>
+<td><p>0</p></td>
+<td><p>8.81</p></td>
+<td><p>2.13</p></td>
+</tr>
+<tr class="row-even"><td><p>26</p></td>
+<td><p>Fe</p></td>
+<td><p>0</p></td>
+<td><p>0.93</p></td>
+<td><p>0.48</p></td>
+<td><p>0</p></td>
+<td><p>1.25</p></td>
+<td><p>0.68</p></td>
+</tr>
+<tr class="row-odd"><td><p>70</p></td>
+<td><p>Yb</p></td>
+<td><p>0</p></td>
+<td><p>0.94</p></td>
+<td><p>0.47</p></td>
+<td><p>0</p></td>
+<td><p>9.98</p></td>
+<td><p>2.19</p></td>
+</tr>
+<tr class="row-even"><td><p>11</p></td>
+<td><p>Na.1</p></td>
+<td><p>0</p></td>
+<td><p>0.95</p></td>
+<td><p>0.21</p></td>
+<td><p>0</p></td>
+<td><p>1.76</p></td>
+<td><p>0.68</p></td>
+</tr>
+<tr class="row-odd"><td><p>52</p></td>
+<td><p>Te.16</p></td>
+<td><p>0</p></td>
+<td><p>1.00</p></td>
+<td><p>0.60</p></td>
+<td><p>0</p></td>
+<td><p>2.33</p></td>
+<td><p>1.21</p></td>
+</tr>
+<tr class="row-even"><td><p>24</p></td>
+<td><p>Cr</p></td>
+<td><p>0</p></td>
+<td><p>1.05</p></td>
+<td><p>0.40</p></td>
+<td><p>0</p></td>
+<td><p>1.45</p></td>
+<td><p>0.82</p></td>
+</tr>
+<tr class="row-odd"><td><p>25</p></td>
+<td><p>Mn.7</p></td>
+<td><p>0</p></td>
+<td><p>1.15</p></td>
+<td><p>0.58</p></td>
+<td><p>0</p></td>
+<td><p>1.53</p></td>
+<td><p>0.84</p></td>
+</tr>
+<tr class="row-even"><td><p>46</p></td>
+<td><p>Pd.10</p></td>
+<td><p>0</p></td>
+<td><p>1.17</p></td>
+<td><p>0.37</p></td>
+<td><p>0</p></td>
+<td><p>1.70</p></td>
+<td><p>0.36</p></td>
+</tr>
+<tr class="row-odd"><td><p>56</p></td>
+<td><p>Ba</p></td>
+<td><p>1</p></td>
+<td><p>1.22</p></td>
+<td><p>0.59</p></td>
+<td><p>1</p></td>
+<td><p>2.57</p></td>
+<td><p>0.74</p></td>
+</tr>
+<tr class="row-even"><td><p>78</p></td>
+<td><p>Pt.10</p></td>
+<td><p>0</p></td>
+<td><p>1.23</p></td>
+<td><p>0.43</p></td>
+<td><p>0</p></td>
+<td><p>1.95</p></td>
+<td><p>0.44</p></td>
+</tr>
+<tr class="row-odd"><td><p>73</p></td>
+<td><p>Ta.5</p></td>
+<td><p>0</p></td>
+<td><p>1.36</p></td>
+<td><p>0.68</p></td>
+<td><p>0</p></td>
+<td><p>1.67</p></td>
+<td><p>0.81</p></td>
+</tr>
+<tr class="row-even"><td><p>47</p></td>
+<td><p>Ag.11</p></td>
+<td><p>0</p></td>
+<td><p>1.39</p></td>
+<td><p>0.62</p></td>
+<td><p>0</p></td>
+<td><p>1.54</p></td>
+<td><p>0.52</p></td>
+</tr>
+<tr class="row-odd"><td><p>77</p></td>
+<td><p>Ir.9</p></td>
+<td><p>0</p></td>
+<td><p>1.42</p></td>
+<td><p>0.57</p></td>
+<td><p>0</p></td>
+<td><p>2.05</p></td>
+<td><p>0.54</p></td>
+</tr>
+<tr class="row-even"><td><p>31</p></td>
+<td><p>Ga</p></td>
+<td><p>0</p></td>
+<td><p>1.44</p></td>
+<td><p>0.39</p></td>
+<td><p>0</p></td>
+<td><p>2.26</p></td>
+<td><p>0.84</p></td>
+</tr>
+<tr class="row-odd"><td><p>76</p></td>
+<td><p>Os.8</p></td>
+<td><p>0</p></td>
+<td><p>1.45</p></td>
+<td><p>0.74</p></td>
+<td><p>0</p></td>
+<td><p>1.86</p></td>
+<td><p>0.85</p></td>
+</tr>
+<tr class="row-even"><td><p>64</p></td>
+<td><p>Gd</p></td>
+<td><p>0</p></td>
+<td><p>1.50</p></td>
+<td><p>0.41</p></td>
+<td><p>1</p></td>
+<td><p>30.19</p></td>
+<td><p>5.31</p></td>
+</tr>
+<tr class="row-odd"><td><p>79</p></td>
+<td><p>Au</p></td>
+<td><p>0</p></td>
+<td><p>1.51</p></td>
+<td><p>0.61</p></td>
+<td><p>0</p></td>
+<td><p>1.95</p></td>
+<td><p>0.51</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>Li</p></td>
+<td><p>0</p></td>
+<td><p>1.52</p></td>
+<td><p>0.58</p></td>
+<td><p>0</p></td>
+<td><p>4.31</p></td>
+<td><p>1.20</p></td>
+</tr>
+<tr class="row-odd"><td><p>59</p></td>
+<td><p>Pr</p></td>
+<td><p>0</p></td>
+<td><p>1.54</p></td>
+<td><p>0.58</p></td>
+<td><p>0</p></td>
+<td><p>3.33</p></td>
+<td><p>1.12</p></td>
+</tr>
+<tr class="row-even"><td><p>42</p></td>
+<td><p>Mo.6</p></td>
+<td><p>0</p></td>
+<td><p>1.75</p></td>
+<td><p>0.70</p></td>
+<td><p>0</p></td>
+<td><p>2.26</p></td>
+<td><p>1.01</p></td>
+</tr>
+<tr class="row-odd"><td><p>41</p></td>
+<td><p>Nb.5</p></td>
+<td><p>0</p></td>
+<td><p>1.76</p></td>
+<td><p>0.75</p></td>
+<td><p>0</p></td>
+<td><p>2.22</p></td>
+<td><p>1.00</p></td>
+</tr>
+<tr class="row-even"><td><p>74</p></td>
+<td><p>W.6</p></td>
+<td><p>0</p></td>
+<td><p>1.82</p></td>
+<td><p>1.03</p></td>
+<td><p>0</p></td>
+<td><p>2.24</p></td>
+<td><p>1.22</p></td>
+</tr>
+<tr class="row-odd"><td><p>23</p></td>
+<td><p>V.5</p></td>
+<td><p>0</p></td>
+<td><p>1.89</p></td>
+<td><p>1.06</p></td>
+<td><p>0</p></td>
+<td><p>1.77</p></td>
+<td><p>0.92</p></td>
+</tr>
+<tr class="row-even"><td><p>53</p></td>
+<td><p>I</p></td>
+<td><p>0</p></td>
+<td><p>1.96</p></td>
+<td><p>0.45</p></td>
+<td><p>1</p></td>
+<td><p>0.97</p></td>
+<td><p>0.46</p></td>
+</tr>
+<tr class="row-odd"><td><p>45</p></td>
+<td><p>Rh.9</p></td>
+<td><p>0</p></td>
+<td><p>2.01</p></td>
+<td><p>0.92</p></td>
+<td><p>0</p></td>
+<td><p>2.62</p></td>
+<td><p>1.21</p></td>
+</tr>
+<tr class="row-even"><td><p>55</p></td>
+<td><p>Cs</p></td>
+<td><p>0</p></td>
+<td><p>2.09</p></td>
+<td><p>0.47</p></td>
+<td><p>6</p></td>
+<td><p>0.77</p></td>
+<td><p>0.42</p></td>
+</tr>
+<tr class="row-odd"><td><p>66</p></td>
+<td><p>Dy</p></td>
+<td><p>0</p></td>
+<td><p>2.18</p></td>
+<td><p>0.95</p></td>
+<td><p>0</p></td>
+<td><p>6.53</p></td>
+<td><p>1.41</p></td>
+</tr>
+<tr class="row-even"><td><p>60</p></td>
+<td><p>Nd</p></td>
+<td><p>0</p></td>
+<td><p>2.28</p></td>
+<td><p>0.85</p></td>
+<td><p>0</p></td>
+<td><p>3.38</p></td>
+<td><p>1.23</p></td>
+</tr>
+<tr class="row-odd"><td><p>44</p></td>
+<td><p>Ru.8</p></td>
+<td><p>0</p></td>
+<td><p>2.32</p></td>
+<td><p>1.18</p></td>
+<td><p>0</p></td>
+<td><p>3.03</p></td>
+<td><p>1.62</p></td>
+</tr>
+<tr class="row-even"><td><p>65</p></td>
+<td><p>Tb</p></td>
+<td><p>0</p></td>
+<td><p>2.53</p></td>
+<td><p>1.11</p></td>
+<td><p>1</p></td>
+<td><p>2.66</p></td>
+<td><p>0.65</p></td>
+</tr>
+<tr class="row-odd"><td><p>67</p></td>
+<td><p>Ho</p></td>
+<td><p>0</p></td>
+<td><p>3.05</p></td>
+<td><p>0.95</p></td>
+<td><p>0</p></td>
+<td><p>6.52</p></td>
+<td><p>1.57</p></td>
+</tr>
+<tr class="row-even"><td><p>63</p></td>
+<td><p>Eu</p></td>
+<td><p>0</p></td>
+<td><p>3.53</p></td>
+<td><p>1.44</p></td>
+<td><p>2</p></td>
+<td><p>2.13</p></td>
+<td><p>0.75</p></td>
+</tr>
+<tr class="row-odd"><td><p>61</p></td>
+<td><p>Pm</p></td>
+<td><p>0</p></td>
+<td><p>3.68</p></td>
+<td><p>1.22</p></td>
+<td><p>0</p></td>
+<td><p>5.05</p></td>
+<td><p>1.61</p></td>
+</tr>
+<tr class="row-even"><td><p>62</p></td>
+<td><p>Sm</p></td>
+<td><p>2</p></td>
+<td><p>3.87</p></td>
+<td><p>1.26</p></td>
+<td><p>0</p></td>
+<td><p>4.84</p></td>
+<td><p>1.63</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../tutorialsexercises/faeq.html" class="btn btn-neutral float-left" title="Frequently asked exercise questions" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="Ag.html" class="btn btn-neutral float-right" title="Ag" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, GPAW developers.
+      <span class="lastupdated">Last updated on Wed, 02 Dec 2026 08:23:18.
+      </span></p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

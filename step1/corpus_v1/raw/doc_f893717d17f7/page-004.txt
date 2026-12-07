@@ -1,0 +1,90 @@
+carboxyl groups of both ligands are attached to the bottom of the
+pocket via interactions with two conserved Arg residues (R5.39 and R7.35)
+and one Tyr residue (Y6.51) (Fig. 3c). Given that mutations of these Arg
+residues abolish the receptor activities for both FFA125 and FFA2
+(Fig. 2e–g), this suggests that the initial critical step for receptor acti-
+vation (i.e., the recognition of the ligand’s carboxyl group by Arg
+residues) is conserved between FFA1 and FFA2.
+The carboxyl groups of TUG-1375 and TAK-875 bind to similar
+positions in FFA2 and FFA1, respectively. However, the remaining
+moieties of these ligands extend in signiﬁcantly different directions.
+TUG-1375 extends towards the extracellular side and is exposed to the
+bulk solvent, while TAK-875 extends parallel to the membrane and is
+exposed to the lipid bilayer (Fig. 3a, b).
+The difference in the position of the pore opening may explain
+why LCFAs cannot activate FFA2. LCFAs are hydrophobic ligands due
+to their long aliphatic tails and are typically stable in the lipid mem-
+brane, accessing the ligand binding pocket from the lateral side of the
+receptor. However, FFA2’s pore opens to the extracellular solvent;
+thus, to bind to the pocket of FFA2, LCFAs must leave the membrane
+and access the binding pocket from the extracellular side, which is
+energetically unfavorable. Moreover, the orthosteric binding pockets
+of FFA1 and FFA2 are both shallow and narrow, unable to fully
+accommodate the long aliphatic tails of LCFAs. Consequently, when
+LCFAs bind to the receptor, a portion of the hydrophobic tail must
+protrude from the pocket. Therefore, even if LCFAs manage to enter
+the pocket of FFA2, they cannot bind stably due to the hydrophobic/
+hydrophilic mismatch between the lipid carbon chain and the bulk
+solvent. Based on these considerations, we hypothesized that the lack
+of a ligand entry site at an appropriate position prevents FFA2 from
+accepting LCFAs.
+To test this hypothesis, we engineered the ligand entry site in the
+middle of the transmembrane helices of FFA2 (Fig. 3d–g). In FFA1, a
+wide opening between TMs 3 and 4 is formed by ﬁve hydrophobic
+residues (P803.26, V813.27, V843.30, G1394.58, and F1424.61) (Fig. 3f). In con-
+trast, these ﬁve residues are replaced by A833.26, L843.27, F873.30, T1424.58,
+and I1454.61, respectively, and four of them (L843.27, F873.30, T1424.58, and
+I1454.61) form a tight closure in FFA2 (in both TUG-1375-bound active
+and GLPG0974-bound inactive states) (Fig. 3d, e). To loosen the clo-
+sure formed by L843.27, F873.30, T1424.58, and I1454.61, we introduced
+alanine or glycine mutations to these residues and evaluated the
+receptor’s activity upon stimulation with palmitic acid, a representa-
+tive LCFA with a 16-carbon chain. Strikingly, unlike FFA2 WT, the triple
+mutant (F873.30A/T1424.58G/I1454.61A) was effectively activated by pal-
+mitic acid, indicating that the position of the ligand entry site plays a
+critical role in the chain-length selectivity of FFA2 (Fig. 3g and Sup-
+plementary Fig. 3a).
+Allosteric inhibition of FFA2 by GLPG0974
+GLPG0974, an FFA2 antagonist developed in 2014, is the only FFA2
+ligand to date that has been employed in clinical studies15,17 (Fig. 4a).
+Intriguingly, while GLPG0974 is characterized as an orthosteric
+antagonist8,26, its precise binding site remains elusive. Although
+GLPG0974 binding competes with orthosteric agonists such as pro-
+pionate, no single point mutation in the orthosteric binding pocket
+severely compromises the binding of GLPG097416. To gain insights
+into the mechanism by which this antagonist is recognized and inhibits
+the
+receptor’s
+activity,
+we
+focused
+on
+the
+GLPG0974-bound
+FFA2 structure (Fig. 4).
+Despite the presence of clear density for GLPG0974 bound to the
+receptor, there was ambiguity regarding its orientation due to the
+limited resolution (Fig. 1c and Supplementary Figs. 2i, 5a, 5b). While the
+benzothiophene-3-carbonyl group unambiguously ﬁts into the density
+at the bottom of the binding pocket, there remain two possibilities for
+the ﬁtting of the 3-chloro-benzyl amino and carboxyl groups (poses 1
+and 2), with pose 1 ﬁtting better into the density. To further verify the
+binding mode, we performed MD simulations (Methods) and found
+that in three rounds of simulations, GLPG0974 in pose 1 consistently
+binds more stably to the pocket compared to pose 2 (Supplementary
+Fig. 5c–j). Therefore, we used pose 1 of GLPG0974 for further struc-
+tural analysis.
+Fig. 3 | Lipid chain length selectivity. a, b Cross-section (left) and surface repre-
+sentation (center and right) of FFA2 (a) and FFA124 (PDB ID: 8EJC) (b).
+c Superimposed images of FFA2 bound to TUG-1375 (purple, orange) and FFA1
+bound to TAK-875 (green, yellow) focused on the orthosteric site. d–f Structural
+comparison around FFA1’s ligand entry site among active FFA2 (d), inactive FFA2
+(e), and active FFA1 (f). g Mutagenesis analysis of the FFA2 mutant with a ligand
+entry site mimicking that of FFA1 (F873.30A/T1424.58G/I1454.61A, magenta) using the
+TGFα shedding assay upon stimulation with palmitic acid (a long-chain fatty acid).
+Symbols and error bars represent the mean and SEM, respectively, of 3 indepen-
+dent experiments, each performed in duplicate.
+Article
+https://doi.org/10.1038/s41467-025-57983-4
+Nature Communications|   (2025) 16:2809 
+4

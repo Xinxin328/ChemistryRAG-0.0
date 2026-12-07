@@ -1,0 +1,142 @@
+{
+ "page": {
+  "doc_id": "doc_777432b5efaa",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_777432b5efaa-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "full_width_header_then_two_column",
+  "visual_anchor": "b000 bbox=(39.7,94.6,561.3,161.8) 横跨整页宽度，ro=0；b001 居中偏右 (217.3,206.8,528.0,230.7)；b005/b006 位于左侧窄列 (39.7,209.3—237.6)；b002 x 217.3—561.3 居右栏上部；b003 (39.7,520.3,294.9,678.5) 与 b004 (306.1,520.3,561.3,678.5) 同起始 y=520.3 分居左右两栏；b008 横跨页宽于 y 712.0—731.7，b009 位于其下左端。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "页脚期刊行与页码不在任何 segment 中，文本里读不到印出页码，printed_page 记为 null。",
+   "b004 在页底截断，末词为 '(ab initio)'，句子续于下一页。",
+   "b000 把 'Article' 标签、DOI 行与文章标题合并为同一 segment。",
+   "b003 中 'and / water / purification, / but / predominantly / in / heterogeneous' 被逐词断行，属解析产生的异常空格。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misjudgment",
+    "segments": [
+     "doc_777432b5efaa:p001:b005",
+     "doc_777432b5efaa:p001:b006",
+     "doc_777432b5efaa:p001:b007",
+     "doc_777432b5efaa:p001:b009"
+    ],
+    "finding": "10 个 segment 全部标为 body_candidate；其中 Received/Accepted 行、'Check for updates' 控件与 e-mail 脚注不是正文内容，应分别为 back_matter/front_matter。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_777432b5efaa:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "text 逐字给出 'Article'、DOI 'https://doi.org/10.1038/s41467-024-48609-2' 与标题 'A reactive neural network framework for water-loaded acidic zeolites'；bbox 横跨页宽 (39.7—561.3) 且 ro=0，为版头行。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "caveats": [
+    "sub_superscript_flattened",
+    "ligature_or_spacing"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "作者行逐字含 Erlebach、Šípka、Saha、Nachtigall、Heard、Grajciar 六人；单位序号 1/2/3 被压平并与姓名、逗号断成多行（如 'Erlebach / 1 / ,'），无字符丢失。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p001:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "ligature_or_spacing"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "左栏正文 (bbox x 39.7—294.9, ro=6) 含 'silica/alumina tetrahedra'、'Brønsted acidic site (BAS)'、引用号 'catalysis1,2' 与 'processes3'、'chemicals4–6'；行末连字符保留（'aluminosili- cate'、'sus- tainable'），'heterogeneous / catalysis1,2' 处逐词断行。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p001:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "右栏正文 (bbox x 306.1—561.3, ro=7) 完整给出 (i)—(iv) 列表与引用号 'acidity7,8'、'activity9'、'pores10'、'cations11'、'effects12'、'conditions13,14'；'BAS- water-zeolite'、'calcu- lations' 连字符保留；段末 '(ab initio)' 是页底分页处，非内容缺失。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p001:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "摘要 (bbox x 217.3—561.3, ro=4) 逐字含 'reactive neural network potential (NNP)'、'Si/Al ratios'、'(meta)GGA'、'Δ-learning'；行末连字符保留（'attempt- ing'、'col- lective'）。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p001:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Received: 12 July 2023' 位于左栏上部窄条 (39.7,209.3,129.2,217.8)，属出版方收稿日期行。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p001:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Accepted: 1 May 2024' 紧接 b005 下方 (y 229.1—237.6)，属出版方录用日期行。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p001:b007",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "独立短行 'Check for updates' (39.7—119.7, y 269.4—277.4)，是期刊页面控件提示，非知识内容。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p001:b008",
+   "decision": "approved",
+   "content_kind": "heading",
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "defects": [],
+   "table_ref": null,
+   "basis": "单位行横跨页宽 (39.7—561.2, y 712.0—731.7)，逐字含 'Hlavova 8, 128 43 Prague 2'、'Sokolovská 83, 186 75 Prague 2'、'3Deceased: Petr Nachtigall.'；单位序号压平为 1/2/3。"
+  },
+  {
+   "segment_id": "doc_777432b5efaa:p001:b009",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "页底左端短行 (49.9—282.5, y 734.9—742.4)，文本为通讯邮箱 'andreas.erlebach@natur.cuni.cz; lukas.grajciar@natur.cuni.cz'，属联系方式脚注。"
+  }
+ ]
+}

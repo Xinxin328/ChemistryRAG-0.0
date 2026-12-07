@@ -1,0 +1,716 @@
+{
+ "page": {
+  "doc_id": "doc_db88ead959ff",
+  "pdf_page": 4,
+  "image": "step1/corpus_v1/review_images/doc_db88ead959ff-p004.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "y≈51-310 的整版区段内 70 个 bbox 宽 4-200pt 的小块（含 b046/b052 两个竖排旋转轴题 'Band energy (eV)'）横跨 76.4-519.5，属左右两幅图；b072 图注 bbox 43.6-551.7 横跨整版 y=327.8-398.5；其后 b000 (43.6-291.7, 415.7-729.1) 与 b001 (303.6-551.7, 415.7-739.6) 分居左右栏",
+  "reading_order_ok": true,
+  "page_findings": [
+   "本页上部为整幅 Fig. 2（a—f）：ro=0 至 ro=69 共 70 个 segment 全部是图内文字（面板字母、能带高对称点标签 L/Γ/X、DOS 图例、d 轨道标签、'Atom A/B/C'、'Non-bonding'），均按 figure_text 处理。",
+   "其中 b071/b041/b037/b027/b040/b020/b070/b026/b038/b025 被 corpus 标为 table_candidate 并挂到 p004:t00，但该'表'只有 1 行 2 列、单元格内容是 'c L 1 Γ12 X...' 与 'd Zr:d Ni:d tot DOS'，是图 c、d 面板的标签，不是数据表。",
+   "tables.jsonl 的 p004:t00 候选（bbox 325.1-508.9, 54.9-148.3）没有对应可用 table_content，不能按表格批准。",
+   "b000 承接上一页 'partly protected by the crystal' 续为 'symmetry—orbitals...'。",
+   "图注 b072 用西里尔字母 'Г' 表示 Γ 点，且完整句末缺句点（'...denote the band gap'）。"
+  ],
+  "tables": [
+   {
+    "table_ref": "doc_db88ead959ff:p004:t00",
+    "segments": [],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "row_count=1、column_count=2，两个单元格是 Fig. 2c/2d 的面板字母与 DOS 图例拼串，无表头、无数据行；属图形误判。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": [
+     "doc_db88ead959ff:p004:b071",
+     "doc_db88ead959ff:p004:b041",
+     "doc_db88ead959ff:p004:b070",
+     "doc_db88ead959ff:p004:b002"
+    ],
+    "finding": "Page 4 ro=0—69 的 70 个 segment 是 Fig. 2 图内文字，却全被标为 body_candidate；其中 10 个（b020/b025/b026/b027/b037/b038/b040/b041/b070/b071）还被标为 table_candidate 并挂到误判的 p004:t00 表。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_db88ead959ff:p004:b051",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '3'；bbox 宽 3.9pt、高 7.0pt，位于 y=51.4-58.4 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b062",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '3'；bbox 宽 3.9pt、高 7.0pt，位于 y=51.4-58.4 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b029",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 的面板字母或面板标题 'a'；bbox 宽 5.6pt、高 10.0pt，位于 y=55.6-65.6 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 的面板字母或面板标题 'b'；bbox 宽 6.1pt、高 10.0pt，位于 y=57.4-67.4 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b035",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'Γ12'；bbox 宽 7.7pt、高 7.7pt，位于 y=65.0-72.7 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b042",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'L3'；bbox 宽 6.7pt、高 8.6pt，位于 y=71.7-80.3 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b046",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 的竖排旋转轴题 'Band energy (eV)'；bbox 宽 7.0pt、高 54.9pt，位于 y=73.8-128.7 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b061",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '2'；bbox 宽 3.9pt、高 7.0pt，位于 y=74.7-81.7 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b050",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '2'；bbox 宽 3.9pt、高 7.0pt，位于 y=74.8-81.8 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b039",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'L1'；bbox 宽 6.7pt、高 8.6pt，位于 y=83.1-91.6 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b024",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'X3'；bbox 宽 7.4pt、高 8.6pt，位于 y=87.3-95.8 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b028",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 内的文字 'NbFeSb'；bbox 宽 25.7pt、高 7.0pt，位于 y=91.8-98.8 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b060",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '1'；bbox 宽 3.9pt、高 7.0pt，位于 y=98.0-105.0 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b049",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '1'；bbox 宽 3.9pt、高 7.0pt，位于 y=98.1-105.1 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b069",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 的 DOS 图例 'Nb:d / Fe:d / tot DOS'；bbox 宽 21.3pt、高 18.0pt，位于 y=103.1-121.1 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'X2'；bbox 宽 7.4pt、高 8.6pt，位于 y=106.0-114.5 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b059",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '0'；bbox 宽 3.9pt、高 7.0pt，位于 y=121.4-128.4 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b048",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '0'；bbox 宽 3.9pt、高 7.0pt，位于 y=121.4-128.4 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b057",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '3'；bbox 宽 3.9pt、高 7.0pt，位于 y=51.4-58.4 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b067",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '3'；bbox 宽 3.9pt、高 7.0pt，位于 y=52.0-59.0 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b071",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 的面板字母或面板标题 'c / d'；bbox 宽 119.9pt、高 13.4pt，位于 y=54.6-68.0 的图区内（图注 b072 之上）；corpus 把它标为 table_candidate 并挂到 p004:t00，但该候选仅 1 行 2 列、无数据，实为图内标签。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b041",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'L1'；bbox 宽 6.7pt、高 8.6pt，位于 y=58.9-67.4 的图区内（图注 b072 之上）；corpus 把它标为 table_candidate 并挂到 p004:t00，但该候选仅 1 行 2 列、无数据，实为图内标签。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b037",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'Γ12'；bbox 宽 7.7pt、高 7.7pt，位于 y=66.6-74.3 的图区内（图注 b072 之上）；corpus 把它标为 table_candidate 并挂到 p004:t00，但该候选仅 1 行 2 列、无数据，实为图内标签。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b027",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'X2'；bbox 宽 7.4pt、高 8.6pt，位于 y=71.4-80.0 的图区内（图注 b072 之上）；corpus 把它标为 table_candidate 并挂到 p004:t00，但该候选仅 1 行 2 列、无数据，实为图内标签。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b052",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 的竖排旋转轴题 'Band energy (eV)'；bbox 宽 7.0pt、高 54.9pt，位于 y=73.8-128.7 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b040",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'L3'；bbox 宽 6.7pt、高 8.6pt，位于 y=74.5-83.1 的图区内（图注 b072 之上）；corpus 把它标为 table_candidate 并挂到 p004:t00，但该候选仅 1 行 2 列、无数据，实为图内标签。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b056",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '2'；bbox 宽 3.9pt、高 7.0pt，位于 y=74.8-81.8 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b066",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '2'；bbox 宽 3.9pt、高 7.0pt，位于 y=75.3-82.3 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 内的文字 'ZrNiSn'；bbox 宽 21.8pt、高 7.0pt，位于 y=90.9-97.9 的图区内（图注 b072 之上）；corpus 把它标为 table_candidate 并挂到 p004:t00，但该候选仅 1 行 2 列、无数据，实为图内标签。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b055",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '1'；bbox 宽 3.9pt、高 7.0pt，位于 y=98.1-105.1 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b065",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '1'；bbox 宽 3.9pt、高 7.0pt，位于 y=98.6-105.6 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b070",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 的 DOS 图例 'Zr:d / Ni:d / tot DOS'；bbox 宽 21.3pt、高 18.8pt，位于 y=100.0-118.8 的图区内（图注 b072 之上）；corpus 把它标为 table_candidate 并挂到 p004:t00，但该候选仅 1 行 2 列、无数据，实为图内标签。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b026",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'X3'；bbox 宽 7.4pt、高 8.6pt，位于 y=102.3-110.9 的图区内（图注 b072 之上）；corpus 把它标为 table_candidate 并挂到 p004:t00，但该候选仅 1 行 2 列、无数据，实为图内标签。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b054",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '0'；bbox 宽 3.9pt、高 7.0pt，位于 y=121.4-128.4 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b043",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 内的文字 'L3 / L3'；bbox 宽 233.2pt、高 8.6pt，位于 y=125.4-133.9 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'X5'；bbox 宽 7.4pt、高 8.6pt，位于 y=128.3-136.9 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b036",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'Γ15'；bbox 宽 7.7pt、高 7.7pt，位于 y=138.0-145.7 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b047",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '–1'；bbox 宽 7.8pt、高 7.0pt，位于 y=144.7-151.7 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b058",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '–1'；bbox 宽 7.8pt、高 7.0pt，位于 y=144.7-151.7 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b064",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '0'；bbox 宽 3.9pt、高 7.0pt，位于 y=121.9-128.9 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b038",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'Γ15'；bbox 宽 7.7pt、高 7.7pt，位于 y=128.1-135.8 的图区内（图注 b072 之上）；corpus 把它标为 table_candidate 并挂到 p004:t00，但该候选仅 1 行 2 列、无数据，实为图内标签。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b025",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'X5'；bbox 宽 7.4pt、高 8.6pt，位于 y=128.3-136.9 的图区内（图注 b072 之上）；corpus 把它标为 table_candidate 并挂到 p004:t00，但该候选仅 1 行 2 列、无数据，实为图内标签。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b053",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '–1'；bbox 宽 7.8pt、高 7.0pt，位于 y=144.7-151.7 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b063",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 坐标轴上的刻度数字 '–1'；bbox 宽 7.8pt、高 7.0pt，位于 y=145.2-152.2 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b068",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 的 DOS 图例 'DOS (a.u.) / L / Γ / X / DOS (a.u.)'；bbox 宽 261.1pt、高 7.0pt，位于 y=150.9-158.0 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b045",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的能级/高对称点标签 'L / Γ / X'；bbox 宽 122.1pt、高 7.0pt，位于 y=150.9-158.0 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 的面板字母或面板标题 'e'；bbox 宽 5.6pt、高 10.0pt，位于 y=166.0-176.0 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b044",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的能级/高对称点标签 'X-point / L-point'；bbox 宽 251.3pt、高 7.8pt，位于 y=172.7-180.5 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的能级/高对称点标签 'A1(X1)'；bbox 宽 16.4pt、高 7.6pt，位于 y=172.1-179.6 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的能级/高对称点标签 'B2(X3)'；bbox 宽 16.4pt、高 7.6pt，位于 y=181.3-188.9 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的能级/高对称点标签 'E(X5) / B1(X2) / A2(X4)'；bbox 宽 16.4pt、高 25.5pt，位于 y=190.4-215.9 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的原子位点标签 'Atom A'；bbox 宽 19.7pt、高 6.0pt，位于 y=196.5-202.5 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的 d 轨道标签 'dxz,dyz / dxy / dx2-y2 / dz2'；bbox 宽 16.3pt、高 30.9pt，位于 y=204.0-234.9 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的 'Non-bonding' 标注；bbox 宽 34.4pt、高 6.0pt，位于 y=227.3-233.3 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的原子位点标签 'Atom B'；bbox 宽 19.7pt、高 6.0pt，位于 y=240.5-246.5 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b030",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 的面板字母或面板标题 'f / A1(L1) / E(L3)'；bbox 宽 166.1pt、高 21.5pt，位于 y=167.9-189.4 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b031",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的原子位点标签 'AtomA'；bbox 宽 18.0pt、高 6.0pt，位于 y=192.4-198.4 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的 d 轨道标签 'dxz,dyz / dxy, dx2-y2'；bbox 宽 23.8pt、高 15.2pt，位于 y=199.5-214.7 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 'dz2'；bbox 宽 7.6pt、高 7.6pt，位于 y=215.3-222.8 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b034",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的 'Non-bonding' 标注；bbox 宽 40.1pt、高 14.0pt，位于 y=227.7-241.7 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b032",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的原子位点标签 'AtomB'；bbox 宽 18.0pt、高 6.0pt，位于 y=234.0-240.0 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的 d 轨道标签 'dxz,dyz'；bbox 宽 16.3pt、高 7.6pt，位于 y=240.6-248.1 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的 d 轨道标签 'dxy, dx2-y2'；bbox 宽 23.8pt、高 7.6pt，位于 y=248.9-256.5 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b033",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的原子位点标签 'AtomC'；bbox 宽 21.4pt、高 7.0pt，位于 y=252.0-259.0 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的 d 轨道标签 'dz2 / px,py / pz'；bbox 宽 84.6pt、高 23.1pt，位于 y=257.7-280.7 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的 d 轨道标签 'dxz,dyz / dxy / dx2-y2 / dz2'；bbox 宽 16.3pt、高 31.5pt，位于 y=248.3-279.8 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2e/f 轨道示意图区的原子位点标签 'Atom C'；bbox 宽 20.0pt、高 6.0pt，位于 y=256.0-262.0 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 's'；bbox 宽 3.0pt、高 6.0pt，位于 y=299.3-305.3 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 内的文字 'px,py / pz'；bbox 宽 12.3pt、高 15.8pt，位于 y=260.7-276.5 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 2 能带/DOS 图区的高对称点或轨道标签 's'；bbox 宽 3.0pt、高 6.0pt，位于 y=296.1-302.1 的图区内（图注 b072 之上）。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b072",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "glyph_map:Г=Γ",
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "图注逐句完整：'Fig. 2 Crystal orbital analysis.' 起，含 'point group symmetry D2d and C3v'、'ABC (B occupies the tetrahedral site...)'、'minimal basis set'；高对称点用西里尔 'Г' 表示 Γ（映射明确），D2d/C3v/A1/B2g 等下标压平；句末 'denote the band gap' 无句点；bbox 43.6-551.7 横跨整版。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "承接上页末句 'partly protected by the crystal' 续为 'symmetry—orbitals with representations A1 do not interact with...'；段落含 'ZrNiSn'、'T2 representation'、'B2'、'Supplementary Fig. 2'、'Supplementary Figs. 4 and 5' 等可逐字核对处，无控制字符；bbox 43.6-291.7、y=415.7-729.1 为左栏整栏。"
+  },
+  {
+   "segment_id": "doc_db88ead959ff:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "段落自 'significant bonding or anti-bonding character' 至 'COHP values, which' 连续可读，含 'Mg2Sn'、'B2g representation (within D4h point group)'、'Mg 3s state29'、'crystal orbitals28'，上标/引文号压平但无符号丢失；bbox 303.6-551.7、y=415.7-739.6 为右栏整栏。"
+  }
+ ]
+}

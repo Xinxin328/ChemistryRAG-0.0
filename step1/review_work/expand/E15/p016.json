@@ -1,0 +1,56 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 16,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p016.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 16,
+  "layout": "single_column",
+  "visual_anchor": "b000—b019 为 x=72.0—540.0 的整宽正文条块（b003 左端 89.6 为段首缩进），b019 止于 x=268.3 为段末短行；b020 为 x=72.0—289.0、y=579.0—596.3 的标题行，与正文之间有约 38 pt 的垂直空隙；b021—b024 恢复整宽正文；b025 为版心底居中窄块 (300.1—311.9, y=740.5—752.5)，即印出页码。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b020 是第 3 节标题“3 Computational details”，行宽只到 289.0，前后有较大垂直间距。",
+   "b023 段中另起“Struc-”，与 b024 的“ture”续成“Structure”；b022 行末“pa-”与 b023“rameters”续词。",
+   "b024 以“…are generated using”结尾，句子续到下一页（p17）。",
+   "多处引文号与词或句点粘连（b001/b002 的 U 下标，b002/b007/b008/b014/b016 的文末编号）。",
+   "b025 文本“16”为印出页码，按 page_artifact 排除。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {"kind": "role_misclassified_heading", "segments": ["doc_7ed5f0ce8489:p016:b020"], "finding": "第 3 节标题“3 / Computational details”被 corpus 标为 body_candidate，实为 section heading。"}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_7ed5f0ce8489:p016:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“inadvertently reintroduces the shell-averaging of the response. This is evident in the”承接上页结论，χ 记号以纯文本保留；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“computed Ut2g (≡Ut2g,t2g)”中 Ut2g 为 U_{t2g} 的扁平写法，括号内等价关系完整；Pickett et al. 人名逐字保留。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "superscript_citation_merged"], "table_ref": null, "basis": "“compared to Ueg (≡Ueg,eg) and the shell-averaged U.27”中 Ueg 为 U_{eg} 扁平记法，引文号 27 粘在句点后；bbox 止于 532.5 接近整宽。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b003", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“In order to derive on-site U parameters that explicitly incorporate intra-shell screening”完整句首，左端 x=89.6 为段首缩进；无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“set the off-diagonal matrix elements of χ and χ0 to zero before”中 χ、χ0 记法完整可辨；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b005", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“computing their inverses. / This scheme was employed by Linscott et al., who refer to it”含两句但句界清楚，人名逐字；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b006", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“as pointwise (“1 × 1”) inversion, in order to compute screened and spin-resolved Hubbard”中乘号“×”与“1 × 1”完整保留，引号完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b007", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“parameters for metal aquo complexes.50 Solovyev et al. also applied this strategy, albeit”中引文号 50 粘在句点后；人名 Solovyev 逐字保留。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b008", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened", "superscript_citation_merged"], "table_ref": null, "basis": "“specific to t2g in perovskites.79 Although the”中 t2g 为 t_{2g} 扁平写法，引文号 79 粘在句点后；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b009", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“removal of off-diagonal elements seems a drastic approximation, it allows for a more tailored”逐字完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b010", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“definition of Hubbard manifolds compared to the conventional DFT+U approach. The latter”中 DFT+U 记法完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b011", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“assumes (without proof) that ligand orbitals account for the majority of screening while the”完整；整宽正文块。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b012", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“role of intra-shell interactions is neglected. In fact, several cRPA studies suggest that the”中 cRPA 缩写逐字保留；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b013", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“opposite is true, showing that intra-shell screening can be as significant, or even more so, as”完整，无符号丢失；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b014", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“inter-shell screening.86,87 An important caveat to the LR-cDFT approach that also affects”中两个引文号 86,87 粘在句点后；LR-cDFT 术语完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b015", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“the orbital-resolved form presented here is that unphysical U values may result when it is”完整；整宽正文，无控制字符。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b016", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“applied to fully occupied manifolds. This is a well-known limitation104,105 that follows from”中引文号 104,105 粘在“limitation”后；正文完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b017", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“the response of a deep-lying state to a relatively small perturbation (≈0.05 eV)”中“≈0.05 eV”数值与单位逐字保留，无符号丢失。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b018", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“is often on the same order of magnitude as the numerical noise, leading to instabilities during”完整；整宽正文。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b019", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "“the inversion of the response matrices.”为段末完整句，bbox 止于 268.3；“matrices.”后无障碍。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b020", "decision": "approved", "content_kind": "heading", "defects": [], "caveats": [], "table_ref": null, "basis": "“3 / Computational details”为第 3 节标题，编号 3 与文字完整，bbox 只到 289.0 且上下留白大，与正文行不同。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b021", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "“All calculations are carried out using the Quantum ESPRESSO distribution.106–108 We”中软件名 Quantum ESPRESSO 逐字出现，引文号 106–108 粘在“distribution.”后；未印版本号。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b022", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“orbital-resolved Hubbard U pa-”行末保留了连字符，与 b023 的“rameters”续成 parameters；文本其余完整。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b023", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "“with the pw.x code and will make this accessible in a future release. / Struc-”中 pw.x 代码名逐字保留，行末“Struc-”与 b024“ture”续词。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b024", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "“pyrite (FeS2) and pyrolusite (β-MnO2) are generated using”中 FeS2、β-MnO2 为下标压平记法，β 与数字完整；句尾“using”续下页。"},
+  {"segment_id": "doc_7ed5f0ce8489:p016:b025", "decision": "excluded", "content_kind": "page_artifact", "defects": [], "caveats": [], "table_ref": null, "basis": "文本仅为“16”，bbox (300.1,740.5)—(311.9,752.5) 为版心底居中窄块，即印出页码。"}
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 10,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p010.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 10,
+  "layout": "single_column",
+  "visual_anchor": "正文段 bbox x=72.0–540.0 通栏；公式 (5) 碎片 b001–b006 集中在 x 227–540、y 107–144；公式 (6) 碎片 b009–b013 在 y 202–239；公式 (7) 碎片 b023–b031 在 y 476–513，从左到右 x 147→390 与 ro 顺序相反；b040 页码底部居中。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "整页为 2.1 小节正文，含三个行间公式 (5)、(6)、(7)，每个公式被拆成 6–11 个小片段。",
+   "公式碎片 ro 顺序按纵向基线交错（如 (5) 的 b005→b003→b001→b006→b004→b002），与从左到右的阅读方向不一致；全部按公式 hold。",
+   "b014/b019/b032/b035/b037/b038/b039 的行内上下标被以斜杠压平（U^I_i、φ^I_m、v^Iσ_i、V̂_U 等），判 inline_math_garbled。",
+   "b022 中点群 O_h 写作 'Oh'（下标平排）。",
+   "底部孤立数字 '10' 为印出页码。"
+  ],
+  "tables": [],
+  "formulas": [
+   {
+    "label": "Eq. (5)",
+    "segments": [
+     "doc_7ed5f0ce8489:p010:b001",
+     "doc_7ed5f0ce8489:p010:b002",
+     "doc_7ed5f0ce8489:p010:b003",
+     "doc_7ed5f0ce8489:p010:b004",
+     "doc_7ed5f0ce8489:p010:b005",
+     "doc_7ed5f0ce8489:p010:b006"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "EU 对角表示式，拆成 6 个片段，含两重求和与分数；无法转写。"
+   },
+   {
+    "label": "Eq. (6)",
+    "segments": [
+     "doc_7ed5f0ce8489:p010:b009",
+     "doc_7ed5f0ce8489:p010:b010",
+     "doc_7ed5f0ce8489:p010:b011",
+     "doc_7ed5f0ce8489:p010:b012",
+     "doc_7ed5f0ce8489:p010:b013"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "轨道分辨 EU 表达式，拆成 5 个片段，上下标压平；无法转写。"
+   },
+   {
+    "label": "Eq. (7)",
+    "segments": [
+     "doc_7ed5f0ce8489:p010:b023",
+     "doc_7ed5f0ce8489:p010:b024",
+     "doc_7ed5f0ce8489:p010:b025",
+     "doc_7ed5f0ce8489:p010:b026",
+     "doc_7ed5f0ce8489:p010:b027",
+     "doc_7ed5f0ce8489:p010:b028",
+     "doc_7ed5f0ce8489:p010:b029",
+     "doc_7ed5f0ce8489:p010:b030",
+     "doc_7ed5f0ce8489:p010:b031"
+    ],
+    "defects": [
+     "formula_not_transcribed"
+    ],
+    "note": "按 t2g/eg 分项的 EU 表达式，拆成 9 个片段，分数与求和号散落；无法转写。"
+   }
+  ],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "页首 'concisely in terms of these eigenvalues:'，为公式 (5) 的引出句，bbox 止于 270.6。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b005",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (5) 求和号上界片段 '2l+1 / X'，bbox=(296.6,107.6,314.2,128.6)，属公式，不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b003",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'U I'（bbox=(279.4,110.1,292.3,123.3)），为公式 (5) 中 U 的拆分片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b001",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'EU = / X'，为公式 (5) 的左端与内层求和号，bbox=(227.5,116.6,276.2,133.1)。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b006",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (5) 的主体与编号 'i λIσ / i (1 −λIσ / i ) . (5)'，上下标压平，属公式，不转写；flags=fragmented_formula_table_or_figure。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b004",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 '2'（bbox=(283.5,127.6,289.3,139.5)），为公式 (5) 的分母，属公式片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b002",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'I,σ'（bbox=(261.7,136.5,273.2,144.5)），为求和指标，属公式 (5) 的一部分。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "'Within this diagonal representation, Eq. (5) can be readily generalized to become an orbital-'，行末连字符保留，下一段接 'resolved'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'resolved correction:'，短行，冒号引出公式 (6)。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b011",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (6) 求和号上界片段 '2l+1 / X'，bbox=(279.2,201.9,296.9,222.9)，属公式，不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b013",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (6) 主体与编号 'U I / i / 2 λIσ / i (1 −λIσ / i ) , (6)'，上下标与分数压平；flags=fragmented_formula_table_or_figure。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b009",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'EU = / X'，公式 (6) 左端与内层求和号，bbox=(228.4,211.0,277.2,227.5)。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b012",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'i'（bbox=(286.6,230.7,289.5,238.6)），为公式 (6) 求和指标。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b010",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'I,σ'（bbox=(262.7,230.8,274.2,238.8)），为公式 (6) 求和指标。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "'Here, U I / i is now an effective on-site Hubbard parameter specific to the ith orbital of the'，行内符号 U 的上下标以斜杠平排，'on-site' 与序数 'ith' 逐字可读。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Hubbard manifold localized on atom I.' 短行收段，句点保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'Similar generalizations of the shell-averaged DFT+U functional were already postulated'，首行缩进（bbox 起点 89.6）。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'by Pickett et al. and used by Solovyev et al., although these early works adopted DFT+U' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'energy functionals different from Dudarev et al.’s formulation.'，'et al.’s' 的撇号保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "'In practical calculations, not every orbital requires a distinct U I / i , and it might suffice'，行内符号的上下标平排且逗号前多空格；句义完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'to distinguish between the irreducible representations that follow from local point group' 逐字完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'symmetry. For instance, considering the d shell of an octahedrally coordinated atom with'，轨道字母 d 保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'local Oh point group symmetry, Eq. (6) can be written as'，点群记号 O_h 的下标以平排写成 'Oh'，含义无歧义。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b025",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (7) 中 t2g 分项的系数 'U I / t2g / 2'，bbox=(198.9,475.8,217.2,507.1) 为竖排分数，属公式片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b029",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (7) 中 eg 分项的系数 'U I / eg / 2'，bbox=(349.6,475.9,365.1,507.1)，属公式片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b027",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (7) 左半部 'i∈{t2g} λIσ / i (1 −λIσ / i ) + X'，上下标压平；flags=fragmented_formula_table_or_figure。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b026",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'X'（bbox=(227.0,484.2,244.2,496.1)），为公式 (7) 的求和号，属公式片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b030",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'X'（bbox=(373.5,484.2,390.7,496.1)），为公式 (7) 右半部的求和号，属公式片段。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b023",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'EU = / X'，公式 (7) 左端，bbox=(147.0,484.2,195.7,500.7)。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b031",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "公式 (7) 右半部与编号 'i∈{eg} λIσ / i (1 −λIσ / i ) , (7)'，属公式，不转写。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b028",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'I,σ'（bbox=(331.9,504.1,343.3,512.0)），为公式 (7) 右半部求和指标。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b024",
+   "decision": "hold",
+   "content_kind": "formula",
+   "defects": [
+    "formula_not_transcribed"
+   ],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "片段 'I,σ'（bbox=(181.2,504.1,192.7,512.0)），为公式 (7) 左端求和指标。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b032",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'where U I / t2g and U I / eg are the Hubbard parameters for the t2g and eg orbitals, respectively, and'，行内符号上下标以斜杠平排，解释句完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b033",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'i ∈{t2g} means that i runs over the orbital indices of the t2g subshell, while i ∈{eg} means'，集合记号 ∈{t2g}/∈{eg} 与字母逐字保留。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b034",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "'that i runs over the orbital indices of the eg subshell. It is also possible to selectively exclude'，eg 的下标以平排输出。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b035",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "'specific orbitals from receiving Hubbard corrections by setting U I / i = 0.'，行内符号与等号、数值 0 平排保留；bbox 止于 433.7 为段末行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b036",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'The calculation of the Hubbard potential (Eq. (3)) is also performed in the diagonal'，公式引用 'Eq. (3)' 逐字；首行缩进（bbox 起点 89.6）。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b037",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "'representation by rotating the atomic-like orbitals φI / m from the global to the local coor-'，行内符号 φ 的上下标平排；行末连字符保留，下一段接 'dinate'。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b038",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "'dinate system using the eigenvectors vIσ / i . However, after computing the orbital-resolved'，行内符号 v 的上下标平排，词句完整。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b039",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "inline_math_garbled"
+   ],
+   "table_ref": null,
+   "basis": "'contributions to the Hubbard potential ˆ / VU, we perform a backrotation into the non-diagonal'，算符 V̂_U 的帽号与下标被拆成 'ˆ / VU'，成分齐全但结构压平；句义可辨。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p010:b040",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "孤立数字 '10'，bbox=(300.1,740.5,311.9,752.5) 底部居中，为页码。"
+  }
+ ]
+}

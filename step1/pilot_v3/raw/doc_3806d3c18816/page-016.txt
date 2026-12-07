@@ -1,0 +1,32 @@
+with thousands of atoms are unaﬀordable.
+To circumvent this problem, regions of high
+uncertainties may be cropped out of the large simulation cell, in order to perform DFT
+calculation on a smaller subset of atoms with a relevant structure. In this direction, we
+note that uncertainty is a local predicted property in MGP BFF, indicating how each atom
+contributes to the total uncertainty. In the Fig.3c we show that the largest uncertainty in an
+MD frame of 2048 atoms comes from regions close to defects, since these conﬁgurations are
+missing in the training set for that particular model. Therefore, one may use the uncertainty
+to automatically select a section of the crystal close to the high-uncertainty region, and use
+a DFT simulation to add a training data point to the MGP. Automatically constructing
+such structures remains an open challenge in complex materials. However, access to the
+local uncertainty for each force prediction already allows for assessment of reliability of
+simulations, and is central to the paradigm of BFFs.
+Finally, we mention that the descriptive power of our current BFF is limited due to the
+lack of full many-body interactions in GP kernel, since the n-body kernel only uses low-
+dimensional functions of crystal coordinates. In this work, we have implemented the MGP
+for 2- and 3-body interactions, which, for the mapping problem, translate to interpolation
+problems in 3 dimensions. The approach may be extended to higher interaction orders at the
+expense of computational eﬃciency, but it becomes expensive in terms of both computation
+and storage requirements for splines on uniform grids to reach a satisfactory accuracy. Many-
+body descriptors can be taken into account to increase the descriptive power. To map it
+in the same way as the methodology we introduced, it is necessary to have a descriptor
+such that it can be decomposed into low-dimensional functions. For example, the SOAP
+approach of Refs. [32, 33] cannot be mapped using the methodology followed in this work,
+since it relies on a high-dimensional descriptor. In particular, the interpolation procedure
+may be too computationally expensive to be a viable solution.
+DISCUSSION
+In conclusion, we present an extended method for mapping the Gaussian Process regres-
+sion model with many-body kernels, where we accurately parameterize both the force and
+its variance obtained from the original Bayesian model as functions of atomic conﬁgurations.
+The mapped forces and their variance are then utilized in an active learning workﬂow to ob-
+16

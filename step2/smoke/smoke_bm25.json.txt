@@ -1,0 +1,2915 @@
+{
+ "query": "计算锂离子扩散活化能时用了哪些方法，结果是多少？",
+ "mode": "bm25",
+ "filters": {
+  "doc": null,
+  "software": null,
+  "version": null
+ },
+ "candidates": {
+  "bm25": []
+ },
+ "deduplicated": [],
+ "results": [],
+ "timing": {
+  "bm25_ms": 0.2,
+  "total_ms": 0.2
+ },
+ "scope_note": "Corpus: 5 pilot research papers (Step 1 approved segments only). No software manuals; held formulas/tables are not indexed; supplements and data files are recorded gaps."
+}
+{
+ "query": "VASP 5.4.4 PAW 520 eV GGA+U",
+ "mode": "bm25",
+ "filters": {
+  "doc": null,
+  "software": null,
+  "version": null
+ },
+ "candidates": {
+  "bm25": [
+   {
+    "chunk_id": "doc_8e13fbc56035:c0025",
+    "score": 20.7225,
+    "rank": 1
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0024",
+    "score": 20.2663,
+    "rank": 2
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0073",
+    "score": 11.7074,
+    "rank": 3
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0029",
+    "score": 10.4104,
+    "rank": 4
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0030",
+    "score": 9.1071,
+    "rank": 5
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0085",
+    "score": 8.1051,
+    "rank": 6
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0013",
+    "score": 7.5911,
+    "rank": 7
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0074",
+    "score": 4.9117,
+    "rank": 8
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0029",
+    "score": 4.8521,
+    "rank": 9
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0059",
+    "score": 4.5899,
+    "rank": 10
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0066",
+    "score": 4.4084,
+    "rank": 11
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0042",
+    "score": 3.8179,
+    "rank": 12
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0041",
+    "score": 3.7784,
+    "rank": 13
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0070",
+    "score": 3.5977,
+    "rank": 14
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0084",
+    "score": 3.4041,
+    "rank": 15
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0074",
+    "score": 2.7728,
+    "rank": 16
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0027",
+    "score": 2.7635,
+    "rank": 17
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0028",
+    "score": 2.6823,
+    "rank": 18
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0087",
+    "score": 2.5612,
+    "rank": 19
+   }
+  ]
+ },
+ "deduplicated": [],
+ "results": [
+  {
+   "rank": 1,
+   "chunk_id": "doc_8e13fbc56035:c0025",
+   "rrf_score": 0.01639,
+   "ranks": {
+    "bm25": 1
+   },
+   "text": "The\ngeneralized gradient approximation with Hubbard U corrections (GGA+U)\nproposed by Dudarev et al. 32 is used with the U−J parameters shown in Table 3.\nTo maintain the consistency of the energies and forces in the different systems, we\nuse the GGA+U method for all structures, including metallic systems. To consider\nboth ferromagnetism and anti-ferromagnetism, we carry out a calculation with\nboth parallel and anti-parallel initial magnetic moments and adopt the result with\nthe lowest energy. Nevertheless, for some systems, we carry out the calculations\nusing only parallel initial magnetic moments. Bader charge analyses73–76 are\ncarried out to obtain atomic charges.",
+   "source": {
+    "doc_id": "doc_8e13fbc56035",
+    "title": "Towards universal neural network potential for material discovery applicable to arbitrary combination of 45 elements",
+    "doi": "10.1038/s41467-022-30687-9",
+    "url": "https://doi.org/10.1038/s41467-022-30687-9",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 7,
+      "printed_page": "7"
+     }
+    ],
+    "section_path": [
+     "Methods"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_8e13fbc56035:p007:b004"
+    ]
+   },
+   "content_type": "body",
+   "software": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 2,
+   "chunk_id": "doc_8e13fbc56035:c0024",
+   "rrf_score": 0.01613,
+   "ranks": {
+    "bm25": 2
+   },
+   "text": "DFT calculation conditions. DFT calculations for the molecular dataset are carried\nout using the ωB97X-D exchange-correlation functional61 and the 6-31G(d) basis\nset62 implemented in Gaussian 1663. To reproduce the symmetry-breaking phe-\nnomena of the wavefunction, such as a hydrogen dissociation, we carry out\nunrestricted DFT calculations with a symmetry-broken initial guess for the\nwavefunction. However, for geometrical optimization calculations, we carry out\nrestricted DFT calculations. We only consider singlet or doublet spin configura-\ntions except for diatomic potentials.\nSpin-polarized DFT calculations for the crystal dataset are carried out using the\nPerdew–Burke–Ernzerhof (PBE) exchange-correlation functional64 implemented\nin the Vienna Ab-initio Simulation Package65–68 (VASP), version 5.4.4, with GPU\nacceleration69,70. The projector-augmented wave (PAW) method71,72 and plane-\nwave basis are used with a kinetic energy cutoff of 520 eV and pseudopotentials, as\nshown in Fig. 6. Here, k-point meshes are constructed based on the cell parameters\nand the k-point density of 1000 k-points per reciprocal atom. However, Γ-point-\nonly calculations are carried out for structures with vacuum regions in all\ndirections, such as molecules and clusters. For the DFT calculations on a wide\nvariety of systems, including insulators, semiconductors, and metals, under the\nsame conditions, we use Gaussian smearing with a smearing width of 0.05 eV.",
+   "source": {
+    "doc_id": "doc_8e13fbc56035",
+    "title": "Towards universal neural network potential for material discovery applicable to arbitrary combination of 45 elements",
+    "doi": "10.1038/s41467-022-30687-9",
+    "url": "https://doi.org/10.1038/s41467-022-30687-9",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 7,
+      "printed_page": "7"
+     }
+    ],
+    "section_path": [
+     "Methods"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_8e13fbc56035:p007:b004"
+    ]
+   },
+   "content_type": "computational_setup",
+   "software": [
+    {
+     "name": "VASP",
+     "version": "5.4.4",
+     "version_source": "printed_in_this_chunk"
+    },
+    {
+     "name": "Gaussian",
+     "version": "16",
+     "version_source": "printed_in_this_chunk"
+    }
+   ],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 3,
+   "chunk_id": "doc_f5e538c35463:c0073",
+   "rrf_score": 0.01587,
+   "ranks": {
+    "bm25": 3
+   },
+   "text": "Computational details\nDensity function theory (DFT) simulations were conducted with\nVienna ab initio simulation package (VASP)41 and the Perdew-Burke-\nErnzerhof (PBE) density functional42,43. Valence electrons were expan-\nded from a plane-wave basis set with a kinetic cut-off energy of 500 eV\nwhile core electrons were described with projector augmented-wave\n(PAW) pseudopotentials44,45. The Brillouin zone was sampled with a\nΓ-centered mesh with a reciprocal grid size narrower than 0.037 Å–1,\nwhich was obtained with the Monkhorst-Pack method46. Lattice para-\nmeters for m-ZrO2, Cu, Zn, CuO, ZnO, and Cu5Zn8 were optimized with\na kinetic energy cut-off of at least 700 eV. Then, slab models for m-\nZrO2(–111)4,47,48, Cu(111), and Cu5Zn8 (110)49,50 terminations were\ncleaved from the optimized bulks and represented with p(1 × 1)/p(2 ×\n2), p(4 × 4), and with p(1 × 1) expansions, respectively. In all cases, the\ntwo bottommost layers were kept fixed and the two outermost were\nallowed to relax. We added a vacuum region of 15 Å between slabs and\na dipole correction along the z axes was applied to account for the\nasymmetry in the relaxations51.",
+   "source": {
+    "doc_id": "doc_f5e538c35463",
+    "title": "Low-nuclearity CuZn ensembles on ZnZrOx catalyze methanol synthesis from CO2",
+    "doi": "10.1038/s41467-024-47447-6",
+    "url": "https://doi.org/10.1038/s41467-024-47447-6",
+    "year": 2024,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     12
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 12,
+      "printed_page": "12"
+     }
+    ],
+    "section_path": [
+     "Computational details"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_f5e538c35463:p012:b019"
+    ]
+   },
+   "content_type": "computational_setup",
+   "software": [
+    {
+     "name": "VASP",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [
+    "author_text_quirk",
+    "glyph_map:–(U+2013)=−",
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 4,
+   "chunk_id": "doc_8e13fbc56035:c0029",
+   "rrf_score": 0.01562,
+   "ranks": {
+    "bm25": 4
+   },
+   "text": "Fig. 6 The 45 elements supported by PFP are colored in the periodic table. Pseudopotentials used in the DFT calculations for the PFP crystal dataset are\nalso shown in the periodic table. These are supplied with the VASP package, version 5.4.4, and chosen by the Materials Project18.",
+   "source": {
+    "doc_id": "doc_8e13fbc56035",
+    "title": "Towards universal neural network potential for material discovery applicable to arbitrary combination of 45 elements",
+    "doi": "10.1038/s41467-022-30687-9",
+    "url": "https://doi.org/10.1038/s41467-022-30687-9",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 8,
+      "printed_page": "8"
+     }
+    ],
+    "section_path": [
+     "Methods"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_8e13fbc56035:p008:b024"
+    ]
+   },
+   "content_type": "caption",
+   "software": [
+    {
+     "name": "VASP",
+     "version": "5.4.4",
+     "version_source": "printed_in_this_chunk"
+    },
+    {
+     "name": "PFP",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 5,
+   "chunk_id": "doc_8e13fbc56035:c0030",
+   "rrf_score": 0.01538,
+   "ranks": {
+    "bm25": 5
+   },
+   "text": "Table 3 List of U−J parameters. Values except for Cu are\nused in the Materials Project18, and the value for Cu is\ndetermined by Weng et al. 77.\n\nElements\nV\nCr\nMn\nFe\nCo\nNi\nCu\nMo\nW\n\nU–J (eV)\n3.25\n3.7\n3.9\n5.3\n3.32\n6.2\n4.0\n4.38\n6.2",
+   "source": {
+    "doc_id": "doc_8e13fbc56035",
+    "title": "Towards universal neural network potential for material discovery applicable to arbitrary combination of 45 elements",
+    "doi": "10.1038/s41467-022-30687-9",
+    "url": "https://doi.org/10.1038/s41467-022-30687-9",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 8,
+      "printed_page": "8"
+     }
+    ],
+    "section_path": [
+     "Methods"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": "Table 3",
+    "segment_ids": [
+     "doc_8e13fbc56035:p008:b025",
+     "doc_8e13fbc56035:p008:b026",
+     "doc_8e13fbc56035:p008:b027"
+    ]
+   },
+   "content_type": "table",
+   "software": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  }
+ ],
+ "timing": {
+  "bm25_ms": 0.2,
+  "total_ms": 0.5
+ },
+ "scope_note": "Corpus: 5 pilot research papers (Step 1 approved segments only). No software manuals; held formulas/tables are not indexed; supplements and data files are recorded gaps."
+}
+{
+ "query": "Zeo++ pore volume",
+ "mode": "bm25",
+ "filters": {
+  "doc": null,
+  "software": null,
+  "version": null
+ },
+ "candidates": {
+  "bm25": [
+   {
+    "chunk_id": "doc_a3ea5a9695dd:c0033",
+    "score": 19.0435,
+    "rank": 1
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0011",
+    "score": 7.7255,
+    "rank": 2
+   },
+   {
+    "chunk_id": "doc_a3ea5a9695dd:c0020",
+    "score": 7.3625,
+    "rank": 3
+   },
+   {
+    "chunk_id": "doc_a3ea5a9695dd:c0017",
+    "score": 6.5066,
+    "rank": 4
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0009",
+    "score": 4.3461,
+    "rank": 5
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0054",
+    "score": 4.1672,
+    "rank": 6
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0080",
+    "score": 3.4215,
+    "rank": 7
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0024",
+    "score": 3.3757,
+    "rank": 8
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0057",
+    "score": 3.0026,
+    "rank": 9
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0033",
+    "score": 2.9377,
+    "rank": 10
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0010",
+    "score": 2.9231,
+    "rank": 11
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0036",
+    "score": 2.8569,
+    "rank": 12
+   }
+  ]
+ },
+ "deduplicated": [],
+ "results": [
+  {
+   "rank": 1,
+   "chunk_id": "doc_a3ea5a9695dd:c0033",
+   "rrf_score": 0.01639,
+   "ranks": {
+    "bm25": 1
+   },
+   "text": "Molecular simulations. Detailed procedures for molecular simulations can be found\nin the Supplementary Information. DFT calculations were performed using the CP2K\npackage56 and adopting the PBEsol functional57. Partial charges for the classical\nsimulation have been computed using the REPEAT scheme58. The RASPA software59\nwas used for Monte Carlo simulations, employing the DREIDING force field45\n(extended with UFF [Universal force field] parameters47 for Mg, Co, Ni and Mg) as\ndispersion parameters of the MOFs’ atoms. TraPPE force field48,49 was used to model\nthe molecules, fitting from ab initio the missing parameters for the branched alde-\nhydes. The pore volume of the frameworks has been computed using the software\nZeo++60.",
+   "source": {
+    "doc_id": "doc_a3ea5a9695dd",
+    "title": "Metal-organic frameworks as kinetic modulators for branched selectivity in hydroformylation",
+    "doi": "10.1038/s41467-020-14828-6",
+    "url": "https://doi.org/10.1038/s41467-020-14828-6",
+    "year": 2020,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 6,
+      "printed_page": "6"
+     }
+    ],
+    "section_path": [
+     "Methods"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_a3ea5a9695dd:p006:b005"
+    ]
+   },
+   "content_type": "computational_setup",
+   "software": [
+    {
+     "name": "CP2K",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "RASPA",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "Zeo++",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "DREIDING",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "UFF",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "TraPPE",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [
+    "author_text_quirk",
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 2,
+   "chunk_id": "doc_8e13fbc56035:c0011",
+   "rrf_score": 0.01613,
+   "ranks": {
+    "bm25": 2
+   },
+   "text": "The\nindividual\ncell\nparameters\nare\nprovided\nin\nSupplementary Note 15. The predicted and experimental lattice\nparameters are in good agreement, and the mean absolute error of\nthe cell volume is +4.5% and +3.4% with and without dispersion\ncorrections, respectively. This translates to a deviation in the\nlattice parameters of approximately +0.7% for both cases. The\nresults are encouraging because a good agreement is obtained,\nalthough MOFs are out-of-domain datasets, and no such\nstructure is used to train the PFP.\nSome MOFs have unsaturated open-metal sites that are active\nfor the chemisorption of small molecules. For example, MOF-74\nis a MOF with a one-dimensional pore structure consisting of",
+   "source": {
+    "doc_id": "doc_8e13fbc56035",
+    "title": "Towards universal neural network potential for material discovery applicable to arbitrary combination of 45 elements",
+    "doi": "10.1038/s41467-022-30687-9",
+    "url": "https://doi.org/10.1038/s41467-022-30687-9",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     3
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 3,
+      "printed_page": "3"
+     }
+    ],
+    "section_path": [
+     "Results"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_8e13fbc56035:p003:b002"
+    ]
+   },
+   "content_type": "body",
+   "software": [
+    {
+     "name": "PFP",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [
+    "author_text_quirk",
+    "ligature_or_spacing",
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 3,
+   "chunk_id": "doc_a3ea5a9695dd:c0020",
+   "rrf_score": 0.01587,
+   "ranks": {
+    "bm25": 3
+   },
+   "text": "Table 2 Affinity of the different species with the frameworks is reported as percentage occupancy (%occup.)a.\n\nEntry\nMOF\n1-hexene Rel. density\nH2 %occup.\nCO %occup.\n\n1\nUMCM-1\n1.04 ± 0.01\n40.0 ± 0.5%\n41.3 ± 0.5%\n2\nUMCM-1-NH2\n1.04 ± 0.01\n39.1 ± 0.1%\n40.8 ± 0.5%\n3\nMOF-74(Zn)\n1.14 ± 0.01\n22.4 ± 0.7%\n21.9 ± 1.4%\n\na% occup is related to the average number of molecules of that species in the MOF’s simulation box. The error is computed as standard deviation over ten independent simulations. The first column\nreports the relative density of 1-hexene (Rel. density) computed in the pore volume with respect to the density observed in the homogeneous simulation box (see also Supplementary Tables 17 and 18).",
+   "source": {
+    "doc_id": "doc_a3ea5a9695dd",
+    "title": "Metal-organic frameworks as kinetic modulators for branched selectivity in hydroformylation",
+    "doi": "10.1038/s41467-020-14828-6",
+    "url": "https://doi.org/10.1038/s41467-020-14828-6",
+    "year": 2020,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     5
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 5,
+      "printed_page": "5"
+     }
+    ],
+    "section_path": [
+     "Results and discussion"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": "Table 2",
+    "segment_ids": [
+     "doc_a3ea5a9695dd:p005:b029",
+     "doc_a3ea5a9695dd:p005:b030",
+     "doc_a3ea5a9695dd:p005:b031",
+     "doc_a3ea5a9695dd:p005:b032"
+    ]
+   },
+   "content_type": "table",
+   "software": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 4,
+   "chunk_id": "doc_a3ea5a9695dd:c0017",
+   "rrf_score": 0.01562,
+   "ranks": {
+    "bm25": 4
+   },
+   "text": "Understanding how adsorption affects selectivity. The appli-\ncation of MOFs closest to industrial scale is gas storage. The\nreason why MOFs are so successful in storing gaseous molecules\nwithin their pores is because the surface interaction between the\nmaterial and the gas makes the packing between the molecules\nmore efficient in the MOF micropores than in the gas phase41.\nThis principle can be applied to catalysis as well. In fact, many\ngroups have claimed that adsorption effects can play a role in the\nenhanced activity of catalytic reactions within the pores of MOFs\ndue to confinement42, a phenomenon that is known in zeolite\ncatalysis43,44. To study the affinity of the reactants and products\nwith the different MOFs, we set up a series of Monte Carlo\nsimulations where the homogeneous liquid solution is compared\nto the mixture inside the pores of the crystal.\nFor each simulation, two periodic boxes, a cubic empty one and\nanother reproducing the bulk crystal, were saturated with 1-hexene\nmolecules at 30 bar and 100 °C. The number of 1-hexene molecules\ninside the pores of the frameworks was computed using grand\ncanonical Monte Carlo simulations (Supplementary Table 16).\nReactants and products (CO, linear heptanal and 1) were added at\ninfinite solution in the solvent, as one molecule per box45–50.\nDuring the simulation, all molecules were allowed to move\naccording to the detailed balance at the imposed temperature, but\nalso to swap between the two simulation boxes: the pore volume of\nthe crystal and the homogeneous system (Supplementary Informa-\ntion)51.",
+   "source": {
+    "doc_id": "doc_a3ea5a9695dd",
+    "title": "Metal-organic frameworks as kinetic modulators for branched selectivity in hydroformylation",
+    "doi": "10.1038/s41467-020-14828-6",
+    "url": "https://doi.org/10.1038/s41467-020-14828-6",
+    "year": 2020,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 4,
+      "printed_page": "4"
+     }
+    ],
+    "section_path": [
+     "Results and discussion"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_a3ea5a9695dd:p004:b003"
+    ]
+   },
+   "content_type": "body",
+   "software": [],
+   "caveats": [
+    "author_text_quirk",
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 5,
+   "chunk_id": "doc_8e13fbc56035:c0009",
+   "rrf_score": 0.01538,
+   "ranks": {
+    "bm25": 5
+   },
+   "text": "Molecular adsorption in metal-organic framework. Metal-\norganic frameworks (MOFs) are a class of nanoporous crystalline\nmaterials with exceptionally high surface area. They consist of\nmetal centers bridged by organic linkers, thereby creating diverse\ncrystalline structures with a wide range of elements. Thus, these\nmaterials are ideal for testing the capability of PFP owing to their\ncomplex chemical structures containing organic and inorganic\nparts with unique crystalline pore structures. Such a system is\nnormally difficult to reproduce using a conventional classical",
+   "source": {
+    "doc_id": "doc_8e13fbc56035",
+    "title": "Towards universal neural network potential for material discovery applicable to arbitrary combination of 45 elements",
+    "doi": "10.1038/s41467-022-30687-9",
+    "url": "https://doi.org/10.1038/s41467-022-30687-9",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     3
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 3,
+      "printed_page": "3"
+     }
+    ],
+    "section_path": [
+     "Results"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_8e13fbc56035:p003:b001"
+    ]
+   },
+   "content_type": "body",
+   "software": [
+    {
+     "name": "PFP",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  }
+ ],
+ "timing": {
+  "bm25_ms": 0.2,
+  "total_ms": 0.2
+ },
+ "scope_note": "Corpus: 5 pilot research papers (Step 1 approved segments only). No software manuals; held formulas/tables are not indexed; supplements and data files are recorded gaps."
+}
+{
+ "query": "GP kernel cutoff 7.2 hyperparameters",
+ "mode": "bm25",
+ "filters": {
+  "doc": null,
+  "software": null,
+  "version": null
+ },
+ "candidates": {
+  "bm25": [
+   {
+    "chunk_id": "doc_3806d3c18816:c0074",
+    "score": 20.1298,
+    "rank": 1
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0079",
+    "score": 12.0619,
+    "rank": 2
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0019",
+    "score": 7.617,
+    "rank": 3
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0051",
+    "score": 7.4523,
+    "rank": 4
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0098",
+    "score": 7.3296,
+    "rank": 5
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0080",
+    "score": 6.9075,
+    "rank": 6
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0006",
+    "score": 6.8597,
+    "rank": 7
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0047",
+    "score": 6.7683,
+    "rank": 8
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0072",
+    "score": 6.2785,
+    "rank": 9
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0034",
+    "score": 6.2626,
+    "rank": 10
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0056",
+    "score": 6.2387,
+    "rank": 11
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0068",
+    "score": 5.7492,
+    "rank": 12
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0040",
+    "score": 5.7263,
+    "rank": 13
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0034",
+    "score": 5.2938,
+    "rank": 14
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0091",
+    "score": 4.6672,
+    "rank": 15
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0054",
+    "score": 4.3997,
+    "rank": 16
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0009",
+    "score": 3.9539,
+    "rank": 17
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0014",
+    "score": 3.8668,
+    "rank": 18
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0036",
+    "score": 3.8614,
+    "rank": 19
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0067",
+    "score": 3.8157,
+    "rank": 20
+   }
+  ]
+ },
+ "deduplicated": [],
+ "results": [
+  {
+   "rank": 1,
+   "chunk_id": "doc_3806d3c18816:c0074",
+   "rrf_score": 0.01639,
+   "ranks": {
+    "bm25": 1
+   },
+   "text": "Supplementary Table 1: On-the-fly Training Settings of Gaussian Process\n\nTABLE 1: GP hyperparameters\n\nInitial Hyps\nOptimized Hyps\n\nKernel Cutoff(˚A)\n\nσsig (eV · ˚A−1) l (˚A) σn (eV · ˚A−1) σsig (eV · ˚A−1) l (˚A) σn (eV · ˚A−1)\n\n2-body\n7.2\n0.2\n1.0\n0.05\n3.27e-2\n0.518\n0.140\n\n3-body\n7.2\n1.0e-4\n1.0\n0.05\n3.75e-5\n0.691\n0.140",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     33
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 33,
+      "printed_page": "3"
+     }
+    ],
+    "section_path": [
+     "SUPPLEMENTARY TABLES"
+    ],
+    "component": [
+     "embedded_supplement"
+    ],
+    "table_ref": "Supplementary Table 1",
+    "segment_ids": [
+     "doc_3806d3c18816:p033:b001",
+     "doc_3806d3c18816:p033:b007",
+     "doc_3806d3c18816:p033:b003",
+     "doc_3806d3c18816:p033:b002",
+     "doc_3806d3c18816:p033:b004",
+     "doc_3806d3c18816:p033:b005",
+     "doc_3806d3c18816:p033:b006"
+    ]
+   },
+   "content_type": "table",
+   "software": [],
+   "caveats": [
+    "angstrom_glyph_split",
+    "embedded_supplement",
+    "ligature_or_spacing",
+    "reading_order_page_level",
+    "sub_superscript_flattened"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 2,
+   "chunk_id": "doc_3806d3c18816:c0079",
+   "rrf_score": 0.01613,
+   "ranks": {
+    "bm25": 2
+   },
+   "text": "Supplementary Table 2: On-the-fly Training Settings of Mapped Gaussian Process\n\nTABLE 2: MGP hyperparameters\n\ngrid number\nlower bound\nupper bound\n\n2-body\n144\n2.35 ˚A\n7.2 ˚A\n\n3-body 128 × 128 × 128 2.35 ˚A, 2.35 ˚A, 0 rad 7.2 ˚A, 7.2 ˚A, π rad",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     34
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 34,
+      "printed_page": "4"
+     }
+    ],
+    "section_path": [
+     "SUPPLEMENTARY TABLES"
+    ],
+    "component": [
+     "embedded_supplement"
+    ],
+    "table_ref": "Supplementary Table 2",
+    "segment_ids": [
+     "doc_3806d3c18816:p034:b000",
+     "doc_3806d3c18816:p034:b004",
+     "doc_3806d3c18816:p034:b001",
+     "doc_3806d3c18816:p034:b002",
+     "doc_3806d3c18816:p034:b003"
+    ]
+   },
+   "content_type": "table",
+   "software": [],
+   "caveats": [
+    "angstrom_glyph_split",
+    "embedded_supplement"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 3,
+   "chunk_id": "doc_3806d3c18816:c0019",
+   "rrf_score": 0.01587,
+   "ranks": {
+    "bm25": 3
+   },
+   "text": "The DFT settings and the hyperparameters of GP are shown in Supplementary Table\n1.\nThe parameters of MGP model are shown in Supplementary Table 2.\nThe atomic\nconfigurations are plotted by OVITO [50].",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 7,
+      "printed_page": "7"
+     }
+    ],
+    "section_path": [
+     "Case Study: 2D to 3D Transformation of Stanene"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p007:b028",
+     "doc_3806d3c18816:p007:b029",
+     "doc_3806d3c18816:p007:b030"
+    ]
+   },
+   "content_type": "computational_setup",
+   "software": [],
+   "caveats": [
+    "ligature_or_spacing"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 4,
+   "chunk_id": "doc_3806d3c18816:c0051",
+   "rrf_score": 0.01562,
+   "ranks": {
+    "bm25": 4
+   },
+   "text": "Mapped Force Field\nIn GP regression, a kernel function is used to build weights that depend on the distance\nfrom training data: training data that are similar to the test data contribute with a larger\nweight, and vice versa, dissimilar training data contributes less. To make a prediction on a\ndata point (force on an atom in its local environment), the GP regression model requires the\nevaluation of the kernel between such point and all the NT training set data points. The GP\nmean prediction is a weighted average of the training labels, using the distances as measured\nby the kernel function as weights. In Eq. 11, we notice that the predictive mean requires the\nevaluation of a 3NT-dimensional vector ¯kiα, which quantitatively weighs the contribution to\nthe test atomic environment ρi coming from the training atomic environments ρj.",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     20
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 20,
+      "printed_page": "20"
+     }
+    ],
+    "section_path": [
+     "Mapped Force Field"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p020:b007",
+     "doc_3806d3c18816:p020:b008",
+     "doc_3806d3c18816:p020:b009",
+     "doc_3806d3c18816:p020:b010",
+     "doc_3806d3c18816:p020:b011",
+     "doc_3806d3c18816:p020:b012",
+     "doc_3806d3c18816:p020:b013",
+     "doc_3806d3c18816:p020:b014",
+     "doc_3806d3c18816:p020:b015",
+     "doc_3806d3c18816:p020:b016"
+    ]
+   },
+   "content_type": "body",
+   "software": [],
+   "caveats": [
+    "inline_math_garbled",
+    "sub_superscript_flattened"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 5,
+   "chunk_id": "doc_3806d3c18816:c0098",
+   "rrf_score": 0.01538,
+   "ranks": {
+    "bm25": 5
+   },
+   "text": "Since the original GP is a non-parametric method, it depends on the training data set\ncompletely, thus its prediction cost scales linearly with respect to the training data set\nsize. After the force field is trained and mapped, MGP is obtained as a parametric model,\nwhose basis is a group of cubic spline functions, and can be directly employed independent\nof the original GP regression model as well as training data set, thus reaches constant\nscaling of computational cost at prediction. The major computational bottleneck in the\nprediction of the current scheme lies in two parts.\nOne is the construction of the local\natomic environment, which requires calculating interatomic distances and identifying all n-\natom subsets. The other is the calculation of the first term in the variance formulation, the\nself-kernel function kαα(ρ, ρ) which scales quadratically with the number of n-atom subsets\nin ρ, while the second term, the vectorized spline function ˆφ, scales linearly. We note the\nsituation is different in the original GP, where the construction of atomic environment and\nthe evaluation of the self-kernel are negligible compared to the evaluation of the kernel\nvector. In this way the present mapping scheme for both forces and uncertainties eliminated\nthe main computational bottleneck of the full GP model.",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     43
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 43,
+      "printed_page": "13"
+     }
+    ],
+    "section_path": [
+     "Supplementary Figure 4: Performance"
+    ],
+    "component": [
+     "embedded_supplement"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p043:b017",
+     "doc_3806d3c18816:p043:b018",
+     "doc_3806d3c18816:p043:b019",
+     "doc_3806d3c18816:p043:b020",
+     "doc_3806d3c18816:p043:b021",
+     "doc_3806d3c18816:p043:b022",
+     "doc_3806d3c18816:p043:b023",
+     "doc_3806d3c18816:p043:b024",
+     "doc_3806d3c18816:p043:b025",
+     "doc_3806d3c18816:p043:b026",
+     "doc_3806d3c18816:p043:b027",
+     "doc_3806d3c18816:p043:b028",
+     "doc_3806d3c18816:p043:b029",
+     "doc_3806d3c18816:p043:b030",
+     "doc_3806d3c18816:p043:b031"
+    ]
+   },
+   "content_type": "body",
+   "software": [],
+   "caveats": [
+    "embedded_supplement",
+    "inline_math_garbled",
+    "ligature_or_spacing",
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  }
+ ],
+ "timing": {
+  "bm25_ms": 0.1,
+  "total_ms": 0.2
+ },
+ "scope_note": "Corpus: 5 pilot research papers (Step 1 approved segments only). No software manuals; held formulas/tables are not indexed; supplements and data files are recorded gaps."
+}
+{
+ "query": "Hubbard U values for Co and Ni",
+ "mode": "bm25",
+ "filters": {
+  "doc": null,
+  "software": null,
+  "version": null
+ },
+ "candidates": {
+  "bm25": [
+   {
+    "chunk_id": "doc_8e13fbc56035:c0030",
+    "score": 15.0262,
+    "rank": 1
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0013",
+    "score": 12.1037,
+    "rank": 2
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0025",
+    "score": 10.785,
+    "rank": 3
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0008",
+    "score": 9.4924,
+    "rank": 4
+   },
+   {
+    "chunk_id": "doc_a3ea5a9695dd:c0012",
+    "score": 6.3338,
+    "rank": 5
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0074",
+    "score": 6.2964,
+    "rank": 6
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0020",
+    "score": 5.8368,
+    "rank": 7
+   },
+   {
+    "chunk_id": "doc_a3ea5a9695dd:c0033",
+    "score": 5.6603,
+    "rank": 8
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0001",
+    "score": 5.6565,
+    "rank": 9
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0015",
+    "score": 5.2823,
+    "rank": 10
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0006",
+    "score": 4.8422,
+    "rank": 11
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0052",
+    "score": 4.7533,
+    "rank": 12
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0013",
+    "score": 4.5997,
+    "rank": 13
+   },
+   {
+    "chunk_id": "doc_f5e538c35463:c0062",
+    "score": 4.5923,
+    "rank": 14
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0066",
+    "score": 4.4084,
+    "rank": 15
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0014",
+    "score": 4.3709,
+    "rank": 16
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0032",
+    "score": 3.6936,
+    "rank": 17
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0007",
+    "score": 3.6335,
+    "rank": 18
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0070",
+    "score": 3.5977,
+    "rank": 19
+   },
+   {
+    "chunk_id": "doc_a3ea5a9695dd:c0014",
+    "score": 3.5839,
+    "rank": 20
+   }
+  ]
+ },
+ "deduplicated": [],
+ "results": [
+  {
+   "rank": 1,
+   "chunk_id": "doc_8e13fbc56035:c0030",
+   "rrf_score": 0.01639,
+   "ranks": {
+    "bm25": 1
+   },
+   "text": "Table 3 List of U−J parameters. Values except for Cu are\nused in the Materials Project18, and the value for Cu is\ndetermined by Weng et al. 77.\n\nElements\nV\nCr\nMn\nFe\nCo\nNi\nCu\nMo\nW\n\nU–J (eV)\n3.25\n3.7\n3.9\n5.3\n3.32\n6.2\n4.0\n4.38\n6.2",
+   "source": {
+    "doc_id": "doc_8e13fbc56035",
+    "title": "Towards universal neural network potential for material discovery applicable to arbitrary combination of 45 elements",
+    "doi": "10.1038/s41467-022-30687-9",
+    "url": "https://doi.org/10.1038/s41467-022-30687-9",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 8,
+      "printed_page": "8"
+     }
+    ],
+    "section_path": [
+     "Methods"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": "Table 3",
+    "segment_ids": [
+     "doc_8e13fbc56035:p008:b025",
+     "doc_8e13fbc56035:p008:b026",
+     "doc_8e13fbc56035:p008:b027"
+    ]
+   },
+   "content_type": "table",
+   "software": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 2,
+   "chunk_id": "doc_8e13fbc56035:c0013",
+   "rrf_score": 0.01613,
+   "ranks": {
+    "bm25": 2
+   },
+   "text": "Table 1 Activation energies for lithium diffusion through\nLiFeSO4F at the dilution limit (i.e., through FeSO4F).\n\nMethod\nActivation energy (eV)\n\n[111]\n[101]\n[100]\n\nDFT30\n0.208\n0.700\n0.976\nPFP (NEB)\n0.214\n0.677\n1.015\nPFP (MD)\n0.202\n–\n–\n\nNote that DFT values are calculated without Hubbard U corrections32, although our datasets\nwere calculated based on the corrections. The tests conducted by Muller et al. indicate that the\ncorrections do not significantly affect the predicted activation energies30.",
+   "source": {
+    "doc_id": "doc_8e13fbc56035",
+    "title": "Towards universal neural network potential for material discovery applicable to arbitrary combination of 45 elements",
+    "doi": "10.1038/s41467-022-30687-9",
+    "url": "https://doi.org/10.1038/s41467-022-30687-9",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 4,
+      "printed_page": "4"
+     }
+    ],
+    "section_path": [
+     "Results"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": "Table 1",
+    "segment_ids": [
+     "doc_8e13fbc56035:p004:b041",
+     "doc_8e13fbc56035:p004:b042",
+     "doc_8e13fbc56035:p004:b043",
+     "doc_8e13fbc56035:p004:b044",
+     "doc_8e13fbc56035:p004:b045"
+    ]
+   },
+   "content_type": "table",
+   "software": [
+    {
+     "name": "PFP",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 3,
+   "chunk_id": "doc_8e13fbc56035:c0025",
+   "rrf_score": 0.01587,
+   "ranks": {
+    "bm25": 3
+   },
+   "text": "The\ngeneralized gradient approximation with Hubbard U corrections (GGA+U)\nproposed by Dudarev et al. 32 is used with the U−J parameters shown in Table 3.\nTo maintain the consistency of the energies and forces in the different systems, we\nuse the GGA+U method for all structures, including metallic systems. To consider\nboth ferromagnetism and anti-ferromagnetism, we carry out a calculation with\nboth parallel and anti-parallel initial magnetic moments and adopt the result with\nthe lowest energy. Nevertheless, for some systems, we carry out the calculations\nusing only parallel initial magnetic moments. Bader charge analyses73–76 are\ncarried out to obtain atomic charges.",
+   "source": {
+    "doc_id": "doc_8e13fbc56035",
+    "title": "Towards universal neural network potential for material discovery applicable to arbitrary combination of 45 elements",
+    "doi": "10.1038/s41467-022-30687-9",
+    "url": "https://doi.org/10.1038/s41467-022-30687-9",
+    "year": 2022,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 7,
+      "printed_page": "7"
+     }
+    ],
+    "section_path": [
+     "Methods"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_8e13fbc56035:p007:b004"
+    ]
+   },
+   "content_type": "body",
+   "software": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 4,
+   "chunk_id": "doc_f5e538c35463:c0008",
+   "rrf_score": 0.01562,
+   "ranks": {
+    "bm25": 4
+   },
+   "text": "methanol4. Accordingly, the optimal zinc content (5 mol%) reported\nwas selected for this study, whereas a nominal amount of 0.5 mol% was\nchosen for all metal promoters (Re, Co, Au, Ni, Rh, Ag, Ir, Ru, Pt, Pd, and\nCu), to produce catalysts with similar composition and thus enable a\ndirect comparison of their promotional effects on ZnZrOx. Both\nexperimental compositions closely matched nominal values, as\ndetermined by inductively coupled plasma optical emission spectro-\nscopy (ICP-OES, Supplementary Table 2). Performance evaluation at\nrelevant CO2 hydrogenation to methanol conditions (T = 573 K, P = 5\nMPa, GHSV = 24,000 cm3 h−1 gcat\n−1, and H2/CO2 = 4) showed that, for\nmost M-ZnZrOx systems, methanol space-time yield (STY) remains\nvirtually unchanged (Re- and Co-ZnZrOx), slightly increased (ca.\n10–20%, Au-, Ni-, Rh-, Ag-, and Ir-ZnZrOx), or moderately improved (ca.\n40–60%, Ru- and Pt-ZnZrOx) in comparison to unpromoted ZnZrOx\n(STY = 0.25 gMeOH h−1 gcat\n−1, Fig. 1).",
+   "source": {
+    "doc_id": "doc_f5e538c35463",
+    "title": "Low-nuclearity CuZn ensembles on ZnZrOx catalyze methanol synthesis from CO2",
+    "doi": "10.1038/s41467-024-47447-6",
+    "url": "https://doi.org/10.1038/s41467-024-47447-6",
+    "year": 2024,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     2
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 2,
+      "printed_page": "2"
+     }
+    ],
+    "section_path": [
+     "Results and discussion"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_f5e538c35463:p002:b002"
+    ]
+   },
+   "content_type": "body",
+   "software": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 5,
+   "chunk_id": "doc_a3ea5a9695dd:c0012",
+   "rrf_score": 0.01538,
+   "ranks": {
+    "bm25": 5
+   },
+   "text": "it lowers dramatically conversion and adsorbs a little Co amount\n(~20%), MOF-74(Co) and MOF-74(Ni) are reactive towards syngas\nand did not increase branched selectivity. MIL-101-NH2(Al), MIL-\n101(Cr) (Supplementary Fig. 3 and Supplementary Table 1) and\nzeolite-Y were also tested, but they gave almost no conversion and\nkilled the catalytic activity (Supplementary Table 8).\nThere are two possible reasons why this selectivity enhance-\nment is observed by adding certain MOFs to homogeneous\ncatalysis: (1) either there is a bond between the Co complex and\nthe MOF leading to a coordinative interaction, which conse-\nquently changes the reactivity of the active site, or (2) the\nmicropores of the MOFs alter the kinetics and energetics along\nthe reaction pathway.",
+   "source": {
+    "doc_id": "doc_a3ea5a9695dd",
+    "title": "Metal-organic frameworks as kinetic modulators for branched selectivity in hydroformylation",
+    "doi": "10.1038/s41467-020-14828-6",
+    "url": "https://doi.org/10.1038/s41467-020-14828-6",
+    "year": 2020,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 4,
+      "printed_page": "4"
+     }
+    ],
+    "section_path": [
+     "Results and discussion"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_a3ea5a9695dd:p004:b000"
+    ]
+   },
+   "content_type": "body",
+   "software": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  }
+ ],
+ "timing": {
+  "bm25_ms": 0.1,
+  "total_ms": 0.2
+ },
+ "scope_note": "Corpus: 5 pilot research papers (Step 1 approved segments only). No software manuals; held formulas/tables are not indexed; supplements and data files are recorded gaps."
+}
+{
+ "query": "how was the BaTiO3 GAP training set split into train and test",
+ "mode": "bm25",
+ "filters": {
+  "doc": null,
+  "software": null,
+  "version": null
+ },
+ "candidates": {
+  "bm25": [
+   {
+    "chunk_id": "doc_feaec166d7fc:c0036",
+    "score": 15.0027,
+    "rank": 1
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0037",
+    "score": 13.6035,
+    "rank": 2
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0069",
+    "score": 13.1947,
+    "rank": 3
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0070",
+    "score": 10.2322,
+    "rank": 4
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0068",
+    "score": 9.5144,
+    "rank": 5
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0051",
+    "score": 8.865,
+    "rank": 6
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0072",
+    "score": 8.7915,
+    "rank": 7
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0066",
+    "score": 8.1076,
+    "rank": 8
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0062",
+    "score": 7.8854,
+    "rank": 9
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0015",
+    "score": 7.5602,
+    "rank": 10
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0059",
+    "score": 6.8932,
+    "rank": 11
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0026",
+    "score": 6.7185,
+    "rank": 12
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0022",
+    "score": 6.6902,
+    "rank": 13
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0035",
+    "score": 6.6221,
+    "rank": 14
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0007",
+    "score": 6.6098,
+    "rank": 15
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0039",
+    "score": 6.6013,
+    "rank": 16
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0018",
+    "score": 6.3352,
+    "rank": 17
+   },
+   {
+    "chunk_id": "doc_8e13fbc56035:c0028",
+    "score": 6.3217,
+    "rank": 18
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0058",
+    "score": 6.1638,
+    "rank": 19
+   },
+   {
+    "chunk_id": "doc_feaec166d7fc:c0064",
+    "score": 5.8995,
+    "rank": 20
+   }
+  ]
+ },
+ "deduplicated": [
+  {
+   "chunk_id": "doc_feaec166d7fc:c0037",
+   "overlaps": "doc_feaec166d7fc:c0036"
+  }
+ ],
+ "results": [
+  {
+   "rank": 1,
+   "chunk_id": "doc_feaec166d7fc:c0036",
+   "rrf_score": 0.01639,
+   "ranks": {
+    "bm25": 1
+   },
+   "text": "of the critical temperatures by an effective Hamiltonian model was\nrelated to the approximations made in the construction of the PES.\nThis sensitivity of the relative free energies on the equilibrium\nvolume shows how it is possible to tune the applied pressure to\nobtain a better agreement with the experiment. Moreover, while\nthe use of external pressure is a common strategy to improve the\naccuracy of ab initio MD—including in the recent ML-driven study\nby ref. 93, to correct the so-called supertetragonality problem—our\nstrategy opens up other avenues for improvement. For instance,\nsince our ML potential is trained on a relatively small set of 1458\nself-consistent energy calculations, one could systematically test\nmore accurate and demanding electronic structure approxima-\ntions30–33, by running them on the existing dataset to improve the\nquantitative agreement between simulations and experiment.\nSo far, we have shown the capability of the GAP of both\nqualitatively describing the emergence of ferroelectric states in\nBaTiO3 and reproducing the correct phase sequence. Seeing,\nhowever, the substantial disagreement between the critical\ntemperature predictions of the ML model with the experiments,\nwe shall now assess its accuracy as compared to the underlying\nDFT method. A compelling test in this direction is provided by the\nfree-energy perturbation (FEP) method. From the collected MD\ntrajectories, we extract a validation set of 50 tetragonal and cubic\nstructures just below (170 K) and above (194 K) the Curie point\nand recompute their energies with self-consistent DFT calcula-\ntions. This allows us to compute how the error of the GAP-\npredicted energies on the test set propagates to the error of the\nchemical potential estimate at a given temperature.",
+   "source": {
+    "doc_id": "doc_feaec166d7fc",
+    "title": "Thermodynamics and dielectric response of BaTiO3 by data-driven modeling",
+    "doi": "10.1038/s41524-022-00845-0",
+    "url": "https://doi.org/10.1038/s41524-022-00845-0",
+    "year": 2022,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 8,
+      "printed_page": "7"
+     }
+    ],
+    "section_path": [
+     "RESULTS"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_feaec166d7fc:p008:b000"
+    ]
+   },
+   "content_type": "body",
+   "software": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": true,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 2,
+   "chunk_id": "doc_feaec166d7fc:c0069",
+   "rrf_score": 0.01587,
+   "ranks": {
+    "bm25": 3
+   },
+   "text": "The training dataset is constructed in an iterative fashion, which also\nmeans it can be systematically extended. Energies and forces are\ncalculated using DFT as implemented in Quantum ESPRESSO127,128 with\nthe PBEsol129 functional, and managed with AiiDA130–132; further details\ncan be found in Supplementary Note 2. An initial training set of N0 = 518\ncubic structures (obtained from DFT optimizations with the PBEsol\nfunctional) is used to train a preliminary GAP. Molecular dynamics\nsimulations with i-PI133 are then performed in all the R-O-T-C geometries\nand for a total simulation time of up to 500 ps. Among all uncorrelated\nstructures thus generated with MD—the correlation being computed via\nthe time-dependent autocorrelation function of the total energy—only the\nmost diverse according to their SOAP descriptors are then selected via FPS\nand recomputed with DFT self-consistent calculations. These are then used\nto extend the training dataset and refit the GAP, thus restarting the loop\nand obtaining an increasingly accurate description of the PES. The final\ndataset built with this procedure has a total of 1458 structures, with an\nadequate sampling of all the phases of BaTiO3. Specifically, on top of the",
+   "source": {
+    "doc_id": "doc_feaec166d7fc",
+    "title": "Thermodynamics and dielectric response of BaTiO3 by data-driven modeling",
+    "doi": "10.1038/s41524-022-00845-0",
+    "url": "https://doi.org/10.1038/s41524-022-00845-0",
+    "year": 2022,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     13
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 13,
+      "printed_page": "12"
+     }
+    ],
+    "section_path": [
+     "METHODS"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_feaec166d7fc:p013:b003"
+    ]
+   },
+   "content_type": "computational_setup",
+   "software": [
+    {
+     "name": "Quantum ESPRESSO",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "i-PI",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "AiiDA",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [
+    "ligature_or_spacing",
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 3,
+   "chunk_id": "doc_feaec166d7fc:c0070",
+   "rrf_score": 0.01562,
+   "ranks": {
+    "bm25": 4
+   },
+   "text": "initial training set of 518 structures, we added 100 structures coming from\nthe first round of replica-exchange molecular dynamics (REMD) simulations\nin the NVT ensemble and additional 840 structures coming from a\nsampling of each of the R-O-T-C phases (210 per phase) in the second\nround of NpT REMD calculations.\nThe learning curve of the GAP, trained on a total of 1200 training\nstructures, is shown in Fig. 11a, with 258 randomly selected structures used\nas a validation set. The root mean square error (RMSE) decreases significantly\nwith an increasing number of training points and the final accuracy of the\npotential in energy estimations is about 6 meV per formula unit (f.u.). This\nlevel of accuracy is sufficient to capture several interesting features of the\nphysics of BaTiO3, including the structural R-O-T-C phases, the presence of\nneedle-like correlations even in the high-temperature paraelectric phase,\nand to enable predictions of the free-energy surface, that have the same\ndegree of accuracy as the underlying DFT method (see Results, subsection\n“Thermodynamics of BaTiO3”).\nThe polarization model, in contrast to the GAP, is trained only on the set of\nNT,pol = 840 structures sampled from the NpT REMD calculations described\nabove, with 210 structures coming from each of the four phases. A total of\n200 randomly selected structures are withheld for testing; the largest model\nhas therefore been trained with Nmax,pol = 640 structures.",
+   "source": {
+    "doc_id": "doc_feaec166d7fc",
+    "title": "Thermodynamics and dielectric response of BaTiO3 by data-driven modeling",
+    "doi": "10.1038/s41524-022-00845-0",
+    "url": "https://doi.org/10.1038/s41524-022-00845-0",
+    "year": 2022,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     13
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 13,
+      "printed_page": "12"
+     }
+    ],
+    "section_path": [
+     "METHODS"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_feaec166d7fc:p013:b004"
+    ]
+   },
+   "content_type": "computational_setup",
+   "software": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 4,
+   "chunk_id": "doc_feaec166d7fc:c0068",
+   "rrf_score": 0.01538,
+   "ranks": {
+    "bm25": 5
+   },
+   "text": "Training the ML model for BaTiO3\nAs pointed out in the subsection “Potential energy surface”, constructing a\nGAP model requires defining a representative set of environments to\ncontrol the computational cost in evaluating energies and atomic forces of\nstructures. The representative environments should be ideally as diverse as\npossible so as to provide a good extrapolation across all the phases of\ninterest. Specifically, for our case study of BaTiO3, we use Farthest-Point\nSampling (FPS) to select a total of 250 environments centered around\nbarium and titanium atoms and 500 around oxygen atoms from the initial\ntraining dataset obtained via DFT optimizations (additional details are\ngiven below).\nA second crucial parameter is the radial cutoff in the neighbor density\nρi(x), defined in subsection “Symmetry-adapted features”. This defines the\nsize of the atomic environment, centered around atom i. Choosing large\ncutoff radii means including more neighbors in the density expansion and\nallows, in general, a more accurate representation of the environment. This\nhappens, however, at the expense of increasing the computational\ncomplexity. For the purpose of constructing a GAP for BaTiO3, we choose\na radial cutoff of 5.5 Åaround each center which is larger than the average\nseparation of the first nearest Ti neighbors (≈4.0 Å). This cutoff allows us to\ncapture the short-ranged Ti–Ti interactions that ultimately result in long-\nrange emergent dipole correlations, a distinctive feature of polarized states\nin BaTiO3, as seen in Results, subsection “Structural transitions in BaTiO3”.\nThe training dataset is constructed in an iterative fashion, which also\nmeans it can be systematically extended.",
+   "source": {
+    "doc_id": "doc_feaec166d7fc",
+    "title": "Thermodynamics and dielectric response of BaTiO3 by data-driven modeling",
+    "doi": "10.1038/s41524-022-00845-0",
+    "url": "https://doi.org/10.1038/s41524-022-00845-0",
+    "year": 2022,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     13
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 13,
+      "printed_page": "12"
+     }
+    ],
+    "section_path": [
+     "METHODS"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_feaec166d7fc:p013:b003"
+    ]
+   },
+   "content_type": "computational_setup",
+   "software": [],
+   "caveats": [
+    "ligature_or_spacing",
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 5,
+   "chunk_id": "doc_3806d3c18816:c0051",
+   "rrf_score": 0.01515,
+   "ranks": {
+    "bm25": 6
+   },
+   "text": "Mapped Force Field\nIn GP regression, a kernel function is used to build weights that depend on the distance\nfrom training data: training data that are similar to the test data contribute with a larger\nweight, and vice versa, dissimilar training data contributes less. To make a prediction on a\ndata point (force on an atom in its local environment), the GP regression model requires the\nevaluation of the kernel between such point and all the NT training set data points. The GP\nmean prediction is a weighted average of the training labels, using the distances as measured\nby the kernel function as weights. In Eq. 11, we notice that the predictive mean requires the\nevaluation of a 3NT-dimensional vector ¯kiα, which quantitatively weighs the contribution to\nthe test atomic environment ρi coming from the training atomic environments ρj.",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     20
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 20,
+      "printed_page": "20"
+     }
+    ],
+    "section_path": [
+     "Mapped Force Field"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p020:b007",
+     "doc_3806d3c18816:p020:b008",
+     "doc_3806d3c18816:p020:b009",
+     "doc_3806d3c18816:p020:b010",
+     "doc_3806d3c18816:p020:b011",
+     "doc_3806d3c18816:p020:b012",
+     "doc_3806d3c18816:p020:b013",
+     "doc_3806d3c18816:p020:b014",
+     "doc_3806d3c18816:p020:b015",
+     "doc_3806d3c18816:p020:b016"
+    ]
+   },
+   "content_type": "body",
+   "software": [],
+   "caveats": [
+    "inline_math_garbled",
+    "sub_superscript_flattened"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  }
+ ],
+ "timing": {
+  "bm25_ms": 0.2,
+  "total_ms": 0.6
+ },
+ "scope_note": "Corpus: 5 pilot research papers (Step 1 approved segments only). No software manuals; held formulas/tables are not indexed; supplements and data files are recorded gaps."
+}
+{
+ "query": "MGP 在 LAMMPS 中的计算速度和扩展性如何？",
+ "mode": "bm25",
+ "filters": {
+  "doc": null,
+  "software": null,
+  "version": null
+ },
+ "candidates": {
+  "bm25": [
+   {
+    "chunk_id": "doc_3806d3c18816:c0035",
+    "score": 9.8472,
+    "rank": 1
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0034",
+    "score": 8.9923,
+    "rank": 2
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0038",
+    "score": 8.8528,
+    "rank": 3
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0008",
+    "score": 7.6114,
+    "rank": 4
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0037",
+    "score": 4.8892,
+    "rank": 5
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0025",
+    "score": 3.8598,
+    "rank": 6
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0036",
+    "score": 3.6631,
+    "rank": 7
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0090",
+    "score": 3.4659,
+    "rank": 8
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0014",
+    "score": 3.4094,
+    "rank": 9
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0085",
+    "score": 3.4046,
+    "rank": 10
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0023",
+    "score": 3.3025,
+    "rank": 11
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0089",
+    "score": 3.1696,
+    "rank": 12
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0024",
+    "score": 2.8647,
+    "rank": 13
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0039",
+    "score": 2.8306,
+    "rank": 14
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0088",
+    "score": 2.5998,
+    "rank": 15
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0013",
+    "score": 2.5942,
+    "rank": 16
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0019",
+    "score": 2.5829,
+    "rank": 17
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0070",
+    "score": 2.5773,
+    "rank": 18
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0018",
+    "score": 2.5552,
+    "rank": 19
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0057",
+    "score": 2.5281,
+    "rank": 20
+   }
+  ]
+ },
+ "deduplicated": [],
+ "results": [
+  {
+   "rank": 1,
+   "chunk_id": "doc_3806d3c18816:c0035",
+   "rrf_score": 0.01639,
+   "ranks": {
+    "bm25": 1
+   },
+   "text": "FIG. 5.\nComputational cost and scaling.\na.\nThe comparison of prediction time (s ×\nprocessors/atom) between DFT, full GP, MGP (Python, with force and uncertainty), MGP-F\n(Python, with force only), MGP (LAMMPS, with force only), BOP (LAMMPS). b. The scal-\ning of MGP in LAMMPS with respect to different system sizes, in different phases. Green: 2D\nhoneycomb lattice. Blue: 3D dense liquid.",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     14
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 14,
+      "printed_page": "14"
+     }
+    ],
+    "section_path": [
+     "Performance"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p014:b003",
+     "doc_3806d3c18816:p014:b004",
+     "doc_3806d3c18816:p014:b005",
+     "doc_3806d3c18816:p014:b006",
+     "doc_3806d3c18816:p014:b007"
+    ]
+   },
+   "content_type": "caption",
+   "software": [
+    {
+     "name": "LAMMPS",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "Python",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [
+    "ligature_or_spacing",
+    "line_end_hyphen_retained"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 2,
+   "chunk_id": "doc_3806d3c18816:c0034",
+   "rrf_score": 0.01613,
+   "ranks": {
+    "bm25": 2
+   },
+   "text": "Performance\nIn this section, we discuss the computational cost of the MGP model in application to\nlarge scale MD simulations, and its advantages and limitations. Timing results are shown in\nFig.5a, comparing different models including DFT, full GP (without mapping; implemented\nin Python), MGP (with mapped force and uncertainty; Python), MGP-F (MGP with force\nprediction only; Python), MGP (force only; implemented in LAMMPS) and BOP (LAMMPS\nforce field). For DFT, we tested prediction time for system sizes of 32 atoms and 200 atoms,\nwhere computational cost grows as the cube of the system size. The other algorithms’ cost\nscales linearly with system size, since they rely on local environments with finite cutoff\nradius, we measure the same per atom computational cost for both system sizes.",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     13,
+     14
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 13,
+      "printed_page": "13"
+     },
+     {
+      "pdf_page": 14,
+      "printed_page": "14"
+     }
+    ],
+    "section_path": [
+     "Performance"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p013:b013",
+     "doc_3806d3c18816:p013:b014",
+     "doc_3806d3c18816:p013:b015",
+     "doc_3806d3c18816:p013:b016",
+     "doc_3806d3c18816:p013:b017",
+     "doc_3806d3c18816:p013:b018",
+     "doc_3806d3c18816:p013:b019",
+     "doc_3806d3c18816:p013:b020",
+     "doc_3806d3c18816:p013:b021",
+     "doc_3806d3c18816:p014:b000"
+    ]
+   },
+   "content_type": "computational_setup",
+   "software": [
+    {
+     "name": "LAMMPS",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "Python",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 3,
+   "chunk_id": "doc_3806d3c18816:c0038",
+   "rrf_score": 0.01587,
+   "ranks": {
+    "bm25": 3
+   },
+   "text": "The cost of the MGP force field implemented in LAMMPS (force-only) is comparable to\nthat of empirical interatomic BOP force field, since both BOP and MGP models consider\ninteratomic distances within the local environment of a central atom and thus have similar\ncomputational cost at the same cutoffradius. For accurate simulations, however, the MGP\nuses a larger cutoffradius (7.2˚A) than what is used by the BOP (6˚A), and thus a simulation\nwith our MGP force field for stanene is slower by a factor of 4 ∼7 approximately, see\nour test of 1 million atoms in Table 1. The computational cost of the MGP force field in\nLAMMPS as a function of the system size is shown in Fig.5b. The prefactor of the linear\ndependence depends on the number of pairs and triplets within a local environment. The\nscaling factor for the 2D honeycomb lattice structure is lower than for the dense 3D liquid,\nbecause each atom in the 3D liquid has more neighbors than the honeycomb lattice within\nthe same cutoffradius.",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     15
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 15,
+      "printed_page": "15"
+     }
+    ],
+    "section_path": [
+     "Performance"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p015:b015",
+     "doc_3806d3c18816:p015:b016",
+     "doc_3806d3c18816:p015:b017",
+     "doc_3806d3c18816:p015:b018",
+     "doc_3806d3c18816:p015:b019",
+     "doc_3806d3c18816:p015:b020",
+     "doc_3806d3c18816:p015:b021",
+     "doc_3806d3c18816:p015:b022",
+     "doc_3806d3c18816:p015:b023",
+     "doc_3806d3c18816:p015:b024",
+     "doc_3806d3c18816:p015:b025",
+     "doc_3806d3c18816:p015:b026"
+    ]
+   },
+   "content_type": "computational_setup",
+   "software": [
+    {
+     "name": "LAMMPS",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [
+    "angstrom_glyph_split",
+    "ligature_or_spacing"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 4,
+   "chunk_id": "doc_3806d3c18816:c0008",
+   "rrf_score": 0.01562,
+   "ranks": {
+    "bm25": 4
+   },
+   "text": "In this article, we present an accurate mapping of both force (mean) and uncertainty\n(variance) implemented as the Mapped Gaussian Process (MGP) method. As a result, the\nMGP method benefits from the capability of quantifying uncertainty, while at the same\ntime retaining cost independent of training size. The original BAL with GP can then be\naccelerated by the fast evaluation of forces and uncertainties of MGP. The training can also\nbe extended to larger system sizes and longer time scales that are challenging for the full\nGP. To illustrate the performance for large-scale dynamics simulations, we incorporate the\nMGP force field with mean-only mapping in the parallel MD simulation code LAMMPS [39],\nand apply it to the investigation of phase transformation dynamics. The MGP force field is\nshown to be efficient for large-scale (million atom) simulations, achieving speeds comparable\nto classical analytical force fields, several orders of magnitude faster than available NN or\nfull GP approaches.",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 4,
+      "printed_page": "4"
+     }
+    ],
+    "section_path": [
+     "INTRODUCTION"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p004:b009",
+     "doc_3806d3c18816:p004:b010",
+     "doc_3806d3c18816:p004:b011",
+     "doc_3806d3c18816:p004:b012",
+     "doc_3806d3c18816:p004:b013",
+     "doc_3806d3c18816:p004:b014",
+     "doc_3806d3c18816:p004:b015",
+     "doc_3806d3c18816:p004:b016",
+     "doc_3806d3c18816:p004:b017",
+     "doc_3806d3c18816:p004:b018",
+     "doc_3806d3c18816:p004:b019",
+     "doc_3806d3c18816:p004:b020"
+    ]
+   },
+   "content_type": "body",
+   "software": [
+    {
+     "name": "LAMMPS",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 5,
+   "chunk_id": "doc_3806d3c18816:c0037",
+   "rrf_score": 0.01538,
+   "ranks": {
+    "bm25": 5
+   },
+   "text": "TABLE 1. Performance in LAMMPS",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     15
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 15,
+      "printed_page": "15"
+     }
+    ],
+    "section_path": [
+     "Performance"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p015:b014"
+    ]
+   },
+   "content_type": "caption",
+   "software": [
+    {
+     "name": "LAMMPS",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  }
+ ],
+ "timing": {
+  "bm25_ms": 0.1,
+  "total_ms": 0.1
+ },
+ "scope_note": "Corpus: 5 pilot research papers (Step 1 approved segments only). No software manuals; held formulas/tables are not indexed; supplements and data files are recorded gaps."
+}
+{
+ "query": "CP2K 的 &FORCE_EVAL 输入段怎么写？",
+ "mode": "bm25",
+ "filters": {
+  "doc": null,
+  "software": null,
+  "version": null
+ },
+ "candidates": {
+  "bm25": [
+   {
+    "chunk_id": "doc_a3ea5a9695dd:c0033",
+    "score": 7.3679,
+    "rank": 1
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0038",
+    "score": 1.9067,
+    "rank": 2
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0041",
+    "score": 1.9,
+    "rank": 3
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0034",
+    "score": 1.8727,
+    "rank": 4
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0035",
+    "score": 1.8613,
+    "rank": 5
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0008",
+    "score": 1.8612,
+    "rank": 6
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0025",
+    "score": 1.8481,
+    "rank": 7
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0006",
+    "score": 1.8389,
+    "rank": 8
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0059",
+    "score": 1.8262,
+    "rank": 9
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0085",
+    "score": 1.8246,
+    "rank": 10
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0047",
+    "score": 1.8144,
+    "rank": 11
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0051",
+    "score": 1.8103,
+    "rank": 12
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0083",
+    "score": 1.8076,
+    "rank": 13
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0018",
+    "score": 1.8029,
+    "rank": 14
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0042",
+    "score": 1.8029,
+    "rank": 15
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0053",
+    "score": 1.8029,
+    "rank": 16
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0007",
+    "score": 1.7931,
+    "rank": 17
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0058",
+    "score": 1.7888,
+    "rank": 18
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0048",
+    "score": 1.7836,
+    "rank": 19
+   },
+   {
+    "chunk_id": "doc_3806d3c18816:c0097",
+    "score": 1.775,
+    "rank": 20
+   }
+  ]
+ },
+ "deduplicated": [],
+ "results": [
+  {
+   "rank": 1,
+   "chunk_id": "doc_a3ea5a9695dd:c0033",
+   "rrf_score": 0.01639,
+   "ranks": {
+    "bm25": 1
+   },
+   "text": "Molecular simulations. Detailed procedures for molecular simulations can be found\nin the Supplementary Information. DFT calculations were performed using the CP2K\npackage56 and adopting the PBEsol functional57. Partial charges for the classical\nsimulation have been computed using the REPEAT scheme58. The RASPA software59\nwas used for Monte Carlo simulations, employing the DREIDING force field45\n(extended with UFF [Universal force field] parameters47 for Mg, Co, Ni and Mg) as\ndispersion parameters of the MOFs’ atoms. TraPPE force field48,49 was used to model\nthe molecules, fitting from ab initio the missing parameters for the branched alde-\nhydes. The pore volume of the frameworks has been computed using the software\nZeo++60.",
+   "source": {
+    "doc_id": "doc_a3ea5a9695dd",
+    "title": "Metal-organic frameworks as kinetic modulators for branched selectivity in hydroformylation",
+    "doi": "10.1038/s41467-020-14828-6",
+    "url": "https://doi.org/10.1038/s41467-020-14828-6",
+    "year": 2020,
+    "journal": "Nature Communications",
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 6,
+      "printed_page": "6"
+     }
+    ],
+    "section_path": [
+     "Methods"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_a3ea5a9695dd:p006:b005"
+    ]
+   },
+   "content_type": "computational_setup",
+   "software": [
+    {
+     "name": "CP2K",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "RASPA",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "Zeo++",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "DREIDING",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "UFF",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "TraPPE",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [
+    "author_text_quirk",
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 2,
+   "chunk_id": "doc_3806d3c18816:c0038",
+   "rrf_score": 0.01613,
+   "ranks": {
+    "bm25": 2
+   },
+   "text": "The cost of the MGP force field implemented in LAMMPS (force-only) is comparable to\nthat of empirical interatomic BOP force field, since both BOP and MGP models consider\ninteratomic distances within the local environment of a central atom and thus have similar\ncomputational cost at the same cutoffradius. For accurate simulations, however, the MGP\nuses a larger cutoffradius (7.2˚A) than what is used by the BOP (6˚A), and thus a simulation\nwith our MGP force field for stanene is slower by a factor of 4 ∼7 approximately, see\nour test of 1 million atoms in Table 1. The computational cost of the MGP force field in\nLAMMPS as a function of the system size is shown in Fig.5b. The prefactor of the linear\ndependence depends on the number of pairs and triplets within a local environment. The\nscaling factor for the 2D honeycomb lattice structure is lower than for the dense 3D liquid,\nbecause each atom in the 3D liquid has more neighbors than the honeycomb lattice within\nthe same cutoffradius.",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     15
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 15,
+      "printed_page": "15"
+     }
+    ],
+    "section_path": [
+     "Performance"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p015:b015",
+     "doc_3806d3c18816:p015:b016",
+     "doc_3806d3c18816:p015:b017",
+     "doc_3806d3c18816:p015:b018",
+     "doc_3806d3c18816:p015:b019",
+     "doc_3806d3c18816:p015:b020",
+     "doc_3806d3c18816:p015:b021",
+     "doc_3806d3c18816:p015:b022",
+     "doc_3806d3c18816:p015:b023",
+     "doc_3806d3c18816:p015:b024",
+     "doc_3806d3c18816:p015:b025",
+     "doc_3806d3c18816:p015:b026"
+    ]
+   },
+   "content_type": "computational_setup",
+   "software": [
+    {
+     "name": "LAMMPS",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [
+    "angstrom_glyph_split",
+    "ligature_or_spacing"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 3,
+   "chunk_id": "doc_3806d3c18816:c0041",
+   "rrf_score": 0.01587,
+   "ranks": {
+    "bm25": 3
+   },
+   "text": "DISCUSSION\nIn conclusion, we present an extended method for mapping the Gaussian Process regres-\nsion model with many-body kernels, where we accurately parameterize both the force and\nits variance obtained from the original Bayesian model as functions of atomic configurations.\nThe mapped forces and their variance are then utilized in an active learning workflow to ob-\ntain a machine learned force field that includes its own uncertainty, the first realization of a\nfast Bayesian force field. The resulting model has near-quantum accuracy and computational\ncost comparable to empirical analytical interatomic potentials. Large scale simulations are\nused as a demonstration to investigate the microscopic details of inter-dimensional transfor-\nmation behavior of 2D stanene into 3D tin. We discover that the transformation proceeds by\nnucleation of bilayer defects, densification due to continued disordered multilayer stacking,\nand finally conversion into either crystalline or molten bulk tin, depending on temperature.\nThis application shows that we can actively monitor the uncertainties of force predictions\nduring molecular dynamics simulations and iteratively improve the model as the material\nundergoes reorganization, exploring diverse structures in the configuration phase space. The\nability to reach simulation sizes of over 1 million atoms is promising for application of ma-\nchine learning force fields to study phase diagrams and transformation dynamics of complex\nsystems, while automated active learning of force fields opens a way to accelerate wide-range\nmaterial design and discovery.",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     16,
+     17
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 16,
+      "printed_page": "16"
+     },
+     {
+      "pdf_page": 17,
+      "printed_page": "17"
+     }
+    ],
+    "section_path": [
+     "DISCUSSION"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p016:b025",
+     "doc_3806d3c18816:p016:b026",
+     "doc_3806d3c18816:p016:b027",
+     "doc_3806d3c18816:p016:b028",
+     "doc_3806d3c18816:p016:b029",
+     "doc_3806d3c18816:p017:b000",
+     "doc_3806d3c18816:p017:b001",
+     "doc_3806d3c18816:p017:b002",
+     "doc_3806d3c18816:p017:b003",
+     "doc_3806d3c18816:p017:b004",
+     "doc_3806d3c18816:p017:b005",
+     "doc_3806d3c18816:p017:b006",
+     "doc_3806d3c18816:p017:b007",
+     "doc_3806d3c18816:p017:b008",
+     "doc_3806d3c18816:p017:b009",
+     "doc_3806d3c18816:p017:b010",
+     "doc_3806d3c18816:p017:b011",
+     "doc_3806d3c18816:p017:b012",
+     "doc_3806d3c18816:p017:b013"
+    ]
+   },
+   "content_type": "body",
+   "software": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 4,
+   "chunk_id": "doc_3806d3c18816:c0034",
+   "rrf_score": 0.01562,
+   "ranks": {
+    "bm25": 4
+   },
+   "text": "Performance\nIn this section, we discuss the computational cost of the MGP model in application to\nlarge scale MD simulations, and its advantages and limitations. Timing results are shown in\nFig.5a, comparing different models including DFT, full GP (without mapping; implemented\nin Python), MGP (with mapped force and uncertainty; Python), MGP-F (MGP with force\nprediction only; Python), MGP (force only; implemented in LAMMPS) and BOP (LAMMPS\nforce field). For DFT, we tested prediction time for system sizes of 32 atoms and 200 atoms,\nwhere computational cost grows as the cube of the system size. The other algorithms’ cost\nscales linearly with system size, since they rely on local environments with finite cutoff\nradius, we measure the same per atom computational cost for both system sizes.",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     13,
+     14
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 13,
+      "printed_page": "13"
+     },
+     {
+      "pdf_page": 14,
+      "printed_page": "14"
+     }
+    ],
+    "section_path": [
+     "Performance"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p013:b013",
+     "doc_3806d3c18816:p013:b014",
+     "doc_3806d3c18816:p013:b015",
+     "doc_3806d3c18816:p013:b016",
+     "doc_3806d3c18816:p013:b017",
+     "doc_3806d3c18816:p013:b018",
+     "doc_3806d3c18816:p013:b019",
+     "doc_3806d3c18816:p013:b020",
+     "doc_3806d3c18816:p013:b021",
+     "doc_3806d3c18816:p014:b000"
+    ]
+   },
+   "content_type": "computational_setup",
+   "software": [
+    {
+     "name": "LAMMPS",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "Python",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  },
+  {
+   "rank": 5,
+   "chunk_id": "doc_3806d3c18816:c0035",
+   "rrf_score": 0.01538,
+   "ranks": {
+    "bm25": 5
+   },
+   "text": "FIG. 5.\nComputational cost and scaling.\na.\nThe comparison of prediction time (s ×\nprocessors/atom) between DFT, full GP, MGP (Python, with force and uncertainty), MGP-F\n(Python, with force only), MGP (LAMMPS, with force only), BOP (LAMMPS). b. The scal-\ning of MGP in LAMMPS with respect to different system sizes, in different phases. Green: 2D\nhoneycomb lattice. Blue: 3D dense liquid.",
+   "source": {
+    "doc_id": "doc_3806d3c18816",
+    "title": "Bayesian force fields from active learning for simulation of inter-dimensional transformation of stanene",
+    "doi": "10.1038/s41524-021-00510-y",
+    "url": "https://doi.org/10.1038/s41524-021-00510-y",
+    "year": 2021,
+    "journal": "npj Computational Materials",
+    "pdf_pages": [
+     14
+    ],
+    "printed_pages": [
+     {
+      "pdf_page": 14,
+      "printed_page": "14"
+     }
+    ],
+    "section_path": [
+     "Performance"
+    ],
+    "component": [
+     "article"
+    ],
+    "table_ref": null,
+    "segment_ids": [
+     "doc_3806d3c18816:p014:b003",
+     "doc_3806d3c18816:p014:b004",
+     "doc_3806d3c18816:p014:b005",
+     "doc_3806d3c18816:p014:b006",
+     "doc_3806d3c18816:p014:b007"
+    ]
+   },
+   "content_type": "caption",
+   "software": [
+    {
+     "name": "LAMMPS",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    },
+    {
+     "name": "Python",
+     "version": "unknown_not_stated",
+     "version_source": "not_stated"
+    }
+   ],
+   "caveats": [
+    "ligature_or_spacing",
+    "line_end_hyphen_retained"
+   ],
+   "held_content_nearby": false,
+   "review": {
+    "segment_review": "approved_for_index",
+    "reviewer": "claude-opus-5-5",
+    "reviewer_role": "ai_designated_expert",
+    "review_date": "2026-11-01",
+    "chunk_review": "not_reviewed"
+   }
+  }
+ ],
+ "timing": {
+  "bm25_ms": 0.1,
+  "total_ms": 0.2
+ },
+ "scope_note": "Corpus: 5 pilot research papers (Step 1 approved segments only). No software manuals; held formulas/tables are not indexed; supplements and data files are recorded gaps."
+}

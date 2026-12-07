@@ -1,0 +1,88 @@
+ﬁndings also suggest that, while GLPG0974 has been widely recog-
+nized as an orthosteric antagonist8,26, it should technically be classiﬁed
+as an allosteric antagonist. This is because GLPG0974 does not directly
+occupy the orthosteric pocket but instead modulates the shape of the
+orthosteric pocket by shifting the conformation of Y903.33, acting as a
+micro lever switch between the orthosteric and allosteric binding sites.
+Stabilization of active TM 6 and 7 conformations by the allos-
+teric agonist 4-CMTB
+Finally, we focused on 4-CMTB, the best-characterized allosteric ago-
+nist of FFA2 (Fig. 5a). 4-CMTB, the ﬁrst synthetic activator for FFA211,
+has been widely used to analyze the physiology and pathophysiology
+of FFA2. This compound works as a potent agonist for FFA2 and, at the
+same time, does not compete with other orthosteric agonists but
+enhances their potencies, thus classifying it as an allosteric agonist/
+PAM. Interestingly, the PAM activity of 4-CMTB is ligand-dependent;
+4-CMTB acts as a PAM for SCFAs and increases their potencies but does
+not modulate the potency of other synthetic orthosteric agonists, such
+as compound 129. This pharmacological characteristic of PAM is called
+probe dependence30. However, not only the mechanisms underlying
+probe dependence but also the working mechanisms for agonist and
+PAM activities were elusive. Moreover, despite several previous
+mutational and computational studies, even the precise binding site of
+4-CMTB remained controversial11,12,31,32.
+The cryo-EM map of the active FFA2–Gi complex reveals the
+binding site of 4-CMTB (Figs. 1a, 5b). Unexpectedly, it does not bind to
+any previously proposed binding site at the extracellular side of the
+receptor11,12,31,32 Instead, 4-CMTB binds to the middle of the outer
+surface of TMs 6 and 7 (Fig. 5b). The entire molecule is surrounded by
+ﬁve hydrophobic residues (L2296.42, V2336.46, F2617.41, L2647.44, and
+L2687.48), with its methyl-butanamide group forming a hydrogen bond
+with N2306.43 (Fig. 5c). We therefore term this binding site as allosteric
+site 2, and to evaluate the functional signiﬁcance of these interactions,
+we generated ﬁve single-alanine-substituted mutants and measured
+their signaling activity upon 4-CMTB stimulation (Fig. 5d and Supple-
+mentary Fig. 6a–c). We found that while the L2296.42A, V2336.46A, and
+L2647.44A mutants showed comparable activity to WT, the L2687.48A
+and N2306.43A mutants exhibited over a 30-fold decrease in activity,
+indicating that the interactions with these two residues are crucial for
+4-CMTB function.
+To understand the structural basis for the FFA2 speciﬁcity of
+4-CMTB29, next we compared the sequences comprising the 4-CMTB
+binding pocket in FFA2 with those of the other FFA receptors (Fig. 5e).
+We found that only two of the six residues are conserved in FFA1 and
+FFA4, explaining why these receptors cannot recognize 4-CMTB.
+Interestingly, four of the six residues are conserved in FFA3, motivating
+us to engineer an FFA3 mutant that can be activated by 4-CMTB. We
+reasoned that V2717.48 in FFA3 could be a target residue because
+L2687.48 is positioned closer to 4-CMTB than F2617.41 (Fig. 5c), and our
+functional
+analysis
+shows
+that
+the
+mutation
+of
+L2687.48
+in
+FFA2 signiﬁcantly affects 4-CMTB function (Fig. 5d). Consequently, we
+mutated V2717.48 in FFA3 to leucine and tested whether the resulting
+FFA3 mutant could be activated by 4-CMTB (Fig. 5f and Supplementary
+Fig. 6d). Remarkably, unlike WT FFA3, the V2717.48L mutant was
+potently activated by 4-CMTB. Notably, 4-CMTB-induced signaling was
+completely abolished in the L2687.48V mutant of FFA2 (Fig. 5d and
+Fig. 5 | Recognition of 4-CMTB. a Chemical structure of 4-CMTB. b, c Overall
+structure of FFA2 bound to TUG-1375 and 4-CMTB (b), and an enlarged view of the
+allosteric ligand pocket focused on 4-CMTB (c). d Mutagenesis analysis of the 4-
+CMTB-binding site using the TGFα shedding assay. The effect on the potency of
+4-CMTB was evaluated by pEC50 values. The pEC50 values were normalized by that
+of WT with similar expression levels (ΔpEC50 values) (See also Supplementary
+Fig. 6a). NA represents parameters not available owing to a lack of ligand response.
+Bars and error bars represent the mean and SEM, respectively, of three indepen-
+dent experiments, each performed in duplicate. ** represents p < 0.01 with one-way
+ANOVA followed by Dunnett’s test for multiple comparison analysis with reference
+to WT. ns, not signiﬁcantly different between the groups. See the Source Data ﬁle
+for additional statistics and exact p-values. e Sequence comparison of 4-CMTB-
+binding sites in FFA1-FFA4. f Mutagenesis analysis of the FFA3 mutant with an
+allosteric site mimicking that of FFA2 (V2717.48L, purple) using the TGFα shedding
+assay upon stimulation with 4-CMTB. Symbols and error bars represent the mean
+and SEM, respectively, of four independent experiments, each performed in
+duplicate. Note that the symbols for V2717.48L at10–7 and 10–8M are not visible, asthe
+values closely match those of WT. g Superimposed image of active FFA2 (purple)
+and inactive FFA2 (beige) focused on the 4-CMTB-binding site. The black arrow
+indicates the conformational change of the side chain between inactive and
+active FFA2.
+Article
+https://doi.org/10.1038/s41467-025-57983-4
+Nature Communications|   (2025) 16:2809 
+6

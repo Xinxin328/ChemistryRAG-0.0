@@ -1,0 +1,388 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 4,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p004.png",
+  "printed_page": "4",
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 3 at top: panel a STY vs time-on-stream (0-100 h) with purple Cu-ZnZrOx circles ~0.55, grey ZnZrOx ~0.25, cyan Cu-ZrOx diamonds ~0.15; panel b SMeOH bars at XCO2 = 5%; panel c nH2 bars (blue/orange) with a negative orange bar for Cu-ZnZrOx and y tick '−0.5'. Caption split across both columns below.",
+  "reading_order_ok": true,
+  "page_findings": [
+   "35 segments, 31 are Fig. 3 figure text (ticks, axis labels, legend labels, panel letters); 4 real content segments: caption b033 + b034, body b000 + b001.",
+   "pilot_v3 table candidate t00 (bbox 151,59-475,196) is not a table: it is Fig. 3a plot area with legend labels Cu-ZnZrOx/ZnZrOx/Cu-ZrOx and x ticks; segments b012-b014, b002 marked table_candidate.",
+   "Fig. 3c y-axis bottom tick printed '−0.5' is stored as '<0x02>0.5' in b015 (minus is a control character, unreadable in text; flagged unmapped_glyph_or_control). Figure text, excluded. Same <0x02> for the exponent minus in the y-axis label b010.",
+   "Fig. 3 caption split: b033 left column (caption_candidate) and b034 right column (body_candidate)."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p004-01.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p004-02.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p004-03.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p004-04.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p004-05.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p004-06.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p004-07.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "false_table_candidate",
+    "segments": [
+     "doc_f5e538c35463:p004:b012",
+     "doc_f5e538c35463:p004:b013",
+     "doc_f5e538c35463:p004:b014",
+     "doc_f5e538c35463:p004:b002"
+    ],
+    "finding": "Table candidate doc_f5e538c35463:p004:t00 is the Fig. 3a line plot (legend labels and x-axis ticks), not a table; segments should be figure text."
+   },
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_f5e538c35463:p004:b034"
+    ],
+    "finding": "b034 ('SMeOH was assessed at constant CO2 conversion (ca. 5%)... Reaction conditions as in the caption of Fig. 1.') is the right-column continuation of the Fig. 3 caption, labelled body_candidate; should be caption joined with b033."
+   },
+   {
+    "kind": "unreadable_sign_in_figure_text",
+    "segments": [
+     "doc_f5e538c35463:p004:b015",
+     "doc_f5e538c35463:p004:b010"
+    ],
+    "finding": "Fig. 3c tick printed '−0.5' is stored as control char 0x02 + '0.5'; y-axis label b010 'h<0x02>1 gcat<0x02>1' likewise. Excluded as figure text; noted so figure-derived text is never indexed from this parse."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p004:b030",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 panel letter 'a'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a y tick '0.7'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a in-plot series label 'Cu-ZnZrOx' (pilot_v3 table_candidate; not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a y tick '0.6'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a rotated y-axis label 'STY / gMeOH h−1 gcat−1'; exponent minus stored as control char <0x02>. Figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a y tick '0.5'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a y tick '0.4'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a in-plot series label 'ZnZrOx' (pilot_v3 table_candidate; not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a y tick '0.3'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a y tick '0.2'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a in-plot series label 'Cu-ZrOx' (pilot_v3 table_candidate; not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b003",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a y tick '0.1'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b002",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a x ticks 0-100 and y tick '0.0' (pilot_v3 table_candidate; not a table)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3a x-axis label 'Time-on-stream / h'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b029",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b in-plot annotation 'XCO2 = 5%' and panel letter 'b'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b027",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b y tick '100'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b026",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b y tick '80'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b028",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b rotated y-axis label 'SMeOH / %'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b025",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b y tick '60'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b024",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b y tick '40'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b023",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b y tick '20'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b022",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b y tick '0'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b031",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3 panel letter 'c'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3c y tick '2.0'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3c y tick '1.5'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3c y tick '1.0'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b021",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3c rotated y-axis label 'nH2 / -'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3c y tick '0.5'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3c y tick '0.0'."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3c bottom y tick: image shows '−0.5' (300-dpi crop); text is '<0x02>0.5' (minus stored as control char, unreadable). Figure text, excluded."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b032",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Fig. 3b and 3c x-axis category labels ZnZrOx, Cu-ZrOx, Cu-ZnZrOx (twice)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b033",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 3 caption first part matches crop: 'Stability and kinetics of the Cu-ZnZrOx catalyst', 'Apparent reaction order with respect to H2 (nH2)', methanol (blue) / RWGS (orange); continues in b034."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Left column matches crops: 'formation25–27', 'Supplementary Fig. 14a/14b', 'He (1.5 MPa and from 303 to 573 K)', '(1.5 MPa and 573 K)', CuOx and ZnOx species."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b034",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 3 caption continuation matches crop: 'constant CO2 conversion (ca. 5%)', 'GHSV (24,000–96,000 cm3 h−1 gcat−1)' with en dash and minus signs, '20 h on stream'; mislabelled body_candidate."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p004:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Right column matches crops: '5 h on stream', 'ca. 4 oxygen neighbors', 'copper neighbors (ca. 9, Supplementary Table 4)', Cu-M, Zn-O, Zn-M; ends 'Together with XANES' as printed."
+  }
+ ]
+}

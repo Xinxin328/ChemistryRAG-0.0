@@ -1,0 +1,44 @@
+{
+ "page": {
+  "doc_id": "doc_2a0fe3065ac8",
+  "pdf_page": 14,
+  "image": "step1/corpus_v1/review_images/doc_2a0fe3065ac8-p014.png",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "全页只有两个块：b000 bbox=(39.7,49.1,294.9,742.5)、b001 bbox=(306.1,49.1,561.4,742.5)，各占满一栏的整个页高，左界/右界分别 39.7/294.9 与 306.1/561.4，ro=0、1 先左后右。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为参考文献列表：左栏条目 7—28（b000），右栏条目 29—49（b001），编号连续、无缺号。",
+   "b001 中 'How robust are moderngraphneural networkpotentials...' 有多处空格丢失，序号 44 写作 'A et al.'（缺句点），均属排版问题。",
+   "本页无表格、无公式、无正文。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [],
+  "review_mode": "text_layer_only"
+ },
+ "segments": [
+  {
+   "segment_id": "doc_2a0fe3065ac8:p014:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本从编号 '7. / Li, Z., Kermode, J. R. & De Vita, A. ...' 连续排到 '28. Smith, J. S. et al. ... Sci. Data 7, 1–10 (2020).'，是参考文献条目列表。"
+  },
+  {
+   "segment_id": "doc_2a0fe3065ac8:p014:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本从 '29. Hoja, J. et al. ...' 连续排到 '49. Braun, M. L., Buhmann, J. M. & Müller, K.-R. ... J. Mach. Learn. Res. 9, 1875–1908 (2008).'，编号 29—49 与左栏 7—28 相接，是参考文献续排。"
+  }
+ ]
+}

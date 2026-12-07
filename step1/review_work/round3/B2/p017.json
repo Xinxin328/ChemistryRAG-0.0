@@ -1,0 +1,306 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 17,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p017.png",
+  "printed_page": 17,
+  "layout": "single_column",
+  "visual_anchor": "Bold 'METHODS' heading at about y=670 px followed by bold subheading 'Background: Gaussian Process Force Field'; italic 'Bayesian force field' in line 2",
+  "reading_order_ok": true,
+  "page_findings": [
+   "End of DISCUSSION and start of METHODS (GP background); no display equations or tables on this page",
+   "Inline math symbols (bold R_alpha, F_alpha, F_{i,alpha}, rho_i, N_atoms) are flattened to plain text; bold vector notation is lost but symbols remain readable",
+   "Printed page number 17 not captured as a segment"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p017-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p017-02.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p017-03.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p017:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('the first realization of a')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('fast Bayesian force field', 'near-quantum accuracy'); italics lost only."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('empirical analytical interatomic potentials')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Line matches image; ends with split word 'transfor-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image; '2D stanene into 3D tin' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('nucleation of bilayer defects, densification')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('crystalline or molten bulk tin, depending on temperature')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('actively monitor the uncertainties')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('iteratively improve the model')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('configuration phase space')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "Line matches 300 dpi crop; 'over 1 million atoms' verified; ends 'ma-'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('phase diagrams and transformation dynamics')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('automated active learning of force fields')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Paragraph-final line matches image ('material design and discovery.')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b014",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bold section heading 'METHODS' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b015",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Bold subsection heading 'Background: Gaussian Process Force Field' matches image."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image; citation 'Ref. [16]' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('bold letters to denote matrices/vectors')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches 300 dpi crop; bold R with subscript alpha rendered 'Rα' (bold lost, symbol readable)."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'N_atoms' as 'Natoms' and 'α = x, y, z' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('atoms of different species')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('single species case'); 'multi-' continues as compound."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image; 'Supplementary Method 1' verified."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; bold F_alpha rendered 'Fα'; author wording 'for an given' is on page."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'Rα' and 'Fi,α' readable; contains line break in sentence but complete."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Matches crop; 'ρi' and 'Fi,α' readable."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image ('training data set of atomic environments with known forces')."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line matches image; italic 'distance d' as plain 'd'."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p017:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Line matches image; 'atomic environment ρi of the atom i' verified."
+  }
+ ]
+}

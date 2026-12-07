@@ -1,0 +1,45 @@
+{
+ "page": {
+  "doc_id": "doc_315048085506",
+  "pdf_page": 14,
+  "image": "step1/corpus_v1/review_images/doc_315048085506-p014.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 (bbox x 39.7–294.9, y 49.1–731.8, ro=0) 与 b001 (x 306.1–561.4, y 49.1–731.8, ro=1) 的 y 区间完全相同，各占一栏全高；两块底边都在 y≈732 pt，比 p013 的两栏块略短（p013 到 742.5 pt），说明页脚区留白更大。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页续 p013 的参考文献列表：左栏 b000 为编号 47–67，右栏 b001 为编号 68–88，编号连续。",
+   "b001 末条 (88) 断于页底 “… performing combined QM/MM molecular”，续于 p015 b000 的 “dynamics simulations and frequency calculations.”。",
+   "条目文本逐条可读，含 “Vol. 10, 77–78 (Humana Press, 1999)”、“J. Appl. Crystallogr. 49, 1085–1092 (2016)”、“Gaussian 09, Revision B.01” 等。",
+   "本页没有印出页码，没有公式块与表格；该文档的 tables.jsonl 为空。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_315048085506:p014:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "左栏全高块，文本以编号 “47.” 起、“67.” 止，逐条为文献条目（Rye & Withers、Zheng & Xu、Charnock … Yamasaki），含 “J. Am. Chem. Soc. 124, 9756–9767 (2002)”、“Proc. Natl. Acad. Sci. USA 99, 12067–12072 (2002)”；属参考文献列表，按 references 排除。"
+  },
+  {
+   "segment_id": "doc_315048085506:p014:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "右栏全高块，文本以编号 “68.” 起，条目续接左栏编号（Altschul、Terwilliger … Woo），含 “Nucleic Acids Res. 25, 3389–3402 (1997)”、“Gaussian 09, Revision B.01”；末条 88 在页底断于 “combined QM/MM molecular”，属参考文献列表，按 references 排除。"
+  }
+ ]
+}

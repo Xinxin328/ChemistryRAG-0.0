@@ -1,0 +1,144 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/classical_md/10.1038_s41524-021-00510-y",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "figure_data": 8,
+  "dataset": 4,
+  "script": 55,
+  "other": 16,
+  "paper_input": 3,
+  "output": 2,
+  "doc": 2
+ },
+ "files_checked": 62,
+ "software_repos": [],
+ "problems": [],
+ "inputs_sample": [
+  {
+   "path": "data/10.24435_materialscloud_gj-ey/MD.zip!/MD/AIMD_Liquid/md.in",
+   "kind": "paper_input",
+   "size": 3895,
+   "info": {
+    "code": "QE"
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gj-ey/MD.zip!/MD/2D-Bulk/in.lammps",
+   "kind": "paper_input",
+   "size": 577,
+   "info": {
+    "refs": [
+     "data.lammps"
+    ]
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gj-ey/MD.zip!/MD/2D-Liquid/in.lammps",
+   "kind": "paper_input",
+   "size": 643,
+   "info": {
+    "refs": [
+     "data.lammps"
+    ]
+   }
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.24435_materialscloud_gj-ey/Data.zip!/Data/beta_train.xyz",
+   "kind": "dataset",
+   "size": 138677,
+   "info": {
+    "atoms_first": 64,
+    "energy": true,
+    "forces": true,
+    "frames": "14 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gj-ey/Data.zip!/Data/alpha_train.xyz",
+   "kind": "dataset",
+   "size": 139192,
+   "info": {
+    "atoms_first": 64,
+    "energy": true,
+    "forces": true,
+    "frames": "14 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gj-ey/Data.zip!/Data/stn_test.xyz",
+   "kind": "dataset",
+   "size": 64153,
+   "info": {
+    "atoms_first": 200,
+    "energy": true,
+    "forces": true,
+    "frames": "3 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gj-ey/Data.zip!/Data/stn_train.xyz",
+   "kind": "dataset",
+   "size": 1108148,
+   "info": {
+    "atoms_first": 32,
+    "energy": false,
+    "forces": true,
+    "frames": "292 frames",
+    "lattice": true
+   }
+  },
+  {
+   "path": "data/10.24435_materialscloud_gj-ey/MD.zip!/MD/AIMD_Liquid/md_1.out",
+   "kind": "output",
+   "size": 4019835
+  },
+  {
+   "path": "data/10.24435_materialscloud_gj-ey/MD.zip!/MD/AIMD_Liquid/md_2.out",
+   "kind": "output",
+   "size": 130321701
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.24435_materialscloud_gj-ey/Data.zip",
+   471254
+  ],
+  [
+   "data/10.24435_materialscloud_gj-ey/LMP.zip",
+   3556897
+  ],
+  [
+   "data/10.24435_materialscloud_gj-ey/MD.zip",
+   239747413
+  ],
+  [
+   "data/10.24435_materialscloud_gj-ey/Models.zip",
+   404507479
+  ],
+  [
+   "data/10.24435_materialscloud_gj-ey/README.txt",
+   1083
+  ],
+  [
+   "data/10.24435_materialscloud_gj-ey/files_description.md",
+   592
+  ],
+  [
+   "data/10.24435_materialscloud_gj-ey/flare.zip",
+   96386
+  ],
+  [
+   "meta.json",
+   1526
+  ],
+  [
+   "paper.pdf",
+   5495024
+  ]
+ ]
+}

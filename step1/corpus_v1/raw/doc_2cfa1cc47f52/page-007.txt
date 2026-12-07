@@ -1,0 +1,134 @@
+independent of the employed unperturbed potential energy surface.
+As such, the APTNN can be coupled with any ML potential (not only
+NNPs) or even with force ﬁelds to include the interaction with an
+external electric ﬁeld. The level of theory of the reference electronic
+structure calculations for the training of APTNN and ML potential can
+be chosen differently in accord with the accuracy requirements for
+unperturbed and perturbed potentials. Moreover, the modular
+approach allows one to assess the accuracy of each component
+separately. Second, APTs are well-deﬁned for any atomistic system,
+and thus, APTNNs can be trained out of the box, without requiring any
+conceptual tailoring or adjustment or the use of arbitrarily deﬁned
+proxies (e.g., atomic charges, molecular dipole moments, or similar)37.
+Importantly, APTs are uniquely deﬁned when using periodic boundary
+conditions as they quantify a change in the total dipole moment or
+polarization. This is in contrast to the total dipole moment, which is
+multi-valued in periodic boundary conditions46. Third, the approach
+does not require sampling training conﬁgurations as a function of the
+applied electric ﬁeld. Yet, the interaction with electric ﬁelds is pre-
+dicted at near DFT reference accuracy up to high ﬁeld strengths on the
+order of 0.2 V Å−1. Fourth, the method can be systematically improved
+by including higher order terms to the perturbation, e.g., polarizability
+and hyperpolarizability45. This would allow for more accurate simula-
+tions at very high ﬁeld strengths exceeding 0.2 V Å−1.
+These features make our PNNP method distinct from other
+approaches introduced to model the interaction with external electric
+ﬁelds in ML simulations38–40,42. The FIREANN-wF model42 is trained on
+atomistic forces in the presence of an electric ﬁeld to perform ﬁnite-
+ﬁeld simulations of liquid water and thus requires ﬁeld-dependent
+training data. The model adds a pseudo atom to each real atom which
+is explicitly dependent on the electric ﬁeld and thereby captures the
+response to an applied electric ﬁeld in an effective atomic dipole
+moment. It has been used remarkably successfully to calculate
+response functions, such as dipole moments and polarizabilities, and
+subsequently, ﬁeld-dependent vibrational spectra of liquid water were
+computed from these quantities. In principle, this approach allows one
+to accurately model arbitrarily large electric ﬁelds and ﬁeld gradients,
+as the relevant polarized conﬁgurations are explicitly included in the
+training set. By contrast to PNNP, in FIREANN-wF the ﬁeld-induced
+contribution to the total energy and forces is not learned explicitly but
+“implicitly in the force-only training”42. It remains to be seen whether
+implicit learning is a robust strategy thatcan be applied to a wide range
+of systems.
+FieldSchNet39 incorporates external ﬁeld effects by introducing
+vector-valued representations of atomic environments, e.g., utilizing
+ﬁctitious atomic dipole moments. It then uses vector ﬁelds to model
+interactions between molecules and arbitrary external environments
+by adding terms for dipole-ﬁeld and dipole-dipole interactions. In
+contrast to PNNP, it is trained on data that include molecular struc-
+tures in various dielectric environments and ﬁeld strengths. Electro-
+static response properties of the ﬁeld are available as analytical
+derivatives of the network and have been used to compute vibrational
+spectra from MD simulations conducted at zero ﬁeld. Certain limita-
+tions of this method have recently been pointed out, e.g., an incom-
+plete description of the ﬁeld-system interaction when atomic dipoles
+are orthogonal to the applied ﬁeld direction42.
+Complementary to the above methods, SCFNN40 relies on training
+the position of Wannier centres around water molecules. The method
+has been introduced with the main goal of incorporating long-range
+electrostatics but also allows one to evaluate conﬁgurations in the
+presence of external electric ﬁelds. The method can indeed be gen-
+eralised such that molecules other than water can be treated, but “the
+set of possible molecules must be known in advance”40. Moreover, a
+reference frame around each kind of molecule needs to be deﬁned; in
+the case of a water molecule, this was done by associating four Wan-
+nier centres with the molecule and examining their coordinates within
+the local molecular frame. This construction thus likely introduces an
+overhead when more molecules need to be treated, molecular frames
+cannot be constructed (e.g., a simple ion), or reactions occur during
+the MD simulations (e.g., proton transfer in water).
+Returning to PNNP MD, we have shown that our method predicts
+accurate dipolar response dynamics (Fig. 2) and electric ﬁeld-
+dependent IR spectra when compared to AIMD (Fig. 5) as well as an
+accurate dielectric constant when compared to the experimental
+value (Fig. 4). The almost quantitative agreement obtained for the
+dielectric constant is remarkable because one generally cannot expect
+perfect agreement between electronic structure calculations at the
+level of DFT and experiments. Moreover, nuclear quantum effects52,53
+were ignored in our simulations. The RPBE-D3 functional, in combi-
+nation with classical MD simulation, is known to describe water, aqu-
+eous solutions and interfaces over a wide range of temperatures and
+pressures very well37,59,65–70. With the help of PNNP simulations, we
+could show that the strong performance of the RPBE-D3 functional in
+describing radial distribution functions, self-diffusion, orientational
+relaxation processes, and vibrational spectra of liquid water with
+respect to experimental data extends to its dielectric response prop-
+erties. This is in part because the remaining deﬁciencies of this func-
+tional tend to be effectively compensated by missing nuclear quantum
+effects. Indeed, our computed IR spectrum at zero-ﬁeld is in almost
+quantitative agreement with experimental data. Moreover, our com-
+puted peak shifts in the IR spectra in the presence of an applied electric
+ﬁeld are in almost quantitative agreement with the results reported for
+the FIREANN-wF model42. Therein a more accurate and computation-
+ally expensive revPBE0-D3 hybrid functional was employed in combi-
+nation with path integral MD simulations to explicitly account for
+nuclear quantum effects.
+The performance of PNNP might be surprising considering that
+the typical ﬁeld-induced contribution to the total force, in the order of
+10 meV Å−1 at moderate ﬁeld strengths of 0.01 V Å−1 (Fig. 1C), is even
+smaller than the RMSEs of the unperturbed force contribution and the
+total force, about 90 meV Å−1 (Fig. 1D). We explain this by noting that
+the error in the unperturbed force contribution is approximately
+Gaussian distributed and does not have a directional preference
+whereas the ﬁeld-induced force contribution has, of course, a net
+direction along the ﬁeld. Thus, when averaged over many conﬁgura-
+tions and atoms, the error in the unperturbed force contribution
+cancels out, whereas the ﬁeld-induced force contribution does not.
+Therefore, the RMSE in the unperturbed force contribution does not
+compromise the accuracy of the electric ﬁeld response.
+We would like to point out that the total force RMSE of our PNNP,
+about 90 meV Å−1, is in line with typical values that have been pre-
+viously reported for ML models, see e.g., refs. 26,48–50. Yet, some
+recent studies reported RMSEs that are about a factor of 2–3 smaller,
+for instance, an RMSE of 39.4 meV Å−1 was reported for the FIREANN-
+wF model42. The training set used herein for c-NNP was not very
+exhaustive and consisted of only 260 conﬁgurations of a 128-meter
+molecule box. Hence, it is much smaller than the training set used in
+ref. 42. Similarly, the APTNN was trained on only 27 randomly selected
+conﬁgurations of liquid water37. Another important aspect is the
+quality of the underlying reference DFT calculations. For consistency
+reasons, we employed exactly the same DFT setup that was used in
+previous AIMD studies on liquid water67,68. In particular, we adopted a
+kinetic energy cutoff of 600 Ry, whereas, in the case of the FIREANN-
+wF model42, a very tight cutoff of 1200 Ry was used. It is well known
+that tighter convergence of the electronic structure calculations leads
+to less noise and smaller RMSEs in the ML model26. Thus, we expect
+that the RMSEs of our ML models could be further lowered by
+increasing the training set in combination with the use of tighter
+convergence criteria for the DFT calculations. The strong performance
+of our PNNP model compared to AIMD and experimentaldata suggests
+that the current RMSE is sufﬁciently low for the purpose of this study.
+Article
+https://doi.org/10.1038/s41467-024-52491-3
+Nature Communications|   (2024) 15:8192 
+7

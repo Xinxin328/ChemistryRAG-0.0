@@ -1,0 +1,296 @@
+{
+ "folder": "/home/opencode/sbi/cc_paper/downloads/multiscale/10.1038_s41467-024-50647-9",
+ "verdict": "有论文计算输入",
+ "kinds": {
+  "dataset": 174,
+  "output": 162,
+  "other": 1430,
+  "script": 549,
+  "paper_input": 348,
+  "figure_data": 1183,
+  "doc": 15
+ },
+ "files_checked": 1071,
+ "software_repos": [],
+ "problems": [
+  "data/github/KULL-Centre___2023_Thomasen_Martini.zip!/_2023_Thomasen_Martini-HEAD/backward_shortenedversion/backward.py: Python syntax error line 351"
+ ],
+ "inputs_sample": [
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_IDPs/Run_simulations/md_Martini_278K_genvel.mdp",
+   "kind": "paper_input",
+   "size": 4590
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_IDPs/Run_simulations/md_Martini_278K_saveall.mdp",
+   "kind": "paper_input",
+   "size": 4590
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_IDPs/Run_simulations/md_Martini_283K_genvel.mdp",
+   "kind": "paper_input",
+   "size": 4591
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_IDPs/Run_simulations/md_Martini_283K_saveall.mdp",
+   "kind": "paper_input",
+   "size": 4590
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_IDPs/Run_simulations/md_Martini_298K_genvel.mdp",
+   "kind": "paper_input",
+   "size": 4591
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_IDPs/Run_simulations/md_Martini_298K_saveall.mdp",
+   "kind": "paper_input",
+   "size": 4590
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_IDPs/Run_simulations/relax_Martini_278K.mdp",
+   "kind": "paper_input",
+   "size": 4344
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_IDPs/Run_simulations/relax_Martini_283K.mdp",
+   "kind": "paper_input",
+   "size": 4344
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_IDPs/Run_simulations/relax_Martini_298K.mdp",
+   "kind": "paper_input",
+   "size": 4344
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_proteins/Run_simulations/ubq/mdp_files/md_Martini_303K_genvel.mdp",
+   "kind": "paper_input",
+   "size": 4591
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_proteins/Run_simulations/ubq/mdp_files/md_Martini_303K_saveall.mdp",
+   "kind": "paper_input",
+   "size": 4590
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_proteins/Run_simulations/ubq/mdp_files/relax_Martini_303K.mdp",
+   "kind": "paper_input",
+   "size": 4344
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_proteins/Run_simulations/villin_h36/mdp_files/md_Martini_298K_genvel.mdp",
+   "kind": "paper_input",
+   "size": 4591
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_proteins/Run_simulations/villin_h36/mdp_files/md_Martini_298K_saveall.mdp",
+   "kind": "paper_input",
+   "size": 4590
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_proteins/Run_simulations/villin_h36/mdp_files/relax_Martini_298K.mdp",
+   "kind": "paper_input",
+   "size": 4344
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/2x_proteins/System_preparation/minimization.mdp",
+   "kind": "paper_input",
+   "size": 4682
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/A1_variants/Run_simulations/mdp_files/md_Martini_298K.mdp",
+   "kind": "paper_input",
+   "size": 4575
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/A1_variants/Run_simulations/mdp_files/relax_Martini_298K.mdp",
+   "kind": "paper_input",
+   "size": 4345
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/A1_variants/System_preparation/minimization.mdp",
+   "kind": "paper_input",
+   "size": 4682
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/IDPs/Run_simulations/mdp_files/md_Martini_277K.mdp",
+   "kind": "paper_input",
+   "size": 4617
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/IDPs/Run_simulations/mdp_files/md_Martini_278K.mdp",
+   "kind": "paper_input",
+   "size": 4618
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/IDPs/Run_simulations/mdp_files/md_Martini_283K.mdp",
+   "kind": "paper_input",
+   "size": 4618
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/IDPs/Run_simulations/mdp_files/md_Martini_288K.mdp",
+   "kind": "paper_input",
+   "size": 4618
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/IDPs/Run_simulations/mdp_files/md_Martini_293K.mdp",
+   "kind": "paper_input",
+   "size": 4618
+  },
+  {
+   "path": "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip!/_2023_Thomasen_Martini-1.0/IDPs/Run_simulations/mdp_files/md_Martini_296K.mdp",
+   "kind": "paper_input",
+   "size": 4618
+  }
+ ],
+ "other_sample": [
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/14.pdb",
+   "kind": "dataset",
+   "size": 762216
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/34.pdb",
+   "kind": "dataset",
+   "size": 762216
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/16.pdb",
+   "kind": "dataset",
+   "size": 762216
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/20.xtc",
+   "kind": "output",
+   "size": 467146784
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/16.xtc",
+   "kind": "output",
+   "size": 467155948
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/22.xtc",
+   "kind": "output",
+   "size": 467148488
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/12.pdb",
+   "kind": "dataset",
+   "size": 762216
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/24.pdb",
+   "kind": "dataset",
+   "size": 762216
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/24.xtc",
+   "kind": "output",
+   "size": 467158100
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/32.xtc",
+   "kind": "output",
+   "size": 467148544
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/26.xtc",
+   "kind": "output",
+   "size": 467144116
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/6.xtc",
+   "kind": "output",
+   "size": 467143040
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/10.pdb",
+   "kind": "dataset",
+   "size": 762216
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/20.pdb",
+   "kind": "dataset",
+   "size": 762216
+  },
+  {
+   "path": "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip!/ErbB1/PW/34.xtc",
+   "kind": "output",
+   "size": 467126700
+  }
+ ],
+ "_sig": [
+  [
+   "data/10.5281_zenodo.10949496/TM_helix_selfassociation.zip",
+   44173502754
+  ],
+  [
+   "data/10.5281_zenodo.11545138/_2023_Thomasen_Martini-1.0.zip",
+   412428468
+  ],
+  [
+   "data/10.5281_zenodo.8010043/protein_protein.tar.gz",
+   16647205659
+  ],
+  [
+   "data/10.5281_zenodo.8010043/protein_water.tar.gz",
+   12499931648
+  ],
+  [
+   "data/10.5281_zenodo.8010043/proteinbackbone_water.tar.gz",
+   12750438255
+  ],
+  [
+   "data/10.5281_zenodo.8010043/starting_structures_atomistic.tar.gz",
+   1379822
+  ],
+  [
+   "data/10.5281_zenodo.8010043/unmodified.tar.gz",
+   3263655693
+  ],
+  [
+   "data/10.5281_zenodo.8154919/protein-protein.zip",
+   16619465400
+  ],
+  [
+   "data/10.5281_zenodo.8154919/protein-water.zip",
+   16625269310
+  ],
+  [
+   "data/10.5281_zenodo.8154919/unmodified.zip",
+   16619850729
+  ],
+  [
+   "data/github/KULL-Centre___2023_Thomasen_Martini.zip",
+   412447640
+  ],
+  [
+   "data/github/fpesceKU__BLOCKING.zip",
+   5591841
+  ],
+  [
+   "meta.json",
+   2444
+  ],
+  [
+   "paper.pdf",
+   6421373
+  ],
+  [
+   "si/41467_2024_50647_MOESM1_ESM.pdf",
+   18396945
+  ],
+  [
+   "si/41467_2024_50647_MOESM2_ESM.pdf",
+   482041
+  ],
+  [
+   "si/41467_2024_50647_MOESM3_ESM.pdf",
+   130067
+  ],
+  [
+   "si/41467_2024_50647_MOESM4_ESM.xlsx",
+   662358
+  ]
+ ]
+}

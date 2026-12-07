@@ -1,0 +1,117 @@
+{
+ "page": {
+  "doc_id": "doc_0b7f41f5a422",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_0b7f41f5a422-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "b000 的 bbox 横跨全宽 x 39.7—561.2、ro=0；摘要块 b002 的 x 从 217.3 起、宽约 344 pt、ro=4；正文 b003 与 b004 分居左右两栏（x 39.7—294.9 与 306.1—561.4，同一 y 区间 519—678），ro=6 在 ro=7 之前；脚注 b008 横跨全宽、ro=8。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "b000 把期刊栏目名 \"Article\"、DOI 行与文章标题合在同一全宽块内。",
+   "\"Check for updates\"（b007）是出版方界面链接文字，bbox 位于左栏边缘 y 290—299，ro=5。",
+   "正文左栏 b003 末句 \"...a widely used CG model in\" 由右栏 b004 开头 \"which 2–4 non-hydrogen atoms...\" 续接，属正常跨栏续排。",
+   "Received/Accepted 两行（b005、b006）与作者邮箱行（b009）为出版方元数据。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_0b7f41f5a422:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "标题逐字完整：\"Rescaling protein-protein interactions improves Martini 3 for flexible proteins in solution\"；同块还含栏目名 \"Article\" 与 DOI \"10.1038/s41467-024-50647-9\"，均逐字可读，可作出处信息入索引。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": ["sub_superscript_flattened"],
+   "table_ref": null,
+   "basis": "作者行六人姓名逐字完整（F. Emil Thomasen、Tórur Skaalum、Ashutosh Kumar、Sriraksha Srinivasan、Stefano Vanni、Kresten Lindorff-Larsen）；单位上标 1/2/3/4 压平后粘在姓名和逗号后（如 \"Skaalum1,4\"），无姓名歧义。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p001:b005",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "逐字为 \"Received: 29 May 2023\"，属收稿日期行，按手册归 back_matter，不是索引所需的知识内容。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p001:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "逐字为 \"Accepted: 15 July 2024\"，属录用日期行，按手册归 back_matter。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p001:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained"],
+   "table_ref": null,
+   "basis": "摘要全文连贯，软件名与化学/物质名称逐字可读：\"Martini 3\"、\"protein–water\"（en dash 保留）、\"‘symmetry’\"；仅行末连字符保留（\"con- formational\"、\"heli- ces\"），flags 的 ambiguous_line_end_hyphen 与此对应，无数字或符号丢失。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p001:b007",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本仅为 \"Check for updates\"，bbox 窄小（x 51.9—119.7、y 290.9—298.9）且与正文不连读，是出版方界面提示，不承载知识内容。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p001:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "左栏正文完整（从 \"Intrinsically disordered proteins (IDPs)\" 到 \"a widely used CG model in\"），引文号粘词如 \"atomic resolution1\"、\"sampled2\"、\"beads3\"，可对应；行末连字符保留（\"con- nected\"、\"pro- vide\"、\"suffi- ciently\"）。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p001:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": ["line_end_hyphen_retained", "superscript_citation_merged"],
+   "table_ref": null,
+   "basis": "右栏续文完整，数值与术语逐字可读：\"2–4 non-hydrogen atoms\"、\"Martini 3\"、\"SAXS\"、\"PRE\"、\"Martini8–17\"；引文号粘词（\"bead4,5\"、\"pairing6\"、\"fields18\"），行末连字符保留（\"con- taining\"、\"Lennard-Jones\" 前的断行）。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p001:b008",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": ["ligature_or_spacing"],
+   "table_ref": null,
+   "basis": "单位行与同等贡献说明逐字可读：\"DK-2200 Copenhagen N, Denmark\"、\"CH-1700 Fribourg, Switzerland\"、\"These authors contributed equally: F. Emil Thomasen, Tórur Skaalum\"；上标编号 \"1Linderstrøm-Lang\"、\"2Department\" 无间隔粘连，属 spacing 问题。"
+  },
+  {
+   "segment_id": "doc_0b7f41f5a422:p001:b009",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 \"e-mail: fe.thomasen@bio.ku.dk; stefano.vanni@unifr.ch; lindorff@bio.ku.dk\"，是通讯邮箱脚注，按手册归 back_matter。"
+  }
+ ]
+}

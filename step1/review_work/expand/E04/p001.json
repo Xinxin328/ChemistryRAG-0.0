@@ -1,0 +1,159 @@
+{
+ "page": {
+  "doc_id": "doc_13b0ef8e9a95",
+  "pdf_page": 1,
+  "image": "step1/corpus_v1/review_images/doc_13b0ef8e9a95-p001.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "full_width_header_then_two_column",
+  "visual_anchor": "b000 标题 bbox x=180.1-436.0 居中于整宽页眉带，ro=0；b001 作者行、b002 单位块依次 ro=1、2 且 bbox 均横跨页宽中部。b003 摘要 bbox x=108.8-507.4 跨两栏，ro=3；其后 b005（x=54.0-299.1）居左栏、b007 与 b008（x=317.0-562.1）居右栏，两栏并列。b009 是 bbox x=10.9-37.6、y=175.0-605.0 的窄长竖条，标 rotated_text，ro=4 插在摘要与节标题之间。",
+  "reading_order_ok": false,
+  "page_findings": [
+   "页面无印刷页码，为 arXiv 预印本版式；b009 文本为 'arXiv:2007.03055v3 [physics.comp-ph] 7 Aug 2020'，是左页边竖排戳。",
+   "解析器把本页全部 10 个 segment 都标成 body_candidate，其中标题/作者/单位（b000-b002）、arXiv 侧戳（b009）、邮箱脚注（b006）均属判错。",
+   "ro 顺序异常：rotated_text 的 b009（ro=4）被插在摘要 b003（ro=3）与节标题 b004（ro=5）之间；邮箱脚注 b006（ro=7）排在左栏正文 b005 之后、右栏正文 b007 之前。",
+   "单位块 b002 把 à 解析成反引号加字母（'Universit`a'、'Facolt`a'），且 'Buffi13' 缺一个空格；无字符丢失。",
+   "右栏 b007 读到 'provides and efficient implementation'，无法判定是原文如此还是解析偏差，未改文本，仅供参考。",
+   "本页无图、无表格、无独立公式。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p001:b000",
+     "doc_13b0ef8e9a95:p001:b001",
+     "doc_13b0ef8e9a95:p001:b002"
+    ],
+    "finding": "标题、作者行与单位块被解析为 body_candidate；按内容应为 heading（文章出处信息）。"
+   },
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p001:b009"
+    ],
+    "finding": "左页边竖排 arXiv 侧戳（rotated_text）被解析为 body_candidate；应为 front_matter。"
+   },
+   {
+    "kind": "role_misclassification",
+    "segments": [
+     "doc_13b0ef8e9a95:p001:b006"
+    ],
+    "finding": "左栏底部 ∗/† 邮箱脚注被解析为 body_candidate；应为 back_matter。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_13b0ef8e9a95:p001:b000",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "标题文本逐字为 'A Unified Approach to Enhanced Sampling'，bbox x=180.1-436.0 位于整宽页眉带、ro=0 最先，字面完整、无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p001:b001",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "作者行文本含 'Michele Invernizzi'、'Pablo M. Piaggi'、'Michele Parrinello' 三个姓名，职称角标 1、2、3、4 与 ∗/† 压成行内字符（'Invernizzi,1, 2, ∗'），三姓名与顺序在文本中完整。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p001:b002",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "glyph_map:`a=à",
+    "ligature_or_spacing"
+   ],
+   "table_ref": null,
+   "basis": "单位块逐字含 'ETH Zurich'、'Princeton, New Jersey 08540'、'Via Morego 30, 16163 Genova' 与 '(Dated: August 10, 2020)'；à 被解码成反引号加 a（'Universit`a'、'Facolt`a'），'Buffi13' 缺空格，无字符丢失。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p001:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "摘要文本逐字含 '[Invernizzi and Parrinello, J. Phys. Chem. Lett. 11.7 (2020)]'（'11.7' 为数字字符完整）、'replica exchange'、'on-the-fly probability'；行末连字符（dif-、intro-、implemen-、versatil-）按原样保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p001:b004",
+   "decision": "approved",
+   "content_kind": "heading",
+   "defects": [],
+   "caveats": [
+    "author_text_quirk"
+   ],
+   "table_ref": null,
+   "basis": "节标题文本为 'I. / INTRODUCTION'（解析在序号后断行），bbox x=124.3-228.8、y=412.9-421.9 紧接摘要之下、处于左栏顶端，ro=5。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p001:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "左栏首段逐字含 'parallel tempering[1]'、'expanded ensembles[2]'、'metastable states'、'ergodicity problem'；行末连字符（can-、sci-、meth-、typ-）保留，方括号引文号完整，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p001:b006",
+   "decision": "excluded",
+   "content_kind": "back_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 '∗michele.invernizzi@phys.chem.ethz.ch / † parrinello@phys.chem.ethz.ch'，bbox x=55.3-200.8、y=702.9-722.0 位于左栏底部，属作者邮箱脚注，非知识内容。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p001:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "右栏首段逐字含 'on-the-fly probability enhanced sampling[3] (OPES)'、'metadynamics[4]'、'collective-variables-based methods'；行末连字符（gen-、ex-）保留，无控制字符。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p001:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained"
+   ],
+   "table_ref": null,
+   "basis": "右栏末段逐字含 '(Secs. II and VII)'、'Sec. IV'、'Section III'、'(Sec. V)'、'(Sec. VI)' 与 multicanonical、multithermal-multibaric、thermodynamic integration；bbox 与 b007 同栏（x=317.0-562.1）续排，行末连字符保留。"
+  },
+  {
+   "segment_id": "doc_13b0ef8e9a95:p001:b009",
+   "decision": "excluded",
+   "content_kind": "front_matter",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "文本为 'arXiv:2007.03055v3 [physics.comp-ph] 7 Aug 2020'，bbox x=10.9-37.6、y=175.0-605.0 为窄长竖条且标 rotated_text，属 arXiv 侧戳，不是索引所需知识内容。"
+  }
+ ]
+}

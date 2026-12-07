@@ -1,0 +1,21 @@
+200K, and melts to ultimately form a 3D liquid phase at the temperature of 500K.
+RESULTS
+Accelerated Bayesian Active Learning with Mapped Gaussian Processes
+In a MD simulation, it is likely that the system will evolve to atomic conﬁgurations unseen
+before, and are far from those in the training set. In this situation, the uncertainties of the
+predictions will grow to large values which may be considered unsatisfactory. Therefore,
+it is desirable to obtain an accurate estimate of the forces for such conﬁgurations using a
+relatively expensive ﬁrst principles calculation, and add this new information to the training
+set of the GP regression model.
+This procedure is referred to as Bayesian Active Learning (BAL), where training exam-
+ples are added on the ﬂy as more information is obtained about the problem. Bayesian
+machine learning models such as GP are particularly well-suited to such uncertainty-based
+active learning approaches, as they provide a well-deﬁned probability distribution over model
+outputs which can be used to extract rigorous estimates of model uncertainty for any test
+point [42, 43].
+Here we adopt BAL to achieve automatic training of models for atomic forces, expanding
+on our earlier workﬂow [16]. This way the accuracy of the GP model increases with time,
+particularly in the conﬁguration regions that are less explored and likely to be inaccurate.
+FIG. 1. Bayesian active learning (BAL) workﬂow with MGP. Iterations of BAL can be run for
+diﬀerent system sizes to reﬁne the force ﬁeld.
+5

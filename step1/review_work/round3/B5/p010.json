@@ -1,0 +1,286 @@
+{
+ "page": {
+  "doc_id": "doc_f5e538c35463",
+  "pdf_page": 10,
+  "image": "step1/pilot_v3/review_images/doc_f5e538c35463-p010.png",
+  "printed_page": 10,
+  "layout": "two_column_with_full_width_figure",
+  "visual_anchor": "Fig. 9 purple-bordered box in lower half: three rows of DFT slab snapshots (Cu-ZrOx, ZnZrOx, Cu-ZnZrOx) with CO2/H2 adsorption circles and a 'Key features' bullet column on the right; two full text columns above.",
+  "reading_order_ok": false,
+  "page_findings": [
+   "Running header/footer not segmented on this page.",
+   "Superscript citations split across segment boundaries: b000 ends 'absence of CO2' and b001 begins '32.'; b001 ends 'ZnZrOx' and b002 begins '2,4,6'. All words present; citation numbers only.",
+   "Miller index m-ZrO2(−111) printed with a minus; parsed as en dash U+2013 (sign retained as a dash glyph).",
+   "Fig. 9 caption split into b021 (left) and b022 (right); b022 has role body_candidate. Figure text b014, b010-b012 sit between them in ro.",
+   "Figure text contains the printed typo 'Enhaced H2 activation' (excluded as figure text)."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_f5e538c35463-p010-01.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p010-02.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p010-03.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p010-04.png",
+   "step1/review_work/round3/crops/doc_f5e538c35463-p010-05.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_f5e538c35463:p010:b022"
+    ],
+    "finding": "Right-column half of Fig. 9 caption ('adsorption on different surfaces ... (dark gray).') has role body_candidate; it continues caption b021."
+   },
+   {
+    "kind": "segment_boundary",
+    "segments": [
+     "doc_f5e538c35463:p010:b000",
+     "doc_f5e538c35463:p010:b001",
+     "doc_f5e538c35463:p010:b002"
+    ],
+    "finding": "Superscript citation numbers '32' and '2,4,6' were cut off the end of b000/b001 and placed at the start of b001/b002."
+   },
+   {
+    "kind": "role_error",
+    "segments": [
+     "doc_f5e538c35463:p010:b004"
+    ],
+    "finding": "Fig. 9 box header row ('Models of catalyst architectures and CO2 and H2 activation' / 'Key features') and all bullet labels have role body_candidate; they are figure text."
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_f5e538c35463:p010:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged"
+   ],
+   "table_ref": null,
+   "basis": "Left column top; verified '90 min on stream', CH3O*, Fig. 8g–i and 8i against crop. Ends 'absence of CO2' without its citation 32, which moved to b001 (citation only)."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "Starts with '32.' = superscript citation of preceding sentence plus period (as printed: CO2^32.). Rest verified: Fig. 5, Supplementary Figs. 29, 30, formate pathway, DRIFTS."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened",
+    "superscript_citation_merged",
+    "glyph_map:–(U+2013)=−"
+   ],
+   "table_ref": null,
+   "basis": "Starts with citation '2,4,6' of ZnZrOx. Verified Cu(111), Supplementary Fig. 28, Cu2-Zn5ZrOx, Supplementary Table 6, SMeOH; m-ZrO2(−111) minus rendered as en dash, sign kept."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Right column full; verified '0.5 mol% Re, Co, Au, Ni, Rh, Ag, Ir, Ru, or Pt', '2-fold', '100 h on stream', (HCOO*) against crop."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b004",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b016",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b013",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b017",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b005",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b006",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b019",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b018",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b015",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b007",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b008",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b009",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b020",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b021",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "line_end_hyphen_retained",
+    "sub_superscript_flattened"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 9 caption left half; matches crop word for word ('cata- lysts' hyphen retained); ends 'dissociative H2' as on page, continued in b022."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b014",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b010",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b011",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b012",
+   "decision": "excluded",
+   "content_kind": "figure_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Label or bullet text inside the Fig. 9 graphic box (model labels, CO2/H2 headers, key-feature bullets); not knowledge content."
+  },
+  {
+   "segment_id": "doc_f5e538c35463:p010:b022",
+   "decision": "approved",
+   "content_kind": "caption",
+   "defects": [],
+   "caveats": [
+    "reading_order_page_level"
+   ],
+   "table_ref": null,
+   "basis": "Fig. 9 caption right half; verified colour code Zn (blue), Zr (green), Cu (light pink), O (red), H (white), C (dark gray)."
+  }
+ ]
+}

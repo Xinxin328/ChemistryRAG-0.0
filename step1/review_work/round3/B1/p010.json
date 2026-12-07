@@ -1,0 +1,288 @@
+{
+ "page": {
+  "doc_id": "doc_3806d3c18816",
+  "pdf_page": 10,
+  "image": "step1/pilot_v3/review_images/doc_3806d3c18816-p010.png",
+  "printed_page": 10,
+  "layout": "single_column",
+  "visual_anchor": "Numbered list 1-6 of the batching procedure in the upper third (items 3 and 4 wrap to an indented second line); page number 10 bottom centre",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Numbered procedure list 1-6 is segmented per printed line; wrapped list lines b006 and b008 are separate segments but complete.",
+   "Printed page number '10' has no segment."
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_3806d3c18816-p010-01.png",
+   "step1/review_work/round3/crops/doc_3806d3c18816-p010-02.png"
+  ],
+  "proposed_corrections": [],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_3806d3c18816:p010:b000",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'expensive, instead of updating the model at each learning step...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b001",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'each MD simulation. This “batching” approach...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b002",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'...The procedure is as below:' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b003",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "List item '1. Run MD simulation on a system of a given size with MGP;' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b004",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "List item '2. Predict mapped uncertainties for the frames from the MD trajectory;' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b005",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "List item 3 first line '(crystal, transition state' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b006",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "List item 3 wrap 'and disordered phase) for additional DFT calculations;' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b007",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "List item 4 first line '...to the training set' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b008",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "List item 4 wrap 'of GP;' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b009",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "List item '5. Construct a new MGP BFF using the updated GP;' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b010",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "List item '6. Repeat the process for same or larger simulation using the new BFF.' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b011",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'The above steps form one iteration...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b012",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'one iteration of 32 atoms' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b013",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'system size of 200 atoms at 500K' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b014",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'high temperature to explore diverse structures...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b015",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'training of 32 atoms as MGP-1' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b016",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'200 atoms as MGP-2 and MGP-3. MD are simulated by MGP-1, 2,' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b017",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '3 and the predicted uncertainties...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b018",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'MGP BFF are shown in Fig.3a...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b019",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'trajectory at a certain time...crystal lattice' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b020",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'to a disordered phase, so the uncertainty acts as an automatic indicator...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b021",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'MGP-1, 2, 3 decrease iteration by iteration' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b022",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'model becomes more confident...The mean absolute error (MAE) of' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b023",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line '...as presented in Fig.3b, showing' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b024",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'that MGP BFF becomes also more accurate...' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b025",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'much higher than BOP [41] for' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b026",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "'as shown in Supplementary Table 4.' verified at 300 dpi."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b027",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'It is worth noting that in the transition process...MGP-1, there appear' matches."
+  },
+  {
+   "segment_id": "doc_3806d3c18816:p010:b028",
+   "decision": "approved",
+   "content_kind": "body_text",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "Line 'a bi-layer stacked defect and a specific compact triangular lattice...' matches; continues on next page."
+  }
+ ]
+}

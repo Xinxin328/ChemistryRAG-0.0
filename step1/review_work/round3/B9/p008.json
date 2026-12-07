@@ -1,0 +1,96 @@
+{
+ "page": {
+  "doc_id": "doc_8e13fbc56035",
+  "pdf_page": 8,
+  "image": "step1/pilot_v3/review_images/doc_8e13fbc56035-p008.png",
+  "printed_page": 8,
+  "layout": "two_column_with_full_width_table_and_figure",
+  "visual_anchor": "Full-width boxed Table 2 with beige title band and columns of check marks; Fig. 6 periodic table with 45 blue-shaded elements labelled with pseudopotential names (Li_sv, Ti_pv, Ga_d ...); small boxed Table 3 of U-J values at bottom of left column",
+  "reading_order_ok": true,
+  "page_findings": [
+   "Table 2 (b003-b022) flattens each row into a run of check marks (U+2713) with no column positions, so which system/structure column is ticked cannot be recovered. Every x10^n count in the Data column loses its superscript exponent. Two row pairs are merged (b009 AFLOW+QM9, b010 PubChemQC+MD17), and the tensor-mol rows are split into label and values, with the values ordered first. The whole table is held.",
+   "Table 3 (b026 header, b027 values) is a clean 2-row x 10-column table; all nine U-J values match; approved as a whole.",
+   "Neither table is registered in tables.jsonl (empty for this document).",
+   "Fig. 6 periodic-table internal text is not segmented."
+  ],
+  "tables": [
+   {
+    "table_ref": "Table 2",
+    "segments": ["doc_8e13fbc56035:p008:b003", "doc_8e13fbc56035:p008:b004", "doc_8e13fbc56035:p008:b005", "doc_8e13fbc56035:p008:b006", "doc_8e13fbc56035:p008:b007", "doc_8e13fbc56035:p008:b008", "doc_8e13fbc56035:p008:b009", "doc_8e13fbc56035:p008:b010", "doc_8e13fbc56035:p008:b011", "doc_8e13fbc56035:p008:b012", "doc_8e13fbc56035:p008:b013", "doc_8e13fbc56035:p008:b014", "doc_8e13fbc56035:p008:b016", "doc_8e13fbc56035:p008:b015", "doc_8e13fbc56035:p008:b018", "doc_8e13fbc56035:p008:b017", "doc_8e13fbc56035:p008:b019", "doc_8e13fbc56035:p008:b020", "doc_8e13fbc56035:p008:b021", "doc_8e13fbc56035:p008:b022"],
+    "complete": true,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "All 18 dataset rows are present, but check-mark cells lose their column positions, two row pairs are merged, the tensor-mol rows are split, and every 10^n exponent in the Data column is flattened (e.g. '1 × 108' for 1 × 10^8)."
+   },
+   {
+    "table_ref": "Table 3",
+    "segments": ["doc_8e13fbc56035:p008:b026", "doc_8e13fbc56035:p008:b027"],
+    "complete": true,
+    "structure_ok": true,
+    "values_match_image": true,
+    "note": "Header 'Elements V Cr Mn Fe Co Ni Cu Mo W' and value row 'U-J (eV)' 3.25/3.7/3.9/5.3/3.32/6.2/4.0/4.38/6.2; one segment per row, columns unambiguous. Caption b025 is approved separately."
+   }
+  ],
+  "formulas": [],
+  "crops_used": [
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p008-01.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p008-02.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p008-03.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p008-04.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p008-05.png",
+   "step1/review_work/round3/crops/doc_8e13fbc56035-p008-06.png"
+  ],
+  "proposed_corrections": [
+   {
+    "kind": "table_structure_broken",
+    "segments": ["doc_8e13fbc56035:p008:b005", "doc_8e13fbc56035:p008:b009", "doc_8e13fbc56035:p008:b010", "doc_8e13fbc56035:p008:b015", "doc_8e13fbc56035:p008:b016", "doc_8e13fbc56035:p008:b017", "doc_8e13fbc56035:p008:b018", "doc_8e13fbc56035:p008:b022"],
+    "finding": "Table 2 check-mark cells lose their column positions (each row is just a run of U+2713); the AFLOW/QM9 and PubChemQC/MD17 rows are merged; the tensor-mol labels are split from their values. Needs cell-level extraction."
+   },
+   {
+    "kind": "exponent_lost",
+    "segments": ["doc_8e13fbc56035:p008:b005", "doc_8e13fbc56035:p008:b006", "doc_8e13fbc56035:p008:b007", "doc_8e13fbc56035:p008:b008", "doc_8e13fbc56035:p008:b009", "doc_8e13fbc56035:p008:b010", "doc_8e13fbc56035:p008:b011", "doc_8e13fbc56035:p008:b012", "doc_8e13fbc56035:p008:b013", "doc_8e13fbc56035:p008:b014", "doc_8e13fbc56035:p008:b016", "doc_8e13fbc56035:p008:b018", "doc_8e13fbc56035:p008:b019", "doc_8e13fbc56035:p008:b020", "doc_8e13fbc56035:p008:b021", "doc_8e13fbc56035:p008:b022"],
+    "finding": "Table 2 Data column: every superscript exponent is flattened, e.g. '> 5 × 107' for > 5 × 10^7 and '1 × 108' for 1 × 10^8."
+   },
+   {
+    "kind": "table_not_detected",
+    "segments": ["doc_8e13fbc56035:p008:b003", "doc_8e13fbc56035:p008:b026", "doc_8e13fbc56035:p008:b027"],
+    "finding": "Tables 2 and 3 are absent from tables.jsonl; the Table 3 cells and Table 2 header rows have role body_candidate."
+   }
+  ],
+  "software_versions": [
+   {"software": "VASP", "version": "5.4.4", "segment_id": "doc_8e13fbc56035:p008:b024", "quote": "These are supplied with the VASP package, version 5.4.4"}
+  ],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {"segment_id": "doc_8e13fbc56035:p008:b002", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": [], "table_ref": null, "basis": "Table 2 caption matches crop: 'Comparison of DFT calculated datasets that can be used to train the neural network potential.'"},
+  {"segment_id": "doc_8e13fbc56035:p008:b003", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken"], "caveats": [], "table_ref": "Table 2", "basis": "Header row 1 (Dataset / Systems / Structures / # of): spanning group headers with no column extents."},
+  {"segment_id": "doc_8e13fbc56035:p008:b004", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken"], "caveats": [], "table_ref": "Table 2", "basis": "Header row 2 with 12 sub-columns (Molecule ... TS, Elements, Data). Body cells align to these only by position, which is lost."},
+  {"segment_id": "doc_8e13fbc56035:p008:b005", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "Materials Project row: three ticks (Bulk, Slab, Opt. on image) given as bare ✓ with no column positions; '> 1 × 105' loses the superscript 5 (1 × 10^5)."},
+  {"segment_id": "doc_8e13fbc56035:p008:b006", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "OQMD row: two ✓ with no column positions (Bulk and Opt. on image); '8 × 105' loses its exponent."},
+  {"segment_id": "doc_8e13fbc56035:p008:b007", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "NOMAD row: ✓ columns unrecoverable; '> 5 × 107' loses its exponent (10^7)."},
+  {"segment_id": "doc_8e13fbc56035:p008:b008", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "Jarvis-DFT row: ✓ columns unrecoverable; '> 4 × 105' loses its exponent."},
+  {"segment_id": "doc_8e13fbc56035:p008:b009", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "AFLOW and QM9 rows merged into one segment; ✓ columns unrecoverable; '> 3 × 106(*1)' and '1 × 105' lose their exponents."},
+  {"segment_id": "doc_8e13fbc56035:p008:b010", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "PubChemQC and MD17 rows merged. The single MD17 tick under Vib. on the image loses its position; '> 3 × 106(*2)' and '9 × 106' lose their exponents."},
+  {"segment_id": "doc_8e13fbc56035:p008:b011", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": ["superscript_citation_merged", "sub_superscript_flattened"], "table_ref": "Table 2", "basis": "SN2 reactions row: four ✓ (Molecule, Opt., MD and TS on image) with no positions; '4 × 105' loses its exponent."},
+  {"segment_id": "doc_8e13fbc56035:p008:b012", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "ANI-1 row ('ANI-114' is ANI-1 plus citation 14): ✓ columns unrecoverable; '2 × 107' loses its exponent."},
+  {"segment_id": "doc_8e13fbc56035:p008:b013", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "ANI-2x row: ✓ columns unrecoverable; '9 × 106' loses its exponent."},
+  {"segment_id": "doc_8e13fbc56035:p008:b014", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "COMP6v2 row: ✓ columns unrecoverable; '2 × 105' loses its exponent."},
+  {"segment_id": "doc_8e13fbc56035:p008:b016", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": [], "table_ref": "Table 2", "basis": "Values of the tensor-mol 0.1 water row (✓ ✓ 2, 4 × 105) detached from their label b015 and ordered before it; exponent lost."},
+  {"segment_id": "doc_8e13fbc56035:p008:b015", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "Row label 'tensor-mol 0.1 water51' split from its values (b016)."},
+  {"segment_id": "doc_8e13fbc56035:p008:b018", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": [], "table_ref": "Table 2", "basis": "Values of the tensor-mol 0.1 spider row (✓ ✓ 4, 3 × 106) detached from label b017 and ordered before it; exponent lost."},
+  {"segment_id": "doc_8e13fbc56035:p008:b017", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "Row label 'tensor-mol 0.1 spider51' split from its values (b018)."},
+  {"segment_id": "doc_8e13fbc56035:p008:b019", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "TeaNet row: three ✓ (Molecule, Disorder and MD on image) with no positions; '3 × 105' loses its exponent."},
+  {"segment_id": "doc_8e13fbc56035:p008:b020", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": ["superscript_citation_merged"], "table_ref": "Table 2", "basis": "OC20 row: four ✓ (Adsorption, Opt., Vib., MD) with no positions; '56(*3)' is correct; '1 × 108' loses its exponent."},
+  {"segment_id": "doc_8e13fbc56035:p008:b021", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": [], "table_ref": "Table 2", "basis": "PFP molecular dataset row: four ✓ with no positions; 9 elements; '6 × 106' loses its exponent."},
+  {"segment_id": "doc_8e13fbc56035:p008:b022", "decision": "hold", "content_kind": "table_content", "defects": ["table_structure_broken", "exponent_lost"], "caveats": [], "table_ref": "Table 2", "basis": "PFP crystal dataset row: nine ✓ with no positions; 45 elements; '3 × 106' loses its exponent."},
+  {"segment_id": "doc_8e13fbc56035:p008:b023", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": [], "table_ref": null, "basis": "Table 2 footnote matches crop: (*1) checked on May 24, 2021; (*2) taken from 57 and updated weekly; (*3) training dataset of version 1."},
+  {"segment_id": "doc_8e13fbc56035:p008:b024", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "Fig. 6 caption matches crop: 45 elements coloured in the periodic table, pseudopotentials 'supplied with the VASP package, version 5.4.4', chosen by the Materials Project18."},
+  {"segment_id": "doc_8e13fbc56035:p008:b025", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": ["superscript_citation_merged"], "table_ref": null, "basis": "Table 3 caption matches crop: 'List of U−J parameters' with the U+2212 minus kept; values except Cu from Materials Project18, Cu from Weng et al. 77."},
+  {"segment_id": "doc_8e13fbc56035:p008:b026", "decision": "approved", "content_kind": "table_content", "defects": [], "caveats": [], "table_ref": "Table 3", "basis": "Table 3 header row: Elements V Cr Mn Fe Co Ni Cu Mo W, nine element columns in image order."},
+  {"segment_id": "doc_8e13fbc56035:p008:b027", "decision": "approved", "content_kind": "table_content", "defects": [], "caveats": [], "table_ref": "Table 3", "basis": "Table 3 value row matches 300-dpi crop: U-J (eV) 3.25, 3.7, 3.9, 5.3, 3.32, 6.2, 4.0, 4.38, 6.2 (nine values for nine elements); the printed dash in the row label is kept as an en dash."},
+  {"segment_id": "doc_8e13fbc56035:p008:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": [], "table_ref": null, "basis": "Left-column paragraph matches crop: a Morse-style two-body potential term is added to TeaNet to reproduce short-range repulsion."},
+  {"segment_id": "doc_8e13fbc56035:p008:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained"], "table_ref": null, "basis": "Right-column text matches crop: Morse-style potential trained for all element combinations, DFT condition as an input label (calculation mode), TeaNet output modified to give atomic charges."}
+ ]
+}

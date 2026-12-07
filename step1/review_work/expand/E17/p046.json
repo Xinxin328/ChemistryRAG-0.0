@@ -1,0 +1,248 @@
+{
+ "page": {
+  "doc_id": "doc_7ed5f0ce8489",
+  "pdf_page": 46,
+  "image": "step1/corpus_v1/review_images/doc_7ed5f0ce8489-p046.png",
+  "review_mode": "text_layer_only",
+  "printed_page": 46,
+  "layout": "single_column",
+  "visual_anchor": "b000—b022 均为参考文献行：编号行 x 起 77.9，回行 x 起 104.5，右止 540；y 自 74.6 递增至 702.2；b023 bbox=(300.1,740.5,311.9,752.5) 页底居中。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "整页为参考文献条目 (33)—(42)；第 (42) 条在本页末尾未结束，续页接排。",
+   "b003“Sc¨onberger”的 ö 以分离 ¨ 字形出现；b022“Li M PO 4”下标周围有多余空格。",
+   "b023 页底数字 46 是页码，却被标为 references_candidate。"
+  ],
+  "tables": [],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {
+    "kind": "role_misclassified",
+    "segments": ["doc_7ed5f0ce8489:p046:b023"],
+    "finding": "页底孤立页码 46 被判为 references_candidate，应为 page_artifact。"
+   }
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": []
+ },
+ "segments": [
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b000",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b000“(33) Aryasetiawan, F.; Imada, M.; Georges, A.; Kotliar, G.; Biermann, S.; Lichten-”为第 33 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b001",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b001“stein, A. I. Frequency-dependent local interactions and low-energy effective models”为第 33 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b002",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b002“from electronic structure calculations. Phys. Rev. B 2004, 70, 195104.”为第 33 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b003",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b003“(34) Aryasetiawan, F.; Karlsson, K.; Jepsen, O.; Sc¨onberger, U. Calculations of Hubbard”为第 34 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b004",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b004“U from first-principles. Phys. Rev. B 2006, 74, 125106.”为第 34 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b005",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b005“(35) Karlsson, K.; Aryasetiawan, F.; Jepsen, O. Method for calculating the electronic struc-”为第 35 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b006",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b006“ture of correlated materials from a truly first-principles LDA + U scheme. Phys. Rev.”为第 35 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b007",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b007“B 2010, 81, 245113.”为第 35 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b008",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b008“(36) Mosey, N. J.; Carter, E. A. Ab initio evaluation of Coulomb and exchange parameters”为第 36 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b009",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b009“for DFT + U calculations. Phys. Rev. B 2007, 76, 155123.”为第 36 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b010",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b010“(37) Mosey, N. J.; Liao, P.; Carter, E. A. Rotationally invariant ab initio evaluation of”为第 37 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b011",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b011“Coulomb and exchange parameters for DFT+U calculations. J. Chem. Phys. 2008,”为第 37 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b012",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b012“129, 014103.”为第 37 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b013",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b013“(38) Andriotis, A.; Sheetz, R.; Menon, M. LSDA+U method: A calculation of the U values”为第 38 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b014",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b014“at the Hartree-Fock level of approximation. Phys. Rev. B 2010, 81, 245103.”为第 38 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b015",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b015“(39) Agapito, L.; Curtarolo, S.; Buongiorno Nardelli, M. Reformulation of DFT+U as a”为第 39 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b016",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b016“Pseudohybrid Hubbard Density Functional for Accelerated Materials Discovery. Phys.”为第 39 条续行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b017",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b017“Rev. X 2015, 5, 011006.”为第 39 条收尾。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b018",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b018“(40) Tancogne-Dejean, N.; Rubio, A. Parameter-free hybridlike functional based on an”为第 40 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b019",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b019“extended Hubbard model: DFT+U+V. Phys. Rev. B 2020, 102, 155117.”为第 40 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b020",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b020“(41) Lee, S.-H.; Son, Y.-W. First-principles approach with a pseudohybrid density func-”为第 41 条首行。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b021",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b021“tional for extended Hubbard interactions. Phys. Rev. Res. 2020, 2, 043410.”为第 41 条出处。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b022",
+   "decision": "excluded",
+   "content_kind": "references",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b022“(42) Cococcioni, M.; Marzari, N. Energetics and cathode voltages of Li M PO 4 olivines”为第 42 条首行，Li M PO 4 下标带空格，条目在本页未结束。"
+  },
+  {
+   "segment_id": "doc_7ed5f0ce8489:p046:b023",
+   "decision": "excluded",
+   "content_kind": "page_artifact",
+   "defects": [],
+   "caveats": [],
+   "table_ref": null,
+   "basis": "b023 内容仅“46”，bbox=(300.1,740.5,311.9,752.5) 页底居中，是孤立印出页码。"
+  }
+ ]
+}

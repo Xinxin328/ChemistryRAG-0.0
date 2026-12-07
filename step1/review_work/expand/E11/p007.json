@@ -1,0 +1,60 @@
+{
+ "page": {
+  "doc_id": "doc_618654a6094b",
+  "pdf_page": 7,
+  "image": "step1/corpus_v1/review_images/doc_618654a6094b-p007.png",
+  "review_mode": "text_layer_only",
+  "printed_page": null,
+  "layout": "two_column",
+  "visual_anchor": "表注 b005 与表体 b006-b013 的 bbox 都在 x 62-300、y=528-761 的左栏下半部，表体每行列宽约 230 点；右栏 b002-b004 的 bbox 为 x 324.5-564.5。",
+  "reading_order_ok": true,
+  "page_findings": [
+   "第 7 页无印出页码，页眉重复 b014。",
+   "Table 1（超参数表）在 tables.jsonl 中没有条目（该文件全文档只有 p001:t00 一条），行列结构无法校验，整表按 table_incomplete 处理。",
+   "表体 b007/b009/b012 一块内各含两到三行（如 features / NN architecture / optimizer 合并成一段），b011 的 seed 行给出四个值对应三个数据列（'(SI: 222, 333)'），单元格边界与列归属有歧义。",
+   "指数普遍压平：'2003'、'[−π,π]3'、'8 × 104'、'10−3'、'10−4'、'2002'。",
+   "b002 引用 Supporting Information 的 Section S6 与 S7，b004 引用 Section S8；b002 含 Zenodo 与 PLUMED NEST 指针。"
+  ],
+  "tables": [
+   {
+    "table_ref": "doc_618654a6094b:p007:table1",
+    "segments": ["doc_618654a6094b:p007:b006", "doc_618654a6094b:p007:b007", "doc_618654a6094b:p007:b008", "doc_618654a6094b:p007:b009", "doc_618654a6094b:p007:b010", "doc_618654a6094b:p007:b011", "doc_618654a6094b:p007:b012", "doc_618654a6094b:p007:b013"],
+    "complete": false,
+    "structure_ok": false,
+    "values_match_image": false,
+    "note": "Table 1 未收录于 tables.jsonl；表头为 hyperparameter + 三个体系列，但存在合并行（features/NN architecture/optimizer、batch size/training iterations、leaky/dropout/weight decay）与 seed 行四值对三列，行列边界不能由文本确定，整表 hold。"
+   }
+  ],
+  "formulas": [],
+  "crops_used": [],
+  "proposed_corrections": [
+   {"kind": "missing_table", "segments": ["doc_618654a6094b:p007:b006", "doc_618654a6094b:p007:b007", "doc_618654a6094b:p007:b008", "doc_618654a6094b:p007:b009", "doc_618654a6094b:p007:b010", "doc_618654a6094b:p007:b011", "doc_618654a6094b:p007:b012", "doc_618654a6094b:p007:b013"], "finding": "Table 1 是完整的数据表，但没有进入 tables.jsonl，单元格 segment 也未标注 table_ids，应补录表格结构。"}
+  ],
+  "software_versions": [],
+  "license_statements": [],
+  "resource_pointers": [
+   {"kind": "data", "pointer": "Zenodo DOI: 10.5281/zenodo.4756093", "segment_id": "doc_618654a6094b:p007:b002"},
+   {"kind": "code", "pointer": "PLUMED NEST plumID:21.023, https://www.plumed-nest.org/eggs/21/023/", "segment_id": "doc_618654a6094b:p007:b002"},
+   {"kind": "supplement", "pointer": "Supporting Information, Section S7（loss 学习曲线）", "segment_id": "doc_618654a6094b:p007:b002"},
+   {"kind": "supplement", "pointer": "Supporting Information, Section S6（KDE 与离散直方图 FES 比较）", "segment_id": "doc_618654a6094b:p007:b002"},
+   {"kind": "supplement", "pointer": "Supporting Information, Section S8（其他 bias factor 与未旋转 embedding 结果）", "segment_id": "doc_618654a6094b:p007:b004"}
+  ]
+ },
+ "segments": [
+  {"segment_id": "doc_618654a6094b:p007:b014", "decision": "excluded", "content_kind": "front_matter", "defects": [], "caveats": [], "table_ref": null, "basis": "文本为 'The Journal of Physical Chemistry A / pubs.acs.org/JPCA / Article'，期刊页眉，bbox y=47.9-57.9。"},
+  {"segment_id": "doc_618654a6094b:p007:b000", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "左栏首段：'backbone dihedral angles Φ1, Φ2, and Φ3 as CVs'、'a grid of 2003 over the domain [−π,π]3'、'8 × 104 and 1 × 105' 逐字可读，负号保留、指数压平。"},
+  {"segment_id": "doc_618654a6094b:p007:b001", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["line_end_hyphen_retained", "sub_superscript_flattened"], "table_ref": null, "basis": "'with α = 2 for the WT- / MetaD simulations' 行末连字符保留；'h1 = 500, h2 = 500, and h3 = 2000'、'leaky parameter set to 0.2'、'dropout probability p = 0.1'、'batches of size 500' 与 '3.2. NN Architecture.'/'3.3. Training Procedure.' 小标题均完整。"},
+  {"segment_id": "doc_618654a6094b:p007:b002", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "右栏长段：'learning rate η = / 10−3 and momenta β1 = 0.9 and β2 = 0.999'、'weight decay set to 10−4'、'grid of 2002 for the / FES figures' 逐字可读；'3.5. Data Availability.' 与 'DOI: 10.5281/ / zenodo.4756093'、'plumID:21.023' 完整。"},
+  {"segment_id": "doc_618654a6094b:p007:b003", "decision": "approved", "content_kind": "heading", "defects": [], "caveats": [], "table_ref": null, "basis": "一级小标题逐字为 '4. RESULTS'，bbox 宽 53.3 点、y=441.2-451.7。"},
+  {"segment_id": "doc_618654a6094b:p007:b004", "decision": "approved", "content_kind": "body_text", "defects": [], "caveats": ["sub_superscript_flattened"], "table_ref": null, "basis": "'4.1. Müller-Brown Potential.' 小标题、'as shown in Figure 4a'、'bias factor γ = 5'、'Section S8 in Supporting Information'、'Procrustes algorithm' 与 'Figure 4b,c'/'Figure 5' 均逐字可读，CV1/CV2 下标压平。"},
+  {"segment_id": "doc_618654a6094b:p007:b005", "decision": "approved", "content_kind": "caption", "defects": [], "caveats": [], "table_ref": null, "basis": "表注文本为 'Table 1. Hyperparameters Used to Obtain the Results / Reported in This Paper'，两行完整，bbox 紧邻表体上方 y=528.5-549.5。"},
+  {"segment_id": "doc_618654a6094b:p007:b006", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete", "table_structure_broken"], "caveats": [], "table_ref": "doc_618654a6094b:p007:table1", "basis": "表头行 'hyperparameter / Müller-Brown / alanine dipeptide / alanine / tetrapeptide'，一列行名加三个体系列；tables.jsonl 无该表条目，列边界与行数无从校验。"},
+  {"segment_id": "doc_618654a6094b:p007:b007", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete", "table_structure_broken"], "caveats": [], "table_ref": "doc_618654a6094b:p007:table1", "basis": "该块混有三行：features（'x and y'/'heavy atom distances'/'dihedral angles (cos/sin)'）、NN architecture（'[2, 500, 500, / 2000, 2]' 等）、optimizer（'Adam (AMSGrad)'），行边界被合并，列归属无法确定。"},
+  {"segment_id": "doc_618654a6094b:p007:b008", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete", "table_structure_broken"], "caveats": [], "table_ref": "doc_618654a6094b:p007:table1", "basis": "行 'number of / landmarks' 的值为 'N = 2000 / N = 4000 / N = 4000'，三值对应三列，但缺少 tables.jsonl 的行定义。"},
+  {"segment_id": "doc_618654a6094b:p007:b009", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete", "table_structure_broken"], "caveats": [], "table_ref": "doc_618654a6094b:p007:table1", "basis": "块内合并两行：'batch size / Nb = 500 / Nb = 500 / Nb = 500' 与 'training / iterations / 100 / 100 / 100'，行切分与三个 100 的列归属依赖合并单元格。"},
+  {"segment_id": "doc_618654a6094b:p007:b010", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete", "table_structure_broken"], "caveats": [], "table_ref": "doc_618654a6094b:p007:table1", "basis": "行 'learning rate / η = 10−3 / η = 10−3 / η = 10−3'，指数被压平为 10−3，且表格结构未在 tables.jsonl 中登记。"},
+  {"segment_id": "doc_618654a6094b:p007:b011", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete", "table_structure_broken"], "caveats": [], "table_ref": "doc_618654a6094b:p007:table1", "basis": "行 'seed / 111 / 111 / (SI: 222, 333) / 111' 给出四个值而表头只有三个数据列，'(SI: 222, 333)' 的列归属不能由文本确定。"},
+  {"segment_id": "doc_618654a6094b:p007:b012", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete", "table_structure_broken"], "caveats": [], "table_ref": "doc_618654a6094b:p007:table1", "basis": "块内合并三行：'leaky parameter / 0.2 / 0.2 / 0.2'、'dropout / p = 0.1 ...'、'weight decay / 10−4 / 10−4 / 10−4'，行边界与指数压平均无法校验。"},
+  {"segment_id": "doc_618654a6094b:p007:b013", "decision": "hold", "content_kind": "table_content", "defects": ["table_incomplete", "table_structure_broken"], "caveats": [], "table_ref": "doc_618654a6094b:p007:table1", "basis": "末行 'β1, β2 / 0.9 and 0.999 / 0.9 and 0.999 / 0.9 and 0.999'，下标压平，且表格结构未在 tables.jsonl 中登记。"}
+ ]
+}

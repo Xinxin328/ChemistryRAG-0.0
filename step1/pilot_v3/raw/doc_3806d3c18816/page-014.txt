@@ -1,0 +1,16 @@
+radius, we measure the same per atom computational cost for both system sizes.
+b
+a
+FIG. 5.
+Computational cost and scaling.
+a.
+The comparison of prediction time (s ×
+processors/atom) between DFT, full GP, MGP (Python, with force and uncertainty), MGP-F
+(Python, with force only), MGP (LAMMPS, with force only), BOP (LAMMPS). b. The scal-
+ing of MGP in LAMMPS with respect to diﬀerent system sizes, in diﬀerent phases. Green: 2D
+honeycomb lattice. Blue: 3D dense liquid.
+It is important to highlight the acceleration of the MGP relative to the original full GP.
+We present the timings of GP and MGP built from diﬀerent training set sizes (100 and
+400 training data) in Fig.5, where the GP scales linearly. MGP-F (without uncertainty)
+and MGP (with uncertainty, ﬁxed rank) are independent of the training set size. In the
+14
