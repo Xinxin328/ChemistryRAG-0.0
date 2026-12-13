@@ -56,6 +56,40 @@ def discover(args):
     return dirs
 
 
+def manual_records(directory, sections_path=None):
+    """Read one manual as plain records shared by the importer and snapshots."""
+    meta = json.loads((directory / "meta.json").read_text(encoding="utf-8"))
+    doc_id = doc_id_for(meta)
+    title = "%s %s manual" % (meta["software"], meta["version"])
+    original = dict(doc_id=doc_id, path=str(directory), sha256=None, source_url=meta.get("base_url"),
+                    fetched_at=date.fromisoformat(meta["fetched_at"][:10]).isoformat(),
+                    licence=meta.get("licence"))
+    cards = []
+    path = sections_path or directory / "sections.jsonl"
+    with path.open(encoding="utf-8") as fh:
+        for line in fh:
+            if not line.strip():
+                continue
+            section = json.loads(line)
+            payload = {
+                "keyword": section["keyword"], "section_path": section.get("section_path"),
+                "source_url": section["source_url"], "anchor": section.get("anchor"),
+                "default_value": section.get("default_value"), "default_unit": section.get("default_unit"),
+                "value_type": section.get("value_type"), "software": section["software"],
+                "version": section["version"], "page_id": section["page_id"],
+                "sha256_page": section.get("sha256_page"), "licence": section.get("licence"),
+                "segment_ids_on_page": [section["cite_id"]], "manual_title": title,
+                "alt_keywords": section.get("alt_keywords") or [],
+            }
+            if section.get("pdf_pages"):
+                payload["pdf_pages"] = section["pdf_pages"]
+            cards.append(dict(card_id=section["cite_id"], doc_id=doc_id, card_type="manual_section",
+                              text=section["text"], payload=payload, page=section.get("page"),
+                              bbox=section.get("bbox"), review_status="fetched_verbatim_pending_project_review",
+                              card_review="not_reviewed"))
+    return original, cards
+
+
 def main():
     dirs = discover(sys.argv[1:])
     if not dirs:
@@ -74,39 +108,25 @@ def main():
 
     originals, cards = [], []
     for d in dirs:
-        meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
-        doc_id = doc_id_for(meta)
-        title = "%s %s manual" % (meta["software"], meta["version"])
-        originals.append((doc_id, str(d), None, meta.get("base_url"),
-                          date.fromisoformat(meta["fetched_at"][:10]), meta.get("licence")))
-        sections = [json.loads(l) for l in (d / "sections.jsonl").open(encoding="utf-8")
-                    if l.strip()]
-        for s in sections:
-            payload = {
-                "keyword": s["keyword"], "section_path": s.get("section_path"),
-                "source_url": s["source_url"], "anchor": s.get("anchor"),
-                "default_value": s.get("default_value"), "default_unit": s.get("default_unit"),
-                "value_type": s.get("value_type"), "software": s["software"],
-                "version": s["version"], "page_id": s["page_id"],
-                "sha256_page": s.get("sha256_page"), "licence": s.get("licence"),
-                "segment_ids_on_page": [s["cite_id"]], "manual_title": title,
-                "alt_keywords": s.get("alt_keywords") or [],
-            }
-            cards.append((s["cite_id"], doc_id, "manual_section", s["text"], Json(payload),
-                          s.get("page"), s.get("bbox"),
-                          "fetched_verbatim_pending_project_review", "not_reviewed"))
-        print("%s: %d sections" % (title, len(sections)))
+        original, sections = manual_records(d)
+        originals.append(original)
+        cards.extend({**card, "payload": Json(card["payload"])} for card in sections)
+        print("%s: %d sections" % (original["doc_id"], len(sections)))
 
     execute_values(cur, """INSERT INTO originals(doc_id,path,sha256,source_url,fetched_at,licence)
                            VALUES %s ON CONFLICT (doc_id) DO UPDATE
                            SET path=EXCLUDED.path, source_url=EXCLUDED.source_url,
                                fetched_at=EXCLUDED.fetched_at, licence=EXCLUDED.licence""",
-                   originals, page_size=50)
+                   originals, template="(%(doc_id)s,%(path)s,%(sha256)s,%(source_url)s,%(fetched_at)s,%(licence)s)",
+                   page_size=50)
     execute_values(cur, """INSERT INTO cards(card_id,doc_id,card_type,text,payload,page,bbox,
                                              review_status,card_review)
                            VALUES %s ON CONFLICT (card_id) DO UPDATE
                            SET text=EXCLUDED.text, payload=EXCLUDED.payload,
-                               review_status=EXCLUDED.review_status""", cards, page_size=100)
+                               page=EXCLUDED.page, bbox=EXCLUDED.bbox,
+                               review_status=EXCLUDED.review_status""", cards,
+                   template="(%(card_id)s,%(doc_id)s,%(card_type)s,%(text)s,%(payload)s,%(page)s,%(bbox)s,"
+                            "%(review_status)s,%(card_review)s)", page_size=100)
     conn.commit()
     cur.execute("SELECT card_type, count(*) FROM cards GROUP BY card_type ORDER BY 1")
     for r in cur.fetchall():

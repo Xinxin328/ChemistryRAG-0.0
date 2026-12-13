@@ -19,20 +19,23 @@ Output: evidence records shaped like step4/pipeline.py:assemble(), with segment 
 Usage (module): svc = RetrievalService(); svc.search("问题", k=5)
 """
 import json
+from decimal import Decimal
 import re
 import sys
 from pathlib import Path
 
 import numpy as np
 
+from index_cards import index_text
+
 ROOT = Path(".")
 
-# long cards: the cross-encoder truncates at 512 tokens, so a card is scored by its best
-# window instead of its first 512 tokens (measured: tail question rank 31 -> 1)
+# 长卡在召回后才分窗。窗口按字符取样，每个窗口与问题拼接后仍受 BGE 的 token 上限约束。
 WINDOW_CHARS, WINDOW_OVERLAP, MAX_WINDOWS, LONG_CARD = 1800, 200, 8, 1800
 
 
 def windows(text):
+    """从卡片开头生成重叠窗口，最多保留 MAX_WINDOWS 个。"""
     out, start = [], 0
     while start < len(text) and len(out) < MAX_WINDOWS:
         out.append(text[start:start + WINDOW_CHARS])
@@ -100,15 +103,27 @@ def read_jsonl(p):
 
 class RetrievalService:
     def __init__(self, config_path="scripts/step2/step2_config_norank.json",
-                 kb_dir="step2/kb_v2", ce_dir="models/bge-reranker-v2-m3"):
-        sys.path.insert(0, str(ROOT / "scripts/db"))
+                 kb_dir="step2/kb_v2", ce_dir="models/bge-reranker-v2-m3", *,
+                 root=ROOT, database_url=None):
+        root = Path(root)
+        sys.path.insert(0, str(root / "scripts/db"))
         import pg_retrieve
         from crossencoder import CrossEncoder
         # the reranker loads first: loading it into a GPU that already holds the embedding
         # model segfaults intermittently during shard load (see crossencoder.py)
-        self.ce = CrossEncoder(ROOT / ce_dir)
-        self.kb = pg_retrieve.PgKnowledgeBase(config_path, kb_dir, ROOT)
-        self.manifest = {m["doc_id"]: m for m in read_jsonl(ROOT / "step1/corpus_v1/manifest.jsonl")}
+        self.ce = CrossEncoder(root / ce_dir)
+        self.kb = pg_retrieve.PgKnowledgeBase(config_path, kb_dir, root, database_url=database_url)
+        self._base_manifest = {m["doc_id"]: m for m in read_jsonl(root / "step1/corpus_v1/manifest.jsonl")}
+        with self.kb.db:
+            self.kb.refresh_snapshots()
+            self._load_documents()
+        self.backend = "postgres+cards+route+lex+crossencoder"
+
+    def _load_documents(self):
+        """Refresh routing and citation caches from the same database view as recall."""
+        self.manifest = {doc_id: item for doc_id, item in self._base_manifest.items()
+                         if doc_id not in self.kb.snapshot_papers}
+        self.manifest.update((doc_id, item["manifest"]) for doc_id, item in self.kb.snapshot_papers.items() if item)
         # manuals are not in corpus_v1; take their identity from the originals table
         self.kb.cur.execute("SELECT doc_id, path, source_url FROM originals WHERE doc_id LIKE 'manual\\_%'")
         self.manuals = {}
@@ -118,12 +133,14 @@ class RetrievalService:
             self.manuals[doc_id] = {"title": "%s %s manual" % (software.upper(), version),
                                     "doi": source_url, "year": version, "journal": "software manual"}
         # keyword table for the route: manual card id -> (keyword, software, regex)
-        self.kb.cur.execute("""SELECT card_id, text, payload FROM cards
+        self.kb.cur.execute("""SELECT card_id, doc_id, text, payload FROM cards
                                WHERE card_type='manual_section'""")
         self.manual_cards, self._kw, self.manual_text, self.manual_sw = {}, [], {}, {}
+        self.manual_doc_ids = {}
         self._kw_by_name, self._names_by_cid = {}, {}
-        for cid, text, payload in self.kb.cur.fetchall():
+        for cid, doc_id, text, payload in self.kb.cur.fetchall():
             payload = payload or {}
+            self.manual_doc_ids[cid] = doc_id
             self.manual_text[cid] = text or ""
             self.manual_sw[cid] = (payload.get("software") or "").lower()
             self.manual_cards[cid] = payload
@@ -141,14 +158,13 @@ class RetrievalService:
                 self._kw.append((cid, name.lower(), self.manual_sw[cid],
                                  re.compile(r"(?<![A-Za-z0-9_])" + re.escape(name) +
                                             r"(?![A-Za-z0-9_])", re.I)))
-        # lexical leg over the manual layer: exact tag text, including the tails of long cards
+        # 手册 BM25 索引使用全文。当前检索在 hybrid_intent 分支用它筛选已召回的卡片。
         from kb_common import BM25, bm25_tokens
         self._bm25_tokens = bm25_tokens
         self.manual_ids = list(self.manual_text)
         bcfg = self.kb.cfg.get("bm25") or {}
         self.manual_bm25 = BM25(bcfg.get("k1", 0.9), bcfg.get("b", 0.4),
                                 doc_tokens=[bm25_tokens(self.manual_text[c]) for c in self.manual_ids])
-        self.backend = "postgres+cards+route+lex+crossencoder"
 
     def _doc(self, doc_id):
         if doc_id in self.manuals:
@@ -158,6 +174,31 @@ class RetrievalService:
                 "journal": m.get("journal")}
 
     # ---- route --------------------------------------------------------------
+    def _named_lammps_commands(self, query, scope=None):
+        """Find complete command names and aliases in the selected LAMMPS manuals."""
+        query = " ".join(query.split())
+        hits = []
+        for cid, name, software, pattern in self._kw:
+            if scope is not None and (self.manual_doc_ids[cid] not in scope or
+                                      not any(mark in name for mark in " _/")):
+                # In scoped hybrid queries, words such as "lattice" can be prose.
+                continue
+            payload = self.manual_cards[cid]
+            path = payload.get("section_path") or []
+            if (software == "lammps" and payload.get("pdf_pages") and path
+                    and path[-1].lower().endswith(" command")):
+                for match in pattern.finditer(query):
+                    left, right = match.span()
+                    # A slash belongs to the style name. "npt" must not match "npt/asphere".
+                    if query[max(0, left - 1):left] != "/" and query[right:right + 1] != "/":
+                        hits.append((cid, left, right))
+        # Within "fix nvt", the shorter match "fix" is the general command.
+        # Keep the more specific name and independent mentions elsewhere in the question.
+        return list(dict.fromkeys(cid for cid, left, right in hits if not any(
+            start <= left and end >= right and (start, end) != (left, right)
+            for _, start, end in hits
+        )))
+
     def route(self, query):
         ql = query.lower()
         matched = [cid for cid, _kw, _sw, pat in self._kw if pat.search(query)]
@@ -166,6 +207,9 @@ class RetrievalService:
         sw = next((canon for token, canon in SOFTWARE if token in ql), None)
         alias_hits = [phrase for phrase, _kws in ALIASES if phrase in ql]
         intent = intent_words
+        explicit_commands = self._named_lammps_commands(query) if sw == "lammps" and intent and not paper else []
+        if explicit_commands:
+            matched = explicit_commands
         # alias expansion only when the question names no tag itself: a named tag is more
         # specific than the concept, and expanding it would let a sibling card outrank it
         if intent and alias_hits and not matched:
@@ -173,7 +217,7 @@ class RetrievalService:
                 for kw in ALIAS_MAP[phrase]:
                     matched.extend(self._kw_by_name.get(kw, []))
             matched = list(dict.fromkeys(matched))
-        if matched:
+        if matched and not explicit_commands:
             # a short tag can name a family: PBSA vs "pbsa in sander and NAB". Longer
             # siblings of the same software are candidates too; the cross-encoder ranks them.
             name_sw = {}
@@ -245,10 +289,11 @@ class RetrievalService:
             self.kb.cur.execute("SELECT payload FROM cards WHERE card_id=%s", (card_id,))
             payload = self.kb.cur.fetchone()[0] or {}
         sw = payload.get("software")
-        return {
+        item = {
             "card_id": card_id, "chunk_id": None, "kind": ctype or "card",
+            "doc_id": doc_id,
             "segment_ids": payload.get("segment_ids_on_page") or [],
-            "pdf_pages": [page] if page else [], "printed_pages": [],
+            "pdf_pages": payload.get("pdf_pages") or ([page] if page else []), "printed_pages": [],
             "doc": self._doc(doc_id),
             "section_path": payload.get("section_path") or [],
             "software": [sw + " " + str(payload.get("version", ""))] if sw else [],
@@ -256,10 +301,17 @@ class RetrievalService:
             "held_gaps": [], "held_content_nearby": False,
             "text": text, "table_ref": payload.get("table_ref"),
         }
+        if ctype == "table_row" and payload.get("structured_table"):
+            item["table"] = payload["structured_table"]
+        if ctype == "formula":
+            item["formula"] = {"number": payload.get("equation_number"), "bbox": bbox,
+                               "context": payload.get("context"), "context_after": payload.get("context_after")}
+        return item
 
     def _chunk_item(self, chunk):
         return {
             "card_id": None, "chunk_id": chunk["chunk_id"], "kind": "chunk",
+            "doc_id": chunk["doc_id"],
             "segment_ids": [l["segment_id"] for l in chunk.get("locations", [])],
             "pdf_pages": chunk.get("pdf_pages") or [], "printed_pages": chunk.get("printed_pages") or [],
             "doc": self._doc(chunk["doc_id"]), "section_path": chunk.get("section_path") or [],
@@ -271,7 +323,7 @@ class RetrievalService:
 
     # ---- rerank -------------------------------------------------------------
     def _score(self, query, texts):
-        """CE score per card; long cards take their best window."""
+        """为候选卡片打分，长卡用得分最高的窗口代表整张卡。"""
         scores = [0.0] * len(texts)
         short_idx = [i for i, t in enumerate(texts) if len(t) <= LONG_CARD]
         if short_idx:
@@ -284,30 +336,109 @@ class RetrievalService:
         return scores
 
     # ---- search -------------------------------------------------------------
-    def search(self, query, k=5, candidates=40, doc=None):
+    def search(self, query, k=5, candidates=40, doc=None, *, observe=None):
+        # Pin the active metadata and vector rows to one revision during a query.
+        with self.kb.db:
+            if self.kb.refresh_snapshots():
+                self._load_documents()
+            return self._search(query, k, candidates, doc, observe)
+
+    def _exact_temperature_rows(self, query, doc, k):
+        """For scoped table requests, resolve temperatures to rows of a single matching table."""
+        marker = re.search(r"\btable\b|表", query, re.IGNORECASE)
+        if not doc or not marker:
+            return []
+        keys = list(dict.fromkeys(format(Decimal(value).normalize(), "f") for value in
+                                  re.findall(r"(?<![\w.+^-])([0-9]+(?:\.[0-9]+)?)\s*K\b", query, re.IGNORECASE)))
+        if not keys:
+            return []
+        number = re.match(r"\s*(\d+[A-Za-z]?)\b(?!\s*K\b)", query[marker.end():], re.IGNORECASE)
+        table_number = number[1].casefold() if number else None
+        self.kb.cur.execute("""SELECT c.card_id, c.doc_id, c.page,
+                                     c.payload->'structured_table'->>'table_number',
+                                     c.payload->'structured_table'->'keys'->>'temperature_K'
+                              FROM cards c JOIN card_vectors v USING (card_id)
+                              WHERE c.doc_id = ANY(%s) AND c.card_type='table_row'
+                                AND (%s::text IS NULL OR c.payload->'structured_table'->>'table_number'=%s)
+                                AND c.payload->'structured_table'->'keys'->>'temperature_K' = ANY(%s)
+                              ORDER BY c.card_id""", (list(doc), table_number, table_number, keys))
+        rows = self.kb.cur.fetchall()
+        if (len(rows) != len(keys) or {row[-1] for row in rows} != set(keys)
+                or len({row[1:4] for row in rows}) != 1):
+            return []
+        ids = {row[-1]: row[0] for row in rows}
+        return [ids[key] for key in keys[:k]]
+
+    def _search(self, query, k, candidates, doc, observe=None):
         dec = self.route(query)
-        if dec["mode"] == "manual":
+        # A caller selecting a document explicitly must stay within that document,
+        # including the exact-keyword branch that otherwise bypasses PG recall.
+        if isinstance(doc, str):
+            doc = [doc]
+        exact_rows = self._exact_temperature_rows(query, doc, k)
+        if exact_rows:
+            return {"query": query, "results": [self._card_item(cid) for cid in exact_rows],
+                    "timing": {}, "route": dict(dec, mode="structured_table_rows")}
+        scope = set(doc or ())
+        preferred = set()
+        if scope:
+            dec["matched"] = [cid for cid in dec["matched"] if self.manual_doc_ids.get(cid) in scope]
+            if scope.issubset(self.manuals):
+                # Explicit source selection already establishes manual intent.
+                preferred = set(self._named_lammps_commands(query, scope))
+        if dec["mode"] == "manual" and not preferred:
             ids = [c for c in dec["matched"] if self._software_ok(c, dec["software"])]
             if ids:
                 items = [self._card_item(c) for c in ids]
                 items = [i for i in items if i and i["text"]]
+                if observe:
+                    observe("manual", len(items))
                 scores = self._score(query, [i["text"] for i in items])
+                if observe:
+                    observe("scores", items, scores)
                 out = [i for _, i in sorted(zip(scores, items), key=lambda x: -x[0])][:k]
                 return {"query": query, "results": out, "timing": {}, "route": dec}
             # keyword matched only the other software's manual: fall back to hybrid
             dec = dict(dec, mode="hybrid_intent")
-        res = self.kb.search(query, mode="hybrid", k=candidates, doc=doc, include_manual=True)
-        cands = [c for c in res["results"] if self._allowed(c.get("card_id"), dec)]
-        if dec["mode"] == "hybrid_intent":
+        if observe:
+            observe("recall")
+        res = self.kb.search(query, mode="hybrid", k=candidates, doc=doc, include_manual=True,
+                             **({"observe": observe} if observe else {}))
+        if observe:
+            observe("fusion", res)
+        # A selected source stays eligible even if a general intent heuristic
+        # classifies the question as belonging to a different source type.
+        cands = res["results"] if doc else [c for c in res["results"] if self._allowed(c.get("card_id"), dec)]
+        if not doc and dec["mode"] == "hybrid_intent":
             # lexical gate: an intent-only question keeps a manual card only when the card
             # text shares at least one term with the question (drops dense near-misses)
             lex = dict(zip(self.manual_ids, self.manual_bm25.scores(self._bm25_tokens(query))))
             cands = [c for c in cands
                      if not (c.get("card_id") in self.manual_text and lex.get(c.get("card_id"), 0.0) <= 0)]
+        if preferred:
+            # Put exact hits into the candidate pool even if vector recall omitted them.
+            present = {c.get("card_id") for c in cands}
+            cands.extend({"card_id": cid, "text": self.manual_text[cid]}
+                         for cid in sorted(preferred - present) if self.manual_text[cid])
+            dec["exact_command_matches"] = sorted(preferred)
         if not cands:
             return {"query": query, "results": [], "timing": res.get("timing", {}), "route": dec}
-        scores = self._score(query, [c.get("text") or "" for c in cands])
-        order = [c for _, c in sorted(zip(scores, cands), key=lambda x: -x[0])]
+        formula_ids = [c["card_id"] for c in cands if c.get("card_type") == "formula"]
+        formula_payloads = {}
+        if formula_ids:
+            self.kb.cur.execute("SELECT card_id,payload FROM cards WHERE card_id=ANY(%s)", (formula_ids,))
+            formula_payloads = dict(self.kb.cur.fetchall())
+        if observe:
+            observe("rerank", len(cands))
+        scores = self._score(query, [
+            index_text(c["text"], "formula", formula_payloads[c["card_id"]])
+            if c.get("card_id") in formula_payloads else c.get("text") or ""
+            for c in cands
+        ])
+        if observe:
+            observe("scores", cands, scores)
+        order = [c for _, c in sorted(zip(scores, cands),
+                                      key=lambda x: (x[1].get("card_id") not in preferred, -x[0]))]
         out = []
         for c in order[:k]:
             if c.get("card_id"):

@@ -19,8 +19,8 @@ sys.path.insert(0, str(ROOT / "scripts/step2"))
 import retrieve  # noqa: E402
 
 
-def db_url():
-    for line in (ROOT / "step4/.env.db.local").read_text(encoding="utf-8").splitlines():
+def db_url(root=ROOT):
+    for line in (Path(root) / "step4/.env.db.local").read_text(encoding="utf-8").splitlines():
         if line.startswith("DATABASE_URL="):
             return line.split("=", 1)[1].strip()
     raise SystemExit("DATABASE_URL missing in step4/.env.db.local")
@@ -29,20 +29,70 @@ def db_url():
 class PgKnowledgeBase(retrieve.KnowledgeBase):
     """Same interface as the file-based KB; vector candidates come from pgvector."""
 
-    def __init__(self, config_path, kb_dir, root="."):
+    def __init__(self, config_path, kb_dir, root=".", *, database_url=None):
         cfg = json.loads((Path(root) / config_path).read_text(encoding="utf-8"))
-        super().__init__(cfg, kb_dir, root, need_vectors=False)
+        super().__init__(cfg, Path(root) / kb_dir, root, need_vectors=False)
         # need_vectors=False skips FAISS and the embedder; the vector leg still needs it
         from kb_common import Embedder
         self.embedder = Embedder(cfg["embedding"], root)
-        self.db = psycopg2.connect(db_url())
-        self.db.autocommit = True
+        self.db = psycopg2.connect(database_url or db_url(root))
+        self.db.set_session(isolation_level="REPEATABLE READ", readonly=True, autocommit=True)
         self.cur = self.db.cursor()
         self.backend = "postgres+pgvector"
+        self._base_chunks, self._base_parents, self._base_bm25 = self.chunks, self.parents, self.bm25
+        self.snapshot_revision = None
+        self.snapshot_papers = {}
+        with self.db:
+            self.refresh_snapshots()
+
+    def refresh_snapshots(self):
+        """Overlay the active paper chunks and citation metadata on the legacy file KB."""
+        self.cur.execute("SELECT to_regclass('kb_document_heads')")
+        has_history = self.cur.fetchone()[0] is not None
+        revision = 0
+        if has_history:
+            self.cur.execute("SELECT coalesce(max(snapshot_id),0) FROM kb_document_heads")
+            revision = self.cur.fetchone()[0]
+        if revision == self.snapshot_revision:
+            return False
+        self.snapshot_papers = {}
+        if has_history:
+            self.cur.execute("""SELECT h.doc_id, s.state->'retrieval' FROM kb_document_heads h
+                                JOIN kb_document_snapshots s USING (snapshot_id)
+                                WHERE s.kind='paper' ORDER BY h.doc_id""")
+            self.snapshot_papers = dict(self.cur.fetchall())
+        if not self.snapshot_papers:
+            self.chunks, self.parents, self.bm25 = self._base_chunks, self._base_parents, self._base_bm25
+        else:
+            # Preserve the baseline order for untouched documents and replace touched ones at
+            # their first old position. New papers are appended in document order.
+            pending = {doc_id: (item or {}).get("chunks", []) for doc_id, item in self.snapshot_papers.items()}
+            self.chunks = []
+            for chunk in self._base_chunks:
+                doc_id = chunk["doc_id"]
+                if doc_id in self.snapshot_papers:
+                    self.chunks.extend(pending.pop(doc_id, []))
+                else:
+                    self.chunks.append(chunk)
+            for chunks in pending.values():
+                self.chunks.extend(chunks)
+            self.parents = {pid: row for pid, row in self._base_parents.items()
+                            if row["doc_id"] not in self.snapshot_papers}
+            for item in self.snapshot_papers.values():
+                if item:
+                    self.parents.update((row["parent_id"], row) for row in item["parents"])
+            bcfg = self.cfg["bm25"]
+            self.bm25 = retrieve.BM25(bcfg["k1"], bcfg["b"], doc_tokens=[
+                retrieve.bm25_tokens(chunk["index_text"]) for chunk in self.chunks
+            ])
+        self.ids = [chunk["chunk_id"] for chunk in self.chunks]
+        self.by_id = {chunk["chunk_id"]: chunk for chunk in self.chunks}
+        self.snapshot_revision = revision
+        return True
 
 
     # ---- card route (third candidate list) --------------------------------
-    def card_rank(self, query, n, doc=None, include_manual=False):
+    def card_rank(self, query, n, doc=None, include_manual=False, *, observe=None):
         q = self.embedder.queries([query])[0].astype(float).tolist()
         # manuals are an external layer: they only join when the caller asks for them
         # psycopg2 treats a bare % in the SQL string as a placeholder; escape it
@@ -58,7 +108,10 @@ class PgKnowledgeBase(retrieve.KnowledgeBase):
                "WHERE " + cond + " "
                "ORDER BY v.embedding <=> %s::vector LIMIT %s")
         self.cur.execute(sql, params)
-        return [("card:" + cid, float(1.0 - dist)) for cid, dist in self.cur.fetchall()]
+        rows = self.cur.fetchall()
+        if observe:
+            observe("card", q, rows[:3])
+        return [("card:" + cid, float(1.0 - dist)) for cid, dist in rows]
 
     def card_text(self, card_id):
         self.cur.execute("SELECT text, page, doc_id, bbox, card_type FROM cards WHERE card_id=%s", (card_id,))
@@ -91,7 +144,7 @@ class PgKnowledgeBase(retrieve.KnowledgeBase):
         return out + tail
 
     def search(self, query, mode="hybrid", k=None, doc=None, software=None, version=None,
-               context=False, include_manual=False):
+               context=False, include_manual=False, observe=None):
         """Hybrid search with three candidate lists: bm25, chunk-vector, card-vector."""
         rcfg = self.cfg["retrieval"]
         k = k or rcfg["final_k"]
@@ -100,10 +153,11 @@ class PgKnowledgeBase(retrieve.KnowledgeBase):
         if mode in ("hybrid", "bm25"):
             lists["bm25"] = self.bm25_rank(query, mask, rcfg["bm25_candidates"])
         if mode in ("hybrid", "vector"):
-            lists["vector"] = self.vector_rank(query, mask, rcfg["vector_candidates"])
+            lists["vector"] = self.vector_rank(query, mask, rcfg["vector_candidates"], **({"observe": observe} if observe else {}))
         if mode == "hybrid" and rcfg.get("card_route", True):
             lists["card"] = self.card_rank(query, int(rcfg.get("card_candidates", 20)),
-                                           doc=doc, include_manual=include_manual)
+                                           doc=doc, include_manual=include_manual,
+                                           **({"observe": observe} if observe else {}))
             if lists["card"] and rcfg.get("table_hard_route", True):
                 import re as _re2
                 if _re2.search(r"(?:Table|TABLE|表)\s*[0-9]+[A-Za-z]?", query):
@@ -132,7 +186,7 @@ class PgKnowledgeBase(retrieve.KnowledgeBase):
                 results.append({"rank": len(results) + 1, "card_id": cid_real, "chunk_id": None,
                                 "text": text, "pdf_pages": [page], "doc_id": cdoc,
                                 "rrf_score": round(info["score"], 5), "ranks": info["ranks"],
-                                "kind": "card"})
+                                "kind": "card", "card_type": ctype})
             else:
                 c = self.by_id[cid]
                 key = " ".join(c["text"].split())[:200]
@@ -150,7 +204,7 @@ class PgKnowledgeBase(retrieve.KnowledgeBase):
                                      for n, v in lists.items()},
                     deduplicated=dropped, results=results, timing=timing)
 
-    def vector_rank(self, query, mask, n):
+    def vector_rank(self, query, mask, n, *, observe=None):
         q = self.embedder.queries([query])[0].astype(float).tolist()
         allowed = [cid for cid, ok in zip(self.ids, mask) if ok]
         if not allowed:
@@ -161,7 +215,10 @@ class PgKnowledgeBase(retrieve.KnowledgeBase):
                WHERE chunk_id = ANY(%s)
                ORDER BY embedding <=> %s::vector
                LIMIT %s""", (q, allowed, q, n))
-        return [(cid, float(1.0 - dist)) for cid, dist in self.cur.fetchall()]
+        rows = self.cur.fetchall()
+        if observe:
+            observe("vector", q, rows[:3])
+        return [(cid, float(1.0 - dist)) for cid, dist in rows]
 
 
 def main():
