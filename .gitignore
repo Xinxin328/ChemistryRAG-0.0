@@ -37,3 +37,15 @@ kg/
 # ---- packaging artifacts ----
 *.tar.gz
 *.zip
+
+# ---- local development and Portal runtime ----
+/key.env
+/.env
+*.env.*.local
+/software/
+/venv-step2/
+/_migration_backup/
+/portal/examples.json
+/bench/results/
+*.safetensors
+*.gguf
