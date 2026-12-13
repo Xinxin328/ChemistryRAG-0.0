@@ -1,0 +1,58 @@
+{
+  "doi": "10.1016/j.cma.2011.01.012",
+  "source": "https://infoscience.epfl.ch/record/196615/files/CMAME.pdf#page=3",
+  "table": "Section 2, Table 1: lattice constants of FCC copper",
+  "pdf_page": 3,
+  "paper_method": {
+    "structure": "FCC",
+    "ensemble": "NPT",
+    "atom_count": 4000,
+    "timestep_fs": 1,
+    "pressure_bar": 0,
+    "potential_family": "EAM",
+    "potential_parameterization": "Mishin"
+  },
+  "paper_equations": {
+    "2.1": {
+      "pair_prefactor": 0.5,
+      "pair_indices": "i,j!=i",
+      "pair_term": "V(r_ij)",
+      "embedding_indices": "i",
+      "embedding_term": "F(rho_i)"
+    },
+    "2.2": {
+      "neighbor_indices": "j!=i",
+      "density_term": "phi(r_ij)"
+    },
+    "2.3": {
+      "lhs": "dEtot/dr_k",
+      "neighbor_indices": "i!=k",
+      "radial_term": "V'(r_ik)+(F'(rho_i)+F'(rho_k))*phi'(r_ik)",
+      "direction": "r_vec_ik/r_ik"
+    }
+  },
+  "lattice_unit": "angstrom",
+  "thermal_expansion_unit": "1e-5 K^-1",
+  "thermal_expansion_1e5_by_temperature_K": {
+    "100": 1.518,
+    "200": 1.533,
+    "300": 1.552,
+    "400": 1.589,
+    "500": 1.605,
+    "600": 1.631,
+    "700": 1.666,
+    "800": 1.698,
+    "900": 1.731
+  },
+  "lattice_A_by_temperature_K": {
+    "100": 3.620,
+    "200": 3.625,
+    "300": 3.631,
+    "400": 3.637,
+    "500": 3.643,
+    "600": 3.650,
+    "700": 3.657,
+    "800": 3.664,
+    "900": 3.671
+  }
+}

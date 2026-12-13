@@ -24,6 +24,7 @@ from kb_common import Embedder
 LONG_CHARS = 1800
 HEAD_CHARS = 400
 TAIL_CHARS = 1200
+FORMULA_INDEX_VERSION = "section_context_latex_v1"
 
 
 def db_url():
@@ -33,16 +34,28 @@ def db_url():
 
 
 def index_text(text, ctype, payload):
+    """拼装送进嵌入模型的检索文本。数据库中的卡片正文由导入脚本保存。"""
     payload = payload or {}
     prefix = ""
-    if ctype == "manual_section":
+    suffix = ""
+    if ctype == "formula":
+        context = "\n".join(value for value in (
+            " > ".join(payload.get("section_path") or []),
+            (payload.get("context") or "")[-400:],
+        ) if value)
+        if context:
+            prefix = context + "\n"
+        if payload.get("context_after"):
+            suffix = "\n" + payload["context_after"][:400]
+    elif ctype == "manual_section":
         prefix = "%s %s\n" % (payload.get("keyword", ""),
                               " > ".join(payload.get("section_path") or []))
     elif payload.get("section_path"):
         prefix = " > ".join(payload["section_path"]) + "\n"
     if len(text) <= LONG_CHARS:
-        return prefix + text
-    return prefix + text[:HEAD_CHARS] + "\n...\n" + text[-TAIL_CHARS:]
+        return prefix + text + suffix
+    # 一张卡对应一个向量。长卡送入关键词、章节和首尾正文。
+    return prefix + text[:HEAD_CHARS] + "\n...\n" + text[-TAIL_CHARS:] + suffix
 
 
 def main():

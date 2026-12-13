@@ -1,0 +1,33 @@
+# LAMMPS 30 Sep 2026 Update 1. Small LJ melt adapted for a two-stage workflow.
+units lj
+dimension 3
+atom_style atomic
+boundary p p p
+lattice fcc 0.8442
+region box block 0 4 0 4 0 4 units lattice
+create_box 1 box
+create_atoms 1 box
+mass 1 1.0
+
+pair_style lj/cut 2.5
+pair_coeff 1 1 1.0 1.0
+pair_modify shift yes tail no
+neighbor 0.3 bin
+neigh_modify delay 0 every 1 check yes
+velocity all create 1.44 87287 mom yes rot no dist gaussian loop all
+timestep 0.002
+
+thermo 100
+thermo_style custom step atoms temp pe ke etotal press vol time dt
+thermo_modify norm no format float %.17g
+
+log nvt.log
+fix equil all nvt temp 1.44 1.44 0.2
+run 2000
+unfix equil
+
+log nve.log
+fix production all nve
+dump traj all custom 200 traj.lammpstrj id type x y z
+dump_modify traj sort id
+run 2000
